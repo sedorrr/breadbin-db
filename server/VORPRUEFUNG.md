@@ -126,6 +126,14 @@ Gegenprobe: Keiner der 6 790 eigenen Texte im Bestand schlägt an, eine kopierte
 
 Auf GD achten: Ohne die PHP-Erweiterung GD fällt nur die Prüfung „schwarz/leer“ weg, alles andere läuft.
 
+### Genres angleichen (seit 2026-11-29)
+
+`lib/genres.php` bildet fremde Genre-Namen auf die feste Liste der App ab (gleiche Tabellen wie `GENRES` /
+`GENRE_ALIASES` in `core/src/metadata.rs`, z. B. „Puzzler“ → „Puzzle“, „Text Adventure“ → „Abenteuer / Text“, englische
+Namen der Liste → deutsch). Das passiert in `mit_edits()`, gilt also für Prüfseite, Vorprüfung und die geprüfte ZIP, die
+`export.php`/`uebernehmen.py` ins Daten-Repository holen. Die Vorprüfung nennt die Angleichung als grauen Hinweis; was danach
+unbekannt bleibt, meldet sie weiter gelb. Ändert die App ihre Tabelle, `lib/genres.php` nachziehen.
+
 ### Rückmeldungen aus dem Bericht (seit 2026-11-29)
 
 Im Bericht (Artefakt „Beitragsdurchsicht“) kann der Betreiber je Spiel einen Kommentar schreiben und „Nicht übernehmen“

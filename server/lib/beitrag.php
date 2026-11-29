@@ -5,6 +5,7 @@ declare(strict_types=1);
 require_once __DIR__ . '/gemeinsam.php';
 require_once __DIR__ . '/pruefen.php';
 require_once __DIR__ . '/vergleich.php';
+require_once __DIR__ . '/genres.php';
 
 function beitrag(int $id): ?array
 {
@@ -53,6 +54,11 @@ function edits(array $c, array $b): array
 // Spiel mit den Bearbeitungen: leere Felder fallen weg, abgewählte Bilder ebenso.
 function mit_edits(array $g, ?array $e): array
 {
+    // Fremde Genre-Namen (z. B. „Puzzler“ älterer App-Fassungen) immer auf die feste Liste abbilden – gilt für Prüfseite,
+    // Vorprüfung und die geprüfte ZIP, die ins Daten-Repository geht.
+    if (isset($g['genres']) && is_array($g['genres'])) {
+        $g['genres'] = bb_genres_angleichen($g['genres']);
+    }
     if (!$e) {
         return $g;
     }

@@ -10,6 +10,7 @@
 declare(strict_types=1);
 require_once __DIR__ . '/pruefen.php';
 require_once __DIR__ . '/vergleich.php';
+require_once __DIR__ . '/genres.php';
 
 const VP_VERSION = 1;
 
@@ -647,6 +648,11 @@ function vorpruefe_beitrag(array $c, array $b, array $erg, array $edits, ?array 
         'luecken' => ['ohne Beschreibung' => 0, 'ohne Bild' => 0, 'Art prüfen' => 0]];
     foreach ($spiele as $sha1 => $g) {
         $h = vorpruefe_spiel($g, (string)$sha1, $stand, $bildInfo, $spiele);
+        $vorher = array_values(array_map('strval', (array)($erg['spiele'][$sha1]['genres'] ?? [])));
+        if ($vorher && $vorher !== (array)($g['genres'] ?? []) && !isset($edits[$sha1]['genres'])) {
+            vp_hinweis($h, 'info', 'genre_angeglichen', 'Genre „' . implode(', ', $vorher) . '“ wird als „'
+                . implode(', ', (array)($g['genres'] ?? [])) . '“ übernommen');
+        }
         $out['spiele'][$sha1] = $h;
         $regeln = array_column(array_filter($h, fn($x) => $x['stufe'] !== 'info'), 'regel');
         $out['luecken']['ohne Beschreibung'] += (int)in_array('text_fehlt', $regeln, true);
