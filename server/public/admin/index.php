@@ -255,7 +255,7 @@ if ($admin) {
   .chip.gelb { background: color-mix(in srgb, #e0a800 22%, transparent); }
   .chip.sauber { background: color-mix(in srgb, var(--ok) 18%, transparent); color: var(--ok); }
   .claude { font-size: 13px; border-left: 3px solid var(--accent); padding-left: 8px; }
-  .claude.ablehnen { border-color: var(--bad); } .claude.nachbessern { border-color: #e0a800; } .claude.uebernehmen { border-color: var(--ok); }
+  .claude.ablehnen { border-color: var(--bad); } .claude.betreiber { border-color: var(--accent, #4b3fa0); } .claude.nachbessern { border-color: #e0a800; } .claude.uebernehmen { border-color: var(--ok); }
   section:has(.nur-auff:checked) .spiel.unauffaellig { display: none; }
 </style>
 </head>
@@ -423,7 +423,8 @@ if ($admin) {
       // Vorprüfung (feste Regeln) und Durchsicht durch Claude, siehe server/VORPRUEFUNG.md
       $vp = $da && $erg['spiele'] ? vorpruefe_beitrag($c, $b, $erg, $ed, $stand) : null;
       $ds = $da ? durchsicht($c, $b) : null;
-      $auf = $da ? auftraege($c, $b) : []; ?>
+      $auf = $da ? auftraege($c, $b) : [];
+      $rm = $da ? rueckmeldung($c, $b) : ['spiele' => []]; ?>
     <section class="karte">
       <strong>#<?= (int)$b['id'] ?></strong> · <?= h($b['eingang']) ?> · <?= (int)$b['spiele'] ?> Spiele
       <?php if ($b['name'] !== ''): ?>· von <?= h($b['name']) ?><?php endif ?>
@@ -458,6 +459,7 @@ if ($admin) {
         <?php if ($ds['zusammenfassung'] !== ''): ?><div><?= nl2br(h($ds['zusammenfassung'])) ?></div><?php endif ?>
         <?php if ($ds['bericht'] !== ''): ?><a href="<?= h($ds['bericht']) ?>" target="_blank" rel="noopener">Bericht</a><?php endif ?></div>
       <?php elseif ($neu && $da): ?><p class="meta">Durchsicht durch Claude steht noch aus.</p><?php endif ?>
+      <?php if (!empty($rm['beitrag']['kommentar'])): ?><div class="claude betreiber"><strong>Dein Kommentar aus dem Bericht:</strong> <?= nl2br(h($rm['beitrag']['kommentar'])) ?></div><?php endif ?>
       <?php foreach ($erg['probleme'] as $p): ?><p class="bad"><?= h($p) ?></p><?php endforeach ?>
       <?php foreach ($erg['spiele'] as $sha1 => $orig):
           $g = mit_edits($orig, $ed[$sha1] ?? null);
@@ -466,7 +468,8 @@ if ($admin) {
           $hw = $vp['spiele'][$sha1] ?? [];
           $auff = (bool)array_filter($hw, fn($x) => $x['stufe'] !== 'info');
           $em = $ds['spiele'][$sha1] ?? null;
-          $haken = $art !== 'gleich' && ($em['empfehlung'] ?? '') !== 'ablehnen'; ?>
+          $rs = $rm['spiele'][$sha1] ?? null;
+          $haken = $art !== 'gleich' && ($em['empfehlung'] ?? '') !== 'ablehnen' && empty($rs['ablehnen']); ?>
         <div class="spiel<?= $wahl !== null && !in_array($sha1, $wahl, true) ? ' weg' : '' ?><?= $art === 'gleich' ? ' gleich' : '' ?><?= $auff || ($em && $em['empfehlung'] !== 'uebernehmen') ? '' : ' unauffaellig' ?>" id="s<?= h($sha1) ?>">
           <?php if ($neu): ?>
             <label class="nimm"><input type="checkbox" name="spiele[]" value="<?= h($sha1) ?>" form="f<?= (int)$b['id'] ?>" <?= $haken ? 'checked' : '' ?>> übernehmen</label>
@@ -478,6 +481,7 @@ if ($admin) {
             <?php if (vp_art_von($g) !== 'game'): ?> <span class="chip geaendert">Art: <?= h(VP_ARTEN[vp_art_von($g)] ?? vp_art_von($g)) ?></span><?php endif ?>
             <?php if (isset($ed[$sha1])): ?> <span class="chip">bearbeitet<?= !empty($ed[$sha1]['bearbeitet_von']) ? ' von ' . h(implode(', ', $ed[$sha1]['bearbeitet_von'])) : '' ?></span><?php endif ?>
             <span class="meta"><?= h(implode(' · ', array_filter([$g['year'] ?? '', $g['publisher'] ?? '', $g['developer'] ?? '', implode(', ', $g['genres'] ?? [])]))) ?></span></div>
+          <?php if ($rs): ?><div class="claude betreiber"><strong><?= !empty($rs['ablehnen']) ? 'Im Bericht: nicht übernehmen' : 'Dein Kommentar aus dem Bericht' ?></strong><?= $rs['kommentar'] !== '' ? ': ' . nl2br(h($rs['kommentar'])) : '' ?></div><?php endif ?>
           <div class="meta"><?= h(implode(', ', $g['files'] ?? [])) ?> · <?= h($g['format'] ?? '') ?> · SHA-1 <?= h($sha1) ?></div>
           <?php if ($em): ?><div class="claude <?= h($em['empfehlung']) ?>"><strong>Claude: <?= h(VP_EMPFEHLUNGEN[$em['empfehlung']] ?? '') ?></strong><?= $em['grund'] !== '' ? ' – ' . h($em['grund']) : '' ?></div><?php endif ?>
           <?php if ($hw): ?><ul class="hinweise"><?php foreach ($hw as $x): ?><li class="<?= h($x['stufe']) ?>"><?= h($x['text']) ?></li><?php endforeach ?></ul><?php endif ?>
@@ -567,7 +571,7 @@ if ($admin) {
       <?php endforeach ?>
       <?php if ($neu): ?>
         <form method="post" id="f<?= (int)$b['id'] ?>">
-          <p class="meta">Haken weg = dieses Spiel nicht übernehmen (bei Claude-Empfehlung „ablehnen“ ist er schon weg). „Annehmen“ übernimmt nur die angehakten Spiele, in der bearbeiteten Fassung; der ZIP-Download enthält dann genau das.</p>
+          <p class="meta">Haken weg = dieses Spiel nicht übernehmen (bei Claude-Empfehlung „ablehnen“ oder „nicht übernehmen“ im Bericht ist er schon weg). „Annehmen“ übernimmt nur die angehakten Spiele, in der bearbeiteten Fassung; der ZIP-Download enthält dann genau das.</p>
           <input type="hidden" name="token" value="<?= h($token) ?>">
           <input type="hidden" name="id" value="<?= (int)$b['id'] ?>">
           <textarea name="notiz" rows="2" placeholder="Notiz (z. B. Grund der Ablehnung)"></textarea>

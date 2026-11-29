@@ -126,6 +126,16 @@ Gegenprobe: Keiner der 6 790 eigenen Texte im Bestand schlägt an, eine kopierte
 
 Auf GD achten: Ohne die PHP-Erweiterung GD fällt nur die Prüfung „schwarz/leer“ weg, alles andere läuft.
 
+### Rückmeldungen aus dem Bericht (seit 2026-11-29)
+
+Im Bericht (Artefakt „Beitragsdurchsicht“) kann der Betreiber je Spiel einen Kommentar schreiben und „Nicht übernehmen“
+wählen, dazu einen Kommentar zum Beitrag und „Ganzen Beitrag ablehnen“ (zweimal tippen). Gespeichert wird im
+Artefakt-Speicher (`rueckmeldung/b<Nr>`, nur der Besitzer darf schreiben). Die stündliche Durchsicht holt das mit
+ArtifactData und schickt es mit `python3 tools/durchsicht.py rueckmeldung <Ordner>` an `POST durchsicht.php?rueckmeldung=N`;
+der Server legt `<datei>.rueckmeldung.json` ab. Die Prüfseite zeigt Kommentare am Spiel bzw. Beitrag, „Nicht übernehmen“
+nimmt den Haken weg, „Ganzen Beitrag ablehnen“ setzt den Status sofort auf „abgelehnt“. Ein Zurücknehmen danach geht nur
+noch auf der Prüfseite (Liste „Abgelehnt“).
+
 ### Lokal testen
 
 ```bash

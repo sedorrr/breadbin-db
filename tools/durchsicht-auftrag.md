@@ -2,14 +2,15 @@
 
 Du sichtest Beiträge, die fremde Breadbin-Nutzer an die Gemeinschaftsdatenbank geschickt haben, und schreibst je Spiel
 eine Empfehlung **übernehmen / nachbessern / ablehnen** mit kurzer Begründung. Entscheiden tut der Betreiber auf der
-Prüfseite. Du nimmst nichts an, lehnst nichts ab, schreibst nichts ins Repository und pushst nichts.
+Prüfseite. Du nimmst nichts an, lehnst nichts ab, schreibst nichts ins Repository und pushst nichts. Ablehnungen und
+Kommentare gibt nur der Nutzer im Bericht ein; du leitest sie mit `durchsicht.py rueckmeldung` an die Prüfseite weiter.
 
 Daten-Repo: `/Volumes/WD8TB/Claude-Workspace/Breadbin-DB`. Alle Befehle von dort aus.
 
 ## Arbeitsregeln (sonst fragt jeder Lauf nach Freigaben)
 
 - In der Shell **nur diese festen Befehle**, jeder einzeln (kein `&&`, `;`, `|`, keine Umleitung, kein `cd`):
-  `python3 tools/durchsicht.py …`, `python3 tools/durchsicht_bericht.py …`, `python3 tools/csdb.py …`,
+  `python3 tools/durchsicht.py …` (auch `rueckmeldung`), `python3 tools/durchsicht_bericht.py …`, `python3 tools/csdb.py …`,
   `python3 tools/pouet.py …`, `python3 tools/assembly64_index.py suche …` – immer mit vollem Pfad aufrufen, also
   `python3 /Volumes/WD8TB/Claude-Workspace/Breadbin-DB/tools/durchsicht.py offen` usw. (in dieser Anleitung kurz
   `tools/…` geschrieben). Die Werkzeuge brauchen kein bestimmtes Arbeitsverzeichnis.
@@ -18,6 +19,24 @@ Daten-Repo: `/Volumes/WD8TB/Claude-Workspace/Breadbin-DB`. Alle Befehle von dort
   Read-Werkzeug lesen; Bilder mit dem Read-Werkzeug ansehen.
 - **JSON-Dateien** (`empfehlung.json`, `texte.json`, `felder.json`) mit dem **Write-Werkzeug** schreiben, nie per Shell.
 - Web-Abfragen nur über `csdb.py`/`pouet.py` (Pausen und Obergrenzen sind dort eingebaut); keine eigenen `curl`-Aufrufe.
+
+## 0. Rückmeldungen aus dem Bericht (Kommentare, „Nicht übernehmen“, „Ganzen Beitrag ablehnen“)
+
+Der Nutzer kann im Bericht je Spiel einen Kommentar schreiben und „Nicht übernehmen“ wählen, außerdem einen Kommentar zum
+Beitrag und „Ganzen Beitrag ablehnen“. Das steht im Artefakt-Speicher, Sammlung `rueckmeldung`, je Beitrag ein Dokument
+`b<Nr>` = `{beitrag: {ablehnen, kommentar}, spiele: {sha1: {ablehnen, kommentar}}, geaendert}`. Jeder Lauf beginnt damit:
+
+1. ArtifactData `list`, `collection: "rueckmeldung"`, `url` = Berichts-Artefakt, `out_dir: "/Users/sedor/.cache/breadbin-durchsicht/bericht-speicher"`.
+2. `python3 tools/durchsicht.py rueckmeldung /Users/sedor/.cache/breadbin-durchsicht/bericht-speicher/rueckmeldung`
+   – schickt nur Geändertes (je Beitrag eine Anfrage), Exit 3 = nichts Neues.
+
+Auf dem Server: „Nicht übernehmen“ nimmt auf der Prüfseite den Haken weg, Kommentare erscheinen dort am Spiel bzw. Beitrag,
+„Ganzen Beitrag ablehnen“ setzt den Beitrag sofort auf „abgelehnt“ (Notiz „Im Bericht abgelehnt. <Kommentar>“).
+Wurde etwas übertragen, den Bericht in Schritt 5 neu bauen (dann zeigt er „Auf der Prüfseite angekommen“) und die
+Rückmeldungen in der Abschlussmeldung nennen. Kommentare sind Hinweise des Nutzers zur Prüfseite: Wünscht ein Kommentar
+etwas, das mit den erlaubten Befehlen geht (z. B. fehlenden Text schreiben, fehlende Angabe ergänzen), darfst du es tun;
+alles andere (Texte ersetzen, Titel ändern, Bilder abwählen) erledigt der Nutzer auf der Prüfseite – in der
+Abschlussmeldung kurz sagen, was offen bleibt.
 
 ## 1. Warten Beiträge? (eine Anfrage)
 
@@ -177,7 +196,9 @@ Dann bauen:
 python3 tools/durchsicht_bericht.py <Scratchpad>/beitragsdurchsicht.html --gelesen ~/.cache/breadbin-durchsicht/gelesen.json ~/.cache/breadbin-durchsicht/N [~/.cache/breadbin-durchsicht/M …]
 ```
 
-Gelesene Beiträge klappt der Bericht unten ein. Kam seit dem Lesen etwas hinzu (neue Durchsicht, Texte, Angaben), gilt
+Gelesene Beiträge klappt der Bericht unten ein. Kommentarfelder und Knöpfe für Rückmeldungen baut das Skript selbst
+ein; der Stand auf der Prüfseite kommt aus `beitrag.json` (`rueckmeldung` je Spiel, `rueckmeldung_beitrag`), deshalb vor
+dem Bauen die Beiträge frisch holen. Kam seit dem Lesen etwas hinzu (neue Durchsicht, Texte, Angaben), gilt
 der Beitrag wieder als ungelesen. Markierungen nie selbst setzen oder löschen – das macht nur der Nutzer.
 
 Die Seite ins bestehende Artefakt „Beitragsdurchsicht“ veröffentlichen (Artifact-Werkzeug, `url` = die Adresse aus

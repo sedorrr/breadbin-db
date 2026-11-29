@@ -11,6 +11,9 @@ Ablauf (Anleitung: server/VORPRUEFUNG.md):
                                                       # aus Assembly64/CSDb/pouet ablegen ({spiele: {sha1: {…}}})
     python3 tools/durchsicht.py texte N DATEI.json    # von Claude geschriebene Texte als Bearbeitung ablegen
                                                       # (JSON {spiele: {sha1: {de, en}}}, nur fehlende Sprachen)
+    python3 tools/durchsicht.py rueckmeldung ORDNER   # Kommentare/Ablehnungen aus dem Bericht an die Prüfseite
+                                                      # (ORDNER = ArtifactData-Ablage der Sammlung „rueckmeldung“,
+                                                      # je Beitrag bNN.json; schickt nur Geändertes; Exit 3 = nichts)
 
 Schlüssel: Umgebungsvariable BREADBIN_DURCHSICHT_TOKEN oder macOS-Schlüsselbund
 (`security add-generic-password -a breadbin -s breadbin-durchsicht -w <Schlüssel>`). Adresse:
@@ -356,6 +359,10 @@ def liste(a):
               f" · {g.get('publisher') or '–'} · {', '.join(g.get('genres') or []) or '–'} · Spieler {g.get('players') or '–'}")
         if g.get("zusatz"):
             print(f"  Zusatz: {json.dumps(g['zusatz'], ensure_ascii=False)}")
+        rm = g.get("rueckmeldung")
+        if rm:
+            print(f"  Betreiber (Bericht): {'nicht übernehmen' if rm.get('ablehnen') else 'Kommentar'}"
+                  + (f" – {rm['kommentar']}" if rm.get("kommentar") else ""))
         if g.get("developer"):
             print(f"  Mitwirkende: {g['developer']}")
         for sp in ("de", "en"):
@@ -398,6 +405,63 @@ def texte(a):
     return 0
 
 
+def _dokument(pfad):
+    """Liest ein von ArtifactData abgelegtes Dokument (mit oder ohne Hülle {data, version})."""
+    d = json.load(open(pfad, encoding="utf-8"))
+    if isinstance(d, dict) and isinstance(d.get("data"), dict):
+        d = d["data"]
+    return d if isinstance(d, dict) else {}
+
+
+def rueckmeldung(a):
+    """Rückmeldungen des Betreibers aus dem Bericht (Artefakt-Speicher, Sammlung „rueckmeldung“, Dokument bNN) an den
+    Server schicken. Gesendetes merkt sich ~/.cache/breadbin-durchsicht/NN/rueckmeldung-gesendet.json; nur Änderungen
+    gehen hinaus (je Beitrag eine Anfrage). Exit 3 = nichts Neues."""
+    if not os.path.isdir(a.ordner):
+        print("Keine Rückmeldungen im Bericht.")
+        return 3
+    gesendet_n = 0
+    for name in sorted(os.listdir(a.ordner)):
+        m = re.fullmatch(r"b(\d+)\.json", name)
+        if not m:
+            continue
+        nr = int(m.group(1))
+        doc = _dokument(os.path.join(a.ordner, name))
+        daten = {"beitrag": doc.get("beitrag") or {}, "spiele": doc.get("spiele") or {}}
+        merk = os.path.join(ARBEIT, str(nr), "rueckmeldung-gesendet.json")
+        alt = json.load(open(merk, encoding="utf-8")) if os.path.isfile(merk) else None
+        if alt == daten:
+            continue
+        try:
+            r = anfrage(f"rueckmeldung={nr}", json.dumps(daten, ensure_ascii=False).encode())
+        except SystemExit as e:
+            print(f"Beitrag #{nr}: nicht übertragen ({e})")
+            if "HTTP 404" not in str(e):
+                continue
+            # schon entschieden oder aufgeräumt: merken, damit es nicht jede Stunde wieder versucht wird
+            r = None
+        os.makedirs(os.path.dirname(merk), exist_ok=True)
+        json.dump(daten, open(merk, "w", encoding="utf-8"), ensure_ascii=False)
+        if r is None:
+            continue
+        gesendet_n += 1
+        print(f"Beitrag #{nr}: {r['spiele']} Rückmeldungen zu Spielen an die Prüfseite übertragen"
+              + (" – Beitrag abgelehnt" if r.get("abgelehnt") else ""))
+        bk = daten["beitrag"]
+        if bk.get("kommentar"):
+            print(f"  Kommentar zum Beitrag: {bk['kommentar']}")
+        for sha1, x in daten["spiele"].items():
+            if x.get("kommentar") or x.get("ablehnen"):
+                print(f"  {sha1}: {'nicht übernehmen' if x.get('ablehnen') else 'Kommentar'}"
+                      + (f" – {x['kommentar']}" if x.get("kommentar") else ""))
+        for w in r.get("uebersprungen") or []:
+            print("  übersprungen:", w)
+    if not gesendet_n:
+        print("Nichts Neues aus dem Bericht.")
+        return 3
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="befehl", required=True)
@@ -426,6 +490,9 @@ def main():
     t.add_argument("id", type=int)
     t.add_argument("datei")
     t.set_defaults(f=texte)
+    r = sub.add_parser("rueckmeldung", help="Kommentare/Ablehnungen aus dem Bericht an die Prüfseite")
+    r.add_argument("ordner")
+    r.set_defaults(f=rueckmeldung)
     a = ap.parse_args()
     sys.exit(a.f(a))
 

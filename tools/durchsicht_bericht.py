@@ -55,6 +55,16 @@ a { color: var(--accent); }
   background: var(--accent); color: var(--panel); cursor: pointer; min-height: 40px; }
 .lesen button.zurueck { background: transparent; color: var(--accent); }
 .lesen button:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.rm { display: grid; gap: 6px; margin-top: 4px; }
+.rm textarea { font: inherit; font-size: 15px; width: 100%; box-sizing: border-box; min-height: 44px; padding: 8px 10px;
+  border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); resize: vertical; }
+.rm .zeile { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.rm button { font: inherit; font-size: 14px; padding: 8px 14px; border-radius: 8px; min-height: 40px; cursor: pointer;
+  border: 1px solid var(--bad); background: transparent; color: var(--bad); }
+.rm button.an { background: var(--bad); color: var(--panel); }
+.rm button:focus-visible, .rm textarea:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+.spiel.weg strong { text-decoration: line-through; }
+.beitrag.abgelehnt { border-color: var(--bad); }
 .beitrag.ist-gelesen > :not(h2):not(.lesen):not(.meta.kopfzeile) { display: none; }
 .beitrag.ist-gelesen { opacity: .8; }
 details.gelesene > summary { cursor: pointer; font-weight: 600; }
@@ -150,6 +160,78 @@ SKRIPT = """<script>
   const timer = setTimeout(() => sektionen.forEach(s => {
     const i = s.querySelector('.lesen .info'); if (!i.textContent) i.textContent = 'Markierungen werden geladen …';
   }), 10000);
+  // Rückmeldungen: rueckmeldung/b<Nr> = {beitrag: {ablehnen, kommentar}, spiele: {sha1: {ablehnen, kommentar}}, geaendert}
+  const rm = {}, warte = {};
+  const gleich = (x, y) => !!(x && x.ablehnen) === !!(y && y.ablehnen) && ((x && x.kommentar) || '') === ((y && y.kommentar) || '');
+  const zeigeRm = (s, vonAussen) => {
+    const id = s.dataset.id, doc = rm[id] || {beitrag: {}, spiele: {}};
+    let server = {beitrag: {}, spiele: {}};
+    try { server = JSON.parse(s.dataset.server || '{}'); } catch (e) {}
+    const status = (el, x, y) => {
+      const leer = !(x && (x.ablehnen || x.kommentar));
+      el.textContent = leer && !(y && (y.ablehnen || y.kommentar)) ? '' :
+        (gleich(x, y) ? 'Auf der Prüfseite angekommen.' : 'Gespeichert – geht beim nächsten Lauf an die Prüfseite.');
+    };
+    const b = s.querySelector('.beitrag-rm');
+    if (b) {
+      const ta = b.querySelector('textarea'), kn = b.querySelector('button');
+      if (vonAussen && document.activeElement !== ta) ta.value = doc.beitrag.kommentar || '';
+      const an = !!doc.beitrag.ablehnen;
+      kn.classList.toggle('an', an); kn.setAttribute('aria-pressed', an);
+      kn.textContent = an ? 'Abgelehnt – zurücknehmen' : (kn.dataset.frage ? 'Wirklich ablehnen? Noch einmal tippen' : 'Ganzen Beitrag ablehnen');
+      s.classList.toggle('abgelehnt', an);
+      status(b.querySelector('.status'), doc.beitrag, server.beitrag);
+    }
+    s.querySelectorAll('.rm[data-sha]').forEach(r => {
+      const x = doc.spiele[r.dataset.sha] || {}, ta = r.querySelector('textarea'), kn = r.querySelector('button');
+      if (vonAussen && document.activeElement !== ta) ta.value = x.kommentar || '';
+      kn.classList.toggle('an', !!x.ablehnen); kn.setAttribute('aria-pressed', !!x.ablehnen);
+      kn.textContent = x.ablehnen ? 'Nicht übernehmen ✓' : 'Nicht übernehmen';
+      r.closest('.spiel').classList.toggle('weg', !!x.ablehnen);
+      status(r.querySelector('.status'), x, server.spiele[r.dataset.sha]);
+    });
+  };
+  const speichere = (s, sofort) => {
+    const id = s.dataset.id;
+    clearTimeout(warte[id]);
+    warte[id] = setTimeout(async () => {
+      const doc = rm[id];
+      doc.geaendert = new Date().toISOString();
+      try { await db.doc('rueckmeldung/b' + id).set(doc); }
+      catch (e) { s.querySelectorAll('.rm .status').forEach(x => { x.textContent = 'Speichern ging nicht – bitte noch einmal.'; }); }
+    }, sofort ? 0 : 800);
+  };
+  sektionen.forEach(s => {
+    if (!darf) return;
+    const id = s.dataset.id;
+    const hol = () => (rm[id] = rm[id] || {beitrag: {}, spiele: {}});
+    s.querySelectorAll('.rm').forEach(r => { r.hidden = false; });
+    const b = s.querySelector('.beitrag-rm');
+    b.querySelector('textarea').addEventListener('input', ev => { hol().beitrag.kommentar = ev.target.value; zeigeRm(s); speichere(s); });
+    const kn = b.querySelector('button');
+    kn.addEventListener('click', () => {
+      const d = hol();
+      if (d.beitrag.ablehnen) { d.beitrag.ablehnen = false; }
+      else if (!kn.dataset.frage) { kn.dataset.frage = '1'; zeigeRm(s); setTimeout(() => { delete kn.dataset.frage; zeigeRm(s); }, 5000); return; }
+      else { d.beitrag.ablehnen = true; delete kn.dataset.frage; }
+      zeigeRm(s); speichere(s, true);
+    });
+    s.querySelectorAll('.rm[data-sha]').forEach(r => {
+      const sha = r.dataset.sha;
+      const x = () => (hol().spiele[sha] = hol().spiele[sha] || {});
+      r.querySelector('textarea').addEventListener('input', ev => { x().kommentar = ev.target.value; zeigeRm(s); speichere(s); });
+      r.querySelector('button').addEventListener('click', () => { x().ablehnen = !x().ablehnen; zeigeRm(s); speichere(s, true); });
+    });
+  });
+  db.collection('rueckmeldung').onSnapshot(snap => {
+    snap.docs.forEach(d => {
+      const id = d.id.replace(/^b/, '');
+      if (!warte[id] || !document.querySelector('section[data-id="' + id + '"] textarea:focus')) {
+        const v = d.data() || {}; rm[id] = {beitrag: v.beitrag || {}, spiele: v.spiele || {}};
+      }
+    });
+    sektionen.forEach(s => zeigeRm(s, true));
+  });
   db.collection('gelesen').onSnapshot(snap => {
     clearTimeout(timer);
     for (const k of Object.keys(stand)) delete stand[k];
@@ -212,17 +294,27 @@ def main():
   {texthinweis}
   {f'<div>{e(x.get("grund"))}</div>' if x.get('grund') else ''}
   {f'<ul>{hinweise}</ul>' if hinweise else ''}
+  <div class="rm" data-sha="{e(g['sha1'])}" hidden>
+    <textarea rows="1" placeholder="Kommentar zu diesem Spiel (optional)" aria-label="Kommentar zu {e(g['title'])}"></textarea>
+    <div class="zeile"><button type="button" class="weg-knopf" aria-pressed="false">Nicht übernehmen</button><span class="status meta"></span></div>
+  </div>
 </div></div>""")
         for k in gesamt:
             gesamt[k] += zahl[k]
         von = f" · von {e(b['name'])}" if b.get("name") else ""
+        server = {"beitrag": b.get("rueckmeldung_beitrag") or {},
+                  "spiele": {g["sha1"]: g["rueckmeldung"] for g in b["spiele"] if g.get("rueckmeldung")}}
         stand = stand_von(b)
         markiert = gelesen.get(f"b{b['id']}")
         ist_gelesen = bool(markiert) and str(markiert.get("stand") or "") >= stand
         ziel = gelesene if ist_gelesen else teile
-        ziel.append(f"""<section class="beitrag{' ist-gelesen' if ist_gelesen else ''}" data-id="{int(b['id'])}" data-stand="{e(stand)}"><h2>Beitrag #{b['id']}</h2>
+        ziel.append(f"""<section class="beitrag{' ist-gelesen' if ist_gelesen else ''}" data-id="{int(b['id'])}" data-stand="{e(stand)}" data-server="{e(json.dumps(server, ensure_ascii=False))}"><h2>Beitrag #{b['id']}</h2>
 <div class="meta kopfzeile">{e(b['eingang'])} · {len(b['spiele'])} Spiele{von} · <a href="{e(PRUEFSEITE)}" target="_blank" rel="noopener">Prüfseite öffnen</a></div>
 <div class="lesen"><button type="button" id="lesen-{int(b['id'])}" hidden>Als gelesen markieren</button><span class="info meta"></span></div>
+<div class="rm beitrag-rm" hidden>
+  <textarea rows="2" placeholder="Kommentar zum ganzen Beitrag (optional, erscheint auf der Prüfseite)" aria-label="Kommentar zu Beitrag {int(b['id'])}"></textarea>
+  <div class="zeile"><button type="button" class="ablehnen-knopf" aria-pressed="false">Ganzen Beitrag ablehnen</button><span class="status meta"></span></div>
+</div>
 <div class="zahlen"><span class="pill ok">{zahl['uebernehmen']} übernehmen</span><span class="pill warn">{zahl['nachbessern']} nachbessern</span>
 <span class="pill bad">{zahl['ablehnen']} ablehnen</span></div>
 {f'<div>{e(em.get("zusammenfassung"))}</div>' if em.get('zusammenfassung') else ''}
@@ -234,7 +326,9 @@ def main():
 <header><h1>Beitragsdurchsicht</h1>
 <p class="meta">Empfehlungen von Claude zu Beiträgen, die auf der Prüfseite warten (letzter Eingang {e(letzter)}).
 Mit „Als gelesen markieren“ klappst du einen Beitrag ein; kommt danach etwas hinzu, erscheint er wieder.
-Entschieden wird auf der Prüfseite; dort stehen dieselben Empfehlungen an jedem Spiel.</p>
+Entschieden wird auf der Prüfseite; dort stehen dieselben Empfehlungen an jedem Spiel.
+Kommentare, „Nicht übernehmen“ und „Ganzen Beitrag ablehnen“ werden sofort hier gespeichert und beim nächsten stündlichen
+Lauf an die Prüfseite übertragen: „Nicht übernehmen“ nimmt dort den Haken weg, „Ganzen Beitrag ablehnen“ lehnt ihn ab.</p>
 {f'<p class="pill warn" style="display:inline-block;white-space:normal">{e(hinweis)}</p>' if hinweis else ''}
 <div class="zahlen"><span class="pill ok">{gesamt['uebernehmen']} übernehmen</span><span class="pill warn">{gesamt['nachbessern']} nachbessern</span>
 <span class="pill bad">{gesamt['ablehnen']} ablehnen</span></div>

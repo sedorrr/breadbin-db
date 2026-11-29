@@ -171,7 +171,7 @@ function beitrag_dateien(array $c, array $b): array
 {
     $basis = $c['daten_dir'] . '/' . basename((string)$b['datei']);
     return array_values(array_filter([$basis, $basis . '.auswahl.json', $basis . '.edits.json', $basis . '.bilder.json',
-        $basis . '.claude.json', $basis . '.auftraege.json'], 'is_file'));
+        $basis . '.claude.json', $basis . '.auftraege.json', $basis . '.rueckmeldung.json'], 'is_file'));
 }
 
 /** Erledigte Beiträge, deren Dateien noch auf dem Webspace liegen: [Anzahl, Bytes, Beiträge]. */

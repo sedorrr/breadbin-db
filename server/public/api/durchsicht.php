@@ -3,7 +3,7 @@
 // Schutz: Kopfzeile „X-Breadbin-Token: <Schlüssel>“; in config.php steht nur die SHA-256 ('durchsicht_token_sha256').
 // Eigener Schlüssel, getrennt vom Export: er kann nur lesen und Empfehlungen ablegen, nichts annehmen oder übernehmen.
 // Ohne Eintrag ist die Adresse abgeschaltet (404).
-//   GET  ?offen            → neue Beiträge mit Stand der Durchsicht (JSON, eine kleine Antwort – für die Abfrage alle 30 min)
+//   GET  ?offen            → neue Beiträge mit Stand der Durchsicht (JSON, eine kleine Antwort – für die stündliche Abfrage)
 //   GET  ?id=N             → Beitrag N: Spiele (bearbeitete Fassung), Hinweise der Vorprüfung, Vergleich mit dem Bestand
 //   GET  ?id=N&bild=PFAD   → ein Bild aus Beitrag N
 //   POST ?durchsicht=N     → Empfehlungen ablegen (JSON: {zusammenfassung, bericht, spiele: {sha1: {empfehlung, grund}}})
@@ -11,6 +11,9 @@
 //                            als Bearbeitung ablegen; nur leere Felder, Art nur statt „Spiel“
 //   POST ?texte=N          → von Claude geschriebene Texte als Bearbeitung ablegen (JSON: {spiele: {sha1: {de, en}}});
 //                            nur fehlende Sprachen werden gefüllt, Spiel bekommt „bearbeitet von Breadbin“
+//   POST ?rueckmeldung=N   → Kommentare/„nicht übernehmen“ des Betreibers aus dem Bericht ablegen
+//                            (JSON: {beitrag: {ablehnen, kommentar}, spiele: {sha1: {ablehnen, kommentar}}});
+//                            beitrag.ablehnen = true setzt den Beitrag auf „abgelehnt“
 // Review endpoint for new contributions; separate read-only token that can only store recommendations.
 declare(strict_types=1);
 require __DIR__ . '/../../lib/beitrag.php';
@@ -69,6 +72,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_GET['felder'])) {
     }
     [$n, $weg] = claude_felder_ablegen($c, $b, pruefe_beitrag($c['daten_dir'] . '/' . $b['datei']), $daten['spiele']);
     json_antwort($n ? 200 : 422, ['ok' => $n > 0, 'id' => (int)$b['id'], 'felder' => $n, 'uebersprungen' => $weg]);
+}
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_GET['rueckmeldung'])) {
+    $b = neuer_beitrag($c, (int)$_GET['rueckmeldung']);
+    $daten = json_decode((string)file_get_contents('php://input', false, null, 0, 1048576), true);
+    if (!is_array($daten)) {
+        json_antwort(400, ['ok' => false, 'fehler' => 'JSON {beitrag, spiele} erwartet']);
+    }
+    [$n, $abgelehnt, $weg] = rueckmeldung_ablegen($c, $b, pruefe_beitrag($c['daten_dir'] . '/' . $b['datei']), $daten);
+    json_antwort(200, ['ok' => true, 'id' => (int)$b['id'], 'spiele' => $n, 'abgelehnt' => $abgelehnt, 'uebersprungen' => $weg]);
 }
 if ($_SERVER['REQUEST_METHOD'] !== 'GET') {
     json_antwort(405, ['ok' => false, 'fehler' => 'nur GET oder POST ?durchsicht / GET or POST ?durchsicht only']);
@@ -132,13 +144,14 @@ if (isset($_GET['id'])) {
             'claude_texte' => $ed[$sha1]['claude_texte'] ?? null,
             'claude_felder' => $ed[$sha1]['claude_felder'] ?? null,
             'textauftrag' => in_array((string)$sha1, auftraege($c, $b), true),
+            'rueckmeldung' => rueckmeldung($c, $b)['spiele'][$sha1] ?? null,
             'bestand' => $vg === null ? null : ['art' => $vg['art'], 'felder' => $vg['felder'], 'bilder' => array_keys($vg['bilder'])],
             'hinweise' => $vp['spiele'][$sha1] ?? [],
         ];
     }
     json_antwort(200, ['ok' => true, 'id' => (int)$b['id'], 'eingang' => $b['eingang'], 'name' => $b['name'],
         'hinweis' => $b['hinweis'], 'angaben' => $vp['angaben'], 'zahl' => $vp['zahl'], 'spiele' => $spiele,
-        'durchsicht' => durchsicht($c, $b)]);
+        'durchsicht' => durchsicht($c, $b), 'rueckmeldung_beitrag' => rueckmeldung($c, $b)['beitrag'] ?? null]);
 }
 
 json_antwort(400, ['ok' => false, 'fehler' => '?offen, ?id=N oder POST ?durchsicht=N']);

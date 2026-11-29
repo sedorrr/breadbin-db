@@ -865,3 +865,57 @@ function claude_felder_ablegen(array $c, array $b, array $erg, array $felder): a
     file_put_contents(edits_pfad($c, $b), json_encode($ed, JSON_UNESCAPED_UNICODE));
     return [$n, $weg];
 }
+
+// ---- Rückmeldungen des Betreibers aus dem Bericht (Artefakt „Beitragsdurchsicht“) ----
+// Der Betreiber kann im Bericht je Spiel einen Kommentar schreiben und „nicht übernehmen“ wählen, außerdem einen ganzen
+// Beitrag ablehnen. Die stündliche Durchsicht holt das aus dem Artefakt-Speicher und legt es hier ab (POST ?rueckmeldung=N):
+// <datei>.rueckmeldung.json = {zeit, beitrag: {ablehnen, kommentar}, spiele: {sha1: {ablehnen, kommentar}}}.
+// „nicht übernehmen“ nimmt auf der Prüfseite nur den Haken weg; „Beitrag ablehnen“ setzt den Status sofort auf abgelehnt.
+
+function rueckmeldung_pfad(array $c, array $b): string
+{
+    return $c['daten_dir'] . '/' . basename((string)$b['datei']) . '.rueckmeldung.json';
+}
+
+function rueckmeldung(array $c, array $b): array
+{
+    $p = rueckmeldung_pfad($c, $b);
+    $d = is_file($p) ? json_decode((string)file_get_contents($p), true) : null;
+    return is_array($d) ? $d : ['spiele' => []];
+}
+
+/** Bereinigt und speichert Rückmeldungen. Rückgabe: [gespeicherte Spiele, Beitrag abgelehnt?, übersprungen]. */
+function rueckmeldung_ablegen(array $c, array $b, array $erg, array $roh): array
+{
+    $alt = rueckmeldung($c, $b);
+    $spiele = is_array($alt['spiele'] ?? null) ? $alt['spiele'] : [];
+    $weg = [];
+    foreach ((array)($roh['spiele'] ?? []) as $sha1 => $r) {
+        if (!isset($erg['spiele'][$sha1]) || !is_array($r)) {
+            $weg[] = "$sha1: nicht im Beitrag";
+            continue;
+        }
+        $k = mb_substr(trim((string)($r['kommentar'] ?? '')), 0, 2000);
+        $a = !empty($r['ablehnen']);
+        if ($k === '' && !$a) {
+            unset($spiele[$sha1]);
+        } else {
+            $spiele[$sha1] = ['ablehnen' => $a, 'kommentar' => $k];
+        }
+    }
+    $neu = ['zeit' => gmdate('Y-m-d\TH:i:s\Z'), 'spiele' => $spiele];
+    $bk = is_array($roh['beitrag'] ?? null) ? $roh['beitrag'] : (is_array($alt['beitrag'] ?? null) ? $alt['beitrag'] : []);
+    $beitrag = ['ablehnen' => !empty($bk['ablehnen']), 'kommentar' => mb_substr(trim((string)($bk['kommentar'] ?? '')), 0, 2000)];
+    if ($beitrag['ablehnen'] || $beitrag['kommentar'] !== '') {
+        $neu['beitrag'] = $beitrag;
+    }
+    file_put_contents(rueckmeldung_pfad($c, $b), json_encode($neu, JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT));
+    $abgelehnt = false;
+    if ($beitrag['ablehnen']) {
+        $notiz = trim('Im Bericht abgelehnt. ' . $beitrag['kommentar']);
+        $st = db()->prepare("UPDATE beitraege SET status = 'abgelehnt', entschieden = NOW(), notiz = ? WHERE id = ? AND status = 'neu'");
+        $st->execute([mb_substr($notiz, 0, 2000), (int)$b['id']]);
+        $abgelehnt = $st->rowCount() > 0;
+    }
+    return [count($spiele), $abgelehnt, $weg];
+}
