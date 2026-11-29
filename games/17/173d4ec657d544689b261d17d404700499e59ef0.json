@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "sha1": "173d4ec657d544689b261d17d404700499e59ef0",
+  "md5": "27fb160a65db9ba66ba7293407e9ef8a",
+  "crc32": "3419436b",
+  "size": 63313,
+  "format": "T64",
+  "files": [
+    "FIREFLY.T64",
+    "Firefly (1988)(Ocean Software)[cr HF].t64",
+    "FIREFLY.T64"
+  ],
+  "title": "Firefly",
+  "year": "1988",
+  "publisher": "Ocean Software",
+  "genres": [
+    "Puzzle",
+    "Arcade"
+  ],
+  "images": {
+    "ss": "images/a4/a4d1daef12ffd4b37768a3d9fa58bc9c2353d715.png",
+    "sstitle": "images/2d/2d20b555ca5621be96f55228879d9391c69a23a5.png"
+  },
+  "more_images": {
+    "ss2": "images/1b/1bd60dedde9b97438c22b7c8007d894c4e238c16.png"
+  },
+  "texts": {
+    "de": "Firefly ist ein Shoot'em Up von Special FX, 1988 bei Ocean erschienen. Als Pilot der Firefly soll man ein feindliches Mechanoiden-System ausschalten, indem man dessen Energiequelle zerstört. Die Übersichtskarte zeigt das System als Raster aus Sektoren: Von einer roboterfreien Zone aus wählt man einen angrenzenden Sektor, Sektoren mit einem Planeten lassen sich nicht betreten. In einem besetzten Sektor fliegt die Firefly in einer Nahansicht, ein Scanner am unteren Rand zeigt den ganzen Bereich. Dort müssen vier Energiepunkte zerstört werden: Jeder Punkt stößt Energieeinheiten aus, von denen man vier einsammeln muss, bevor man in den Punkt hineinfliegt. Teleporter verkürzen die Wege, falsch bedient beschädigen sie aber das Schiff. Zusammenstöße mit Robotern und Raketentreffer kosten ebenfalls Energie; ist das Schiff zu stark beschädigt, geht es verloren. Ist ein Sektor eingenommen, rückt man auf der Karte weiter zur Energiequelle vor.\n\nGecrackte Fassung, laut Dateiname von HF.\n\nProgramm: Tony Pomfrett · Grafik: Karen Davies · Musik: Fred Gray",
+    "en": "Firefly is a shoot'em up by Special FX, released by Ocean in 1988. As pilot of the Firefly you have to knock out a hostile mechanoid system by destroying its power source. The overview map shows the system as a grid of sectors: from a robot-free zone you pick an adjacent sector; sectors with a planet cannot be entered. In an occupied sector the Firefly flies in a close-up view, with a scanner at the bottom showing the whole area. There, four energy points have to be destroyed: each point ejects energy units, and you must collect four of them before flying into the point. Teleporters shorten the way but damage the ship if used wrongly. Collisions with robots and missile hits also cost energy; once the ship has taken too much damage, it is lost. When a sector has been taken, you move on across the map towards the power source.\n\nCracked version, according to the file name by HF.\n\nCode: Tony Pomfrett · Graphics: Karen Davies · Music: Fred Gray"
+  },
+  "synopsis": "Firefly ist ein Shoot'em Up von Special FX, 1988 bei Ocean erschienen. Als Pilot der Firefly soll man ein feindliches Mechanoiden-System ausschalten, indem man dessen Energiequelle zerstört. Die Übersichtskarte zeigt das System als Raster aus Sektoren: Von einer roboterfreien Zone aus wählt man einen angrenzenden Sektor, Sektoren mit einem Planeten lassen sich nicht betreten. In einem besetzten Sektor fliegt die Firefly in einer Nahansicht, ein Scanner am unteren Rand zeigt den ganzen Bereich. Dort müssen vier Energiepunkte zerstört werden: Jeder Punkt stößt Energieeinheiten aus, von denen man vier einsammeln muss, bevor man in den Punkt hineinfliegt. Teleporter verkürzen die Wege, falsch bedient beschädigen sie aber das Schiff. Zusammenstöße mit Robotern und Raketentreffer kosten ebenfalls Energie; ist das Schiff zu stark beschädigt, geht es verloren. Ist ein Sektor eingenommen, rückt man auf der Karte weiter zur Energiequelle vor.\n\nGecrackte Fassung, laut Dateiname von HF.\n\nProgramm: Tony Pomfrett · Grafik: Karen Davies · Musik: Fred Gray",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "by": "anonym",
+      "contribution": 37,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

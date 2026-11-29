@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sha1": "812fb783cac63b5169a3f00a55ae3f6d5112fa09",
+  "md5": "e51af74a3e03859c297296bb3625887f",
+  "crc32": "49adc903",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "firefly.d64"
+  ],
+  "title": "Music from Firefly",
+  "texts": {
+    "de": "Music from Firefly ist eine One-File-Demo der Gruppe The Shadows vom 26. Februar 1988. Sie spielt die von Omega Supreme aus dem Ocean-Spiel Firefly herausgelöste Musik von Fred Gray, dazu laufen Rasterbalken und eine Laufschrift.\n\nCode, Text und Ripping: Omega Supreme · Musik: Fred Gray",
+    "en": "Music from Firefly is a one-file demo by the group The Shadows from 26 February 1988. It plays Fred Gray's music, ripped by Omega Supreme from the Ocean game Firefly, along with raster bars and a scroll text.\n\nCode, text and ripping: Omega Supreme · Music: Fred Gray"
+  },
+  "synopsis": "Music from Firefly ist eine One-File-Demo der Gruppe The Shadows vom 26. Februar 1988. Sie spielt die von Omega Supreme aus dem Ocean-Spiel Firefly herausgelöste Musik von Fred Gray, dazu laufen Rasterbalken und eine Laufschrift.\n\nCode, Text und Ripping: Omega Supreme · Musik: Fred Gray",
+  "developer": "Code: Omega Supreme · Text: Omega Supreme · Ripping: Omega Supreme · Musik: Fred Gray",
+  "group": "The Shadows",
+  "kind": "demo",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "by": "anonym",
+      "contribution": 37,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

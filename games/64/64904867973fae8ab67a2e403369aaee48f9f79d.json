@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "sha1": "64904867973fae8ab67a2e403369aaee48f9f79d",
+  "md5": "3c147965c2bf7b388d65888b03c3cd01",
+  "crc32": "2260a31d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "MS2002 GFX Compo (2002)(-)(Side A).d64",
+    "gfx1.d64"
+  ],
+  "title": "MS2002 GFX Compo",
+  "year": "2002",
+  "images": {
+    "ss": "images/54/547fe1a3e32593e21546ef70fa5a1dca7a178319.png",
+    "sstitle": "images/3b/3b219ec353bb7cb7c286faec3ad041d3cb1dcd50.png"
+  },
+  "more_images": {
+    "ss2": "images/93/93e231840a16c4d6508b7829e2d764e936d480c4.png",
+    "ss3": "images/f0/f0dfda5bf0f549122fdde1bbe20505b4b3ea260e.png",
+    "ss4": "images/8d/8de50b5704d683b5a2edf96809bed4e26dda0ba7.png"
+  },
+  "kind": "graphics",
+  "texts": {
+    "de": "Beiträge eines Grafikwettbewerbs von verschiedenen Künstlern.",
+    "en": "Entries for a graphics competition by various artists."
+  },
+  "synopsis": "Beiträge eines Grafikwettbewerbs von verschiedenen Künstlern.",
+  "party": "Mekka & Symposium 2002",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "by": "anonym",
+      "contribution": 37,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

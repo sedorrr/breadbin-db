@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sha1": "732a0803ecc0cc48340d23b2caa1156a8762c2a5",
+  "md5": "bb631f05880cd1aa76d8c7833a63b4a2",
+  "crc32": "5804736f",
+  "size": 10368,
+  "format": "T64",
+  "files": [
+    "Firefly.t64"
+  ],
+  "title": "Firefly",
+  "texts": {
+    "de": "Kleine One-File-Demo von Industrial Light & Magic vom 21. März 1988 mit Rasterbalken und der Musik von Fred Gray zum Ocean-Spiel Firefly.\n\nCode: Starr · Musik: Fred Gray",
+    "en": "Small one-file demo by Industrial Light & Magic from 21 March 1988 with raster bars and Fred Gray's music for the Ocean game Firefly.\n\nCode: Starr · Music: Fred Gray"
+  },
+  "synopsis": "Kleine One-File-Demo von Industrial Light & Magic vom 21. März 1988 mit Rasterbalken und der Musik von Fred Gray zum Ocean-Spiel Firefly.\n\nCode: Starr · Musik: Fred Gray",
+  "group": "Industrial Light & Magic",
+  "kind": "demo",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "by": "anonym",
+      "contribution": 37,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "sha1": "2a3dfeb6ddf283ec5b046f55c7176f89b002fa01",
+  "md5": "bef923e336409f82d80383cf6d5154ab",
+  "crc32": "7c11900a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Wiggly Wobbly (2021-07-10)(Pretzel Logic).d64",
+    "wiggly-wobbly-pl.d64",
+    "Wiggly Wobbly (2021-07-10)(Pretzel Logic).d64",
+    "wiggly-wobbly-pl.d64",
+    "Wiggly Wobbly (2021-07-10)(Pretzel Logic).d64",
+    "wiggly-wobbly-pl.d64",
+    "Wiggly Wobbly (2021-07-10)(Pretzel Logic).d64",
+    "wiggly-wobbly-pl.d64",
+    "Wiggly Wobbly (2021-07-10)(Pretzel Logic).d64",
+    "wiggly-wobbly-pl.d64"
+  ],
+  "title": "Wiggly Wobbly",
+  "year": "2021",
+  "publisher": "Pretzel Logic",
+  "images": {
+    "ss": "images/0e/0ee71f3060602a2a348d0373238378ec6577f92c.png",
+    "sstitle": "images/5e/5ec824cc2fdfa68679cdea6c7cf11affc341c36b.png"
+  },
+  "kind": "demo",
+  "texts": {
+    "de": "Wiggly Wobbly ist eine One-File-Demo der Gruppe Pretzel Logic vom 10. Juli 2021. Sie erschien auf der Edison 2021 und belegte dort Platz 2.\n\nCode: Epsilon · Grafik und Zeichensatz: ND · Musik: SMC",
+    "en": "Lovely one-file demo by Pretzel Logic, lives up to its name."
+  },
+  "synopsis": "Wiggly Wobbly ist eine One-File-Demo der Gruppe Pretzel Logic vom 10. Juli 2021. Sie erschien auf der Edison 2021 und belegte dort Platz 2.\n\nCode: Epsilon · Grafik und Zeichensatz: ND · Musik: SMC",
+  "developer": "Code: Epsilon · Grafik: ND · Musik: SMC · Zeichensatz: ND · Help: Rico, Mikael · Directory Art: ND",
+  "group": "Pretzel Logic",
+  "party": "Edison 2021",
+  "place": 2,
+  "history": [
+    {
+      "date": "2026-11-29",
+      "by": "anonym",
+      "contribution": 37,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

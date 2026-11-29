@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "sha1": "850cad4bbcb8f328a4bc017da1aeca71abe89dff",
+  "md5": "fdae955635b0eef81981d8b135dbfbba",
+  "crc32": "8e218b4e",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "kbr_robotron_2084.d64"
+  ],
+  "title": "kbr robotron",
+  "year": "1983",
+  "images": {
+    "ss": "images/d9/d9a32f95be545c411b39268add0a34bd481c9d5b.png",
+    "sstitle": "images/1f/1fc3eb538e4a79db9ae9ae1857323b201fab6f70.png"
+  },
+  "texts": {
+    "de": "Ein Spiel in der Art von Angry Robots. Die Roboter verfolgen den Spieler, der sie in Hindernisse locken muss, um sie zu zerstören. Sind alle Roboter zerstört, geht es in die nächste Stufe, in der noch mehr Roboter warten.",
+    "en": "A game along the vein of Angry Robots. Robots follow the player, player needs to lead the robots into obstacles in order to destroy the robots. If the player gets all the robots destroyed, he will continue to the next level where there will be more robots."
+  },
+  "synopsis": "Ein Spiel in der Art von Angry Robots. Die Roboter verfolgen den Spieler, der sie in Hindernisse locken muss, um sie zu zerstören. Sind alle Roboter zerstört, geht es in die nächste Stufe, in der noch mehr Roboter warten.",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "by": "anonym",
+      "contribution": 37,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

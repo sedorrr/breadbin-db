@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "56743cac873f0b190793499aa32af4c8de79f211",
+  "md5": "930e2727538410e7e06d4c83b0b9ac62",
+  "crc32": "fb408ffb",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "blue_pils_and_women_half_his_age.d64"
+  ],
+  "title": "Blue Pills and Woman Half His Age",
+  "year": "2021",
+  "publisher": "Excess",
+  "developer": "Twilight",
+  "images": {
+    "ss": "images/b2/b24648ed936c44f38b73ac2811f2c46a316897c3.png",
+    "sstitle": "images/66/6692d763bd4cfbc64599fce24b0823ef52081909.png"
+  },
+  "kind": "demo",
+  "texts": {
+    "de": "Kleine One-File-Demo zum 50. Geburtstag von Twilight.",
+    "en": "Small one-file demo to celebrate Twilight's 50th birthday."
+  },
+  "synopsis": "Kleine One-File-Demo zum 50. Geburtstag von Twilight.",
+  "group": "Excess",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "by": "anonym",
+      "contribution": 37,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}
