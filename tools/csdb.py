@@ -22,6 +22,7 @@ _zuletzt = 0.0
 # CSDb-Typ → Art im Austauschformat (kind); None = nicht aufnehmen (Cracktro), "game" = Spiel
 TYPEN = [
     (r"crack ?intro|cracktro", None),
+    (r"crack", "game"),  # „C64 Crack“ = gecracktes Spiel
     (r"game", "game"),
     (r"intro", "intro"),
     (r"demo", "demo"),
