@@ -376,6 +376,9 @@ if ($admin) {
   .ctext input { margin: 0; }
   .ctext .st { display: block; text-align: right; min-height: 1em; color: var(--muted); }
   .ctext .st.bad { color: var(--bad); }
+  .ctext.gesamt { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 13px; }
+  .ctext.gesamt label { white-space: normal; padding: 4px 10px; }
+  .ctext.gesamt .st { display: inline; }
   .zeile:first-child { border-top: none; }
   .zeile.weg { opacity: .55; }
   .zeile > .haken { padding: 12px 4px 0 12px; }
@@ -665,14 +668,16 @@ if ($admin) {
         <details <?= count($vp['angaben']) <= 4 ? 'open' : '' ?>><summary class="meta">Hinweise zum ganzen Beitrag (<?= count($vp['angaben']) ?>)</summary>
           <ul class="hinweise"><?php foreach ($vp['angaben'] as $x): ?><li class="<?= h($x['stufe']) ?>"><?= h($x['text']) ?></li><?php endforeach ?></ul></details>
       <?php endif ?>
-      <?php $ohneText = 0;
-        foreach ($info as $s => $i) { if ($i['ohne_text'] && !in_array((string)$s, $auf, true)) { $ohneText++; } }
-        if ($neu && $ohneText > 1): ?>
-        <form method="post" class="meta">
-          <input type="hidden" name="token" value="<?= h($token) ?>"><input type="hidden" name="id" value="<?= $id ?>">
-          <?= $ohneText ?> Spiele ohne Beschreibung: <button name="textauftrag_alle" value="1">Texte für alle von Claude schreiben lassen</button>
-        </form>
-      <?php elseif ($auf): ?><p class="meta"><?= count($auf) ?> Textaufträge offen – Claude schreibt sie beim nächsten Lauf.</p><?php endif ?>
+    <?php endif ?>
+    <?php $fehlt = $z['ohne_text'] + $z['luecke'];
+      if ($neu && $da && $fehlt): ?>
+      <div class="ctext gesamt">
+        <label title="<?= h(trim(($z['ohne_text'] ? $z['ohne_text'] . ' ohne Text: Claude schreibt DE und EN. ' : '') . ($z['luecke'] ? $z['luecke'] . ' ohne Übersetzung: Claude übersetzt den vorhandenen Text.' : ''))) ?> Beim nächsten Lauf, spätestens in etwa einer Stunde.">
+          <input type="checkbox" class="cbeitrag" data-id="<?= $id ?>" <?= $z['auftrag'] >= $fehlt ? 'checked' : '' ?>>
+          <?= $z['luecke'] && !$z['ohne_text'] ? 'Übersetzungen' : ($z['ohne_text'] && !$z['luecke'] ? 'Texte' : 'Texte und Übersetzungen') ?> von Claude machen lassen
+          (<?= implode(', ', array_filter([$z['ohne_text'] ? $z['ohne_text'] . ' ohne Text' : '', $z['luecke'] ? $z['luecke'] . ' ohne Übersetzung' : ''])) ?>)</label>
+        <span class="st"><?= $z['auftrag'] ? ($z['auftrag'] >= $fehlt ? 'beauftragt' : $z['auftrag'] . ' von ' . $fehlt . ' beauftragt') : '' ?></span>
+      </div>
     <?php endif ?>
   </section>
 
@@ -856,7 +861,7 @@ if ($admin) {
 <?php if ($admin): ?><script>
 // Übersicht: Haken je Beitrag „Texte/Übersetzung von Claude“ – Aufträge für alle Spiele ohne Text oder Übersetzung
 document.querySelectorAll('.cbeitrag').forEach(cb => cb.addEventListener('change', async () => {
-  const st = cb.closest('td').querySelector('.st'); const wert = cb.checked;
+  const st = cb.closest('.ctext').querySelector('.st'); const wert = cb.checked;
   const fd = new FormData();
   fd.append('token', <?= json_encode($token) ?>); fd.append('id', cb.dataset.id); fd.append('alle', '1');
   fd.append('textauftrag', wert ? 'ja' : 'weg'); fd.append('ajax', '1');
@@ -865,6 +870,11 @@ document.querySelectorAll('.cbeitrag').forEach(cb => cb.addEventListener('change
     const j = await (await fetch('./', { method: 'POST', body: fd, credentials: 'same-origin' })).json();
     if (!j.ok) throw new Error();
     st.textContent = wert ? 'beauftragt ✓' : 'zurückgenommen';
+    document.querySelectorAll('.cauftrag').forEach(b => {
+      b.checked = wert && j.gesetzt.includes(b.value);
+      b.closest('.ctext').querySelector('.st').textContent = b.checked ? 'beauftragt' : '';
+    });
+    const za = document.getElementById('z-auftrag'); if (za) za.textContent = j.auftraege;
   } catch { cb.checked = !wert; st.className = 'st bad'; st.textContent = 'nicht gespeichert'; }
 }));
 </script><?php endif ?>
@@ -936,6 +946,8 @@ document.querySelectorAll('.cbeitrag').forEach(cb => cb.addEventListener('change
       if (!j.ok) throw new Error();
       boxen.forEach(b => { b.checked = wert && j.gesetzt.includes(b.value); b.closest('.ctext').querySelector('.st').textContent = b.checked ? 'beauftragt ✓' : (wert ? '' : 'zurückgenommen'); });
       const za = document.getElementById('z-auftrag'); if (za) za.textContent = j.auftraege;
+      const alle = document.querySelectorAll('.cauftrag'), gb = document.querySelector('.cbeitrag');
+      if (gb) { gb.checked = [...alle].every(x => x.checked); gb.closest('.ctext').querySelector('.st').textContent = j.auftraege ? (gb.checked ? 'beauftragt' : j.auftraege + ' von ' + alle.length + ' beauftragt') : ''; }
     } catch {
       boxen.forEach(b => { b.checked = !wert; const st = b.closest('.ctext').querySelector('.st'); st.className = 'st bad'; st.textContent = 'nicht gespeichert'; });
     }

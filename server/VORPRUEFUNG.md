@@ -60,12 +60,13 @@ Bibliothek, beurteilen (sparsam CSDb), Empfehlungen an den Server schicken, Beri
   (`daten/<datei>.auftraege.json`), `?offen` meldet ihn, und der nächste Lauf (spätestens nach etwa einer Stunde) schreibt
   DE und EN nach `tools/durchsicht-auftrag.md` (Schritt 4b). Auf der Prüfseite steht dann „Texte von Claude
   geschrieben – bitte sichten“. Ändern über „Bearbeiten“, freigeben mit „Annehmen“.
-- **Viele Spiele ohne Text:** Oben im Beitrag steht dann „N Spiele ohne Beschreibung: Texte für alle von Claude
-  schreiben lassen“ – ein Klick erteilt die Aufträge für alle Spiele ohne deutschen und englischen Text.
+- **Alle auf einmal:** Oben im Beitrag steht der Haken „Texte und Übersetzungen von Claude machen lassen (x ohne Text,
+  y ohne Übersetzung)“ – er erteilt die Aufträge für alle diese Spiele, Abwählen nimmt sie zurück; die Haken in den
+  Spielzeilen ziehen mit.
   In der Leiste setzt „Sichtbare: Texte von Claude“ den Haken bei allen gerade gefilterten Spielen ohne Text oder
   Übersetzung; der Filter „Auftrag an Claude“ zeigt die offenen Aufträge.
   In der Übersicht der neuen Beiträge setzt die Spalte „Texte/Übersetzung von Claude“ mit einem Haken die Aufträge für
-  alle Spiele des Beitrags ohne Text oder ohne Übersetzung (Abwählen nimmt sie alle zurück).
+  alle Spiele des Beitrags ohne Text oder ohne Übersetzung (Abwählen nimmt sie alle zurück). Beide Haken und die in den Spielzeilen schreiben in dieselbe Auftragsliste.
 - **Art auf der Prüfseite ändern:** Das Formular „Bearbeiten“ hat Felder für Art (Spiel, Demo, Intro, Musik, Diskmag,
   Werkzeug, Grafik), Gruppe, Party und Platz (1–999). Spiel = Feld `kind` fehlt. Genres und Spielerzahl bei
   Nicht-Spielen leeren, sonst bleibt der Hinweis stehen.
