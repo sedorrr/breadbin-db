@@ -309,7 +309,7 @@ def main():
         ist_gelesen = bool(markiert) and str(markiert.get("stand") or "") >= stand
         ziel = gelesene if ist_gelesen else teile
         ziel.append(f"""<section class="beitrag{' ist-gelesen' if ist_gelesen else ''}" data-id="{int(b['id'])}" data-stand="{e(stand)}" data-server="{e(json.dumps(server, ensure_ascii=False))}"><h2>Beitrag #{b['id']}</h2>
-<div class="meta kopfzeile">{e(b['eingang'])} · {len(b['spiele'])} Spiele{von} · <a href="{e(PRUEFSEITE)}" target="_blank" rel="noopener">Prüfseite öffnen</a></div>
+<div class="meta kopfzeile">{e(b['eingang'])} · {len(b['spiele'])} Spiele{von} · <a href="{e(PRUEFSEITE)}?beitrag={int(b['id'])}" target="_blank" rel="noopener">Prüfseite öffnen</a></div>
 <div class="lesen"><button type="button" id="lesen-{int(b['id'])}" hidden>Als gelesen markieren</button><span class="info meta"></span></div>
 <div class="rm beitrag-rm" hidden>
   <textarea rows="2" placeholder="Kommentar zum ganzen Beitrag (optional, erscheint auf der Prüfseite)" aria-label="Kommentar zu Beitrag {int(b['id'])}"></textarea>
