@@ -63,7 +63,7 @@ Bibliothek, beurteilen (sparsam CSDb), Empfehlungen an den Server schicken, Beri
 - **Alle auf einmal:** Oben im Beitrag steht der Haken „Texte und Übersetzungen von Claude machen lassen (x ohne Text,
   y ohne Übersetzung)“ – er erteilt die Aufträge für alle diese Spiele, Abwählen nimmt sie zurück; die Haken in den
   Spielzeilen ziehen mit.
-  In der Leiste setzt „Sichtbare: Texte von Claude“ den Haken bei allen gerade gefilterten Spielen ohne Text oder
+  In der Leiste setzt „Gefilterte: Texte/Übersetzung von Claude“ den Haken bei allen gerade gefilterten Spielen ohne Text oder
   Übersetzung; der Filter „Auftrag an Claude“ zeigt die offenen Aufträge.
   In der Übersicht der neuen Beiträge setzt die Spalte „Texte/Übersetzung von Claude“ mit einem Haken die Aufträge für
   alle Spiele des Beitrags ohne Text oder ohne Übersetzung (Abwählen nimmt sie alle zurück). Beide Haken und die in den Spielzeilen schreiben in dieselbe Auftragsliste.

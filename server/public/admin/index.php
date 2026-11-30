@@ -704,7 +704,7 @@ if ($admin) {
       <button type="button" id="zu">Alle zuklappen</button>
       <?php if ($neu): ?><button type="button" id="alle-an" title="sichtbare Spiele anhaken">Sichtbare anhaken</button>
         <button type="button" id="alle-ab" title="Haken bei sichtbaren Spielen entfernen">Sichtbare abwählen</button>
-        <?php if ($z['ohne_text'] + $z['luecke']): ?><button type="button" id="claude-an" title="Bei allen sichtbaren Spielen ohne Text oder ohne Übersetzung Claude beauftragen">Sichtbare: Texte von Claude</button><?php endif ?><?php endif ?>
+        <?php if ($z['ohne_text'] + $z['luecke']): ?><button type="button" id="claude-an" title="Bei allen Spielen, die Filter und Suche gerade zeigen und denen Text oder Übersetzung fehlt, Claude beauftragen">Gefilterte: Texte/Übersetzung von Claude</button><?php endif ?><?php endif ?>
     </div>
   </div>
 
