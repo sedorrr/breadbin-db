@@ -64,6 +64,8 @@ Bibliothek, beurteilen (sparsam CSDb), Empfehlungen an den Server schicken, Beri
   schreiben lassen“ – ein Klick erteilt die Aufträge für alle Spiele ohne deutschen und englischen Text.
   In der Leiste setzt „Sichtbare: Texte von Claude“ den Haken bei allen gerade gefilterten Spielen ohne Text oder
   Übersetzung; der Filter „Auftrag an Claude“ zeigt die offenen Aufträge.
+  In der Übersicht der neuen Beiträge setzt die Spalte „Texte/Übersetzung von Claude“ mit einem Haken die Aufträge für
+  alle Spiele des Beitrags ohne Text oder ohne Übersetzung (Abwählen nimmt sie alle zurück).
 - **Art auf der Prüfseite ändern:** Das Formular „Bearbeiten“ hat Felder für Art (Spiel, Demo, Intro, Musik, Diskmag,
   Werkzeug, Grafik), Gruppe, Party und Platz (1–999). Spiel = Feld `kind` fehlt. Genres und Spielerzahl bei
   Nicht-Spielen leeren, sonst bleibt der Hinweis stehen.

@@ -155,17 +155,20 @@ if ($admin) {
     // „Texte/Übersetzung von Claude“: Auftrag für den nächsten Lauf der Durchsicht. Fehlen beide Sprachen, schreibt
     // Claude DE und EN neu; fehlt eine, übersetzt Claude die vorhandene. Haken in der Spielzeile (fetch, ajax=1 → JSON)
     // oder „Sichtbare: Claude-Texte“ (mehrere sha1[]).
-    if (isset($_POST['textauftrag'], $_POST['id']) && (isset($_POST['sha1']) || isset($_POST['sha1s']))
+    if (isset($_POST['textauftrag'], $_POST['id']) && (isset($_POST['sha1']) || isset($_POST['sha1s']) || isset($_POST['alle']))
         && hash_equals($token, (string)($_POST['token'] ?? ''))) {
         $b = beitrag((int)$_POST['id']);
-        $liste = isset($_POST['sha1s']) ? array_map('strval', (array)$_POST['sha1s']) : [(string)$_POST['sha1']];
+        $liste = isset($_POST['sha1s']) ? array_map('strval', (array)$_POST['sha1s']) : [(string)($_POST['sha1'] ?? '')];
         $liste = array_values(array_filter($liste, fn($x) => preg_match('/^[0-9a-f]{40}$/', $x)));
         $ok = false;
         $auf = [];
-        if ($b && $b['status'] === 'neu' && $liste && is_file($c['daten_dir'] . '/' . $b['datei'])) {
-            // Nur Spiele des Beitrags, denen mindestens eine Sprache fehlt
+        if ($b && $b['status'] === 'neu' && ($liste || isset($_POST['alle'])) && is_file($c['daten_dir'] . '/' . $b['datei'])) {
+            // Nur Spiele des Beitrags, denen mindestens eine Sprache fehlt (alle=1: alle solchen)
             $erg0 = pruefe_beitrag($c['daten_dir'] . '/' . $b['datei']);
             $ed0 = edits($c, $b);
+            if (isset($_POST['alle'])) {
+                $liste = array_map('strval', array_keys($erg0['spiele']));
+            }
             $liste = array_values(array_filter($liste, fn($s) => isset($erg0['spiele'][$s])
                 && in_array('', texte(mit_edits($erg0['spiele'][$s], $ed0[$s] ?? null)), true)));
             $auf = auftraege($c, $b);
@@ -176,7 +179,7 @@ if ($admin) {
         }
         if (!empty($_POST['ajax'])) {
             header('Content-Type: application/json; charset=utf-8');
-            echo json_encode(['ok' => $ok, 'auftraege' => count($auf), 'gesetzt' => $ok ? $liste : []]);
+            echo json_encode(['ok' => $ok, 'auftraege' => count($auf), 'gesetzt' => $ok ? $liste : [], 'moeglich' => count($liste)]);
             exit;
         }
         header('Location: ./?beitrag=' . (int)$_POST['id'] . (count($liste) === 1 ? '#s' . $liste[0] : ''));
@@ -587,7 +590,7 @@ if ($admin) {
   <?php else: ?>
   <div class="karte tabelle">
     <table class="uebersicht">
-      <tr><th>Nr.</th><th>Eingang</th><th>Spiele</th><th>Im Vergleich zum Bestand</th><th><?= $zeige === 'neu' ? 'Prüfung' : 'Entscheidung' ?></th></tr>
+      <tr><th>Nr.</th><th>Eingang</th><th>Spiele</th><th>Im Vergleich zum Bestand</th><th><?= $zeige === 'neu' ? 'Prüfung' : 'Entscheidung' ?></th><?php if ($zeige === 'neu'): ?><th>Texte/Übersetzung von Claude</th><?php endif ?></tr>
       <?php foreach ($liste as $b):
           $d = beitrag_daten($c, $b, $stand, $zeige === 'neu');
           $z = $d['z']; $url = '?beitrag=' . (int)$b['id']; ?>
@@ -616,6 +619,16 @@ if ($admin) {
               <span class="meta"><?= h(date('d.m.Y', strtotime((string)$b['entschieden']))) ?><?= $b['notiz'] !== '' ? ' – ' . h(mb_strimwidth($b['notiz'], 0, 90, '…')) : '' ?>
               <?= !empty($b['uebernommen']) ? '<br>im Daten-Repository' : ($b['status'] === 'angenommen' ? '<br>noch nicht im Daten-Repository' : '') ?></span>
             <?php endif ?></div></td>
+          <?php if ($zeige === 'neu'): $fehlt = $z['ohne_text'] + $z['luecke']; ?>
+          <td class="ctext" onclick="event.stopPropagation()">
+            <?php if ($d['da'] && $fehlt): ?>
+              <label title="<?= h(trim(($z['ohne_text'] ? $z['ohne_text'] . ' ohne Text (Claude schreibt DE und EN) ' : '') . ($z['luecke'] ? $z['luecke'] . ' ohne Übersetzung (Claude übersetzt)' : ''))) ?> – beim nächsten Lauf, spätestens in etwa einer Stunde">
+                <input type="checkbox" class="cbeitrag" data-id="<?= (int)$b['id'] ?>" <?= $z['auftrag'] >= $fehlt ? 'checked' : '' ?>>
+                <?= $z['luecke'] && !$z['ohne_text'] ? 'Übersetzen' : ($z['ohne_text'] && !$z['luecke'] ? 'Texte schreiben' : 'Texte + Übersetzung') ?> (<?= $fehlt ?>)</label>
+              <span class="st"><?= $z['auftrag'] ? ($z['auftrag'] >= $fehlt ? 'beauftragt' : $z['auftrag'] . ' von ' . $fehlt . ' beauftragt') : '' ?></span>
+            <?php else: ?><span class="meta">–</span><?php endif ?>
+          </td>
+          <?php endif ?>
         </tr>
       <?php endforeach ?>
     </table>
@@ -840,6 +853,21 @@ if ($admin) {
 <?php endif ?>
 <?php endif ?>
 </main>
+<?php if ($admin): ?><script>
+// Übersicht: Haken je Beitrag „Texte/Übersetzung von Claude“ – Aufträge für alle Spiele ohne Text oder Übersetzung
+document.querySelectorAll('.cbeitrag').forEach(cb => cb.addEventListener('change', async () => {
+  const st = cb.closest('td').querySelector('.st'); const wert = cb.checked;
+  const fd = new FormData();
+  fd.append('token', <?= json_encode($token) ?>); fd.append('id', cb.dataset.id); fd.append('alle', '1');
+  fd.append('textauftrag', wert ? 'ja' : 'weg'); fd.append('ajax', '1');
+  st.className = 'st'; st.textContent = 'speichert …';
+  try {
+    const j = await (await fetch('./', { method: 'POST', body: fd, credentials: 'same-origin' })).json();
+    if (!j.ok) throw new Error();
+    st.textContent = wert ? 'beauftragt ✓' : 'zurückgenommen';
+  } catch { cb.checked = !wert; st.className = 'st bad'; st.textContent = 'nicht gespeichert'; }
+}));
+</script><?php endif ?>
 <script>
 (() => {
   const zeilen = [...document.querySelectorAll('.zeile')];
