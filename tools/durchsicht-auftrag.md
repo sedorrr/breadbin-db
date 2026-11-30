@@ -26,7 +26,7 @@ Der Nutzer kann im Bericht je Spiel einen Kommentar schreiben und „Nicht über
 Beitrag und „Ganzen Beitrag ablehnen“. Das steht im Artefakt-Speicher, Sammlung `rueckmeldung`, je Beitrag ein Dokument
 `b<Nr>` = `{beitrag: {ablehnen, kommentar}, spiele: {sha1: {ablehnen, kommentar}}, geaendert}`. Jeder Lauf beginnt damit:
 
-1. ArtifactData `list`, `collection: "rueckmeldung"`, `url` = Berichts-Artefakt, `out_dir: "/Users/sedor/.cache/breadbin-durchsicht/bericht-speicher"`.
+1. ArtifactData `list`, `collection: "rueckmeldung"`, `url` = Berichts-Artefakt, **ohne** `out_dir` (ein Ordner außerhalb des Scratchpads löst eine Rückfrage aus, die im geplanten Lauf niemand beantwortet). Meldet es keine Dokumente: Schritt 0 ist fertig. Sonst je Dokument den Eintrag (`{"id", "data", …}`) unverändert mit dem **Write-Werkzeug** als `/Users/sedor/.cache/breadbin-durchsicht/bericht-speicher/rueckmeldung/<id>.json` speichern (z. B. `b38.json`).
 2. `python3 tools/durchsicht.py rueckmeldung /Users/sedor/.cache/breadbin-durchsicht/bericht-speicher/rueckmeldung`
    – schickt nur Geändertes (je Beitrag eine Anfrage), Exit 3 = nichts Neues.
 
@@ -80,8 +80,8 @@ Hausregeln der Gemeinschaftsdaten (CC BY-SA 4.0):
   `https://csdb.dk/release/?id=<csdb_id>`; der Release-Typ steht dort, etwa „C64 Demo“ oder „C64 Game“).
   Für eigene Nachfragen die Werkzeuge nutzen, sie halten Pausen und Obergrenzen ein: `python3 tools/csdb.py release <id>`,
   `python3 tools/csdb.py suche "<Titel>"`, `python3 tools/pouet.py suche "<Titel>"` (pouet erst nach CSDb).
-- Texte beschreiben, bewerten nicht: keine Wertungen, keine Angaben aus Kommentaren, keine KI-Floskeln oder
-  KI-Hinweise. Bei Cracks nur Gruppe und Trainer-Optionen nennen. Keine Links, schon gar keine zu Downloads/Cracks.
+- Texte beschreiben: keine Angaben aus Kommentaren, keine KI-Floskeln oder KI-Hinweise. Übliche Einordnungen wie
+  „Klassiker“, „beliebt“ oder „gilt als“ dürfen stehen bleiben (Nutzer 2026-11-30), keine eigenen Urteile dazuerfinden. Bei Cracks nur Gruppe und Trainer-Optionen nennen. Keine Links, schon gar keine zu Downloads/Cracks.
 - Jahr = Jahr der C64-Fassung (auch bei Umsetzungen). Genres aus der Genre-Liste der App.
 - Keine ScreenScraper-Inhalte (Texte oder Bilder): nicht teilbar. `ss_lokal` mit hohem Anteil heißt ablehnen bzw.
   Text entfernen.
@@ -98,11 +98,11 @@ Begründung: ein bis zwei sachliche Sätze auf Deutsch.
 
 Fehlende Texte:
 - **Nur eine Sprache fehlt** und der vorhandene Text ist brauchbar (keine Ablehnung): Übersetze ihn ins Deutsche bzw.
-  Englische – sinngemäß und vollständig, ohne neue Angaben, ohne Wertungen, Namen und Fachbegriffe wie im Original,
+  Englische – sinngemäß und vollständig, ohne neue Angaben, Namen und Fachbegriffe wie im Original,
   Stil wie die übrigen Einträge. Fest stehende englische Bezeichnungen bleiben stehen: „Single-Button“/„Single Button“
   (nicht „Ein-Knopf“, also „Single-Button-Joystick“, „Single-Button-Steuerung“) und „2nd Button“ (Nutzerregel 2026-11-27). Ablegen mit Schritt 4a. In der Begründung: „EN (bzw. DE) von Claude ergänzt“.
 - **Beide Texte fehlen:** nichts schreiben, Empfehlung „nachbessern“, Begründung: „Keine Beschreibung – auf der
-  Prüfseite ‚Texte von Claude schreiben lassen‘ wählen, dann schreibe ich DE und EN zur Sichtung.“ Erst ein Auftrag
+  Prüfseite den Haken ‚Text von Claude‘ setzen, dann schreibe ich DE und EN zur Sichtung.“ Erst ein Auftrag
   des Betreibers (Schritt 4b) löst das Schreiben aus.
 
 ## 4. Empfehlungen schreiben und senden
@@ -131,14 +131,19 @@ python3 tools/durchsicht.py texte N ~/.cache/breadbin-durchsicht/N/texte.json
 Der Server füllt nur leere Sprachen und kennzeichnet das Spiel mit „bearbeitet von Breadbin“ (Nutzerentscheidung: auch Claudes Bearbeitungen laufen in den Daten als Breadbin, nie „Claude“ in die Daten schreiben); auf der Prüfseite steht
 „Text von Claude ergänzt“. Der Betreiber kann den Text dort noch ändern.
 
-### 4b. Textaufträge („Texte von Claude schreiben lassen“)
+### 4b. Textaufträge (Haken „Text von Claude“ / „Übersetzung DE|EN“ in der Spielzeile der Prüfseite)
 
-In `beitrag.json` haben diese Spiele `"textauftrag": true`. Je Spiel DE und EN neu schreiben:
+In `beitrag.json` haben diese Spiele `"textauftrag": true`. Der Betreiber kann den Auftrag auch für schon
+durchgesehene Beiträge und für Spiele mit Empfehlung „nachbessern“ erteilen – er gilt dann trotzdem.
+
+- **Eine Sprache ist vorhanden** (`text_de` oder `text_en` nicht leer): nur übersetzen, genau wie in den Regeln zu
+  „Nur eine Sprache fehlt“ (sinngemäß, vollständig, keine neuen Angaben). Ablegen wie in 4a mit nur der fehlenden Sprache.
+- **Beide fehlen:** je Spiel DE und EN neu schreiben:
 - Quellen sparsam: CSDb-Eintrag (Gruppe, Jahr, Typ, Notizen), Seite des Entwicklers bzw. itch.io-Seite (falls ohne
   Sperre lesbar), C64-Wiki, Lemon64; dazu Titel, Dateinamen, Jahr, Genres und die Bilder des Beitrags. Höchstens etwa
   fünf Abrufe je Spiel. Nicht bei ScreenScraper abschreiben, keinen Text wörtlich übernehmen.
 - Aufbau wie die übrigen Einträge im Bestand: worum es geht und was man tut, Steuerung, Fassung/Erscheinen, am Ende
-  Mitwirkende. Sachlich, keine Wertungen, keine Angaben aus Kommentaren, keine Links, keine KI-Hinweise; bei Cracks
+  Mitwirkende. Sachlich, keine Angaben aus Kommentaren, keine Links, keine KI-Hinweise; bei Cracks
   nur Gruppe und Trainer-Optionen. Nur schreiben, was eine Quelle oder das Spiel selbst belegt; lieber kurz als erfunden.
 - Reichen die Quellen nicht für einen belastbaren Text, nichts ablegen und im Bericht vermerken.
 - **Mehrere Dateien desselben Titels** (Fassungen, Disk-Seiten, Cracks): einmal recherchieren, ein gemeinsamer
@@ -150,7 +155,7 @@ In `beitrag.json` haben diese Spiele `"textauftrag": true`. Je Spiel DE und EN n
 - Viele Aufträge auf einmal: Titel für Titel abarbeiten und nach jedem Titel mit `texte` ablegen, damit bei einem
   Abbruch nichts verloren geht.
 
-Ablegen wie in 4a mit beiden Sprachen (`{"de": "…", "en": "…"}`). Der Auftrag ist damit erledigt; auf der Prüfseite
+Ablegen wie in 4a mit beiden Sprachen (`{"de": "…", "en": "…"}`) bzw. nur der übersetzten. Der Auftrag ist damit erledigt; auf der Prüfseite
 steht „Texte von Claude geschrieben – bitte sichten“, mit „Annehmen“ gehen sie als „bearbeitet von Breadbin“ hinaus.
 
 ### 4c. Fehlende Angaben bei Demos, Intros, Musik usw.

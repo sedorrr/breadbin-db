@@ -152,16 +152,34 @@ if ($admin) {
         header('Location: ./?beitrag=' . (int)$_POST['id']);
         exit;
     }
-    // „Texte von Claude schreiben lassen“: Auftrag für den nächsten Lauf der Durchsicht
-    if (isset($_POST['textauftrag'], $_POST['id'], $_POST['sha1']) && hash_equals($token, (string)($_POST['token'] ?? ''))) {
+    // „Texte/Übersetzung von Claude“: Auftrag für den nächsten Lauf der Durchsicht. Fehlen beide Sprachen, schreibt
+    // Claude DE und EN neu; fehlt eine, übersetzt Claude die vorhandene. Haken in der Spielzeile (fetch, ajax=1 → JSON)
+    // oder „Sichtbare: Claude-Texte“ (mehrere sha1[]).
+    if (isset($_POST['textauftrag'], $_POST['id']) && (isset($_POST['sha1']) || isset($_POST['sha1s']))
+        && hash_equals($token, (string)($_POST['token'] ?? ''))) {
         $b = beitrag((int)$_POST['id']);
-        $sha1 = (string)$_POST['sha1'];
-        if ($b && $b['status'] === 'neu' && preg_match('/^[0-9a-f]{40}$/', $sha1)) {
+        $liste = isset($_POST['sha1s']) ? array_map('strval', (array)$_POST['sha1s']) : [(string)$_POST['sha1']];
+        $liste = array_values(array_filter($liste, fn($x) => preg_match('/^[0-9a-f]{40}$/', $x)));
+        $ok = false;
+        $auf = [];
+        if ($b && $b['status'] === 'neu' && $liste && is_file($c['daten_dir'] . '/' . $b['datei'])) {
+            // Nur Spiele des Beitrags, denen mindestens eine Sprache fehlt
+            $erg0 = pruefe_beitrag($c['daten_dir'] . '/' . $b['datei']);
+            $ed0 = edits($c, $b);
+            $liste = array_values(array_filter($liste, fn($s) => isset($erg0['spiele'][$s])
+                && in_array('', texte(mit_edits($erg0['spiele'][$s], $ed0[$s] ?? null)), true)));
             $auf = auftraege($c, $b);
-            $auf = $_POST['textauftrag'] === 'weg' ? array_diff($auf, [$sha1]) : array_merge($auf, [$sha1]);
+            $auf = $_POST['textauftrag'] === 'weg' ? array_diff($auf, $liste) : array_merge($auf, $liste);
             auftraege_speichern($c, $b, $auf);
+            $auf = auftraege($c, $b);
+            $ok = true;
         }
-        header('Location: ./?beitrag=' . (int)$_POST['id'] . '#s' . $sha1);
+        if (!empty($_POST['ajax'])) {
+            header('Content-Type: application/json; charset=utf-8');
+            echo json_encode(['ok' => $ok, 'auftraege' => count($auf), 'gesetzt' => $ok ? $liste : []]);
+            exit;
+        }
+        header('Location: ./?beitrag=' . (int)$_POST['id'] . (count($liste) === 1 ? '#s' . $liste[0] : ''));
         exit;
     }
     // Aufräumen: Dateien abgelehnter und ins Daten-Repository übernommener Beiträge löschen
@@ -233,11 +251,13 @@ function beitrag_daten(array $c, array $b, ?array $stand, bool $voll): array
             'rot' => (int)($stufen['rot'] ?? 0), 'gelb' => (int)($stufen['gelb'] ?? 0),
             'em' => $em, 'rs' => $rs,
             'ohne_text' => texte($g) === ['', ''],
+            'luecke' => in_array('', texte($g), true) && texte($g) !== ['', ''],
+            'auftrag' => in_array((string)$sha1, $auf, true),
             'haken' => $art !== 'gleich' && $em !== 'ablehnen' && empty($rs['ablehnen']),
         ];
         $info[$sha1]['auff'] = $info[$sha1]['rot'] || $info[$sha1]['gelb'] || ($em !== '' && $em !== 'uebernehmen') || !empty($rs['ablehnen']);
     }
-    $z = ['neu' => 0, 'geaendert' => 0, 'gleich' => 0, 'auff' => 0, 'rot' => 0, 'gelb' => 0, 'ablehnen' => 0, 'nachbessern' => 0, 'ohne_text' => 0, 'haken' => 0];
+    $z = ['neu' => 0, 'geaendert' => 0, 'gleich' => 0, 'auff' => 0, 'rot' => 0, 'gelb' => 0, 'ablehnen' => 0, 'nachbessern' => 0, 'ohne_text' => 0, 'luecke' => 0, 'auftrag' => 0, 'haken' => 0];
     foreach ($info as $i) {
         if ($i['art'] !== '') { $z[$i['art']]++; }
         $z['auff'] += (int)$i['auff'];
@@ -245,6 +265,8 @@ function beitrag_daten(array $c, array $b, ?array $stand, bool $voll): array
         $z['gelb'] += $i['gelb'] && !$i['rot'] ? 1 : 0;
         if (isset($z[$i['em']])) { $z[$i['em']]++; }
         $z['ohne_text'] += (int)$i['ohne_text'];
+        $z['luecke'] += (int)$i['luecke'];
+        $z['auftrag'] += (int)$i['auftrag'];
         $z['haken'] += (int)$i['haken'];
     }
     return compact('da', 'neu', 'erg', 'ed', 'vg', 'vp', 'ds', 'auf', 'rm', 'wahl', 'info', 'z');
@@ -344,7 +366,13 @@ if ($admin) {
   .werkzeug button, .werkzeug select { font-size: 13px; }
   /* Spielzeilen */
   .spiele { display: grid; gap: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
-  .zeile { display: grid; grid-template-columns: auto minmax(0, 1fr); border-top: 1px solid var(--line); }
+  .zeile { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; border-top: 1px solid var(--line); }
+  .zeile > .ctext { padding: 10px 12px 0 0; font-size: 12px; }
+  .ctext label { display: inline-flex; gap: 5px; align-items: center; white-space: nowrap; cursor: pointer; padding: 2px 8px; border: 1px solid var(--line); border-radius: 12px; color: var(--muted); }
+  .ctext label:has(input:checked) { border-color: var(--accent); color: var(--accent); background: color-mix(in srgb, var(--accent) 10%, transparent); }
+  .ctext input { margin: 0; }
+  .ctext .st { display: block; text-align: right; min-height: 1em; color: var(--muted); }
+  .ctext .st.bad { color: var(--bad); }
   .zeile:first-child { border-top: none; }
   .zeile.weg { opacity: .55; }
   .zeile > .haken { padding: 12px 4px 0 12px; }
@@ -395,6 +423,9 @@ if ($admin) {
     .zeile summary { grid-template-columns: 48px minmax(0, 1fr); }
     .zeile summary .vorschau { width: 48px; height: 30px; }
     .zeile summary .zeichen { grid-column: 1 / -1; justify-content: flex-start; max-width: none; }
+    .zeile { grid-template-columns: auto minmax(0, 1fr); }
+    .zeile > .ctext { grid-column: 2; padding: 0 12px 8px 6px; }
+    .ctext .st { display: inline; margin-left: 6px; }
     .inhalt { padding-left: 14px; }
     .bearbeiten .reihe { grid-template-columns: 1fr; }
   }
@@ -644,6 +675,8 @@ if ($admin) {
       <?php if ($z['gleich']): ?><button type="button" data-filter="gleich">Unverändert <b><?= $z['gleich'] ?></b></button><?php endif ?>
       <?php if ($z['ablehnen'] + $z['nachbessern']): ?><button type="button" data-filter="claude">Claude: nicht ok <b><?= $z['ablehnen'] + $z['nachbessern'] ?></b></button><?php endif ?>
       <?php if ($z['ohne_text']): ?><button type="button" data-filter="ohnetext">Ohne Text <b><?= $z['ohne_text'] ?></b></button><?php endif ?>
+      <?php if ($z['luecke']): ?><button type="button" data-filter="luecke">Ohne Übersetzung <b><?= $z['luecke'] ?></b></button><?php endif ?>
+      <?php if ($neu && $z['ohne_text'] + $z['luecke']): ?><button type="button" data-filter="auftrag">Auftrag an Claude <b id="z-auftrag"><?= $z['auftrag'] ?></b></button><?php endif ?>
       <?php if ($neu): ?><button type="button" data-filter="ohnehaken">Nicht angehakt <b id="z-ohnehaken"><?= $nichtHaken ?></b></button><?php endif ?>
     </div>
     <div class="werkzeug">
@@ -652,7 +685,8 @@ if ($admin) {
       <button type="button" id="auf">Alle aufklappen</button>
       <button type="button" id="zu">Alle zuklappen</button>
       <?php if ($neu): ?><button type="button" id="alle-an" title="sichtbare Spiele anhaken">Sichtbare anhaken</button>
-        <button type="button" id="alle-ab" title="Haken bei sichtbaren Spielen entfernen">Sichtbare abwählen</button><?php endif ?>
+        <button type="button" id="alle-ab" title="Haken bei sichtbaren Spielen entfernen">Sichtbare abwählen</button>
+        <?php if ($z['ohne_text'] + $z['luecke']): ?><button type="button" id="claude-an" title="Bei allen sichtbaren Spielen ohne Text oder ohne Übersetzung Claude beauftragen">Sichtbare: Texte von Claude</button><?php endif ?><?php endif ?>
     </div>
   </div>
 
@@ -668,7 +702,7 @@ if ($admin) {
         $such = mb_strtolower(implode(' ', array_filter([$g['title'] ?? '', implode(' ', $g['files'] ?? []), $g['publisher'] ?? '', $g['developer'] ?? '', is_string($g['group'] ?? null) ? $g['group'] : '', $sha1]))); ?>
       <div class="zeile<?= $weg ? ' weg' : '' ?>" data-art="<?= h($art) ?>" data-auff="<?= $i['auff'] ? 1 : 0 ?>"
            data-gewicht="<?= $i['rot'] * 100 + ($i['em'] === 'ablehnen' ? 80 : ($i['em'] === 'nachbessern' ? 40 : 0)) + $i['gelb'] * 10 + (!empty($rs['ablehnen']) ? 90 : 0) ?>" data-titel="<?= h(mb_strtolower($g['title'] ?? '')) ?>"
-           data-claude="<?= in_array($i['em'], ['ablehnen', 'nachbessern'], true) ? 1 : 0 ?>" data-ohnetext="<?= $i['ohne_text'] ? 1 : 0 ?>"
+           data-claude="<?= in_array($i['em'], ['ablehnen', 'nachbessern'], true) ? 1 : 0 ?>" data-ohnetext="<?= $i['ohne_text'] ? 1 : 0 ?>" data-luecke="<?= $i['luecke'] ? 1 : 0 ?>"
            data-such="<?= h($such) ?>">
         <div class="haken">
           <?php if ($neu): ?><input type="checkbox" name="spiele[]" value="<?= h($sha1) ?>" form="f<?= $id ?>" <?= $i['haken'] ? 'checked' : '' ?> aria-label="übernehmen" title="übernehmen">
@@ -722,15 +756,6 @@ if ($admin) {
               <div class="claude <?= $neuT ? 'nachbessern' : 'uebernehmen' ?>"><strong><?= $neuT ? 'Texte von Claude geschrieben – bitte sichten' : 'Text von Claude ergänzt' ?></strong>
                 (<?= h(implode(', ', array_map('strtoupper', array_keys(array_filter(['de' => $ct['de'] ?? '', 'en' => $ct['en'] ?? '']))))) ?>).
                 Ändern über „Bearbeiten“; „Annehmen“ übernimmt sie mit „bearbeitet von <?= h(vp_bearbeiter($c)) ?>“.</div>
-            <?php endif;
-                  if ($neu && $tde === '' && $ten === ''): $hatAuftrag = in_array((string)$sha1, $auf, true); ?>
-              <form method="post" class="meta">
-                <input type="hidden" name="token" value="<?= h($token) ?>"><input type="hidden" name="id" value="<?= $id ?>">
-                <input type="hidden" name="sha1" value="<?= h($sha1) ?>">
-                <?php if ($hatAuftrag): ?>Auftrag erteilt: Claude schreibt die Texte beim nächsten Lauf (spätestens in etwa einer Stunde).
-                  <button name="textauftrag" value="weg">Auftrag zurücknehmen</button>
-                <?php else: ?><button name="textauftrag" value="ja">Texte von Claude schreiben lassen</button> (Deutsch und Englisch, zur Sichtung)<?php endif ?>
-              </form>
             <?php endif ?>
             <?php if ($tde !== ''): ?><div><span class="chip">DE</span> <?= nl2br(h($tde)) ?></div><?php endif ?>
             <?php if ($ten !== ''): ?><div lang="en"><span class="chip">EN</span> <?= nl2br(h($ten)) ?></div><?php endif ?>
@@ -780,6 +805,16 @@ if ($admin) {
             <?php endif ?>
           </div>
         </details>
+        <div class="ctext">
+          <?php if ($neu && ($i['ohne_text'] || $i['luecke'])):
+              [$tde0, $ten0] = texte($g);
+              $was = $i['ohne_text'] ? 'Text von Claude' : ($tde0 === '' ? 'Übersetzung DE' : 'Übersetzung EN');
+              $tip = $i['ohne_text'] ? 'Claude schreibt Deutsch und Englisch neu (zur Sichtung)'
+                  : 'Claude übersetzt den vorhandenen ' . ($tde0 === '' ? 'englischen Text ins Deutsche' : 'deutschen Text ins Englische'); ?>
+            <label title="<?= h($tip) ?> – beim nächsten Lauf, spätestens in etwa einer Stunde"><input type="checkbox" class="cauftrag" value="<?= h($sha1) ?>" <?= $i['auftrag'] ? 'checked' : '' ?>> <?= h($was) ?></label>
+            <span class="st"><?= $i['auftrag'] ? 'beauftragt' : '' ?></span>
+          <?php endif ?>
+        </div>
       </div>
     <?php endforeach ?>
   </div>
@@ -818,6 +853,8 @@ if ($admin) {
       case 'neu': case 'geaendert': case 'gleich': if (z.dataset.art !== filter) return false; break;
       case 'claude': if (z.dataset.claude !== '1') return false; break;
       case 'ohnetext': if (z.dataset.ohnetext !== '1') return false; break;
+      case 'luecke': if (z.dataset.luecke !== '1') return false; break;
+      case 'auftrag': { const a = z.querySelector('.cauftrag'); if (!a || !a.checked) return false; break; }
       case 'ohnehaken': if (!cb || cb.checked) return false; break;
     }
     const q = (suche.value || '').trim().toLowerCase();
@@ -856,6 +893,28 @@ if ($admin) {
   const an = document.getElementById('alle-an'); if (an) an.onclick = () => setze(true);
   const ab = document.getElementById('alle-ab'); if (ab) ab.onclick = () => setze(false);
   document.addEventListener('change', e => { if (e.target.matches('.haken input')) zaehlen(); });
+  // Auftrag an Claude (Texte/Übersetzung): sofort speichern
+  const form = document.querySelector('form.entscheidung');
+  const auftragSenden = async (boxen, wert) => {
+    if (!form || !boxen.length) return;
+    const fd = new FormData();
+    fd.append('token', form.elements.token.value); fd.append('id', form.elements.id.value);
+    fd.append('textauftrag', wert ? 'ja' : 'weg'); fd.append('ajax', '1');
+    boxen.forEach(b => fd.append('sha1s[]', b.value));
+    boxen.forEach(b => { const st = b.closest('.ctext').querySelector('.st'); st.className = 'st'; st.textContent = 'speichert …'; });
+    try {
+      const r = await fetch('./', { method: 'POST', body: fd, credentials: 'same-origin' });
+      const j = await r.json();
+      if (!j.ok) throw new Error();
+      boxen.forEach(b => { b.checked = wert && j.gesetzt.includes(b.value); b.closest('.ctext').querySelector('.st').textContent = b.checked ? 'beauftragt ✓' : (wert ? '' : 'zurückgenommen'); });
+      const za = document.getElementById('z-auftrag'); if (za) za.textContent = j.auftraege;
+    } catch {
+      boxen.forEach(b => { b.checked = !wert; const st = b.closest('.ctext').querySelector('.st'); st.className = 'st bad'; st.textContent = 'nicht gespeichert'; });
+    }
+  };
+  document.addEventListener('change', e => { if (e.target.matches('.cauftrag')) auftragSenden([e.target], e.target.checked); });
+  const ca = document.getElementById('claude-an');
+  if (ca) ca.onclick = () => auftragSenden(sichtbar().map(z => z.querySelector('.cauftrag')).filter(b => b && !b.checked), true);
   // Sprungmarke (#s<sha1>, z. B. nach dem Speichern) aufklappen
   const ziel = location.hash && document.getElementById(location.hash.slice(1));
   if (ziel && ziel.tagName === 'DETAILS') { ziel.open = true; ziel.scrollIntoView({ block: 'start' }); window.scrollBy(0, -110); }
