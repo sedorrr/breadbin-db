@@ -30,6 +30,9 @@ if (isset($_GET['abmelden'])) {
     exit;
 }
 $admin = !empty($_SESSION['admin']);
+if ($admin) {
+    sorge_fuer_rueckmeldung_spalten();
+}
 
 if ($admin) {
     // Bild oder ZIP aus einem Beitrag ausliefern
@@ -196,25 +199,39 @@ if ($admin) {
         header('Location: ./');
         exit;
     }
+    // Nachricht an den Einsender nachträglich ändern (auch nach der Entscheidung)
+    if (isset($_POST['nachricht_aendern'], $_POST['id']) && hash_equals($token, (string)($_POST['token'] ?? ''))) {
+        sorge_fuer_rueckmeldung_spalten();
+        $st = db()->prepare('UPDATE beitraege SET nachricht = ? WHERE id = ?');
+        $st->execute([mb_substr(trim(str_replace("\r", '', (string)($_POST['nachricht'] ?? ''))), 0, 2000), (int)$_POST['id']]);
+        $_SESSION['info'] = 'Nachricht an den Einsender gespeichert.';
+        header('Location: ./?beitrag=' . (int)$_POST['id']);
+        exit;
+    }
     // Entscheidung speichern
     if (isset($_POST['entscheidung'], $_POST['id']) && hash_equals($token, (string)($_POST['token'] ?? ''))) {
         $b = beitrag((int)$_POST['id']);
         $status = $_POST['entscheidung'] === 'angenommen' ? 'angenommen' : 'abgelehnt';
         $notiz = mb_substr(trim((string)($_POST['notiz'] ?? '')), 0, 2000);
+        $nachricht = mb_substr(trim(str_replace("\r", '', (string)($_POST['nachricht'] ?? ''))), 0, 2000);
+        $angenommen = null;
         if ($b && $status === 'angenommen') {
             // Nur die angehakten Spiele übernehmen; alle angehakt = ganzer Beitrag.
             $erg = pruefe_beitrag($c['daten_dir'] . '/' . $b['datei']);
             $alle = array_keys($erg['spiele']);
             $gewaehlt = array_values(array_intersect($alle, array_map('strval', (array)($_POST['spiele'] ?? []))));
+            $angenommen = count($gewaehlt);
             if (!$gewaehlt) {
                 $status = 'abgelehnt';
+                $angenommen = null;
             } elseif (count($gewaehlt) < count($alle)) {
                 file_put_contents(auswahl_pfad($c, $b), json_encode($gewaehlt));
                 $notiz = trim(count($gewaehlt) . ' von ' . count($alle) . ' Spielen übernommen. ' . $notiz);
             }
         }
-        $st = db()->prepare('UPDATE beitraege SET status = ?, entschieden = NOW(), notiz = ? WHERE id = ?');
-        $st->execute([$status, $notiz, (int)$_POST['id']]);
+        sorge_fuer_rueckmeldung_spalten();
+        $st = db()->prepare('UPDATE beitraege SET status = ?, entschieden = NOW(), notiz = ?, nachricht = ?, angenommen_spiele = ? WHERE id = ?');
+        $st->execute([$status, $notiz, $nachricht, $angenommen, (int)$_POST['id']]);
         header('Location: ./');
         exit;
     }
@@ -847,12 +864,20 @@ if ($admin) {
         <span class="meta">„Annehmen“ übernimmt nur die angehakten, in der bearbeiteten Fassung.</span>
       </div>
       <div class="reihe">
-        <textarea name="notiz" rows="1" placeholder="Notiz (z. B. Grund der Ablehnung)"></textarea>
+        <textarea name="notiz" rows="1" placeholder="Interne Notiz (sieht nur ihr)"></textarea>
+        <textarea name="nachricht" rows="1" maxlength="2000" placeholder="Nachricht an den Einsender (erscheint in seinem Breadbin, freiwillig)"></textarea>
         <button name="entscheidung" value="angenommen" class="ok">Annehmen</button>
         <button name="entscheidung" value="abgelehnt" class="bad">Ablehnen</button>
       </div>
     </form>
   <?php else: ?>
+    <form method="post" class="karte" style="display:grid; gap:6px">
+      <input type="hidden" name="token" value="<?= h($token) ?>"><input type="hidden" name="id" value="<?= $id ?>">
+      <label class="meta">Nachricht an den Einsender (erscheint in seinem Breadbin)
+        <textarea name="nachricht" rows="2" maxlength="2000"><?= h((string)($b['nachricht'] ?? '')) ?></textarea></label>
+      <div><button name="nachricht_aendern" value="1">Nachricht speichern</button>
+        <?php if (($b['schluessel'] ?? '') === ''): ?><span class="meta">Dieser Beitrag kam von einer älteren Breadbin-Fassung – der Einsender sieht keine Rückmeldung.</span><?php endif ?></div>
+    </form>
     <p class="karte meta"><?= h($b['status']) ?> am <?= h((string)$b['entschieden']) ?><?= $b['notiz'] !== '' ? ': ' . h($b['notiz']) : '' ?><?= !empty($b['uebernommen']) ? ' · ins Daten-Repository übernommen am ' . h((string)$b['uebernommen']) : ($b['status'] === 'angenommen' ? ' · noch nicht im Daten-Repository' : '') ?></p>
   <?php endif ?>
 <?php endif ?>

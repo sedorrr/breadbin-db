@@ -171,6 +171,29 @@ function sorge_fuer_uebernommen(): void
     $fertig = true;
 }
 
+/**
+ * Spalten für die Rückmeldung an Einsender (Abrufschlüssel, Nachricht, Zahl übernommener Spiele) bei Bedarf anlegen –
+ * ältere Datenbanken haben sie nicht. Columns for the submitter status, added on demand.
+ */
+function sorge_fuer_rueckmeldung_spalten(): void
+{
+    static $fertig = false;
+    if ($fertig) {
+        return;
+    }
+    $da = array_column(db()->query('SHOW COLUMNS FROM beitraege')->fetchAll(), 'Field');
+    if (!in_array('schluessel', $da, true)) {
+        db()->exec("ALTER TABLE beitraege ADD COLUMN schluessel CHAR(64) NOT NULL DEFAULT ''");
+    }
+    if (!in_array('nachricht', $da, true)) {
+        db()->exec('ALTER TABLE beitraege ADD COLUMN nachricht TEXT NULL');
+    }
+    if (!in_array('angenommen_spiele', $da, true)) {
+        db()->exec('ALTER TABLE beitraege ADD COLUMN angenommen_spiele INT UNSIGNED NULL');
+    }
+    $fertig = true;
+}
+
 // Aufräumen: Dateien erledigter Beiträge (abgelehnt oder ins Daten-Repository übernommen) werden nicht mehr gebraucht.
 // Die Zeile in der Datenbank bleibt (Statistik, Liste); die Prüfseite zeigt dann „Datei gelöscht“.
 function beitrag_dateien(array $c, array $b): array

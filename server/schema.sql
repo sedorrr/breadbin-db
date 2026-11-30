@@ -14,7 +14,10 @@ CREATE TABLE IF NOT EXISTS beitraege (
   ip_hash       CHAR(64) NOT NULL,             -- SHA-256 der IP mit Salz, nur für die Eingangsbremse
   entschieden   DATETIME NULL,
   notiz         TEXT NOT NULL,                 -- Notiz der Prüfenden (z. B. Ablehnungsgrund)
-  uebernommen   DATETIME NULL                  -- vom Workflow „Beiträge übernehmen“ ins Daten-Repository geholt
+  uebernommen   DATETIME NULL,                 -- vom Workflow „Beiträge übernehmen“ ins Daten-Repository geholt
+  schluessel    CHAR(64) NOT NULL DEFAULT '',  -- SHA-256 des Abrufschlüssels, den die App für die Statusabfrage bekommt
+  nachricht     TEXT NULL,                     -- Nachricht der Prüfenden an den Einsender (sieht er in Breadbin)
+  angenommen_spiele INT UNSIGNED NULL          -- bei „angenommen“: Zahl der übernommenen Spiele
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 CREATE INDEX beitraege_status ON beitraege (status, eingang);
