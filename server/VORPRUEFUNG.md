@@ -55,12 +55,15 @@ Bibliothek, beurteilen (sparsam CSDb), Empfehlungen an den Server schicken, Beri
   (`POST ?texte=N`). Der Server füllt nur leere Sprachen, nie wird ein vorhandener Text ersetzt. Auf der Prüfseite
   steht „Text von Claude ergänzt (EN)“ und am Spiel „bearbeitet von Breadbin“.
 - **Beide Texte fehlen:** Die Durchsicht schreibt nichts von sich aus, sondern empfiehlt „nachbessern“. Auf der
-  Prüfseite steht am Spiel der Knopf **„Texte von Claude schreiben lassen“**. Er legt einen Auftrag ab
+  Prüfseite steht rechts in der Spielzeile der Haken **„Text von Claude“** (bei nur einer Sprache **„Übersetzung DE|EN“**,
+  etwa wenn die Durchsicht schon gelaufen ist oder nicht übersetzt hat). Er speichert sofort einen Auftrag
   (`daten/<datei>.auftraege.json`), `?offen` meldet ihn, und der nächste Lauf (spätestens nach etwa einer Stunde) schreibt
   DE und EN nach `tools/durchsicht-auftrag.md` (Schritt 4b). Auf der Prüfseite steht dann „Texte von Claude
   geschrieben – bitte sichten“. Ändern über „Bearbeiten“, freigeben mit „Annehmen“.
 - **Viele Spiele ohne Text:** Oben im Beitrag steht dann „N Spiele ohne Beschreibung: Texte für alle von Claude
   schreiben lassen“ – ein Klick erteilt die Aufträge für alle Spiele ohne deutschen und englischen Text.
+  In der Leiste setzt „Sichtbare: Texte von Claude“ den Haken bei allen gerade gefilterten Spielen ohne Text oder
+  Übersetzung; der Filter „Auftrag an Claude“ zeigt die offenen Aufträge.
 - **Art auf der Prüfseite ändern:** Das Formular „Bearbeiten“ hat Felder für Art (Spiel, Demo, Intro, Musik, Diskmag,
   Werkzeug, Grafik), Gruppe, Party und Platz (1–999). Spiel = Feld `kind` fehlt. Genres und Spielerzahl bei
   Nicht-Spielen leeren, sonst bleibt der Hinweis stehen.
