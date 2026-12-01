@@ -10,7 +10,7 @@
   ],
   "title": "Santa's Christmas Panic +4",
   "year": "2026",
-  "publisher": "Bad Karma",
+  "publisher": "Lohreck",
   "developer": "Lohreck",
   "genres": [
     "Plattform"
@@ -31,6 +31,12 @@
       "by": "Breadbin",
       "contribution": 39,
       "action": "added"
+    },
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 40,
+      "action": "changed"
     }
   ]
 }

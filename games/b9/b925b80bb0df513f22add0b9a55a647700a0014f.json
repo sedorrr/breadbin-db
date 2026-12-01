@@ -10,7 +10,7 @@
   ],
   "title": "Black Cave +2",
   "year": "2026",
-  "publisher": "Excess, Hokuto Force",
+  "publisher": "Shadow Walker",
   "developer": "Victor Castro",
   "genres": [
     "Rollenspiele"
@@ -31,6 +31,12 @@
       "by": "Breadbin",
       "contribution": 27,
       "action": "added"
+    },
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 40,
+      "action": "changed"
     }
   ]
 }

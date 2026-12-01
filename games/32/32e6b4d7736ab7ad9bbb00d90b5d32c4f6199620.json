@@ -10,7 +10,7 @@
   ],
   "title": "Nyx and the Scrolls V2 +2D",
   "year": "2026",
-  "publisher": "Hokuto Force",
+  "publisher": "J5",
   "developer": "J5",
   "genres": [
     "Action"
@@ -31,6 +31,12 @@
       "by": "Breadbin",
       "contribution": 27,
       "action": "added"
+    },
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 40,
+      "action": "changed"
     }
   ]
 }

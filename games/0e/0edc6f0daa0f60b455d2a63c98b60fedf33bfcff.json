@@ -10,7 +10,7 @@
   ],
   "title": "Deep Scan +1D",
   "year": "2026",
-  "publisher": "Excess, Hokuto Force",
+  "publisher": "Commodore Plus",
   "developer": "Minter",
   "genres": [
     "Shoot'em Up"
@@ -30,6 +30,12 @@
       "by": "Breadbin",
       "contribution": 27,
       "action": "added"
+    },
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 40,
+      "action": "changed"
     }
   ]
 }
