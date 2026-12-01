@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "a1ad0f5d29c994c1210668a9a165a1f253cd3944",
+  "md5": "21d3e4dc090b8bd46cc63db0d18915e1",
+  "crc32": "ad0393c2",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Bubble Bobble.d64"
+  ],
+  "title": "Bubble Bobble",
+  "year": "1987",
+  "publisher": "Firebird",
+  "genres": [
+    "Plattform",
+    "Single Screen"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/92/92ac8c1a3ae72658392b7116dba03396edecbb0a.png",
+    "sstitle": "images/19/19b4a1cca5e8544137d692e9feee44573b7046b6.png"
+  },
+  "more_images": {
+    "ss2": "images/49/4912a3de9b4bc03aee78282331a7f6348d557707.png"
+  },
+  "texts": {
+    "de": "Die Drachen Bub und Bob kämpfen sich durch 100 Bildschirme, um ihre Freundinnen zu retten. Gegner werden in Blasen eingeschlossen und durch Zerplatzen in Früchte und Punkte verwandelt; dabei tauchen immer wieder Sonderblasen und Extras auf. Zu zweit wird gleichzeitig gespielt, und nur wer zu zweit durchhält, sieht das richtige Ende. Umsetzung des Taito-Automaten.\n\nDiese Datei enthält das Spiel als Diskettenabbild (D64).\n\nCode: Stephen Ruddy · Grafik: Andrew R. Threlfall · Musik: Peter Clarke (Komposition: Tadashi Kimijima)",
+    "en": "The dragons Bub and Bob fight their way through 100 screens to rescue their girlfriends. Enemies are trapped in bubbles and turned into fruit and points by bursting them; special bubbles and extras keep appearing along the way. Two players play simultaneously, and only those who make it through as a pair see the true ending. Conversion of the Taito arcade game.\n\nThis file contains the game as a disk image (D64).\n\nCode: Stephen Ruddy · Graphics: Andrew R. Threlfall · Music: Peter Clarke (composition: Tadashi Kimijima)"
+  },
+  "synopsis": "Die Drachen Bub und Bob kämpfen sich durch 100 Bildschirme, um ihre Freundinnen zu retten. Gegner werden in Blasen eingeschlossen und durch Zerplatzen in Früchte und Punkte verwandelt; dabei tauchen immer wieder Sonderblasen und Extras auf. Zu zweit wird gleichzeitig gespielt, und nur wer zu zweit durchhält, sieht das richtige Ende. Umsetzung des Taito-Automaten.\n\nDiese Datei enthält das Spiel als Diskettenabbild (D64).\n\nCode: Stephen Ruddy · Grafik: Andrew R. Threlfall · Musik: Peter Clarke (Komposition: Tadashi Kimijima)",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

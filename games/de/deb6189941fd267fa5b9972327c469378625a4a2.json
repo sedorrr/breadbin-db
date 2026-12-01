@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "sha1": "deb6189941fd267fa5b9972327c469378625a4a2",
+  "md5": "8c86ff029e57e1d6fdb78e3bd2c77a6a",
+  "crc32": "31ebfa7f",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "BERKS FOUR v1.1.D64"
+  ],
+  "title": "Berks Four",
+  "year": "2019",
+  "publisher": "Public Domain",
+  "developer": "Digital Monastery",
+  "genres": [
+    "Shoot'em Up",
+    "Verschiedenes"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/aa/aa63013722edd3be18fdb5afadad62a521d35890.png",
+    "sstitle": "images/08/08c62d226320c0c85fe3108d939d8ba2b0c5e355.png"
+  },
+  "more_images": {
+    "ss2": "images/fe/fee45c8bba96637b2b575ecafa25ba221c4779ab.png"
+  },
+  "texts": {
+    "de": "Actionspiel von Digital Monastery, das an die „Berks“-Reihe anknüpft: Man zieht durch eine Anlage aus einzelnen Räumen, schießt auf Gegner, sammelt Schlüssel und öffnet damit den Weg in weitere Räume. Am unteren Rand zeigt die Anzeige Punkte, Leben, Schlüssel und den aktuellen Raum. Das Spiel ist kostenlos erschienen.\n\nDiese Datei ist die Fassung 1.1.",
+    "en": "Action game by Digital Monastery that follows on from the \"Berks\" series: the player moves through a complex of separate rooms, shoots enemies, collects keys and uses them to open the way into further rooms. The display at the bottom shows score, lives, keys and the current room. The game was released for free.\n\nThis file is version 1.1."
+  },
+  "synopsis": "Actionspiel von Digital Monastery, das an die „Berks“-Reihe anknüpft: Man zieht durch eine Anlage aus einzelnen Räumen, schießt auf Gegner, sammelt Schlüssel und öffnet damit den Weg in weitere Räume. Am unteren Rand zeigt die Anzeige Punkte, Leben, Schlüssel und den aktuellen Raum. Das Spiel ist kostenlos erschienen.\n\nDiese Datei ist die Fassung 1.1.",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

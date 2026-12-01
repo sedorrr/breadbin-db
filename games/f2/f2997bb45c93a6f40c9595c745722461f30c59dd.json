@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "f2997bb45c93a6f40c9595c745722461f30c59dd",
+  "md5": "2b5e8bacc51cf161e04d9055b1faecd8",
+  "crc32": "bbfaec6c",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "BloodMoney_1990_Psygnosis.d64"
+  ],
+  "title": "Blood Money",
+  "year": "1990",
+  "publisher": "Psygnosis",
+  "genres": [
+    "Shoot'em Up",
+    "Multi-Scrolling"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/7f/7fb4027c91bcf42bcb0d5b6271b7841439f39532.png",
+    "sstitle": "images/09/09ba5ee56c9b81f31597a430b72d4af597e6a576.png"
+  },
+  "texts": {
+    "de": "In vier Welten – Metall, Wasser, Eis und Feuer – steuert man jeweils ein anderes Gefährt: einen Hubschrauber, ein U-Boot, einen Raumanzug und ein Düsenflugzeug. Abgeschossene Gegner hinterlassen Geld, das in Läden gegen Waffen, Ausrüstung und Extraleben eingetauscht wird. Zwei Spieler können gleichzeitig antreten. Vorlage ist das Amiga-Spiel von DMA Design aus dem Jahr 1989.\n\nDie C64-Fassung erschien 1990 bei Psygnosis. Mike Dailly, später an Lemmings beteiligt, setzte das Spiel um und schrieb dafür neue Scroll- und Sprite-Routinen. Diese Datei enthält das Spiel als Diskettenabbild (D64). Gesteuert wird mit dem Joystick in Port 2, zu zweit mit zwei Joysticks.\n\nCode: Mike Dailly · Grafik: Tony Smith · Musik: Fredrik Segerfalk",
+    "en": "Across four worlds – metal, water, ice and fire – the player controls a different craft in each: a helicopter, a submarine, a spacesuit and a jet fighter. Destroyed enemies leave money behind, which can be spent in shops on weapons, equipment and extra lives. Two players can play at the same time. It is based on DMA Design's 1989 Amiga game.\n\nThe C64 version was published by Psygnosis in 1990. Mike Dailly, who later worked on Lemmings, did the conversion, writing new scrolling and sprite routines. This file contains the game as a disk image (D64). It is played with a joystick in port 2, two joysticks for two players.\n\nCode: Mike Dailly · Graphics: Tony Smith · Music: Fredrik Segerfalk"
+  },
+  "synopsis": "In vier Welten – Metall, Wasser, Eis und Feuer – steuert man jeweils ein anderes Gefährt: einen Hubschrauber, ein U-Boot, einen Raumanzug und ein Düsenflugzeug. Abgeschossene Gegner hinterlassen Geld, das in Läden gegen Waffen, Ausrüstung und Extraleben eingetauscht wird. Zwei Spieler können gleichzeitig antreten. Vorlage ist das Amiga-Spiel von DMA Design aus dem Jahr 1989.\n\nDie C64-Fassung erschien 1990 bei Psygnosis. Mike Dailly, später an Lemmings beteiligt, setzte das Spiel um und schrieb dafür neue Scroll- und Sprite-Routinen. Diese Datei enthält das Spiel als Diskettenabbild (D64). Gesteuert wird mit dem Joystick in Port 2, zu zweit mit zwei Joysticks.\n\nCode: Mike Dailly · Grafik: Tony Smith · Musik: Fredrik Segerfalk",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

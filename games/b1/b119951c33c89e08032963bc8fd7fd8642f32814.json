@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "sha1": "b119951c33c89e08032963bc8fd7fd8642f32814",
+  "md5": "c80a55f81fb5ed87103ca1600f288477",
+  "crc32": "81d37023",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "AviatorArcade16K+3-GP.d64"
+  ],
+  "title": "Aviator Arcade",
+  "year": "2014",
+  "publisher": "Public Domain",
+  "developer": "Arcane Productions",
+  "genres": [
+    "Shoot'em Up",
+    "V-Scrolling"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/77/7764b787608d14c6cb86009f93534448daac9cec.png",
+    "sstitle": "images/83/8359abe8af7940eee971e2bba55fd12d7fe7090b.png"
+  },
+  "texts": {
+    "de": "Aviator Arcade ist ein senkrecht scrollendes Ballerspiel: Man steuert ein Flugzeug über Landschaften mit Straßen und Wäldern und schießt Fahrzeuge und andere Gegner ab. Am Bildschirmrand stehen Punkte, Leben, Bomben und eine Energieanzeige; der Titelbildschirm zeigt den Tageshöchststand samt erreichtem Rang.\n\nDiese Fassung ist die 16-KB-Ausgabe, die Mark Hindsbo 2014 als Modulspiel mit drei Leveln beim C64-Wettbewerb von RGCD einreichte; später entstand daraus das größere Aviator Arcade II. Die Datei ist ein Crack (Kürzel GP) mit drei Trainer-Optionen.",
+    "en": "Aviator Arcade is a vertically scrolling shoot 'em up: the player flies a plane over landscapes with roads and woods, shooting vehicles and other enemies. Score, lives, bombs and an energy bar are shown at the bottom; the title screen shows the day's high score and the rank reached.\n\nThis is the 16 KB edition that Mark Hindsbo entered in RGCD's 2014 C64 cartridge game competition as a three-level game; it was later expanded into the larger Aviator Arcade II. The file is a crack (tag GP) with three trainer options."
+  },
+  "synopsis": "Aviator Arcade ist ein senkrecht scrollendes Ballerspiel: Man steuert ein Flugzeug über Landschaften mit Straßen und Wäldern und schießt Fahrzeuge und andere Gegner ab. Am Bildschirmrand stehen Punkte, Leben, Bomben und eine Energieanzeige; der Titelbildschirm zeigt den Tageshöchststand samt erreichtem Rang.\n\nDiese Fassung ist die 16-KB-Ausgabe, die Mark Hindsbo 2014 als Modulspiel mit drei Leveln beim C64-Wettbewerb von RGCD einreichte; später entstand daraus das größere Aviator Arcade II. Die Datei ist ein Crack (Kürzel GP) mit drei Trainer-Optionen.",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

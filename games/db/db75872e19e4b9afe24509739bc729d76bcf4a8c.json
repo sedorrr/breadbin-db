@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "db75872e19e4b9afe24509739bc729d76bcf4a8c",
+  "md5": "fd120f83fda523ddd0008cc0c224cd20",
+  "crc32": "0b195907",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "avalan.d64"
+  ],
+  "title": "Avalan",
+  "year": "2025",
+  "publisher": "Psytronik Software",
+  "genres": [
+    "Arcade",
+    "Collect'em Up"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/de/deb695de04a36dc63d8903293541d7d4537f7319.png",
+    "sstitle": "images/18/18dd7de1bbbdfae44609c889b9c007829181994a.png"
+  },
+  "more_images": {
+    "ss2": "images/29/2953e89eba51fce5e52d1eb2c25af2a1d8c3ad35.png"
+  },
+  "texts": {
+    "de": "Action-Adventure auf der Insel Avalan: Ein Mönch hat die heiligen Reliquien der Insel geraubt und das Schwert Excalibruh zerschlagen. Die Heldin durchstreift eine Karte aus 256 Bildschirmen, kämpft mit dem Schwert gegen die Soldaten des Mönchs, sammelt Schätze und sucht die 44 Teile der Klinge. Das letzte Teil bewacht der Mönch selbst; das wieder zusammengesetzte Schwert wird auf dem Sockel in der Inselmitte abgelegt, danach folgt der Kampf gegen ihn.\n\nDiskettenabbild der Fassung von Psytronik Software (2025, Reihe „Psytronik Collection“); entwickelt von ICON64.\n\nCode: Stuart Collier · Grafik: Trevor Storey · Musik: Saul Cross",
+    "en": "Action adventure on the island of Avalan: a monk has stolen the island's holy relics and shattered the sword Excalibruh. The heroine roams a map of 256 screens, fights the monk's soldiers with her sword, collects treasure and searches for the 44 pieces of the blade. The monk guards the last piece himself; the reassembled sword is placed on the plinth in the centre of the island, followed by the fight against him.\n\nDisk image of the Psytronik Software release (2025, \"Psytronik Collection\" range); developed by ICON64.\n\nCode: Stuart Collier · Graphics: Trevor Storey · Music: Saul Cross"
+  },
+  "synopsis": "Action-Adventure auf der Insel Avalan: Ein Mönch hat die heiligen Reliquien der Insel geraubt und das Schwert Excalibruh zerschlagen. Die Heldin durchstreift eine Karte aus 256 Bildschirmen, kämpft mit dem Schwert gegen die Soldaten des Mönchs, sammelt Schätze und sucht die 44 Teile der Klinge. Das letzte Teil bewacht der Mönch selbst; das wieder zusammengesetzte Schwert wird auf dem Sockel in der Inselmitte abgelegt, danach folgt der Kampf gegen ihn.\n\nDiskettenabbild der Fassung von Psytronik Software (2025, Reihe „Psytronik Collection“); entwickelt von ICON64.\n\nCode: Stuart Collier · Grafik: Trevor Storey · Musik: Saul Cross",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "sha1": "454bf812e12545e4cf51ea79d2e04a2ff69661c8",
+  "md5": "e9a1417f193c41d9407d53fd90320dc7",
+  "crc32": "be188372",
+  "size": 49153,
+  "format": "PRG",
+  "files": [
+    "bal8tro.prg"
+  ],
+  "title": "Bal8tro",
+  "year": "2026",
+  "publisher": "Public Domain",
+  "developer": "Kornel Kolma",
+  "genres": [
+    "Cards",
+    "Verschiedenes"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/18/18b107dd3a2ac608178bce8c6d70c1202c444bac.png",
+    "sstitle": "images/ba/ba049f4d030e5fa4881a750992ff07146fde3d67.png"
+  },
+  "texts": {
+    "de": "Bal8tro ist ein Karten-Roguelike nach dem Vorbild moderner Poker-Roguelikes wie Balatro. Aus einer Hand von Karten spielt man Pokerkombinationen aus, um in jeder Runde eine Mindestpunktzahl (Blind) zu erreichen; dafür stehen nur begrenzt viele Hände und Abwürfe zur Verfügung. Mit dem gewonnenen Geld geht es über mehrere Einsatzstufen (Ante) weiter, und vor dem Start lassen sich Schwierigkeitsstufe und Startvorteile wählen.\n\nKostenloses, nichtkommerzielles Fanprojekt von 2026, nach Angabe des Autors keine Umsetzung des Originals. Gesteuert wird mit dem Joystick in Port 2.\n\nCode, Grafik: Kornel Kolma (Ko-Ko) · Musik: Jammer",
+    "en": "Bal8tro is a card roguelike modelled on modern poker roguelikes such as Balatro. The player plays poker hands from a hand of cards to reach a minimum score (blind) in each round, with only a limited number of hands and discards available. The money won carries the player on through several stakes (antes), and difficulty and starting bonuses can be chosen before a run.\n\nFree, non-commercial fan project from 2026; according to the author it is not a port of the original. It is controlled with a joystick in port 2.\n\nCode, graphics: Kornel Kolma (Ko-Ko) · Music: Jammer"
+  },
+  "synopsis": "Bal8tro ist ein Karten-Roguelike nach dem Vorbild moderner Poker-Roguelikes wie Balatro. Aus einer Hand von Karten spielt man Pokerkombinationen aus, um in jeder Runde eine Mindestpunktzahl (Blind) zu erreichen; dafür stehen nur begrenzt viele Hände und Abwürfe zur Verfügung. Mit dem gewonnenen Geld geht es über mehrere Einsatzstufen (Ante) weiter, und vor dem Start lassen sich Schwierigkeitsstufe und Startvorteile wählen.\n\nKostenloses, nichtkommerzielles Fanprojekt von 2026, nach Angabe des Autors keine Umsetzung des Originals. Gesteuert wird mit dem Joystick in Port 2.\n\nCode, Grafik: Kornel Kolma (Ko-Ko) · Musik: Jammer",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

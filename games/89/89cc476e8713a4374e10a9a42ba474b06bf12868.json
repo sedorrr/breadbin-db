@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "89cc476e8713a4374e10a9a42ba474b06bf12868",
+  "md5": "f85e35104019dabd5f9f4c8c017be551",
+  "crc32": "823c541d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Bombjack.d64"
+  ],
+  "title": "Bomb Jack",
+  "year": "1986",
+  "publisher": "Elite",
+  "genres": [
+    "Plattform",
+    "Single Screen"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/ca/caf32f1ff4ea133c411ee5e1aa2086a15fb51e52.png",
+    "sstitle": "images/93/93ad36835ffd50720df2bfc6633006949508cf2e.png"
+  },
+  "more_images": {
+    "ss2": "images/59/59eb5adb9db0a07a011903c36c56db2d015b938c.png"
+  },
+  "texts": {
+    "de": "Umsetzung des Tecmo-Automaten: Der Held Jack hüpft und schwebt über einen festen Bildschirm und entschärft Bomben. Wer sie in der richtigen Reihenfolge einsammelt, erhält Zusatzpunkte. Roboter, Vögel und andere Gegner werden mit der Zeit schneller und zahlreicher; Extras frieren sie kurz ein oder bringen ein Leben.\n\nDie C64-Fassung erschien 1986 bei Elite; diese Datei ist ein Diskettenabbild (D64).\n\nCode: Chris Harvey · Musik: Mark Cooksey",
+    "en": "Conversion of the Tecmo arcade game: the hero Jack hops and floats around a fixed screen defusing bombs. Collecting them in the right order earns bonus points. Robots, birds and other enemies become faster and more numerous over time; power-ups briefly freeze them or grant a life.\n\nThe C64 version was released in 1986 by Elite; this file is a disk image (D64).\n\nCode: Chris Harvey · Music: Mark Cooksey"
+  },
+  "synopsis": "Umsetzung des Tecmo-Automaten: Der Held Jack hüpft und schwebt über einen festen Bildschirm und entschärft Bomben. Wer sie in der richtigen Reihenfolge einsammelt, erhält Zusatzpunkte. Roboter, Vögel und andere Gegner werden mit der Zeit schneller und zahlreicher; Extras frieren sie kurz ein oder bringen ein Leben.\n\nDie C64-Fassung erschien 1986 bei Elite; diese Datei ist ein Diskettenabbild (D64).\n\nCode: Chris Harvey · Musik: Mark Cooksey",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

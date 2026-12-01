@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "035336112e53cdb4019f25ccf146492c1d6b1631",
+  "md5": "9ba5c2fc6b1c236718de9464bf57d2e0",
+  "crc32": "6f091688",
+  "size": 23127,
+  "format": "T64",
+  "files": [
+    "BoulderDash_1984_FirstStar.t64"
+  ],
+  "title": "Boulder Dash",
+  "year": "1984",
+  "publisher": "First Star Software",
+  "genres": [
+    "Arcade",
+    "Boulder Dash"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/42/421f017a1267321a6d550ce534ea0e78480e060c.png",
+    "sstitle": "images/42/42be9f68422c13ff38a535b11d75261772519b12.png"
+  },
+  "texts": {
+    "de": "Rockford gräbt sich durch Höhlen voller Erde, Felsbrocken und Diamanten und muss in begrenzter Zeit genug Edelsteine einsammeln, um den Ausgang zu öffnen. Fallende Felsen gehorchen einer einfachen Physik und können Rockford erschlagen, aber auch Gegner wie Glühwürmchen und Schmetterlinge zerquetschen, die dabei zu Diamanten werden. 16 Höhlen und vier Zwischenstufen verlangen schnelle Reaktion und Planung zugleich. Das Spielprinzip wurde vielfach fortgesetzt und nachgeahmt.\n\nDas Spiel erschien 1984 bei First Star Software; diese Datei ist ein T64-Abbild. Gesteuert wird mit dem Joystick in Port 1.\n\nCode, Grafik, Musik: Peter Liepa (Design mit Chris Gray)",
+    "en": "Rockford digs his way through caves full of earth, boulders and diamonds and has to collect enough gems within a time limit to open the exit. Falling boulders obey simple physics and can crush Rockford, but can also crush enemies such as fireflies and butterflies, which then turn into diamonds. 16 caves and four intermissions demand quick reactions and planning at the same time. The game concept has been continued and imitated many times.\n\nThe game was released in 1984 by First Star Software; this file is a T64 image. Controlled with the joystick in port 1.\n\nCode, graphics, music: Peter Liepa (design with Chris Gray)"
+  },
+  "synopsis": "Rockford gräbt sich durch Höhlen voller Erde, Felsbrocken und Diamanten und muss in begrenzter Zeit genug Edelsteine einsammeln, um den Ausgang zu öffnen. Fallende Felsen gehorchen einer einfachen Physik und können Rockford erschlagen, aber auch Gegner wie Glühwürmchen und Schmetterlinge zerquetschen, die dabei zu Diamanten werden. 16 Höhlen und vier Zwischenstufen verlangen schnelle Reaktion und Planung zugleich. Das Spielprinzip wurde vielfach fortgesetzt und nachgeahmt.\n\nDas Spiel erschien 1984 bei First Star Software; diese Datei ist ein T64-Abbild. Gesteuert wird mit dem Joystick in Port 1.\n\nCode, Grafik, Musik: Peter Liepa (Design mit Chris Gray)",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

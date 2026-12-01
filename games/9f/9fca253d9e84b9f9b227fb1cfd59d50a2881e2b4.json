@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "9fca253d9e84b9f9b227fb1cfd59d50a2881e2b4",
+  "md5": "f50335ddc8c500ff79e04982460a71e6",
+  "crc32": "fdeb2a39",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Aztec Challenge.d64"
+  ],
+  "title": "Aztec Challenge",
+  "year": "1983",
+  "publisher": "Cosmi",
+  "genres": [
+    "Arcade",
+    "Verschiedenes"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/7b/7bfed9551dc21471206f23fc1afdb1182db1cf7e.png",
+    "sstitle": "images/b5/b5794fe0faa4debb39f5e6657035442169198bd2.png"
+  },
+  "texts": {
+    "de": "Ein aztekischer Krieger muss eine Reihe von Prüfungen bestehen, von denen jede ein anderes Spielprinzip hat. Gleich zu Beginn läuft er durch eine Gasse, in der von beiden Seiten Speere auf ihn geworfen werden; später folgen unter anderem die Stufen einer Pyramide. Insgesamt gibt es sieben Abschnitte, die von durchgehender Musik begleitet werden.\n\nCosmi veröffentlichte die C64-Fassung 1983; ein oder zwei Spieler treten abwechselnd an, gesteuert wird mit dem Joystick in Port 2. Diese Datei enthält das Spiel als Diskettenabbild (D64).\n\nCode: Paul Norman · Grafik: Paul Norman · Musik: Paul Norman",
+    "en": "An Aztec warrior has to pass a series of trials, each with a different style of play. Right at the start he runs down an alley while spears are thrown at him from both sides; later stages include the steps of a pyramid. There are seven stages in all, accompanied by continuous music.\n\nCosmi released the C64 version in 1983; one or two players take turns, using a joystick in port 2. This file contains the game as a disk image (D64).\n\nCode: Paul Norman · Graphics: Paul Norman · Music: Paul Norman"
+  },
+  "synopsis": "Ein aztekischer Krieger muss eine Reihe von Prüfungen bestehen, von denen jede ein anderes Spielprinzip hat. Gleich zu Beginn läuft er durch eine Gasse, in der von beiden Seiten Speere auf ihn geworfen werden; später folgen unter anderem die Stufen einer Pyramide. Insgesamt gibt es sieben Abschnitte, die von durchgehender Musik begleitet werden.\n\nCosmi veröffentlichte die C64-Fassung 1983; ein oder zwei Spieler treten abwechselnd an, gesteuert wird mit dem Joystick in Port 2. Diese Datei enthält das Spiel als Diskettenabbild (D64).\n\nCode: Paul Norman · Grafik: Paul Norman · Musik: Paul Norman",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

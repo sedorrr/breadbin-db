@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "sha1": "0bd8dc6bf039236b471054b3980e839e3818f4cb",
+  "md5": "375163f251b834d610d3faef5724aa17",
+  "crc32": "ceae803a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Bubble_Bobble_Remastered_V1.1a_+5D_LAXITY.d64"
+  ],
+  "title": "Bubble Bobble Remastered",
+  "year": "2025",
+  "publisher": "Public Domain",
+  "developer": "Software Creations",
+  "genres": [
+    "Plattform",
+    "Single Screen"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/e0/e0e91bcc7fad410f57f39235dd1fc55c490c0951.png",
+    "sstitle": "images/f1/f19d60171e8ed0078e43421dc51f261129e33044.png"
+  },
+  "more_images": {
+    "ss2": "images/db/db5e5e661432e35e74eabb10e4f8f055d65c1618.png",
+    "ss3": "images/87/87906f2c701c720df0ac81095f34ed9ad9616bb1.png"
+  },
+  "texts": {
+    "de": "Grafisch überarbeitete Fassung der C64-Umsetzung von Bubble Bobble (Software Creations/Firebird, 1987): neu gezeichnete Figuren, Gegner und Hintergründe, die näher am Taito-Automaten liegen, ein neues Ladebild, Fehlerbehebungen und eine neue Fassung der Titelmelodie. Spielablauf und Level entsprechen dem Original; es handelt sich um einen Hack des alten Programms, nicht um eine Neuprogrammierung.\n\nFassung 1.1a; ab 1.1 gibt es wahlweise eine Steuerung mit zwei Knöpfen (Springen auf Knopf 2) und Intromusik. Diese Datei ist ein Crack von Laxity als Diskettenabbild (D64) mit fünf Trainer-Optionen und Anleitung. Joystick in Port 2 für einen Spieler, Port 1 startet ein Spiel zu zweit.\n\nGrafik: Davide Bottino · Reverse Engineering, Editor: Victor Widell · Intromusik: Aldo Chiummo · Zwei-Knopf-Steuerung: Salvo Cristaldi",
+    "en": "Graphically revised version of the C64 conversion of Bubble Bobble (Software Creations/Firebird, 1987): redrawn characters, enemies and backgrounds closer to the Taito arcade game, a new loading screen, bug fixes and a new version of the title tune. Gameplay and levels are the same as the original; it is a hack of the old program, not a reprogramming.\n\nVersion 1.1a; from 1.1 on there is optional two-button control (jump on button 2) and intro music. This file is a crack by Laxity as a disk image (D64) with five trainer options and documentation. Joystick in port 2 for one player; port 1 starts a two-player game.\n\nGraphics: Davide Bottino · Reverse engineering, editor: Victor Widell · Intro music: Aldo Chiummo · Two-button control: Salvo Cristaldi"
+  },
+  "synopsis": "Grafisch überarbeitete Fassung der C64-Umsetzung von Bubble Bobble (Software Creations/Firebird, 1987): neu gezeichnete Figuren, Gegner und Hintergründe, die näher am Taito-Automaten liegen, ein neues Ladebild, Fehlerbehebungen und eine neue Fassung der Titelmelodie. Spielablauf und Level entsprechen dem Original; es handelt sich um einen Hack des alten Programms, nicht um eine Neuprogrammierung.\n\nFassung 1.1a; ab 1.1 gibt es wahlweise eine Steuerung mit zwei Knöpfen (Springen auf Knopf 2) und Intromusik. Diese Datei ist ein Crack von Laxity als Diskettenabbild (D64) mit fünf Trainer-Optionen und Anleitung. Joystick in Port 2 für einen Spieler, Port 1 startet ein Spiel zu zweit.\n\nGrafik: Davide Bottino · Reverse Engineering, Editor: Victor Widell · Intromusik: Aldo Chiummo · Zwei-Knopf-Steuerung: Salvo Cristaldi",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

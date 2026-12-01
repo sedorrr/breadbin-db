@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "01dcb1e2d97bde0b96da3a0876ae3226a62bcbf8",
+  "md5": "3a640e9cdb18ecc7573de96c3997c3c3",
+  "crc32": "bc9c7c02",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "BLUESBRO.D64"
+  ],
+  "title": "The Blues Brothers",
+  "year": "1991",
+  "publisher": "Titus",
+  "genres": [
+    "Plattform",
+    "Scrolling Screen"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/77/7749c4051c89ec2f07b04744eefa1c739a3dfc68.png",
+    "sstitle": "images/b5/b5897edf70c608165aabd28bafb2acf3f2f75437.png"
+  },
+  "more_images": {
+    "ss2": "images/0b/0b7d6375095459edee93f34c05bebe6faa16698b.png"
+  },
+  "texts": {
+    "de": "Jump-'n'-Run mit den Filmfiguren Jake und Elwood Blues: Zu Beginn wählt man einen der beiden Brüder, zu zweit spielen beide gleichzeitig. Auf dem Weg zu ihrem Konzert laufen und springen sie durch seitlich scrollende Abschnitte, sammeln Schallplatten ein und werfen Kisten auf Gegner.\n\nDie C64-Fassung erschien 1991 bei Titus. Diese Datei enthält das Spiel als Diskettenabbild (D64).",
+    "en": "Platform game with the film characters Jake and Elwood Blues: at the start you pick one of the two brothers; with two players both play at the same time. On the way to their concert they run and jump through side-scrolling sections, collect records and throw crates at enemies.\n\nThe C64 version was released in 1991 by Titus. This file contains the game as a disk image (D64)."
+  },
+  "synopsis": "Jump-'n'-Run mit den Filmfiguren Jake und Elwood Blues: Zu Beginn wählt man einen der beiden Brüder, zu zweit spielen beide gleichzeitig. Auf dem Weg zu ihrem Konzert laufen und springen sie durch seitlich scrollende Abschnitte, sammeln Schallplatten ein und werfen Kisten auf Gegner.\n\nDie C64-Fassung erschien 1991 bei Titus. Diese Datei enthält das Spiel als Diskettenabbild (D64).",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

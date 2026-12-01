@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "88244252e86286c55d8c717c0187a1457ac27f64",
+  "md5": "50866ffe43f2ffbe4405f309ae3ba589",
+  "crc32": "c4349ae3",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Balloonacy.d64"
+  ],
+  "title": "Balloonacy",
+  "year": "2001",
+  "publisher": "Commodore Zone",
+  "genres": [
+    "Arcade",
+    "Verschiedenes"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/79/790f40ea9a4a5659d61a9e163c75d9d63e65dbe4.png",
+    "sstitle": "images/73/7313cd26524f0a88f92ce049eecd22af1155bba9.png"
+  },
+  "texts": {
+    "de": "Geschicklichkeitsspiel auf festen Bildschirmen, angelehnt an den Taito-Automaten „Crazy Balloon“: Der Spieler steuert einen Ballon durch enge Räume aus Mauerblöcken. Zuerst muss er einen Schalter berühren, der den Ausgang öffnet, dann den Ausgang erreichen, bevor die Zeit abläuft. Unterwegs gilt es, sich bewegenden Gegnern und an- und abschaltenden Kraftfeldern auszuweichen.\n\nKostenlose Neuentwicklung von The New Dimension (TND) aus dem Jahr 2001; 2003 brachte Cronosoft das Spiel heraus, später folgte eine Umsetzung für den Amstrad CPC. Diese Datei enthält das Spiel als Diskettenabbild (D64).\n\nCode: Richard Bayliss, Hiram Kumper · Musik: Richard Bayliss",
+    "en": "Single-screen skill game based on Taito's arcade game “Crazy Balloon”: the player steers a balloon through narrow rooms made of wall blocks. First a switch has to be touched to open the exit, then the exit must be reached before time runs out. Along the way the balloon has to avoid moving enemies and force fields that switch on and off.\n\nFree new game by The New Dimension (TND) from 2001; Cronosoft published it in 2003, and an Amstrad CPC conversion followed later. This file contains the game as a disk image (D64).\n\nCode: Richard Bayliss, Hiram Kumper · Music: Richard Bayliss"
+  },
+  "synopsis": "Geschicklichkeitsspiel auf festen Bildschirmen, angelehnt an den Taito-Automaten „Crazy Balloon“: Der Spieler steuert einen Ballon durch enge Räume aus Mauerblöcken. Zuerst muss er einen Schalter berühren, der den Ausgang öffnet, dann den Ausgang erreichen, bevor die Zeit abläuft. Unterwegs gilt es, sich bewegenden Gegnern und an- und abschaltenden Kraftfeldern auszuweichen.\n\nKostenlose Neuentwicklung von The New Dimension (TND) aus dem Jahr 2001; 2003 brachte Cronosoft das Spiel heraus, später folgte eine Umsetzung für den Amstrad CPC. Diese Datei enthält das Spiel als Diskettenabbild (D64).\n\nCode: Richard Bayliss, Hiram Kumper · Musik: Richard Bayliss",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

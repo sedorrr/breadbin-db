@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "fc3f9168859baee2bc5f8d939e962e1b948ec916",
+  "md5": "748c70a8ee4d871331bef026d3e4f9f4",
+  "crc32": "d40b7bd8",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Bricks 'n Balls v1.0.d64"
+  ],
+  "title": "Bricks 'n Balls",
+  "year": "2026",
+  "publisher": "Public Domain",
+  "genres": [
+    "Arcade",
+    "Breakout Spiele / Pong"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/78/78a293fc413a56d6f681714dac3c0708ce907f95.png",
+    "sstitle": "images/df/df898f2e07d0e7a93a15c8d2fe2636dcea67ad3d.png"
+  },
+  "texts": {
+    "de": "Bricks 'n Balls ist ein Breakout-Spiel: Mit einem Schläger am unteren Rand lenkt man Energiekugeln gegen „defekte Speicherzellen“, bis alle zerstörbaren Steine eines Levels abgeräumt sind; verpasste Kugeln gehen verloren. Es gibt 110 Level, 100 davon zeigen Spielfiguren, zehn Rechner-Logos; Extras gibt es bewusst keine. Gesteuert wird wahlweise mit Joystick, Paddle oder Maus 1351 in Port 2.\n\nKostenlose Neuentwicklung, Fassung 1.0 als Diskettenabbild (D64).\n\nCode, Grafik: Žarko Živanov · Musik: NecroPolo · Leveldesign: Žarko Živanov, David Youd",
+    "en": "Bricks 'n Balls is a Breakout game: with a bat at the bottom of the screen the player bounces energy balls against \"bad memory cells\" until all breakable bricks in a level are cleared; missed balls are lost. There are 110 levels, 100 of them showing game characters and ten showing computer logos; there are deliberately no power-ups. It is controlled with a joystick, paddle or 1351 mouse in port 2.\n\nFree new game, version 1.0 as a disk image (D64).\n\nCode, graphics: Žarko Živanov · Music: NecroPolo · Level design: Žarko Živanov, David Youd"
+  },
+  "synopsis": "Bricks 'n Balls ist ein Breakout-Spiel: Mit einem Schläger am unteren Rand lenkt man Energiekugeln gegen „defekte Speicherzellen“, bis alle zerstörbaren Steine eines Levels abgeräumt sind; verpasste Kugeln gehen verloren. Es gibt 110 Level, 100 davon zeigen Spielfiguren, zehn Rechner-Logos; Extras gibt es bewusst keine. Gesteuert wird wahlweise mit Joystick, Paddle oder Maus 1351 in Port 2.\n\nKostenlose Neuentwicklung, Fassung 1.0 als Diskettenabbild (D64).\n\nCode, Grafik: Žarko Živanov · Musik: NecroPolo · Leveldesign: Žarko Živanov, David Youd",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

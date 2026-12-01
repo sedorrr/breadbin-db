@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "872f07c2a2019df206e92ac0ffc53e918ae2698a",
+  "md5": "7f163666f7ccc8af5277f7262273a812",
+  "crc32": "6006a3bb",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Bank_Run.d64"
+  ],
+  "title": "Bank Run",
+  "year": "2013",
+  "publisher": "The New Dimension",
+  "genres": [
+    "Shoot'em Up",
+    "Crosshair"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/68/687b457a143f3caafc063c4dc571efb731e82d9b.png",
+    "sstitle": "images/57/57c825334117331c8251f3ad4b8b253505c3ef07.png"
+  },
+  "texts": {
+    "de": "Bank Run ist ein Schießspiel nach dem Vorbild des Automaten Bank Panic: Ein Sheriff bewacht eine Bank gegen eine Bande von Gesetzlosen. In den Türen der Schalterhalle tauchen Gestalten auf, und die Banditen unter ihnen müssen rechtzeitig getroffen werden. In späteren Leveln kommen die Räuber in größerer Zahl gleichzeitig.\n\nDas Spiel erschien 2013 bei The New Dimension (TND) als kostenlose Neuentwicklung.\n\nIdee, Grafik, Soundeffekte: Alf Yngve · Titelteil, Grafik, Ergänzungen und Musik: Richard Bayliss",
+    "en": "Bank Run is a shooting game modelled on the Bank Panic arcade machine: a sheriff guards a bank against a gang of outlaws. Figures appear in the doors of the banking hall, and the bandits among them have to be shot in time. In later levels the robbers come in larger numbers at once.\n\nThe game was released in 2013 by The New Dimension (TND) as a free new game.\n\nDesign, graphics, sound effects: Alf Yngve · Front end, graphics, enhancements and music: Richard Bayliss"
+  },
+  "synopsis": "Bank Run ist ein Schießspiel nach dem Vorbild des Automaten Bank Panic: Ein Sheriff bewacht eine Bank gegen eine Bande von Gesetzlosen. In den Türen der Schalterhalle tauchen Gestalten auf, und die Banditen unter ihnen müssen rechtzeitig getroffen werden. In späteren Leveln kommen die Räuber in größerer Zahl gleichzeitig.\n\nDas Spiel erschien 2013 bei The New Dimension (TND) als kostenlose Neuentwicklung.\n\nIdee, Grafik, Soundeffekte: Alf Yngve · Titelteil, Grafik, Ergänzungen und Musik: Richard Bayliss",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

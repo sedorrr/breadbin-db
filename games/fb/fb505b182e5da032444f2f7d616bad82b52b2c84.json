@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "sha1": "fb505b182e5da032444f2f7d616bad82b52b2c84",
+  "md5": "471f67294f6930297e9df64fb9a8c7e1",
+  "crc32": "f984565b",
+  "size": 344800,
+  "format": "CRT",
+  "files": [
+    "bmx_simulator_trilogy_[trex].crt"
+  ],
+  "title": "BMX Simulator Trilogy",
+  "year": "2023",
+  "publisher": "Public Domain",
+  "genres": [
+    "Sport",
+    "Cycle"
+  ],
+  "players": "1-4",
+  "images": {
+    "ss": "images/fd/fdddbe068c436173236fa7653e216781581daf66.png",
+    "sstitle": "images/bb/bbeee85ac2c2eebca37167f782702dff6ddffa24.png"
+  },
+  "more_images": {
+    "ss2": "images/2c/2cb63965323310a3a16ddf360b261f5ae4f68d9a.png",
+    "ss3": "images/ed/ed33358731db4ec75d647691a140b4ffb268ba02.png"
+  },
+  "texts": {
+    "de": "BMX-Rennen in der Draufsicht: Die Fahrer rasen über eine Sandpiste mit Sprüngen, Kurven und Hindernissen und müssen innerhalb der Zeitvorgabe die Runden schaffen. Die Spiele der BMX-Simulator-Reihe von Codemasters lassen sich gegen den Computer oder gegeneinander spielen.\n\nZusammenstellung der Gruppe TREX aus dem Jahr 2023 als EasyFlash-Modul (CRT), das BMX Simulator und BMX Simulator II enthält. Die Fassung ist für Vier-Spieler-Adapter angepasst (laut Veröffentlichung CGA und MultiJoy8) und bringt Trainer-Optionen mit.\n\nBMX Simulator: Richard Darling",
+    "en": "Overhead BMX racing: the riders race over a dirt track with jumps, bends and obstacles and have to complete the laps within the time limit. The games of Codemasters' BMX Simulator series can be played against the computer or against each other.\n\nCompilation by the group TREX from 2023 as an EasyFlash cartridge (CRT), containing BMX Simulator and BMX Simulator II. This version is adapted for four-player adapters (CGA and MultiJoy8 according to the release) and includes trainer options.\n\nBMX Simulator: Richard Darling"
+  },
+  "synopsis": "BMX-Rennen in der Draufsicht: Die Fahrer rasen über eine Sandpiste mit Sprüngen, Kurven und Hindernissen und müssen innerhalb der Zeitvorgabe die Runden schaffen. Die Spiele der BMX-Simulator-Reihe von Codemasters lassen sich gegen den Computer oder gegeneinander spielen.\n\nZusammenstellung der Gruppe TREX aus dem Jahr 2023 als EasyFlash-Modul (CRT), das BMX Simulator und BMX Simulator II enthält. Die Fassung ist für Vier-Spieler-Adapter angepasst (laut Veröffentlichung CGA und MultiJoy8) und bringt Trainer-Optionen mit.\n\nBMX Simulator: Richard Darling",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

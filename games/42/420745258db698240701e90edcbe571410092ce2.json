@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "420745258db698240701e90edcbe571410092ce2",
+  "md5": "a78004ac094b7db012883418eef27665",
+  "crc32": "875e91be",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "AtomicRoboKid.D64"
+  ],
+  "title": "Atomic Robo-Kid",
+  "year": "1990",
+  "publisher": "Activision",
+  "genres": [
+    "Shoot'em Up",
+    "Multi-Scrolling"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/9d/9d3350615405ffae03219507f8db67d1627211f9.png",
+    "sstitle": "images/d1/d145ad3d5930957a039431769bccf0d4e0c5ec0c.png"
+  },
+  "texts": {
+    "de": "Atomic Robo-Kid ist die Umsetzung des UPL-Automaten von 1988. Man steuert einen kleinen fliegenden Roboter durch verwinkelte, in mehrere Richtungen scrollende Level auf einem von Außerirdischen besetzten Planeten. Unterwegs sammelt er verschiedene Waffen ein, zwischen denen er wechseln kann, und trifft in eigenen Duellabschnitten auf große Gegnerroboter. Neben schnellen Reflexen verlangen die Level, den richtigen Weg zum Ausgang zu finden.\n\nDie C64-Fassung erschien 1990 bei Activision auf Kassette und Diskette; diese Datei ist ein Diskettenabbild (D64). Gesteuert wird mit dem Joystick in Port 2.\n\nCode: Michael J. Archer · Grafik: Mark Jones · Musik: Martin Walker",
+    "en": "Atomic Robo-Kid is the conversion of UPL's 1988 arcade game. The player steers a small flying robot through winding, multi-directionally scrolling levels on a planet occupied by aliens. Along the way it collects different weapons that it can switch between, and in separate duel sections it faces large enemy robots. Besides quick reflexes, the levels require finding the right way to the exit.\n\nThe C64 version was released in 1990 by Activision on cassette and disk; this file is a disk image (D64). It is controlled with a joystick in port 2.\n\nCode: Michael J. Archer · Graphics: Mark Jones · Music: Martin Walker"
+  },
+  "synopsis": "Atomic Robo-Kid ist die Umsetzung des UPL-Automaten von 1988. Man steuert einen kleinen fliegenden Roboter durch verwinkelte, in mehrere Richtungen scrollende Level auf einem von Außerirdischen besetzten Planeten. Unterwegs sammelt er verschiedene Waffen ein, zwischen denen er wechseln kann, und trifft in eigenen Duellabschnitten auf große Gegnerroboter. Neben schnellen Reflexen verlangen die Level, den richtigen Weg zum Ausgang zu finden.\n\nDie C64-Fassung erschien 1990 bei Activision auf Kassette und Diskette; diese Datei ist ein Diskettenabbild (D64). Gesteuert wird mit dem Joystick in Port 2.\n\nCode: Michael J. Archer · Grafik: Mark Jones · Musik: Martin Walker",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

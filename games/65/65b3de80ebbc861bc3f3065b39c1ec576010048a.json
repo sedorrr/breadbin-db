@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "65b3de80ebbc861bc3f3065b39c1ec576010048a",
+  "md5": "69be90b93d908ddbc33d1ebf0b6329e4",
+  "crc32": "80057cc7",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Beach-Head.d64"
+  ],
+  "title": "Beach-Head",
+  "year": "1983",
+  "publisher": "US Gold",
+  "genres": [
+    "Shoot'em Up",
+    "Verschiedenes"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/0e/0e3db69e8b78e3b6064d6051b2f94a24d472a202.png",
+    "sstitle": "images/5c/5caec891e6d10dd86d37a199be027b6e2cfffe2e.png"
+  },
+  "more_images": {
+    "ss2": "images/bf/bf55c52e457d8633922e8533e68ecbbc8a101532.png"
+  },
+  "texts": {
+    "de": "Kriegsspiel im Pazifik des Zweiten Weltkriegs in mehreren Abschnitten: Zuerst wird die Flotte durch eine verminte Bucht gelotst, dann wehrt man von Bord aus Flugzeuge und Kriegsschiffe ab, schließlich kämpfen sich Panzer über den Strand bis zu einer großen Festungskanone vor, die mehrere Treffer braucht.\n\nIn Europa erschien das Spiel bei U.S. Gold. Diese Datei enthält das Spiel als Diskettenabbild (D64).\n\nDesign: Bruce Carver, Kevin Homer",
+    "en": "War game set in the Pacific during the Second World War, in several sections: first the fleet is guided through a mined bay, then aircraft and warships are fended off from on board, and finally tanks fight their way across the beach to a large fortress gun that needs several hits.\n\nIn Europe the game was published by U.S. Gold. This file contains the game as a disk image (D64).\n\nDesign: Bruce Carver, Kevin Homer"
+  },
+  "synopsis": "Kriegsspiel im Pazifik des Zweiten Weltkriegs in mehreren Abschnitten: Zuerst wird die Flotte durch eine verminte Bucht gelotst, dann wehrt man von Bord aus Flugzeuge und Kriegsschiffe ab, schließlich kämpfen sich Panzer über den Strand bis zu einer großen Festungskanone vor, die mehrere Treffer braucht.\n\nIn Europa erschien das Spiel bei U.S. Gold. Diese Datei enthält das Spiel als Diskettenabbild (D64).\n\nDesign: Bruce Carver, Kevin Homer",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

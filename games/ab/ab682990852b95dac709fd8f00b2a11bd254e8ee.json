@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "sha1": "ab682990852b95dac709fd8f00b2a11bd254e8ee",
+  "md5": "e3bd1d561d1894e2cccac148cd0353e2",
+  "crc32": "f25df37b",
+  "size": 17733,
+  "format": "PRG",
+  "files": [
+    "Aztec Tomb.prg"
+  ],
+  "title": "Aztec Tomb",
+  "year": "2023",
+  "publisher": "Public Domain",
+  "developer": "Georg Rottensteiner",
+  "genres": [
+    "Brain",
+    "Logical"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/bf/bf3532cb23270098b123c1876f6e67f1cab8d227.png",
+    "sstitle": "images/86/86e201cf4937972c8e7b95ae0696b00f9b876d8c.png"
+  },
+  "texts": {
+    "de": "Aztec Tomb ist ein Denk- und Geschicklichkeitsspiel in Draufsicht: Ein Abenteurer erkundet ein unterirdisches Aztekengrab, sammelt in jedem Raum die Diamanten ein und sucht den Weg zum Ausgang, um am Ende die Reliquie zu finden und zu entkommen. Felsbrocken lassen sich verschieben, dazu kommen Fallen und kleine Rätsel. Vorbild ist das DOS-Spiel Paganitzu.\n\nGeorg Rottensteiner (Endurion) schrieb das Spiel 2023 für den Retro Platform Jam #6 zum Thema „Underground“; laut Titelbild ist es eine eher kurze Technikdemo mit wenigen Leveln. Kostenlos veröffentlicht.\n\nCode: Georg Rottensteiner",
+    "en": "Aztec Tomb is a top-down puzzle and skill game: an adventurer explores an underground Aztec tomb, collects the diamonds in each room and looks for the way to the exit, aiming to find the relic and escape. Boulders can be pushed, and there are traps and small puzzles. It is modelled on the DOS game Paganitzu.\n\nGeorg Rottensteiner (Endurion) wrote the game in 2023 for Retro Platform Jam #6 on the theme \"Underground\"; according to the title screen it is a rather short tech demo with only a few levels. Released for free.\n\nCode: Georg Rottensteiner"
+  },
+  "synopsis": "Aztec Tomb ist ein Denk- und Geschicklichkeitsspiel in Draufsicht: Ein Abenteurer erkundet ein unterirdisches Aztekengrab, sammelt in jedem Raum die Diamanten ein und sucht den Weg zum Ausgang, um am Ende die Reliquie zu finden und zu entkommen. Felsbrocken lassen sich verschieben, dazu kommen Fallen und kleine Rätsel. Vorbild ist das DOS-Spiel Paganitzu.\n\nGeorg Rottensteiner (Endurion) schrieb das Spiel 2023 für den Retro Platform Jam #6 zum Thema „Underground“; laut Titelbild ist es eine eher kurze Technikdemo mit wenigen Leveln. Kostenlos veröffentlicht.\n\nCode: Georg Rottensteiner",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

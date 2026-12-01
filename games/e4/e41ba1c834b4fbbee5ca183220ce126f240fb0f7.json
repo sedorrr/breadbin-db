@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "e41ba1c834b4fbbee5ca183220ce126f240fb0f7",
+  "md5": "e2ef226aeeadf93d3f7eac1cf888c528",
+  "crc32": "881fd8db",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "BOMBUZAL.D64"
+  ],
+  "title": "Bombuzal",
+  "year": "1988",
+  "publisher": "Mirrorsoft",
+  "genres": [
+    "Arcade",
+    "Logical"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/17/17d2082062f48473d2673dcbb1efacc5ba73eccd.png",
+    "sstitle": "images/ee/eeba2e25087cc7cc9feb6a89eaf7ac7344824cef.png"
+  },
+  "texts": {
+    "de": "Denkspiel mit über 100 Ebenen: Die Figur Bombuzal muss auf jeder Plattform alle Bomben zünden, ohne selbst in die Explosion zu geraten. Bomben unterschiedlicher Größe lösen Kettenreaktionen aus und zerstören angrenzende Felder, manche Bodenplatten lösen sich auf oder wirken als Schalter. Es kommt auf die richtige Reihenfolge und genaues Vorausdenken an.\n\nErschien bei Mirrorsoft auf Kassette und Diskette, auf dem Programm selbst teils als „Bomb Uzal“ geschrieben. Diese Datei enthält das Spiel als Diskettenabbild (D64). Gesteuert wird mit dem Joystick.\n\nCode, Grafik und Musik (C64): Antony Crowther",
+    "en": "Puzzle game with over 100 levels: the character Bombuzal has to detonate all the bombs on each platform without getting caught in the explosion. Bombs of different sizes trigger chain reactions and destroy adjacent squares; some floor tiles dissolve or act as switches. The right order and careful forward planning are what matter.\n\nPublished by Mirrorsoft on tape and disk, on the program itself partly spelled “Bomb Uzal”. This file contains the game as a disk image (D64). Controlled with the joystick.\n\nCode, graphics and music (C64): Antony Crowther"
+  },
+  "synopsis": "Denkspiel mit über 100 Ebenen: Die Figur Bombuzal muss auf jeder Plattform alle Bomben zünden, ohne selbst in die Explosion zu geraten. Bomben unterschiedlicher Größe lösen Kettenreaktionen aus und zerstören angrenzende Felder, manche Bodenplatten lösen sich auf oder wirken als Schalter. Es kommt auf die richtige Reihenfolge und genaues Vorausdenken an.\n\nErschien bei Mirrorsoft auf Kassette und Diskette, auf dem Programm selbst teils als „Bomb Uzal“ geschrieben. Diese Datei enthält das Spiel als Diskettenabbild (D64). Gesteuert wird mit dem Joystick.\n\nCode, Grafik und Musik (C64): Antony Crowther",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

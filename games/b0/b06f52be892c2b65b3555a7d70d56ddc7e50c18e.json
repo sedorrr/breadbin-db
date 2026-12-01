@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "b06f52be892c2b65b3555a7d70d56ddc7e50c18e",
+  "md5": "1af9955899c67f19812acaeed5f29df9",
+  "crc32": "720184dc",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Bloodwych.d64"
+  ],
+  "title": "Bloodwych",
+  "year": "1990",
+  "publisher": "Image Works",
+  "genres": [
+    "Abenteuer",
+    "RPG 3D"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/10/1008c969e4f584ed3dbaced20d20f65746a60404.png",
+    "sstitle": "images/41/41d73176161930b4af113100e1f872853fcdc1e6.png"
+  },
+  "texts": {
+    "de": "Fantasy-Rollenspiel mit Dungeon-Ansicht aus der Ich-Perspektive: Der Spieler wählt einen Champion und stellt aus weiteren Figuren eine Gruppe von vier zusammen, die sich Feld für Feld durch Burgen und Verliese bewegt. Gekämpft wird in Echtzeit, dazu kommen Zaubersprüche, Gegenstände, Schlüssel und Rätsel. Mit anderen Figuren kann man sprechen, handeln und sie anwerben.\n\nUmsetzung des Amiga- und Atari-ST-Spiels, herausgegeben 1990 von Image Works. Diese Datei enthält das Spiel als Diskettenabbild (D64).",
+    "en": "Fantasy role-playing game with a first-person dungeon view: the player chooses a champion and recruits further characters into a party of four, which moves square by square through castles and dungeons. Combat takes place in real time, alongside spells, items, keys and puzzles. Other characters can be talked to, traded with and recruited.\n\nConversion of the Amiga and Atari ST game, published in 1990 by Image Works. This file contains the game as a disk image (D64)."
+  },
+  "synopsis": "Fantasy-Rollenspiel mit Dungeon-Ansicht aus der Ich-Perspektive: Der Spieler wählt einen Champion und stellt aus weiteren Figuren eine Gruppe von vier zusammen, die sich Feld für Feld durch Burgen und Verliese bewegt. Gekämpft wird in Echtzeit, dazu kommen Zaubersprüche, Gegenstände, Schlüssel und Rätsel. Mit anderen Figuren kann man sprechen, handeln und sie anwerben.\n\nUmsetzung des Amiga- und Atari-ST-Spiels, herausgegeben 1990 von Image Works. Diese Datei enthält das Spiel als Diskettenabbild (D64).",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

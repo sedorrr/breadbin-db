@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "3998c50f7ada102bc1ba3a65724ed37ee791b84c",
+  "md5": "9ca406794f31ff04aa26b545699c57c5",
+  "crc32": "dca8604d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Atomino.d64"
+  ],
+  "title": "Atomino",
+  "year": "1991",
+  "publisher": "Psygnosis",
+  "genres": [
+    "Brain",
+    "Logical"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/47/47e05a7afc2b29dd08837558e06158d5ae940a90.png",
+    "sstitle": "images/1e/1e2f595aa360e509116afacdf636f0796b23bf87.png"
+  },
+  "texts": {
+    "de": "Denkspiel um Atome und Moleküle: Aus einer Röhre am Rand kommen nacheinander Atome mit einer bestimmten Zahl freier Bindungen. Der Spieler setzt sie so ins Spielfeld, dass sie sich zu Molekülen verbinden. Sind bei einer Gruppe alle Bindungen geschlossen, ist das Molekül fertig und verschwindet. Werden Atome nicht rechtzeitig untergebracht oder läuft das Feld voll, ist das Spiel zu Ende. Mit jeder Stufe steigen Anforderungen und Tempo.\n\nDie C64-Fassung erschien 1991 bei Psygnosis.",
+    "en": "A puzzle game about atoms and molecules: atoms with a certain number of free bonds come out of a tube at the side one after another. The player places them on the playing field so that they join up into molecules. Once all the bonds in a group are closed, the molecule is complete and disappears. If atoms cannot be placed in time or the field fills up, the game is over. Requirements and speed increase with every stage.\n\nThe C64 version was released by Psygnosis in 1991."
+  },
+  "synopsis": "Denkspiel um Atome und Moleküle: Aus einer Röhre am Rand kommen nacheinander Atome mit einer bestimmten Zahl freier Bindungen. Der Spieler setzt sie so ins Spielfeld, dass sie sich zu Molekülen verbinden. Sind bei einer Gruppe alle Bindungen geschlossen, ist das Molekül fertig und verschwindet. Werden Atome nicht rechtzeitig untergebracht oder läuft das Feld voll, ist das Spiel zu Ende. Mit jeder Stufe steigen Anforderungen und Tempo.\n\nDie C64-Fassung erschien 1991 bei Psygnosis.",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "036e94fc67c941eb7e9b373bd43530b99ef222f6",
+  "md5": "aa0ecc97950a9e750fd106d43cf421b8",
+  "crc32": "1a9c14e1",
+  "size": 820864,
+  "format": "CRT",
+  "files": [
+    "Briley Witch Chronicles 2 v1.0.crt"
+  ],
+  "title": "Briley Witch Chronicles 2",
+  "year": "2023",
+  "publisher": "Witchsoft",
+  "genres": [
+    "Abenteuer",
+    "RPG 2D"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/c6/c68915f18b1b06233166aee035929954e83d296c.png",
+    "sstitle": "images/7c/7c1f17fa4141280c2a36022064fc051b4564eb77.png"
+  },
+  "more_images": {
+    "ss2": "images/1f/1fefcc3c91918efda64125f531bdb6d331565c12.png"
+  },
+  "texts": {
+    "de": "Fortsetzung des Rollenspiels „Briley Witch Chronicles“ von Witchsoft: Man erkundet Häuser, Dörfer und die Umgebung aus der Draufsicht, spricht mit Figuren und erfüllt Aufgaben. Gespräche und Hinweise erscheinen in einem Textfenster am unteren Rand, oft mit dem Kater Smokey. Spielstände lassen sich fortsetzen.\n\nDiese Datei ist ein Modulabbild (CRT) der Fassung 1.0.",
+    "en": "Sequel to the role-playing game \"Briley Witch Chronicles\" by Witchsoft: the player explores houses, villages and the surroundings from a top-down view, talks to characters and completes tasks. Conversations and hints appear in a text window at the bottom, often featuring the cat Smokey. Saved games can be continued.\n\nThis file is a cartridge image (CRT) of version 1.0."
+  },
+  "synopsis": "Fortsetzung des Rollenspiels „Briley Witch Chronicles“ von Witchsoft: Man erkundet Häuser, Dörfer und die Umgebung aus der Draufsicht, spricht mit Figuren und erfüllt Aufgaben. Gespräche und Hinweise erscheinen in einem Textfenster am unteren Rand, oft mit dem Kater Smokey. Spielstände lassen sich fortsetzen.\n\nDiese Datei ist ein Modulabbild (CRT) der Fassung 1.0.",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

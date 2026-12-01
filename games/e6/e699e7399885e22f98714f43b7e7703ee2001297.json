@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "e699e7399885e22f98714f43b7e7703ee2001297",
+  "md5": "dbf05e69f96353911cf9a06faa1ff19e",
+  "crc32": "dd1d1eb7",
+  "size": 29017,
+  "format": "PRG",
+  "files": [
+    "bounder-competition-edition.prg"
+  ],
+  "title": "Bounder",
+  "year": "1986",
+  "publisher": "Gremlin Graphics",
+  "genres": [
+    "Arcade",
+    "Verschiedenes"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/9d/9dc94994e610d1e1606221e3821127a38d338e0c.png",
+    "sstitle": "images/77/774bc3f9a7e0d24ea4d77fc52353cff9a4b3b706.png"
+  },
+  "more_images": {
+    "ss2": "images/e2/e23533c7e60e3aad6abbbb8f35ee6729668df821.png"
+  },
+  "texts": {
+    "de": "Der Spieler steuert einen springenden Tennisball von oben gesehen über senkrecht scrollende Strecken. Der Ball muss stets auf festen Feldern landen; daneben fällt er in die Tiefe. Hindernisse, Mauern und Gegner versperren den Weg, Fragezeichenfelder bringen Überraschungen, und ein Zähler am unteren Rand zeigt die Sprünge an.\n\nOriginal von Gremlin Graphics. Diese Datei ist eine einzelne PRG-Datei mit dem Zusatz „Competition Edition“ im Namen. Gesteuert wird mit dem Joystick in Port 2.\n\nErstellt von: C. P. Shrigley, Andrew Green, Robert Toone",
+    "en": "The player steers a bouncing tennis ball, seen from above, over vertically scrolling courses. The ball must always land on solid tiles; next to them it falls into the depths. Obstacles, walls and enemies block the way, question-mark tiles bring surprises, and a counter at the bottom shows the jumps.\n\nOriginal by Gremlin Graphics. This file is a single PRG file with “Competition Edition” in its name. Controlled with a joystick in port 2.\n\nCreated by: C. P. Shrigley, Andrew Green, Robert Toone"
+  },
+  "synopsis": "Der Spieler steuert einen springenden Tennisball von oben gesehen über senkrecht scrollende Strecken. Der Ball muss stets auf festen Feldern landen; daneben fällt er in die Tiefe. Hindernisse, Mauern und Gegner versperren den Weg, Fragezeichenfelder bringen Überraschungen, und ein Zähler am unteren Rand zeigt die Sprünge an.\n\nOriginal von Gremlin Graphics. Diese Datei ist eine einzelne PRG-Datei mit dem Zusatz „Competition Edition“ im Namen. Gesteuert wird mit dem Joystick in Port 2.\n\nErstellt von: C. P. Shrigley, Andrew Green, Robert Toone",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

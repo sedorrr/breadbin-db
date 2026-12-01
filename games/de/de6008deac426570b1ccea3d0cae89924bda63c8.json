@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "sha1": "de6008deac426570b1ccea3d0cae89924bda63c8",
+  "md5": "ebaaf3c162e0cb1dba7557f46c9ce5e2",
+  "crc32": "d7d3da80",
+  "size": 361216,
+  "format": "CRT",
+  "files": [
+    "MicroProseSoccer-2026Ed.ef.crt"
+  ],
+  "title": "MicroProse Soccer – 2026 Edition",
+  "year": "2026",
+  "publisher": "Public Domain",
+  "developer": "Pakito Retro Game Dev",
+  "players": "1-2",
+  "images": {
+    "ss": "images/6d/6dd4a2f689187447f3b14f4e4c0e8bb0ace919dc.png",
+    "sstitle": "images/cc/cc4ea63b5456bea725a7ce87f93387aefa5fd1f6.png"
+  },
+  "more_images": {
+    "ss2": "images/51/51b21d334708fef1ba7342cdeb2c3d438fd76ac3.png",
+    "ss3": "images/a1/a1c40bbfd4d0204d4d26450fc407dbb565e79459.png"
+  },
+  "texts": {
+    "de": "Überarbeitete Fassung des Fußballspiels MicroProse Soccer (Sensible Software, 1988): Gespielt wird von oben auf ein scrollendes Spielfeld, mit angeschnittenen Bananenschüssen, wahlweise auf Rasen oder in der Halle. Die Turnieransicht zeigt sechs Vierergruppen mit deutschen Vereinsnamen wie Dortmund, Bayern, Schalke und Hamburg.\n\nLaut Titelbild 2026 von Pasquale Sannino erweitert; diese Datei ist ein EasyFlash-Modul.\n\nOriginal 1988: Sensible Software · Überarbeitung 2026: Pasquale Sannino",
+    "en": "Revised version of the football game MicroProse Soccer (Sensible Software, 1988): played from above on a scrolling pitch, with curling banana shots, either on grass or indoors. The tournament view shows six groups of four with German club names such as Dortmund, Bayern, Schalke and Hamburg.\n\nAccording to the title screen, enhanced in 2026 by Pasquale Sannino; this file is an EasyFlash cartridge.\n\nOriginal 1988: Sensible Software · Enhancements 2026: Pasquale Sannino"
+  },
+  "synopsis": "Überarbeitete Fassung des Fußballspiels MicroProse Soccer (Sensible Software, 1988): Gespielt wird von oben auf ein scrollendes Spielfeld, mit angeschnittenen Bananenschüssen, wahlweise auf Rasen oder in der Halle. Die Turnieransicht zeigt sechs Vierergruppen mit deutschen Vereinsnamen wie Dortmund, Bayern, Schalke und Hamburg.\n\nLaut Titelbild 2026 von Pasquale Sannino erweitert; diese Datei ist ein EasyFlash-Modul.\n\nOriginal 1988: Sensible Software · Überarbeitung 2026: Pasquale Sannino",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "836f31f1b3f2267b0a551dea12f5d71508d82b0b",
+  "md5": "ac5b106148bc762a2f619e0e7e08ffa5",
+  "crc32": "24b460ea",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Bounces.d64"
+  ],
+  "title": "Bounces",
+  "year": "1986",
+  "publisher": "Beyond",
+  "genres": [
+    "Arcade",
+    "Verschiedenes"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/aa/aabfc55f9762bf5b8629fe4f5b32f24e4eb102d9.png",
+    "sstitle": "images/8f/8fa9329ef7f17d8b36683d8c54b1f3cb2e9224b0.png"
+  },
+  "more_images": {
+    "ss2": "images/f1/f155f46d67a6fe55e85b9ecc1fbd8346d82ddab0.png"
+  },
+  "texts": {
+    "de": "Ungewöhnliches Sportspiel von Denton Designs: Zwei Kämpfer in Rüstung stehen in einer Arena und werfen sich einen Ball zu, der von den Wänden abprallt. Wer den Gegner trifft, bekommt Punkte; die Energieleisten zeigen, wie viel jeder noch einstecken kann. Gespielt wird gegen den Computer oder zu zweit.",
+    "en": "Unusual sports game by Denton Designs: two armoured fighters stand in an arena and throw a ball at each other that bounces off the walls. Hitting the opponent scores points; the energy bars show how much each fighter can still take. It is played against the computer or by two players."
+  },
+  "synopsis": "Ungewöhnliches Sportspiel von Denton Designs: Zwei Kämpfer in Rüstung stehen in einer Arena und werfen sich einen Ball zu, der von den Wänden abprallt. Wer den Gegner trifft, bekommt Punkte; die Energieleisten zeigen, wie viel jeder noch einstecken kann. Gespielt wird gegen den Computer oder zu zweit.",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

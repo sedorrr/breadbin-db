@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "e0edf7bd3a15695566094d68eabcc39652c68eec",
+  "md5": "e70d5315608910acba288d7cbdfeb30a",
+  "crc32": "8cda180b",
+  "size": 336592,
+  "format": "CRT",
+  "files": [
+    "Bad_Blood_1992_Origin_Systems.crt"
+  ],
+  "title": "Bad Blood",
+  "year": "1991",
+  "publisher": "Origin Systems",
+  "genres": [
+    "Abenteuer",
+    "Arcade 2D"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/58/58cc02672c10a0494cd0a18019e9ddcdaea6c9af.png",
+    "sstitle": "images/c9/c9a0f55430e38064d6405f399ed0689558ab0d17.png"
+  },
+  "more_images": {
+    "ss2": "images/08/08993c609ef1e52bd3f7ec02923341b83eb30539.png"
+  },
+  "texts": {
+    "de": "Actionspiel mit Rollenspielanteilen in einer Welt nach der Katastrophe: Mutanten leben in Dörfern in einer Wüstenlandschaft und werden von Menschen bedroht, die sie auslöschen wollen. Der Spieler übernimmt einen Mutanten, zieht in der Draufsicht durch das Ödland, kämpft gegen Gegner, spricht mit Bewohnern und sammelt Gegenstände, um die Bedrohung abzuwenden. Gespräche und Handlung erscheinen in Textfenstern mit Bildern.\n\nDas Spiel von Origin Systems erschien zuerst für PC und Amiga, die C64-Fassung folgte. Diese Datei ist ein Modulabbild (CRT).",
+    "en": "An action game with role-playing elements in a post-apocalyptic world: mutants live in villages in a desert landscape and are threatened by humans who want to wipe them out. The player takes on the role of a mutant, travels the wasteland in top-down view, fights enemies, talks to inhabitants and collects items to avert the threat. Dialogue and story are shown in text windows with pictures.\n\nThe game by Origin Systems first appeared for PC and Amiga, followed by the C64 version. This file is a cartridge image (CRT)."
+  },
+  "synopsis": "Actionspiel mit Rollenspielanteilen in einer Welt nach der Katastrophe: Mutanten leben in Dörfern in einer Wüstenlandschaft und werden von Menschen bedroht, die sie auslöschen wollen. Der Spieler übernimmt einen Mutanten, zieht in der Draufsicht durch das Ödland, kämpft gegen Gegner, spricht mit Bewohnern und sammelt Gegenstände, um die Bedrohung abzuwenden. Gespräche und Handlung erscheinen in Textfenstern mit Bildern.\n\nDas Spiel von Origin Systems erschien zuerst für PC und Amiga, die C64-Fassung folgte. Diese Datei ist ein Modulabbild (CRT).",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

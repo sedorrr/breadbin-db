@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "6d3017e0e6d8bce1c01dcda7e3e45f7380582021",
+  "md5": "14a604350e391fedb4f04de5061bcfa1",
+  "crc32": "f20e48bc",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Blue Max.d64"
+  ],
+  "title": "Blue Max",
+  "year": "1983",
+  "publisher": "US Gold",
+  "genres": [
+    "Shoot'em Up",
+    "D-Scrolling"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/17/17f49d7e5ffb7297aebbd053bed925183c1c8ead.png",
+    "sstitle": "images/e2/e21a0a4e759b3edbbd876fff8260d0af6ba37155.png"
+  },
+  "texts": {
+    "de": "Ein Doppeldecker des Ersten Weltkriegs fliegt in schräger Draufsicht über eine scrollende Landschaft. Der Spieler bekämpft feindliche Flugzeuge in der Luft, bombardiert Brücken, Schiffe, Fahrzeuge und Gebäude und muss dabei Höhe, Treibstoff und Bomben im Blick behalten. Gelandet wird auf eigenen Flugfeldern zum Auftanken und Reparieren. Am Ende wartet eine Stadt mit Sonderzielen.\n\nDiese Datei enthält das Spiel als Diskettenabbild (D64); es gibt mehrere Fassungen (Original, Umsetzungen, Cracks).\n\nCode: Peter Adams · Design: Bob Polin · Musik (SID): Stephen C. Biggs",
+    "en": "A First World War biplane flies over a scrolling landscape in an oblique top-down view. The player fights enemy aircraft in the air and bombs bridges, ships, vehicles and buildings, while keeping an eye on altitude, fuel and bombs. Landings are made on friendly airfields to refuel and repair. At the end a city with special targets awaits.\n\nThis file contains the game as a disk image (D64); there are several versions (original, conversions, cracks).\n\nCode: Peter Adams · Design: Bob Polin · Music (SID): Stephen C. Biggs"
+  },
+  "synopsis": "Ein Doppeldecker des Ersten Weltkriegs fliegt in schräger Draufsicht über eine scrollende Landschaft. Der Spieler bekämpft feindliche Flugzeuge in der Luft, bombardiert Brücken, Schiffe, Fahrzeuge und Gebäude und muss dabei Höhe, Treibstoff und Bomben im Blick behalten. Gelandet wird auf eigenen Flugfeldern zum Auftanken und Reparieren. Am Ende wartet eine Stadt mit Sonderzielen.\n\nDiese Datei enthält das Spiel als Diskettenabbild (D64); es gibt mehrere Fassungen (Original, Umsetzungen, Cracks).\n\nCode: Peter Adams · Design: Bob Polin · Musik (SID): Stephen C. Biggs",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "sha1": "bacf7f59e527aa5bec131807dd7dc15e21b3c8c4",
+  "md5": "1af75497f3946b1b1e7d0f97726c4f90",
+  "crc32": "2e1c7926",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Bill_&_Ted's_Excellent_Game_Boy_Adventure_V1.2_+6D_LAXITY.d64"
+  ],
+  "title": "Bill & Ted's Excellent Game Boy Adventure",
+  "year": "2023",
+  "publisher": "Public Doamin",
+  "developer": "Pixelbrei",
+  "genres": [
+    "Plattform",
+    "Scrolling Screen"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/63/631636a7158067cc8548572ae1404c09bc1c6d98.png",
+    "sstitle": "images/05/0529035b0914a0798287d73568f738bcfc13071a.png"
+  },
+  "texts": {
+    "de": "Kostenlose Neuumsetzung des Game-Boy-Spiels von LJN/Beam Software (1991) für den C64: Bill oder Ted springt durch zehn Abenteuer mit je fünf Aufgaben, die in beliebiger Reihenfolge gespielt werden können. Dabei geht es über Plattformen, Leitern und Seile, vorbei an Gegnern und gegen die Zeit. Die Darstellung ahmt den Bildschirm eines Game Boy nach und scrollt senkrecht; der Spielstand wird nach jedem Abenteuer gesichert.\n\nJoystick in Port 2 (Feuer = Springen; Gegenstände mit Feuer aufnehmen, mit unten + Feuer benutzen), P = Pause, Leertaste wechselt die Farben. Diese Datei ist ein Crack der Fassung 1.2 von Laxity mit sechs Trainer-Optionen und Anleitung.\n\nCode: Roman Werner · Musik: Nordischsound",
+    "en": "Free remake of the Game Boy game by LJN/Beam Software (1991) for the C64: Bill or Ted jumps through ten adventures with five quests each, which can be played in any order, crossing platforms, ladders and ropes, avoiding enemies and racing the clock. The display imitates a Game Boy screen and scrolls vertically; progress is saved after each adventure.\n\nJoystick in port 2 (fire = jump; pick up items with fire, use them with down + fire), P = pause, space changes the colour scheme. This file is a Laxity crack of version 1.2 with six trainer options and docs.\n\nCode: Roman Werner · Music: Nordischsound"
+  },
+  "synopsis": "Kostenlose Neuumsetzung des Game-Boy-Spiels von LJN/Beam Software (1991) für den C64: Bill oder Ted springt durch zehn Abenteuer mit je fünf Aufgaben, die in beliebiger Reihenfolge gespielt werden können. Dabei geht es über Plattformen, Leitern und Seile, vorbei an Gegnern und gegen die Zeit. Die Darstellung ahmt den Bildschirm eines Game Boy nach und scrollt senkrecht; der Spielstand wird nach jedem Abenteuer gesichert.\n\nJoystick in Port 2 (Feuer = Springen; Gegenstände mit Feuer aufnehmen, mit unten + Feuer benutzen), P = Pause, Leertaste wechselt die Farben. Diese Datei ist ein Crack der Fassung 1.2 von Laxity mit sechs Trainer-Optionen und Anleitung.\n\nCode: Roman Werner · Musik: Nordischsound",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

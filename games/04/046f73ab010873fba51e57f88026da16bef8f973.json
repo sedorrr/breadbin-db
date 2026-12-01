@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "046f73ab010873fba51e57f88026da16bef8f973",
+  "md5": "0a75b8967d7c1a95c8917b95fd87a226",
+  "crc32": "5a7d6230",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Pupu V51.d64"
+  ],
+  "title": "Pupu",
+  "year": "2024",
+  "publisher": "Public Domain",
+  "developer": "Omega-Productions",
+  "players": "1",
+  "images": {
+    "ss": "images/d3/d32a9dbdc4a6b0fb9e56390c7b3b94c3befcc274.png",
+    "sstitle": "images/11/1136605f8431b9fb30f68f130b0357184b2bb124.png"
+  },
+  "more_images": {
+    "ss2": "images/e1/e17843869b0fbafa3cde3b8cc673f5b5f69f0f4c.png"
+  },
+  "texts": {
+    "de": "Ein Denkspiel ähnlich wie Puzznic mit 100 Leveln: Gleiche Steine müssen neben- oder übereinander gebracht werden, damit sie verschwinden. Steine lassen sich nur seitwärts schieben und fallen, sobald nichts mehr darunter ist; in späteren Leveln müssen auch Gruppen aus mehr als zwei Steinen gleichzeitig aufgelöst werden, dazu kommen unzerstörbare Metallsteine. Die Rahmenhandlung spielt im verfluchten Land Arcanis; nach je zehn Leveln erscheint als Belohnung ein Bild einer „Pupu“-Wächterin, teils oben ohne.\n\nJoystick in Port 2, Tastatur für Passwörter (vier Buchstaben) und zum Neustart eines Levels (R). Geschrieben in TSB (Tuned Simons' Basic) mit Assembler-Ergänzungen. Diese Datei ist die Fassung V51, Freeware.\n\nProgrammierung und Spielgrafik: Omega · Assembler-Routinen: Godot · Map-Routine: 1570 · Bonusbilder: Lynx · Musik: Volkslieder",
+    "en": "A puzzle game similar to Puzznic with 100 levels: identical blocks have to be brought next to or on top of each other so that they disappear. Blocks can only be pushed sideways and fall as soon as there is nothing beneath them; later levels also require groups of more than two blocks to be cleared at once, and indestructible metal blocks are added. The framing story is set in the cursed land of Arcanis; after every ten levels a picture of a \"Pupu\" guardian appears as a reward, some of them topless.\n\nJoystick in port 2, keyboard for passwords (four letters) and for restarting a level (R). Written in TSB (Tuned Simons' Basic) with assembler additions. This file is version V51, freeware.\n\nProgramming and game graphics: Omega · Assembler routines: Godot · Map routine: 1570 · Bonus pictures: Lynx · Music: folk songs"
+  },
+  "synopsis": "Ein Denkspiel ähnlich wie Puzznic mit 100 Leveln: Gleiche Steine müssen neben- oder übereinander gebracht werden, damit sie verschwinden. Steine lassen sich nur seitwärts schieben und fallen, sobald nichts mehr darunter ist; in späteren Leveln müssen auch Gruppen aus mehr als zwei Steinen gleichzeitig aufgelöst werden, dazu kommen unzerstörbare Metallsteine. Die Rahmenhandlung spielt im verfluchten Land Arcanis; nach je zehn Leveln erscheint als Belohnung ein Bild einer „Pupu“-Wächterin, teils oben ohne.\n\nJoystick in Port 2, Tastatur für Passwörter (vier Buchstaben) und zum Neustart eines Levels (R). Geschrieben in TSB (Tuned Simons' Basic) mit Assembler-Ergänzungen. Diese Datei ist die Fassung V51, Freeware.\n\nProgrammierung und Spielgrafik: Omega · Assembler-Routinen: Godot · Map-Routine: 1570 · Bonusbilder: Lynx · Musik: Volkslieder",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Rumpelkammer",
+      "contribution": 38,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}
