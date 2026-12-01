@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "be324127ff4fee3ef3fece5d497252b50066c3c5",
+  "md5": "28b8e2ab6a6b08d91d75a585bf420f96",
+  "crc32": "1f0bd358",
+  "size": 65728,
+  "format": "CRT",
+  "files": [
+    "luftkutsche.crt"
+  ],
+  "title": "Fledermanns Luftkutsche",
+  "year": "2026",
+  "publisher": "Retro-Modern",
+  "developer": "Retro-Modern (SanstarR)",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Schattenfels, 1886: Professor Fledermann hat eine Kutsche gebaut, die mit Dampf fliegt, und betreibt damit ein Lufttaxi über den Dächern der Stadt. Fahrgäste warten auf nummerierten Landeplätzen und rufen ihr Ziel; man landet neben ihnen, bringt sie ans Ziel und kassiert Fahrgeld und Trinkgeld, das mit jeder Sekunde sinkt. Landen heißt sanft aufsetzen: Zu schnelles Aufsetzen oder das Wegstoßen eines Fahrgasts kostet eine Kutsche. Der Dampfkessel braucht Kohle und Wasser aus der Werkstatt; steigt der Druck zu hoch, pfeift das Ventil und schubst die Kutsche nach oben. Dazu kommen Fledermäuse auf festen Bahnen, Wind und Rauch. Sind alle Fahrgäste eines Bildschirms abgeliefert, öffnet sich die Ausfahrt zum nächsten; die Tour hat fünf Bildschirme.\n\nJoystick in Port 2: Hoch gibt Dampf, links/rechts feuern die Seitendüsen, Feuer startet. Man beginnt mit drei Kutschen, alle 100 Taler kommt eine dazu (höchstens neun). Mit Sprachausgabe und eigener SID-Musik; Online-Bestenliste per WiC64 oder Ultimate 64. Version 1.2 (deutsch) als PRG, D64 und Magic-Desk-Modul.\n\nVon Retro-Modern (SanstarR), 2026.",
+  "texts": {
+    "de": "Schattenfels, 1886: Professor Fledermann hat eine Kutsche gebaut, die mit Dampf fliegt, und betreibt damit ein Lufttaxi über den Dächern der Stadt. Fahrgäste warten auf nummerierten Landeplätzen und rufen ihr Ziel; man landet neben ihnen, bringt sie ans Ziel und kassiert Fahrgeld und Trinkgeld, das mit jeder Sekunde sinkt. Landen heißt sanft aufsetzen: Zu schnelles Aufsetzen oder das Wegstoßen eines Fahrgasts kostet eine Kutsche. Der Dampfkessel braucht Kohle und Wasser aus der Werkstatt; steigt der Druck zu hoch, pfeift das Ventil und schubst die Kutsche nach oben. Dazu kommen Fledermäuse auf festen Bahnen, Wind und Rauch. Sind alle Fahrgäste eines Bildschirms abgeliefert, öffnet sich die Ausfahrt zum nächsten; die Tour hat fünf Bildschirme.\n\nJoystick in Port 2: Hoch gibt Dampf, links/rechts feuern die Seitendüsen, Feuer startet. Man beginnt mit drei Kutschen, alle 100 Taler kommt eine dazu (höchstens neun). Mit Sprachausgabe und eigener SID-Musik; Online-Bestenliste per WiC64 oder Ultimate 64. Version 1.2 (deutsch) als PRG, D64 und Magic-Desk-Modul.\n\nVon Retro-Modern (SanstarR), 2026.",
+    "en": "Schattenfels, 1886: Professor Fledermann has built a coach that flies on steam and runs an air taxi above the rooftops. Passengers wait on numbered landing pads and call out their destination; you land next to them, take them to their stop and collect fare plus a tip that shrinks every second. Landing means touching down gently: setting down too hard or shoving a passenger off the pad costs a coach. The boiler needs coal and water from the workshop; if the pressure climbs too high the valve whistles and kicks the coach upwards. There are also bats on fixed paths, wind and chimney smoke. Once all passengers on a screen are delivered, the exit to the next one opens; the tour has five screens.\n\nJoystick in port 2: up gives steam, left/right fire the side jets, fire starts. You begin with three coaches and get one more for every 100 thalers (nine at most). It has speech and its own SID music; an online high score list works with a WiC64 or an Ultimate 64. Version 1.2 (German) as PRG, D64 and Magic Desk cartridge.\n\nBy Retro-Modern (SanstarR), 2026."
+  },
+  "images": {
+    "ss": "images/a9/a9fd4d46391fa5c2108d23103aa36ff0af052560.png",
+    "sstitle": "images/6c/6c48f964136f9f222684df4584db2635c94564a3.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

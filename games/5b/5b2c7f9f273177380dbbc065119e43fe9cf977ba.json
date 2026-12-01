@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5b2c7f9f273177380dbbc065119e43fe9cf977ba",
+  "md5": "aa3f92c1444ce825383e168165f8db6d",
+  "crc32": "b8bec8d1",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "astrid_the_vampire.d64"
+  ],
+  "title": "Astrid the Vampire – The Prophecy of Blood",
+  "year": "2026",
+  "publisher": "DR-Soft retro game development (Dino Russo)",
+  "developer": "DR-Soft retro game development (Dino Russo)",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Astrid the Vampire ist ein Action-Adventure, in dem die Vampirin Astrid durch die Verfluchten Lande zieht, um eine Prophezeiung abzuwenden: Wenn der Blutmond aufgeht, bricht das Siegel der Toten und die Toten steigen aus den Gräbern. Sieben Hinweise sind in Hütten, Ruinen und Herrenhäusern verborgen; wer alle hat, kommt in das Rabenanwesen, wo der Nekromant in der Gruft wartet. Die Welt umfasst 36 Bildschirme in vier Landschaftsarten, und der Tag wechselt zwischen Nacht, Dämmerung und Tag. Nachts ist Astrid stark, tagsüber verbrennt sie in der Sonne und muss in Gebäuden Schutz suchen. Blut gewinnt sie von Feinden, Tieren und Menschen, die sie mit ihrem Blick hypnotisiert und dann beißt.\n\nGesteuert wird mit dem Joystick in Port 2 oder mit W, A, S, D; Feuer bzw. Leertaste dient für Schwerthieb, Gespräche, Truhen, Türen und den Biss. P pausiert, M schaltet die Musik um. Im Titelmenü lässt sich die Sprache zwischen Englisch (Standard) und Italienisch umschalten. Das Spiel liegt als D64 und als einzelne PRG-Datei vor; itch.io führt es als in Entwicklung.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+  "texts": {
+    "de": "Astrid the Vampire ist ein Action-Adventure, in dem die Vampirin Astrid durch die Verfluchten Lande zieht, um eine Prophezeiung abzuwenden: Wenn der Blutmond aufgeht, bricht das Siegel der Toten und die Toten steigen aus den Gräbern. Sieben Hinweise sind in Hütten, Ruinen und Herrenhäusern verborgen; wer alle hat, kommt in das Rabenanwesen, wo der Nekromant in der Gruft wartet. Die Welt umfasst 36 Bildschirme in vier Landschaftsarten, und der Tag wechselt zwischen Nacht, Dämmerung und Tag. Nachts ist Astrid stark, tagsüber verbrennt sie in der Sonne und muss in Gebäuden Schutz suchen. Blut gewinnt sie von Feinden, Tieren und Menschen, die sie mit ihrem Blick hypnotisiert und dann beißt.\n\nGesteuert wird mit dem Joystick in Port 2 oder mit W, A, S, D; Feuer bzw. Leertaste dient für Schwerthieb, Gespräche, Truhen, Türen und den Biss. P pausiert, M schaltet die Musik um. Im Titelmenü lässt sich die Sprache zwischen Englisch (Standard) und Italienisch umschalten. Das Spiel liegt als D64 und als einzelne PRG-Datei vor; itch.io führt es als in Entwicklung.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+    "en": "Astrid the Vampire is an action-adventure in which the vampire Astrid roams the Cursed Lands to stop a prophecy: when the Blood Moon rises, the Seal of the Dead breaks and the dead leave their graves. Seven clues are hidden in huts, ruins and manors; whoever holds all of them can enter Raven Manor, where the Necromancer waits in the crypt. The world has 36 screens in four types of landscape, and the time of day cycles through night, dawn/dusk and day. At night Astrid is strong; by day the sun burns her and she has to shelter inside buildings. She gains blood from enemies, animals and humans whom she hypnotises with her gaze and then bites.\n\nIt is controlled with a joystick in port 2 or with W, A, S, D; fire or space is used for sword strikes, talking, chests, doors and the bite. P pauses and M toggles the music. The title menu switches the language between English (default) and Italian. The game comes as a D64 and as a single PRG file; itch.io lists it as in development.\n\nBy DR-Soft retro game development (Dino Russo), 2026."
+  },
+  "images": {
+    "ss": "images/b8/b8b86d9286f3b3a1cea3a5a8f64ee76704d8f49d.png",
+    "sstitle": "images/b3/b33a07ef67168a3a948983759cd6245d7a1fcda5.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

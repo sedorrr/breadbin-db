@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "f5c271bdcbd0221ef6877ed0a53b51c980060ea1",
+  "md5": "8ffdb414f7f0ffd001a63d4cd11a8bcf",
+  "crc32": "aa6a3d20",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "blackwood.d64"
+  ],
+  "title": "Blackwood",
+  "year": "2026",
+  "publisher": "DR-Soft retro game development (Dino Russo)",
+  "developer": "DR-Soft retro game development (Dino Russo)",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Blackwood ist ein Detektivspiel mit mehrfarbigen Sprites, animiertem Titelbild und SID-Musik. Als Inspektor Fox hat man drei Stunden Spielzeit, um einen Mörder zu finden: In der Nacht des 21. November wurde Graf Edward Blackwood um 21:40 Uhr im Salon seines Anwesens vergiftet, um 01:00 Uhr trifft die Polizei ein. Bis dahin ist das Haus abgeriegelt, mit vier Verdächtigen darin – Gräfin Viola, dem Butler Bruno, dem Hausarzt Dr. Ferri und Lia, der rothaarigen Nichte. Jeder Gegenstand von Bedeutung weist auf genau eine Person; wer der Täter ist, wird bei jedem neuen Fall zufällig bestimmt.\n\nDas Haus hat elf Räume auf zwei Etagen, acht Gegenstände mit möglichem Hinweis (sechs echte, zwei falsche Fährten) und 26 Atmosphäre-Objekte zum Untersuchen. Es gibt ein Notizbuch (N), eine grafische Karte (M) und eine Uhr von 22:00 bis 01:00. Fünf SID-Stücke begleiten das Spiel; F1 schaltet die Musik ab. Sprache: Englisch, Italienisch im Menü wählbar. Die Disk ist mehrteilig und wird mit LOAD\"*\",8,1 gestartet.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+  "texts": {
+    "de": "Blackwood ist ein Detektivspiel mit mehrfarbigen Sprites, animiertem Titelbild und SID-Musik. Als Inspektor Fox hat man drei Stunden Spielzeit, um einen Mörder zu finden: In der Nacht des 21. November wurde Graf Edward Blackwood um 21:40 Uhr im Salon seines Anwesens vergiftet, um 01:00 Uhr trifft die Polizei ein. Bis dahin ist das Haus abgeriegelt, mit vier Verdächtigen darin – Gräfin Viola, dem Butler Bruno, dem Hausarzt Dr. Ferri und Lia, der rothaarigen Nichte. Jeder Gegenstand von Bedeutung weist auf genau eine Person; wer der Täter ist, wird bei jedem neuen Fall zufällig bestimmt.\n\nDas Haus hat elf Räume auf zwei Etagen, acht Gegenstände mit möglichem Hinweis (sechs echte, zwei falsche Fährten) und 26 Atmosphäre-Objekte zum Untersuchen. Es gibt ein Notizbuch (N), eine grafische Karte (M) und eine Uhr von 22:00 bis 01:00. Fünf SID-Stücke begleiten das Spiel; F1 schaltet die Musik ab. Sprache: Englisch, Italienisch im Menü wählbar. Die Disk ist mehrteilig und wird mit LOAD\"*\",8,1 gestartet.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+    "en": "Blackwood is a detective game with multicolour sprites, an animated title screen and SID music. As Inspector Fox you have three hours of game time to find a killer: on the night of 21 November, Count Edward Blackwood was poisoned at 21:40 in the Parlour of his manor, and the police arrive at 01:00. Until then the house is sealed, with four suspects inside – Countess Viola, Bruno the butler, Dr. Ferri the family doctor and Lia, the red-haired niece. Every object that matters points to exactly one of them; the culprit is chosen at random for each new case.\n\nThe house has eleven rooms on two floors, eight objects that can hold a clue (six real, two red herrings) and 26 atmosphere objects to examine. There is a notebook (N), a graphic map (M) and a clock running from 22:00 to 01:00. Five SID tunes accompany the game; F1 turns the music off. Languages: English, with Italian selectable in the menu. The disk is multi-load and starts with LOAD\"*\",8,1.\n\nBy DR-Soft retro game development (Dino Russo), 2026."
+  },
+  "images": {
+    "sstitle": "images/a2/a2fb22981ae6641e13277e94d733e0f25a750529.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

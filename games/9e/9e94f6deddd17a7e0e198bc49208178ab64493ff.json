@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "9e94f6deddd17a7e0e198bc49208178ab64493ff",
+  "md5": "d651d162d4ccdc0299e80351df2dedc8",
+  "crc32": "c05c1781",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Eyes (NTSC-PAL) (1.0).d64"
+  ],
+  "title": "Eyes",
+  "year": "2026",
+  "publisher": "Dunkle Games",
+  "developer": "Dunkle Games",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1-2",
+  "synopsis": "Eyes ist eine C64-Umsetzung des Arcade-Spiels „Eyes“ von Digitrex Techstar aus dem Jahr 1982. Gespielt wird in einem Labyrinth, in dem man Punkte sammelt und Gegnern ausweichen muss. Das Spiel zählt auch die Zeit: Für jede Sekunde, die man überlebt, gibt es 50 Punkte („Stay Alive Score“), alle 50 000 Punkte einen Bonus. Eine Punktetabelle auf dem Titelbild zeigt, wie die Werte in acht Stufen steigen (von 100 auf 1000 bis 800 auf 2750).\n\nEs gibt einen Ein- und einen Zwei-Spieler-Modus, der Start erfolgt mit Feuer. Die zehn besten Ergebnisse stehen in einer Ruhmeshalle, in die man seine Initialen einträgt; sie wird auf der Diskette gespeichert (Datei EYES.HS.A) und kann gedruckt werden. Die Diskette enthält die Fassung 1.0 für NTSC und PAL.\n\nVon Dunkle Games, 2026; Vorlage: Digitrex Techstar, 1982.",
+  "texts": {
+    "de": "Eyes ist eine C64-Umsetzung des Arcade-Spiels „Eyes“ von Digitrex Techstar aus dem Jahr 1982. Gespielt wird in einem Labyrinth, in dem man Punkte sammelt und Gegnern ausweichen muss. Das Spiel zählt auch die Zeit: Für jede Sekunde, die man überlebt, gibt es 50 Punkte („Stay Alive Score“), alle 50 000 Punkte einen Bonus. Eine Punktetabelle auf dem Titelbild zeigt, wie die Werte in acht Stufen steigen (von 100 auf 1000 bis 800 auf 2750).\n\nEs gibt einen Ein- und einen Zwei-Spieler-Modus, der Start erfolgt mit Feuer. Die zehn besten Ergebnisse stehen in einer Ruhmeshalle, in die man seine Initialen einträgt; sie wird auf der Diskette gespeichert (Datei EYES.HS.A) und kann gedruckt werden. Die Diskette enthält die Fassung 1.0 für NTSC und PAL.\n\nVon Dunkle Games, 2026; Vorlage: Digitrex Techstar, 1982.",
+    "en": "Eyes is a C64 conversion of the 1982 arcade game \"Eyes\" by Digitrex Techstar. It is played in a maze where you collect dots and have to avoid enemies. The game also counts time: every second survived is worth 50 points (\"Stay Alive Score\"), with a bonus every 50,000 points. A score table on the title screen shows how the values rise in eight steps (from 100 per 1000 up to 800 per 2750).\n\nThere is a one-player and a two-player mode; the game starts with fire. The top ten results are kept in a hall of fame where you enter your initials; it is saved on the disk (file EYES.HS.A) and can be printed. The disk contains version 1.0 for NTSC and PAL.\n\nBy Dunkle Games, 2026; original game: Digitrex Techstar, 1982."
+  },
+  "images": {
+    "sstitle": "images/47/471d67343c5200fa5d05bed9b9038494307b817d.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "bc4a239268ca71a2fc78326ff042df95428cc2f2",
+  "md5": "d65ee6fd4643f46afc4c46c051419766",
+  "crc32": "1c19761c",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "TheCastleMystery.d64"
+  ],
+  "title": "The Castle Mystery",
+  "year": "2026",
+  "publisher": "DR-Soft retro game development (Dino Russo)",
+  "developer": "DR-Soft retro game development (Dino Russo)",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "The Castle Mystery ist ein in 6502-Assembler geschriebenes Detektivspiel mit isometrischer 2,5D-Ansicht. Als Inspektor Wiggins ermittelt man auf Schloss Roccaforte: In einer stürmischen Nacht wurde Lord Hartley in seinem Arbeitszimmer ermordet. Man durchsucht 51 Räume, sammelt 30 Gegenstände – echte Beweise und falsche Fährten –, befragt 12 Figuren, die auf einer Route durch das Schloss laufen, und muss am Ende Täter, Tatwaffe und Beweis benennen. Drei Beschuldigungen sind erlaubt; nach der dritten falschen ist der Fall abgeschlossen. Eine Uhr zählt die Zeit, die auf dem Siegesbild mit einer Gefängnisszene angezeigt wird. Die Geheimkammer ist verschlossen und braucht den Silberschlüssel aus der Sakristei.\n\nWer einen Gegenstand besitzt, hört von der zugehörigen Figur einen Kommentar zur Spur. Steuerung: Joystick in Port 2 oder W, A, S, D; Feuer oder Leertaste zum Aufnehmen, Sprechen und Untersuchen; Return oder I öffnet das Menü (Inventar, Verdächtige, Karte, Anklage, Hilfe), M die Schlosskarte, N oder F1 schaltet die Musik. Englisch oder Italienisch wählt man im Titelmenü.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+  "texts": {
+    "de": "The Castle Mystery ist ein in 6502-Assembler geschriebenes Detektivspiel mit isometrischer 2,5D-Ansicht. Als Inspektor Wiggins ermittelt man auf Schloss Roccaforte: In einer stürmischen Nacht wurde Lord Hartley in seinem Arbeitszimmer ermordet. Man durchsucht 51 Räume, sammelt 30 Gegenstände – echte Beweise und falsche Fährten –, befragt 12 Figuren, die auf einer Route durch das Schloss laufen, und muss am Ende Täter, Tatwaffe und Beweis benennen. Drei Beschuldigungen sind erlaubt; nach der dritten falschen ist der Fall abgeschlossen. Eine Uhr zählt die Zeit, die auf dem Siegesbild mit einer Gefängnisszene angezeigt wird. Die Geheimkammer ist verschlossen und braucht den Silberschlüssel aus der Sakristei.\n\nWer einen Gegenstand besitzt, hört von der zugehörigen Figur einen Kommentar zur Spur. Steuerung: Joystick in Port 2 oder W, A, S, D; Feuer oder Leertaste zum Aufnehmen, Sprechen und Untersuchen; Return oder I öffnet das Menü (Inventar, Verdächtige, Karte, Anklage, Hilfe), M die Schlosskarte, N oder F1 schaltet die Musik. Englisch oder Italienisch wählt man im Titelmenü.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+    "en": "The Castle Mystery is a detective game written in 6502 assembly with an isometric 2.5D view. As Inspector Wiggins you investigate at Roccaforte castle, where Lord Hartley was murdered in his study on a stormy night. You search 51 rooms, collect 30 objects – real evidence and red herrings –, question 12 characters who walk a route through the castle, and in the end must name the killer, the weapon and the proof. Three accusations are allowed; after the third wrong one the case is closed. A timer counts the time, which is shown on the victory screen with a prison scene. The Secret Chamber is locked and needs the silver key from the Sacristy.\n\nIf you carry an object, the matching character comments on the clue. Controls: joystick in port 2 or W, A, S, D; fire or space to pick up, talk and examine; Return or I opens the menu (inventory, suspects, map, accuse, help), M the castle map, N or F1 toggles music. English or Italian is chosen in the title menu.\n\nBy DR-Soft retro game development (Dino Russo), 2026."
+  },
+  "images": {
+    "ss": "images/19/19117ee03d814f15092b5e1c8ed986136057ed89.png",
+    "sstitle": "images/9b/9b4e4e401ab8b1903b9512f1ce4bfba227ec8c13.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

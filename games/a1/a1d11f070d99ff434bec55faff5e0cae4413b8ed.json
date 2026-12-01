@@ -17,9 +17,9 @@
     "Action / Labyrinth"
   ],
   "players": "1-2",
-  "synopsis": "Ein Luftschiff fliegt durch ein verzweigtes Höhlensystem, weicht feindlichen Zeppelinen aus oder schießt sie ab, sammelt Schlüssel und TNT und schaltet Verteidigungsanlagen über Schalter ab. Wandberührungen kosten ein Leben; zwei Spieler können gleichzeitig spielen.\n\nUmbau von CrystalCT (Juni 2023): Der zweite Feuerknopf startet das Spiel (im Original über die Funktionstasten), damit es ohne Tastatur auskommt. Magic-Desk-Modul (64 KB) mit Startmenü, C64GS-tauglich. Der zweite Knopf wird nach C64GS-Art über die POTX-Leitung (Pin 9) gelesen, ein dritter über POTY (Pin 5); nötig ist also ein entsprechend belegter Joystick oder ein Pad-Adapter (z. B. Cheetah Annihilator, crystalcts 5+1-Knopf-Joystick oder Sega-/SNES-Pad-Adapter). Mit einem normalen Ein-Knopf-Joystick bleibt das Spiel wie gewohnt spielbar.\n\nOriginal: David Barbour (Junglevision / Synapse Software, 1984) · Umbau: CrystalCT",
+  "synopsis": "Ein Luftschiff fliegt durch ein verzweigtes Höhlensystem, weicht feindlichen Zeppelinen aus oder schießt sie ab, sammelt Schlüssel und TNT und schaltet Verteidigungsanlagen über Schalter ab. Wandberührungen kosten ein Leben; zwei Spieler können gleichzeitig spielen.\n\nUmbau von CrystalCT (Juni 2023): Der zweite Feuerknopf startet das Spiel (im Original über die Funktionstasten), damit es ohne Tastatur auskommt. Magic-Desk-Modul (64 KB) mit Startmenü, C64GS-tauglich. Der zweite Knopf wird nach C64GS-Art über die POTX-Leitung (Pin 9) gelesen, ein dritter über POTY (Pin 5); nötig ist also ein entsprechend belegter Joystick oder ein Pad-Adapter (z. B. Cheetah Annihilator, crystalcts 5+1-Knopf-Joystick oder Sega-/SNES-Pad-Adapter). Mit einem normalen Single-Button-Joystick bleibt das Spiel wie gewohnt spielbar.\n\nOriginal: David Barbour (Junglevision / Synapse Software, 1984) · Umbau: CrystalCT",
   "texts": {
-    "de": "Ein Luftschiff fliegt durch ein verzweigtes Höhlensystem, weicht feindlichen Zeppelinen aus oder schießt sie ab, sammelt Schlüssel und TNT und schaltet Verteidigungsanlagen über Schalter ab. Wandberührungen kosten ein Leben; zwei Spieler können gleichzeitig spielen.\n\nUmbau von CrystalCT (Juni 2023): Der zweite Feuerknopf startet das Spiel (im Original über die Funktionstasten), damit es ohne Tastatur auskommt. Magic-Desk-Modul (64 KB) mit Startmenü, C64GS-tauglich. Der zweite Knopf wird nach C64GS-Art über die POTX-Leitung (Pin 9) gelesen, ein dritter über POTY (Pin 5); nötig ist also ein entsprechend belegter Joystick oder ein Pad-Adapter (z. B. Cheetah Annihilator, crystalcts 5+1-Knopf-Joystick oder Sega-/SNES-Pad-Adapter). Mit einem normalen Ein-Knopf-Joystick bleibt das Spiel wie gewohnt spielbar.\n\nOriginal: David Barbour (Junglevision / Synapse Software, 1984) · Umbau: CrystalCT",
+    "de": "Ein Luftschiff fliegt durch ein verzweigtes Höhlensystem, weicht feindlichen Zeppelinen aus oder schießt sie ab, sammelt Schlüssel und TNT und schaltet Verteidigungsanlagen über Schalter ab. Wandberührungen kosten ein Leben; zwei Spieler können gleichzeitig spielen.\n\nUmbau von CrystalCT (Juni 2023): Der zweite Feuerknopf startet das Spiel (im Original über die Funktionstasten), damit es ohne Tastatur auskommt. Magic-Desk-Modul (64 KB) mit Startmenü, C64GS-tauglich. Der zweite Knopf wird nach C64GS-Art über die POTX-Leitung (Pin 9) gelesen, ein dritter über POTY (Pin 5); nötig ist also ein entsprechend belegter Joystick oder ein Pad-Adapter (z. B. Cheetah Annihilator, crystalcts 5+1-Knopf-Joystick oder Sega-/SNES-Pad-Adapter). Mit einem normalen Single-Button-Joystick bleibt das Spiel wie gewohnt spielbar.\n\nOriginal: David Barbour (Junglevision / Synapse Software, 1984) · Umbau: CrystalCT",
     "en": "An airship flies through a branching cave system, dodges or shoots down enemy zeppelins, collects keys and TNT and disables defence installations via switches. Touching a wall costs a life; two players can play simultaneously.\n\nConversion by CrystalCT (June 2023): the second fire button starts the game (in the original via the function keys), so that it needs no keyboard. Magic Desk cartridge (64 KB) with start menu, C64GS-compatible. The second button is read C64GS-style via the POTX line (pin 9), a third via POTY (pin 5); a correspondingly wired joystick or a pad adapter is therefore required (e.g. Cheetah Annihilator, crystalct's 5+1-button joystick or a Sega/SNES pad adapter). With a normal one-button joystick the game remains playable as usual.\n\nOriginal: David Barbour (Junglevision / Synapse Software, 1984) · Conversion: CrystalCT"
   },
   "images": {
@@ -36,6 +36,12 @@
       "date": "2026-11-09",
       "by": "Breadbin",
       "contribution": 9,
+      "action": "changed"
+    },
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
       "action": "changed"
     }
   ]

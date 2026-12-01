@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6058c357412dd3f7e7d82e30bb6d6eae828d5185",
+  "md5": "1300c8e833aac1595ab8af4648804bdf",
+  "crc32": "c3ceab5f",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "moon-patrol-c64-v1.1.d64"
+  ],
+  "title": "Moon Patrol 64",
+  "year": "2026",
+  "publisher": "Realite",
+  "developer": "Realite",
+  "genres": [
+    "Arcade",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Moon Patrol 64 ist eine inoffizielle Neuumsetzung des Irem-Automaten „Moon Patrol“ (1982). Man fährt mit einem Mondfahrzeug über die Oberfläche, springt über Krater, weicht Bomben aus und schießt auf Ufos. Das Fahrzeug hat animierte Räder und kann nach vorn und nach oben feuern. Es gibt Felsen, gegnerische Fahrzeuge und Ufo-Formationen, mehrschichtig scrollende Landschaften, SID-Musik, Kontrollpunkte und eine Bestenliste mit Initialen, die nur während der Sitzung erhalten bleibt.\n\nGesteuert wird mit dem Joystick in Port 2: links/rechts fahren, oben springen, Feuer startet das Spiel und schießt. Das Spiel erkennt PAL und NTSC selbst. Die Diskettenfassung zeigt beim Laden ein zeilenweise aufgebautes Bild und eine SID-Bearbeitung der Moon-Patrol-Melodie. Die Fassung 1.1 behebt Fehler, die nur auf NTSC-Geräten auftraten.\n\nVon Realite, 2026; Vorlage: Moon Patrol, Irem, 1982.",
+  "texts": {
+    "de": "Moon Patrol 64 ist eine inoffizielle Neuumsetzung des Irem-Automaten „Moon Patrol“ (1982). Man fährt mit einem Mondfahrzeug über die Oberfläche, springt über Krater, weicht Bomben aus und schießt auf Ufos. Das Fahrzeug hat animierte Räder und kann nach vorn und nach oben feuern. Es gibt Felsen, gegnerische Fahrzeuge und Ufo-Formationen, mehrschichtig scrollende Landschaften, SID-Musik, Kontrollpunkte und eine Bestenliste mit Initialen, die nur während der Sitzung erhalten bleibt.\n\nGesteuert wird mit dem Joystick in Port 2: links/rechts fahren, oben springen, Feuer startet das Spiel und schießt. Das Spiel erkennt PAL und NTSC selbst. Die Diskettenfassung zeigt beim Laden ein zeilenweise aufgebautes Bild und eine SID-Bearbeitung der Moon-Patrol-Melodie. Die Fassung 1.1 behebt Fehler, die nur auf NTSC-Geräten auftraten.\n\nVon Realite, 2026; Vorlage: Moon Patrol, Irem, 1982.",
+    "en": "Moon Patrol 64 is an unofficial recreation of Irem's arcade game \"Moon Patrol\" (1982). You drive a lunar rover across the surface, jump over craters, dodge bombs and shoot at UFOs. The rover has animated wheels and can fire forwards and upwards. There are rocks, enemy vehicles and UFO formations, layered scrolling landscapes, SID music, checkpoints and a high-score table with initials that is kept only during the session.\n\nIt is controlled with a joystick in port 2: left/right to drive, up to jump, fire starts the game and shoots. The game detects PAL and NTSC by itself. The disk version shows a picture built up row by row while loading, along with a SID arrangement of the Moon Patrol melody. Version 1.1 fixes glitches that only occurred on NTSC hardware.\n\nBy Realite, 2026; original: Moon Patrol, Irem, 1982."
+  },
+  "images": {
+    "sstitle": "images/6e/6e956188122c9576afa24b5c1d5b955a65139cd0.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

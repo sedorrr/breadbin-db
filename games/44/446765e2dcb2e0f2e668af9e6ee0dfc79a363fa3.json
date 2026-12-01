@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "446765e2dcb2e0f2e668af9e6ee0dfc79a363fa3",
+  "md5": "7ffa5c02e3bf4a74ce99db9a50491ce4",
+  "crc32": "0108edca",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "roboquest64.d64"
+  ],
+  "title": "Robo-Quest 64 – Cyber Edition",
+  "year": "2026",
+  "publisher": "DR-Soft retro game development (Dino Russo)",
+  "developer": "DR-Soft retro game development (Dino Russo)",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Robo-Quest 64 – Cyber Edition ist ein Plattformspiel im Stil der Heimcomputerspiele der Achtziger. Ein kleiner Cyber-Roboter wird durch 16 von Hand gebaute Stufen geführt, die erste ist die Cyber Foundry. In jeder Stufe sammelt er alle Edelsteine ein, wodurch das Ausgangsportal freigeschaltet wird; unterwegs drohen patrouillierende Roboter, Stacheln und brodelnde Lava. Das Spiel zeigt mehrere Sprites gleichzeitig und hat eine SID-Musik.\n\nSteuerung: Joystick in Port 2 oder W, A, S, D, Springen mit Leertaste; Feuer oder Leertaste startet das Spiel, M schaltet die Musik jederzeit um. Es gibt eine D64 und eine PRG-Datei; auf itch ist das Spiel als in Entwicklung geführt.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+  "texts": {
+    "de": "Robo-Quest 64 – Cyber Edition ist ein Plattformspiel im Stil der Heimcomputerspiele der Achtziger. Ein kleiner Cyber-Roboter wird durch 16 von Hand gebaute Stufen geführt, die erste ist die Cyber Foundry. In jeder Stufe sammelt er alle Edelsteine ein, wodurch das Ausgangsportal freigeschaltet wird; unterwegs drohen patrouillierende Roboter, Stacheln und brodelnde Lava. Das Spiel zeigt mehrere Sprites gleichzeitig und hat eine SID-Musik.\n\nSteuerung: Joystick in Port 2 oder W, A, S, D, Springen mit Leertaste; Feuer oder Leertaste startet das Spiel, M schaltet die Musik jederzeit um. Es gibt eine D64 und eine PRG-Datei; auf itch ist das Spiel als in Entwicklung geführt.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+    "en": "Robo-Quest 64 – Cyber Edition is a platform game in the style of 1980s home-computer games. A small cyber-robot is guided through 16 hand-built levels, the first being the Cyber Foundry. In each level it collects all the gems, which unlocks the exit portal; patrolling bots, spikes and bubbling lava are the dangers on the way. Several sprites are on screen at once, and there is SID music.\n\nControls: joystick in port 2 or W, A, S, D, with space to jump; fire or space starts the game, and M toggles the music at any time. There is a D64 and a PRG file; on itch the game is listed as in development.\n\nBy DR-Soft retro game development (Dino Russo), 2026."
+  },
+  "images": {
+    "ss": "images/20/20f375da715c311c690f63524f01d57f1ab919e3.png",
+    "sstitle": "images/b4/b4b98ac8c451248aee9390f6238834d4ddc26e00.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

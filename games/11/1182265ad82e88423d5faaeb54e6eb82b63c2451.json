@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "1182265ad82e88423d5faaeb54e6eb82b63c2451",
+  "md5": "71d6e7a44efa73ca7264a144ee68662c",
+  "crc32": "0ea7db08",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "The_Mystery_of_the_Abbey.d64"
+  ],
+  "title": "The Mystery of the Abbey",
+  "year": "2026",
+  "publisher": "DR-Soft retro game development (Dino Russo)",
+  "developer": "DR-Soft retro game development (Dino Russo)",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "The Mystery of the Abbey ist ein in 6502-Assembler geschriebenes Action-Adventure nach dem Romanstoff „Der Name der Rose“. Man führt Bruder William von Baskerville, begleitet vom Novizen Adso, im Jahr 1327 durch eine Benediktinerabtei im Gebirge. Über sieben Tage durchsucht man die 20 Räume der Abtei – Bibliothek, Skriptorium, Zellen, Krypta, Kirche, Kreuzgang, Küche, Refektorium und weitere –, sammelt die für den Tag nötigen Gegenstände, weicht den Wesen in den Gängen aus oder kämpft gegen sie und muss vor Tagesende den verlangten Ort erreichen. Am Ende steht der Brand der Bibliothek und der blinde Mönch Jorge.\n\nDie Ansicht ist schräg von oben, jeder Tag beginnt mit einem Bitmap-Bild und der Aufgabe; die Kopfzeile zeigt Obsequium, Tag, Gebetsstunde, Raum und Punkte. Fällt das Obsequium auf null, wird William aus der Abtei verwiesen. Brot und Wein füllen es auf. Joystick in Port 2 oder W, A, S, D, Feuer oder Leertaste für den Stabschlag, M schaltet die Musik. Start mit LOAD\"ABBEY\",8,1; Englisch oder Italienisch wählt man nach dem Titelbild.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+  "texts": {
+    "de": "The Mystery of the Abbey ist ein in 6502-Assembler geschriebenes Action-Adventure nach dem Romanstoff „Der Name der Rose“. Man führt Bruder William von Baskerville, begleitet vom Novizen Adso, im Jahr 1327 durch eine Benediktinerabtei im Gebirge. Über sieben Tage durchsucht man die 20 Räume der Abtei – Bibliothek, Skriptorium, Zellen, Krypta, Kirche, Kreuzgang, Küche, Refektorium und weitere –, sammelt die für den Tag nötigen Gegenstände, weicht den Wesen in den Gängen aus oder kämpft gegen sie und muss vor Tagesende den verlangten Ort erreichen. Am Ende steht der Brand der Bibliothek und der blinde Mönch Jorge.\n\nDie Ansicht ist schräg von oben, jeder Tag beginnt mit einem Bitmap-Bild und der Aufgabe; die Kopfzeile zeigt Obsequium, Tag, Gebetsstunde, Raum und Punkte. Fällt das Obsequium auf null, wird William aus der Abtei verwiesen. Brot und Wein füllen es auf. Joystick in Port 2 oder W, A, S, D, Feuer oder Leertaste für den Stabschlag, M schaltet die Musik. Start mit LOAD\"ABBEY\",8,1; Englisch oder Italienisch wählt man nach dem Titelbild.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+    "en": "The Mystery of the Abbey is an action-adventure written entirely in 6502 assembly, based on the story of \"The Name of the Rose\". In the year 1327 you guide Brother William of Baskerville, followed by his novice Adso, through a Benedictine abbey in the mountains. Over seven days you search the abbey's 20 rooms – library, scriptorium, cells, crypt, church, cloisters, kitchen, refectory and more –, collect the objects each day requires, avoid or fight the creatures in the corridors and must reach the requested place before the day ends. The finale is the burning of the library and the blind monk Jorge.\n\nThe view is oblique from above; each day opens with a bitmap picture and the objective, and the top bar shows Obsequium, day, canonical hour, room and score. If Obsequium drops to zero, William is expelled from the abbey; bread and wine restore it. Controls: joystick in port 2 or W, A, S, D, fire or space for the staff strike, M toggles music. Start with LOAD\"ABBEY\",8,1; English or Italian is chosen after the title picture.\n\nBy DR-Soft retro game development (Dino Russo), 2026."
+  },
+  "images": {
+    "sstitle": "images/7c/7c888242ebc4718734ac51dae32bc75a9d8fde19.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

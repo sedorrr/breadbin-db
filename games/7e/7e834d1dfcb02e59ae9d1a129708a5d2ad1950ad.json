@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7e834d1dfcb02e59ae9d1a129708a5d2ad1950ad",
+  "md5": "03ac470809aec3df1af7ecdb63101729",
+  "crc32": "216fe1c8",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "dnave64_pal.d64"
+  ],
+  "title": "Drean Nave 64",
+  "year": "2026",
+  "publisher": "Drean64",
+  "developer": "Drean64",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Drean Nave 64 ist eine C64-Umsetzung des Arcade-Spiels „NAVE“, ein Weltraum-Shoot'em-Up, das sich lose am Original orientiert. Man kämpft gegen feindliche Schiffe, sammelt Boni ein, besiegt Endgegner und versucht, mit seiner Punktzahl in die Top 10 zu kommen. Der Autor führt auf der Seite zwei Rekordhalter mit Namen und Punktzahlen auf.\n\nDas Spiel lässt sich waagerecht oder senkrecht spielen: waagerecht mit den Tasten R, D, F, G und Z (Feuer), senkrecht mit gedrehtem Bildschirm und den Tasten U, H, J, K und P (Feuer) oder mit dem Joystick in Port 2. Es gibt je eine Diskette für PAL und NTSC; geladen wird mit LOAD\"*\",8,1.\n\nVon Drean64, 2026.",
+  "texts": {
+    "de": "Drean Nave 64 ist eine C64-Umsetzung des Arcade-Spiels „NAVE“, ein Weltraum-Shoot'em-Up, das sich lose am Original orientiert. Man kämpft gegen feindliche Schiffe, sammelt Boni ein, besiegt Endgegner und versucht, mit seiner Punktzahl in die Top 10 zu kommen. Der Autor führt auf der Seite zwei Rekordhalter mit Namen und Punktzahlen auf.\n\nDas Spiel lässt sich waagerecht oder senkrecht spielen: waagerecht mit den Tasten R, D, F, G und Z (Feuer), senkrecht mit gedrehtem Bildschirm und den Tasten U, H, J, K und P (Feuer) oder mit dem Joystick in Port 2. Es gibt je eine Diskette für PAL und NTSC; geladen wird mit LOAD\"*\",8,1.\n\nVon Drean64, 2026.",
+    "en": "Drean Nave 64 is a C64 conversion of the arcade game \"NAVE\", a space shoot'em up that follows the original loosely. You fight enemy ships, collect bonuses, defeat bosses and try to get your score into the top 10. The author's page names two record holders with their scores.\n\nThe game can be played horizontally or vertically: horizontally with the keys R, D, F, G and Z (fire), vertically with the screen turned on its side and the keys U, H, J, K and P (fire) or with a joystick in port 2. There is one disk each for PAL and NTSC; load with LOAD\"*\",8,1.\n\nBy Drean64, 2026."
+  },
+  "images": {
+    "ss": "images/21/21fb8acbbc22b2f9148dc7a8470c2997fd518c28.png",
+    "sstitle": "images/75/7549a3a977208b4abe74bc46b43fe9be14651bc5.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

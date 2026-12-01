@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "eba6608f6af46c1b8e20c4e00d0ed2254e37779f",
+  "md5": "2b6d6eb65ebcfac769feab292f61d1dc",
+  "crc32": "c28cd03a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "horde-v0.6.5.d64"
+  ],
+  "title": "Horde",
+  "year": "2026",
+  "publisher": "Baddow Software (Simon Adams)",
+  "developer": "Simon Adams (Baddow Software)",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Horde ist ein „Bullet-Heaven“-Spiel, bei dem bis zu 240 Gegner gleichzeitig auf dem Bildschirm sein können. Man bewegt die Figur mit dem Joystick in Port 2; die Waffen feuern von selbst. Hält man Feuer gedrückt, bleibt die Zielrichtung festgestellt und man kann seitlich ausweichen. Besiegte Gegner lassen Edelsteine und andere Gegenstände fallen; wer Edelsteine einsammelt, erhält Erfahrung, steigt auf und verbessert Waffen und passive Fähigkeiten. Es gibt sechs Waffen, vier passive Fähigkeiten, versteckte Weiterentwicklungen und vier Arenen (u. a. Friedhof und Kapelle), jeweils auch als New-Game-Plus-Fassung.\n\nAchtung: Das Spiel enthält einen schnellen, bildschirmfüllenden Blitzeffekt (Hinweis auf Lichtempfindlichkeit). Die Datei trägt die Versionsnummer 0.6.5.\n\nVon Baddow Software (Simon Adams), 2026.",
+  "texts": {
+    "de": "Horde ist ein „Bullet-Heaven“-Spiel, bei dem bis zu 240 Gegner gleichzeitig auf dem Bildschirm sein können. Man bewegt die Figur mit dem Joystick in Port 2; die Waffen feuern von selbst. Hält man Feuer gedrückt, bleibt die Zielrichtung festgestellt und man kann seitlich ausweichen. Besiegte Gegner lassen Edelsteine und andere Gegenstände fallen; wer Edelsteine einsammelt, erhält Erfahrung, steigt auf und verbessert Waffen und passive Fähigkeiten. Es gibt sechs Waffen, vier passive Fähigkeiten, versteckte Weiterentwicklungen und vier Arenen (u. a. Friedhof und Kapelle), jeweils auch als New-Game-Plus-Fassung.\n\nAchtung: Das Spiel enthält einen schnellen, bildschirmfüllenden Blitzeffekt (Hinweis auf Lichtempfindlichkeit). Die Datei trägt die Versionsnummer 0.6.5.\n\nVon Baddow Software (Simon Adams), 2026.",
+    "en": "Horde is a \"bullet heaven\" game with up to 240 enemies on screen at once. You move the character with a joystick in port 2; the weapons fire by themselves. Holding fire locks the aim direction and lets you strafe. Defeated enemies drop gems and other items; collecting gems gives experience, so weapons and passive abilities level up. There are six weapons, four passives, hidden evolutions and four arenas (including a graveyard and a chapel), each also as a New Game Plus version.\n\nNote: the game contains a fast, full-screen strobing effect (photosensitivity warning). The file carries version number 0.6.5.\n\nBy Baddow Software (Simon Adams), 2026."
+  },
+  "images": {
+    "ss": "images/ca/ca820aa0fef50976f70ec0b67a16ac75c5a39fb1.png",
+    "sstitle": "images/5a/5aadc36d1de4df96f604163979bd4b1cabb7a600.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

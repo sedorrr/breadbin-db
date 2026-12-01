@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "31b557ab06c41d4471fc93b626e27640767ce7ba",
+  "md5": "cd940678a09584d0c3130dad70d03efb",
+  "crc32": "4db4f607",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "downfall.d64"
+  ],
+  "title": "Downfall",
+  "year": "2026",
+  "publisher": "Slopmasters",
+  "developer": "Slopmasters",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Downfall ist ein Geschicklichkeitsspiel, in dem man einen Mann steuert, der durch die Erde fällt. Wer zu weit unten aus dem Bild fällt oder zu lange oben hängen bleibt, hat verloren. Man bewegt sich nach links und rechts, sammelt Früchte und andere Gegenstände ein und löst damit Hilfsmittel aus: Fallschirm, Sprungschuhe und Jetpack. Sie werden mit Feuer aktiviert und helfen, den Fall zu lenken. Es gibt acht Abschnitte.\n\nDie C64-Fassung ist eine Portierung des Atari-Jaguar-Quellcodes mit Erlaubnis von Reboot Games. Auf itch.io liegen Diskette und Band vor, hier die Diskette.\n\nVon Slopmasters, 2026; Vorlage: Downfall von Reboot Games.",
+  "texts": {
+    "de": "Downfall ist ein Geschicklichkeitsspiel, in dem man einen Mann steuert, der durch die Erde fällt. Wer zu weit unten aus dem Bild fällt oder zu lange oben hängen bleibt, hat verloren. Man bewegt sich nach links und rechts, sammelt Früchte und andere Gegenstände ein und löst damit Hilfsmittel aus: Fallschirm, Sprungschuhe und Jetpack. Sie werden mit Feuer aktiviert und helfen, den Fall zu lenken. Es gibt acht Abschnitte.\n\nDie C64-Fassung ist eine Portierung des Atari-Jaguar-Quellcodes mit Erlaubnis von Reboot Games. Auf itch.io liegen Diskette und Band vor, hier die Diskette.\n\nVon Slopmasters, 2026; Vorlage: Downfall von Reboot Games.",
+    "en": "Downfall is a skill game in which you steer a man falling through the earth. If you drop too far off the bottom or linger off the top for too long, the game is over. You move left and right, collect fruit and other items, and each of these triggers a helping tool: a parachute, jumping shoes and a jetpack. They are activated with fire and help control the descent. There are eight stages.\n\nThe C64 version is a port of the Atari Jaguar source code, made with the permission of Reboot Games. Itch.io offers a disk and a tape image; this entry is the disk.\n\nBy Slopmasters, 2026; original: Downfall by Reboot Games."
+  },
+  "images": {
+    "ss": "images/c1/c16da08f4d992b7041bdbc09980cd2697f04aebd.png",
+    "sstitle": "images/46/468d984c8f94c368671b322decab0733934b8165.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

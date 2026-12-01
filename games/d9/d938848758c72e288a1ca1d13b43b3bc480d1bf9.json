@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "d938848758c72e288a1ca1d13b43b3bc480d1bf9",
+  "md5": "775e591165c41e0aa09bbd1539d58556",
+  "crc32": "06aafbdd",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Chaos_C64.d64"
+  ],
+  "title": "Chaos: The Battle of Wizards",
+  "year": "2026",
+  "publisher": "SlopSoft",
+  "developer": "Superduck (Umsetzung); Original: Julian Gollop",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1-8",
+  "synopsis": "Chaos: The Battle of Wizards ist eine C64-Umsetzung des rundenbasierten Zaubererduells von Julian Gollop (ZX Spectrum, Games Workshop, 1985). Bis zu acht Zauberer treten auf einem Spielfeld gegeneinander an; freie Plätze übernimmt der Computer. Jeder Zauberer hat ein eigenes Zauberbuch und beschwört Kreaturen, die misslingen können, oder Trugbilder, die verschwinden, sobald ein Gegner sie mit „Disbelieve“ entlarvt. Im Lauf der Partie verschiebt sich das Gleichgewicht zwischen Ordnung und Chaos.\n\nDie Umsetzung erschien als einzelne Diskette (D64). Gewonnen hat, wer als letzter Zauberer übrig bleibt.\n\nC64-Umsetzung von Superduck (SlopSoft), 2026; Original von Julian Gollop, 1985.",
+  "texts": {
+    "de": "Chaos: The Battle of Wizards ist eine C64-Umsetzung des rundenbasierten Zaubererduells von Julian Gollop (ZX Spectrum, Games Workshop, 1985). Bis zu acht Zauberer treten auf einem Spielfeld gegeneinander an; freie Plätze übernimmt der Computer. Jeder Zauberer hat ein eigenes Zauberbuch und beschwört Kreaturen, die misslingen können, oder Trugbilder, die verschwinden, sobald ein Gegner sie mit „Disbelieve“ entlarvt. Im Lauf der Partie verschiebt sich das Gleichgewicht zwischen Ordnung und Chaos.\n\nDie Umsetzung erschien als einzelne Diskette (D64). Gewonnen hat, wer als letzter Zauberer übrig bleibt.\n\nC64-Umsetzung von Superduck (SlopSoft), 2026; Original von Julian Gollop, 1985.",
+    "en": "Chaos: The Battle of Wizards is a C64 conversion of Julian Gollop's turn-based wizard duel (ZX Spectrum, Games Workshop, 1985). Up to eight wizards face each other on one board; the computer fills any free places. Each wizard has a personal spellbook and summons creatures, which may fail, or illusions that vanish once an opponent exposes them with \"Disbelieve\". Over the course of a match the balance between law and chaos shifts.\n\nThe conversion was released as a single disk (D64). The last wizard standing wins.\n\nC64 conversion by Superduck (SlopSoft), 2026; original by Julian Gollop, 1985."
+  },
+  "images": {
+    "sstitle": "images/f7/f75f41d1b0305fc264f6f5f70c50edf37970f893.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

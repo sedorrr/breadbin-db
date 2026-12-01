@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "59ee5b71a79774ecd82720a4e160feaa85f354d3",
+  "md5": "c786899808ace010db694593e8fb2616",
+  "crc32": "8b55eff4",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "meteors.d64"
+  ],
+  "title": "Meteors: The Space Adventure",
+  "year": "2026",
+  "publisher": "ursimon",
+  "developer": "ursimon",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Meteors: The Space Adventure ist ein Weltraum-Arcadespiel in mehreren Abschnitten. Als Lt. Vega fliegt man mit der Perihelion durch das Sonnensystem, wählt die Reihenfolge der acht Planeten beziehungsweise Monde (Merkur, Venus, Erde, Mars, Jupiter/Io, Saturn/Titan, Uranus/Miranda, Neptun/Triton) frei und schaltet so die neunte Station, die feindliche Festung „The Anvil“, frei. Jede Welt besteht aus vier Phasen: Im Orbit schießt man Meteoriten ab, die sich teilen, und weicht Untertassen aus, die ein P hinterlassen und damit kurz einen starken Laser geben. Bei der Landung gilt es, mit begrenztem Treibstoff, Schwerkraft und teils Wind sicher auf einer von drei Plattformen aufzusetzen. Danach verteidigt man sich am Boden gegen fallende Meteoriten und Bomber, schließlich folgen ein Fluchtabschnitt mit Parallax-Sternenhimmel und ein Endgegner mit drei Phasen.\n\nGesteuert wird mit dem Joystick in Port 2 (Drehen, Schub, Feuer; im Verteidigungsabschnitt seitlich verschieben, in der Flucht in acht Richtungen). Alle 10 000 Punkte gibt es ein Extraschiff, ebenso eines je abgeschlossener Welt. Das Spiel erkennt PAL und NTSC und bleibt in der Geschwindigkeit gleich; die besten acht Ergebnisse werden auf der Diskette gespeichert.\n\nVon ursimon (Idee und Code), 2026; Musik und Titelbild: DJ Space (Hokuto Force, Angels, The Codeblasters).",
+  "texts": {
+    "de": "Meteors: The Space Adventure ist ein Weltraum-Arcadespiel in mehreren Abschnitten. Als Lt. Vega fliegt man mit der Perihelion durch das Sonnensystem, wählt die Reihenfolge der acht Planeten beziehungsweise Monde (Merkur, Venus, Erde, Mars, Jupiter/Io, Saturn/Titan, Uranus/Miranda, Neptun/Triton) frei und schaltet so die neunte Station, die feindliche Festung „The Anvil“, frei. Jede Welt besteht aus vier Phasen: Im Orbit schießt man Meteoriten ab, die sich teilen, und weicht Untertassen aus, die ein P hinterlassen und damit kurz einen starken Laser geben. Bei der Landung gilt es, mit begrenztem Treibstoff, Schwerkraft und teils Wind sicher auf einer von drei Plattformen aufzusetzen. Danach verteidigt man sich am Boden gegen fallende Meteoriten und Bomber, schließlich folgen ein Fluchtabschnitt mit Parallax-Sternenhimmel und ein Endgegner mit drei Phasen.\n\nGesteuert wird mit dem Joystick in Port 2 (Drehen, Schub, Feuer; im Verteidigungsabschnitt seitlich verschieben, in der Flucht in acht Richtungen). Alle 10 000 Punkte gibt es ein Extraschiff, ebenso eines je abgeschlossener Welt. Das Spiel erkennt PAL und NTSC und bleibt in der Geschwindigkeit gleich; die besten acht Ergebnisse werden auf der Diskette gespeichert.\n\nVon ursimon (Idee und Code), 2026; Musik und Titelbild: DJ Space (Hokuto Force, Angels, The Codeblasters).",
+    "en": "Meteors: The Space Adventure is a multi-stage space arcade game. As Lt. Vega you fly the Perihelion through the Solar System, choose the order of the eight planets and moons (Mercury, Venus, Earth, Mars, Jupiter/Io, Saturn/Titan, Uranus/Miranda, Neptune/Triton) freely and so unlock the ninth stage, the enemy stronghold \"The Anvil\". Every world has four phases: in orbit you shoot meteors that split and dodge saucers, which drop a P that briefly gives a strong laser. In the landing phase you must set down safely on one of three pads with limited fuel, gravity and sometimes wind. Next you defend yourself on the ground against falling meteors and bombers, and finally there is an escape section with a parallax starfield and a three-phase boss.\n\nIt is played with a joystick in port 2 (rotate, thrust, fire; sliding sideways in the defend section, eight-way movement in the escape). An extra ship is awarded every 10,000 points and for each completed world. The game detects PAL and NTSC and keeps the speed the same; the top eight scores are saved to the disk.\n\nBy ursimon (idea and code), 2026; music and title art: DJ Space (Hokuto Force, Angels, The Codeblasters)."
+  },
+  "images": {
+    "sstitle": "images/98/98b389f3b0d4f0a5193843a44abd5bee9b6cca24.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d736c66c7681b75b2cf4e50d8932ee10f3c2ca49",
+  "md5": "1d81e2406d5c2324ddfd10572a571bd7",
+  "crc32": "afed1cdc",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "re-encounter.d64"
+  ],
+  "title": "Re-Encounter",
+  "year": "2026",
+  "publisher": "Slopmasters",
+  "developer": "Slopmasters",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "Re-Encounter ist ein Ego-Shooter in 3D-Optik, ein Tribut an Paul Woakes' Spiel „Encounter“ von 1984. Der Spielcode wurde komplett neu geschrieben. Man bewegt sich frei über eine Ebene voller zylindrischer Säulen und beschießt Flugscheiben und zielsuchende Raketen; Schüsse prallen von den Säulen ab und können Spieler aus jeder Richtung treffen, auch von hinten. Ein oder zwei Spieler stellen sich dem Angriff, das Spiel hat dafür eine eigene Zwei-Spieler-Engine.\n\nEs gibt 24 Level mit jeweils anderer Landschaft und neuen Gegnern, über die acht Level des Originals hinaus. Alle acht Level erscheint ein neuer Gegnertyp, das Mutterschiff. Sind alle Gegner besiegt, öffnet sich ein Sternentor zum nächsten Level; man fliegt durch dessen Mitte und weicht dahinter Kugeln aus. Das Spiel läuft auf einem normalen C64; ein schnellerer Takt (C128 bei 2 MHz, SuperCPU, Ultimate im Turbo) erhöht die Bildrate.\n\nVon Slopmasters, 2026; Vorlage: Encounter von Paul Woakes, 1984.",
+  "texts": {
+    "de": "Re-Encounter ist ein Ego-Shooter in 3D-Optik, ein Tribut an Paul Woakes' Spiel „Encounter“ von 1984. Der Spielcode wurde komplett neu geschrieben. Man bewegt sich frei über eine Ebene voller zylindrischer Säulen und beschießt Flugscheiben und zielsuchende Raketen; Schüsse prallen von den Säulen ab und können Spieler aus jeder Richtung treffen, auch von hinten. Ein oder zwei Spieler stellen sich dem Angriff, das Spiel hat dafür eine eigene Zwei-Spieler-Engine.\n\nEs gibt 24 Level mit jeweils anderer Landschaft und neuen Gegnern, über die acht Level des Originals hinaus. Alle acht Level erscheint ein neuer Gegnertyp, das Mutterschiff. Sind alle Gegner besiegt, öffnet sich ein Sternentor zum nächsten Level; man fliegt durch dessen Mitte und weicht dahinter Kugeln aus. Das Spiel läuft auf einem normalen C64; ein schnellerer Takt (C128 bei 2 MHz, SuperCPU, Ultimate im Turbo) erhöht die Bildrate.\n\nVon Slopmasters, 2026; Vorlage: Encounter von Paul Woakes, 1984.",
+    "en": "Re-Encounter is a first-person 3D shooter and a tribute to Paul Woakes' 1984 game \"Encounter\". The game code was written from scratch. You move freely across a plain littered with cylindrical obelisks and shoot at flying saucers and homing missiles; shots bounce off the obelisks and can hit a player from any direction, including from behind. One or two players face the onslaught; the game has its own two-player engine for this.\n\nThere are 24 levels, each with a different landscape and new enemies, going beyond the eight levels of the original. Every eighth level adds a new type of enemy, the mothership. Once all enemies are destroyed, a stargate opens to the next level; you fly through its centre and dodge spheres on the way. The game runs on a stock C64; a faster clock (C128 at 2 MHz, SuperCPU, Ultimate in turbo mode) raises the frame rate.\n\nBy Slopmasters, 2026; original: Encounter by Paul Woakes, 1984."
+  },
+  "images": {
+    "ss": "images/27/27445a705b879b985ffe6baa8d62090cebe69ecc.png",
+    "sstitle": "images/9e/9e6b7f3b65d2b14c77373a3f9101540c4d28bb9b.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

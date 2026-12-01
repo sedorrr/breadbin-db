@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b2dd0e43b0f9c4b95d328a35af79c62197a92425",
+  "md5": "e4386ae8b8fe9ac8c8641b5c617f9284",
+  "crc32": "75523616",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "SPIN_DOCTOR_SIDE_A.d64"
+  ],
+  "title": "Spin Doctor",
+  "year": "2026",
+  "publisher": "Ted Soft",
+  "developer": "Ted Soft (Technician Ted)",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "„Spin Doctor – The Race for the White House“ ist eine Wahlkampfsimulation über 20 Wochen. Man ist Kommunikationschef einer Partei und arbeitet an einem schwarzweißen „WAR ROOM OS“-Schreibtisch: Sendezeit kaufen, den Terminkalender füllen, die Presse bedienen, Material über die Gegner sammeln. Dazu kommen klingelnde Telefone, durchgesickerte Memos, verdeckte Skandale, vier TV-Debatten und die Wahlnacht. Die eigene Partei kann einen auch entlassen. Auf Seite A spielt man die Demokraten, auf Seite B die Republikaner, mit denselben Regeln. Wer eine Seite gewinnt, erhält ein Codewort, das auf der anderen den Veteranenmodus freischaltet.\n\nBedienung mit dem Joystick in Port 2 (oder Q/A/O/P und Leertaste): Doppelklick öffnet ein Symbol, Feuer gedrückt halten zieht. Es gibt zwei D64-Seiten und ein EasyFlash-Modul mit beiden Seiten, schnellem Laden und drei Speicherplätzen je Seite. Version 1.0.1.\n\nVon Ted Soft (Technician Ted), 2026.",
+  "texts": {
+    "de": "„Spin Doctor – The Race for the White House“ ist eine Wahlkampfsimulation über 20 Wochen. Man ist Kommunikationschef einer Partei und arbeitet an einem schwarzweißen „WAR ROOM OS“-Schreibtisch: Sendezeit kaufen, den Terminkalender füllen, die Presse bedienen, Material über die Gegner sammeln. Dazu kommen klingelnde Telefone, durchgesickerte Memos, verdeckte Skandale, vier TV-Debatten und die Wahlnacht. Die eigene Partei kann einen auch entlassen. Auf Seite A spielt man die Demokraten, auf Seite B die Republikaner, mit denselben Regeln. Wer eine Seite gewinnt, erhält ein Codewort, das auf der anderen den Veteranenmodus freischaltet.\n\nBedienung mit dem Joystick in Port 2 (oder Q/A/O/P und Leertaste): Doppelklick öffnet ein Symbol, Feuer gedrückt halten zieht. Es gibt zwei D64-Seiten und ein EasyFlash-Modul mit beiden Seiten, schnellem Laden und drei Speicherplätzen je Seite. Version 1.0.1.\n\nVon Ted Soft (Technician Ted), 2026.",
+    "en": "\"Spin Doctor - The Race for the White House\" is an election campaign simulation spanning 20 weeks. You are a party's Chief Communications Officer working at a black-and-white \"WAR ROOM OS\" desk: buy airtime, fill the diary, feed the press and dig up material on opponents. On top of that come ringing phones, leaked memos, buried scandals, four TV debates and Election Night. Your own party can also fire you. On Side A you play the Democrats, on Side B the Republicans, with the same rules. Winning on one side earns a code word that unlocks Veteran mode on the other.\n\nIt is operated with a joystick in port 2 (or Q/A/O/P and Space): double-click opens an icon, holding fire drags. There are two D64 sides and an EasyFlash cartridge with both sides, fast loading and three save slots per side. Version 1.0.1.\n\nBy Ted Soft (Technician Ted), 2026."
+  },
+  "images": {
+    "sstitle": "images/cd/cdedc0386225c639c382bb7f5d787d83618cbe43.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

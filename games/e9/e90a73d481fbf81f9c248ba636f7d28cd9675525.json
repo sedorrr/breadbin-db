@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "e90a73d481fbf81f9c248ba636f7d28cd9675525",
+  "md5": "b5438758a072dbb2c0f92a12a4327cb8",
+  "crc32": "f216b0fc",
+  "size": 172432,
+  "format": "CRT",
+  "files": [
+    "holmes.crt"
+  ],
+  "title": "Sherlock Holmes & The Spring Heeled Terror",
+  "year": "2026",
+  "publisher": "Ted Soft",
+  "developer": "Ted Soft (Technician Ted)",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "London, Halloween 1894: Eine springende weiße Gestalt geht wieder in den Straßen südlich der Themse um, und Sir Ambrose Pellew liegt tot in seiner Villa in Barnes. Die Zeitungen sprechen von Spring-heeled Jack, Holmes zweifelt. Bis zur Bonfire Night, sechs Tage später, muss er beweisen, dass hinter dem Teufel nur ein Mensch steckt. Es ist ein Textadventure mit Parser, der ganze Sätze, verkettete Befehle, Pronomen und Anweisungen an andere Figuren versteht. Eine Echtzeituhr läuft über sechs Tage und Nächte; die Figuren haben eigene Tagesabläufe, und die Handlung geht weiter, auch wenn man einen Zug verpasst. Gelöst wird durch Beobachten und Schlussfolgern: Spuren lesen, Fakten im Notizbuch vergleichen und daraus etwas ableiten. Es gibt mehrere Enden.\n\nBefehle werden getippt (z. B. EXAMINE THE WINDOW, HAIL A CAB); HELP listet weitere, SAVE 1–9 und LOAD 1–9 sichern den Stand. Das Spiel läuft von zwei D64-Seiten (Seite 2 ab Akt III), von einer D81 oder vom EasyFlash-Modul; die Disketten brauchen ein echtes oder voll emuliertes Laufwerk (Schnelllader von Krill).\n\nVon Ted Soft (Technician Ted), 2026.",
+  "texts": {
+    "de": "London, Halloween 1894: Eine springende weiße Gestalt geht wieder in den Straßen südlich der Themse um, und Sir Ambrose Pellew liegt tot in seiner Villa in Barnes. Die Zeitungen sprechen von Spring-heeled Jack, Holmes zweifelt. Bis zur Bonfire Night, sechs Tage später, muss er beweisen, dass hinter dem Teufel nur ein Mensch steckt. Es ist ein Textadventure mit Parser, der ganze Sätze, verkettete Befehle, Pronomen und Anweisungen an andere Figuren versteht. Eine Echtzeituhr läuft über sechs Tage und Nächte; die Figuren haben eigene Tagesabläufe, und die Handlung geht weiter, auch wenn man einen Zug verpasst. Gelöst wird durch Beobachten und Schlussfolgern: Spuren lesen, Fakten im Notizbuch vergleichen und daraus etwas ableiten. Es gibt mehrere Enden.\n\nBefehle werden getippt (z. B. EXAMINE THE WINDOW, HAIL A CAB); HELP listet weitere, SAVE 1–9 und LOAD 1–9 sichern den Stand. Das Spiel läuft von zwei D64-Seiten (Seite 2 ab Akt III), von einer D81 oder vom EasyFlash-Modul; die Disketten brauchen ein echtes oder voll emuliertes Laufwerk (Schnelllader von Krill).\n\nVon Ted Soft (Technician Ted), 2026.",
+    "en": "London, Hallowe'en 1894: a leaping figure in white haunts the streets south of the river again, and Sir Ambrose Pellew lies dead at his villa in Barnes. The papers say Spring-heeled Jack; Holmes has his doubts. By Bonfire Night, six days later, he has to prove that the devil is only a man. It is a text adventure with a parser that understands full sentences, chained commands, pronouns and orders to other characters. A real-time clock runs across six days and nights; characters keep their own timetables, and the plot moves on even if you miss a train. Puzzles are solved by observing and deducing: reading footprints, comparing facts in the notebook and drawing conclusions. There is more than one ending.\n\nCommands are typed (e.g. EXAMINE THE WINDOW, HAIL A CAB); HELP lists more, and SAVE 1-9 and LOAD 1-9 keep your place. The game runs from two D64 sides (side 2 from Act III), from a D81 or from the EasyFlash cartridge; the disks need a real or fully emulated drive (fast loader by Krill).\n\nBy Ted Soft (Technician Ted), 2026."
+  },
+  "images": {
+    "sstitle": "images/f6/f649334536f13a239f75cd14b5de1d4ba89e6b21.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

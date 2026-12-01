@@ -16,10 +16,10 @@
     "Abenteuer / Grafik"
   ],
   "players": "1",
-  "synopsis": "Diese EasyFlash-Kassette vereint zwei LucasArts-Adventures auf einem Modul: Maniac Mansion (Lucasfilm Games, 1987) und Zak McKracken and the Alien Mindbenders (1988). In Maniac Mansion befreit man mit einer Gruppe von Jugendlichen eine Freundin aus dem Haus eines verrückten Wissenschaftlers; in Zak McKracken deckt ein Reporter den Plan von Außerirdischen auf, die die Intelligenz der Menschheit verringern wollen. Beide sind Point-and-Click-Adventures mit der SCUMM-Oberfläche.\n\nBesonderheit dieser Fassung ist die Steuerung mit der Maus 1351. Es gibt eine englische und eine deutsche Fassung (jeweils Version 3), die als zwei Module vorliegen. Vorlage sind die Disketten-Fassungen von 1987 und 1988.\n\nEasyFlash-Umsetzung von Binary Legends, 2026, nach den Spielen von Lucasfilm Games.",
+  "synopsis": "Diese EasyFlash-Kassette vereint zwei LucasArts-Adventures auf einem Modul: Maniac Mansion (Lucasfilm Games, 1987) und Zak McKracken and the Alien Mindbenders (1988). In Maniac Mansion befreit man mit einer Gruppe von Jugendlichen eine Freundin aus dem Haus eines verrückten Wissenschaftlers; in Zak McKracken deckt ein Reporter den Plan von Außerirdischen auf, die die Intelligenz der Menschheit verringern wollen. Beide sind Point-and-Click-Adventures mit der SCUMM-Oberfläche.\n\nBesonderheit dieser Fassung ist die Steuerung mit der Maus 1351. Es gibt eine englische Fassung (Version 3) und eine deutsche (Version 3 und Version 4 vom 27.11.2026, die einen Fehler der deutschen Übersetzung behebt), jeweils als eigenes Modul. Vorlage sind die Disketten-Fassungen von 1987 und 1988.\n\nEasyFlash-Umsetzung von Binary Legends, 2026, nach den Spielen von Lucasfilm Games.",
   "texts": {
-    "de": "Diese EasyFlash-Kassette vereint zwei LucasArts-Adventures auf einem Modul: Maniac Mansion (Lucasfilm Games, 1987) und Zak McKracken and the Alien Mindbenders (1988). In Maniac Mansion befreit man mit einer Gruppe von Jugendlichen eine Freundin aus dem Haus eines verrückten Wissenschaftlers; in Zak McKracken deckt ein Reporter den Plan von Außerirdischen auf, die die Intelligenz der Menschheit verringern wollen. Beide sind Point-and-Click-Adventures mit der SCUMM-Oberfläche.\n\nBesonderheit dieser Fassung ist die Steuerung mit der Maus 1351. Es gibt eine englische und eine deutsche Fassung (jeweils Version 3), die als zwei Module vorliegen. Vorlage sind die Disketten-Fassungen von 1987 und 1988.\n\nEasyFlash-Umsetzung von Binary Legends, 2026, nach den Spielen von Lucasfilm Games.",
-    "en": "This EasyFlash cartridge combines two LucasArts adventures on one module: Maniac Mansion (Lucasfilm Games, 1987) and Zak McKracken and the Alien Mindbenders (1988). In Maniac Mansion a group of teenagers sets out to rescue a friend from a mad scientist's house; in Zak McKracken a reporter uncovers the plan of aliens who want to lower humanity's intelligence. Both are point-and-click adventures using the SCUMM interface.\n\nA feature of this version is control with the 1351 mouse. There is an English and a German version (each version 3), provided as two modules. The templates are the disk versions of 1987 and 1988.\n\nEasyFlash conversion by Binary Legends, 2026, after the games by Lucasfilm Games."
+    "de": "Diese EasyFlash-Kassette vereint zwei LucasArts-Adventures auf einem Modul: Maniac Mansion (Lucasfilm Games, 1987) und Zak McKracken and the Alien Mindbenders (1988). In Maniac Mansion befreit man mit einer Gruppe von Jugendlichen eine Freundin aus dem Haus eines verrückten Wissenschaftlers; in Zak McKracken deckt ein Reporter den Plan von Außerirdischen auf, die die Intelligenz der Menschheit verringern wollen. Beide sind Point-and-Click-Adventures mit der SCUMM-Oberfläche.\n\nBesonderheit dieser Fassung ist die Steuerung mit der Maus 1351. Es gibt eine englische Fassung (Version 3) und eine deutsche (Version 3 und Version 4 vom 27.11.2026, die einen Fehler der deutschen Übersetzung behebt), jeweils als eigenes Modul. Vorlage sind die Disketten-Fassungen von 1987 und 1988.\n\nEasyFlash-Umsetzung von Binary Legends, 2026, nach den Spielen von Lucasfilm Games.",
+    "en": "This EasyFlash cartridge combines two LucasArts adventures on one module: Maniac Mansion (Lucasfilm Games, 1987) and Zak McKracken and the Alien Mindbenders (1988). In Maniac Mansion a group of teenagers rescues a friend from the house of a mad scientist; in Zak McKracken a reporter uncovers an alien plan to lower the intelligence of mankind. Both are point-and-click adventures with the SCUMM interface.\n\nThis version is controlled with the 1351 mouse. There is an English version (version 3) and a German one (version 3 and version 4 of 27 November 2026, which fixes a bug in the German translation), each as a separate cartridge. The originals are the disk versions of 1987 and 1988.\n\nEasyFlash conversion by Binary Legends, 2026, based on the games by Lucasfilm Games."
   },
   "images": {
     "sstitle": "images/86/86d45f35f3f730390b1611aebd8460e8c1bb9d3d.png"
@@ -30,6 +30,12 @@
       "by": "Breadbin",
       "contribution": 32,
       "action": "added"
+    },
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "changed"
     }
   ]
 }

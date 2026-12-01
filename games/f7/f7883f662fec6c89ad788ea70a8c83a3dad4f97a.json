@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f7883f662fec6c89ad788ea70a8c83a3dad4f97a",
+  "md5": "92cc0977d0e6c638255a548dab26c5d9",
+  "crc32": "7ce42f20",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Skate-with-Kate.d64"
+  ],
+  "title": "Skate with Kate",
+  "year": "2026",
+  "publisher": "Vesa_Hei",
+  "developer": "Vesa_Hei",
+  "genres": [
+    "Sport",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Skate with Kate ist ein seitlich scrollendes Skateboardspiel. Kate fährt durch Helsinki, London, Venice Beach, Paris, Tokio und Berlin, jede Stadt zuerst bei Tag und danach noch einmal bei Nacht mit anderen Straßen und Hindernissen, dazu Schnee in Helsinki oder Regen in London; insgesamt gibt es 12 Levels. Vor Ablauf der Zeit muss eine Mindestzahl Ringe eingesammelt werden. Man springt über Mülleimer, Bänke und Hütchen, weicht dem Verkehr aus, sammelt die Buchstaben S-K-A-T-E für einen Bonus sowie Zusatzzeit, Helme und Ringmagneten. Tricks (Ollie, Kickflip bis dreifach, 360er, Rail-Grinds, Manuals) bringen Punkte, kosten aber Zeit. Eine Boost-Leiste füllt sich mit der Zeit und schneller mit gelungenen Tricks; ist sie gelb, schießt Kate nach doppeltem Antippen von „rechts“ drei Sekunden lang mit voller Geschwindigkeit los. Es gibt die Modi Anfänger (15 Sekunden mehr, 10 Ringe weniger, ohne Bestenliste) und Normal.\n\nGesteuert wird mit dem Joystick in Port 2: rechts schneller, links langsamer, hoch/runter wechselt zwischen Bürgersteig und Straße, Feuer springt. F1 zeigt Infos, F3 wechselt den Modus, F5 die Bestenliste, M schaltet die Musik, P pausiert. Die fünf besten Ergebnisse werden auf Diskette gespeichert. Die Projektseite bietet das Spiel auch als PRG und als EasyFlash-Modul an; die Datenbank enthält die Diskettenfassung.\n\nVon Vesa_Hei, 2026.",
+  "texts": {
+    "de": "Skate with Kate ist ein seitlich scrollendes Skateboardspiel. Kate fährt durch Helsinki, London, Venice Beach, Paris, Tokio und Berlin, jede Stadt zuerst bei Tag und danach noch einmal bei Nacht mit anderen Straßen und Hindernissen, dazu Schnee in Helsinki oder Regen in London; insgesamt gibt es 12 Levels. Vor Ablauf der Zeit muss eine Mindestzahl Ringe eingesammelt werden. Man springt über Mülleimer, Bänke und Hütchen, weicht dem Verkehr aus, sammelt die Buchstaben S-K-A-T-E für einen Bonus sowie Zusatzzeit, Helme und Ringmagneten. Tricks (Ollie, Kickflip bis dreifach, 360er, Rail-Grinds, Manuals) bringen Punkte, kosten aber Zeit. Eine Boost-Leiste füllt sich mit der Zeit und schneller mit gelungenen Tricks; ist sie gelb, schießt Kate nach doppeltem Antippen von „rechts“ drei Sekunden lang mit voller Geschwindigkeit los. Es gibt die Modi Anfänger (15 Sekunden mehr, 10 Ringe weniger, ohne Bestenliste) und Normal.\n\nGesteuert wird mit dem Joystick in Port 2: rechts schneller, links langsamer, hoch/runter wechselt zwischen Bürgersteig und Straße, Feuer springt. F1 zeigt Infos, F3 wechselt den Modus, F5 die Bestenliste, M schaltet die Musik, P pausiert. Die fünf besten Ergebnisse werden auf Diskette gespeichert. Die Projektseite bietet das Spiel auch als PRG und als EasyFlash-Modul an; die Datenbank enthält die Diskettenfassung.\n\nVon Vesa_Hei, 2026.",
+    "en": "Skate with Kate is a side-scrolling skateboarding game. Kate rides through Helsinki, London, Venice Beach, Paris, Tokyo and Berlin, each city first by day and then again at night with different streets and obstacles, plus snow in Helsinki or rain in London; there are 12 levels in all. A minimum number of rings must be collected before time runs out. You jump over bins, benches and cones, dodge traffic, and collect the letters S-K-A-T-E for a bonus as well as extra-time clocks, helmets and ring magnets. Tricks (ollie, kickflip up to triple, 360 spin, rail grinds, manuals) earn points but cost time. A boost meter fills over time and faster with landed tricks; when it glows yellow, double-tapping right sends Kate off at full speed for three seconds. There are Beginner mode (15 seconds more, 10 rings fewer, no high-score entry) and Normal mode.\n\nIt is played with a joystick in port 2: right speeds up, left slows down, up/down switches between pavement and road, fire jumps. F1 shows info, F3 switches the mode, F5 the high scores, M toggles the music and P pauses. The top five results are saved to disk. The project page also offers the game as a PRG and as an EasyFlash cartridge; the database holds the disk version.\n\nBy Vesa_Hei, 2026."
+  },
+  "images": {
+    "ss": "images/ea/eae8c6822b1f08e7713d9915d277ea8b9d2709a0.png",
+    "sstitle": "images/77/77338fbc4b6cda6fe644b17447a64c925209ec4e.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

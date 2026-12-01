@@ -23,8 +23,11 @@
     "en": "Fast single-screen arcade game: collect colourful pixies with the joystick (port 1 or 2). Catching the colours in the right order – the border colour shows the next one – earns time and points. Neither the fire button nor the keyboard is needed; a nimble joystick helps.\n\nFirst version at Assembly Summer 2025 (3rd place in the game development competition); this is version 1.0, source code on GitHub."
   },
   "images": {
-    "ss": "images/bf/bf6d579420a1714fc19da52cdbdc28c6613dd18f.png",
+    "ss": "images/b5/b56369d87f01eee108a1fdf9cdaeec0e1efe9fea.png",
     "sstitle": "images/2a/2a7349c4de5ac98ce41b969f6bd9342a35be0bd4.png"
+  },
+  "more_images": {
+    "ss2": "images/6b/6b158ca5c80ebf01b56f35f68a916ffa1cc46625.png"
   },
   "history": [
     {
@@ -41,6 +44,12 @@
       "date": "2026-11-09",
       "by": "Breadbin",
       "contribution": 9,
+      "action": "changed"
+    },
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
       "action": "changed"
     }
   ]

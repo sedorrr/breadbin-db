@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d0d96bc5a86569a9a6c86a51674b4fedbc101428",
+  "md5": "3e28204118eae65cf406caf019a8e028",
+  "crc32": "ccfe2454",
+  "size": 287344,
+  "format": "CRT",
+  "files": [
+    "Dallas_Quest.crt"
+  ],
+  "title": "The Dallas Quest (EasyFlash)",
+  "year": "2026",
+  "publisher": "rickyderocher",
+  "developer": "Datasoft",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "The Dallas Quest ist ein Textadventure zur Fernsehserie Dallas, 1984 von Datasoft für den C64 veröffentlicht. Man spielt einen berühmten Detektiv, der zur Southfork-Ranch gerufen wird; dort wird ihm ein Auftrag angeboten, der mit einem Brief über ein ergiebiges Ölfeld zusammenhängt.\n\nDiese Fassung liegt als EasyFlash-Modul vor: Das Programm startet nach dem Einschalten von selbst, Spielstände lassen sich auf dem Modul speichern und laden. Anleitung und Lösung sind laut Autor auf dem Modul enthalten. Zu Beginn läuft das Dallas-Thema, das sich durch Halten einer Taste überspringen lässt.\n\nOriginal von Datasoft, 1984; EasyFlash-Fassung von rickyderocher, 2026.",
+  "texts": {
+    "de": "The Dallas Quest ist ein Textadventure zur Fernsehserie Dallas, 1984 von Datasoft für den C64 veröffentlicht. Man spielt einen berühmten Detektiv, der zur Southfork-Ranch gerufen wird; dort wird ihm ein Auftrag angeboten, der mit einem Brief über ein ergiebiges Ölfeld zusammenhängt.\n\nDiese Fassung liegt als EasyFlash-Modul vor: Das Programm startet nach dem Einschalten von selbst, Spielstände lassen sich auf dem Modul speichern und laden. Anleitung und Lösung sind laut Autor auf dem Modul enthalten. Zu Beginn läuft das Dallas-Thema, das sich durch Halten einer Taste überspringen lässt.\n\nOriginal von Datasoft, 1984; EasyFlash-Fassung von rickyderocher, 2026.",
+    "en": "The Dallas Quest is a text adventure based on the TV series Dallas, published for the C64 by Datasoft in 1984. You play a famous detective who is summoned to the Southfork ranch, where he is offered a job connected with a letter about a rich oil field.\n\nThis version comes as an EasyFlash cartridge: the program starts by itself on power-up, and saved games can be written to and loaded from the cartridge. According to the author, the manual and a solution are included on the cartridge. The game opens with the Dallas theme, which can be skipped by holding a key.\n\nOriginal by Datasoft, 1984; EasyFlash version by rickyderocher, 2026."
+  },
+  "images": {
+    "ss": "images/f2/f27cb205043e6abb8289871436abc6a4f70189c7.png",
+    "sstitle": "images/11/1164458d76f4c677e48ccb1ff4b1035a139e55c9.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

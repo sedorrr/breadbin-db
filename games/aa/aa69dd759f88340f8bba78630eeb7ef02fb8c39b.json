@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "aa69dd759f88340f8bba78630eeb7ef02fb8c39b",
+  "md5": "6c92643de30006b9c1f67630a7afcf9e",
+  "crc32": "ea4743b2",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "onitama64.d64"
+  ],
+  "title": "Onitama 64",
+  "year": "2026",
+  "publisher": "DR-Soft retro game development (Dino Russo)",
+  "developer": "DR-Soft retro game development (Dino Russo)",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Onitama 64 ist die C64-Fassung des abstrakten Strategie-Brettspiels Onitama von Shimpei Sato (veröffentlicht von Arcane Wonders). Zwei Seiten ziehen mit Schülern und je einem Meister auf einem kleinen quadratischen Feld; welche Züge erlaubt sind, bestimmen Bewegungskarten, die nach dem Ziehen weitergereicht werden. Gewonnen hat, wer den gegnerischen Meister schlägt oder den eigenen Meister auf das Tor des Gegners führt. Man spielt allein gegen den Computer oder zu zweit am selben C64.\n\nDie Oberfläche ist wahlweise Italienisch oder Englisch. Gesteuert wird mit Joystick oder Tastatur. Zum Spiel gehören ein zweisprachiges PDF-Handbuch (Version 2.0) und der Quelltext als ZIP. Einzelheiten der Bedienung stehen im Handbuch.\n\nVon DR-Soft retro game development (Dino Russo), 2026; Spielvorlage von Shimpei Sato.",
+  "texts": {
+    "de": "Onitama 64 ist die C64-Fassung des abstrakten Strategie-Brettspiels Onitama von Shimpei Sato (veröffentlicht von Arcane Wonders). Zwei Seiten ziehen mit Schülern und je einem Meister auf einem kleinen quadratischen Feld; welche Züge erlaubt sind, bestimmen Bewegungskarten, die nach dem Ziehen weitergereicht werden. Gewonnen hat, wer den gegnerischen Meister schlägt oder den eigenen Meister auf das Tor des Gegners führt. Man spielt allein gegen den Computer oder zu zweit am selben C64.\n\nDie Oberfläche ist wahlweise Italienisch oder Englisch. Gesteuert wird mit Joystick oder Tastatur. Zum Spiel gehören ein zweisprachiges PDF-Handbuch (Version 2.0) und der Quelltext als ZIP. Einzelheiten der Bedienung stehen im Handbuch.\n\nVon DR-Soft retro game development (Dino Russo), 2026; Spielvorlage von Shimpei Sato.",
+    "en": "Onitama 64 is the Commodore 64 version of the abstract strategy board game Onitama by Shimpei Sato (published by Arcane Wonders). Two sides move students and one master each on a small square board; which moves are allowed is set by movement cards that are passed on after use. You win by capturing the opposing master or by moving your own master onto the opponent's temple square. You play alone against the computer or with two players on the same C64.\n\nThe interface can be set to Italian or English. It is controlled with a joystick or the keyboard. A bilingual PDF manual (version 2.0) and the source code as a ZIP are part of the release. Operating details are in the manual.\n\nBy DR-Soft retro game development (Dino Russo), 2026; game design by Shimpei Sato."
+  },
+  "images": {
+    "ss": "images/8e/8ef19ca516d98fbf6454def71585765f71c8de0e.png",
+    "sstitle": "images/a3/a319ce376ffd5b997aa53a11c8e325b9434f6a95.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

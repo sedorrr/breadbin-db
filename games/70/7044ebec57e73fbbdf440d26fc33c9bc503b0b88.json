@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "7044ebec57e73fbbdf440d26fc33c9bc503b0b88",
+  "md5": "96d19ed24ceba487be6f24de2c4d730a",
+  "crc32": "d53cef35",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Islands One Player.d64"
+  ],
+  "title": "Islands (One Player Version)",
+  "year": "2026",
+  "publisher": "rickyderocher",
+  "developer": "rickyderocher",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Islands ist ein Strategiespiel zwischen zwei Inseln, ursprünglich als Abtippprogramm in der Zeitschrift RUN, Ausgabe 8/1988, veröffentlicht. Die Fassung von damals war nur zu zweit spielbar. Diese Version ergänzt einen Einspielermodus, in dem der Computer die südliche Insel steuert; der ursprüngliche Zwei-Spieler-Modus ist weiterhin enthalten.\n\nAuf der Diskette liegen ein Menü, die Zwei-Spieler-Fassung sowie drei Computergegner-Stufen (leicht, mittel, schwer) und ein Anleitungsleser mit der Dokumentation.\n\nVon rickyderocher, 2026; Vorlage: Islands, RUN Magazine, 1988.",
+  "texts": {
+    "de": "Islands ist ein Strategiespiel zwischen zwei Inseln, ursprünglich als Abtippprogramm in der Zeitschrift RUN, Ausgabe 8/1988, veröffentlicht. Die Fassung von damals war nur zu zweit spielbar. Diese Version ergänzt einen Einspielermodus, in dem der Computer die südliche Insel steuert; der ursprüngliche Zwei-Spieler-Modus ist weiterhin enthalten.\n\nAuf der Diskette liegen ein Menü, die Zwei-Spieler-Fassung sowie drei Computergegner-Stufen (leicht, mittel, schwer) und ein Anleitungsleser mit der Dokumentation.\n\nVon rickyderocher, 2026; Vorlage: Islands, RUN Magazine, 1988.",
+    "en": "Islands is a strategy game between two islands, originally published as a type-in program in RUN magazine, issue 8/1988. The original could only be played by two humans. This version adds a one-player mode in which the computer controls the southern island; the original two-player mode is still included.\n\nThe disk holds a menu, the two-player version, three computer-opponent levels (easy, medium, hard) and a document reader with the documentation.\n\nBy rickyderocher, 2026; original: Islands, RUN Magazine, 1988."
+  },
+  "images": {
+    "ss": "images/1c/1c1c0822c8b9183b5cb35a86835ff2b5511744ed.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

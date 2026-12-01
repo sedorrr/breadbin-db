@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "54b24de172c8e41d27f636db5412f43af14eb591",
+  "md5": "9e47f8fb3d4c743f65fed5344910c848",
+  "crc32": "b8601599",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "shayde.d64"
+  ],
+  "title": "Shayde",
+  "year": "2026",
+  "publisher": "Slopmasters",
+  "developer": "Slopmasters",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Shayde ist ein Puzzlespiel mit fallenden Blöcken. Verschieden helle Blöcke fallen von oben in den Schacht; treffen zwei gleiche Schattierungen aufeinander, verschmelzen sie zu einer dunkleren. Eine vollständige Reihe aus schwarzen Blöcken verschwindet. Wer die Stapel so anlegt, dass Kettenreaktionen entstehen, räumt mehrere Reihen auf einmal ab und bekommt entsprechend viele Punkte. Läuft der Schacht über, ist das Spiel zu Ende; mit der Zeit wird es schneller.\n\nDie Zahl der waagerechten Reihen lässt sich ändern, jede Variante hat eine eigene Bestenliste. Dazu gibt es mehrere Farbschemata. Die Diskette enthält eine Programmdatei; auf der Projektseite steht außerdem eine Bandfassung zum Download.\n\nVon Slopmasters, 2026.",
+  "texts": {
+    "de": "Shayde ist ein Puzzlespiel mit fallenden Blöcken. Verschieden helle Blöcke fallen von oben in den Schacht; treffen zwei gleiche Schattierungen aufeinander, verschmelzen sie zu einer dunkleren. Eine vollständige Reihe aus schwarzen Blöcken verschwindet. Wer die Stapel so anlegt, dass Kettenreaktionen entstehen, räumt mehrere Reihen auf einmal ab und bekommt entsprechend viele Punkte. Läuft der Schacht über, ist das Spiel zu Ende; mit der Zeit wird es schneller.\n\nDie Zahl der waagerechten Reihen lässt sich ändern, jede Variante hat eine eigene Bestenliste. Dazu gibt es mehrere Farbschemata. Die Diskette enthält eine Programmdatei; auf der Projektseite steht außerdem eine Bandfassung zum Download.\n\nVon Slopmasters, 2026.",
+    "en": "Shayde is a falling-block puzzle game. Blocks of different shades drop into the well from the top; when two matching shades meet they merge into a darker one. A complete row of black blocks disappears. By stacking so that chain reactions occur, you clear several rows at once and score accordingly. If the well overflows the game is over, and the speed rises as you go on.\n\nThe number of horizontal rows can be changed, and each variant has its own high-score table. There are also several colour schemes. The disk contains a single program file; the project page also offers a tape version for download.\n\nBy Slopmasters, 2026."
+  },
+  "images": {
+    "ss": "images/5e/5e60eaf711d365fd79aeba6ce30d5160f677a6f0.png",
+    "sstitle": "images/0f/0f3de08a308dbd9539106be6c343f24dc7fd1d06.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

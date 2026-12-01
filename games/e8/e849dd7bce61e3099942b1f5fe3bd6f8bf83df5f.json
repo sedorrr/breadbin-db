@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "e849dd7bce61e3099942b1f5fe3bd6f8bf83df5f",
+  "md5": "28d00146cff7bb67e327aa48c5876fa3",
+  "crc32": "6deb7849",
+  "size": 10529,
+  "format": "PRG",
+  "files": [
+    "natalev1.prg"
+  ],
+  "title": "Natale X64",
+  "year": "2026",
+  "publisher": "Marco Cerutti",
+  "developer": "Marco Cerutti",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "In Natale X64 spielt man den Weihnachtsmann, dem die Elfen alle Geschenke gestohlen und in ihren Eishäusern versteckt haben. Das Spiel besteht aus zwei Abschnitten: Zuerst sammelt man die Geschenke ein, ohne sich fangen zu lassen oder gegen eine Wand zu laufen. Danach muss man aus dem Lager fliehen.\n\nGesteuert wird mit dem Joystick in Port 2. Die Datei trägt die Versionskennung „v1“; laut itch-Seite wurde am 29. November ein Fehler bei den Leben behoben.\n\nVon Marco Cerutti, 2026.",
+  "texts": {
+    "de": "In Natale X64 spielt man den Weihnachtsmann, dem die Elfen alle Geschenke gestohlen und in ihren Eishäusern versteckt haben. Das Spiel besteht aus zwei Abschnitten: Zuerst sammelt man die Geschenke ein, ohne sich fangen zu lassen oder gegen eine Wand zu laufen. Danach muss man aus dem Lager fliehen.\n\nGesteuert wird mit dem Joystick in Port 2. Die Datei trägt die Versionskennung „v1“; laut itch-Seite wurde am 29. November ein Fehler bei den Leben behoben.\n\nVon Marco Cerutti, 2026.",
+    "en": "In Natale X64 you play Santa Claus, whose presents have been stolen by the elves and hidden in their ice houses. The game has two phases: first you collect the presents without getting caught or running into a wall, then you have to escape from the warehouse.\n\nIt is played with a joystick in port 2. The file carries the version tag \"v1\"; according to the itch page a bug concerning the lives was fixed on 29 November.\n\nBy Marco Cerutti, 2026."
+  },
+  "images": {
+    "ss": "images/ed/edc4b1a37ec77f50febb337f827e9f008aab7cfe.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

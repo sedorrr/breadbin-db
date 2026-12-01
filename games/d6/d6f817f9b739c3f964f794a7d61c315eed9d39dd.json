@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "d6f817f9b739c3f964f794a7d61c315eed9d39dd",
+  "md5": "6d7051b1d8eef7d25b34e94f13b9831e",
+  "crc32": "30b0466c",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "clawmachine.d64"
+  ],
+  "title": "Claw Machine Simulator",
+  "year": "2026",
+  "publisher": "Slopmasters",
+  "developer": "Slopmasters",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Claw Machine Simulator bildet einen Greifautomaten in dreidimensionaler Drahtgittergrafik nach. Man steuert den Greifer in zwei getrennten Bewegungen, prüft die Position aus fünf Kameraperspektiven, lässt den Greifer fallen und versucht, einen Preis zur Ausgabe zu tragen, bevor er aus den Zangen rutscht. Der Schwierigkeitsgrad ist einstellbar: Die Maschine spielt fair, nimmt dem Spieler gelegentlich den sauberen Griff, oder man spielt im Freispiel ohne Ende. Man kann den Automaten auch rütteln, um nachzuhelfen, riskiert dabei aber, ihn zu beschädigen.\n\nDie Preise stammen aus einer Liste von 64 Einträgen; ihr Name bleibt geheim, bis man sie gewonnen hat, nur der Hauptpreis des Tages steht auf dem Titelbild. Tasten und Befehle werden im Spiel erklärt. Das Spiel läuft auf PAL und NTSC und unterstützt Turbo-Betrieb (C128 mit 2 MHz, SuperCPU, C64 Ultimate), der die Bildrate deutlich erhöht.\n\nVon Slopmasters, 2026.",
+  "texts": {
+    "de": "Claw Machine Simulator bildet einen Greifautomaten in dreidimensionaler Drahtgittergrafik nach. Man steuert den Greifer in zwei getrennten Bewegungen, prüft die Position aus fünf Kameraperspektiven, lässt den Greifer fallen und versucht, einen Preis zur Ausgabe zu tragen, bevor er aus den Zangen rutscht. Der Schwierigkeitsgrad ist einstellbar: Die Maschine spielt fair, nimmt dem Spieler gelegentlich den sauberen Griff, oder man spielt im Freispiel ohne Ende. Man kann den Automaten auch rütteln, um nachzuhelfen, riskiert dabei aber, ihn zu beschädigen.\n\nDie Preise stammen aus einer Liste von 64 Einträgen; ihr Name bleibt geheim, bis man sie gewonnen hat, nur der Hauptpreis des Tages steht auf dem Titelbild. Tasten und Befehle werden im Spiel erklärt. Das Spiel läuft auf PAL und NTSC und unterstützt Turbo-Betrieb (C128 mit 2 MHz, SuperCPU, C64 Ultimate), der die Bildrate deutlich erhöht.\n\nVon Slopmasters, 2026.",
+    "en": "Claw Machine Simulator recreates an arcade claw machine in three-dimensional wireframe graphics. You steer the claw in two separate moves, check its position from five camera angles, drop it, and try to carry a prize to the chute before it slips out of the prongs. The difficulty can be changed: the machine plays fair, sometimes denies you a clean grip, or you play endlessly in free-play mode. You can also kick the machine to tilt things in your favour, at the risk of breaking it.\n\nThe prizes come from a list of 64 entries; each name stays secret until you win it, and only the day's top prize is shown on the title screen. Keys and commands are explained in the game. It runs on PAL and NTSC and supports turbo modes (C128 at 2 MHz, SuperCPU, C64 Ultimate), which raise the frame rate considerably.\n\nBy Slopmasters, 2026."
+  },
+  "images": {
+    "sstitle": "images/62/62242ab3a9f42e400c584811483906470ff97c13.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

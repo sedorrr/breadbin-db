@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "fd6b57b1280656ef916804b90610b0316e9a5ef1",
+  "md5": "42c17a60006238e8666fbef89bdb4dac",
+  "crc32": "f3773557",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "ravencrest_manor.d64"
+  ],
+  "title": "Ravencrest Manor – The Mystery of the Raven's Heart",
+  "year": "2026",
+  "publisher": "DR-Soft retro game development (Dino Russo)",
+  "developer": "DR-Soft retro game development (Dino Russo)",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Ravencrest Manor ist ein Grafik-Adventure im Stil von Maniac Mansion. Graf Ottavio Corvi verschwand 1926 zusammen mit dem Rubin „Raven's Heart“; die Spielerfigur ist eine Gruppe von drei Jugendlichen – Marco, Giulia und Luca –, die dem Rätsel nachgehen. Rund 20 miteinander verknüpfte Rätsel führen durch 55 Räume mit 233 Objekten bis zur Auflösung. Zwischen den drei Figuren wird mit dem Befehl „SWITCH“ (italienisch „CAMBIA“) gewechselt, jede hat eine eigene Fähigkeit. Der Hausmeister Greco patrouilliert durch die Villa und nimmt die Gruppe fest, wenn er sie erwischt.\n\nBedient wird über eine Satzzeile aus 15 Verben mit gemeinsamem Inventar und einem Cursor. Gesteuert wird mit dem Joystick in Port 2 oder mit W, A, S, D, geklickt wird mit Leertaste oder Return. Dazu kommen 13 animierte Figuren und acht SID-Stücke, eines je Bereich wie Titel, Garten, Villa und Gruft, sowie elf Soundeffekte. Spielsprachen sind Englisch und Italienisch; zum Spiel gibt es ein PDF-Handbuch.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+  "texts": {
+    "de": "Ravencrest Manor ist ein Grafik-Adventure im Stil von Maniac Mansion. Graf Ottavio Corvi verschwand 1926 zusammen mit dem Rubin „Raven's Heart“; die Spielerfigur ist eine Gruppe von drei Jugendlichen – Marco, Giulia und Luca –, die dem Rätsel nachgehen. Rund 20 miteinander verknüpfte Rätsel führen durch 55 Räume mit 233 Objekten bis zur Auflösung. Zwischen den drei Figuren wird mit dem Befehl „SWITCH“ (italienisch „CAMBIA“) gewechselt, jede hat eine eigene Fähigkeit. Der Hausmeister Greco patrouilliert durch die Villa und nimmt die Gruppe fest, wenn er sie erwischt.\n\nBedient wird über eine Satzzeile aus 15 Verben mit gemeinsamem Inventar und einem Cursor. Gesteuert wird mit dem Joystick in Port 2 oder mit W, A, S, D, geklickt wird mit Leertaste oder Return. Dazu kommen 13 animierte Figuren und acht SID-Stücke, eines je Bereich wie Titel, Garten, Villa und Gruft, sowie elf Soundeffekte. Spielsprachen sind Englisch und Italienisch; zum Spiel gibt es ein PDF-Handbuch.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+    "en": "Ravencrest Manor is a graphic adventure in the style of Maniac Mansion. Count Ottavio Corvi vanished in 1926 together with the ruby \"Raven's Heart\"; you play three youths – Marco, Giulia and Luca – who set out to solve the mystery. Around 20 interlinked puzzles lead through 55 rooms and 233 objects to the final resolution. The command \"SWITCH\" (Italian \"CAMBIA\") changes between the three characters, each of whom has an ability of their own. The caretaker Greco patrols the villa and captures the group if he catches them.\n\nThe game is operated through a sentence line built from 15 verbs, with a shared inventory and a cursor. Controls are a joystick in port 2 or W, A, S, D, with space or Return to click. There are 13 animated characters, eight SID tunes, one for each area such as title, garden, villa and crypt, and eleven sound effects. The languages are English and Italian; a PDF manual accompanies the game.\n\nBy DR-Soft retro game development (Dino Russo), 2026."
+  },
+  "images": {
+    "ss": "images/f2/f2609ae396b65faf3e58e0cb6fbb22ddc4b7c061.png",
+    "sstitle": "images/7c/7c9981127315577bf53a459a39fec86d2d8df855.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

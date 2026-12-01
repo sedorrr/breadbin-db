@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a3457e15470c5185fba7873350a1d6e5652029c5",
+  "md5": "238e51cacbcd05bcbf855c5577ccc947",
+  "crc32": "c438e5c3",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Piplosion +3D [Shadow].d64"
+  ],
+  "title": "Piplosion +3D",
+  "year": "2026",
+  "publisher": "Shadow",
+  "developer": "The Vibe Is Right Games",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Piplosion ist ein Würfel-Puzzlespiel. In ein Raster aus 6 × 12 Feldern fallen laufend neue Würfel. Man verbindet 2 bis 6 benachbarte Würfel mit gleicher Augenzahl (etwa 4-4-4) oder einer Folge (2-3-4-5) und löscht sie, bevor eine Spalte oben anstößt; kurz davor färbt sich die Spalte rot. Besondere Würfel: der Joker passt überall (solange echte Würfel in der Überzahl bleiben), die Bombe sprengt alles um sich herum und löst bei Nachbarbomben eine Kettenreaktion aus, die Stoppuhr hält neue Reihen drei Sekunden an, der Magnet zieht alle Reihen zusammen und schließt Lücken. Drei Bomben laden die MIX-Anzeige, die das ganze Spielfeld neu mischt. Wer die nächste Reihe vorzeitig ruft, bekommt Bonuspunkte; es gibt einen Bonus für ein leeres Feld und Raketen als Belohnung bei 25 000, 50 000, 75 000 und 100 000 Punkten.\n\nGesteuert wird mit der Maus Commodore 1351 in Port 1 (Würfel anklicken oder darüberziehen, den letzten erneut anklicken, rechte Taste bricht ab) oder mit dem Joystick in Port 2 (Feuer wählt aus, gedrückt halten und bewegen zieht). Leertaste oder Return ruft die nächste Reihe, M löst MIX aus, P pausiert, Run/Stop bricht die Kette ab. Es gibt Intro, Menümusik und Soundeffekte über den SID sowie eine Bestenliste mit zehn Plätzen auf Diskette. Die Diskette enthält Version 1.0.2; auf der Projektseite gibt es außerdem eine einzelne PRG-Datei.\n\nVon The Vibe Is Right Games (Christian Leuenberg), 2026; Grafik: Retrofan.\n\nCrack von Shadow, 27. November 2026; Trainer von Stormfront (Quantum, Shadow), Trainer-Kennung „+3D“, Trainer-Optionen nicht bekannt. Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Piplosion ist ein Würfel-Puzzlespiel. In ein Raster aus 6 × 12 Feldern fallen laufend neue Würfel. Man verbindet 2 bis 6 benachbarte Würfel mit gleicher Augenzahl (etwa 4-4-4) oder einer Folge (2-3-4-5) und löscht sie, bevor eine Spalte oben anstößt; kurz davor färbt sich die Spalte rot. Besondere Würfel: der Joker passt überall (solange echte Würfel in der Überzahl bleiben), die Bombe sprengt alles um sich herum und löst bei Nachbarbomben eine Kettenreaktion aus, die Stoppuhr hält neue Reihen drei Sekunden an, der Magnet zieht alle Reihen zusammen und schließt Lücken. Drei Bomben laden die MIX-Anzeige, die das ganze Spielfeld neu mischt. Wer die nächste Reihe vorzeitig ruft, bekommt Bonuspunkte; es gibt einen Bonus für ein leeres Feld und Raketen als Belohnung bei 25 000, 50 000, 75 000 und 100 000 Punkten.\n\nGesteuert wird mit der Maus Commodore 1351 in Port 1 (Würfel anklicken oder darüberziehen, den letzten erneut anklicken, rechte Taste bricht ab) oder mit dem Joystick in Port 2 (Feuer wählt aus, gedrückt halten und bewegen zieht). Leertaste oder Return ruft die nächste Reihe, M löst MIX aus, P pausiert, Run/Stop bricht die Kette ab. Es gibt Intro, Menümusik und Soundeffekte über den SID sowie eine Bestenliste mit zehn Plätzen auf Diskette. Die Diskette enthält Version 1.0.2; auf der Projektseite gibt es außerdem eine einzelne PRG-Datei.\n\nVon The Vibe Is Right Games (Christian Leuenberg), 2026; Grafik: Retrofan.\n\nCrack von Shadow, 27. November 2026; Trainer von Stormfront (Quantum, Shadow), Trainer-Kennung „+3D“, Trainer-Optionen nicht bekannt. Das Original ist ebenfalls in der Datenbank.",
+    "en": "Piplosion is a dice puzzle game. New dice keep dropping into a 6 x 12 grid. You link 2 to 6 neighbouring dice with matching pips (such as 4-4-4) or a straight (2-3-4-5) and clear them before a column reaches the top; shortly before that the column turns red. Special dice: the joker fits anywhere (as long as real dice outnumber jokers), the bomb blasts everything around it and chain-reacts with neighbouring bombs, the stopwatch freezes new rows for three seconds, and the magnet pulls all rows together and closes the gaps. Three bombs charge the MIX meter, which reshuffles the whole board. Calling the next row early gives bonus points; there is a bonus for clearing the board and rocket rewards at 25,000, 50,000, 75,000 and 100,000 points.\n\nIt is played with a Commodore 1351 mouse in port 1 (click dice or drag across them, click the last one again to clear, the right button cancels) or with a joystick in port 2 (fire picks, hold fire and move to drag). Space or Return calls the next row, M triggers MIX, P pauses and Run/Stop cancels the chain. There are an intro, menu music and sound effects on the SID, and a ten-place high-score table saved to disk. The disk contains version 1.0.2; the project page also offers a single PRG file.\n\nBy The Vibe Is Right Games (Christian Leuenberg), 2026; graphics: Retrofan.\n\nCrack by Shadow, 27 November 2026; trainer by Stormfront (Quantum, Shadow), trainer marked \"+3D\"; the trainer options are not known. The original is also in the database."
+  },
+  "images": {
+    "ss": "images/97/97f1d7d904c3a84dd8d6dba034c0e48daf85abc9.png",
+    "sstitle": "images/e7/e777a388420f9b5f3da1dbf0641fcd068f5b1b9b.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "dd8ff72f4ffeb2e5a257c89e40ce869c89e51a55",
+  "md5": "7b95ea576573694e5b0afd0ef8b8a29e",
+  "crc32": "f62a9df6",
+  "size": 42295,
+  "format": "PRG",
+  "files": [
+    "bk-santas_xmas_panic+4.prg"
+  ],
+  "title": "Santa's Christmas Panic +4",
+  "year": "2026",
+  "publisher": "Bad Karma",
+  "developer": "Lohreck",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Santa's Christmas Panic ist ein Weihnachts-Plattformspiel, in dem man Santa Claus durch hektische Level steuert. Es entstand auf Grundlage von Lohrecks Plattformspiel Caveman Panic und wurde auch für Mega Drive, SNES und Amiga veröffentlicht. Die C64-Fassung ist laut den vorliegenden Angaben Version 1.0.\n\nGesteuert wird mit dem Joystick. Die Fassung 1.0 liegt als Diskettenabbild und als Modul (CRT) vor.\n\nVon Lohreck, 2026.\n\nCrack von Bad Karma, 23.11.2026. Die Trainer-Optionen sind nicht ermittelt. Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Santa's Christmas Panic ist ein Weihnachts-Plattformspiel, in dem man Santa Claus durch hektische Level steuert. Es entstand auf Grundlage von Lohrecks Plattformspiel Caveman Panic und wurde auch für Mega Drive, SNES und Amiga veröffentlicht. Die C64-Fassung ist laut den vorliegenden Angaben Version 1.0.\n\nGesteuert wird mit dem Joystick. Die Fassung 1.0 liegt als Diskettenabbild und als Modul (CRT) vor.\n\nVon Lohreck, 2026.\n\nCrack von Bad Karma, 23.11.2026. Die Trainer-Optionen sind nicht ermittelt. Das Original ist ebenfalls in der Datenbank.",
+    "en": "Santa's Christmas Panic is a Christmas platform game in which you guide Santa Claus through frantic levels. It is based on Lohreck's platformer Caveman Panic and was also released for Mega Drive, SNES and Amiga. According to the available information, the C64 version is version 1.0.\n\nIt is controlled with a joystick. Version 1.0 comes as a disk image and as a cartridge (CRT).\n\nBy Lohreck, 2026.\n\nCrack by Bad Karma, 23 November 2026. The trainer options have not been determined. The original is also in the database."
+  },
+  "images": {
+    "ss": "images/c4/c4c49d500e9890da2a91f65af1c9215a27fbb5ea.png",
+    "sstitle": "images/5c/5c2e6bf48e525c769789dfe844554b1cfb2cbe9e.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7231e1ad660769fbd2b8f2bf710867a925a6a584",
+  "md5": "976be97533cbc12933735699a6513a62",
+  "crc32": "64577dc9",
+  "size": 14495,
+  "format": "PRG",
+  "files": [
+    "downshaft-1_0.prg"
+  ],
+  "title": "Downshaft",
+  "year": "2026",
+  "publisher": "Neuronix",
+  "developer": "Neuronix",
+  "genres": [
+    "Action",
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Auf dem Planeten Neuro liegt ein Krater, so tief, dass nie jemand seinen Grund gesehen hat. Man schickt eine Sonde den Schacht hinunter. Der Weg wird nach unten immer enger: Steine, Drohnen und Raketen versperren die Bahn, und die Felswände sind bei Berührung tödlich. Die Sonde braucht Energie und sammelt dafür grüne Kristalle ein; man kann auf Hindernisse schießen. Wer ganz unten den Schatz findet, erhält 5000 Bonuspunkte. Oben ist das Gestein braun, weiter unten wird es grau.\n\nGesteuert wird mit dem Joystick in Port 2, Feuer startet das Spiel. Alle 10 000 Punkte gibt es ein Extraleben, mit F1 wird pausiert. Die Fassung 1.0 ist eine einzelne PRG-Datei. Der Quelltext entstand ursprünglich in Turbo Assembler auf dem C64 und wurde für diese Veröffentlichung nach Kick Assembler übertragen.\n\nVon Neuronix, 2026 (Veröffentlichung im Oktober). Titelmusik: Ronny Pasch.",
+  "texts": {
+    "de": "Auf dem Planeten Neuro liegt ein Krater, so tief, dass nie jemand seinen Grund gesehen hat. Man schickt eine Sonde den Schacht hinunter. Der Weg wird nach unten immer enger: Steine, Drohnen und Raketen versperren die Bahn, und die Felswände sind bei Berührung tödlich. Die Sonde braucht Energie und sammelt dafür grüne Kristalle ein; man kann auf Hindernisse schießen. Wer ganz unten den Schatz findet, erhält 5000 Bonuspunkte. Oben ist das Gestein braun, weiter unten wird es grau.\n\nGesteuert wird mit dem Joystick in Port 2, Feuer startet das Spiel. Alle 10 000 Punkte gibt es ein Extraleben, mit F1 wird pausiert. Die Fassung 1.0 ist eine einzelne PRG-Datei. Der Quelltext entstand ursprünglich in Turbo Assembler auf dem C64 und wurde für diese Veröffentlichung nach Kick Assembler übertragen.\n\nVon Neuronix, 2026 (Veröffentlichung im Oktober). Titelmusik: Ronny Pasch.",
+    "en": "On the planet Neuro there is a crater so deep that nobody has ever seen its bottom. A probe is sent down the shaft. The way narrows as it goes down: stones, drones and rockets block the path, and the rock walls are deadly to the touch. The probe needs energy, which it gets by collecting green crystals, and it can shoot obstacles. Whoever finds the treasure at the very bottom receives a 5000-point bonus. The rock is brown at the top and turns grey further down.\n\nIt is played with a joystick in port 2; fire starts the game. An extra life is awarded every 10,000 points, and F1 pauses. Version 1.0 is a single PRG file. The source code was originally written in Turbo Assembler on the C64 and was converted to Kick Assembler for this release.\n\nBy Neuronix, 2026 (released in October). Title music: Ronny Pasch."
+  },
+  "images": {
+    "ss": "images/e8/e8c4047985fc72506dbd2b306fbbf902d29c57a3.png",
+    "sstitle": "images/88/884a8f7f2f1e5cbfb10ea43b0224b8e702993975.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

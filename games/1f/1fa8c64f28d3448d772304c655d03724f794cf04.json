@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1fa8c64f28d3448d772304c655d03724f794cf04",
+  "md5": "61f8730976d39a2018cbc7348626dc6c",
+  "crc32": "c6821132",
+  "size": 131392,
+  "format": "CRT",
+  "files": [
+    "EPHEMERIS.crt"
+  ],
+  "title": "Ephemeris (Three Body Problem)",
+  "year": "2026",
+  "publisher": "Ted Soft",
+  "developer": "Ted Soft (Technician Ted)",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Ein Planet umkreist drei Sonnen, Bernstein, Blass und Glut. In 64 Tagen schleudern sie ihn in die lange Nacht. Man leitet die letzte Sternwarte und sieht durchs Teleskop in die möglichen Zukünfte jeder Sonne; jeder Blick schließt einen Teil davon aus. Man muss entscheiden, ob man früh auf eine unscharfe Vorhersage hin handelt oder auf Gewissheit wartet, während die Städte leiden. Fünf Städte an einer Ringbahn bekommen Befehle (säen, bauen, sich verschanzen, Menschen per Bahn verlegen), dazu starten Archen per Gravitationsschleuder. Es gibt keine Zeitbegrenzung. Am Ende zählt die Zahl der Geretteten, die Ränge reichen von Cinders bis Ephemeris.\n\nBedienung mit dem Joystick in Port 2 oder der Tastatur (O/P Stadt wählen, Q/A Tagesbefehl, RETURN Tag beenden, F1 Almanach). Auf dem Titelbild wählt man „First Game“, um das erste Szenario „First Light“ mit Hinweisen zu spielen. Es gibt eine Diskette, ein EasyFlash-Modul (je mit allen acht Himmeln) und eine einzelne PRG mit den Himmeln 1–4.\n\nVon Ted Soft (Technician Ted), 2026.",
+  "texts": {
+    "de": "Ein Planet umkreist drei Sonnen, Bernstein, Blass und Glut. In 64 Tagen schleudern sie ihn in die lange Nacht. Man leitet die letzte Sternwarte und sieht durchs Teleskop in die möglichen Zukünfte jeder Sonne; jeder Blick schließt einen Teil davon aus. Man muss entscheiden, ob man früh auf eine unscharfe Vorhersage hin handelt oder auf Gewissheit wartet, während die Städte leiden. Fünf Städte an einer Ringbahn bekommen Befehle (säen, bauen, sich verschanzen, Menschen per Bahn verlegen), dazu starten Archen per Gravitationsschleuder. Es gibt keine Zeitbegrenzung. Am Ende zählt die Zahl der Geretteten, die Ränge reichen von Cinders bis Ephemeris.\n\nBedienung mit dem Joystick in Port 2 oder der Tastatur (O/P Stadt wählen, Q/A Tagesbefehl, RETURN Tag beenden, F1 Almanach). Auf dem Titelbild wählt man „First Game“, um das erste Szenario „First Light“ mit Hinweisen zu spielen. Es gibt eine Diskette, ein EasyFlash-Modul (je mit allen acht Himmeln) und eine einzelne PRG mit den Himmeln 1–4.\n\nVon Ted Soft (Technician Ted), 2026.",
+    "en": "A planet circles three suns: Amber, Pale and Ember. In 64 days they will fling it into the long night. You run the last observatory and look through the telescope at the possible futures of each sun; every look rules out some of them. You have to decide whether to act early on a blurry forecast or wait for certainty while the cities suffer. Five cities on a ring railway receive orders (sow, build, dig in, move people by rail), and arks are launched on a gravity slingshot. There is no timer. At the end the number of people saved counts, with ranks from Cinders up to Ephemeris.\n\nIt is operated with a joystick in port 2 or the keyboard (O/P choose a city, Q/A tomorrow's order, RETURN end the day, F1 the Almanac). On the title screen you choose \"First Game\" to play the first scenario, \"First Light\", with hints. There is a disk, an EasyFlash cartridge (each with all eight skies) and a single PRG with skies 1-4.\n\nBy Ted Soft (Technician Ted), 2026."
+  },
+  "images": {
+    "ss": "images/5c/5cbcb37201d7fc48541d1d48ee28ba1ed763404e.png",
+    "sstitle": "images/47/47779312d89b2d7149ffe9b05a57d4c25931547d.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

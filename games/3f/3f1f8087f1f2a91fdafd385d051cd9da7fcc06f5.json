@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3f1f8087f1f2a91fdafd385d051cd9da7fcc06f5",
+  "md5": "d2745912bec9ab97f2308888b3bd376a",
+  "crc32": "cc59b309",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "pong_deluxe.d64"
+  ],
+  "title": "PONG deluxe",
+  "year": "2026",
+  "publisher": "C-Retro Production",
+  "developer": "C-Retro Production",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "PONG deluxe ist ein Remake des Spiels Pong, das Atari 1972 veröffentlichte: Schläger gegen Schläger, wer zuerst elf Punkte hat, gewinnt. Neben einer Fassung wie im Original von 1972 gibt es kleine Erweiterungen: einen Ein-Spieler-Modus gegen den Computer, einen Zwei-Spieler-Modus, Steuerung mit Tastatur oder Joystick, drei Geschwindigkeitsstufen, drei wählbare Farbmodi und einen Demo-Modus.\n\nDie Diskette enthält PONG deluxe in Version 2.4.2 und als Zugabe zwei Remakes in BASIC: das originale Pong (Version 1.0.0) und PONG deluxe in Version 2.0.0. Die Projektseite bietet außerdem Tipps als PDF und ein Kassettencover.\n\nVon C-Retro Production, 2026; Vorlage: Pong von Atari, 1972.",
+  "texts": {
+    "de": "PONG deluxe ist ein Remake des Spiels Pong, das Atari 1972 veröffentlichte: Schläger gegen Schläger, wer zuerst elf Punkte hat, gewinnt. Neben einer Fassung wie im Original von 1972 gibt es kleine Erweiterungen: einen Ein-Spieler-Modus gegen den Computer, einen Zwei-Spieler-Modus, Steuerung mit Tastatur oder Joystick, drei Geschwindigkeitsstufen, drei wählbare Farbmodi und einen Demo-Modus.\n\nDie Diskette enthält PONG deluxe in Version 2.4.2 und als Zugabe zwei Remakes in BASIC: das originale Pong (Version 1.0.0) und PONG deluxe in Version 2.0.0. Die Projektseite bietet außerdem Tipps als PDF und ein Kassettencover.\n\nVon C-Retro Production, 2026; Vorlage: Pong von Atari, 1972.",
+    "en": "PONG deluxe is a remake of Pong, which Atari released in 1972: paddle versus paddle, the first to reach eleven points wins. Besides a version like the 1972 original it adds small extras: a one-player mode against the computer, a two-player mode, keyboard or joystick control, three speed levels, three selectable colour modes and a demo mode.\n\nThe disk contains PONG deluxe version 2.4.2 and, as a bonus, two BASIC remakes: the original Pong (version 1.0.0) and PONG deluxe version 2.0.0. The project page also offers tips as a PDF and a cassette cover.\n\nBy C-Retro Production, 2026; original game: Pong by Atari, 1972."
+  },
+  "images": {
+    "ss": "images/b7/b7003f7301c227a390e4a55ef7d03a9a170232fe.png",
+    "sstitle": "images/47/471146e0026b55c2df1ed6315d56c9fa0d598f72.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

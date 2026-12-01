@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ec2ad55d9d840aba039e9ef51597d0c10aaaede7",
+  "md5": "d55e81fabaf49b7695f76d34914cf1b8",
+  "crc32": "5d53c3cc",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "VAMPIRE_QUEST.D64"
+  ],
+  "title": "Vampire Quest – Castle of Dracula",
+  "year": "2026",
+  "publisher": "DR-Soft retro game development (Dino Russo)",
+  "developer": "DR-Soft retro game development (Dino Russo)",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "In Vampire Quest entführt Graf Dracula um Mitternacht die kleine Lily. Sir Cedric dringt mit Schwert und Schild in die Tiefen von Castle Bloodstone vor, um das Blutsiegel zu brechen und sie zu retten. Das Schloss besteht aus 34 Räumen mit Leitern, Plattformen, Gefahren und Gegnern wie Skeletten, Fledermäusen und Vampiren; drei Reliquien müssen gefunden werden, um den Fluch zu lösen.\n\nSteuerung per Joystick: links/rechts laufen, hoch oder diagonal springen bzw. klettern, runter Schild heben bzw. klettern, Feuer Schwerthieb. M schaltet die Musik um, F1 oder Leertaste zeigen die Schlosskarte. Das Spiel liegt als D64 und als PRG-Datei vor; die itch-Seite spricht von einer vorläufigen Fassung und führt es als in Entwicklung.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+  "texts": {
+    "de": "In Vampire Quest entführt Graf Dracula um Mitternacht die kleine Lily. Sir Cedric dringt mit Schwert und Schild in die Tiefen von Castle Bloodstone vor, um das Blutsiegel zu brechen und sie zu retten. Das Schloss besteht aus 34 Räumen mit Leitern, Plattformen, Gefahren und Gegnern wie Skeletten, Fledermäusen und Vampiren; drei Reliquien müssen gefunden werden, um den Fluch zu lösen.\n\nSteuerung per Joystick: links/rechts laufen, hoch oder diagonal springen bzw. klettern, runter Schild heben bzw. klettern, Feuer Schwerthieb. M schaltet die Musik um, F1 oder Leertaste zeigen die Schlosskarte. Das Spiel liegt als D64 und als PRG-Datei vor; die itch-Seite spricht von einer vorläufigen Fassung und führt es als in Entwicklung.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+    "en": "In Vampire Quest, Count Dracula kidnaps little Lily at midnight. Armed with sword and shield, Sir Cedric ventures into the depths of Castle Bloodstone to break the blood seal and rescue her. The castle consists of 34 rooms with ladders, platforms, hazards and enemies such as skeletons, bats and vampires; three relics have to be found to lift the curse.\n\nJoystick controls: left/right to walk, up or diagonal to jump or climb, down to raise the shield or climb, fire for a sword slash. M toggles the music, F1 or space shows the castle map. The game comes as a D64 and as a PRG file; the itch page calls it a preliminary version and lists it as in development.\n\nBy DR-Soft retro game development (Dino Russo), 2026."
+  },
+  "images": {
+    "ss": "images/a6/a6ffb6ed24d1a5b0fce03d9d97a5d9e91681e936.png",
+    "sstitle": "images/05/05cfdcfc9c50207e67d8e1618db7c19d91ac5fc2.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

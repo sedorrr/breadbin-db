@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9ada3c7398c174f2ece26fbf13a6c3abece6e08b",
+  "md5": "2d07d0a0164fa8a14c5e91a50e93986b",
+  "crc32": "12607400",
+  "size": 30431,
+  "format": "PRG",
+  "files": [
+    "VLAK-DX-PAL-2026.prg"
+  ],
+  "title": "VLAK DX – Still on Track",
+  "year": "2026",
+  "publisher": "Palatium Soft",
+  "developer": "Thunderlips79",
+  "genres": [
+    "Puzzle",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Man steuert eine kleine Dampflok. Jede eingesammelte Frucht hängt der Lok einen Wagen an. Sind alle Früchte an Bord, öffnet sich das Tor, und man muss einen Weg hinaus finden, ohne gegen eine Wand oder den eigenen Zug zu fahren. Die Lok fährt in gleichmäßigem Tempo und wartet nur auf die erste Richtung; mit angehängten Wagen ist ein sofortiges Umkehren nicht möglich.\n\nEs gibt 50 Stufen in fünf Farbwelten mit kleiner Pixelgrafik und fünf SID-Stücken. Nach jeder Stufe erscheint ein fünfstelliger Code, mit dem man später dort weiterspielen kann. Gesteuert wird mit dem Joystick in Port 2, den Cursortasten oder W/A/S/D; R startet die Stufe neu, M schaltet die Musik um. Läuft auf PAL-Geräten als einzelne PRG-Datei; deutsches und englisches Handbuch liegen bei.\n\nVon Thunderlips (Palatium Soft), 2026. Umsetzung von „Vlak“ (1993) von Miroslav Němeček, mit neuen Stufen.",
+  "texts": {
+    "de": "Man steuert eine kleine Dampflok. Jede eingesammelte Frucht hängt der Lok einen Wagen an. Sind alle Früchte an Bord, öffnet sich das Tor, und man muss einen Weg hinaus finden, ohne gegen eine Wand oder den eigenen Zug zu fahren. Die Lok fährt in gleichmäßigem Tempo und wartet nur auf die erste Richtung; mit angehängten Wagen ist ein sofortiges Umkehren nicht möglich.\n\nEs gibt 50 Stufen in fünf Farbwelten mit kleiner Pixelgrafik und fünf SID-Stücken. Nach jeder Stufe erscheint ein fünfstelliger Code, mit dem man später dort weiterspielen kann. Gesteuert wird mit dem Joystick in Port 2, den Cursortasten oder W/A/S/D; R startet die Stufe neu, M schaltet die Musik um. Läuft auf PAL-Geräten als einzelne PRG-Datei; deutsches und englisches Handbuch liegen bei.\n\nVon Thunderlips (Palatium Soft), 2026. Umsetzung von „Vlak“ (1993) von Miroslav Němeček, mit neuen Stufen.",
+    "en": "You drive a tiny steam locomotive. Every fruit you collect adds a wagon to the train. Once all the fruit is on board the gate opens, and you have to find a way out without hitting a wall or your own train. The locomotive moves at a steady pace and only waits for your first direction; with wagons attached, an immediate reversal is not possible.\n\nThere are 50 stages in five colour worlds, with small pixel graphics and five SID tunes. After each stage a five-character code appears that lets you resume from that stage later. It is played with a joystick in port 2, the cursor keys or W/A/S/D; R restarts the stage and M toggles the music. It runs on PAL machines as a single PRG file; German and English manuals are included.\n\nBy Thunderlips (Palatium Soft), 2026. A C64 version of \"Vlak\" (1993) by Miroslav Němeček, with new stages."
+  },
+  "images": {
+    "ss": "images/a5/a5ae9c164825a8d0e6b47c0cfd27094881afa89d.png",
+    "sstitle": "images/f2/f25cb1c19546cbdba12bbae48892c493870fe0f3.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

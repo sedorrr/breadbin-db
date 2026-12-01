@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "82bd773084ec9b920d5bb4ef842c28341dbc350d",
+  "md5": "9d71f050297e9ec4929e35ea5324a118",
+  "crc32": "839d02e1",
+  "size": 13374,
+  "format": "PRG",
+  "files": [
+    "SKTTLS+.prg"
+  ],
+  "title": "Skittles+",
+  "year": "2026",
+  "publisher": "Nikos V",
+  "developer": "Nikos V",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Skittles+ ist eine Variante von Skittles, einem Farbpuzzle auf einem Schachbrett. Ziel ist es, alle Felder weiß zu färben. Drei Figuren helfen dabei: Der rote Springer färbt schwarze, weiße, gelbe oder violette Felder rot, der Läufer färbt schwarze, weiße, cyanfarbene oder gelbe Felder grün, und der blaue Turm färbt schwarze, weiße, cyanfarbene oder violette Felder blau.\n\nMischt man die drei Grundfarben Rot, Grün und Blau, entsteht Weiß; andere Kombinationen ergeben Cyan, Gelb oder Violett. Es gibt 30 Level, die Zeit ist begrenzt.\n\nVon Nikos V, 2026.",
+  "texts": {
+    "de": "Skittles+ ist eine Variante von Skittles, einem Farbpuzzle auf einem Schachbrett. Ziel ist es, alle Felder weiß zu färben. Drei Figuren helfen dabei: Der rote Springer färbt schwarze, weiße, gelbe oder violette Felder rot, der Läufer färbt schwarze, weiße, cyanfarbene oder gelbe Felder grün, und der blaue Turm färbt schwarze, weiße, cyanfarbene oder violette Felder blau.\n\nMischt man die drei Grundfarben Rot, Grün und Blau, entsteht Weiß; andere Kombinationen ergeben Cyan, Gelb oder Violett. Es gibt 30 Level, die Zeit ist begrenzt.\n\nVon Nikos V, 2026.",
+    "en": "Skittles+ is a variation of Skittles, a colour puzzle on a chessboard. The aim is to paint every square white. Three pieces help: the red knight turns black, white, yellow or purple squares red, the bishop turns black, white, cyan or yellow squares green, and the blue rook turns black, white, cyan or purple squares blue.\n\nMixing the three primary colours red, green and blue produces white; other combinations give cyan, yellow or purple. There are 30 levels and the time is limited.\n\nBy Nikos V, 2026."
+  },
+  "images": {
+    "ss": "images/92/92dd7a8fc2b107653b52d5afb86c2b7033838d0a.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "ef6cf5dea7212ca09a0e663b51aeed508e3bcda0",
+  "md5": "92c01360bc784ebc409a6a1429cc24ec",
+  "crc32": "4b2d0cb5",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "DezeniWorld_EN_Disk1.d64"
+  ],
+  "title": "Dezeni World",
+  "year": "2026",
+  "publisher": "Newsbeat",
+  "developer": "Newsbeat",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Dezeni World ist ein humorvolles Textadventure mit Bildern. Man spielt Dezeni Man, der in den Freizeitpark Dezeni World einschleichen und den bösen Computer HAL3, eine Parodie auf HAL 9000, abschalten muss. Kulisse ist das Jahr 198X: Nagoya hat die Olympischen Spiele verpasst, Saitama plant eine Zukunftsstadt. Figuren aus den Vorgängern „Dezeni Land“ und „Princess Tomato in the Salad Kingdom“ treten wieder auf. Das Spiel ist linear aufgebaut; Rätsel bestehen meist darin, mit Leuten zu sprechen oder den richtigen Gegenstand am richtigen Ort zu benutzen, man kann nicht dauerhaft festsitzen.\n\nBefehle gibt man auf Englisch ein, meist Verb und Substantiv (z. B. LOOK, TAKE KEY). Mit F1 wechselt man zwischen Bild und Textseite. Gespeichert wird mit SAVE auf einer eigenen Diskette. Das Spiel kommt auf drei Disketten, hier die englische Fassung; Japanisch und Spanisch gibt es als weitere Sätze. Es nutzt einen eigenen Schnelllader und fällt bei Problemen auf normales Laden zurück.\n\nInoffizielle Fan-Umsetzung von Newsbeat, 2026; Vorlage: Dezeni World, Hudson Soft, 1985 (Takashi Takebe, Shinichi Nakamoto).",
+  "texts": {
+    "de": "Dezeni World ist ein humorvolles Textadventure mit Bildern. Man spielt Dezeni Man, der in den Freizeitpark Dezeni World einschleichen und den bösen Computer HAL3, eine Parodie auf HAL 9000, abschalten muss. Kulisse ist das Jahr 198X: Nagoya hat die Olympischen Spiele verpasst, Saitama plant eine Zukunftsstadt. Figuren aus den Vorgängern „Dezeni Land“ und „Princess Tomato in the Salad Kingdom“ treten wieder auf. Das Spiel ist linear aufgebaut; Rätsel bestehen meist darin, mit Leuten zu sprechen oder den richtigen Gegenstand am richtigen Ort zu benutzen, man kann nicht dauerhaft festsitzen.\n\nBefehle gibt man auf Englisch ein, meist Verb und Substantiv (z. B. LOOK, TAKE KEY). Mit F1 wechselt man zwischen Bild und Textseite. Gespeichert wird mit SAVE auf einer eigenen Diskette. Das Spiel kommt auf drei Disketten, hier die englische Fassung; Japanisch und Spanisch gibt es als weitere Sätze. Es nutzt einen eigenen Schnelllader und fällt bei Problemen auf normales Laden zurück.\n\nInoffizielle Fan-Umsetzung von Newsbeat, 2026; Vorlage: Dezeni World, Hudson Soft, 1985 (Takashi Takebe, Shinichi Nakamoto).",
+    "en": "Dezeni World is a humorous adventure with pictures. You play Dezeni Man, who must sneak into the theme park Dezeni World and shut down HAL3, the evil computer behind it, a parody of HAL 9000. It is set in the year 198X: Nagoya has lost its Olympic bid and Saitama is planning a future city. Characters from the predecessors \"Dezeni Land\" and \"Princess Tomato in the Salad Kingdom\" return. The game is linear; puzzles mostly involve talking to people or using the right item in the right place, and you cannot get permanently stuck.\n\nCommands are typed in English, usually a verb and a noun (for example LOOK, TAKE KEY). F1 switches between the picture and the text screen. Games are saved with SAVE onto a separate disk. The game comes on three disks, this being the English edition; Japanese and Spanish sets also exist. It has its own fast loader and falls back to normal loading when needed.\n\nUnofficial fan port by Newsbeat, 2026; original: Dezeni World, Hudson Soft, 1985 (Takashi Takebe, Shinichi Nakamoto)."
+  },
+  "images": {
+    "sstitle": "images/83/830d737900a6c0b4313c72c6b40410acf8cfb77f.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

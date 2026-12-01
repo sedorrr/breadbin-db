@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4680abdef50de8138aac157da945fc62c66e8008",
+  "md5": "558ed3b2d99d569dd8fd816162d73e35",
+  "crc32": "10b13300",
+  "size": 1050688,
+  "format": "CRT",
+  "files": [
+    "battle_europe_2027_cartridge_edition_v1.3.1.crt"
+  ],
+  "title": "Battle Europe 2027",
+  "year": "2026",
+  "publisher": "Ted Soft",
+  "developer": "Ted Soft (Technician Ted)",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Europa 2027: Man leitet die Verteidigung Europas in 14 Regionen, schiebt Truppen, hält die Front und hält zugleich den Raketenschirm „Skyshield“ aufrecht, während der Krisenpegel steigt. Ab Stufe 4 tragen manche Raketenangriffe Atomsprengköpfe; kommt einer durch, zeigt das Spiel die Zerstörung einer Hauptstadt. Das Spiel läuft Tag für Tag: Man führt Einheiten, versorgt sie, betreibt Diplomatie und schließt den Tag ab. Bewertet wird, ob die Ziele des Szenarios erreicht sind; ein Sieg erfordert keinen Atomwaffeneinsatz. Das Spiel ist erfunden und von „Theatre Europe“ (PSS, 1985) angeregt.\n\nSteuerung mit Joystick in Port 2 oder Cursortasten; F1 Bericht, F3 Nachschub, F5 Diplomatie, F7 Menü mit Speichern und Laden, C schließt den Tag ab. Es gibt eine Diskettenfassung und eine 1-MB-EasyFlash-Fassung mit sofortigem Start, drei Speicherplätzen, dem Szenario „Northern Winter“, einem Zweispielermodus (abwechselnd am selben Gerät) und Szenen zu den 14 Hauptstädten. Beide Dateien sind Version 1.3.1.\n\nVon Ted Soft (Technician Ted), 2026.",
+  "texts": {
+    "de": "Europa 2027: Man leitet die Verteidigung Europas in 14 Regionen, schiebt Truppen, hält die Front und hält zugleich den Raketenschirm „Skyshield“ aufrecht, während der Krisenpegel steigt. Ab Stufe 4 tragen manche Raketenangriffe Atomsprengköpfe; kommt einer durch, zeigt das Spiel die Zerstörung einer Hauptstadt. Das Spiel läuft Tag für Tag: Man führt Einheiten, versorgt sie, betreibt Diplomatie und schließt den Tag ab. Bewertet wird, ob die Ziele des Szenarios erreicht sind; ein Sieg erfordert keinen Atomwaffeneinsatz. Das Spiel ist erfunden und von „Theatre Europe“ (PSS, 1985) angeregt.\n\nSteuerung mit Joystick in Port 2 oder Cursortasten; F1 Bericht, F3 Nachschub, F5 Diplomatie, F7 Menü mit Speichern und Laden, C schließt den Tag ab. Es gibt eine Diskettenfassung und eine 1-MB-EasyFlash-Fassung mit sofortigem Start, drei Speicherplätzen, dem Szenario „Northern Winter“, einem Zweispielermodus (abwechselnd am selben Gerät) und Szenen zu den 14 Hauptstädten. Beide Dateien sind Version 1.3.1.\n\nVon Ted Soft (Technician Ted), 2026.",
+    "en": "Europe, 2027: you command the defence of Europe across 14 regions, moving forces, holding the front and keeping the Skyshield missile shield up while the Crisis Level rises. From level 4 some missile raids are nuclear-armed; if one gets through, the game shows a capital being destroyed. The game runs day by day: you move units, supply them, handle diplomacy and commit the day. Scoring depends on reaching the scenario's objectives; winning never requires nuclear use. The game is fictional and was inspired by \"Theatre Europe\" (PSS, 1985).\n\nIt is controlled with a joystick in port 2 or the cursor keys; F1 report, F3 supply, F5 diplomacy, F7 menu with save and load, C commits the day. There is a disk version and a 1 MB EasyFlash version with instant start, three save slots, the \"Northern Winter\" scenario, a hot-seat two-player mode and scenes for the 14 capitals. Both files are version 1.3.1.\n\nBy Ted Soft (Technician Ted), 2026."
+  },
+  "images": {
+    "ss": "images/90/90f7a3b91deb285827cc3d0b604e4b792862e4dd.png",
+    "sstitle": "images/a3/a365062ab4ef15944fa4a03215c003640f73f0a0.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

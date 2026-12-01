@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "76124c9777936744b8568a5c71e7356f8e75125c",
+  "md5": "6b8ff4c3ba129177d51702fa6d558a77",
+  "crc32": "73e2ed9a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "fuzzy_frenzy.d64"
+  ],
+  "title": "Fuzzy Frenzy",
+  "year": "2026",
+  "publisher": "DR-Soft retro game development (Dino Russo)",
+  "developer": "DR-Soft retro game development (Dino Russo)",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Fuzzy Frenzy ist ein Plattformspiel mit zwölf Levels in drei Welten zu je vier Stufen: Wiese, Eishöhle, Lavaland und Fabrik; Himmelsinseln, Zuckerland, Dschungel und Schloss; Neonstadt, Wüste, Weltraum und Fuzz HQ. Jedes Level hat eine eigene Farbgebung. Man sammelt alle Sterne ein, um in die nächste Stufe zu kommen. Roboter werden besiegt, indem man auf sie springt (+50 Punkte); seitliche Berührung oder Stacheln kosten ein Leben, von denen man drei hat.\n\nJede Welt hat eigene Musik, und ab Welt 2 können bis zu fünf statt drei Roboter pro Level auftreten. Gesteuert wird per Joystick in Port 2 oder mit der Tastatur (A und D zum Laufen, Leertaste oder W zum Springen). Das Spiel liegt als D64 und als PRG-Datei vor, auf itch ist es in Entwicklung.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+  "texts": {
+    "de": "Fuzzy Frenzy ist ein Plattformspiel mit zwölf Levels in drei Welten zu je vier Stufen: Wiese, Eishöhle, Lavaland und Fabrik; Himmelsinseln, Zuckerland, Dschungel und Schloss; Neonstadt, Wüste, Weltraum und Fuzz HQ. Jedes Level hat eine eigene Farbgebung. Man sammelt alle Sterne ein, um in die nächste Stufe zu kommen. Roboter werden besiegt, indem man auf sie springt (+50 Punkte); seitliche Berührung oder Stacheln kosten ein Leben, von denen man drei hat.\n\nJede Welt hat eigene Musik, und ab Welt 2 können bis zu fünf statt drei Roboter pro Level auftreten. Gesteuert wird per Joystick in Port 2 oder mit der Tastatur (A und D zum Laufen, Leertaste oder W zum Springen). Das Spiel liegt als D64 und als PRG-Datei vor, auf itch ist es in Entwicklung.\n\nVon DR-Soft retro game development (Dino Russo), 2026.",
+    "en": "Fuzzy Frenzy is a platform game with twelve levels in three worlds of four levels each: Meadow, Ice Cave, Lava Land and Factory; Sky Isles, Candy Land, Jungle and Castle; Neon City, Desert, Deep Space and Fuzz HQ. Each level has its own colour scheme. You collect all the stars to advance to the next level. Robots are defeated by jumping on them (+50 points); touching them from the side or hitting spikes costs a life, and you have three.\n\nEach world has its own music, and from world 2 on a level can hold up to five robots instead of three. It is controlled with a joystick in port 2 or the keyboard (A and D to move, space or W to jump). The game comes as a D64 and as a PRG file and is listed as in development on itch.\n\nBy DR-Soft retro game development (Dino Russo), 2026."
+  },
+  "images": {
+    "ss": "images/6f/6f5559c95012472895873208d23a90cda9c403d3.png",
+    "sstitle": "images/55/554d333024f5e32fb9fd22b3c82c4343ff05e07d.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

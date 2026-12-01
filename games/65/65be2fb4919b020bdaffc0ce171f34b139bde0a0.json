@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "65be2fb4919b020bdaffc0ce171f34b139bde0a0",
+  "md5": "ada10836d6ce4851fa6a750b853547d3",
+  "crc32": "9119c941",
+  "size": 20171,
+  "format": "PRG",
+  "files": [
+    "marshinphoebe.prg"
+  ],
+  "title": "Marshi N' Phoebe",
+  "year": "2026",
+  "publisher": "Donut 80",
+  "developer": "Ola Zandelin",
+  "genres": [
+    "Plattform",
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "Marshi N' Phoebe ist ein Rätsel-Plattformspiel um zwei Meerschweinchen, die Obst sammeln. Es ist eine Umsetzung des gleichnamigen Donut-80-Spiels. Die Level spielen auf dem Land, in einem Science-Fiction-Labor, auf Bergpässen, in Minen und auf einem Piratenschiff. Überall stehen Mechanismen: Schalter und Hebel, Aufzüge, Loren auf Schienen, Auslöseplatten für Maschinen und Piratenkanonen, die Kugeln abfeuern. Ziel jedes Levels ist es, alles Obst einzusammeln; dazu müssen die beiden Figuren zusammenarbeiten.\n\nAllein wechselt man mit der Leertaste jederzeit zwischen den beiden Meerschweinchen, zu zweit spielt jeder mit einem eigenen Joystick. Gesteuert wird mit links/rechts, an Leitern hoch/runter, Feuer springt. Jeder Apfel bringt 10 Punkte, wer schnell fertig wird, bekommt einen Zeitbonus. Das Spiel erscheint als einzelne PRG-Datei auf der Webseite von Donut 80.\n\nVon Ola Zandelin (Donut 80).",
+  "texts": {
+    "de": "Marshi N' Phoebe ist ein Rätsel-Plattformspiel um zwei Meerschweinchen, die Obst sammeln. Es ist eine Umsetzung des gleichnamigen Donut-80-Spiels. Die Level spielen auf dem Land, in einem Science-Fiction-Labor, auf Bergpässen, in Minen und auf einem Piratenschiff. Überall stehen Mechanismen: Schalter und Hebel, Aufzüge, Loren auf Schienen, Auslöseplatten für Maschinen und Piratenkanonen, die Kugeln abfeuern. Ziel jedes Levels ist es, alles Obst einzusammeln; dazu müssen die beiden Figuren zusammenarbeiten.\n\nAllein wechselt man mit der Leertaste jederzeit zwischen den beiden Meerschweinchen, zu zweit spielt jeder mit einem eigenen Joystick. Gesteuert wird mit links/rechts, an Leitern hoch/runter, Feuer springt. Jeder Apfel bringt 10 Punkte, wer schnell fertig wird, bekommt einen Zeitbonus. Das Spiel erscheint als einzelne PRG-Datei auf der Webseite von Donut 80.\n\nVon Ola Zandelin (Donut 80).",
+    "en": "Marshi N' Phoebe is a puzzle platformer about two guinea pigs collecting fruit. It is a conversion of the Donut 80 game of the same name. The levels are set in the countryside, a sci-fi laboratory, mountain passes, mines and on a pirate ship. Everywhere there are contraptions: switches and levers, lifts, minecarts on rails, trigger platforms for machinery, and pirate cannons that fire cannonballs. The goal of each level is to collect all the fruit, which requires the two characters to work together.\n\nAlone you switch between the two guinea pigs at any time with the space bar; with two players each uses their own joystick. Controls are left/right, up/down on ladders, and fire to jump. Each apple is worth 10 points, and finishing quickly earns a time bonus. The game is released as a single PRG file on the Donut 80 website.\n\nBy Ola Zandelin (Donut 80)."
+  },
+  "images": {
+    "ss": "images/79/79ffae9fe8a30d084a51ceac2651330c04edf6ea.png",
+    "sstitle": "images/95/95d601ce1675058799999106ff2d240b1aac2bd0.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

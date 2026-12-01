@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "daa30959a737221701056a2132c0bc2aed4e5819",
+  "md5": "56bf4bc1d930ca7a96ef6478ac22889f",
+  "crc32": "1cfcd463",
+  "size": 1050688,
+  "format": "CRT",
+  "files": [
+    "Starflight_EasyFlash_V2.crt"
+  ],
+  "title": "Starflight (EasyFlash)",
+  "year": "2026",
+  "publisher": "Binary Legends",
+  "developer": "Binary Legends",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Starflight ist ein Weltraum-Rollenspiel von Binary Systems, 1986 von Electronic Arts veröffentlicht. Man stellt eine Raumschiffbesatzung zusammen, erkundet Sternensysteme und Planeten, handelt, sucht Rohstoffe und trifft auf außerirdische Völker, um einem Geheimnis der Galaxis auf die Spur zu kommen. Diese Fassung ist eine EasyFlash-Umsetzung des Spiels für den C64 von Binary Legends.\n\nDas Modul liegt in zwei Fassungen vor: der ersten vom 21.11.2026 und der Version 2 vom 26.11.2026, die Probleme auf echter Hardware und auf dem Ultimate behebt.\n\nEasyFlash-Umsetzung von Binary Legends, 2026, nach dem Spiel von Binary Systems (1986).",
+  "texts": {
+    "de": "Starflight ist ein Weltraum-Rollenspiel von Binary Systems, 1986 von Electronic Arts veröffentlicht. Man stellt eine Raumschiffbesatzung zusammen, erkundet Sternensysteme und Planeten, handelt, sucht Rohstoffe und trifft auf außerirdische Völker, um einem Geheimnis der Galaxis auf die Spur zu kommen. Diese Fassung ist eine EasyFlash-Umsetzung des Spiels für den C64 von Binary Legends.\n\nDas Modul liegt in zwei Fassungen vor: der ersten vom 21.11.2026 und der Version 2 vom 26.11.2026, die Probleme auf echter Hardware und auf dem Ultimate behebt.\n\nEasyFlash-Umsetzung von Binary Legends, 2026, nach dem Spiel von Binary Systems (1986).",
+    "en": "Starflight is a space role-playing game by Binary Systems, published by Electronic Arts in 1986. You assemble a starship crew, explore star systems and planets, trade, look for resources and meet alien races in order to get to the bottom of a mystery of the galaxy. This version is an EasyFlash conversion of the game for the C64 by Binary Legends.\n\nThe module exists in two versions: the first from 21 November 2026 and version 2 from 26 November 2026, which fixes problems on real hardware and on the Ultimate.\n\nEasyFlash conversion by Binary Legends, 2026, after the game by Binary Systems (1986)."
+  },
+  "images": {
+    "sstitle": "images/35/352be351e570f2502038d44f17b8212893be598c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

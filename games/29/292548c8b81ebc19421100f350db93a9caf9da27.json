@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "292548c8b81ebc19421100f350db93a9caf9da27",
+  "md5": "5ca471ca57b247835305011ebc0ff3e5",
+  "crc32": "f93dcbe2",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "double_drive_c64.d64"
+  ],
+  "title": "Double Drive",
+  "year": "2022",
+  "publisher": "Alberto Sgaggero",
+  "developer": "Alberto Sgaggero",
+  "genres": [
+    "Rennen",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Bei Double Drive steuert man zwei Autos gleichzeitig. Mit der Taste Z wechselt das rote Auto die Spur, mit X das blaue. Ziel ist es, den gelben Autos auszuweichen und eine möglichst hohe Punktzahl zu erreichen. Die Anleitung ist im Spiel enthalten.\n\nDas Spiel ist in BASIC V2 geschrieben und wurde 2022 von Alberto (BCO) Sgaggero erstellt; auf itch.io gibt es außerdem Fassungen für VIC-20 und MSX. Der Autor weist auf blinkende Lichteffekte hin, die bei Lichtempfindlichkeit (Epilepsie) problematisch sein können.\n\nVon Alberto (BCO) Sgaggero, 2022.",
+  "texts": {
+    "de": "Bei Double Drive steuert man zwei Autos gleichzeitig. Mit der Taste Z wechselt das rote Auto die Spur, mit X das blaue. Ziel ist es, den gelben Autos auszuweichen und eine möglichst hohe Punktzahl zu erreichen. Die Anleitung ist im Spiel enthalten.\n\nDas Spiel ist in BASIC V2 geschrieben und wurde 2022 von Alberto (BCO) Sgaggero erstellt; auf itch.io gibt es außerdem Fassungen für VIC-20 und MSX. Der Autor weist auf blinkende Lichteffekte hin, die bei Lichtempfindlichkeit (Epilepsie) problematisch sein können.\n\nVon Alberto (BCO) Sgaggero, 2022.",
+    "en": "In Double Drive you steer two cars at the same time. The Z key makes the red car change lanes, X does the same for the blue car. The aim is to avoid the yellow cars and reach the highest possible score. Instructions are included in the game.\n\nThe game is written in BASIC V2 and was made in 2022 by Alberto (BCO) Sgaggero; itch.io also hosts versions for the VIC-20 and MSX. The author warns that it contains flashing lights and effects that can be a problem for people with photosensitive epilepsy.\n\nBy Alberto (BCO) Sgaggero, 2022."
+  },
+  "images": {
+    "ss": "images/3c/3c0da537e865380b6a00b1ec719b808703cc745f.png",
+    "sstitle": "images/9a/9a79922e9660e5871c26dc736045ff2fbec0d59c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}

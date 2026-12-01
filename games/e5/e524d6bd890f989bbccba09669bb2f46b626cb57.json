@@ -10,7 +10,7 @@
   ],
   "screenscraper_id": "36276",
   "title": "Annals of Rome",
-  "year": "1986",
+  "year": "1987",
   "publisher": "PSS",
   "developer": "PSS (A. D. Boyse, J. G. Langdale-Brown)",
   "genres": [
@@ -32,6 +32,12 @@
       "by": "Breadbin",
       "contribution": 23,
       "action": "added"
+    },
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "changed"
     }
   ]
 }

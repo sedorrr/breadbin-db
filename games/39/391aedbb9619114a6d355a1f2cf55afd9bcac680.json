@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "391aedbb9619114a6d355a1f2cf55afd9bcac680",
+  "md5": "98121bf3680c90f4f0a447803a83dd6a",
+  "crc32": "59c2c16f",
+  "size": 344800,
+  "format": "CRT",
+  "files": [
+    "Iron_Lord_German_EasyFlash.crt"
+  ],
+  "title": "Iron Lord (EasyFlash)",
+  "year": "2026",
+  "publisher": "Binary Legends",
+  "developer": "Ubi Soft (Vorlage, 1989)",
+  "genres": [
+    "Action / Abenteuer",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Iron Lord spielt im Mittelalter. Der Held kehrt aus den Kreuzzügen zurück und findet sein Reich in der Hand seines Onkels; er muss Ansehen gewinnen, Truppen sammeln und am Ende gegen dessen Heer antreten. Das Spiel verbindet ein Adventure auf einer Landkarte mit Strategie und Geschicklichkeitsszenen wie Bogenschießen, Schwertkampf und Armdrücken.\n\nDiese Fassung ist ein EasyFlash-Modul von Binary Legends; es gibt eine englische Fassung („Iron Lord +6“) und eine deutsche. Die Kennung „+6“ steht für sechs Trainer-Optionen; welche, ist nicht ermittelt. Die Vorlage erschien 1989 bei Ubi Soft, die C64-Musik schrieb Jeroen Tel.\n\nModul von Binary Legends, 2026 (englisch am 04.11., deutsch am 29.11.2026); Original: Orou Mama und Ivan Jacot, Ubi Soft, 1989.",
+  "texts": {
+    "de": "Iron Lord spielt im Mittelalter. Der Held kehrt aus den Kreuzzügen zurück und findet sein Reich in der Hand seines Onkels; er muss Ansehen gewinnen, Truppen sammeln und am Ende gegen dessen Heer antreten. Das Spiel verbindet ein Adventure auf einer Landkarte mit Strategie und Geschicklichkeitsszenen wie Bogenschießen, Schwertkampf und Armdrücken.\n\nDiese Fassung ist ein EasyFlash-Modul von Binary Legends; es gibt eine englische Fassung („Iron Lord +6“) und eine deutsche. Die Kennung „+6“ steht für sechs Trainer-Optionen; welche, ist nicht ermittelt. Die Vorlage erschien 1989 bei Ubi Soft, die C64-Musik schrieb Jeroen Tel.\n\nModul von Binary Legends, 2026 (englisch am 04.11., deutsch am 29.11.2026); Original: Orou Mama und Ivan Jacot, Ubi Soft, 1989.",
+    "en": "Iron Lord is set in the Middle Ages. The hero returns from the Crusades to find his realm in the hands of his uncle; he has to win the people's respect, gather troops and finally face the uncle's army. The game combines a map-based adventure with strategy and skill scenes such as archery, sword fighting and arm wrestling.\n\nThis version is an EasyFlash cartridge by Binary Legends; there is an English version (\"Iron Lord +6\") and a German one. The tag \"+6\" stands for six trainer options; which ones has not been determined. The original was published in 1989 by Ubi Soft, with C64 music by Jeroen Tel.\n\nCartridge by Binary Legends, 2026 (English on 4 November, German on 29 November 2026); original game: Orou Mama and Ivan Jacot, Ubi Soft, 1989."
+  },
+  "images": {
+    "ss": "images/6c/6c7e2120a24102744e135dc439f8fe9770fc9d89.png",
+    "sstitle": "images/bc/bc7137d6dbfa8ac84c1403cb6dbfddf731e672b5.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-01",
+      "by": "Breadbin",
+      "contribution": 39,
+      "action": "added"
+    }
+  ]
+}
