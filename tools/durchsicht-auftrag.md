@@ -47,6 +47,9 @@ python3 tools/durchsicht.py offen
 Gearbeitet wird an Beiträgen mit „WARTET auf Durchsicht“ (Schritte 2–5) und an Beiträgen mit „TEXTAUFTRÄGE“
 (Schritt 4b; ein schon durchgesehener Beitrag bekommt dabei keine neue Empfehlung).
 
+`offen` leert nebenbei die Arbeitsordner erledigter Beiträge, die seit 28 Tagen unverändert sind (Zeile „Aufgeräumt: …“) –
+das ist kein Fehler und braucht keine Meldung.
+
 Exit-Code 3 („Nichts zu tun“): **sofort aufhören**, nichts weiter tun, keine Zusammenfassung. Fehler (HTTP 403/404,
 kein Schlüssel): einmal kurz melden und aufhören. Nie öfter oder in Schleifen abfragen: der Hoster sperrt sonst die
 Heim-IP.
@@ -73,6 +76,8 @@ Hausregeln der Gemeinschaftsdaten (CC BY-SA 4.0):
   Demo eingesandt oder umgekehrt → „nachbessern“ mit der richtigen Art)? Genres gelten nur für Spiele; Nicht-Spiele
   tragen Gruppe, Mitwirkende, Party/Platz und Jahr (in `zusatz`). **Cracktros werden nicht aufgenommen** (ablehnen).
   Vorabfassungen (Preview, Beta, „(Demo)“ = Probefassung) sind Spiele und sollen als solche benannt sein.
+- Cracks/Trainer: Herausgeber ist der **Original-Herausgeber**, nie die Crack-/Trainergruppe (die Gruppe gehört nur in den
+  Text) → sonst „nachbessern“ (Nutzerregel 2026-12-01).
 - Quellen für die Art in dieser Reihenfolge: (1) `assembly64` in `beitrag.json` – Abgleich mit den lokalen
   Assembly64-Daten (CSDb-Demos/-Musik/-Grafik und Spielsammlungen) über die Prüfsumme, sonst über den Titel; weitere
   Suche lokal mit `python3 tools/assembly64_index.py suche "<Titel>"`. (2) Erst danach, sparsam, CSDb selbst

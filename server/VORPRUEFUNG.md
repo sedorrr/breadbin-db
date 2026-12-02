@@ -127,7 +127,7 @@ Gegenprobe: Keiner der 6 790 eigenen Texte im Bestand schlägt an, eine kopierte
    ```
    In `config.php` auf dem Webspace eintragen: `'durchsicht_token_sha256' => '<die 64 Zeichen>',`
 3. Server hochladen: Workflow „Server hochladen“ (`server.yml`) im Daten-Repo starten (lädt `lib/` und `public/`).
-4. Prüfen (eine Anfrage): `python3 tools/durchsicht.py offen`
+4. Prüfen (eine Anfrage): `python3 tools/durchsicht.py offen` – leert nebenbei die Arbeitsordner (`~/.cache/breadbin-durchsicht/<Nr>/`) nicht mehr offener Beiträge nach 28 Tagen ohne Änderung (`BREADBIN_DURCHSICHT_AUFHEBEN_TAGE`); `rueckmeldung-gesendet.json` bleibt, andere Ordner (csdb, pouet, Index) auch
 5. Geplante Aufgabe auf „stündlich“ stellen (Claude-App → Geplante Aufgaben → `breadbin-beitragsdurchsicht`).
 
 Auf GD achten: Ohne die PHP-Erweiterung GD fällt nur die Prüfung „schwarz/leer“ weg, alles andere läuft.

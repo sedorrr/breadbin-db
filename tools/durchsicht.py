@@ -3,6 +3,8 @@
 
 Ablauf (Anleitung: server/VORPRUEFUNG.md):
     python3 tools/durchsicht.py offen                 # Beiträge, die auf Durchsicht warten; Exit 0 = welche, 3 = keine
+                                                      # (leert nebenbei Arbeitsordner erledigter Beiträge nach 28 Tagen,
+                                                      # BREADBIN_DURCHSICHT_AUFHEBEN_TAGE)
     python3 tools/durchsicht.py holen N [--ziel DIR]  # Beitrag N als JSON (+ Bilder) holen, ScreenScraper-Abgleich
                                                       # (Standard-Ziel: ~/.cache/breadbin-durchsicht/N)
     python3 tools/durchsicht.py senden N DATEI.json   # Empfehlungen an die Prüfseite schicken
@@ -24,7 +26,7 @@ Die ScreenScraper-Prüfung geht nur hier, nicht auf dem Server: Die eigene Bibli
 von ScreenScraper geholt hat. Ein eingereichter Text, der einem davon weitgehend gleicht, ist nicht teilbar.
 Review helper for new contributions; one request per call, so it is safe for the hoster's rate limits.
 """
-import argparse, json, os, re, sqlite3, ssl, subprocess, sys, urllib.error, urllib.parse, urllib.request
+import argparse, json, os, re, shutil, sqlite3, ssl, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
 
 # Arbeitsordner außerhalb des Repositorys (tools/pruefen.py duldet keine fremden Ordner im Repo).
 ARBEIT = os.environ.get("BREADBIN_DURCHSICHT_DIR", os.path.join(os.path.expanduser("~"), ".cache", "breadbin-durchsicht"))
@@ -267,10 +269,75 @@ def quellen_sammeln(g):
     return {"vorschlag": v, "herkunft": herkunft, "fehlt_noch": sorted(offen()), "quellen": quellen, "notiz": notiz}
 
 
+# ---- Aufräumen: Arbeitsordner erledigter Beiträge ----
+
+# Wie lange der Ordner eines nicht mehr offenen Beitrags (angenommen, abgelehnt, aufgeräumt) nach der letzten Änderung
+# bleibt. Umgebungsvariable BREADBIN_DURCHSICHT_AUFHEBEN_TAGE, Standard 28.
+AUFHEBEN_TAGE = 28
+# bleibt immer stehen (merkt sich gesendete Rückmeldungen, sonst würden sie erneut geschickt)
+BEHALTEN = {"rueckmeldung-gesendet.json"}
+
+
+def _juengste_aenderung(ordner):
+    neu = os.lstat(ordner).st_mtime
+    for wurzel, dirs, dateien in os.walk(ordner):
+        for n in dirs + dateien:
+            try:
+                neu = max(neu, os.lstat(os.path.join(wurzel, n)).st_mtime)
+            except OSError:
+                pass
+    return neu
+
+
+def aufraeumen(offene_ids, tage=None, jetzt=None, basis=None):
+    """Löscht in den Arbeitsordnern (Name = Beitragsnummer) nicht mehr offener Beiträge alles außer BEHALTEN, wenn
+    seit der letzten Änderung mehr als `tage` Tage vergangen sind. Andere Ordner (csdb, pouet, bericht-speicher …) und
+    Dateien bleiben. Rückgabe: [(Nummer, freigegebene Bytes)]."""
+    basis = basis or ARBEIT
+    if tage is None:
+        try:
+            tage = int(os.environ.get("BREADBIN_DURCHSICHT_AUFHEBEN_TAGE", AUFHEBEN_TAGE))
+        except ValueError:
+            tage = AUFHEBEN_TAGE
+    grenze = (jetzt or time.time()) - tage * 86400
+    offen_ = {int(i) for i in offene_ids}
+    weg = []
+    if not os.path.isdir(basis):
+        return weg
+    for name in sorted(os.listdir(basis)):
+        pfad = os.path.join(basis, name)
+        if not name.isdigit() or int(name) in offen_ or os.path.islink(pfad) or not os.path.isdir(pfad):
+            continue
+        inhalt = [n for n in os.listdir(pfad) if n not in BEHALTEN]
+        if not inhalt or _juengste_aenderung(pfad) > grenze:
+            continue
+        frei = 0
+        for n in inhalt:
+            p = os.path.join(pfad, n)
+            if os.path.isdir(p) and not os.path.islink(p):
+                for w, _d, ds in os.walk(p):
+                    frei += sum(os.lstat(os.path.join(w, x)).st_size for x in ds)
+                shutil.rmtree(p)
+            else:
+                frei += os.lstat(p).st_size
+                os.remove(p)
+        weg.append((int(name), frei))
+    return weg
+
+
 # ---- Befehle ----
 
 def offen(_a):
     d = anfrage("offen")
+    # Nebenbei: Arbeitsordner erledigter Beiträge nach einigen Wochen leeren (nur mit gültiger Antwort des Servers)
+    if d.get("ok"):
+        try:
+            weg = aufraeumen([b["id"] for b in d["beitraege"]])
+            if weg:
+                print(f"Aufgeräumt: Arbeitsordner von {len(weg)} erledigten Beiträgen geleert "
+                      f"({sum(b for _, b in weg) / 1048576:.1f} MB).")
+        except OSError as e:
+            print(f"Aufräumen übersprungen: {e}")
     warten = [b for b in d["beitraege"] if not b["durchgesehen"] or b.get("textauftraege")]
     for b in d["beitraege"]:
         auf = f"  TEXTAUFTRÄGE: {b['textauftraege']}" if b.get("textauftraege") else ""
