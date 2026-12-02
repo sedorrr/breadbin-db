@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3537ddccd960c714705a3d3b006de8e354dbc850",
+  "md5": "c275a7fa9a1e697144a4068d52223f4f",
+  "crc32": "06da1105",
+  "size": 23439,
+  "format": "T64",
+  "files": [
+    "jam_2087.t64"
+  ],
+  "title": "Jam 2087",
+  "images": {
+    "sstitle": "images/d7/d7a1ef699bb102fd76b04b31de3a2cc4fdbaab69.png"
+  },
+  "kind": "demo",
+  "group": "New Aces",
+  "texts": {
+    "de": "Eine Demo der New Aces.",
+    "en": "A demo by the New Aces"
+  },
+  "synopsis": "Eine Demo der New Aces.",
+  "year": "1987",
+  "developer": "Code: Playboy, Panther · Grafik: Playboy · Musik: Matt Gray, Rob Hubbard · Text: Playboy",
+  "history": [
+    {
+      "date": "2026-12-02",
+      "by": "anonym",
+      "contribution": 43,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}
