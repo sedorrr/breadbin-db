@@ -131,10 +131,42 @@ if ($admin) {
                     $e = bearbeitet_von($e, vp_bearbeiter($c));
                 }
                 $ed[$sha1] = $e;
+                // Was der Betreiber selbst ändert, soll gelten: hat das Feld im Bestand einen Wert, wird es zum
+                // Ersetzen vorgemerkt (sonst bliebe der Bestand).
+                $alt0 = (stand_spiele($c) ?? [])[$sha1] ?? null;
+                if ($alt0 !== null) {
+                    $ers = ersetzen($c, $b);
+                    foreach (array_keys(VG_FELDER) as $f) {
+                        if (vg_wert($vorher, $f) !== vg_wert($nachher, $f) && vg_wert($alt0, $f) !== '') {
+                            $ers[$sha1][] = $f;
+                        }
+                    }
+                    ersetzen_speichern($c, $b, $ers);
+                }
             }
             file_put_contents(edits_pfad($c, $b), json_encode($ed, JSON_UNESCAPED_UNICODE));
         }
         header('Location: ./?beitrag=' . (int)$_POST['id'] . '#s' . $sha1);
+        exit;
+    }
+    // Haken „eingereicht übernehmen“ in der Unterschiedstabelle: Feld des Bestands durch die eingereichte Angabe ersetzen
+    if (isset($_POST['ersetzen'], $_POST['id'], $_POST['sha1'], $_POST['feld']) && hash_equals($token, (string)($_POST['token'] ?? ''))) {
+        $b = beitrag((int)$_POST['id']);
+        $sha1 = (string)$_POST['sha1'];
+        $feld = (string)$_POST['feld'];
+        $ok = false;
+        if ($b && $b['status'] === 'neu' && preg_match('/^[0-9a-f]{40}$/', $sha1) && ersetzen_feld_ok($feld)) {
+            $ers = ersetzen($c, $b);
+            $liste = array_values(array_diff($ers[$sha1] ?? [], [$feld]));
+            if ($_POST['ersetzen'] === 'ja') {
+                $liste[] = $feld;
+            }
+            $ers[$sha1] = $liste;
+            ersetzen_speichern($c, $b, $ers);
+            $ok = true;
+        }
+        header('Content-Type: application/json; charset=utf-8');
+        echo json_encode(['ok' => $ok]);
         exit;
     }
     // „Texte für alle ohne Beschreibung“: Aufträge für alle Spiele eines Beitrags ohne deutschen und englischen Text
@@ -143,9 +175,11 @@ if ($admin) {
         if ($b && $b['status'] === 'neu' && is_file($c['daten_dir'] . '/' . $b['datei'])) {
             $erg0 = pruefe_beitrag($c['daten_dir'] . '/' . $b['datei']);
             $ed0 = edits($c, $b);
+            $st0 = stand_spiele($c) ?? [];
+            $ers0 = ersetzen($c, $b);
             $neuAuf = [];
             foreach ($erg0['spiele'] as $s => $orig) {
-                if (texte(mit_edits($orig, $ed0[$s] ?? null)) === ['', '']) {
+                if (texte(fassung($orig, $ed0[$s] ?? null, $st0[$s] ?? null, $ers0[$s] ?? [])) === ['', '']) {
                     $neuAuf[] = (string)$s;
                 }
             }
@@ -169,11 +203,13 @@ if ($admin) {
             // Nur Spiele des Beitrags, denen mindestens eine Sprache fehlt (alle=1: alle solchen)
             $erg0 = pruefe_beitrag($c['daten_dir'] . '/' . $b['datei']);
             $ed0 = edits($c, $b);
+            $st0 = stand_spiele($c) ?? [];
+            $ers0 = ersetzen($c, $b);
             if (isset($_POST['alle'])) {
                 $liste = array_map('strval', array_keys($erg0['spiele']));
             }
             $liste = array_values(array_filter($liste, fn($s) => isset($erg0['spiele'][$s])
-                && in_array('', texte(mit_edits($erg0['spiele'][$s], $ed0[$s] ?? null)), true)));
+                && in_array('', texte(fassung($erg0['spiele'][$s], $ed0[$s] ?? null, $st0[$s] ?? null, $ers0[$s] ?? [])), true)));
             $auf = auftraege($c, $b);
             $auf = $_POST['textauftrag'] === 'weg' ? array_diff($auf, $liste) : array_merge($auf, $liste);
             auftraege_speichern($c, $b, $auf);
@@ -257,17 +293,20 @@ function beitrag_daten(array $c, array $b, ?array $stand, bool $voll): array
     $auf = $da ? auftraege($c, $b) : [];
     $rm = $da ? rueckmeldung($c, $b) : ['spiele' => []];
     $wahl = auswahl($c, $b);
-    // Je Spiel die Merkmale für Zeile, Filter und Zählung
+    $ers = $da ? ersetzen($c, $b) : [];
+    // Je Spiel die Merkmale für Zeile, Filter und Zählung. g = Fassung, die „Annehmen“ übernimmt (Bestand behalten),
+    // roh = eingereicht samt Bearbeitungen (für Vergleich und Bearbeiten-Formular).
     $info = [];
     foreach ($erg['spiele'] as $sha1 => $orig) {
-        $g = mit_edits($orig, $ed[$sha1] ?? null);
+        $roh = mit_edits($orig, $ed[$sha1] ?? null);
+        $g = mit_bestand($roh, $stand[$sha1] ?? null, $ers[$sha1] ?? []);
         $art = $vg[$sha1]['art'] ?? '';
         $hw = $vp['spiele'][$sha1] ?? [];
         $stufen = array_count_values(array_column($hw, 'stufe'));
         $em = $ds['spiele'][$sha1]['empfehlung'] ?? '';
         $rs = $rm['spiele'][$sha1] ?? null;
         $info[$sha1] = [
-            'g' => $g, 'art' => $art, 'hw' => $hw,
+            'g' => $g, 'roh' => $roh, 'art' => $art, 'hw' => $hw,
             'rot' => (int)($stufen['rot'] ?? 0), 'gelb' => (int)($stufen['gelb'] ?? 0),
             'em' => $em, 'rs' => $rs,
             'ohne_text' => texte($g) === ['', ''],
@@ -289,7 +328,7 @@ function beitrag_daten(array $c, array $b, ?array $stand, bool $voll): array
         $z['auftrag'] += (int)$i['auftrag'];
         $z['haken'] += (int)$i['haken'];
     }
-    return compact('da', 'neu', 'erg', 'ed', 'vg', 'vp', 'ds', 'auf', 'rm', 'wahl', 'info', 'z');
+    return compact('da', 'neu', 'erg', 'ed', 'ers', 'vg', 'vp', 'ds', 'auf', 'rm', 'wahl', 'info', 'z');
 }
 
 function erstes_bild(array $g): string
@@ -416,7 +455,8 @@ if ($admin) {
   .bilder img { max-width: 240px; width: 100%; image-rendering: pixelated; border: 1px solid var(--line); }
   .vergleich { border-collapse: collapse; width: 100%; font-size: 13px; }
   .vergleich th, .vergleich td { border-top: 1px solid var(--line); padding: 4px 6px; text-align: left; vertical-align: top; }
-  .vergleich td { white-space: pre-wrap; width: 45%; }
+  .vergleich td { white-space: pre-wrap; width: 40%; }
+  .vergleich td.ersetzen, .vergleich td.meta:last-child { width: 10%; white-space: nowrap; }
   .vergleich th { width: 10%; color: var(--muted); font-weight: 500; }
   .vergleich del { color: var(--bad); text-decoration: none; } .vergleich ins { color: var(--ok); text-decoration: none; }
   .vergleich img { max-width: 160px; image-rendering: pixelated; border: 1px solid var(--line); }
@@ -774,14 +814,27 @@ if ($admin) {
             <?php endif ?>
             <?php if ($art === 'geaendert'): ?>
               <details open><summary class="meta">Unterschiede zum Datenbestand</summary>
-              <div class="tabelle"><table class="vergleich"><tr><th></th><td class="meta">bisher</td><td class="meta">eingereicht</td></tr>
+              <p class="meta">Bei Feldern mit Wert im Bestand bleibt der Bestand. Anhaken, wo die eingereichte Angabe gelten soll.</p>
+              <div class="tabelle"><table class="vergleich"><tr><th></th><td class="meta">bisher</td><td class="meta">eingereicht</td><td class="meta">übernehmen</td></tr>
+                <?php $ersS = $ers[$sha1] ?? [];
+                  $wahlzelle = function (string $feld, string $alt) use ($neu, $sha1, $ersS, $id): string {
+                      if ($alt === '') {
+                          return '<td class="meta">wird ergänzt</td>';
+                      }
+                      $an = in_array($feld, $ersS, true);
+                      if (!$neu) {
+                          return '<td class="meta">' . ($an ? 'eingereicht' : 'Bestand') . '</td>';
+                      }
+                      return '<td class="ersetzen"><label><input type="checkbox" class="cersetzen" data-id="' . $id . '" data-sha1="' . h($sha1) . '" data-feld="' . h($feld) . '"'
+                          . ($an ? ' checked' : '') . '> eingereicht</label> <span class="st meta">' . ($an ? 'ersetzt Bestand' : 'Bestand bleibt') . '</span></td>';
+                  }; ?>
                 <?php foreach ($v['felder'] as $f => [$alt, $neuw]): ?>
-                  <tr><th><?= h(VG_FELDER[$f]) ?></th><td><del><?= $alt === '' ? '–' : h($alt) ?></del></td><td><ins><?= $neuw === '' ? '–' : h($neuw) ?></ins></td></tr>
+                  <tr><th><?= h(VG_FELDER[$f]) ?></th><td><del><?= $alt === '' ? '–' : h($alt) ?></del></td><td><ins><?= $neuw === '' ? '–' : h($neuw) ?></ins></td><?= $wahlzelle($f, $alt) ?></tr>
                 <?php endforeach ?>
                 <?php foreach ($v['bilder'] as $ba => [$alt, $neuw]): ?>
                   <tr><th><?= h(VG_BILDARTEN[$ba]) ?></th>
                     <td><?= $alt === '' ? '<del>–</del>' : '<img loading="lazy" src="?standbild=' . h(rawurlencode($alt)) . '" alt="bisher">' ?></td>
-                    <td><?= $neuw === '' ? '<ins>– (fällt weg)</ins>' : '<img loading="lazy" src="?id=' . $id . '&amp;bild=' . h(rawurlencode($neuw)) . '" alt="neu">' ?></td></tr>
+                    <td><?= $neuw === '' ? '<ins>– (fällt weg)</ins>' : '<img loading="lazy" src="?id=' . $id . '&amp;bild=' . h(rawurlencode($neuw)) . '" alt="neu">' ?></td><?= $wahlzelle('bild:' . $ba, $alt) ?></tr>
                 <?php endforeach ?>
               </table></div></details>
             <?php endif ?>
@@ -790,7 +843,11 @@ if ($admin) {
                 <?= ($cf['quellen'] ?? '') !== '' ? '<span class="meta">(' . h($cf['quellen']) . ')</span>' : '' ?> – ändern über „Bearbeiten“.</div>
             <?php endif ?>
             <?php [$tde, $ten] = texte($g);
-                  $ct = $ed[$sha1]['claude_texte'] ?? null;
+                  $ausBestand = texte($g) !== texte($i['roh']);
+                  $ct = $ausBestand ? null : ($ed[$sha1]['claude_texte'] ?? null);
+                  if ($ausBestand): ?>
+              <div class="claude uebernehmen"><strong>Beschreibung aus dem Bestand</strong> – die eingereichte gilt nur, wenn du sie in der Unterschiedstabelle anhakst.</div>
+            <?php endif;
                   if ($ct): $neuT = in_array('neu', [$ct['de'] ?? '', $ct['en'] ?? ''], true); ?>
               <div class="claude <?= $neuT ? 'nachbessern' : 'uebernehmen' ?>"><strong><?= $neuT ? 'Texte von Claude geschrieben – bitte sichten' : 'Text von Claude ergänzt' ?></strong>
                 (<?= h(implode(', ', array_map('strtoupper', array_keys(array_filter(['de' => $ct['de'] ?? '', 'en' => $ct['en'] ?? '']))))) ?>).
@@ -804,32 +861,34 @@ if ($admin) {
             <?php if ($neu): ?>
               <details class="bearbeiten">
                 <summary>Bearbeiten</summary>
+                <?php $gF = $i['roh']; [$tdeF, $tenF] = texte($gF); ?>
+                <p class="meta">Das Formular zeigt die eingereichten Angaben. Was du hier bei einem Feld änderst, das im Bestand schon einen Wert hat, ersetzt den Bestand.</p>
                 <form method="post">
                   <input type="hidden" name="token" value="<?= h($token) ?>">
                   <input type="hidden" name="id" value="<?= $id ?>">
                   <input type="hidden" name="sha1" value="<?= h($sha1) ?>">
-                  <label>Titel <input name="title" value="<?= h($g['title'] ?? '') ?>" maxlength="200" required></label>
+                  <label>Titel <input name="title" value="<?= h($gF['title'] ?? '') ?>" maxlength="200" required></label>
                   <div class="reihe">
-                    <label>Jahr <input name="year" value="<?= h($g['year'] ?? '') ?>" maxlength="20"></label>
-                    <label>Spieler <input name="players" value="<?= h($g['players'] ?? '') ?>" maxlength="50"></label>
+                    <label>Jahr <input name="year" value="<?= h($gF['year'] ?? '') ?>" maxlength="20"></label>
+                    <label>Spieler <input name="players" value="<?= h($gF['players'] ?? '') ?>" maxlength="50"></label>
                   </div>
-                  <label>Herausgeber <input name="publisher" value="<?= h($g['publisher'] ?? '') ?>" maxlength="200"></label>
-                  <label>Entwickler <input name="developer" value="<?= h($g['developer'] ?? '') ?>" maxlength="200"></label>
+                  <label>Herausgeber <input name="publisher" value="<?= h($gF['publisher'] ?? '') ?>" maxlength="200"></label>
+                  <label>Entwickler <input name="developer" value="<?= h($gF['developer'] ?? '') ?>" maxlength="200"></label>
                   <div class="reihe">
                     <label>Art <select name="kind">
                       <?php foreach (VP_ARTEN as $wert => $name): ?>
-                        <option value="<?= h($wert) ?>" <?= vp_art_von($g) === $wert ? 'selected' : '' ?>><?= h($name) ?></option>
+                        <option value="<?= h($wert) ?>" <?= vp_art_von($gF) === $wert ? 'selected' : '' ?>><?= h($name) ?></option>
                       <?php endforeach ?>
                     </select></label>
-                    <label>Platz (bei Party-Beiträgen) <input name="place" type="number" min="1" max="999" value="<?= h(isset($g['place']) ? (string)$g['place'] : '') ?>"></label>
+                    <label>Platz (bei Party-Beiträgen) <input name="place" type="number" min="1" max="999" value="<?= h(isset($gF['place']) ? (string)$gF['place'] : '') ?>"></label>
                   </div>
                   <div class="reihe">
-                    <label>Gruppe (bei Demos usw.) <input name="group" value="<?= h(is_string($g['group'] ?? null) ? $g['group'] : '') ?>" maxlength="200"></label>
-                    <label>Party <input name="party" value="<?= h(is_string($g['party'] ?? null) ? $g['party'] : '') ?>" maxlength="200"></label>
+                    <label>Gruppe (bei Demos usw.) <input name="group" value="<?= h(is_string($gF['group'] ?? null) ? $gF['group'] : '') ?>" maxlength="200"></label>
+                    <label>Party <input name="party" value="<?= h(is_string($gF['party'] ?? null) ? $gF['party'] : '') ?>" maxlength="200"></label>
                   </div>
-                  <label>Genres (mit Komma getrennt, nur bei Spielen) <input name="genres" value="<?= h(implode(', ', $g['genres'] ?? [])) ?>"></label>
-                  <label>Beschreibung (Deutsch) <textarea name="synopsis" rows="5" maxlength="20000"><?= h($tde) ?></textarea></label>
-                  <label>Beschreibung (Englisch) <textarea name="synopsis_en" rows="5" maxlength="20000" lang="en"><?= h($ten) ?></textarea></label>
+                  <label>Genres (mit Komma getrennt, nur bei Spielen) <input name="genres" value="<?= h(implode(', ', $gF['genres'] ?? [])) ?>"></label>
+                  <label>Beschreibung (Deutsch) <textarea name="synopsis" rows="5" maxlength="20000"><?= h($tdeF) ?></textarea></label>
+                  <label>Beschreibung (Englisch) <textarea name="synopsis_en" rows="5" maxlength="20000" lang="en"><?= h($tenF) ?></textarea></label>
                   <?php if (bb_alle_bilder($orig)): ?>
                     <div class="meta">Bilder weglassen:
                       <?php foreach (bb_alle_bilder($orig) as $bart => $bild): ?>
@@ -909,6 +968,19 @@ document.querySelectorAll('.cbeitrag').forEach(cb => cb.addEventListener('change
       b.closest('.ctext').querySelector('.st').textContent = b.checked ? 'beauftragt' : '';
     });
     const za = document.getElementById('z-auftrag'); if (za) za.textContent = j.auftraege;
+  } catch { cb.checked = !wert; st.className = 'st bad'; st.textContent = 'nicht gespeichert'; }
+}));
+// Unterschiedstabelle: Haken „eingereicht übernehmen“ je Feld sofort speichern
+document.querySelectorAll('.cersetzen').forEach(cb => cb.addEventListener('change', async () => {
+  const st = cb.closest('td').querySelector('.st'); const wert = cb.checked;
+  const fd = new FormData();
+  fd.append('token', <?= json_encode($token) ?>); fd.append('id', cb.dataset.id);
+  fd.append('sha1', cb.dataset.sha1); fd.append('feld', cb.dataset.feld); fd.append('ersetzen', wert ? 'ja' : 'weg');
+  st.className = 'st meta'; st.textContent = 'speichert …';
+  try {
+    const j = await (await fetch('./', { method: 'POST', body: fd, credentials: 'same-origin' })).json();
+    if (!j.ok) throw new Error();
+    st.textContent = wert ? 'ersetzt Bestand ✓' : 'Bestand bleibt ✓';
   } catch { cb.checked = !wert; st.className = 'st bad'; st.textContent = 'nicht gespeichert'; }
 }));
 </script><?php endif ?>

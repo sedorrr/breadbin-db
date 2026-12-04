@@ -91,7 +91,15 @@ Hausregeln der Gemeinschaftsdaten (CC BY-SA 4.0):
 - Keine ScreenScraper-Inhalte (Texte oder Bilder): nicht teilbar. `ss_lokal` mit hohem Anteil heißt ablehnen bzw.
   Text entfernen.
 - Beide Sprachen (Deutsch und Englisch) sind erwünscht; eine fehlende Sprache heißt „nachbessern“, nicht ablehnen.
-- Ein Eintrag, der einen vorhandenen nur verschlechtert (Text fällt weg, falsches Jahr), wird nicht übernommen.
+- **Bestand bleibt** (Nutzer 2026-12-04): Liegt ein Spiel schon in den Gemeinschaftsdaten (`bestand.art` = `geaendert`),
+  übernimmt „Annehmen“ jedes Feld mit Wert im Bestand (Texte, Genres, Jahr, Bilder …) aus dem Bestand; Eingereichtes
+  füllt nur leere Felder. Die eingereichte Angabe gilt nur für Felder, die der Betreiber in der Unterschiedstabelle
+  anhakt (`bestand.ersetzen`). `text_de`/`text_en`, Genres usw. in `beitrag.json` zeigen schon diese Fassung,
+  `bestand.felder` die Unterschiede als [bisher, eingereicht]. Beurteile also die Fassung, die übernommen wird, und
+  empfiehl das Ersetzen nur, wo die eingereichte Angabe den Bestand belegbar verbessert (z. B. richtiges Jahr) –
+  dann in der Begründung: „Feld X: eingereichte Angabe anhaken, weil …“. Fehlt nur im Beitrag etwas, das der Bestand
+  hat (Text, Bild), ist das kein Mangel: „uebernehmen“, Begründung „Bestand bleibt“. Für Spiele mit Bestandstext nie
+  Texte schreiben (der Server lehnt sie ab).
 
 Empfehlung:
 - **uebernehmen**: passt, höchstens Kleinigkeiten.

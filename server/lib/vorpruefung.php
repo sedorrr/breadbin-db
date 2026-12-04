@@ -641,8 +641,9 @@ function vorpruefe_beitrag(array $c, array $b, array $erg, array $edits, ?array 
 {
     $bildInfo = vp_bilder_beitrag($c, $b, $erg);
     $spiele = [];
+    $ers = ersetzen($c, $b);
     foreach ($erg['spiele'] as $sha1 => $orig) {
-        $spiele[$sha1] = mit_edits($orig, $edits[$sha1] ?? null);
+        $spiele[$sha1] = fassung($orig, $edits[$sha1] ?? null, $stand[$sha1] ?? null, $ers[$sha1] ?? []);
     }
     $out = ['angaben' => vorpruefe_angaben($b), 'spiele' => [], 'zahl' => ['rot' => 0, 'gelb' => 0, 'sauber' => 0],
         'luecken' => ['ohne Beschreibung' => 0, 'ohne Bild' => 0, 'Art prüfen' => 0]];
@@ -772,7 +773,8 @@ function claude_texte_ablegen(array $c, array $b, array $erg, array $texte): arr
             $weg[] = "$sha1: nicht im Beitrag";
             continue;
         }
-        [$de, $en] = texte(mit_edits($erg['spiele'][$sha1], $ed[$sha1] ?? null));
+        [$de, $en] = texte(fassung($erg['spiele'][$sha1], $ed[$sha1] ?? null, (stand_spiele($c) ?? [])[$sha1] ?? null,
+            ersetzen($c, $b)[$sha1] ?? []));
         $vorher = ['de' => $de, 'en' => $en];
         $e = $ed[$sha1] ?? [];
         $neu = $de === '' && $en === '';
@@ -822,7 +824,8 @@ function claude_felder_ablegen(array $c, array $b, array $erg, array $felder): a
             $weg[] = "$sha1: nicht im Beitrag";
             continue;
         }
-        $g = mit_edits($erg['spiele'][$sha1], $ed[$sha1] ?? null);
+        $g = fassung($erg['spiele'][$sha1], $ed[$sha1] ?? null, (stand_spiele($c) ?? [])[$sha1] ?? null,
+            ersetzen($c, $b)[$sha1] ?? []);
         $e = $ed[$sha1] ?? [];
         $gesetzt = [];
         $kind = strtolower(trim((string)($f['kind'] ?? '')));

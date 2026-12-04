@@ -150,6 +150,17 @@ der Server legt `<datei>.rueckmeldung.json` ab. Die Prüfseite zeigt Kommentare 
 nimmt den Haken weg, „Ganzen Beitrag ablehnen“ setzt den Status sofort auf „abgelehnt“. Ein Zurücknehmen danach geht nur
 noch auf der Prüfseite (Liste „Abgelehnt“).
 
+### Bestand bleibt (seit 2026-12-04)
+
+Liegt ein eingereichtes Spiel schon im veröffentlichten Stand, ersetzt „Annehmen“ es nicht mehr komplett:
+`mit_bestand()` (lib/beitrag.php) nimmt jedes Feld mit Wert im Stand (Titel, Jahr, Herausgeber, Entwickler, Genres,
+Spieler, Texte DE/EN, Art, Gruppe, Party, Platz, ScreenScraper-Nr., Bilder je Art) aus dem Stand; Eingereichtes füllt
+nur leere Felder. In der Unterschiedstabelle der Prüfseite hat jede Zeile mit Bestandswert den Haken „eingereicht“
+(sofort gespeichert in `<datei>.ersetzen.json`, `{sha1: [feld, …]}`, Bilder als `bild:<art>`); nur angehakte Felder
+ersetzen den Bestand. Ändert der Betreiber ein solches Feld über „Bearbeiten“, wird es automatisch angehakt. Prüfseite,
+Vorprüfung, `durchsicht.php` (Feld `bestand.ersetzen`) und die geprüfte ZIP zeigen bzw. enthalten diese Fassung; ist der
+Stand nicht lesbar, wird keine geprüfte ZIP gebaut. Getestet 2026-12-04 lokal (PHP 8.3, MariaDB 11).
+
 ### Lokal testen
 
 ```bash

@@ -109,15 +109,102 @@ function mit_edits(array $g, ?array $e): array
     return $g;
 }
 
+// Bestand behalten (Nutzer 2026-12-04): Ein Spiel, das schon im veröffentlichten Stand liegt, behält dort jedes Feld
+// (Texte, Genres, Jahr, Bilder …), das der Beitrag anders angibt oder leer lässt. Eingereichtes füllt nur, was im Stand
+// leer ist. Nur Felder, die der Betreiber in der Unterschiedstabelle anhakt („eingereicht übernehmen“), ersetzen den
+// Bestand. Liste: <beitrag>.ersetzen.json = {sha1: [feld, …]}, Felder wie VG_FELDER, Bilder als „bild:<art>“.
+function ersetzen_pfad(array $c, array $b): string
+{
+    return $c['daten_dir'] . '/' . basename((string)$b['datei']) . '.ersetzen.json';
+}
+
+function ersetzen(array $c, array $b): array
+{
+    $p = ersetzen_pfad($c, $b);
+    $a = is_file($p) ? json_decode((string)file_get_contents($p), true) : null;
+    $aus = [];
+    foreach (is_array($a) ? $a : [] as $sha1 => $felder) {
+        if (preg_match('/^[0-9a-f]{40}$/', (string)$sha1) && is_array($felder)) {
+            $aus[(string)$sha1] = array_values(array_filter($felder, fn($f) => is_string($f) && ersetzen_feld_ok($f)));
+        }
+    }
+    return array_filter($aus);
+}
+
+function ersetzen_feld_ok(string $f): bool
+{
+    return isset(VG_FELDER[$f]) || (str_starts_with($f, 'bild:') && isset(VG_BILDARTEN[substr($f, 5)]));
+}
+
+function ersetzen_speichern(array $c, array $b, array $liste): void
+{
+    $liste = array_filter(array_map(fn($x) => array_values(array_unique($x)), $liste));
+    if ($liste) {
+        file_put_contents(ersetzen_pfad($c, $b), json_encode($liste));
+    } elseif (is_file(ersetzen_pfad($c, $b))) {
+        unlink(ersetzen_pfad($c, $b));
+    }
+}
+
+/**
+ * Spiel (schon mit Bearbeitungen) mit dem Bestand zusammenführen: Felder und Bilder, die im Stand einen Wert haben und
+ * sich unterscheiden, kommen aus dem Stand – außer sie stehen in $ersetzen. $alt = Spiel im Stand (null = neu).
+ */
+function mit_bestand(array $g, ?array $alt, array $ersetzen = []): array
+{
+    if ($alt === null) {
+        return $g;
+    }
+    [$de, $en] = texte($g);
+    $texte = false;
+    foreach (array_keys(VG_FELDER) as $f) {
+        $a = vg_wert($alt, $f);
+        if ($a === '' || $a === vg_wert($g, $f) || in_array($f, $ersetzen, true)) {
+            continue;
+        }
+        if ($f === 'text_de') {
+            $de = $a;
+            $texte = true;
+        } elseif ($f === 'text_en') {
+            $en = $a;
+            $texte = true;
+        } else {
+            $g[$f] = $alt[$f];
+        }
+    }
+    if ($texte) {
+        $g = setze_texte($g, $de, $en);
+    }
+    $altB = bb_alle_bilder($alt);
+    $neuB = bb_alle_bilder($g);
+    foreach (['images' => BB_KINDS, 'more_images' => BB_EXTRA_KINDS] as $feld => $arten) {
+        foreach ($arten as $art) {
+            $a = (string)($altB[$art] ?? '');
+            if ($a === '' || $a === (string)($neuB[$art] ?? '') || in_array('bild:' . $art, $ersetzen, true)) {
+                continue;
+            }
+            $g[$feld] = (is_array($g[$feld] ?? null) ? $g[$feld] : []);
+            $g[$feld][$art] = $a;
+        }
+    }
+    return $g;
+}
+
+/** Bearbeitete und mit dem Bestand zusammengeführte Fassung eines Spiels – so, wie „Annehmen“ es übernimmt. */
+function fassung(array $orig, ?array $edit, ?array $alt, array $ersetzen = []): array
+{
+    return mit_bestand(mit_edits($orig, $edit), $alt, $ersetzen);
+}
+
 // ZIP nur mit den gewählten Spielen (null = alle), in der bearbeiteten Fassung, mit den noch benutzten Bildern
 // (Kopf bleibt). Gibt den Pfad einer Temp-Datei zurück.
-function zip_auswahl(string $quelle, array $erg, ?array $sha1s, array $edits = []): string
+function zip_auswahl(string $quelle, array $erg, ?array $sha1s, array $edits = [], ?array $stand = null, array $ers = []): string
 {
     $praefix = $erg['praefix'] ?? '';
     $sha1s ??= array_keys($erg['spiele']);
     $bilder = [];
     foreach ($sha1s as $sha1) {
-        $g = mit_edits($erg['spiele'][$sha1] ?? [], $edits[$sha1] ?? null);
+        $g = fassung($erg['spiele'][$sha1] ?? [], $edits[$sha1] ?? null, $stand[$sha1] ?? null, $ers[$sha1] ?? []);
         foreach (bb_alle_bilder($g) as $bild) {
             $bilder[$bild] = true;
         }
@@ -142,7 +229,8 @@ function zip_auswahl(string $quelle, array $erg, ?array $sha1s, array $edits = [
             if (!empty($t[1]) && str_starts_with($rel, 'games/')) {
                 // Vom Einsender mitgeschickte Herkunft und „bearbeitet von“ immer entfernen; edited_by setzt nur die
                 // Prüfseite (Bearbeitungen des Betreibers und von Claude, in den Daten immer „Breadbin“).
-                $g = mit_edits((array)json_decode($daten, true), $edits[$t[1]] ?? null);
+                // Bilder aus dem Bestand liegen nicht im Beitrag, aber schon im Daten-Repository.
+                $g = fassung((array)json_decode($daten, true), $edits[$t[1]] ?? null, $stand[$t[1]] ?? null, $ers[$t[1]] ?? []);
                 unset($g['history'], $g[EDITED_BY_FELD]);
                 if (!empty($edits[$t[1]]['bearbeitet_von'])) {
                     $g[EDITED_BY_FELD] = array_values(array_unique(array_map('strval', (array)$edits[$t[1]]['bearbeitet_von'])));
@@ -200,7 +288,8 @@ function beitrag_dateien(array $c, array $b): array
 {
     $basis = $c['daten_dir'] . '/' . basename((string)$b['datei']);
     return array_values(array_filter([$basis, $basis . '.auswahl.json', $basis . '.edits.json', $basis . '.bilder.json',
-        $basis . '.claude.json', $basis . '.auftraege.json', $basis . '.rueckmeldung.json'], 'is_file'));
+        $basis . '.claude.json', $basis . '.auftraege.json', $basis . '.rueckmeldung.json',
+        $basis . '.ersetzen.json'], 'is_file'));
 }
 
 /** Erledigte Beiträge, deren Dateien noch auf dem Webspace liegen: [Anzahl, Bytes, Beiträge]. */
@@ -252,6 +341,11 @@ function erledigte_aufraeumen(array $c): array
 function geprueftes_zip(array $c, array $b): array
 {
     $quelle = $c['daten_dir'] . '/' . $b['datei'];
-    return [zip_auswahl($quelle, pruefe_beitrag($quelle), auswahl($c, $b), edits($c, $b)), true];
+    $stand = stand_spiele($c);
+    if ($stand === null) {
+        // Ohne Stand ließe sich der Bestand nicht schützen – lieber gar keine geprüfte Fassung.
+        throw new RuntimeException('Stand der Gemeinschaftsdaten nicht lesbar – geprüfte Fassung nicht gebaut');
+    }
+    return [zip_auswahl($quelle, pruefe_beitrag($quelle), auswahl($c, $b), edits($c, $b), $stand, ersetzen($c, $b)), true];
 }
 

@@ -121,13 +121,16 @@ if (isset($_GET['id'])) {
     }
     $ed = edits($c, $b);
     $stand = stand_spiele($c);
+    $ers = ersetzen($c, $b);
     $vp = vorpruefe_beitrag($c, $b, $erg, $ed, $stand);
     $bildInfo = vp_bilder_beitrag($c, $b, $erg);
     $spiele = [];
     foreach ($erg['spiele'] as $sha1 => $orig) {
-        $g = mit_edits($orig, $ed[$sha1] ?? null);
+        // Angezeigt wird die Fassung, die „Annehmen“ übernimmt (Bestand behalten); verglichen die eingereichte.
+        $roh = mit_edits($orig, $ed[$sha1] ?? null);
+        $g = mit_bestand($roh, $stand[$sha1] ?? null, $ers[$sha1] ?? []);
         [$de, $en] = texte($g);
-        $vg = $stand === null ? null : vergleiche($g, $stand[$sha1] ?? null);
+        $vg = $stand === null ? null : vergleiche($roh, $stand[$sha1] ?? null);
         $spiele[] = [
             'sha1' => (string)$sha1, 'title' => $g['title'] ?? '', 'files' => $g['files'] ?? [], 'format' => $g['format'] ?? '',
             'size' => $g['size'] ?? null, 'year' => $g['year'] ?? '', 'publisher' => $g['publisher'] ?? '',
@@ -145,7 +148,10 @@ if (isset($_GET['id'])) {
             'claude_felder' => $ed[$sha1]['claude_felder'] ?? null,
             'textauftrag' => in_array((string)$sha1, auftraege($c, $b), true),
             'rueckmeldung' => rueckmeldung($c, $b)['spiele'][$sha1] ?? null,
-            'bestand' => $vg === null ? null : ['art' => $vg['art'], 'felder' => $vg['felder'], 'bilder' => array_keys($vg['bilder'])],
+            // felder: [bisher, eingereicht]; ersetzen: Felder, bei denen der Betreiber die eingereichte Angabe gewählt hat –
+            // bei allen anderen mit Wert im Bestand bleibt der Bestand.
+            'bestand' => $vg === null ? null : ['art' => $vg['art'], 'felder' => $vg['felder'], 'bilder' => array_keys($vg['bilder']),
+                'ersetzen' => $ers[$sha1] ?? []],
             'hinweise' => $vp['spiele'][$sha1] ?? [],
         ];
     }
