@@ -218,7 +218,7 @@ if ($admin) {
                 }
             }
             auftraege_speichern($c, $b, array_merge(auftraege($c, $b), $neuAuf));
-            $_SESSION['info'] = count($neuAuf) . ' Textaufträge erteilt – Claude schreibt sie beim nächsten Lauf (spätestens in etwa einer Stunde).';
+            $_SESSION['info'] = count($neuAuf) . ' Textaufträge erteilt – Claude schreibt sie beim nächsten Lauf (Durchsicht läuft alle 3 Stunden).';
         }
         header('Location: ./?beitrag=' . (int)$_POST['id']);
         exit;
@@ -366,6 +366,35 @@ function beitrag_daten(array $c, array $b, ?array $stand, bool $voll): array
     return compact('da', 'neu', 'erg', 'ed', 'ers', 'vg', 'vp', 'ds', 'auf', 'rm', 'wahl', 'info', 'z');
 }
 
+/**
+ * Wie weit ist ein offener Beitrag? [Schlüssel, Text, Erklärung]: 'claude' = Durchsicht steht aus, 'texte' = Claude
+ * schreibt noch Texte (Aufträge offen), 'du' = Claude ist fertig, jetzt bist du dran (sichten, annehmen/ablehnen).
+ */
+function bearbeitungsstand(array $d): array
+{
+    if (!$d['da']) {
+        return ['', '', ''];
+    }
+    if (!$d['ds']) {
+        return ['claude', 'Wartet auf Claude', 'Die Durchsicht durch Claude steht noch aus (läuft alle 3 Stunden).'];
+    }
+    $auf = count($d['auf']);
+    if ($auf) {
+        return ['texte', "Claude schreibt noch $auf Texte",
+            "Durchgesehen; $auf Textaufträge sind offen und werden beim nächsten Lauf (alle 3 Stunden) erledigt."];
+    }
+    $sichten = 0;
+    foreach ($d['info'] as $sha1 => $i) {
+        $ct = $d['ed'][$sha1]['claude_texte'] ?? null;
+        if ($ct && in_array('neu', [$ct['de'] ?? '', $ct['en'] ?? ''], true) && texte($i['g']) === texte($i['roh'])) {
+            $sichten++;
+        }
+    }
+    return ['du', 'Bereit für dich' . ($sichten ? " · $sichten Claude-Texte sichten" : ''),
+        'Claude ist fertig. Jetzt bist du dran: Empfehlungen ansehen' . ($sichten ? ', neu geschriebene Texte sichten' : '')
+        . ', dann annehmen oder ablehnen.'];
+}
+
 function erstes_bild(array $g): string
 {
     $alle = bb_alle_bilder($g);
@@ -431,6 +460,10 @@ if ($admin) {
   .chip.geaendert { background: color-mix(in srgb, var(--accent) 22%, transparent); color: var(--accent); }
   .chip.rot, .chip.ablehnen { background: color-mix(in srgb, var(--bad) 18%, transparent); color: var(--bad); }
   .chip.gelb, .chip.nachbessern { background: color-mix(in srgb, #e0a800 22%, transparent); color: var(--warn); }
+  .chip.stand-claude, .stand.stand-claude { background: color-mix(in srgb, var(--muted) 18%, transparent); color: var(--muted); }
+  .chip.stand-texte, .stand.stand-texte { background: color-mix(in srgb, #e0a800 22%, transparent); color: var(--warn); }
+  .chip.stand-du, .stand.stand-du { background: color-mix(in srgb, var(--accent) 18%, transparent); color: var(--accent); font-weight: 600; }
+  .stand { padding: 8px 12px; border-radius: 8px; }
   .chip.sauber, .chip.uebernehmen { background: color-mix(in srgb, var(--ok) 18%, transparent); color: var(--ok); }
   /* Übersicht */
   .uebersicht { width: 100%; border-collapse: collapse; }
@@ -689,7 +722,7 @@ if ($admin) {
   <?php else: ?>
   <div class="karte tabelle">
     <table class="uebersicht">
-      <tr><th>Nr.</th><th>Eingang</th><th>Spiele</th><th>Im Vergleich zum Bestand</th><th><?= $zeige === 'neu' ? 'Prüfung' : 'Entscheidung' ?></th><?php if ($zeige === 'neu'): ?><th>Texte/Übersetzung von Claude</th><?php endif ?></tr>
+      <tr><th>Nr.</th><th>Eingang</th><th>Spiele</th><?php if ($zeige === 'neu'): ?><th>Stand</th><?php endif ?><th>Im Vergleich zum Bestand</th><th><?= $zeige === 'neu' ? 'Prüfung' : 'Entscheidung' ?></th><?php if ($zeige === 'neu'): ?><th>Texte/Übersetzung von Claude</th><?php endif ?></tr>
       <?php foreach ($liste as $b):
           $d = beitrag_daten($c, $b, $stand, $zeige === 'neu');
           $z = $d['z']; $url = '?beitrag=' . (int)$b['id']; ?>
@@ -697,6 +730,9 @@ if ($admin) {
           <td><a href="<?= h($url) ?>"><strong>#<?= (int)$b['id'] ?></strong></a></td>
           <td><?= h(date('d.m.Y H:i', strtotime((string)$b['eingang']))) ?><?php if ($b['name'] !== ''): ?><br><span class="meta">von <?= h($b['name']) ?></span><?php endif ?></td>
           <td><?= (int)$b['spiele'] ?></td>
+          <?php if ($zeige === 'neu'): [$bsK, $bsT, $bsE] = bearbeitungsstand($d); ?>
+          <td><?php if ($bsK !== ''): ?><span class="chip stand-<?= h($bsK) ?>" title="<?= h($bsE) ?>"><?= h($bsT) ?></span><?php endif ?></td>
+          <?php endif ?>
           <td><div class="chips">
             <?php if (!$d['da']): ?><span class="meta">Datei nicht mehr da</span>
             <?php else: ?>
@@ -721,7 +757,7 @@ if ($admin) {
           <?php if ($zeige === 'neu'): $fehlt = $z['ohne_text'] + $z['luecke']; ?>
           <td class="ctext" onclick="event.stopPropagation()">
             <?php if ($d['da'] && $fehlt): ?>
-              <label title="<?= h(trim(($z['ohne_text'] ? $z['ohne_text'] . ' ohne Text (Claude schreibt DE und EN) ' : '') . ($z['luecke'] ? $z['luecke'] . ' ohne Übersetzung (Claude übersetzt)' : ''))) ?> – beim nächsten Lauf, spätestens in etwa einer Stunde">
+              <label title="<?= h(trim(($z['ohne_text'] ? $z['ohne_text'] . ' ohne Text (Claude schreibt DE und EN) ' : '') . ($z['luecke'] ? $z['luecke'] . ' ohne Übersetzung (Claude übersetzt)' : ''))) ?> – beim nächsten Lauf der Durchsicht (alle 3 Stunden)">
                 <input type="checkbox" class="cbeitrag" data-id="<?= (int)$b['id'] ?>" <?= $z['auftrag'] >= $fehlt ? 'checked' : '' ?>>
                 <?= $z['luecke'] && !$z['ohne_text'] ? 'Übersetzen' : ($z['ohne_text'] && !$z['luecke'] ? 'Texte schreiben' : 'Texte + Übersetzung') ?> (<?= $fehlt ?>)</label>
               <span class="st"><?= $z['auftrag'] ? ($z['auftrag'] >= $fehlt ? 'beauftragt' : $z['auftrag'] . ' von ' . $fehlt . ' beauftragt') : '' ?></span>
@@ -750,11 +786,14 @@ if ($admin) {
       <?php if ($da): ?><a href="?zip=<?= $id ?>" class="meta">ZIP herunterladen</a><?php elseif (!$neu): ?><span class="meta">Datei beim Aufräumen gelöscht</span><?php endif ?>
       <a href="?status=<?= h($b['status']) ?>" class="meta">← alle <?= h($b['status'] === 'neu' ? 'neuen' : ($b['status'] === 'angenommen' ? 'angenommenen' : 'abgelehnten')) ?></a>
     </div>
+    <?php if ($neu): [$bsK, $bsT, $bsE] = bearbeitungsstand($d); if ($bsK !== ''): ?>
+      <div class="stand stand-<?= h($bsK) ?>"><strong><?= h($bsT) ?></strong> – <?= h($bsE) ?></div>
+    <?php endif; endif ?>
     <?php if ($b['hinweis'] !== ''): ?><div><em><?= nl2br(h($b['hinweis'])) ?></em></div><?php endif ?>
     <?php if ($ds): ?><div class="claude"><strong>Durchsicht durch Claude</strong> <span class="meta">(<?= h(date('d.m. H:i', strtotime((string)$ds['zeit']))) ?>)</span>
       <?php if ($ds['zusammenfassung'] !== ''): ?><div><?= nl2br(h($ds['zusammenfassung'])) ?></div><?php endif ?>
       <?php if ($ds['bericht'] !== ''): ?><a href="<?= h($ds['bericht']) ?>" target="_blank" rel="noopener">Bericht öffnen</a><?php endif ?></div>
-    <?php elseif ($neu && $da): ?><p class="meta">Durchsicht durch Claude steht noch aus (läuft stündlich).</p><?php endif ?>
+    <?php elseif ($neu && $da): ?><p class="meta">Durchsicht durch Claude steht noch aus (läuft alle 3 Stunden).</p><?php endif ?>
     <?php if (!empty($rm['beitrag']['kommentar'])): ?><div class="claude"><strong>Dein Kommentar aus dem Bericht (intern):</strong> <?= nl2br(h($rm['beitrag']['kommentar'])) ?></div><?php endif ?>
     <?php foreach ($erg['probleme'] as $p): ?><p class="bad"><?= h($p) ?></p><?php endforeach ?>
     <?php if ($vp):
@@ -768,7 +807,7 @@ if ($admin) {
     <?php $fehlt = $z['ohne_text'] + $z['luecke'];
       if ($neu && $da && $fehlt): ?>
       <div class="ctext gesamt">
-        <label title="<?= h(trim(($z['ohne_text'] ? $z['ohne_text'] . ' ohne Text: Claude schreibt DE und EN. ' : '') . ($z['luecke'] ? $z['luecke'] . ' ohne Übersetzung: Claude übersetzt den vorhandenen Text.' : ''))) ?> Beim nächsten Lauf, spätestens in etwa einer Stunde.">
+        <label title="<?= h(trim(($z['ohne_text'] ? $z['ohne_text'] . ' ohne Text: Claude schreibt DE und EN. ' : '') . ($z['luecke'] ? $z['luecke'] . ' ohne Übersetzung: Claude übersetzt den vorhandenen Text.' : ''))) ?> Beim nächsten Lauf der Durchsicht (alle 3 Stunden).">
           <input type="checkbox" class="cbeitrag" data-id="<?= $id ?>" <?= $z['auftrag'] >= $fehlt ? 'checked' : '' ?>>
           <?= $z['luecke'] && !$z['ohne_text'] ? 'Übersetzungen' : ($z['ohne_text'] && !$z['luecke'] ? 'Texte' : 'Texte und Übersetzungen') ?> von Claude machen lassen
           (<?= implode(', ', array_filter([$z['ohne_text'] ? $z['ohne_text'] . ' ohne Text' : '', $z['luecke'] ? $z['luecke'] . ' ohne Übersetzung' : ''])) ?>)</label>
@@ -962,7 +1001,7 @@ if ($admin) {
               $was = $i['ohne_text'] ? 'Text von Claude' : ($tde0 === '' ? 'Übersetzung DE' : 'Übersetzung EN');
               $tip = $i['ohne_text'] ? 'Claude schreibt Deutsch und Englisch neu (zur Sichtung)'
                   : 'Claude übersetzt den vorhandenen ' . ($tde0 === '' ? 'englischen Text ins Deutsche' : 'deutschen Text ins Englische'); ?>
-            <label title="<?= h($tip) ?> – beim nächsten Lauf, spätestens in etwa einer Stunde"><input type="checkbox" class="cauftrag" value="<?= h($sha1) ?>" <?= $i['auftrag'] ? 'checked' : '' ?>> <?= h($was) ?></label>
+            <label title="<?= h($tip) ?> – beim nächsten Lauf der Durchsicht (alle 3 Stunden)"><input type="checkbox" class="cauftrag" value="<?= h($sha1) ?>" <?= $i['auftrag'] ? 'checked' : '' ?>> <?= h($was) ?></label>
             <span class="st"><?= $i['auftrag'] ? 'beauftragt' : '' ?></span>
           <?php endif ?>
         </div>
