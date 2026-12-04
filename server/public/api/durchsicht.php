@@ -124,6 +124,14 @@ if (isset($_GET['id'])) {
     $ers = ersetzen($c, $b);
     $vp = vorpruefe_beitrag($c, $b, $erg, $ed, $stand);
     $bildInfo = vp_bilder_beitrag($c, $b, $erg);
+    // Textaufträge für Spiele, die (z. B. aus dem Bestand) schon beide Texte haben, sind erledigt – sonst blieben sie
+    // für immer offen, weil der Server dafür keine Texte mehr annimmt.
+    $auf = auftraege($c, $b);
+    $aufNeu = array_values(array_filter($auf, fn($s) => !isset($erg['spiele'][$s]) || in_array('', texte(
+        mit_bestand(mit_edits($erg['spiele'][$s], $ed[$s] ?? null), $stand[$s] ?? null, $ers[$s] ?? [])), true)));
+    if ($aufNeu !== $auf) {
+        auftraege_speichern($c, $b, $aufNeu);
+    }
     $spiele = [];
     foreach ($erg['spiele'] as $sha1 => $orig) {
         // Angezeigt wird die Fassung, die „Annehmen“ übernimmt (Bestand behalten); verglichen die eingereichte.
