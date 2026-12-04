@@ -13,7 +13,7 @@
   "publisher": "Infocom",
   "developer": "Chris Mudd",
   "genres": [
-    "Interactive Fiction"
+    "Abenteuer / Text"
   ],
   "players": "1",
   "synopsis": "In this dark and intense psychological horror text adventure, you navigate a bleak narrative centered on mystery, crime, and violence. Driven by heavy atmospheric storytelling and a focused topic-based interaction system, the game guides you through a tense and unforgiving journey into the darker depths of human nature.",
@@ -34,6 +34,12 @@
       "date": "2026-11-09",
       "by": "Breadbin",
       "contribution": 10,
+      "action": "changed"
+    },
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 46,
       "action": "changed"
     }
   ]
