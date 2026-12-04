@@ -44,4 +44,9 @@ return [
     // 'benachrichtigung_von' => 'breadbin@example.org',
     // Link zur Prüfseite in der Nachricht (freiwillig)
     // 'pruefseite_url'       => 'https://example.org/breadbin/annahme/public/admin/',
+
+    // Reservierte Einsendernamen (Groß-/Kleinschreibung egal). Wer so heißt, wird abgelehnt – außer mit
+    // „Name#<geheim>“, wenn die SHA-256 des Geheimnisses hier steht (printf '%s' '<geheim>' | shasum -a 256).
+    // 'reservierte_namen'       => ['breadbin', 'emwee'],
+    // 'betreiber_geheim_sha256' => '',
 ];

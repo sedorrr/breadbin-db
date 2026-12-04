@@ -28,6 +28,25 @@ if ((int)$st->fetchColumn() >= $c['max_pro_stunde']) {
     json_antwort(429, ['ok' => false, 'fehler' => 'Zu viele Beiträge, bitte später erneut / too many contributions, try again later']);
 }
 
+// Reservierte Einsendernamen (Audit F6, Nutzer 2026-12-04): „Breadbin“ und „Emwee“ erscheinen in der Herkunft als
+// „Breadbin“ (tools/einsender.json) und sind dem Betreiber vorbehalten. Er sendet als „Emwee#<geheim>“; in config.php
+// steht nur die SHA-256 des Geheimnisses ('betreiber_geheim_sha256'). Gespeichert wird der Name ohne Geheimnis.
+$einsender = mb_substr(trim((string)($_POST['name'] ?? '')), 0, 200);
+$geheim = '';
+if (($pos = mb_strpos($einsender, '#')) !== false) {
+    $geheim = trim(mb_substr($einsender, $pos + 1));
+    $einsender = trim(mb_substr($einsender, 0, $pos));
+}
+$einsender = mb_substr($einsender, 0, 100);
+$reserviert = array_map('mb_strtolower', (array)($c['reservierte_namen'] ?? ['breadbin', 'emwee']));
+if (in_array(mb_strtolower(preg_replace('/\s+/u', ' ', $einsender)), $reserviert, true)) {
+    $soll = strtolower(trim((string)($c['betreiber_geheim_sha256'] ?? '')));
+    if (!preg_match('/^[0-9a-f]{64}$/', $soll) || $geheim === '' || !hash_equals($soll, hash('sha256', $geheim))) {
+        json_antwort(422, ['ok' => false, 'fehler' => 'Dieser Name ist vergeben, bitte einen anderen Namen eintragen / '
+            . 'this name is reserved, please choose another one']);
+    }
+}
+
 $f = $_FILES['datei'] ?? null;
 if (!$f || ($f['error'] ?? UPLOAD_ERR_NO_FILE) !== UPLOAD_ERR_OK) {
     json_antwort(400, ['ok' => false, 'fehler' => 'Datei „datei“ fehlt oder Hochladen gescheitert / file missing or upload failed']);
@@ -68,7 +87,7 @@ $ins->execute([
     (int)$f['size'],
     count($ergebnis['spiele']),
     $titel,
-    mb_substr(trim((string)($_POST['name'] ?? '')), 0, 100),
+    $einsender,
     mb_substr(trim((string)($_POST['hinweis'] ?? '')), 0, 2000),
     $ipHash,
     hash('sha256', $schluessel),
@@ -76,8 +95,7 @@ $ins->execute([
 $id = (int)db()->lastInsertId();
 // Nachricht an die Prüfenden (nur wenn in config.php eine Adresse steht); Fehler dabei sind egal.
 try {
-    melde_neuen_beitrag($c, $wartetenVorher, $id, count($ergebnis['spiele']), $titel,
-        mb_substr(trim((string)($_POST['name'] ?? '')), 0, 100));
+    melde_neuen_beitrag($c, $wartetenVorher, $id, count($ergebnis['spiele']), $titel, $einsender);
 } catch (Throwable $e) {
     // Annahme bleibt gültig.
 }
