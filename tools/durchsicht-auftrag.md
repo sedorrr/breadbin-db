@@ -26,7 +26,7 @@ Der Nutzer kann im Bericht je Spiel einen Kommentar schreiben und „Nicht über
 Beitrag und „Ganzen Beitrag ablehnen“. Das steht im Artefakt-Speicher, Sammlung `rueckmeldung`, je Beitrag ein Dokument
 `b<Nr>` = `{beitrag: {ablehnen, kommentar}, spiele: {sha1: {ablehnen, kommentar}}, geaendert}`. Jeder Lauf beginnt damit:
 
-1. ArtifactData `list`, `collection: "rueckmeldung"`, `url` = Berichts-Artefakt, **ohne** `out_dir` (ein Ordner außerhalb des Scratchpads löst eine Rückfrage aus, die im geplanten Lauf niemand beantwortet). Meldet es keine Dokumente: Schritt 0 ist fertig. Sonst je Dokument den Eintrag (`{"id", "data", …}`) unverändert mit dem **Write-Werkzeug** als `/Users/sedor/.cache/breadbin-durchsicht/bericht-speicher/rueckmeldung/<id>.json` speichern (z. B. `b38.json`).
+1. `db_list` (Werkzeug des Servers claude-artifacts) mit `slug: "2e9121c0-a13c-4961-bc96-f6ee37c383b1"` (Berichts-Artefakt) und `collection: "rueckmeldung"`. Meldet es keine Dokumente: Schritt 0 ist fertig. Sonst je Dokument den Eintrag (`{"id", "data", …}`) unverändert mit dem **Write-Werkzeug** als `/Users/sedor/.cache/breadbin-durchsicht/bericht-speicher/rueckmeldung/<id>.json` speichern (z. B. `b38.json`).
 2. `python3 tools/durchsicht.py rueckmeldung /Users/sedor/.cache/breadbin-durchsicht/bericht-speicher/rueckmeldung`
    – schickt nur Geändertes (je Beitrag eine Anfrage), Exit 3 = nichts Neues.
 
@@ -197,8 +197,8 @@ deren Ordner unter `~/.cache/breadbin-durchsicht/` noch liegen. Ordner zu Beitr�
 einfach weglassen (nicht löschen – `rm` gehört nicht zu den erlaubten Befehlen).
 
 **Gelesen-Markierungen auswerten:** Der Nutzer markiert im Bericht Beiträge mit „Als gelesen markieren“. Vor dem Bauen
-mit dem ArtifactData-Werkzeug die Sammlung `gelesen` des Berichts-Artefakts lesen (`action: "list"`, `path: "gelesen"`,
-`url` = Berichts-Artefakt) und das Ergebnis unverändert mit dem Write-Werkzeug als
+mit `db_list` die Sammlung `gelesen` des Berichts-Artefakts lesen (`collection: "gelesen"`,
+`slug: "2e9121c0-a13c-4961-bc96-f6ee37c383b1"`) und das Ergebnis unverändert mit dem Write-Werkzeug als
 `~/.cache/breadbin-durchsicht/gelesen.json` speichern (Liste der Dokumente oder `{"b31": {gelesen, zeit, stand}}`).
 Dann bauen:
 
@@ -211,9 +211,9 @@ ein; der Stand auf der Prüfseite kommt aus `beitrag.json` (`rueckmeldung` je Sp
 dem Bauen die Beiträge frisch holen. Kam seit dem Lesen etwas hinzu (neue Durchsicht, Texte, Angaben), gilt
 der Beitrag wieder als ungelesen. Markierungen nie selbst setzen oder löschen – das macht nur der Nutzer.
 
-Die Seite ins bestehende Artefakt „Beitragsdurchsicht“ veröffentlichen (Artifact-Werkzeug, `url` = die Adresse aus
-dem Text der geplanten Aufgabe; vorher einmal mit `action: "read"` lesen; `capabilities` weglassen, die Speicher-
-Fähigkeiten bleiben dann erhalten). Wartet nichts mehr, den Bericht mit leerer Ordnerliste neu bauen und veröffentlichen
+Die Seite ins bestehende Artefakt „Beitragsdurchsicht“ veröffentlichen (`get_artifact` für die aktuelle Version, dann
+`publish_files` mit `slug: "2e9121c0-a13c-4961-bc96-f6ee37c383b1"`, `base_version` = diese Version und der Datei als
+`index.html`; die Speicher-Fähigkeiten bleiben dabei erhalten). Wartet nichts mehr, den Bericht mit leerer Ordnerliste neu bauen und veröffentlichen
 („Zurzeit wartet kein Beitrag“).
 
 ## 6. Abschluss
