@@ -14,7 +14,7 @@
   "developer": "MacTee",
   "genres": [
     "Puzzle",
-    "Überlegung"
+    "Denkspiel"
   ],
   "players": "1",
   "synopsis": "Ein Lieferroboter soll in 20 Sektoren je eine Kiste aufnehmen und auf dem grünen Ziel absetzen. Der Ablauf wird vorher als Befehlsfolge eingegeben (vor, rückwärts, drehen, greifen/ablegen, Schalter betätigen, Wiederholungen) und dann abgespielt; im Weg stehen Stahlwände, rote Tore mit Schaltern und Portale, die zwei Orte verbinden. Jeder Sektor hat ein Befehlslimit; wer die kürzeste Lösung trifft, bekommt Gold.\n\nBeitrag zur Forum64-KI-Compo 2026 (Oktober 2026, Aufgabe „Programmiere deinen Roboter!“). Ein einzelnes PRG. Tastatursteuerung mit Einzelschritt, Pause, Tempo und Hinweisfunktion; Bildschirmtexte auf Englisch. Bestwerte gelten nur für die laufende Sitzung.\n\nMacTee & ChatGPT („Extra High“).",

@@ -14,7 +14,7 @@
   "developer": "DrTHO",
   "genres": [
     "Puzzle",
-    "Überlegung"
+    "Denkspiel"
   ],
   "players": "1",
   "synopsis": "Programmierrätsel: Ein Kurierroboter soll in jedem Raum einen Diamanten zum Ziel bringen und dort ablegen. Vor dem Start stellt man mit dem Mauszeiger eine Auftragsliste aus fünf Aktionen zusammen (Fahren, Aufnehmen, Ablegen, Schieben, Schalten); danach arbeitet der Roboter sie selbstständig ab. Im Weg liegen Tore mit UND/ODER-Bedingungen, Druckplatten für bestimmte Gewichte oder Kisten, Einwegfelder, Drehschalter und einbrechender Boden; in manchen Räumen teilen sich zwei Roboter eine Liste. Kein Zeitlimit, nach dem letzten Raum erscheint „WINNER“.\n\nBeitrag zur Forum64-KI-Compo 2026 (Oktober 2026, Aufgabe „Programmiere deinen Roboter!“). Ein einzelnes PRG ohne Nachladen, dazu als D64. Bedienung per Zeiger mit Joystick in Port 2 oder 1351-Maus in Port 1 (Mausbetrieb laut Autor nur in VICE getestet). Bildschirmtexte und Anleitung (PDF) auf Deutsch. Intro mit Bild aus Zeichensatzgrafik, Laufschrift und Logo aus Sprites im Rahmen.\n\nIdee, Grafik und Musik teils: DrTHO · Code: ChatGPT (GPT-6.1 „Sol“), ohne eine eigene Codezeile des Autors.",

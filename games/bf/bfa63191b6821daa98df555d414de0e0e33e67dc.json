@@ -14,7 +14,7 @@
   "developer": "Goodwell",
   "genres": [
     "Puzzle",
-    "Überlegung"
+    "Denkspiel"
   ],
   "players": "1",
   "synopsis": "Programmierrätsel um einen Roboter, der genau das tut, was man ihm aufträgt: In jedem Level müssen alle Pakete auf Zielfelder. Man erstellt eine Befehlsliste (vor, zurück, drehen, aufnehmen/ablegen, springen, werfen) und lässt sie ablaufen; Bäume versperren den Weg, Wasser muss übersprungen oder überworfen werden, auf Eis rutscht der Roboter, Schlüssel öffnen Türen. Die Level werden über eine Weltkarte angewählt; je Level gibt es einen Par-Wert.\n\nBeitrag zur Forum64-KI-Compo 2026 (Oktober 2026, Aufgabe „Programmiere deinen Roboter!“). Ein einzelnes PRG. Befehle per Tastatur (Q W E A S D Z X C) oder durch Anklicken der Symbole; Weltkarte mit WASD/Cursortasten. Bildschirmtexte auf Englisch. Mit ACME gebaut.\n\nIdee, Design, Level: Goodwell · Code, Grafik, Sound: Claude.",

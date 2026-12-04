@@ -14,7 +14,7 @@
   "developer": "MacTee",
   "genres": [
     "Puzzle",
-    "Überlegung"
+    "Denkspiel"
   ],
   "players": "1",
   "synopsis": "Eine Forschungsanlage steckt in einer Zeitschleife und setzt sich alle 64 Zyklen auf den Anfang zurück; als Robotertechniker steuert man über eine alte Wartungsverbindung einen Roboter, dem man ein Programm hochlädt und dann ablaufen lässt. Ziel ist, Strom in den Sektoren wiederherzustellen, die Reaktorsteuerung zu erreichen und so die Schleife zu beenden. Programm und gesammeltes Wissen bleiben zwischen den Durchläufen erhalten; Hindernisse sind unter anderem verschlossene Tore und Laser, Missionen werden im Missionslog festgehalten.\n\nBeitrag zur Forum64-KI-Compo 2026 (Oktober 2026, Aufgabe „Programmiere deinen Roboter!“). Ein einzelnes PRG für einen PAL-C64 ohne Erweiterungen, ohne Nachladen; laut Autor in VICE 3.8 getestet, auf echter Hardware noch nicht. Tastatursteuerung (Leertaste, F1 Ausführen, F3 Einzelschritt, F5 Musik, F7 Zurücksetzen, H Hilfe, V Missionslog). Bildschirmtexte auf Englisch; dazu Handbuch („Programming Field Manual“) und Vorlagen für eine Spieleschachtel als PDF.\n\nIdee und Leitung: MacTee · Code, Rätsel, Story, Musik, Grafik: KI (Sol 6.1 und Claude Opus).",

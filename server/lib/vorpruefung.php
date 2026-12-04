@@ -16,7 +16,7 @@ const VP_VERSION = 1;
 
 // Genre-Teile, die die App kennt und übersetzt (ui/i18n.js, GENRE_EN). Genres stehen als „Ober / Unter“.
 const VP_GENRES = ['Plattform', "Jump 'n' Run", "Shoot'em Up", 'Horizontal', 'Vertikal', 'Action', 'Labyrinth', 'Abenteuer',
-    'Breakout Spiele', 'Text', 'Grafik', 'Strategie', 'Puzzle', 'Fallen', 'Überlegung', 'Rollenspiele', 'Rennen', 'Fahren',
+    'Breakout Spiele', 'Text', 'Grafik', 'Strategie', 'Puzzle', 'Fallen', 'Denkspiel', 'Rollenspiele', 'Rennen', 'Fahren',
     'Simulation', 'Sport', 'Shooter', "Beat'em Up", 'Kartenspiele', 'Brettspiele', 'Flipper', 'Gelegenheitsspiel',
     'Geschicklichkeit', 'Arcade', 'Sammlung', 'Lernspiel', 'Quiz', 'Kampf', 'Flug', 'Musik', 'Verschiedenes'];
 

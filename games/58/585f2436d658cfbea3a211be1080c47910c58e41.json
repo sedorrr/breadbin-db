@@ -14,7 +14,7 @@
   "developer": "drazil",
   "genres": [
     "Puzzle",
-    "Überlegung"
+    "Denkspiel"
   ],
   "players": "1",
   "synopsis": "Eine Spinne soll in einer Halloween-Küche Kürbisse auf Zielfelder (Kessel) bringen; man schreibt vorher ein kurzes Programm aus Vor, Drehen, Greifen und Schleifen (auch „solange frei“) und lässt es ablaufen. Die 24 Räume hängen zusammen: Nach jedem gelösten Level krabbelt die Spinne selbst durch die Tür in den nächsten. Schalter öffnen und schließen alle Türen; je Level gibt es ein Längenlimit, einen Par-Wert und bis zu drei Sterne.\n\nBeitrag zur Forum64-KI-Compo 2026 (Oktober 2026, Aufgabe „Programmiere deinen Roboter!“). Ein PRG in 6502-Assembler, Steuerung nur über die Tastatur (SPACE startet, RETURN führt das Programm aus). Titelbild mit Musik und Laufschrift; Bildschirmtexte auf Deutsch.\n\nCode und Musik: Claude · Titelgrafik: ChatGPT · Halloween-Symbole: drazil · Scroller-Routine: Yopaca.",

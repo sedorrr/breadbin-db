@@ -14,7 +14,7 @@
   "developer": "Peter",
   "genres": [
     "Puzzle",
-    "Überlegung"
+    "Denkspiel"
   ],
   "players": "1",
   "synopsis": "Ein Roboter soll in 40 Missionen einen Energiekern auf das Zieldock bringen. Man gibt die Befehlsfolge vorab ein (vorwärts, drehen, greifen/ablegen, schieben, zwei Felder springen, Schleifenblöcke) und startet sie; dazu kommen Gruben, Laser-Tore mit Schaltern, Förderbänder, Glatteis, Druckplatten und Teleporter. Für wenige Befehle gibt es bis zu drei Sterne, zu jeder Mission lässt sich eine Musterlösung als Tipp laden.\n\nBeitrag zur Forum64-KI-Compo 2026 (Oktober 2026, Aufgabe „Programmiere deinen Roboter!“). BASIC-Programm mit Maschinenspracheteil (Zeichensatz, Hires-Kacheln, Sprites), als PRG und auf D64. Tastatursteuerung; Bildschirmtexte auf Deutsch.",

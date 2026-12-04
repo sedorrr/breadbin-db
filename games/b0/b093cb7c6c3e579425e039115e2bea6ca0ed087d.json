@@ -15,7 +15,7 @@
   "developer": "Oliver Kirwa",
   "genres": [
     "Action / Breakout Spiele",
-    "Überlegung"
+    "Denkspiel"
   ],
   "players": "1",
   "synopsis": "Ein springender Ball wird über ein Spielfeld aus Blöcken gelenkt. Er nimmt an Farbwechslern eine Farbe an und kann nur Blöcke dieser Farbe auflösen; gleichfarbige Schiebesteine lassen sich um ein Feld versetzen, Totenköpfe kosten ein Leben. Die 25 Level verlangen mehr Planung als Reaktion, danach folgt ein Zufallsmodus. Das schlichte, aber knifflige Spiel erschien als Listing in der Happy-Computer und wurde in Deutschland sehr bekannt.\n\nDiese Fassung ist eine OneLoad64-Umsetzung als EasyFlash-Modul; sie startet ohne Diskette und ohne Nachladen. Gesteuert wird mit dem Joystick in Port 1.\n\nCode: Oliver Kirwa",
