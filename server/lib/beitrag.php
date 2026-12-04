@@ -189,6 +189,51 @@ function betreiber_felder(array $orig, ?array $edit): array
     return $aus;
 }
 
+// Gesehener Bestandswert je Haken (Audit M4): <beitrag>.gesehen.json = {sha1: {feld: Wert}}. tools/uebernehmen.py
+// ersetzt nur, wenn der Bestand beim Übernehmen noch so aussieht; sonst bleibt der Bestand und das Feld wird gemeldet.
+function gesehen_pfad(array $c, array $b): string
+{
+    return $c['daten_dir'] . '/' . basename((string)$b['datei']) . '.gesehen.json';
+}
+
+function gesehen(array $c, array $b): array
+{
+    $p = gesehen_pfad($c, $b);
+    $a = is_file($p) ? json_decode((string)file_get_contents($p), true) : null;
+    return is_array($a) ? $a : [];
+}
+
+/** Gesehene Werte eines Spiels setzen (Feld => Wert) bzw. mit null entfernen; leere Spiele fallen weg. */
+function gesehen_setzen(array $c, array $b, string $sha1, array $werte): void
+{
+    $g = gesehen($c, $b);
+    foreach ($werte as $f => $w) {
+        if ($w === null) {
+            unset($g[$sha1][$f]);
+        } else {
+            $g[$sha1][$f] = (string)$w;
+        }
+    }
+    $g = array_filter($g);
+    if ($g) {
+        file_put_contents(gesehen_pfad($c, $b), json_encode($g, JSON_UNESCAPED_UNICODE));
+    } elseif (is_file(gesehen_pfad($c, $b))) {
+        unlink(gesehen_pfad($c, $b));
+    }
+}
+
+/** Wert eines Feldes im Bestand wie in der Unterschiedstabelle (Bilder als Pfad, Art nie leer). */
+function bestandswert(?array $alt, string $f): string
+{
+    if ($alt === null) {
+        return '';
+    }
+    if (str_starts_with($f, 'bild:')) {
+        return (string)(bb_alle_bilder($alt)[substr($f, 5)] ?? '');
+    }
+    return $f === 'kind' ? vg_art($alt) : vg_wert($alt, $f);
+}
+
 /**
  * Spiel (schon mit Bearbeitungen) mit dem Bestand zusammenführen: Felder und Bilder, die im Stand einen Wert haben und
  * sich unterscheiden, kommen aus dem Stand – außer sie stehen in $ersetzen. $alt = Spiel im Stand (null = neu).
@@ -298,7 +343,8 @@ function fassung(array $orig, ?array $edit, ?array $alt, array $ersetzen = []): 
 
 // ZIP nur mit den gewählten Spielen (null = alle), in der bearbeiteten Fassung, mit den noch benutzten Bildern
 // (Kopf bleibt). Gibt den Pfad einer Temp-Datei zurück.
-function zip_auswahl(string $quelle, array $erg, ?array $sha1s, array $edits = [], ?array $stand = null, array $ers = []): string
+function zip_auswahl(string $quelle, array $erg, ?array $sha1s, array $edits = [], ?array $stand = null, array $ers = [],
+    array $gesehen = []): string
 {
     $praefix = $erg['praefix'] ?? '';
     $sha1s ??= array_keys($erg['spiele']);
@@ -336,12 +382,16 @@ function zip_auswahl(string $quelle, array $erg, ?array $sha1s, array $edits = [
                 // dafür die Felder, bei denen die eingereichte Angabe gelten soll. Kommt nicht in die Spieldatei.
                 if ($stand !== null) {
                     $g['_ersetzen'] = ersetzen_wirksam((array)json_decode($daten, true), $edits[$t[1]] ?? null, $ers[$t[1]] ?? []);
+                    $ges = array_intersect_key((array)($gesehen[$t[1]] ?? []), array_flip($g['_ersetzen']));
+                    if ($ges) {
+                        $g['_gesehen'] = $ges;
+                    }
                 }
                 // „bearbeitet von“ nur, wenn von der Bearbeitung nach dem Zusammenführen etwas übrig bleibt (Texte von Claude
                 // für ein Spiel mit Bestandstext fallen z. B. weg – dann soll die Herkunft keine Bearbeitung behaupten).
                 $ohneEdit = fassung((array)json_decode($daten, true), null, $stand[$t[1]] ?? null, $ers[$t[1]] ?? []);
                 $mitEdit = $g;
-                unset($mitEdit['_ersetzen'], $ohneEdit['history']);
+                unset($mitEdit['_ersetzen'], $mitEdit['_gesehen'], $ohneEdit['history']);
                 if (!empty($edits[$t[1]]['bearbeitet_von']) && $mitEdit != $ohneEdit) {
                     $g[EDITED_BY_FELD] = array_values(array_unique(array_map('strval', (array)$edits[$t[1]]['bearbeitet_von'])));
                 }
@@ -399,7 +449,7 @@ function beitrag_dateien(array $c, array $b): array
     $basis = $c['daten_dir'] . '/' . basename((string)$b['datei']);
     return array_values(array_filter([$basis, $basis . '.auswahl.json', $basis . '.edits.json', $basis . '.bilder.json',
         $basis . '.claude.json', $basis . '.auftraege.json', $basis . '.rueckmeldung.json',
-        $basis . '.ersetzen.json'], 'is_file'));
+        $basis . '.ersetzen.json', $basis . '.gesehen.json'], 'is_file'));
 }
 
 /** Erledigte Beiträge, deren Dateien noch auf dem Webspace liegen: [Anzahl, Bytes, Beiträge]. */
@@ -456,6 +506,7 @@ function geprueftes_zip(array $c, array $b): array
         // Ohne Stand ließe sich der Bestand nicht schützen – lieber gar keine geprüfte Fassung.
         throw new RuntimeException('Stand der Gemeinschaftsdaten nicht lesbar – geprüfte Fassung nicht gebaut');
     }
-    return [zip_auswahl($quelle, pruefe_beitrag($quelle), auswahl($c, $b), edits($c, $b), $stand, ersetzen($c, $b)), true];
+    return [zip_auswahl($quelle, pruefe_beitrag($quelle), auswahl($c, $b), edits($c, $b), $stand, ersetzen($c, $b),
+        gesehen($c, $b)), true];
 }
 

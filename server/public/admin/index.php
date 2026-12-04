@@ -132,7 +132,20 @@ if ($admin) {
                 }
                 $ed[$sha1] = $e;
                 // Was der Betreiber selbst ändert, gilt (betreiber_felder() in lib/beitrag.php) – solange die Bearbeitung
-                // besteht; nichts mehr in <datei>.ersetzen.json vormerken.
+                // besteht; nichts mehr in <datei>.ersetzen.json vormerken. Den dabei gesehenen Bestandswert merken (M4).
+                $alt0 = (stand_spiele($c) ?? [])[$sha1] ?? null;
+                if ($alt0 !== null && isset($erg0['spiele'][$sha1])) {
+                    $schon = gesehen($c, $b)[$sha1] ?? [];
+                    $neuG = [];
+                    foreach (betreiber_felder($erg0['spiele'][$sha1], $e) as $f) {
+                        if (!isset($schon[$f]) && bestandswert($alt0, $f) !== '') {
+                            $neuG[$f] = bestandswert($alt0, $f);
+                        }
+                    }
+                    if ($neuG) {
+                        gesehen_setzen($c, $b, $sha1, $neuG);
+                    }
+                }
             }
             file_put_contents(edits_pfad($c, $b), json_encode($ed, JSON_UNESCAPED_UNICODE));
         }
@@ -153,6 +166,9 @@ if ($admin) {
             }
             $ers[$sha1] = $liste;
             ersetzen_speichern($c, $b, $ers);
+            // Gesehenen Bestandswert merken: ersetzt wird beim Übernehmen nur, wenn der Bestand dann noch so aussieht (M4)
+            gesehen_setzen($c, $b, $sha1, [$feld => $_POST['ersetzen'] === 'ja'
+                ? bestandswert((stand_spiele($c) ?? [])[$sha1] ?? null, $feld) : null]);
             $ok = true;
         }
         header('Content-Type: application/json; charset=utf-8');
@@ -171,8 +187,15 @@ if ($admin) {
                 $felder = array_keys(ersetzbare_felder(mit_edits($erg0['spiele'][$sha1], edits($c, $b)[$sha1] ?? null),
                     (stand_spiele($c) ?? [])[$sha1] ?? null));
                 $ers = ersetzen($c, $b);
+                $vorherFelder = $ers[$sha1] ?? [];
                 $ers[$sha1] = $_POST['ersetzen_alle'] === 'ja' ? $felder : [];
                 ersetzen_speichern($c, $b, $ers);
+                $alt0 = (stand_spiele($c) ?? [])[$sha1] ?? null;
+                $werte = array_fill_keys($vorherFelder, null);
+                foreach ($ers[$sha1] as $f) {
+                    $werte[$f] = bestandswert($alt0, $f);
+                }
+                gesehen_setzen($c, $b, $sha1, $werte);
                 $ok = true;
             }
         }
