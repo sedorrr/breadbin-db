@@ -131,18 +131,8 @@ if ($admin) {
                     $e = bearbeitet_von($e, vp_bearbeiter($c));
                 }
                 $ed[$sha1] = $e;
-                // Was der Betreiber selbst ändert, soll gelten: hat das Feld im Bestand einen Wert, wird es zum
-                // Ersetzen vorgemerkt (sonst bliebe der Bestand).
-                $alt0 = (stand_spiele($c) ?? [])[$sha1] ?? null;
-                if ($alt0 !== null) {
-                    $ers = ersetzen($c, $b);
-                    foreach (array_keys(VG_FELDER) as $f) {
-                        if (vg_wert($vorher, $f) !== vg_wert($nachher, $f) && vg_wert($alt0, $f) !== '') {
-                            $ers[$sha1][] = $f;
-                        }
-                    }
-                    ersetzen_speichern($c, $b, $ers);
-                }
+                // Was der Betreiber selbst ändert, gilt (betreiber_felder() in lib/beitrag.php) – solange die Bearbeitung
+                // besteht; nichts mehr in <datei>.ersetzen.json vormerken.
             }
             file_put_contents(edits_pfad($c, $b), json_encode($ed, JSON_UNESCAPED_UNICODE));
         }
@@ -320,7 +310,7 @@ function beitrag_daten(array $c, array $b, ?array $stand, bool $voll): array
     $info = [];
     foreach ($erg['spiele'] as $sha1 => $orig) {
         $roh = mit_edits($orig, $ed[$sha1] ?? null);
-        $g = mit_bestand($roh, $stand[$sha1] ?? null, $ers[$sha1] ?? []);
+        $g = fassung($orig, $ed[$sha1] ?? null, $stand[$sha1] ?? null, $ers[$sha1] ?? []);
         $art = $vg[$sha1]['art'] ?? '';
         $hw = $vp['spiele'][$sha1] ?? [];
         $stufen = array_count_values(array_column($hw, 'stufe'));
@@ -838,9 +828,10 @@ if ($admin) {
               <details open><summary class="meta">Unterschiede zum Datenbestand</summary>
               <p class="meta">Bei Feldern mit Wert im Bestand bleibt der Bestand. Anhaken, wo die eingereichte Angabe gelten soll.</p>
               <div class="tabelle"><table class="vergleich"><tr><th></th><td class="meta">bisher</td><td class="meta">eingereicht</td><td class="meta">übernehmen</td></tr>
-                <?php $ersS = $ers[$sha1] ?? [];
+                <?php $ersS = ersetzen_wirksam($orig, $ed[$sha1] ?? null, $ers[$sha1] ?? []);
                   $wahlzelle = function (string $feld, string $alt) use ($neu, $sha1, $ersS, $id): string {
-                      if ($alt === '') {
+                      // Art: leer heißt „Spiel“, ein Wechsel der Art braucht den Haken (mit_bestand()).
+                      if ($alt === '' && $feld !== 'kind') {
                           return '<td class="meta">wird ergänzt</td>';
                       }
                       $an = in_array($feld, $ersS, true);
@@ -937,7 +928,7 @@ if ($admin) {
               foreach ($i['ersetzbar'] as $f => [$lab, $a, $nw]) {
                   $tipZeilen[] = $lab . ': ' . $kurz($f, $a) . ' → ' . $kurz($f, $nw, true);
               }
-              $ersS = $ers[$sha1] ?? [];
+              $ersS = ersetzen_wirksam($orig, $ed[$sha1] ?? null, $ers[$sha1] ?? []);
               $alleAn = !array_diff(array_keys($i['ersetzbar']), $ersS);
               $teils = !$alleAn && array_intersect(array_keys($i['ersetzbar']), $ersS); ?>
             <label class="cersetzen-alle-l" title="<?= h("Eingereicht statt Bestand übernehmen:\n" . implode("\n", $tipZeilen)) ?>"><input type="checkbox" class="cersetzen-alle" data-id="<?= $id ?>" data-sha1="<?= h($sha1) ?>" <?= $alleAn ? 'checked' : '' ?> <?= $teils ? 'data-teils="1"' : '' ?>> Änderungen übernehmen (<?= count($i['ersetzbar']) ?>)</label>

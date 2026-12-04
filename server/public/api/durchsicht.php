@@ -128,7 +128,7 @@ if (isset($_GET['id'])) {
     // für immer offen, weil der Server dafür keine Texte mehr annimmt.
     $auf = auftraege($c, $b);
     $aufNeu = array_values(array_filter($auf, fn($s) => !isset($erg['spiele'][$s]) || in_array('', texte(
-        mit_bestand(mit_edits($erg['spiele'][$s], $ed[$s] ?? null), $stand[$s] ?? null, $ers[$s] ?? [])), true)));
+        fassung($erg['spiele'][$s], $ed[$s] ?? null, $stand[$s] ?? null, $ers[$s] ?? [])), true)));
     if ($aufNeu !== $auf) {
         auftraege_speichern($c, $b, $aufNeu);
     }
@@ -136,7 +136,7 @@ if (isset($_GET['id'])) {
     foreach ($erg['spiele'] as $sha1 => $orig) {
         // Angezeigt wird die Fassung, die „Annehmen“ übernimmt (Bestand behalten); verglichen die eingereichte.
         $roh = mit_edits($orig, $ed[$sha1] ?? null);
-        $g = mit_bestand($roh, $stand[$sha1] ?? null, $ers[$sha1] ?? []);
+        $g = fassung($orig, $ed[$sha1] ?? null, $stand[$sha1] ?? null, $ers[$sha1] ?? []);
         [$de, $en] = texte($g);
         $vg = $stand === null ? null : vergleiche($roh, $stand[$sha1] ?? null);
         $spiele[] = [
@@ -159,7 +159,7 @@ if (isset($_GET['id'])) {
             // felder: [bisher, eingereicht]; ersetzen: Felder, bei denen der Betreiber die eingereichte Angabe gewählt hat –
             // bei allen anderen mit Wert im Bestand bleibt der Bestand.
             'bestand' => $vg === null ? null : ['art' => $vg['art'], 'felder' => $vg['felder'], 'bilder' => array_keys($vg['bilder']),
-                'ersetzen' => $ers[$sha1] ?? []],
+                'ersetzen' => ersetzen_wirksam($orig, $ed[$sha1] ?? null, $ers[$sha1] ?? [])],
             'hinweise' => $vp['spiele'][$sha1] ?? [],
         ];
     }

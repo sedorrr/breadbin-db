@@ -146,20 +146,81 @@ function ersetzen_speichern(array $c, array $b, array $liste): void
     }
 }
 
+// Felder einer Spieldatei (wie SharedGame in der App, docs/Austauschformat.md). Alles andere – etwa ein von einem
+// veränderten Programm mitgeschicktes „homepage“ – fällt weg: Die Prüfseite zeigt es nicht, also darf es nicht hinein.
+const BB_SPIEL_FELDER = ['version', 'sha1', 'md5', 'crc32', 'size', 'format', 'files', 'screenscraper_id', 'title', 'year',
+    'publisher', 'developer', 'genres', 'players', 'synopsis', 'texts', 'images', 'more_images', 'history', 'kind', 'group',
+    'party', 'place'];
+// Kennwerte der Datei: Sie beschreiben dieselbe Datei (gleiche SHA-1) und bleiben bei vorhandenen Spielen immer im Bestand.
+const BB_DATEI_FELDER = ['md5', 'crc32', 'size', 'format'];
+const BB_MAX_DATEINAMEN = 10;
+
+function nur_bekannte_felder(array $g): array
+{
+    return array_intersect_key($g, array_flip(BB_SPIEL_FELDER));
+}
+
+/** Art zum Vergleichen: leer = „game“ (ein Spiel ohne Feld kind ist ein Spiel, kein leeres Feld). */
+function vg_art(array $g): string
+{
+    $k = strtolower(trim((string)($g['kind'] ?? '')));
+    return $k === '' ? 'game' : $k;
+}
+
+/**
+ * Felder, die der Betreiber über „Bearbeiten“ gegenüber der Einsendung geändert hat. Sie gelten wie angehakt – aber nur,
+ * solange die Bearbeitung besteht: „Änderungen verwerfen“ oder das Zurückstellen auf den eingereichten Wert nimmt sie
+ * wieder heraus (früher blieben sie in <datei>.ersetzen.json stehen und die Einsendung ersetzte dann den Bestand).
+ * Hängt nicht vom Stand ab, wirkt also auch, wenn der Stand beim Bearbeiten nicht lesbar war.
+ */
+function betreiber_felder(array $orig, ?array $edit): array
+{
+    if (!$edit) {
+        return [];
+    }
+    $vorher = mit_edits($orig, null);
+    $nachher = mit_edits($orig, $edit);
+    $aus = [];
+    foreach (array_keys(VG_FELDER) as $f) {
+        if ($f === 'kind' ? vg_art($vorher) !== vg_art($nachher) : vg_wert($vorher, $f) !== vg_wert($nachher, $f)) {
+            $aus[] = $f;
+        }
+    }
+    return $aus;
+}
+
 /**
  * Spiel (schon mit Bearbeitungen) mit dem Bestand zusammenführen: Felder und Bilder, die im Stand einen Wert haben und
  * sich unterscheiden, kommen aus dem Stand – außer sie stehen in $ersetzen. $alt = Spiel im Stand (null = neu).
+ * Die Art gilt nie als leer (fehlt sie, ist es ein Spiel); Kennwerte der Datei bleiben, Dateinamen werden ergänzt.
  */
 function mit_bestand(array $g, ?array $alt, array $ersetzen = []): array
 {
+    $g = nur_bekannte_felder($g);
     if ($alt === null) {
         return $g;
+    }
+    foreach (BB_DATEI_FELDER as $f) {
+        if (isset($alt[$f])) {
+            $g[$f] = $alt[$f];
+        }
+    }
+    $namen = array_values(array_unique(array_merge(array_map('strval', (array)($alt['files'] ?? [])),
+        array_map('strval', (array)($g['files'] ?? [])))));
+    if ($namen) {
+        $g['files'] = array_slice($namen, 0, max(BB_MAX_DATEINAMEN, count((array)($alt['files'] ?? []))));
+    }
+    if (vg_art($alt) !== vg_art($g) && !in_array('kind', $ersetzen, true)) {
+        unset($g['kind']);
+        if (vg_art($alt) !== 'game') {
+            $g['kind'] = $alt['kind'];
+        }
     }
     [$de, $en] = texte($g);
     $texte = false;
     foreach (array_keys(VG_FELDER) as $f) {
         $a = vg_wert($alt, $f);
-        if ($a === '' || $a === vg_wert($g, $f) || in_array($f, $ersetzen, true)) {
+        if ($f === 'kind' || $a === '' || $a === vg_wert($g, $f) || in_array($f, $ersetzen, true)) {
             continue;
         }
         if ($f === 'text_de') {
@@ -187,6 +248,10 @@ function mit_bestand(array $g, ?array $alt, array $ersetzen = []): array
             $g[$feld][$art] = $a;
         }
     }
+    // Andere Arten als Spiele haben keine Genres und keine Spielerzahl (wie die App beim Speichern).
+    if (vg_art($g) !== 'game') {
+        unset($g['genres'], $g['players']);
+    }
     return $g;
 }
 
@@ -200,23 +265,35 @@ function ersetzbare_felder(array $roh, ?array $alt): array
         return [];
     }
     $aus = [];
+    // Nur echte Änderungen: Fehlt die Angabe in der Einsendung (leer, Bild fällt weg), ist das keine „Änderung“, die der
+    // Sammelhaken übernehmen darf – sonst löscht ein Klick Texte und Bilder des Bestands (Audit 2026-12-05). Löschen geht
+    // nur einzeln in der Unterschiedstabelle. Die Art gilt nie als leer (fehlt sie, ist es ein Spiel).
     foreach (vergleiche($roh, $alt)['felder'] as $f => [$a, $n]) {
-        if ($a !== '') {
+        if ($f === 'kind') {
+            [$a, $n] = [vg_art($alt), vg_art($roh)];
+        }
+        if ($a !== '' && $n !== '') {
             $aus[$f] = [VG_FELDER[$f], $a, $n];
         }
     }
     foreach (vergleiche($roh, $alt)['bilder'] as $art => [$a, $n]) {
-        if ($a !== '') {
+        if ($a !== '' && $n !== '') {
             $aus['bild:' . $art] = [VG_BILDARTEN[$art], $a, $n];
         }
     }
     return $aus;
 }
 
+/** Wirksame Liste „eingereicht übernehmen“: Haken in der Unterschiedstabelle plus Felder, die der Betreiber bearbeitet hat. */
+function ersetzen_wirksam(array $orig, ?array $edit, array $ersetzen = []): array
+{
+    return array_values(array_unique(array_merge($ersetzen, betreiber_felder($orig, $edit))));
+}
+
 /** Bearbeitete und mit dem Bestand zusammengeführte Fassung eines Spiels – so, wie „Annehmen“ es übernimmt. */
 function fassung(array $orig, ?array $edit, ?array $alt, array $ersetzen = []): array
 {
-    return mit_bestand(mit_edits($orig, $edit), $alt, $ersetzen);
+    return mit_bestand(mit_edits($orig, $edit), $alt, ersetzen_wirksam($orig, $edit, $ersetzen));
 }
 
 // ZIP nur mit den gewählten Spielen (null = alle), in der bearbeiteten Fassung, mit den noch benutzten Bildern
@@ -255,7 +332,17 @@ function zip_auswahl(string $quelle, array $erg, ?array $sha1s, array $edits = [
                 // Bilder aus dem Bestand liegen nicht im Beitrag, aber schon im Daten-Repository.
                 $g = fassung((array)json_decode($daten, true), $edits[$t[1]] ?? null, $stand[$t[1]] ?? null, $ers[$t[1]] ?? []);
                 unset($g['history'], $g[EDITED_BY_FELD]);
-                if (!empty($edits[$t[1]]['bearbeitet_von'])) {
+                // tools/uebernehmen.py führt noch einmal gegen das Repository zusammen (der Stand hier kann veraltet sein):
+                // dafür die Felder, bei denen die eingereichte Angabe gelten soll. Kommt nicht in die Spieldatei.
+                if ($stand !== null) {
+                    $g['_ersetzen'] = ersetzen_wirksam((array)json_decode($daten, true), $edits[$t[1]] ?? null, $ers[$t[1]] ?? []);
+                }
+                // „bearbeitet von“ nur, wenn von der Bearbeitung nach dem Zusammenführen etwas übrig bleibt (Texte von Claude
+                // für ein Spiel mit Bestandstext fallen z. B. weg – dann soll die Herkunft keine Bearbeitung behaupten).
+                $ohneEdit = fassung((array)json_decode($daten, true), null, $stand[$t[1]] ?? null, $ers[$t[1]] ?? []);
+                $mitEdit = $g;
+                unset($mitEdit['_ersetzen'], $ohneEdit['history']);
+                if (!empty($edits[$t[1]]['bearbeitet_von']) && $mitEdit != $ohneEdit) {
                     $g[EDITED_BY_FELD] = array_values(array_unique(array_map('strval', (array)$edits[$t[1]]['bearbeitet_von'])));
                 }
                 $daten = json_encode($g, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . "\n";
