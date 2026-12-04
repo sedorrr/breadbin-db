@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6f57f40c9e4beb9714ad1ecdfd602fd84ab2e9c4",
+  "md5": "2fbba933fbd0aab5949fc2779d68d558",
+  "crc32": "e997ff56",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "m6d_remake.d64"
+  ],
+  "title": "The True M6D Dungeon Remake",
+  "year": "2026",
+  "publisher": "Vili",
+  "developer": "Vili",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "The True M6D Dungeon Remake ist ein Textabenteuer in einem Labyrinth, das eine Reality-Show parodiert. Man wählt eine von sechs Figuren, was den Schwierigkeitsgrad bestimmt, und sammelt statt Erfahrungspunkten „Vergnügungspunkte“; das Ziel ist, zu überleben und den Hauptgewinn von 50 Millionen Forint (in der englischen Fassung Dollar) zu holen. Es gibt rund zwanzig mögliche Tode, manche Ausgänge hängen vom Zufall oder von Gegenständen ab.\n\nDie Diskette enthält eine ungarische Fassung (LOAD\"*\",8) und eine englische (LOAD\"ENGLISH*\",8). Bedient wird mit den Cursortasten auf/ab sowie RETURN oder Leertaste zum Weiterblättern. Der Autor warnt selbst, das Programm sei vulgär und der Humor derb. Der Zeichensatz beruht auf dem aus „Castle Quest“ von Binary Legends.\n\nVon Vili, 2026; Remake seines eigenen BASIC-Textabenteuers für die Árok Party 4 (2002).",
+  "texts": {
+    "de": "The True M6D Dungeon Remake ist ein Textabenteuer in einem Labyrinth, das eine Reality-Show parodiert. Man wählt eine von sechs Figuren, was den Schwierigkeitsgrad bestimmt, und sammelt statt Erfahrungspunkten „Vergnügungspunkte“; das Ziel ist, zu überleben und den Hauptgewinn von 50 Millionen Forint (in der englischen Fassung Dollar) zu holen. Es gibt rund zwanzig mögliche Tode, manche Ausgänge hängen vom Zufall oder von Gegenständen ab.\n\nDie Diskette enthält eine ungarische Fassung (LOAD\"*\",8) und eine englische (LOAD\"ENGLISH*\",8). Bedient wird mit den Cursortasten auf/ab sowie RETURN oder Leertaste zum Weiterblättern. Der Autor warnt selbst, das Programm sei vulgär und der Humor derb. Der Zeichensatz beruht auf dem aus „Castle Quest“ von Binary Legends.\n\nVon Vili, 2026; Remake seines eigenen BASIC-Textabenteuers für die Árok Party 4 (2002).",
+    "en": "The True M6D Dungeon Remake is a text adventure set in a labyrinth that parodies a reality TV show. You choose one of six characters, which sets the difficulty, and collect \"pleasure points\" instead of experience; the aim is to survive and win the top prize of 50 million forints (dollars in the English version). There are about twenty possible deaths, and some outcomes depend on luck or on the items you carry.\n\nThe disk holds a Hungarian version (LOAD\"*\",8) and an English one (LOAD\"ENGLISH*\",8). It is operated with the cursor up/down keys and RETURN or space to advance the text. The author himself warns that the program is vulgar and the humour crude. The character set is based on the one from \"Castle Quest\" by Binary Legends.\n\nBy Vili, 2026; a remake of his own BASIC text adventure written for Árok Party 4 (2002)."
+  },
+  "images": {
+    "ss": "images/96/96d009012c992c366c402c8f89a40fbf637e82d5.png",
+    "sstitle": "images/82/8237efab58efc6b799e08c8d8d92eba99f327357.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 44,
+      "action": "added"
+    }
+  ]
+}

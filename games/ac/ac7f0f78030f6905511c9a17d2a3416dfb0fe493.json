@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ac7f0f78030f6905511c9a17d2a3416dfb0fe493",
+  "md5": "d336dd3ed75a06bf9811dec89ee18636",
+  "crc32": "45cdb844",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "gloamreach_TNJ2.d64"
+  ],
+  "title": "GloamReach",
+  "year": "2026",
+  "publisher": "Gheezer",
+  "developer": "Gheezer",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Ein Party-Rollenspiel in Assembler. Die Neunte Lampe ist erloschen, ihre zehn Reliquien sind im Land verstreut, und aus dem Blackmere breitet sich die „Gloam“ aus. Man stellt in Gallowmere Keep eine Gruppe aus sechs Abenteurern zusammen – selbst gewürfelt und benannt aus sechs Berufungen (Blade, Oathsworn, Scout, Mendicant, Runecaster, Wildspeaker) oder als fertige Truppe – und holt die Reliquien zurück. Die Karte ist 64 × 64 Felder groß, hat vier Regionen, sechs Städte und zehn Dungeons; Tore öffnen sich erst mit gesammelten Reliquien. In Städten gibt es Läden, Tempel, Gasthäuser und Aufträge. Gekämpft wird in Runden mit Vorder- und Hinterreihe, Nahkampf, Fernwaffen und Zaubern (acht je Berufung, bis Stufe 14); dazu gehören über 40 Waffen und Rüstungen. In Dungeons braucht man Fackeln oder Lichtzauber.\n\nBedienung per Joystick in Port 2 oder Tastatur (WASD/Cursor, Leertaste oder Return als Feuer); Feuer öffnet die Befehlsleiste. Spielstände lassen sich auf Diskette speichern, ein optionaler Schnelllader liegt bei.\n\nVon Gheezer, 2026.",
+  "texts": {
+    "de": "Ein Party-Rollenspiel in Assembler. Die Neunte Lampe ist erloschen, ihre zehn Reliquien sind im Land verstreut, und aus dem Blackmere breitet sich die „Gloam“ aus. Man stellt in Gallowmere Keep eine Gruppe aus sechs Abenteurern zusammen – selbst gewürfelt und benannt aus sechs Berufungen (Blade, Oathsworn, Scout, Mendicant, Runecaster, Wildspeaker) oder als fertige Truppe – und holt die Reliquien zurück. Die Karte ist 64 × 64 Felder groß, hat vier Regionen, sechs Städte und zehn Dungeons; Tore öffnen sich erst mit gesammelten Reliquien. In Städten gibt es Läden, Tempel, Gasthäuser und Aufträge. Gekämpft wird in Runden mit Vorder- und Hinterreihe, Nahkampf, Fernwaffen und Zaubern (acht je Berufung, bis Stufe 14); dazu gehören über 40 Waffen und Rüstungen. In Dungeons braucht man Fackeln oder Lichtzauber.\n\nBedienung per Joystick in Port 2 oder Tastatur (WASD/Cursor, Leertaste oder Return als Feuer); Feuer öffnet die Befehlsleiste. Spielstände lassen sich auf Diskette speichern, ein optionaler Schnelllader liegt bei.\n\nVon Gheezer, 2026.",
+    "en": "A party-based role-playing game written in assembly. The Ninth Lamp has gone dark, its ten relics are scattered across the land, and the \"Gloam\" is spreading out of the Blackmere. At Gallowmere Keep you assemble a party of six adventurers, either rolled and named yourself from six callings (Blade, Oathsworn, Scout, Mendicant, Runecaster, Wildspeaker) or taken ready-made, and set out to win back the relics. The overland map is 64 x 64 tiles with four regions, six towns and ten dungeons; gates open only once relics have been collected. Towns offer shops, temples, inns and quests. Combat is round-based with front and back ranks, melee and ranged weapons and spells (eight per calling, up to level 14); over 40 weapon and armour pieces are included. Dungeons are dark, so torches or light spells are needed.\n\nControls: joystick in port 2 or keyboard (WASD/cursor keys, space or Return as fire); fire opens the command bar. Games can be saved to disk, and an optional fast loader is included.\n\nBy Gheezer, 2026."
+  },
+  "images": {
+    "ss": "images/a1/a12e9067dc0ab266595839504a42191a9571777f.png",
+    "sstitle": "images/28/2800838225cff33613300604414538d6955785e7.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 44,
+      "action": "added"
+    }
+  ]
+}

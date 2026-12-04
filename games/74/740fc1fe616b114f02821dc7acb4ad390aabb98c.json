@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "740fc1fe616b114f02821dc7acb4ad390aabb98c",
+  "md5": "79047859db1ca338185fe820fcaea6f2",
+  "crc32": "43710901",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Gryphon-Hackersoft.d64"
+  ],
+  "title": "Gryphon +3DH [us version]",
+  "year": "1985",
+  "publisher": "Microcomputer Games (The Avalon Hill Game Co.)",
+  "developer": "Tony Crowther (Wizard Development)",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "„Gryphon“ ist ein seitlich scrollendes Actionspiel: Man steuert einen fliegenden Greif, der Goldbarren einsammeln und zurück zum Ausgang bringen muss, während er sich gegen Gegner wehrt. Sind alle sechs Goldstücke eingesammelt, geht es zum nächsten Bild; nach dem dritten Bild beginnt das Spiel wieder vorn, jedoch schneller.\n\nGesteuert wird mit dem Joystick (Port 2) oder der Tastatur. Die US-Fassung von Avalon Hill unterscheidet sich von der britischen Kassette von Quicksilva: Ein Fehler der Kassettenfassung, der nach dem ersten Bild die Bildnummer zurücksetzt, ist dort behoben. Die Originaldiskette war mit einem Kopierschutz (zusätzliche Spur 36) versehen.\n\nVon Tony Crowther (Wizard Development), 1985 (US-Fassung; britische Erstveröffentlichung 1984).\n\nCrack von Hackersoft (Paladin), 2. Dezember 2026, als einzelne Programmdatei mit Trainer (unbegrenzte Leben, keine Kollision mit Gegnern, Levelsprung mit der C=-Taste), Highscore-Speicherung auf Diskette und Anleitung. Das Spiel ist in anderen Fassungen ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "„Gryphon“ ist ein seitlich scrollendes Actionspiel: Man steuert einen fliegenden Greif, der Goldbarren einsammeln und zurück zum Ausgang bringen muss, während er sich gegen Gegner wehrt. Sind alle sechs Goldstücke eingesammelt, geht es zum nächsten Bild; nach dem dritten Bild beginnt das Spiel wieder vorn, jedoch schneller.\n\nGesteuert wird mit dem Joystick (Port 2) oder der Tastatur. Die US-Fassung von Avalon Hill unterscheidet sich von der britischen Kassette von Quicksilva: Ein Fehler der Kassettenfassung, der nach dem ersten Bild die Bildnummer zurücksetzt, ist dort behoben. Die Originaldiskette war mit einem Kopierschutz (zusätzliche Spur 36) versehen.\n\nVon Tony Crowther (Wizard Development), 1985 (US-Fassung; britische Erstveröffentlichung 1984).\n\nCrack von Hackersoft (Paladin), 2. Dezember 2026, als einzelne Programmdatei mit Trainer (unbegrenzte Leben, keine Kollision mit Gegnern, Levelsprung mit der C=-Taste), Highscore-Speicherung auf Diskette und Anleitung. Das Spiel ist in anderen Fassungen ebenfalls in der Datenbank.",
+    "en": "\"Gryphon\" is a side-scrolling action game: you control a flying gryphon that has to collect gold bars and bring them back to the exit while fending off enemies. Once all six gold pieces are collected, the game moves on to the next screen; after the third screen it starts again from the beginning, but faster.\n\nIt is controlled with a joystick (port 2) or the keyboard. The US version from Avalon Hill differs from the British Quicksilva tape: a bug in the tape version that resets the screen number after the first screen is fixed there. The original disk was protected with a copy protection (extra track 36).\n\nBy Tony Crowther (Wizard Development), 1985 (US version; British first release 1984).\n\nCrack by Hackersoft (Paladin), 2 December 2026, as a single program file with a trainer (unlimited lives, no collision with enemies, level skip with the C= key), high-score saving to disk and documentation. The game is also in the database in other versions."
+  },
+  "images": {
+    "ss": "images/93/93cedfdb78717bf5b44e5e5ae8a5b8a437dadd9d.png",
+    "sstitle": "images/50/50f7506359a81a1c7fe9cae47d7b2ba7401177c2.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 44,
+      "action": "added"
+    }
+  ]
+}

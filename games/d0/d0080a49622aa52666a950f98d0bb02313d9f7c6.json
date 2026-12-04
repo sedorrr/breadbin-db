@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d0080a49622aa52666a950f98d0bb02313d9f7c6",
+  "md5": "485f57968556939b0c41202285d520b5",
+  "crc32": "d4fc7f47",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "amidar_v1-00-fastload.d64"
+  ],
+  "title": "Amidar64",
+  "year": "2026",
+  "publisher": "C64Arcade",
+  "developer": "C64Arcade",
+  "genres": [
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine inoffizielle Umsetzung des Konami-Automaten Amidar (1982) für den C64, lauffähig auf PAL und NTSC. Wie im Vorbild läuft man entlang der Linien eines Gitterlabyrinths und füllt dabei Felder, während Gegner ihre Bahnen ziehen und die Spielfigur erwischen können. Der Nachbau orientiert sich nach Angaben des Autors so nah wie möglich am Spielablauf des Automaten; es ist keine Neukompilierung oder Dekompilierung des Originals. Abweichend vom Automaten gibt es nur einen Spieler.\n\nEs liegen zwei Disketten bei: eine normale und eine mit Schnelllader. Highscores lassen sich mit Initialen auf Diskette speichern; das Speichern ist abgeschaltet, wenn Cheats eingeschaltet sind. Eine Verbindung zu Konami besteht nicht.\n\nVon C64Arcade, 2026, Version 1.00.",
+  "texts": {
+    "de": "Eine inoffizielle Umsetzung des Konami-Automaten Amidar (1982) für den C64, lauffähig auf PAL und NTSC. Wie im Vorbild läuft man entlang der Linien eines Gitterlabyrinths und füllt dabei Felder, während Gegner ihre Bahnen ziehen und die Spielfigur erwischen können. Der Nachbau orientiert sich nach Angaben des Autors so nah wie möglich am Spielablauf des Automaten; es ist keine Neukompilierung oder Dekompilierung des Originals. Abweichend vom Automaten gibt es nur einen Spieler.\n\nEs liegen zwei Disketten bei: eine normale und eine mit Schnelllader. Highscores lassen sich mit Initialen auf Diskette speichern; das Speichern ist abgeschaltet, wenn Cheats eingeschaltet sind. Eine Verbindung zu Konami besteht nicht.\n\nVon C64Arcade, 2026, Version 1.00.",
+    "en": "An unofficial conversion of Konami's 1982 arcade game Amidar for the C64, running on PAL and NTSC. As in the original, you move along the lines of a grid maze and fill in its boxes while enemies patrol their routes and can catch you. According to the author the game follows the arcade gameplay as closely as the C64 allows; it is not a recompilation or decompilation of the original. Unlike the arcade game it is for one player only.\n\nTwo disks are included, a normal one and one with a fast loader. High scores can be saved to disk with initials; saving is disabled while cheats are enabled. There is no affiliation with Konami.\n\nBy C64Arcade, 2026, version 1.00."
+  },
+  "images": {
+    "ss": "images/f2/f2a32d07f7a2173a2f8ad467d7e2232ff42e1f70.png",
+    "sstitle": "images/c9/c9d4237ac4acf6d45bc5c0a7a919628c4ff37795.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 44,
+      "action": "added"
+    }
+  ]
+}

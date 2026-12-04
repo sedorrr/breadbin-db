@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "dd4c4d9a7807e73ef74f77873b452d300ca03fbc",
+  "md5": "65271f65e45efa92fb7a38bae323bb5c",
+  "crc32": "48a68f29",
+  "size": 221680,
+  "format": "CRT",
+  "files": [
+    "TLSCPE+3d-BK.crt"
+  ],
+  "title": "Telescope +3D",
+  "year": "2026",
+  "publisher": "Piershaw Software",
+  "developer": "Piershaw Software",
+  "genres": [
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "„Telescope“ ist ein Beobachtungs- und Ermittlungsspiel für den C64 als EasyFlash-Modul. Nach den Texten im Programm blickt man aus einem hohen Stockwerk durch ein Fernrohr, soll Hinweise sammeln und am Ende eine Person benennen; ein Fehlgriff wird mit „nicht genug Beweise“ quittiert, und man hat nur einen Versuch.\n\nGesteuert wird mit dem Joystick in Port 2 oder per Tastatur (WASD bzw. Cursortasten, Leertaste sowie N, C, F und Z). Es gibt Reiter und Auswahllisten, in denen man mit Feuer Texte aufruft oder schließt.\n\nVon Piershaw Software, 2026.\n\nCrack-Fassung von Bad Karma, 1. Dezember 2026, als EasyFlash-Modul mit Trainer (drei Optionen) und Anleitung.",
+  "texts": {
+    "de": "„Telescope“ ist ein Beobachtungs- und Ermittlungsspiel für den C64 als EasyFlash-Modul. Nach den Texten im Programm blickt man aus einem hohen Stockwerk durch ein Fernrohr, soll Hinweise sammeln und am Ende eine Person benennen; ein Fehlgriff wird mit „nicht genug Beweise“ quittiert, und man hat nur einen Versuch.\n\nGesteuert wird mit dem Joystick in Port 2 oder per Tastatur (WASD bzw. Cursortasten, Leertaste sowie N, C, F und Z). Es gibt Reiter und Auswahllisten, in denen man mit Feuer Texte aufruft oder schließt.\n\nVon Piershaw Software, 2026.\n\nCrack-Fassung von Bad Karma, 1. Dezember 2026, als EasyFlash-Modul mit Trainer (drei Optionen) und Anleitung.",
+    "en": "\"Telescope\" is an observation and investigation game for the C64, released as an EasyFlash cartridge. According to the texts in the program, you look out through a telescope from a high floor, gather clues and finally name one person; a wrong choice is answered with \"not enough proof\", and you only get one attempt.\n\nIt is controlled with a joystick in port 2 or the keyboard (WASD or cursor keys, space bar, plus N, C, F and Z). There are tabs and selection lists in which fire opens or closes texts.\n\nBy Piershaw Software, 2026.\n\nCrack version by Bad Karma, 1 December 2026, as an EasyFlash cartridge with a trainer (three options) and documentation."
+  },
+  "images": {
+    "ss": "images/1f/1f51ffb1c1df2bd3a1ac6a0480d0ca1565ac7476.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 44,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3facf84b128d127e46f6a13fb3d12bd0e5fae0b4",
+  "md5": "4436dc2d232b28abe6733008bf6d777b",
+  "crc32": "07debf80",
+  "size": 1050688,
+  "format": "CRT",
+  "files": [
+    "Knights_of_Legend_EasyFlash.crt"
+  ],
+  "title": "Knights of Legend (EasyFlash)",
+  "year": "2026",
+  "publisher": "Binary Legends",
+  "developer": "ORIGIN Systems (Vorlage, 1989)",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Knights of Legend ist ein Fantasy-Rollenspiel von ORIGIN Systems, in dem man eine Gruppe von Helden durch eine große Spielwelt führt, Aufträge erfüllt und Kämpfe austrägt. Die Originalfassung für den C64 erschien 1989/1990 auf mehreren Disketten; Todd Mitchell Porter wird als Autor genannt.\n\nDiese Fassung ist ein EasyFlash-Modul von Binary Legends vom 2. Dezember 2026, das das Spiel ohne Diskettenwechsel von einem Modul startet. Die Einzelheiten der Steuerung sind aus den hier genutzten Quellen nicht belegt.\n\nModul von Binary Legends, 2026; Original von ORIGIN Systems (Todd Mitchell Porter), 1989/1990.",
+  "texts": {
+    "de": "Knights of Legend ist ein Fantasy-Rollenspiel von ORIGIN Systems, in dem man eine Gruppe von Helden durch eine große Spielwelt führt, Aufträge erfüllt und Kämpfe austrägt. Die Originalfassung für den C64 erschien 1989/1990 auf mehreren Disketten; Todd Mitchell Porter wird als Autor genannt.\n\nDiese Fassung ist ein EasyFlash-Modul von Binary Legends vom 2. Dezember 2026, das das Spiel ohne Diskettenwechsel von einem Modul startet. Die Einzelheiten der Steuerung sind aus den hier genutzten Quellen nicht belegt.\n\nModul von Binary Legends, 2026; Original von ORIGIN Systems (Todd Mitchell Porter), 1989/1990.",
+    "en": "Knights of Legend is a fantasy role-playing game from ORIGIN Systems in which you lead a party of heroes through a large game world, complete quests and fight battles. The original C64 version appeared in 1989/1990 on several disks; Todd Mitchell Porter is named as its author.\n\nThis version is an EasyFlash cartridge by Binary Legends dated 2 December 2026, which starts the game from a cartridge without disk swapping. Details of the controls are not documented in the sources used here.\n\nCartridge by Binary Legends, 2026; original by ORIGIN Systems (Todd Mitchell Porter), 1989/1990."
+  },
+  "images": {
+    "sstitle": "images/d8/d825894c289de0af60d2df67b4c4daf79ce3792a.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 44,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "5114cab2c7a0a36cba054f1d938aebf9caf1116f",
+  "md5": "a32230466b6b8a31325019d982a6a300",
+  "crc32": "a31c5214",
+  "size": 34817,
+  "format": "PRG",
+  "files": [
+    "chess2026.prg"
+  ],
+  "title": "Chess 2026",
+  "year": "2026",
+  "publisher": "Matteo Angelini",
+  "developer": "Matteo Angelini (Idee und Konzept)",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Chess 2026 ist ein Schachprogramm für den C64. Es bietet drei Betriebsarten: Mensch gegen Computer (mit Farbwahl und vier Stufen von „Easy“ bis „Strong“), Computer gegen Computer (mit getrennt einstellbaren Stufen) und einen Editor für eigene Stellungen. Die Zugsuche arbeitet nach Menüangaben mit Alpha-Beta-Suche, PVS, Ruhesuche, Nullzug und Schachverlängerung. Gemeldet werden unter anderem Schach, Matt, Patt, Wiederholung und die 50-Züge-Regel.\n\nGesteuert wird mit dem Joystick (Feuerknopf wählt die Figur) oder mit der Tastatur; Züge lassen sich auch als Koordinaten wie E2E4 plus RETURN eingeben. U nimmt einen Zug zurück, Q führt zurück ins Menü. Die Figuren stammen aus „Don's Gambit Chess“ auf einem eigenen Zeichensatz.\n\nVon Matteo Angelini (Idee und Konzept), 2026.",
+  "texts": {
+    "de": "Chess 2026 ist ein Schachprogramm für den C64. Es bietet drei Betriebsarten: Mensch gegen Computer (mit Farbwahl und vier Stufen von „Easy“ bis „Strong“), Computer gegen Computer (mit getrennt einstellbaren Stufen) und einen Editor für eigene Stellungen. Die Zugsuche arbeitet nach Menüangaben mit Alpha-Beta-Suche, PVS, Ruhesuche, Nullzug und Schachverlängerung. Gemeldet werden unter anderem Schach, Matt, Patt, Wiederholung und die 50-Züge-Regel.\n\nGesteuert wird mit dem Joystick (Feuerknopf wählt die Figur) oder mit der Tastatur; Züge lassen sich auch als Koordinaten wie E2E4 plus RETURN eingeben. U nimmt einen Zug zurück, Q führt zurück ins Menü. Die Figuren stammen aus „Don's Gambit Chess“ auf einem eigenen Zeichensatz.\n\nVon Matteo Angelini (Idee und Konzept), 2026.",
+    "en": "Chess 2026 is a chess program for the C64. It offers three modes: human versus computer (with colour choice and four levels from Easy to Strong), computer versus computer (with separately set levels) and an editor for custom positions. According to its menus, the move search uses alpha-beta, PVS, quiescence search, null move and check extension. It reports check, checkmate, stalemate, repetition and the 50-move rule, among others.\n\nIt is played with the joystick (fire selects a piece) or the keyboard; moves can also be typed as coordinates such as E2E4 plus RETURN. U takes back a move, Q returns to the menu. The pieces come from \"Don's Gambit Chess\" on a custom character set.\n\nBy Matteo Angelini (idea and concept), 2026."
+  },
+  "images": {
+    "sstitle": "images/62/621ff1372b27cc094bb671fbb99bdb7a62095a2f.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 44,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "67e9c46b5c2bd0bc8c96f1ba670a9e3976a48acb",
+  "md5": "11336867c17d7e52f5d721e8f34e0bb1",
+  "crc32": "60f2902b",
+  "size": 213472,
+  "format": "CRT",
+  "files": [
+    "santa6.crt"
+  ],
+  "title": "Santa's Workout 6: Reindeer Rescue",
+  "year": "2026",
+  "publisher": "Vector5 Games",
+  "developer": "Vector5 Games",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Der böse Crinchy hat Weihnachtsmanns Rentiere gefangen – nur Rudolph nicht – und alle Weihnachtsgeschenke gestohlen. Als Santa befreit man die Rentiere und sammelt sämtliche Geschenke ein. Das Spiel hat 32 normale Level, 8 Bosslevel und 3 Extralevel. Nach jedem geschafften Level erhält man einen Levelcode für das nächste.\n\nGesteuert wird mit dem Joystick in Port 2. Das Modul läuft laut Autor nur auf PAL-Systemen richtig und ist nicht für NTSC optimiert; es wurde auf echter Hardware, TheC64 und in VICE getestet. Eine PDF-Anleitung lag dem Download bei.\n\nVon Vector5 Games, 2026.",
+  "texts": {
+    "de": "Der böse Crinchy hat Weihnachtsmanns Rentiere gefangen – nur Rudolph nicht – und alle Weihnachtsgeschenke gestohlen. Als Santa befreit man die Rentiere und sammelt sämtliche Geschenke ein. Das Spiel hat 32 normale Level, 8 Bosslevel und 3 Extralevel. Nach jedem geschafften Level erhält man einen Levelcode für das nächste.\n\nGesteuert wird mit dem Joystick in Port 2. Das Modul läuft laut Autor nur auf PAL-Systemen richtig und ist nicht für NTSC optimiert; es wurde auf echter Hardware, TheC64 und in VICE getestet. Eine PDF-Anleitung lag dem Download bei.\n\nVon Vector5 Games, 2026.",
+    "en": "The evil Crinchy has captured Santa's reindeer, except Rudolph, and stolen all the Christmas presents. As Santa you rescue the reindeer and collect all the gifts. The game has 32 normal levels, 8 boss levels and 3 extra levels. After each completed level you receive a level code for the next one.\n\nIt is controlled with a joystick in port 2. According to the author the cartridge runs correctly only on PAL systems and is not optimised for NTSC; it was tested on real hardware, TheC64 and VICE. A PDF manual came with the download.\n\nBy Vector5 Games, 2026."
+  },
+  "images": {
+    "ss": "images/cc/cc6f66cc77899fc70994b7edbcd2a97c4b2d0caa.png",
+    "sstitle": "images/59/59dccab3e1640b0d95c64c573921544ddbfc5995.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 44,
+      "action": "added"
+    }
+  ]
+}

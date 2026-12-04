@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "aff4c0e9c7e7e70d6a6dafd6648ac2ee18dacaa7",
+  "md5": "90d3c9794f8180a4720b74e6ab2c3ad6",
+  "crc32": "00f16991",
+  "size": 29682,
+  "format": "PRG",
+  "files": [
+    "DIG_MAN_c64_load2000.prg"
+  ],
+  "title": "Dig Man",
+  "year": "1985",
+  "publisher": "Bug-Byte (Johan Isaksson)",
+  "developer": "Johan Isaksson",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "In Dig Man gräbt man mit der Spielfigur Tunnel durch ein Labyrinth. Im Spiel liegen Bomben, Kreuze und zufällige Boni; man muss drei Bomben einsammeln und zum Haus zurückbringen, während Jäger nach einem suchen. Es gibt 14 Wellen und drei Leben.\n\nGesteuert wird mit dem Joystick in Port 2 oder der Tastatur (F hoch, Komma runter, L links, Semikolon rechts); F1 oder Feuer startet. Das Original-PRG lädt nach $2000 und startet mit SYS 10240. Es erschien nur auf Kassette; der Autor hat es 2026 von der Originalkassette gerettet.\n\nVon Johan Isaksson, geschrieben 1984 und 1985 unter seinem Label Bug-Byte veröffentlicht; Code, Spiel und Zeichensatz: Johan Isaksson, Geräusche mit Hilfe von Magnus Oliv.",
+  "texts": {
+    "de": "In Dig Man gräbt man mit der Spielfigur Tunnel durch ein Labyrinth. Im Spiel liegen Bomben, Kreuze und zufällige Boni; man muss drei Bomben einsammeln und zum Haus zurückbringen, während Jäger nach einem suchen. Es gibt 14 Wellen und drei Leben.\n\nGesteuert wird mit dem Joystick in Port 2 oder der Tastatur (F hoch, Komma runter, L links, Semikolon rechts); F1 oder Feuer startet. Das Original-PRG lädt nach $2000 und startet mit SYS 10240. Es erschien nur auf Kassette; der Autor hat es 2026 von der Originalkassette gerettet.\n\nVon Johan Isaksson, geschrieben 1984 und 1985 unter seinem Label Bug-Byte veröffentlicht; Code, Spiel und Zeichensatz: Johan Isaksson, Geräusche mit Hilfe von Magnus Oliv.",
+    "en": "In Dig Man you dig tunnels through a maze with the player character. Bombs, crosses and random bonuses lie in the maze; you must collect three bombs and bring them back to the house while hunters chase you. There are 14 waves and three lives.\n\nIt is played with a joystick in port 2 or the keyboard (F up, comma down, L left, semicolon right); F1 or fire starts. The program loads at $2000 and starts with SYS 10240. It appeared on cassette only; the author recovered it from the original tape in 2026.\n\nBy Johan Isaksson, written in 1984 and published in 1985 under his own label Bug-Byte; game, code and character set: Johan Isaksson, sound effects with help from Magnus Oliv."
+  },
+  "images": {
+    "ss": "images/26/26b3a59042503f8db3517c3d2874cd231b7e901e.png",
+    "sstitle": "images/19/19c31eee1f4b23650ddaa5900235f03508cdaaef.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 44,
+      "action": "added"
+    }
+  ]
+}

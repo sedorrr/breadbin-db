@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2ffaf1f6936f1a55483550b07057ab2e5d037186",
+  "md5": "3a8880d401c59ecf325e424fab90c592",
+  "crc32": "ca668ead",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "htc.shining.d64"
+  ],
+  "title": "The Heretic – The Shining",
+  "year": "2026",
+  "publisher": "The Heretic",
+  "developer": "The Heretic",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "„The Shining“ ist ein kleines Hommage-Spiel zum gleichnamigen Film. Man spielt Jack, der im Heckenlabyrinth hinter Danny herläuft. Danny hat wie im Film einen Vorsprung; ihn einzuholen ist möglich, aber schwer. Welches Schlussbild erscheint, hängt davon ab, ob Jack Erfolg hat oder scheitert.\n\nLaut Programmtext ist es nicht als „richtige Veröffentlichung“ gedacht, sondern als Gelegenheitsspiel. Die Diskette enthält eine einzelne Programmdatei; die Steuerung ist aus den verfügbaren Quellen nicht belegt.\n\nVon The Heretic (Entwurf und Grafik; Ton von The Heretic überarbeitet), 2026.",
+  "texts": {
+    "de": "„The Shining“ ist ein kleines Hommage-Spiel zum gleichnamigen Film. Man spielt Jack, der im Heckenlabyrinth hinter Danny herläuft. Danny hat wie im Film einen Vorsprung; ihn einzuholen ist möglich, aber schwer. Welches Schlussbild erscheint, hängt davon ab, ob Jack Erfolg hat oder scheitert.\n\nLaut Programmtext ist es nicht als „richtige Veröffentlichung“ gedacht, sondern als Gelegenheitsspiel. Die Diskette enthält eine einzelne Programmdatei; die Steuerung ist aus den verfügbaren Quellen nicht belegt.\n\nVon The Heretic (Entwurf und Grafik; Ton von The Heretic überarbeitet), 2026.",
+    "en": "\"The Shining\" is a small homage game to the film of the same name. You play Jack, chasing Danny through the hedge maze. As in the film, Danny has a head start; catching him is possible but hard. Which end screen appears depends on whether Jack succeeds or fails.\n\nAccording to the program text it is not meant as a \"real release\" but as a novelty game. The disk holds a single program file; the controls are not documented in the available sources.\n\nBy The Heretic (design and graphics; sound refined by The Heretic), 2026."
+  },
+  "images": {
+    "ss": "images/15/153226fcce73a62c362176fb090d1acb561706c0.png",
+    "sstitle": "images/41/41789a4f3e7a10f6d8e9755ed909a77f0735e54b.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 44,
+      "action": "added"
+    }
+  ]
+}

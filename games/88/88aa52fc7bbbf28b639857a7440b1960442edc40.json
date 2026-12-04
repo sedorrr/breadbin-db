@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "88aa52fc7bbbf28b639857a7440b1960442edc40",
+  "md5": "cbcd132eeab12f86914eb5f2a1677420",
+  "crc32": "ce1c31cb",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Electrician+3D [HF+EX].d64"
+  ],
+  "title": "Electrician +3D",
+  "year": "2026",
+  "publisher": "Kristof D.",
+  "developer": "Kristof D. (K&A plus)",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Electrician ist ein Action-Spiel für den C64. Aus den Angaben zum Trainer des Cracks geht hervor, dass die Spielfigur durch Käfer-Gegner und durch eine Batterie ums Leben kommen kann; mehr ist aus den verfügbaren Quellen nicht belegt.\n\nDas Spiel läuft als einzelne PRG-Datei; die Musik stammt aus „Warrior of Ras II“ von Kaiv (Steven Baumrucker).\n\nVon Kristof D. (K&A plus), 2026; Code und Grafik: Kristof D.\n\nCrack von Excess und Hokuto Force, 4. Dezember 2026, mit drei Trainer-Optionen: Option 2 – kein Tod durch die Batterie, Option 3 – kein Tod durch Gegner, 2 und 3 zusammen – kein Tod. Unverwundbar ist man nur gegen die Käfer-Gegner. Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Electrician ist ein Action-Spiel für den C64. Aus den Angaben zum Trainer des Cracks geht hervor, dass die Spielfigur durch Käfer-Gegner und durch eine Batterie ums Leben kommen kann; mehr ist aus den verfügbaren Quellen nicht belegt.\n\nDas Spiel läuft als einzelne PRG-Datei; die Musik stammt aus „Warrior of Ras II“ von Kaiv (Steven Baumrucker).\n\nVon Kristof D. (K&A plus), 2026; Code und Grafik: Kristof D.\n\nCrack von Excess und Hokuto Force, 4. Dezember 2026, mit drei Trainer-Optionen: Option 2 – kein Tod durch die Batterie, Option 3 – kein Tod durch Gegner, 2 und 3 zusammen – kein Tod. Unverwundbar ist man nur gegen die Käfer-Gegner. Das Original ist ebenfalls in der Datenbank.",
+    "en": "Electrician is an action game for the C64. The cracker's trainer notes show that the player character can be killed by bug enemies and by a battery; nothing more is documented in the available sources.\n\nThe game is a single PRG file; the music is taken from \"Warrior of Ras II\" by Kaiv (Steven Baumrucker).\n\nBy Kristof D. (K&A plus), 2026; code and graphics: Kristof D. (3 December 2026).\n\nCrack by Excess and Hokuto Force, 4 December 2026, with three trainer options: option 2 – no death via the battery, option 3 – no death via enemies, 2 and 3 together – no death. Invincibility only applies to the bug enemies. The original is also in the database."
+  },
+  "images": {
+    "ss": "images/49/493d4a510027e3dac0fbe5ff2c61d8fc63a48b33.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 44,
+      "action": "added"
+    }
+  ]
+}

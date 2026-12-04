@@ -9,7 +9,7 @@
     "double_drive_c64.d64"
   ],
   "title": "Double Drive",
-  "year": "2022",
+  "year": "2026",
   "publisher": "Alberto Sgaggero",
   "developer": "Alberto Sgaggero",
   "genres": [
@@ -32,6 +32,12 @@
       "by": "Breadbin",
       "contribution": 39,
       "action": "added"
+    },
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 44,
+      "action": "changed"
     }
   ]
 }

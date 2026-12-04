@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "142c518a93bcb966ff431c938bdb600ac93f4660",
+  "md5": "129638c0e798ce14a2cf0b0f547e5f14",
+  "crc32": "1745d80b",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "OutRun-PETSCII.d64"
+  ],
+  "title": "OutRun PETSCII",
+  "year": "2026",
+  "publisher": "Cosine",
+  "developer": "aNdy (Cosine)",
+  "genres": [
+    "Rennen",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "OutRun PETSCII ist eine Umsetzung des Sega-Automaten OutRun (1986), die ganz aus PETSCII-Blockzeichen des C64-Zeichensatzes besteht. Man fährt mit dem Auto über mehrere Strecken, etwa entlang von Stränden, über Autobahn, durch die Alpen oder durch das Death Valley, und muss jeden Abschnitt innerhalb eines Zeitlimits schaffen. Am Gabelungs-Kontrollpunkt wird die Restzeit dem nächsten Abschnitt zugeschlagen; läuft die Zeit ab, endet das Spiel. Je schneller man fährt, desto mehr Punkte gibt es, Zusammenstöße kosten Zeit und Bonuspunkte, Überholen ohne Berührung bringt Bonus. Die Gangschaltung (niedriger und hoher Gang) dient zum Beschleunigen und Abbremsen in Kurven.\n\nGespielt wird mit dem Joystick in Port 2. Vor dem Start wählt man am Radio eine von drei Melodien und, beim 6581, eine von zwei Filtereinstellungen. Es liegen eine Diskette und ein Band (TAP) bei; ein Handbuch gehört dazu. Vorbild: OutRun (Sega, 1986).\n\nVon Cosine, 2026; Code und Grafik: aNdy, Musik: Odie, Test: Enigma und Shine.",
+  "texts": {
+    "de": "OutRun PETSCII ist eine Umsetzung des Sega-Automaten OutRun (1986), die ganz aus PETSCII-Blockzeichen des C64-Zeichensatzes besteht. Man fährt mit dem Auto über mehrere Strecken, etwa entlang von Stränden, über Autobahn, durch die Alpen oder durch das Death Valley, und muss jeden Abschnitt innerhalb eines Zeitlimits schaffen. Am Gabelungs-Kontrollpunkt wird die Restzeit dem nächsten Abschnitt zugeschlagen; läuft die Zeit ab, endet das Spiel. Je schneller man fährt, desto mehr Punkte gibt es, Zusammenstöße kosten Zeit und Bonuspunkte, Überholen ohne Berührung bringt Bonus. Die Gangschaltung (niedriger und hoher Gang) dient zum Beschleunigen und Abbremsen in Kurven.\n\nGespielt wird mit dem Joystick in Port 2. Vor dem Start wählt man am Radio eine von drei Melodien und, beim 6581, eine von zwei Filtereinstellungen. Es liegen eine Diskette und ein Band (TAP) bei; ein Handbuch gehört dazu. Vorbild: OutRun (Sega, 1986).\n\nVon Cosine, 2026; Code und Grafik: aNdy, Musik: Odie, Test: Enigma und Shine.",
+    "en": "OutRun PETSCII is a conversion of the Sega arcade game OutRun (1986) built entirely from the C64's PETSCII block characters. You drive a car along several routes, such as beaches, the autobahn, the Alps or Death Valley, and must finish each section within a time limit. At the fork checkpoint the remaining time is added to the next section; when time runs out the game ends. The faster you drive the more points you earn, collisions cost time and bonus points, and overtaking without touching earns a bonus. The gear shift (low and high gear) is used to accelerate and to slow down in bends.\n\nIt is played with a joystick in port 2. Before the start you choose one of three tunes at the radio and, on a 6581, one of two filter settings. A disk and a tape (TAP) version are included, along with a manual. Model: OutRun (Sega, 1986).\n\nBy Cosine, 2026; code and graphics: aNdy, music: Odie, testing: Enigma and Shine."
+  },
+  "images": {
+    "ss": "images/c1/c1f77ee1c237d284737b0a7fad279e62e425f2e4.png",
+    "sstitle": "images/db/db1621db3bbeb8acfbccb549a87c0125cbcb9060.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 44,
+      "action": "added"
+    }
+  ]
+}

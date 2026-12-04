@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "05a03b62a2dd398dd4043836b78040c7de94fe38",
+  "md5": "f93e863c675ffb4cdb3d36478362b223",
+  "crc32": "5117236f",
+  "size": 47946,
+  "format": "PRG",
+  "files": [
+    "electrician.prg"
+  ],
+  "title": "Electrician",
+  "year": "2026",
+  "publisher": "Kristof D.",
+  "developer": "Kristof D. (K&A plus)",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Electrician ist ein Action-Spiel für den C64. Aus den Angaben zum Trainer des Cracks geht hervor, dass die Spielfigur durch Käfer-Gegner und durch eine Batterie ums Leben kommen kann; mehr ist aus den verfügbaren Quellen nicht belegt.\n\nDas Spiel läuft als einzelne PRG-Datei; die Musik stammt aus „Warrior of Ras II“ von Kaiv (Steven Baumrucker).\n\nVon Kristof D. (K&A plus), 2026; Code und Grafik: Kristof D.",
+  "texts": {
+    "de": "Electrician ist ein Action-Spiel für den C64. Aus den Angaben zum Trainer des Cracks geht hervor, dass die Spielfigur durch Käfer-Gegner und durch eine Batterie ums Leben kommen kann; mehr ist aus den verfügbaren Quellen nicht belegt.\n\nDas Spiel läuft als einzelne PRG-Datei; die Musik stammt aus „Warrior of Ras II“ von Kaiv (Steven Baumrucker).\n\nVon Kristof D. (K&A plus), 2026; Code und Grafik: Kristof D.",
+    "en": "Electrician is an action game for the C64. The cracker's trainer notes show that the player character can be killed by bug enemies and by a battery; nothing more is documented in the available sources.\n\nThe game is a single PRG file; the music is taken from \"Warrior of Ras II\" by Kaiv (Steven Baumrucker).\n\nBy Kristof D. (K&A plus), 2026; code and graphics: Kristof D. (3 December 2026)."
+  },
+  "images": {
+    "ss": "images/49/493d4a510027e3dac0fbe5ff2c61d8fc63a48b33.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 44,
+      "action": "added"
+    }
+  ]
+}
