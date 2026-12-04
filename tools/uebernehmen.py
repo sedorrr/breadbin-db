@@ -108,8 +108,34 @@ def art(g):
     return str(g.get("kind") or "").strip().lower() or "game"
 
 
-def bestand_bleibt(g, alt, ersetzen):
-    """Spiel aus der geprüften ZIP mit der Datei im Repository zusammenführen (alt ohne history)."""
+# Felder, deren Haken nicht mehr galt, weil der Bestand beim Übernehmen anders aussah als beim Prüfen (M4).
+KONFLIKTE = []
+
+
+def bestandswert(alt, f):
+    """Wert eines Feldes im Bestand wie auf der Prüfseite (Bilder als Pfad)."""
+    if f.startswith("bild:"):
+        b = {**(alt.get("images") or {}), **(alt.get("more_images") or {})}
+        return str(b.get(f[5:]) or "")
+    if f == "kind":
+        return art(alt)
+    return wert(alt, f)
+
+
+def bestand_bleibt(g, alt, ersetzen, gesehen=None):
+    """Spiel aus der geprüften ZIP mit der Datei im Repository zusammenführen (alt ohne history).
+
+    `gesehen` ({feld: Wert}, vom Server): Bestandswert, den der Betreiber beim Haken gesehen hat. Sieht der Bestand jetzt
+    anders aus (ein anderer Beitrag hat ihn inzwischen geändert), gilt der Haken nicht – der Bestand bleibt, und das Feld
+    wird gemeldet."""
+    gesehen = gesehen if isinstance(gesehen, dict) else {}
+    gilt = []
+    for f in ersetzen:
+        if f in gesehen and bestandswert(alt, f) != str(gesehen[f]):
+            KONFLIKTE.append(f"{g.get('title') or g.get('sha1')}: {f}")
+        else:
+            gilt.append(f)
+    ersetzen = gilt
     g = {k: v for k, v in g.items() if k in SPIEL_FELDER}
     for f in DATEI_FELDER:
         if f in alt:
@@ -192,11 +218,12 @@ def einspielen(daten, eintrag=None):
             roh = json.loads(inhalt)
             bearbeitet = [str(x).strip()[:100] for x in roh.get("edited_by") or [] if str(x).strip()]
             ersetzen = roh.get("_ersetzen")
+            gesehen = roh.get("_gesehen")
             g = {k: v for k, v in ohne_herkunft(roh).items() if not k.startswith("_")}
             vorher = json.loads(alt) if alt is not None else None
             if vorher is not None:
                 # Ohne `_ersetzen` (ältere Server-Fassung): nichts ersetzen, was im Repository einen Wert hat.
-                g = bestand_bleibt(g, ohne_herkunft(vorher), ersetzen if isinstance(ersetzen, list) else [])
+                g = bestand_bleibt(g, ohne_herkunft(vorher), ersetzen if isinstance(ersetzen, list) else [], gesehen)
             if vorher is not None and ohne_herkunft(vorher) == g:
                 gleich += 1
                 continue  # gleicher Inhalt (nur andere Schreibweise): Datei samt Herkunft im Repository lassen
@@ -252,6 +279,7 @@ def uebernehmen(nr, daten, name="", datum=None):
     eintrag = {"date": datum or datetime.date.today().isoformat(), "by": einsender(name)}
     if nr:
         eintrag["contribution"] = nr
+    KONFLIKTE.clear()
     try:
         neu, geaendert, gleich, bilder = einspielen(daten, eintrag)
     except Exception as e:  # noqa: BLE001
@@ -271,6 +299,11 @@ def uebernehmen(nr, daten, name="", datum=None):
     name = re.sub(r"[\r\n]+", " ", name).strip()[:100]
     titel = f"Beitrag {nr} übernommen: {neu} neue, {geaendert} geänderte Spiele, {bilder} neue Bilder"
     text = titel + (f"\n\nEingesandt von / contributed by: {name}" if name else "")
+    if KONFLIKTE:
+        hinweis = ("Bestand inzwischen geändert, Haken nicht angewandt / stock changed since review, kept: "
+                   + "; ".join(KONFLIKTE[:20]))
+        text += "\n\n" + hinweis
+        zusammenfassung(f"- ⚠ Beitrag {nr}: {hinweis}")
     git("-c", "user.name=Breadbin", "-c", "user.email=breadbin@8bitcavern.de", "commit", "-q", "-m", text)
     zusammenfassung(f"- ✓ {titel}" + (f" ({name})" if name else ""))
     return True
