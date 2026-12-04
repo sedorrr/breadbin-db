@@ -1,6 +1,6 @@
 {
-  "version": "0.9.6",
+  "version": "0.9.7",
   "url": "https://breadbin.8bitcavern.de",
-  "notes_de": "Vor dem Einsenden: Hinweise auf fehlende Beschreibung, Bild oder Art. Dazu alles aus 0.9.5: BMX als Gerät, „Spiel beenden“, Geräte nach IP-Wechsel wiederfinden, VICE mit Diskwechsel und Bildschirmfoto, Demos und Intros, schnellere Suche",
-  "notes_en": "Before submitting: hints on missing description, picture or kind. Plus everything from 0.9.5: BMX as a device, “Stop game”, find devices again after an IP change, VICE disk swap and screenshots, demos and intros, faster search"
+  "notes_de": "Rückmeldung zu Einsendungen: Stand und Nachricht der Prüfenden im Einsende-Dialog. Dazu Genre-Vorschläge, BMX-PRG-Start auch mit „Via disk image“ und „Neu suchen“ ohne gemerkte Kennung",
+  "notes_en": "Feedback on submissions: state and reviewers’ message in the submit dialog. Plus genre suggestions, BMX PRG start with “Via disk image” and “Search again” without a stored ID"
 }
