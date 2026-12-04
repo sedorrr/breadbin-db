@@ -430,7 +430,11 @@ if ($admin) {
   /* Entscheidung */
   .entscheidung { position: sticky; bottom: 0; z-index: 5; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; display: grid; gap: 6px; box-shadow: 0 -4px 14px rgba(0,0,0,.08); }
   .entscheidung .reihe { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-  .entscheidung textarea { flex: 1 1 260px; min-width: 0; }
+  .entscheidung .feld { flex: 1 1 260px; min-width: 0; }
+  .feld { display: grid; gap: 2px; font-weight: 600; font-size: .9em; }
+  .feld .wer { font-weight: normal; color: var(--muted); font-size: .9em; }
+  .feld.intern textarea { border-left: 4px solid var(--line); }
+  .feld.aussen textarea { border-left: 4px solid var(--ok); }
   .entscheidung button { padding: 6px 14px; }
   /* Statistik */
   .zahlen { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; }
@@ -676,7 +680,7 @@ if ($admin) {
       <?php if ($ds['zusammenfassung'] !== ''): ?><div><?= nl2br(h($ds['zusammenfassung'])) ?></div><?php endif ?>
       <?php if ($ds['bericht'] !== ''): ?><a href="<?= h($ds['bericht']) ?>" target="_blank" rel="noopener">Bericht öffnen</a><?php endif ?></div>
     <?php elseif ($neu && $da): ?><p class="meta">Durchsicht durch Claude steht noch aus (läuft stündlich).</p><?php endif ?>
-    <?php if (!empty($rm['beitrag']['kommentar'])): ?><div class="claude"><strong>Dein Kommentar aus dem Bericht:</strong> <?= nl2br(h($rm['beitrag']['kommentar'])) ?></div><?php endif ?>
+    <?php if (!empty($rm['beitrag']['kommentar'])): ?><div class="claude"><strong>Dein Kommentar aus dem Bericht (intern):</strong> <?= nl2br(h($rm['beitrag']['kommentar'])) ?></div><?php endif ?>
     <?php foreach ($erg['probleme'] as $p): ?><p class="bad"><?= h($p) ?></p><?php endforeach ?>
     <?php if ($vp):
         $lz = array_filter($vp['luecken'] ?? []); ?>
@@ -762,7 +766,7 @@ if ($admin) {
           <div class="inhalt">
             <div class="meta"><?= h(implode(' · ', array_filter([$g['developer'] ?? '', implode(', ', $g['genres'] ?? []), $g['players'] ?? '']))) ?><?= isset($ed[$sha1]) && !empty($ed[$sha1]['bearbeitet_von']) ? ' · bearbeitet von ' . h(implode(', ', $ed[$sha1]['bearbeitet_von'])) : '' ?></div>
             <div class="meta">SHA-1 <?= h($sha1) ?></div>
-            <?php if ($rs): ?><div class="claude"><strong><?= !empty($rs['ablehnen']) ? 'Im Bericht: nicht übernehmen' : 'Dein Kommentar aus dem Bericht' ?></strong><?= $rs['kommentar'] !== '' ? ': ' . nl2br(h($rs['kommentar'])) : '' ?></div><?php endif ?>
+            <?php if ($rs): ?><div class="claude"><strong><?= !empty($rs['ablehnen']) ? 'Im Bericht: nicht übernehmen' : 'Dein Kommentar aus dem Bericht (intern)' ?></strong><?= $rs['kommentar'] !== '' ? ': ' . nl2br(h($rs['kommentar'])) : '' ?></div><?php endif ?>
             <?php if ($em): ?><div class="claude <?= h($em['empfehlung']) ?>"><strong>Claude: <?= h(VP_EMPFEHLUNGEN[$em['empfehlung']] ?? '') ?></strong><?= $em['grund'] !== '' ? ' – ' . h($em['grund']) : '' ?></div><?php endif ?>
             <?php if ($hw): ?><ul class="hinweise"><?php foreach ($hw as $x): ?><li class="<?= h($x['stufe']) ?>"><?= h($x['text']) ?></li><?php endforeach ?></ul><?php endif ?>
             <?php if ($art !== 'neu' && ($hk = herkunft_text($stand[$sha1] ?? null)) !== ''): ?>
@@ -864,8 +868,12 @@ if ($admin) {
         <span class="meta">„Annehmen“ übernimmt nur die angehakten, in der bearbeiteten Fassung.</span>
       </div>
       <div class="reihe">
-        <textarea name="notiz" rows="1" placeholder="Interne Notiz (sieht nur ihr)"></textarea>
-        <textarea name="nachricht" rows="1" maxlength="2000" placeholder="Nachricht an den Einsender (erscheint in seinem Breadbin, freiwillig)"></textarea>
+        <label class="feld intern">Interne Notiz <span class="wer">bleibt hier auf der Prüfseite, der Einsender sieht sie nicht</span>
+          <textarea name="notiz" rows="1"></textarea></label>
+        <label class="feld aussen">Nachricht an den Einsender <span class="wer"><?= ($b['schluessel'] ?? '') === ''
+          ? 'kommt nicht an: Beitrag von einer älteren Breadbin-Fassung (vor 0.9.7)'
+          : 'erscheint in seinem Breadbin beim Abruf des Stands (freiwillig)' ?></span>
+          <textarea name="nachricht" rows="1" maxlength="2000"></textarea></label>
         <button name="entscheidung" value="angenommen" class="ok">Annehmen</button>
         <button name="entscheidung" value="abgelehnt" class="bad">Ablehnen</button>
       </div>
@@ -873,12 +881,13 @@ if ($admin) {
   <?php else: ?>
     <form method="post" class="karte" style="display:grid; gap:6px">
       <input type="hidden" name="token" value="<?= h($token) ?>"><input type="hidden" name="id" value="<?= $id ?>">
-      <label class="meta">Nachricht an den Einsender (erscheint in seinem Breadbin)
+      <label class="feld aussen">Nachricht an den Einsender <span class="wer"><?= ($b['schluessel'] ?? '') === ''
+          ? 'kommt nicht an: Beitrag von einer älteren Breadbin-Fassung (vor 0.9.7)'
+          : 'erscheint in seinem Breadbin beim nächsten Abruf des Stands' ?></span>
         <textarea name="nachricht" rows="2" maxlength="2000"><?= h((string)($b['nachricht'] ?? '')) ?></textarea></label>
-      <div><button name="nachricht_aendern" value="1">Nachricht speichern</button>
-        <?php if (($b['schluessel'] ?? '') === ''): ?><span class="meta">Dieser Beitrag kam von einer älteren Breadbin-Fassung – der Einsender sieht keine Rückmeldung.</span><?php endif ?></div>
+      <div><button name="nachricht_aendern" value="1">Nachricht speichern</button></div>
     </form>
-    <p class="karte meta"><?= h($b['status']) ?> am <?= h((string)$b['entschieden']) ?><?= $b['notiz'] !== '' ? ': ' . h($b['notiz']) : '' ?><?= !empty($b['uebernommen']) ? ' · ins Daten-Repository übernommen am ' . h((string)$b['uebernommen']) : ($b['status'] === 'angenommen' ? ' · noch nicht im Daten-Repository' : '') ?></p>
+    <p class="karte meta"><?= h($b['status']) ?> am <?= h((string)$b['entschieden']) ?><?= $b['notiz'] !== '' ? ' · Interne Notiz (nur hier): ' . h($b['notiz']) : '' ?><?= !empty($b['uebernommen']) ? ' · ins Daten-Repository übernommen am ' . h((string)$b['uebernommen']) : ($b['status'] === 'angenommen' ? ' · noch nicht im Daten-Repository' : '') ?></p>
   <?php endif ?>
 <?php endif ?>
 <?php endif ?>
