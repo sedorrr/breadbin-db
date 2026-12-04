@@ -60,6 +60,96 @@ def ohne_herkunft(g):
     return {k: v for k, v in g.items() if k not in ("history", "edited_by")}
 
 
+# „Bestand bleibt“ noch einmal gegen das Repository (die Quelle der Wahrheit): Der Annahme-Server führt gegen den
+# veröffentlichten Stand zusammen, und der kann veraltet sein (zwei Beiträge zum selben Spiel in einem Lauf, Spiegel
+# hängt). Gleiche Regeln wie mit_bestand() in server/lib/beitrag.php; `_ersetzen` (vom Server) nennt die Felder, bei
+# denen die eingereichte Angabe gelten soll.
+VG_FELDER = ["title", "year", "publisher", "developer", "genres", "players", "text_de", "text_en", "screenscraper_id",
+             "kind", "group", "party", "place"]
+BILDARTEN = {"images": ["sstitle", "ss", "box-2D"], "more_images": ["ss2", "ss3", "ss4"]}
+DATEI_FELDER = ["md5", "crc32", "size", "format"]
+SPIEL_FELDER = {"version", "sha1", "md5", "crc32", "size", "format", "files", "screenscraper_id", "title", "year",
+                "publisher", "developer", "genres", "players", "synopsis", "texts", "images", "more_images", "history",
+                "kind", "group", "party", "place", "edited_by"}
+
+
+def texte(g):
+    t = g.get("texts") if isinstance(g.get("texts"), dict) else {}
+    en = str(t.get("en") or "").strip()
+    de = str(t.get("de") or "").strip()
+    if not de:
+        s = str(g.get("synopsis") or "").strip()
+        de = s if s != en else ""
+    return de, en
+
+
+def setze_texte(g, de, en):
+    g.pop("texts", None)
+    g.pop("synopsis", None)
+    if not en:
+        if de:
+            g["synopsis"] = de
+        return g
+    g["texts"] = {"de": de, "en": en} if de else {"en": en}
+    g["synopsis"] = de or en
+    return g
+
+
+def wert(g, f):
+    if f in ("text_de", "text_en"):
+        return texte(g)[0 if f == "text_de" else 1].replace("\r", "")
+    v = g.get(f, "")
+    if isinstance(v, list):
+        v = ", ".join(str(x) for x in v)
+    return str(v if v is not None else "").replace("\r", "").strip()
+
+
+def art(g):
+    return str(g.get("kind") or "").strip().lower() or "game"
+
+
+def bestand_bleibt(g, alt, ersetzen):
+    """Spiel aus der geprüften ZIP mit der Datei im Repository zusammenführen (alt ohne history)."""
+    g = {k: v for k, v in g.items() if k in SPIEL_FELDER}
+    for f in DATEI_FELDER:
+        if f in alt:
+            g[f] = alt[f]
+    namen = list(dict.fromkeys([str(x) for x in alt.get("files") or []] + [str(x) for x in g.get("files") or []]))
+    if namen:
+        g["files"] = namen[:max(10, len(alt.get("files") or []))]
+    if art(alt) != art(g) and "kind" not in ersetzen:
+        g.pop("kind", None)
+        if art(alt) != "game":
+            g["kind"] = alt["kind"]
+    de, en = texte(g)
+    neu_texte = False
+    for f in VG_FELDER:
+        a = wert(alt, f)
+        if f == "kind" or a == "" or a == wert(g, f) or f in ersetzen:
+            continue
+        if f == "text_de":
+            de, neu_texte = a, True
+        elif f == "text_en":
+            en, neu_texte = a, True
+        else:
+            g[f] = alt[f]
+    if neu_texte:
+        g = setze_texte(g, de, en)
+    alt_b = {**(alt.get("images") or {}), **(alt.get("more_images") or {})}
+    neu_b = {**(g.get("images") or {}), **(g.get("more_images") or {})}
+    for feld, arten in BILDARTEN.items():
+        for a_ in arten:
+            a = str(alt_b.get(a_) or "")
+            if not a or a == str(neu_b.get(a_) or "") or f"bild:{a_}" in ersetzen:
+                continue
+            g.setdefault(feld, {})
+            g[feld][a_] = a
+    if art(g) != "game":
+        g.pop("genres", None)
+        g.pop("players", None)
+    return g
+
+
 def json_text(g):
     return (json.dumps(g, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
 
@@ -101,8 +191,12 @@ def einspielen(daten, eintrag=None):
         else:
             roh = json.loads(inhalt)
             bearbeitet = [str(x).strip()[:100] for x in roh.get("edited_by") or [] if str(x).strip()]
-            g = ohne_herkunft(roh)
+            ersetzen = roh.get("_ersetzen")
+            g = {k: v for k, v in ohne_herkunft(roh).items() if not k.startswith("_")}
             vorher = json.loads(alt) if alt is not None else None
+            if vorher is not None:
+                # Ohne `_ersetzen` (ältere Server-Fassung): nichts ersetzen, was im Repository einen Wert hat.
+                g = bestand_bleibt(g, ohne_herkunft(vorher), ersetzen if isinstance(ersetzen, list) else [])
             if vorher is not None and ohne_herkunft(vorher) == g:
                 gleich += 1
                 continue  # gleicher Inhalt (nur andere Schreibweise): Datei samt Herkunft im Repository lassen

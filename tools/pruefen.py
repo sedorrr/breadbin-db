@@ -17,6 +17,10 @@ MAX_IMAGE = 8 * 1024 * 1024
 MAX_JSON = 256 * 1024
 TEXT_FIELDS = ["title", "year", "publisher", "developer", "players", "synopsis"]
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+# Felder einer Spieldatei (wie SharedGame in der App); alles andere zeigt die Prüfseite nicht und gehört nicht hinein.
+GAME_KEYS = {"version", "sha1", "md5", "crc32", "size", "format", "files", "screenscraper_id", "title", "year", "publisher",
+             "developer", "genres", "players", "synopsis", "texts", "images", "more_images", "history", "kind", "group",
+             "party", "place"}
 
 
 def check_history(rel, hist):
@@ -100,6 +104,9 @@ def check_games():
                 bad(rel, f"Pfad passt nicht zur Prüfsumme, erwartet games/{sha1[:2]}/{sha1}.json / path does not match sha1")
             if g.get("version") != 1:
                 bad(rel, "version muss 1 sein / must be 1")
+            fremd = sorted(set(g) - GAME_KEYS)
+            if fremd:
+                bad(rel, f"unbekannte Felder {', '.join(fremd)} / unknown fields")
             if not is_hex(g.get("md5", ""), 32):
                 bad(rel, "md5 fehlt oder ungültig / md5 missing or invalid")
             if not is_hex(g.get("crc32", ""), 8):
