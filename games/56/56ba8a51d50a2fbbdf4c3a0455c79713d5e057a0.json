@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "56ba8a51d50a2fbbdf4c3a0455c79713d5e057a0",
+  "md5": "5a9d8386794f58d47bd47e0bca9c2422",
+  "crc32": "d141d308",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "One more Coin!+2[HF+EX].d64"
+  ],
+  "title": "One More Coin! +2",
+  "year": "2026",
+  "publisher": "Demesos",
+  "developer": "Demesos",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "„One More Coin!“ ist ein Würfelspiel gegen den „Hoarder“, eine Gestalt mit einem Sack voller Münzen. Man würfelt so oft man will: Eine Münze legt eine weitere Münze auf den Stapel der Runde, ein Totenkopf lässt den Stapel dieser Runde verfallen, Punkte bewirken nichts. Nach jedem Wurf entscheidet man, ob man weiterwürfelt („one more coin“) oder aussteigt und den Stapel behält („chicken out“); danach ist der Hoarder an der Reihe. Wer nach drei Runden die meisten Münzen hat, gewinnt.\n\nGewürfelt wird mit Leertaste oder Feuerknopf, aussteigen mit C oder Joystick nach unten.\n\nVon Demesos, 2026.\n\nCrack von Excess und Hokuto Force, 1. Dezember 2026, mit Trainer von Sentinel: Totenkopf beendet die Runde nicht, Totenkopf leert den Stapel nicht.",
+  "texts": {
+    "de": "„One More Coin!“ ist ein Würfelspiel gegen den „Hoarder“, eine Gestalt mit einem Sack voller Münzen. Man würfelt so oft man will: Eine Münze legt eine weitere Münze auf den Stapel der Runde, ein Totenkopf lässt den Stapel dieser Runde verfallen, Punkte bewirken nichts. Nach jedem Wurf entscheidet man, ob man weiterwürfelt („one more coin“) oder aussteigt und den Stapel behält („chicken out“); danach ist der Hoarder an der Reihe. Wer nach drei Runden die meisten Münzen hat, gewinnt.\n\nGewürfelt wird mit Leertaste oder Feuerknopf, aussteigen mit C oder Joystick nach unten.\n\nVon Demesos, 2026.\n\nCrack von Excess und Hokuto Force, 1. Dezember 2026, mit Trainer von Sentinel: Totenkopf beendet die Runde nicht, Totenkopf leert den Stapel nicht.",
+    "en": "\"One More Coin!\" is a dice game against the \"Hoarder\", a figure with a sack full of coins. You roll as often as you like: a coin adds one more coin to the round's stack, a skull loses this round's stack, dots do nothing. After each roll you decide whether to roll again (\"one more coin\") or to stop and keep the stack (\"chicken out\"); then it is the Hoarder's turn. Whoever has the most coins after three rounds wins.\n\nSpace or the fire button rolls the die; C or joystick down chickens out.\n\nBy Demesos, 2026.\n\nCracked by Excess and Hokuto Force, 1 December 2026, with a trainer by Sentinel: skull does not end the round, skull does not clear the stack."
+  },
+  "images": {
+    "ss": "images/8a/8a6cb8721c5712eb8d790547de22d485d3ea4e20.png",
+    "sstitle": "images/7d/7d61b6e5635b5c4d2d4f3968413f0337ffa59899.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 45,
+      "action": "added"
+    }
+  ]
+}

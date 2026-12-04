@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "35785220120433b736419b811149dfd5973a5e6c",
+  "md5": "a5487a7d9495cdb10e6657842ab07dcd",
+  "crc32": "7dd4cf53",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Santa's Workout 6 +3PD [Shadow].d64"
+  ],
+  "title": "Santa's Workout 6: Reindeer Rescue +3PD",
+  "year": "2026",
+  "publisher": "Vector5 Games",
+  "developer": "Vector5 Games",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Der böse Crinchy hat Weihnachtsmanns Rentiere gefangen – nur Rudolph nicht – und alle Weihnachtsgeschenke gestohlen. Als Santa befreit man die Rentiere und sammelt sämtliche Geschenke ein. Das Spiel hat 32 normale Level, 8 Bosslevel und 3 Extralevel. Nach jedem geschafften Level erhält man einen Levelcode für das nächste.\n\nGesteuert wird mit dem Joystick in Port 2. Das Spiel läuft laut Autor nur auf PAL-Systemen richtig.\n\nVon Vector5 Games, 2026.\n\nCrack von Shadow, 1. Dezember 2026: Diskettenfassung (umgesetzt vom Modul, mit DreamLoad-Lader und gepackten Leveln) mit Trainer (unbegrenzte Leben, keine Kollision mit Gegnern, Level überspringen mit der C=-Taste) und Anleitung. Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Der böse Crinchy hat Weihnachtsmanns Rentiere gefangen – nur Rudolph nicht – und alle Weihnachtsgeschenke gestohlen. Als Santa befreit man die Rentiere und sammelt sämtliche Geschenke ein. Das Spiel hat 32 normale Level, 8 Bosslevel und 3 Extralevel. Nach jedem geschafften Level erhält man einen Levelcode für das nächste.\n\nGesteuert wird mit dem Joystick in Port 2. Das Spiel läuft laut Autor nur auf PAL-Systemen richtig.\n\nVon Vector5 Games, 2026.\n\nCrack von Shadow, 1. Dezember 2026: Diskettenfassung (umgesetzt vom Modul, mit DreamLoad-Lader und gepackten Leveln) mit Trainer (unbegrenzte Leben, keine Kollision mit Gegnern, Level überspringen mit der C=-Taste) und Anleitung. Das Original ist ebenfalls in der Datenbank.",
+    "en": "The evil Crinchy has captured Santa's reindeer, except Rudolph, and stolen all the Christmas presents. As Santa you rescue the reindeer and collect all the gifts. The game has 32 normal levels, 8 boss levels and 3 extra levels. After each completed level you receive a level code for the next one.\n\nIt is controlled with a joystick in port 2. According to the author the game runs correctly only on PAL systems.\n\nBy Vector5 Games, 2026.\n\nCracked by Shadow, 1 December 2026: disk version (converted from the cartridge, with the DreamLoad loader and packed levels) with a trainer (unlimited lives, no collision with enemies, level skip with the C= key) and documentation. The original is also in the database."
+  },
+  "images": {
+    "ss": "images/cc/cc6f66cc77899fc70994b7edbcd2a97c4b2d0caa.png",
+    "sstitle": "images/59/59dccab3e1640b0d95c64c573921544ddbfc5995.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 45,
+      "action": "added"
+    }
+  ]
+}

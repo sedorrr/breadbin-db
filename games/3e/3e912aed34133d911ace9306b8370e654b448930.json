@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3e912aed34133d911ace9306b8370e654b448930",
+  "md5": "6bb9d603863fc3928c6babb32fe76a50",
+  "crc32": "6f06cbf2",
+  "size": 37363,
+  "format": "PRG",
+  "files": [
+    "DEAD_AIR+4D-BK.prg"
+  ],
+  "title": "Dead Air +4D",
+  "year": "2026",
+  "publisher": "Retro Reactance",
+  "developer": "Retro Reactance",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "„Dead Air“ ist ein Textabenteuer in einer verwüsteten Welt nach der Apokalypse. Es gehört zum Mailbox-System „Dead Air“ von Retro Reactance, das über Packet Radio, Meshtastic LoRa, Telnet, SSH und IRC läuft; das Abenteuer der Mailbox gibt es zusätzlich auf Diskette für den C64 und den C128. Gespielt wird mit Texteingaben über die Tastatur; HELP zeigt die Befehle, HINT gibt einen Hinweis.\n\nVon Retro Reactance, 2026.\n\nCrack von Bad Karma, 1. Dezember 2026, als einzelne Programmdatei mit Trainer (vier Optionen) und Anleitung. Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "„Dead Air“ ist ein Textabenteuer in einer verwüsteten Welt nach der Apokalypse. Es gehört zum Mailbox-System „Dead Air“ von Retro Reactance, das über Packet Radio, Meshtastic LoRa, Telnet, SSH und IRC läuft; das Abenteuer der Mailbox gibt es zusätzlich auf Diskette für den C64 und den C128. Gespielt wird mit Texteingaben über die Tastatur; HELP zeigt die Befehle, HINT gibt einen Hinweis.\n\nVon Retro Reactance, 2026.\n\nCrack von Bad Karma, 1. Dezember 2026, als einzelne Programmdatei mit Trainer (vier Optionen) und Anleitung. Das Original ist ebenfalls in der Datenbank.",
+    "en": "\"Dead Air\" is a text adventure set in a post-apocalyptic wasteland. It belongs to Retro Reactance's \"Dead Air\" bulletin board system, which runs over packet radio, Meshtastic LoRa, Telnet, SSH and IRC; the board's adventure also comes on disk for the C64 and C128. It is played by typing commands on the keyboard; HELP lists the commands and HINT gives a hint.\n\nBy Retro Reactance, 2026.\n\nCracked by Bad Karma, 1 December 2026, as a single program file with a trainer (four options) and documentation. The original is also in the database."
+  },
+  "images": {
+    "ss": "images/85/85d68653d44ec7784b2107bb073472089553ad24.png",
+    "sstitle": "images/4f/4f20171b93cf41d1cc4779d652a683e5a95f2347.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 45,
+      "action": "added"
+    }
+  ]
+}

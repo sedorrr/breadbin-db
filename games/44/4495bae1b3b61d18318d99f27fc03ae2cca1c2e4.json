@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4495bae1b3b61d18318d99f27fc03ae2cca1c2e4",
+  "md5": "ae95617cd5ba9ea8acf9fa13d7e0e545",
+  "crc32": "efca99cb",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "deadair64.d64"
+  ],
+  "title": "Dead Air",
+  "year": "2026",
+  "publisher": "Retro Reactance",
+  "developer": "Retro Reactance",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "„Dead Air“ ist ein Textabenteuer in einer verwüsteten Welt nach der Apokalypse. Es gehört zum Mailbox-System „Dead Air“ von Retro Reactance, das über Packet Radio, Meshtastic LoRa, Telnet, SSH und IRC läuft; das Abenteuer der Mailbox gibt es zusätzlich auf Diskette für den C64 und den C128. Gespielt wird mit Texteingaben über die Tastatur; HELP zeigt die Befehle, HINT gibt einen Hinweis. Den Text lädt das Spiel von der Diskette nach (auf einer normalen 1541 etwa eine Minute), SAVE und QUIT schreiben den Spielstand als „deadair.sav“ auf die Diskette, sie darf also nicht schreibgeschützt sein.\n\nAuf der Diskette liegt außerdem das Terminalprogramm „term“, mit dem man über ein WLAN-Modem am Userport, ein Hayes-Modem oder ein SwiftLink-/Turbo232-Modul eine Mailbox anwählen kann.\n\nVon Retro Reactance, 2026.",
+  "texts": {
+    "de": "„Dead Air“ ist ein Textabenteuer in einer verwüsteten Welt nach der Apokalypse. Es gehört zum Mailbox-System „Dead Air“ von Retro Reactance, das über Packet Radio, Meshtastic LoRa, Telnet, SSH und IRC läuft; das Abenteuer der Mailbox gibt es zusätzlich auf Diskette für den C64 und den C128. Gespielt wird mit Texteingaben über die Tastatur; HELP zeigt die Befehle, HINT gibt einen Hinweis. Den Text lädt das Spiel von der Diskette nach (auf einer normalen 1541 etwa eine Minute), SAVE und QUIT schreiben den Spielstand als „deadair.sav“ auf die Diskette, sie darf also nicht schreibgeschützt sein.\n\nAuf der Diskette liegt außerdem das Terminalprogramm „term“, mit dem man über ein WLAN-Modem am Userport, ein Hayes-Modem oder ein SwiftLink-/Turbo232-Modul eine Mailbox anwählen kann.\n\nVon Retro Reactance, 2026.",
+    "en": "\"Dead Air\" is a text adventure set in a post-apocalyptic wasteland. It belongs to Retro Reactance's \"Dead Air\" bulletin board system, which runs over packet radio, Meshtastic LoRa, Telnet, SSH and IRC; the board's adventure also comes on disk for the C64 and C128. It is played by typing commands on the keyboard; HELP lists the commands and HINT gives a hint. The game loads its text from the disk (about a minute on a stock 1541), and SAVE and QUIT write the game state to the disk as \"deadair.sav\", so it must not be write-protected.\n\nThe disk also holds the terminal program \"term\", which can dial a bulletin board through a WiFi modem on the user port, a Hayes modem or a SwiftLink/Turbo232 cartridge.\n\nBy Retro Reactance, 2026."
+  },
+  "images": {
+    "ss": "images/85/85d68653d44ec7784b2107bb073472089553ad24.png",
+    "sstitle": "images/4f/4f20171b93cf41d1cc4779d652a683e5a95f2347.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 45,
+      "action": "added"
+    }
+  ]
+}

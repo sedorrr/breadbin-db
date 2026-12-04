@@ -9,17 +9,17 @@
     "Galaga v1.09 +5D.d64"
   ],
   "title": "Galaga V1.09 +5D",
-  "year": "2026",
+  "year": "2021",
   "publisher": "Arlasoft",
   "developer": "Arlasoft",
   "genres": [
     "Shoot'em Up / Vertikal"
   ],
   "players": "1-2",
-  "synopsis": "„Galaga“ ist eine Umsetzung des Arcade-Klassikers von Namco für den C64: Man steuert ein Raumschiff am unteren Bildrand und schießt Wellen angreifender Außerirdischer ab, die in Formationen einfliegen und im Sturzflug angreifen. Die Version „V1.09“ ist eine spätere Ausgabe der C64-Umsetzung von Arlasoft, die auf itch.io veröffentlicht wird.\n\nGespielt wird mit dem Joystick, ein Zweispielermodus ist vorhanden; die Highscores werden in der Datei „galscores“ auf der Diskette gespeichert.\n\nVon Arlasoft, 2026 (V1.09).\n\nCrack von Cracker Force Nijmegen, 29. November 2026, mit Trainer (fünf Optionen) und Anleitung.",
+  "synopsis": "„Galaga“ ist eine Umsetzung des Arcade-Klassikers von Namco für den C64: Man steuert ein Raumschiff am unteren Bildrand und schießt Wellen angreifender Außerirdischer ab, die in Formationen einfliegen und im Sturzflug angreifen. Die Version „V1.09“ ist eine spätere Ausgabe der C64-Umsetzung von Arlasoft, die auf itch.io veröffentlicht wird.\n\nGespielt wird mit dem Joystick, ein Zweispielermodus ist vorhanden; die Highscores werden in der Datei „galscores“ auf der Diskette gespeichert.\n\nVon Arlasoft, 2021–2026 (V1.09).\n\nCrack von Cracker Force Nijmegen, 29. November 2026, mit Trainer (fünf Optionen) und Anleitung.",
   "texts": {
-    "de": "„Galaga“ ist eine Umsetzung des Arcade-Klassikers von Namco für den C64: Man steuert ein Raumschiff am unteren Bildrand und schießt Wellen angreifender Außerirdischer ab, die in Formationen einfliegen und im Sturzflug angreifen. Die Version „V1.09“ ist eine spätere Ausgabe der C64-Umsetzung von Arlasoft, die auf itch.io veröffentlicht wird.\n\nGespielt wird mit dem Joystick, ein Zweispielermodus ist vorhanden; die Highscores werden in der Datei „galscores“ auf der Diskette gespeichert.\n\nVon Arlasoft, 2026 (V1.09).\n\nCrack von Cracker Force Nijmegen, 29. November 2026, mit Trainer (fünf Optionen) und Anleitung.",
-    "en": "\"Galaga\" is a conversion of Namco's arcade classic for the C64: you control a spaceship at the bottom of the screen and shoot down waves of attacking aliens that fly in in formations and dive at you. Version \"V1.09\" is a later release of Arlasoft's C64 conversion, which is published on itch.io (the latest version found there was V1.06).\n\nIt is played with a joystick and has a two-player mode; the high scores are stored in the file \"galscores\" on the disk.\n\nBy Arlasoft, 2026 (V1.09).\n\nCrack by Cracker Force Nijmegen, 29 November 2026, with a trainer (five options) and documentation."
+    "de": "„Galaga“ ist eine Umsetzung des Arcade-Klassikers von Namco für den C64: Man steuert ein Raumschiff am unteren Bildrand und schießt Wellen angreifender Außerirdischer ab, die in Formationen einfliegen und im Sturzflug angreifen. Die Version „V1.09“ ist eine spätere Ausgabe der C64-Umsetzung von Arlasoft, die auf itch.io veröffentlicht wird.\n\nGespielt wird mit dem Joystick, ein Zweispielermodus ist vorhanden; die Highscores werden in der Datei „galscores“ auf der Diskette gespeichert.\n\nVon Arlasoft, 2021–2026 (V1.09).\n\nCrack von Cracker Force Nijmegen, 29. November 2026, mit Trainer (fünf Optionen) und Anleitung.",
+    "en": "\"Galaga\" is a conversion of Namco's arcade classic for the C64: you control a spaceship at the bottom of the screen and shoot down waves of attacking aliens that fly in in formations and dive at you. Version \"V1.09\" is a later release of Arlasoft's C64 conversion, which is published on itch.io.\n\nIt is played with a joystick and has a two-player mode; the high scores are stored in the file \"galscores\" on the disk.\n\nBy Arlasoft, 2021–2026 (V1.09).\n\nCrack by Cracker Force Nijmegen, 29 November 2026, with a trainer (five options) and documentation."
   },
   "images": {
     "ss": "images/15/15277ebe008a5fa51c1b345c5e4c662071ddc694.png",
@@ -31,6 +31,12 @@
       "by": "Breadbin",
       "contribution": 44,
       "action": "added"
+    },
+    {
+      "date": "2026-12-04",
+      "by": "Breadbin",
+      "contribution": 45,
+      "action": "changed"
     }
   ]
 }
