@@ -190,6 +190,29 @@ function mit_bestand(array $g, ?array $alt, array $ersetzen = []): array
     return $g;
 }
 
+/**
+ * Felder, die der Betreiber ersetzen kann: Bestand hat einen Wert, die eingereichte Fassung ($roh, schon mit
+ * Bearbeitungen) weicht ab. [feld => [Bezeichnung, bisher, eingereicht]], Bilder als „bild:<art>“ (Werte = Pfade).
+ */
+function ersetzbare_felder(array $roh, ?array $alt): array
+{
+    if ($alt === null) {
+        return [];
+    }
+    $aus = [];
+    foreach (vergleiche($roh, $alt)['felder'] as $f => [$a, $n]) {
+        if ($a !== '') {
+            $aus[$f] = [VG_FELDER[$f], $a, $n];
+        }
+    }
+    foreach (vergleiche($roh, $alt)['bilder'] as $art => [$a, $n]) {
+        if ($a !== '') {
+            $aus['bild:' . $art] = [VG_BILDARTEN[$art], $a, $n];
+        }
+    }
+    return $aus;
+}
+
 /** Bearbeitete und mit dem Bestand zusammengeführte Fassung eines Spiels – so, wie „Annehmen“ es übernimmt. */
 function fassung(array $orig, ?array $edit, ?array $alt, array $ersetzen = []): array
 {

@@ -169,6 +169,27 @@ if ($admin) {
         echo json_encode(['ok' => $ok]);
         exit;
     }
+    // Haken „Änderungen übernehmen“ in der Spielzeile: alle ersetzbaren Felder eines Spiels auf einmal (an/aus)
+    if (isset($_POST['ersetzen_alle'], $_POST['id'], $_POST['sha1']) && hash_equals($token, (string)($_POST['token'] ?? ''))) {
+        $b = beitrag((int)$_POST['id']);
+        $sha1 = (string)$_POST['sha1'];
+        $ok = false;
+        $felder = [];
+        if ($b && $b['status'] === 'neu' && preg_match('/^[0-9a-f]{40}$/', $sha1) && is_file($c['daten_dir'] . '/' . $b['datei'])) {
+            $erg0 = pruefe_beitrag($c['daten_dir'] . '/' . $b['datei']);
+            if (isset($erg0['spiele'][$sha1])) {
+                $felder = array_keys(ersetzbare_felder(mit_edits($erg0['spiele'][$sha1], edits($c, $b)[$sha1] ?? null),
+                    (stand_spiele($c) ?? [])[$sha1] ?? null));
+                $ers = ersetzen($c, $b);
+                $ers[$sha1] = $_POST['ersetzen_alle'] === 'ja' ? $felder : [];
+                ersetzen_speichern($c, $b, $ers);
+                $ok = true;
+            }
+        }
+        header('Content-Type: application/json; charset=utf-8');
+        echo json_encode(['ok' => $ok, 'felder' => $_POST['ersetzen_alle'] === 'ja' ? $felder : []]);
+        exit;
+    }
     // „Texte für alle ohne Beschreibung“: Aufträge für alle Spiele eines Beitrags ohne deutschen und englischen Text
     if (isset($_POST['textauftrag_alle'], $_POST['id']) && hash_equals($token, (string)($_POST['token'] ?? ''))) {
         $b = beitrag((int)$_POST['id']);
@@ -307,6 +328,7 @@ function beitrag_daten(array $c, array $b, ?array $stand, bool $voll): array
         $rs = $rm['spiele'][$sha1] ?? null;
         $info[$sha1] = [
             'g' => $g, 'roh' => $roh, 'art' => $art, 'hw' => $hw,
+            'ersetzbar' => ersetzbare_felder($roh, $stand[$sha1] ?? null),
             'rot' => (int)($stufen['rot'] ?? 0), 'gelb' => (int)($stufen['gelb'] ?? 0),
             'em' => $em, 'rs' => $rs,
             'ohne_text' => texte($g) === ['', ''],
@@ -904,6 +926,23 @@ if ($admin) {
           </div>
         </details>
         <div class="ctext">
+          <?php if ($neu && $i['ersetzbar']):
+              $kurz = function (string $f, string $w, bool $neuW = false): string {
+                  if (str_starts_with($f, 'bild:')) { return $w === '' ? '(fällt weg)' : ($neuW ? 'anderes Bild' : 'Bild'); }
+                  if ($w === '') { return '(leer)'; }
+                  $w = preg_replace('/\s+/', ' ', $w);
+                  return mb_strlen($w) > 60 ? mb_substr($w, 0, 57) . '…' : $w;
+              };
+              $tipZeilen = [];
+              foreach ($i['ersetzbar'] as $f => [$lab, $a, $nw]) {
+                  $tipZeilen[] = $lab . ': ' . $kurz($f, $a) . ' → ' . $kurz($f, $nw, true);
+              }
+              $ersS = $ers[$sha1] ?? [];
+              $alleAn = !array_diff(array_keys($i['ersetzbar']), $ersS);
+              $teils = !$alleAn && array_intersect(array_keys($i['ersetzbar']), $ersS); ?>
+            <label class="cersetzen-alle-l" title="<?= h("Eingereicht statt Bestand übernehmen:\n" . implode("\n", $tipZeilen)) ?>"><input type="checkbox" class="cersetzen-alle" data-id="<?= $id ?>" data-sha1="<?= h($sha1) ?>" <?= $alleAn ? 'checked' : '' ?> <?= $teils ? 'data-teils="1"' : '' ?>> Änderungen übernehmen (<?= count($i['ersetzbar']) ?>)</label>
+            <span class="st"><?= $alleAn ? 'ersetzt Bestand' : ($teils ? 'teilweise' : 'Bestand bleibt') ?></span>
+          <?php endif ?>
           <?php if ($neu && ($i['ohne_text'] || $i['luecke'])):
               [$tde0, $ten0] = texte($g);
               $was = $i['ohne_text'] ? 'Text von Claude' : ($tde0 === '' ? 'Übersetzung DE' : 'Übersetzung EN');
@@ -970,6 +1009,25 @@ document.querySelectorAll('.cbeitrag').forEach(cb => cb.addEventListener('change
     const za = document.getElementById('z-auftrag'); if (za) za.textContent = j.auftraege;
   } catch { cb.checked = !wert; st.className = 'st bad'; st.textContent = 'nicht gespeichert'; }
 }));
+// Spielzeile: „Änderungen übernehmen“ – alle Feld-Haken des Spiels auf einmal
+document.querySelectorAll('.cersetzen-alle').forEach(cb => {
+  if (cb.dataset.teils) cb.indeterminate = true;
+  cb.addEventListener('change', async () => {
+    const st = cb.closest('.ctext').querySelector('.st'); const wert = cb.checked;
+    const fd = new FormData();
+    fd.append('token', <?= json_encode($token) ?>); fd.append('id', cb.dataset.id); fd.append('sha1', cb.dataset.sha1);
+    fd.append('ersetzen_alle', wert ? 'ja' : 'weg');
+    st.className = 'st'; st.textContent = 'speichert …';
+    try {
+      const j = await (await fetch('./', { method: 'POST', body: fd, credentials: 'same-origin' })).json();
+      if (!j.ok) throw new Error();
+      st.textContent = wert ? 'ersetzt Bestand ✓' : 'Bestand bleibt ✓';
+      document.querySelectorAll('.cersetzen[data-sha1="' + cb.dataset.sha1 + '"]').forEach(x => {
+        x.checked = wert; const s2 = x.closest('td').querySelector('.st'); if (s2) s2.textContent = wert ? 'ersetzt Bestand' : 'Bestand bleibt';
+      });
+    } catch { cb.checked = !wert; st.className = 'st bad'; st.textContent = 'nicht gespeichert'; }
+  });
+});
 // Unterschiedstabelle: Haken „eingereicht übernehmen“ je Feld sofort speichern
 document.querySelectorAll('.cersetzen').forEach(cb => cb.addEventListener('change', async () => {
   const st = cb.closest('td').querySelector('.st'); const wert = cb.checked;
@@ -981,6 +1039,13 @@ document.querySelectorAll('.cersetzen').forEach(cb => cb.addEventListener('chang
     const j = await (await fetch('./', { method: 'POST', body: fd, credentials: 'same-origin' })).json();
     if (!j.ok) throw new Error();
     st.textContent = wert ? 'ersetzt Bestand ✓' : 'Bestand bleibt ✓';
+    const alle = document.querySelector('.cersetzen-alle[data-sha1="' + cb.dataset.sha1 + '"]');
+    if (alle) {
+      const fs = [...document.querySelectorAll('.cersetzen[data-sha1="' + cb.dataset.sha1 + '"]')];
+      const an = fs.filter(x => x.checked).length;
+      alle.checked = an === fs.length; alle.indeterminate = an > 0 && an < fs.length;
+      alle.closest('.ctext').querySelector('.st').textContent = an === fs.length ? 'ersetzt Bestand' : (an ? 'teilweise' : 'Bestand bleibt');
+    }
   } catch { cb.checked = !wert; st.className = 'st bad'; st.textContent = 'nicht gespeichert'; }
 }));
 </script><?php endif ?>
