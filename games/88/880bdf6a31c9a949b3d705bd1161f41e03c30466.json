@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "sha1": "880bdf6a31c9a949b3d705bd1161f41e03c30466",
+  "md5": "24318179a7c168dd681374ee9689443c",
+  "crc32": "a5bb206d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Burnin Rubber + (Colosoftware)[cr cmm].d64"
+  ],
+  "title": "Burnin' Rubber",
+  "year": "1983",
+  "publisher": "Colosoftware",
+  "genres": [
+    "Rennen",
+    "Vertikal"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/74/7429f6e5bf80312fe428f95ed615f8453f5ae5fb.png",
+    "sstitle": "images/98/98dcbba0b401ddc2dbe6fc12463741db1821297f.png"
+  },
+  "more_images": {
+    "ss2": "images/33/33ad3f239111e7526cbb250e6409da02d00f1f10.png",
+    "ss3": "images/30/30deaec4639e7a019638f8d3f6433259fa2dab19.png",
+    "ss4": "images/e0/e09fae4b163433448ec7791e2b44f35acd9a9ab5.png"
+  },
+  "texts": {
+    "de": "Rennspiel aus der Vogelperspektive nach dem Vorbild des Spielautomaten Burnin' Rubber (Bump 'n' Jump). Man fährt eine senkrecht scrollende Straße entlang, rammt andere Wagen in die Leitplanken und springt mit dem eigenen Wagen über Hindernisse und über Lücken in der Fahrbahn. Für jeden zerstörten Gegner gibt es Punkte. Erschienen 1983 bei Colosoftware.",
+    "en": "An overhead racing game modelled on the arcade game Burnin' Rubber (Bump 'n' Jump). You drive along a vertically scrolling road, ram other cars into the barriers and make your own car jump over obstacles and gaps in the road. Points are awarded for every opponent destroyed. Published by Colosoftware in 1983."
+  },
+  "synopsis": "Rennspiel aus der Vogelperspektive nach dem Vorbild des Spielautomaten Burnin' Rubber (Bump 'n' Jump). Man fährt eine senkrecht scrollende Straße entlang, rammt andere Wagen in die Leitplanken und springt mit dem eigenen Wagen über Hindernisse und über Lücken in der Fahrbahn. Für jeden zerstörten Gegner gibt es Punkte. Erschienen 1983 bei Colosoftware.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

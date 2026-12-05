@@ -20,12 +20,26 @@
     "ss": "images/ca/ca3051b95fea0d927508b05bdd9fcf78428252a3.png",
     "sstitle": "images/5a/5ae237ad9ec31abd1dbd9e17d26b8d4e1639d6d4.png"
   },
+  "texts": {
+    "de": "Geländerennen. Man wählt einen von vier Geländewagen, rüstet ihn im Laden mit Reifen, Winde, Zusatztank, Ersatzteilen und Vorräten aus und tritt auf einer von vier Strecken an: Baja, Death Valley, Georgia und Michigan mit Wüste, Schlamm oder Schnee. Das Rennen sieht man von hinten; man weicht Felsen, Baumstämmen und Gegnern aus und muss Sprit und Schäden im Blick behalten. Unterwegs kann man anhalten und reparieren. Erschienen 1988 bei Epyx.",
+    "en": "An off-road race. You choose one of four trucks, equip it in the shop with tyres, winch, extra fuel tank, spare parts and supplies and compete on one of four courses: Baja, Death Valley, Georgia and Michigan, with desert, mud or snow. The race is seen from behind; you avoid rocks, logs and opponents and have to keep an eye on fuel and damage. You can stop along the way to make repairs. Published by Epyx in 1988."
+  },
+  "synopsis": "Geländerennen. Man wählt einen von vier Geländewagen, rüstet ihn im Laden mit Reifen, Winde, Zusatztank, Ersatzteilen und Vorräten aus und tritt auf einer von vier Strecken an: Baja, Death Valley, Georgia und Michigan mit Wüste, Schlamm oder Schnee. Das Rennen sieht man von hinten; man weicht Felsen, Baumstämmen und Gegnern aus und muss Sprit und Schäden im Blick behalten. Unterwegs kann man anhalten und reparieren. Erschienen 1988 bei Epyx.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

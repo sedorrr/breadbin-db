@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "sha1": "bb89880062d36dd09f34e4b0b20a28a9d1ce5b79",
+  "md5": "37a5218f9ec307d83a60cc47a8e58773",
+  "crc32": "f7ea604e",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "CC64_Chess_V1.01_+D_(2-in-1_Version)_LAXITY.d64"
+  ],
+  "title": "cc65 Chess",
+  "year": "2014",
+  "publisher": "Public Domain",
+  "developer": "Stefan Wessels",
+  "genres": [
+    "Brettspiele",
+    "Schach"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/8c/8c064ff482132c395a5a7becf93d4e802f7a5a34.png",
+    "sstitle": "images/99/990328dfa4ff01681f0dd3dd9b77d4aabba33341.png"
+  },
+  "more_images": {
+    "ss2": "images/df/df706c3dda33db0fd1c3d2a0c1404d085aa03220.png"
+  },
+  "texts": {
+    "de": "Schachprogramm, das in C geschrieben und mit dem Compiler cc65 für den C64 übersetzt wurde. Man spielt gegen den Computer in mehreren Spielstärken oder zu zweit am selben Gerät; Züge lassen sich zurücknehmen. Das Spiel von Stefan Wessels erschien 2014 als freie Software. Diese Fassung (V1.01) stammt von Laxity.",
+    "en": "A chess program written in C and compiled for the C64 with the cc65 compiler. You play against the computer at several skill levels or with two players on the same machine; moves can be taken back. The game by Stefan Wessels was released as free software in 2014. This release (V1.01) is by Laxity."
+  },
+  "synopsis": "Schachprogramm, das in C geschrieben und mit dem Compiler cc65 für den C64 übersetzt wurde. Man spielt gegen den Computer in mehreren Spielstärken oder zu zweit am selben Gerät; Züge lassen sich zurücknehmen. Das Spiel von Stefan Wessels erschien 2014 als freie Software. Diese Fassung (V1.01) stammt von Laxity.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

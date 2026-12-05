@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "cd220f947b1dd411f626e1010b54bf7ea5ac34db",
+  "md5": "b9fd9e097410d4b864dbf93063a6d14f",
+  "crc32": "ad11f450",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "BundesligaManagerv2.5-ANGELS.d64"
+  ],
+  "title": "Bundesliga Manager v2.5",
+  "year": "2000",
+  "publisher": "Not Published",
+  "genres": [
+    "Sport",
+    "Football / Soccer (Manager)"
+  ],
+  "players": "1-4",
+  "images": {
+    "ss": "images/5c/5c16b9090b469c0e73fdba0af5947655afe6358d.png",
+    "sstitle": "images/4c/4cb3638c24abcd969b33a86bc9b05604e7cb7250.png"
+  },
+  "texts": {
+    "de": "Fußballmanager für einen bis vier Spieler, die je einen Verein führen; Grundlage ist der Bundesliga Manager von Software 2000 (laut Titelbild 1991). Die Fassung 2.5 wurde 1998 bis 2000 von Black (Angels) überarbeitet, mit Fehlerkorrekturen und Übersetzung; sie erschien 2000 bei Angels.",
+    "en": "A football management game for one to four players, each running a club; it is based on Bundesliga Manager by Software 2000 (1991 according to the title screen). Version 2.5 was reworked by Black (Angels) from 1998 to 2000, with bug fixes and a translation; it was released by Angels in 2000."
+  },
+  "synopsis": "Fußballmanager für einen bis vier Spieler, die je einen Verein führen; Grundlage ist der Bundesliga Manager von Software 2000 (laut Titelbild 1991). Die Fassung 2.5 wurde 1998 bis 2000 von Black (Angels) überarbeitet, mit Fehlerkorrekturen und Übersetzung; sie erschien 2000 bei Angels.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

@@ -20,12 +20,26 @@
     "ss": "images/10/10b569c1d4f803e8bee632eaa02b6582c5477028.png",
     "sstitle": "images/2b/2bebfdfc5671ddcccdcf989efd6afeb8c29fd65f.png"
   },
+  "texts": {
+    "de": "Plattformspiel. Als Geist sucht man seine eigenen Knochen: Man steigt durch die Ebenen hinab, sammelt Knochenhaufen ein und weicht Gegnern und Fallen aus. Erschienen 1984 bei Interceptor Software, geschrieben von Lee Braine. Diese Fassung stammt von Nostalgia.",
+    "en": "A platform game. As a ghost you search for your own bones: you descend through the levels, collect piles of bones and avoid enemies and booby traps. Published by Interceptor Software in 1984, written by Lee Braine. This release is by Nostalgia."
+  },
+  "synopsis": "Plattformspiel. Als Geist sucht man seine eigenen Knochen: Man steigt durch die Ebenen hinab, sammelt Knochenhaufen ein und weicht Gegnern und Fallen aus. Erschienen 1984 bei Interceptor Software, geschrieben von Lee Braine. Diese Fassung stammt von Nostalgia.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

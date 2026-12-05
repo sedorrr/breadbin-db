@@ -20,12 +20,26 @@
     "ss": "images/c1/c178644403226dd1db1d63c7638b02dca89577bb.png",
     "sstitle": "images/96/9667b1788e03f4251eb69f09d3da51a6a349d3c8.png"
   },
+  "texts": {
+    "de": "Flugkampfsimulation. Aus dem Cockpit eines Kampfjets wehrt man eine Invasion ab und bekämpft feindliche Flugzeuge, Hubschrauber, Panzer und zuletzt die Landungsflotte. Vor dem Start wählt man Bewaffnung, Schwierigkeitsgrad sowie Tag, Nacht oder Winter. Getankt wird in der Luft an einem Tankflugzeug, gelandet auf den eigenen Stützpunkten; eine Karte zeigt die Lage. Zu zweit kann ein Spieler fliegen und der andere die Waffen bedienen. Erschienen 1985 bei Cascade Games.",
+    "en": "An air combat simulation. From the cockpit of a jet fighter you repel an invasion and take on enemy aircraft, helicopters, tanks and finally the landing fleet. Before take-off you choose weapons, difficulty and day, night or winter conditions. Refuelling is done in mid-air from a tanker, landing at your own bases; a map shows the situation. With two players, one can fly while the other operates the weapons. Published by Cascade Games in 1985."
+  },
+  "synopsis": "Flugkampfsimulation. Aus dem Cockpit eines Kampfjets wehrt man eine Invasion ab und bekämpft feindliche Flugzeuge, Hubschrauber, Panzer und zuletzt die Landungsflotte. Vor dem Start wählt man Bewaffnung, Schwierigkeitsgrad sowie Tag, Nacht oder Winter. Getankt wird in der Luft an einem Tankflugzeug, gelandet auf den eigenen Stützpunkten; eine Karte zeigt die Lage. Zu zweit kann ein Spieler fliegen und der andere die Waffen bedienen. Erschienen 1985 bei Cascade Games.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

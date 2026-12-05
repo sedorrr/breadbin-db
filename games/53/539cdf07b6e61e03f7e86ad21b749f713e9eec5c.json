@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "539cdf07b6e61e03f7e86ad21b749f713e9eec5c",
+  "md5": "1728070cda5c4d9d6722a399932d4e70",
+  "crc32": "9de2af60",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "c64anabalt+D_[SalesVersion]_ONSLAUGHT.d64"
+  ],
+  "title": "C64anabalt",
+  "year": "2012",
+  "publisher": "RGCD",
+  "genres": [
+    "Arcade",
+    "Verschiedenes"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/df/df7cadfbb37cba3be6940a3fe6ced897676ae68a.png",
+    "sstitle": "images/5f/5fad5f25f81975055a9b86728fbcdc397bf34ddc.png"
+  },
+  "more_images": {
+    "ss2": "images/2e/2e768fa11e93949ea9615bc84049e0b6de1eac65.png"
+  },
+  "texts": {
+    "de": "C64-Umsetzung des Endlos-Laufspiels Canabalt von Adam Saltsman. Eine Figur rennt von selbst immer schneller über die Dächer einer zerfallenden Stadt; der Spieler hat nur einen Knopf zum Springen. Man springt über Lücken zwischen den Häusern, durch Fenster und über Hindernisse, die das Tempo bremsen. Gewertet wird die zurückgelegte Strecke. Programmiert von Paul Koller, erschienen 2012 als Modul bei RGCD. Diese Fassung der Verkaufsversion stammt von Onslaught.",
+    "en": "A C64 conversion of Adam Saltsman's endless runner Canabalt. A character runs by itself, ever faster, across the rooftops of a crumbling city; the player has just one button for jumping. You leap gaps between buildings, crash through windows and clear obstacles that slow you down. The score is the distance covered. Programmed by Paul Koller, released on cartridge by RGCD in 2012. This release of the sales version is by Onslaught."
+  },
+  "synopsis": "C64-Umsetzung des Endlos-Laufspiels Canabalt von Adam Saltsman. Eine Figur rennt von selbst immer schneller über die Dächer einer zerfallenden Stadt; der Spieler hat nur einen Knopf zum Springen. Man springt über Lücken zwischen den Häusern, durch Fenster und über Hindernisse, die das Tempo bremsen. Gewertet wird die zurückgelegte Strecke. Programmiert von Paul Koller, erschienen 2012 als Modul bei RGCD. Diese Fassung der Verkaufsversion stammt von Onslaught.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

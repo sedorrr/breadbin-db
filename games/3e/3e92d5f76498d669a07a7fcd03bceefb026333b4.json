@@ -20,12 +20,26 @@
     "ss": "images/fa/fa5971ee8d3dd3288ce249bd7ddf3ffd871a2f00.png",
     "sstitle": "images/70/70db6601334f0a7922a64d06a80a14064f492517.png"
   },
+  "texts": {
+    "de": "Abenteuerspiel nach den Büchern von Lewis Carroll. Alice fällt in den Kaninchenbau und erkundet das Wunderland in seitlicher Ansicht, klettert, springt und spricht mit den Figuren der Vorlage. Über Menüs wählt man, was Alice sagt oder tut, sammelt Gegenstände und tauscht sie ein, um weiterzukommen. Das Spiel nutzt dieselbe Technik wie Below the Root. Erschienen 1985 bei Windham Classics; Entwurf: Dale Disharoon.",
+    "en": "An adventure game based on the books by Lewis Carroll. Alice falls down the rabbit hole and explores Wonderland in a side view, climbing, jumping and talking to the characters of the original. Menus let you choose what Alice says or does; you collect objects and trade them to make progress. The game uses the same technology as Below the Root. Published by Windham Classics in 1985; design: Dale Disharoon."
+  },
+  "synopsis": "Abenteuerspiel nach den Büchern von Lewis Carroll. Alice fällt in den Kaninchenbau und erkundet das Wunderland in seitlicher Ansicht, klettert, springt und spricht mit den Figuren der Vorlage. Über Menüs wählt man, was Alice sagt oder tut, sammelt Gegenstände und tauscht sie ein, um weiterzukommen. Das Spiel nutzt dieselbe Technik wie Below the Root. Erschienen 1985 bei Windham Classics; Entwurf: Dale Disharoon.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

@@ -20,12 +20,26 @@
     "ss": "images/8b/8b6a5cd883e827dd3ac403d11969fd9fad5cd164.png",
     "sstitle": "images/0f/0fb06a698e8cd41be52e8887d5f79f1e6ab129ed.png"
   },
+  "texts": {
+    "de": "Umsetzung des Taito-Spielautomaten. Mit dem Schläger Vaus hält man einen Ball im Spiel und räumt damit in 33 Runden Mauern aus farbigen Steinen ab; manche Steine brauchen mehrere Treffer, andere sind unzerstörbar. Herabfallende Kapseln verbreitern den Schläger, lassen ihn schießen, den Ball fangen, verlangsamen oder teilen ihn in drei. Am Ende wartet der Gegner Doh. Steuerung mit Joystick, Paddle oder Maus. C64-Fassung von Imagine, 1987; Musik: Martin Galway.",
+    "en": "A conversion of the Taito arcade game. With the Vaus bat you keep a ball in play and use it to clear walls of coloured bricks over 33 rounds; some bricks need several hits, others are indestructible. Falling capsules widen the bat, let it shoot, catch the ball, slow it down or split it into three. The enemy Doh waits at the end. Controlled by joystick, paddle or mouse. C64 version by Imagine, 1987; music: Martin Galway."
+  },
+  "synopsis": "Umsetzung des Taito-Spielautomaten. Mit dem Schläger Vaus hält man einen Ball im Spiel und räumt damit in 33 Runden Mauern aus farbigen Steinen ab; manche Steine brauchen mehrere Treffer, andere sind unzerstörbar. Herabfallende Kapseln verbreitern den Schläger, lassen ihn schießen, den Ball fangen, verlangsamen oder teilen ihn in drei. Am Ende wartet der Gegner Doh. Steuerung mit Joystick, Paddle oder Maus. C64-Fassung von Imagine, 1987; Musik: Martin Galway.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

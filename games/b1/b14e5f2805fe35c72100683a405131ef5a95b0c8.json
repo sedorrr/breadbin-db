@@ -19,12 +19,26 @@
     "ss": "images/ed/ed05308e6073cab2a67c60011f2dfb60af5d33e4.png",
     "sstitle": "images/72/721eda882358e2d04f702df0a9bff03a18a619da.png"
   },
+  "texts": {
+    "de": "Umsetzung des Sega-Spielautomaten. Der Junge Tom-Tom läuft durch Wälder, Höhlen und über Wolken, um seine Freundin Tanya zu retten. Er wirft Steinbeile auf Schnecken, Frösche und andere Gegner, springt über Feuer und Felsen und findet in Eiern Extras wie das Skateboard. Die Lebensenergie nimmt ständig ab und wird durch eingesammeltes Obst aufgefüllt. Jedes der Gebiete endet mit einem Wächter. C64-Fassung von Activision, 1987.",
+    "en": "A conversion of the Sega arcade game. The boy Tom-Tom runs through forests, caves and across clouds to rescue his girlfriend Tanya. He throws stone hatchets at snails, frogs and other enemies, jumps over fires and rocks and finds extras such as the skateboard in eggs. Vitality drains constantly and is replenished by collecting fruit. Each area ends with a guardian. C64 version by Activision, 1987."
+  },
+  "synopsis": "Umsetzung des Sega-Spielautomaten. Der Junge Tom-Tom läuft durch Wälder, Höhlen und über Wolken, um seine Freundin Tanya zu retten. Er wirft Steinbeile auf Schnecken, Frösche und andere Gegner, springt über Feuer und Felsen und findet in Eiern Extras wie das Skateboard. Die Lebensenergie nimmt ständig ab und wird durch eingesammeltes Obst aufgefüllt. Jedes der Gebiete endet mit einem Wächter. C64-Fassung von Activision, 1987.",
   "history": [
     {
       "date": "2026-11-21",
       "by": "Rumpelkammer",
       "contribution": 19,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

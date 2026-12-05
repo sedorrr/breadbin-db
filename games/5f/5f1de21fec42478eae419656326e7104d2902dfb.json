@@ -24,12 +24,26 @@
     "ss2": "images/f8/f83fde77791b5ce47afd7c2f6d58108046a0f27b.png",
     "ss3": "images/64/64d01128a84076c529532290c11b1a4604fd732e.png"
   },
+  "texts": {
+    "de": "Golfsimulation, benannt nach dem britischen Golfer Nick Faldo, mit Blick von hinten auf den Spieler. Gespielt wird im Zählspiel oder Lochspiel, auch gegen Computergegner; bis zu vier Spieler können teilnehmen. Erschienen 1992 bei Grandslam, entwickelt von Arc Developments.",
+    "en": "A golf simulation named after British golfer Nick Faldo, shown from behind the player. You play stroke play or match play, also against computer opponents; up to four players can take part. Published by Grandslam in 1992, developed by Arc Developments."
+  },
+  "synopsis": "Golfsimulation, benannt nach dem britischen Golfer Nick Faldo, mit Blick von hinten auf den Spieler. Gespielt wird im Zählspiel oder Lochspiel, auch gegen Computergegner; bis zu vier Spieler können teilnehmen. Erschienen 1992 bei Grandslam, entwickelt von Arc Developments.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

@@ -21,16 +21,25 @@
     "sstitle": "images/3d/3d2fc2acd274af6c3dede2c06b6ab95da83259ad.png"
   },
   "texts": {
-    "de": "Geschicklichkeitsspiel in isometrischer 3D-Ansicht: Die Stahlkugel Bobby Bearing rollt durch ein Labyrinth aus Rampen, Kurven, Mulden und beweglichen Teilen, um ihre verirrten Brüder (etwa Barnaby) zu finden und sie durch Anstoßen nach Hause zu schieben. Schwung und Gefälle bestimmen die Bewegung.\n\nVeröffentlicht 1986 von The Edge. Diese Datei ist ein Crack mit sechs Trainer-Optionen und Anleitung.",
-    "en": "Skill game in an isometric 3D view: the steel ball Bobby Bearing rolls through a maze of ramps, curves, hollows and moving parts to find his lost brothers (such as Barnaby) and nudge them back home. Momentum and slopes determine the movement.\n\nPublished in 1986 by The Edge. This file is a crack with six trainer options and docs."
+    "de": "Geschicklichkeitsspiel in isometrischer 3D-Ansicht. Bobby Bearing ist eine Kugel; seine Brüder haben sich in den Metaplanes verirrt und wurden betäubt. Man rollt durch ein weit verzweigtes Labyrinth aus Rampen, Röhren, Aufzügen und Schaltern, sucht die Brüder und schiebt sie einzeln nach Hause zurück. Schwung und Gefälle wirken sich auf die Kugel aus; böse Kugeln betäuben auch Bobby. Erschienen 1986 bei The Edge. Diese Fassung hat laut Dateiname einen Trainer mit sechs Optionen.",
+    "en": "A game of skill in isometric 3D. Bobby Bearing is a ball bearing; his brothers have got lost in the Metaplanes and been stunned. You roll through a sprawling maze of ramps, pipes, lifts and switches, look for the brothers and push them home one by one. Momentum and slopes affect the ball; evil bearings can stun Bobby too. Published by The Edge in 1986. According to the file name this release has a trainer with six options."
   },
-  "synopsis": "Geschicklichkeitsspiel in isometrischer 3D-Ansicht: Die Stahlkugel Bobby Bearing rollt durch ein Labyrinth aus Rampen, Kurven, Mulden und beweglichen Teilen, um ihre verirrten Brüder (etwa Barnaby) zu finden und sie durch Anstoßen nach Hause zu schieben. Schwung und Gefälle bestimmen die Bewegung.\n\nVeröffentlicht 1986 von The Edge. Diese Datei ist ein Crack mit sechs Trainer-Optionen und Anleitung.",
+  "synopsis": "Geschicklichkeitsspiel in isometrischer 3D-Ansicht. Bobby Bearing ist eine Kugel; seine Brüder haben sich in den Metaplanes verirrt und wurden betäubt. Man rollt durch ein weit verzweigtes Labyrinth aus Rampen, Röhren, Aufzügen und Schaltern, sucht die Brüder und schiebt sie einzeln nach Hause zurück. Schwung und Gefälle wirken sich auf die Kugel aus; böse Kugeln betäuben auch Bobby. Erschienen 1986 bei The Edge. Diese Fassung hat laut Dateiname einen Trainer mit sechs Optionen.",
   "history": [
     {
       "date": "2026-12-01",
       "by": "Rumpelkammer",
       "contribution": 38,
       "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
       "edited_by": [
         "Breadbin"
       ]

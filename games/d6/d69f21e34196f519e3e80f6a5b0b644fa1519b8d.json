@@ -19,12 +19,26 @@
     "ss": "images/2d/2d1512b68d47cf1e8abe590ab611636fcfd89238.png",
     "sstitle": "images/84/8450f07b635912b6bf920a5d3c610bdde4511208.png"
   },
+  "texts": {
+    "de": "Jump 'n' Run. Der junge Dinosaurier Mayhem hat das Monsterland versehentlich in ein graues, trauriges Land verwandelt und soll es wieder bunt machen. Jedes der fünf Länder wird zweimal gespielt: Zuerst sammelt man in der düsteren Fassung Zauberstaub, dann in der fröhlichen Fassung unter Zeitdruck genügend Sterne. Mayhem springt auf Gegner und kann im zweiten Durchgang sehr schnell rennen und sie rammen. Entwickelt von Apex (John und Steve Rowlands), erschienen 1993; diese Datei ist eine Modulfassung.",
+    "en": "A jump 'n' run. The young dinosaur Mayhem has accidentally turned Monsterland into a grey, sad place and is to make it colourful again. Each of the five lands is played twice: first you collect magic dust in the gloomy version, then enough stars against the clock in the happy version. Mayhem jumps on enemies and, in the second pass, can run very fast and ram them. Developed by Apex (John and Steve Rowlands), released in 1993; this file is a cartridge version."
+  },
+  "synopsis": "Jump 'n' Run. Der junge Dinosaurier Mayhem hat das Monsterland versehentlich in ein graues, trauriges Land verwandelt und soll es wieder bunt machen. Jedes der fünf Länder wird zweimal gespielt: Zuerst sammelt man in der düsteren Fassung Zauberstaub, dann in der fröhlichen Fassung unter Zeitdruck genügend Sterne. Mayhem springt auf Gegner und kann im zweiten Durchgang sehr schnell rennen und sie rammen. Entwickelt von Apex (John und Steve Rowlands), erschienen 1993; diese Datei ist eine Modulfassung.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "4716a514f97c239b9f4f98bf5476b5aec5b10ef3",
+  "md5": "071163402dfc12acd625b0bc4c7467b1",
+  "crc32": "e3710c30",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "BUFFALO-ROUNDUP-2DGH_HF.d64"
+  ],
+  "title": "Buffalo Roundup",
+  "year": "1983",
+  "publisher": "Commodore",
+  "genres": [
+    "Arcade",
+    "Verschiedenes"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/07/0777777511b22a0bf550e6a973af758e41375fa1.png",
+    "sstitle": "images/39/39ccda5033c5cc4e974553647ee989f091a0dba5.png"
+  },
+  "texts": {
+    "de": "Geschicklichkeitsspiel. Als Cowboy zu Pferd treibt man eine Büffelherde in einen Pferch, bevor die Zeit abläuft. Zu Beginn jeder Runde steht der Cowboy am linken Rand der Weide, auf der 21 Büffel um eine Wasserstelle grasen; alle müssen durch das Gatter. Mit jedem geschafften Level fällt ein weiterer Zaun weg. Das Spiel erschien bei Commodore. Diese Fassung stammt von Hokuto Force und hat einen Trainer mit zwei Optionen. Entwickelt von László Mérő, András Joó, Zoltán Joó und Csaba Andor.",
+    "en": "An action game. As a cowboy on horseback you drive a herd of buffalo into a corral before the time runs out. Each round starts with the cowboy on the left side of a pasture where 21 buffalo graze around a watering hole; all of them have to go through the gate. Every completed level removes another fence. The game was published by Commodore. This release is by Hokuto Force and includes a trainer with two options. Developed by László Mérő, András Joó, Zoltán Joó and Csaba Andor."
+  },
+  "synopsis": "Geschicklichkeitsspiel. Als Cowboy zu Pferd treibt man eine Büffelherde in einen Pferch, bevor die Zeit abläuft. Zu Beginn jeder Runde steht der Cowboy am linken Rand der Weide, auf der 21 Büffel um eine Wasserstelle grasen; alle müssen durch das Gatter. Mit jedem geschafften Level fällt ein weiterer Zaun weg. Das Spiel erschien bei Commodore. Diese Fassung stammt von Hokuto Force und hat einen Trainer mit zwei Optionen. Entwickelt von László Mérő, András Joó, Zoltán Joó und Csaba Andor.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

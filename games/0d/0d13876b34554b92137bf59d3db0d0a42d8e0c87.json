@@ -20,12 +20,26 @@
     "ss": "images/8c/8c2dda4cf045dbdca76a42543e4c2be8ebc75bb0.png",
     "sstitle": "images/ab/abc95417786067d1801092f966a453ab0997e98f.png"
   },
+  "texts": {
+    "de": "Umsetzung des Atari-Spielautomaten. Als Streifenpolizist Officer Bob fährt man aus der Vogelperspektive durch die Stadt und muss jeden Tag eine vorgegebene Zahl von Verkehrssündern stellen: Man bringt sie ins Visier und schaltet die Sirene ein. Dazu kommen gesuchte Verbrecher, die man von der Straße drängen muss. Unfälle und nicht erfüllte Vorgaben bringen Verwarnungen, bei zu vielen ist das Spiel vorbei. C64-Fassung von Domark, 1989. Diese Fassung stammt von The Sharks und hat einen Trainer mit drei Optionen.",
+    "en": "A conversion of the Atari arcade game. As patrolman Officer Bob you drive through the city in a top-down view and have to catch a set quota of traffic offenders each day by getting them in your sights and switching on the siren. There are also wanted criminals who have to be forced off the road. Accidents and missed quotas earn demerits, and too many of them end the game. C64 version by Domark, 1989. This release is by The Sharks and includes a trainer with three options."
+  },
+  "synopsis": "Umsetzung des Atari-Spielautomaten. Als Streifenpolizist Officer Bob fährt man aus der Vogelperspektive durch die Stadt und muss jeden Tag eine vorgegebene Zahl von Verkehrssündern stellen: Man bringt sie ins Visier und schaltet die Sirene ein. Dazu kommen gesuchte Verbrecher, die man von der Straße drängen muss. Unfälle und nicht erfüllte Vorgaben bringen Verwarnungen, bei zu vielen ist das Spiel vorbei. C64-Fassung von Domark, 1989. Diese Fassung stammt von The Sharks und hat einen Trainer mit drei Optionen.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

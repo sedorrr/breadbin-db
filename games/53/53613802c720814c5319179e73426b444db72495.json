@@ -21,12 +21,26 @@
     "ss": "images/5d/5d84f3b673ed6ec50fda0a707d3bcc77fa2a147e.png",
     "sstitle": "images/22/2200c90c244c56eed802ddd92a9e105414d216e7.png"
   },
+  "texts": {
+    "de": "Schachspiel mit animierten Figuren. Gespielt wird nach den üblichen Regeln gegen den Computer oder einen zweiten Spieler; die Figuren laufen als Ritter, Königin, Bischof oder Turm aus Stein über das Brett und tragen jedes Schlagen als kleinen Kampf aus. Wahlweise gibt es ein gewöhnliches 2D-Brett. Entwickelt von Interplay, erschienen 1988 bei Electronic Arts; diese Datei ist eine EasyFlash-Fassung.",
+    "en": "A chess game with animated pieces. It is played by the usual rules against the computer or a second player; the pieces walk across the board as knights, queen, bishop or stone rook and act out every capture as a short fight. A plain 2D board is available as an alternative. Developed by Interplay, published by Electronic Arts in 1988; this file is an EasyFlash version."
+  },
+  "synopsis": "Schachspiel mit animierten Figuren. Gespielt wird nach den üblichen Regeln gegen den Computer oder einen zweiten Spieler; die Figuren laufen als Ritter, Königin, Bischof oder Turm aus Stein über das Brett und tragen jedes Schlagen als kleinen Kampf aus. Wahlweise gibt es ein gewöhnliches 2D-Brett. Entwickelt von Interplay, erschienen 1988 bei Electronic Arts; diese Datei ist eine EasyFlash-Fassung.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

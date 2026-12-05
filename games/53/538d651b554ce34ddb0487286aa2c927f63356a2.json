@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "sha1": "538d651b554ce34ddb0487286aa2c927f63356a2",
+  "md5": "d2062dc83b2c31be9f4e9e83a3664493",
+  "crc32": "17d0b56a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Caim_V1.1_+2DS&Map_LAXITY.d64"
+  ],
+  "title": "Caim",
+  "year": "2023",
+  "publisher": "Public Domain",
+  "developer": "Haplo",
+  "genres": [
+    "Abenteuer",
+    "Arcade 2D"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/57/57ebcfd709978ee6595d08eabe76edd2bb07ef49.png",
+    "sstitle": "images/66/666dbd35f9997dae90e7cd978e53f125c6a15d64.png"
+  },
+  "more_images": {
+    "ss2": "images/09/09bd3436725662fd7c9c183a917a24022ee67d4e.png"
+  },
+  "texts": {
+    "de": "Action-Adventure mit Schwerpunkt auf der Erzählung; Action, Erkundung und Rätsel halten sich die Waage. Die namenlose Spielfigur erwacht ohne Erinnerung an einem fremden Ort. Zu erkunden sind 30 Räume; es gibt drei Schwierigkeitsgrade, eine Karte im Spiel und Erfolge. Joystick in Port 2. Von Haplo, erschienen 2023. Diese Fassung (V1.1) stammt von Laxity und hat einen Trainer mit zwei Optionen, eine Anleitung und eine Karte.",
+    "en": "An action adventure with an emphasis on narrative, balancing action, exploration and puzzles. The unnamed player character wakes up in a strange place with no memory of how they got there. There are 30 rooms to explore, three difficulty settings, an in-game map and achievements. Joystick in port 2. By Haplo, released in 2023. This release (V1.1) is by Laxity and includes a trainer with two options, documentation and a map."
+  },
+  "synopsis": "Action-Adventure mit Schwerpunkt auf der Erzählung; Action, Erkundung und Rätsel halten sich die Waage. Die namenlose Spielfigur erwacht ohne Erinnerung an einem fremden Ort. Zu erkunden sind 30 Räume; es gibt drei Schwierigkeitsgrade, eine Karte im Spiel und Erfolge. Joystick in Port 2. Von Haplo, erschienen 2023. Diese Fassung (V1.1) stammt von Laxity und hat einen Trainer mit zwei Optionen, eine Anleitung und eine Karte.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

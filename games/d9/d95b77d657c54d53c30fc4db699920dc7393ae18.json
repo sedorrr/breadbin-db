@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "d95b77d657c54d53c30fc4db699920dc7393ae18",
+  "md5": "c07fdd92d99e485f8d23b22e3d0a6188",
+  "crc32": "90dc62b8",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "C2048 [2016]+H ONSLAUGHT.d64"
+  ],
+  "title": "C-2048",
+  "year": "2016",
+  "publisher": "RGCD",
+  "genres": [
+    "Brain",
+    "Puzzle"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/0d/0d81c60addc8341266922cfc6aecea226192ac9c.png",
+    "sstitle": "images/20/202fba3038e8329e3c52b226c20a829daa95ef15.png"
+  },
+  "texts": {
+    "de": "C64-Fassung des Zahlenpuzzles 2048. Auf einem Feld aus vier mal vier Plätzen schiebt man alle Kacheln gemeinsam in eine der vier Richtungen. Treffen zwei Kacheln mit gleicher Zahl aufeinander, verschmelzen sie zu einer mit dem doppelten Wert; nach jedem Zug kommt eine neue Kachel hinzu. Ziel ist die Kachel 2048, bevor das Feld voll ist und kein Zug mehr geht. Erschienen 2016 bei RGCD. Diese Fassung stammt von Onslaught.",
+    "en": "A C64 version of the number puzzle 2048. On a four-by-four grid you slide all tiles together in one of the four directions. When two tiles with the same number meet, they merge into one with double the value; a new tile appears after every move. The aim is to reach the 2048 tile before the grid fills up and no move is left. Released by RGCD in 2016. This release is by Onslaught."
+  },
+  "synopsis": "C64-Fassung des Zahlenpuzzles 2048. Auf einem Feld aus vier mal vier Plätzen schiebt man alle Kacheln gemeinsam in eine der vier Richtungen. Treffen zwei Kacheln mit gleicher Zahl aufeinander, verschmelzen sie zu einer mit dem doppelten Wert; nach jedem Zug kommt eine neue Kachel hinzu. Ziel ist die Kachel 2048, bevor das Feld voll ist und kein Zug mehr geht. Erschienen 2016 bei RGCD. Diese Fassung stammt von Onslaught.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

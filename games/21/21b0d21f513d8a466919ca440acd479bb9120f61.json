@@ -20,12 +20,26 @@
     "ss": "images/67/676cb71ab4cc61b4d17c07668079d36ee9848d19.png",
     "sstitle": "images/f0/f0a8ac115c9447bcc877fb618c30f43a439b142c.png"
   },
+  "texts": {
+    "de": "Langsames, taktisches Weltraumspiel für einen Spieler oder zu zweit im Koop-Modus mit einem Bordschützen. Als Star Ranger ist man auf Fernaufklärung im Rimward-Asteroidengürtel, wo acht Verge-Stationen Asteroiden abbauen. Man soll die fehlenden Teile des Singularity Diffuser beschaffen, bevor eine außer Kontrolle geratene Singularität die Raumzeit zerstört. Dazu baut man Asteroiden ab, rüstet das Schiff auf, besucht Raumstationen (Handel, Aufrüstung, Sektorkarte) und zerstört feindliche Anlagen. Gegenüber dem Vorgänger Ad Astra gibt es neue Story-Teile, wählbare Schwierigkeitsgrade und überarbeitete Schiffs- und Stationsanzeigen. Benötigt einen PAL-C64 mit 1541 und Joystick (zwei für Koop). Von orlof. Diese Fassung stammt von Laxity und hat einen Trainer mit vier Optionen und eine Anleitung.",
+    "en": "A slow-paced tactical space game for a single player or two players in co-op with a gunner. As a star ranger you are on a long-range reconnaissance mission in the Rimward asteroid belt, where eight Verge Stations mine asteroids. Your task is to collect the missing components of the Singularity Diffuser before a runaway singularity destroys space-time. To do so you mine asteroids, upgrade your ship, visit space stations (trade, upgrades, sector map) and destroy enemy installations. Compared with its predecessor Ad Astra it adds new story elements, selectable difficulty levels and reworked ship and station interfaces. Requires a PAL C64 with a 1541 and a joystick (two for co-op). By orlof. This release is by Laxity and includes a trainer with four options and documentation."
+  },
+  "synopsis": "Langsames, taktisches Weltraumspiel für einen Spieler oder zu zweit im Koop-Modus mit einem Bordschützen. Als Star Ranger ist man auf Fernaufklärung im Rimward-Asteroidengürtel, wo acht Verge-Stationen Asteroiden abbauen. Man soll die fehlenden Teile des Singularity Diffuser beschaffen, bevor eine außer Kontrolle geratene Singularität die Raumzeit zerstört. Dazu baut man Asteroiden ab, rüstet das Schiff auf, besucht Raumstationen (Handel, Aufrüstung, Sektorkarte) und zerstört feindliche Anlagen. Gegenüber dem Vorgänger Ad Astra gibt es neue Story-Teile, wählbare Schwierigkeitsgrade und überarbeitete Schiffs- und Stationsanzeigen. Benötigt einen PAL-C64 mit 1541 und Joystick (zwei für Koop). Von orlof. Diese Fassung stammt von Laxity und hat einen Trainer mit vier Optionen und eine Anleitung.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

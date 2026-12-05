@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "32f98948549c0bc194da7fe3423ac66d8d51a2a4",
+  "md5": "6d4c3b4634e3bc0c914815b279126694",
+  "crc32": "77952faa",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Chopper Command+4HD by Excess.d64"
+  ],
+  "title": "Chopper Command",
+  "year": "2019",
+  "publisher": "Unofficial Conversion",
+  "developer": "Antonio Savona",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/d6/d6bf44bb05212e065aab77a537b72892c05bcf6d.png",
+    "sstitle": "images/05/0505d7459f233799386eba68994bc48793841931.png"
+  },
+  "more_images": {
+    "ss2": "images/47/472cdc13558ee8cf6f371112d2a787e894bc04ee.png"
+  },
+  "texts": {
+    "de": "Inoffizielle C64-Umsetzung des Activision-Spiels für das Atari 2600. Mit einem Hubschrauber fliegt man waagerecht über eine Wüste und beschützt einen Lastwagenkonvoi vor feindlichen Flugzeugen und Hubschraubern. Ein Radar am unteren Bildrand zeigt, wo sich Gegner und Lastwagen befinden. Sind alle Angreifer einer Welle abgeschossen, gibt es Punkte für jeden geretteten Wagen. Umsetzung von Antonio Savona, 2019. Diese Fassung stammt von Excess und hat einen Trainer mit vier Optionen.",
+    "en": "An unofficial C64 conversion of Activision's game for the Atari 2600. You fly a helicopter horizontally over a desert and protect a truck convoy from enemy planes and helicopters. A radar at the bottom of the screen shows where enemies and trucks are. Once all attackers of a wave have been shot down, you score points for every truck saved. Conversion by Antonio Savona, 2019. This release is by Excess and includes a trainer with four options."
+  },
+  "synopsis": "Inoffizielle C64-Umsetzung des Activision-Spiels für das Atari 2600. Mit einem Hubschrauber fliegt man waagerecht über eine Wüste und beschützt einen Lastwagenkonvoi vor feindlichen Flugzeugen und Hubschraubern. Ein Radar am unteren Bildrand zeigt, wo sich Gegner und Lastwagen befinden. Sind alle Angreifer einer Welle abgeschossen, gibt es Punkte für jeden geretteten Wagen. Umsetzung von Antonio Savona, 2019. Diese Fassung stammt von Excess und hat einen Trainer mit vier Optionen.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

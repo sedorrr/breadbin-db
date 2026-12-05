@@ -23,12 +23,26 @@
   "more_images": {
     "ss2": "images/0d/0d227cc71760ecc1537ebedaf80943e51880e17f.png"
   },
+  "texts": {
+    "de": "Fortsetzung von ACE. Im Mittelpunkt steht der Luftkampf zweier Kampfjets gegeneinander, entweder gegen den Computer oder zu zweit auf geteiltem Bildschirm. Jede Seite sieht ihr eigenes Cockpit mit Radar und Instrumenten und versucht, den Gegner und dessen Stützpunkte auszuschalten. Bewaffnung und Schwierigkeitsgrad sind wählbar. Erschienen 1987 bei Cascade Games.",
+    "en": "The sequel to ACE. It centres on air combat between two jet fighters, either against the computer or with two players on a split screen. Each side sees its own cockpit with radar and instruments and tries to take out the opponent and the opponent's bases. Weapons and difficulty are selectable. Published by Cascade Games in 1987."
+  },
+  "synopsis": "Fortsetzung von ACE. Im Mittelpunkt steht der Luftkampf zweier Kampfjets gegeneinander, entweder gegen den Computer oder zu zweit auf geteiltem Bildschirm. Jede Seite sieht ihr eigenes Cockpit mit Radar und Instrumenten und versucht, den Gegner und dessen Stützpunkte auszuschalten. Bewaffnung und Schwierigkeitsgrad sind wählbar. Erschienen 1987 bei Cascade Games.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

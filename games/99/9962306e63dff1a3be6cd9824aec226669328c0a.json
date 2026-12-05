@@ -20,12 +20,26 @@
     "ss": "images/d8/d8da3253a0891f49a1926c9843c02d18f328631c.png",
     "sstitle": "images/e6/e6f6e9e17f074a2733634d9171a2428f2d6cf145.png"
   },
+  "texts": {
+    "de": "C64-Umsetzung des isometrischen Action-Spiels, das 1987 bei Mastertronic für andere Heimcomputer erschien. Die Stadt Amaurote ist von Rieseninsekten befallen. In einem vierbeinigen Laufpanzer durchstreift man nacheinander ihre 25 Bezirke, wirft hüpfende Bomben auf die Insekten und sucht in jedem Bezirk die Königin, die nur eine besondere Bombe vernichtet. Nachschub und Reparaturen fordert man gegen Geld per Funk an. Die Umsetzung wurde 2022 über Zzap!64 veröffentlicht. Diese Fassung stammt von Laxity und Onslaught und hat einen Trainer mit drei Optionen.",
+    "en": "A C64 conversion of the isometric action game published by Mastertronic for other home computers in 1987. The city of Amaurote is infested with giant insects. In a four-legged walker you work through its 25 districts one after another, lob bouncing bombs at the insects and seek out the queen in each district, who can only be destroyed with a special bomb. Supplies and repairs are ordered by radio for money. The conversion was released through Zzap!64 in 2022. This release is by Laxity and Onslaught and includes a trainer with three options."
+  },
+  "synopsis": "C64-Umsetzung des isometrischen Action-Spiels, das 1987 bei Mastertronic für andere Heimcomputer erschien. Die Stadt Amaurote ist von Rieseninsekten befallen. In einem vierbeinigen Laufpanzer durchstreift man nacheinander ihre 25 Bezirke, wirft hüpfende Bomben auf die Insekten und sucht in jedem Bezirk die Königin, die nur eine besondere Bombe vernichtet. Nachschub und Reparaturen fordert man gegen Geld per Funk an. Die Umsetzung wurde 2022 über Zzap!64 veröffentlicht. Diese Fassung stammt von Laxity und Onslaught und hat einen Trainer mit drei Optionen.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

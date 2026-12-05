@@ -20,12 +20,26 @@
     "ss": "images/1c/1c5de66ea447e1224b5814b00847808a6e00392f.png",
     "sstitle": "images/fc/fc2b68c9b7112880f764eb7c846f7f3322a01ece.png"
   },
+  "texts": {
+    "de": "Breakout-Variante. Jeder Raum ist ein eigenes Spielfeld mit Steinen und oft mehreren Schlägern, die waagerecht oder senkrecht an verschiedenen Seiten stehen und gemeinsam gesteuert werden. Die Räume hängen in einem Raster zusammen; je nach Ausgang, durch den der Ball das Feld verlässt, geht es in einem anderen weiter. Extras verändern Ball und Schläger. Zwei Spieler können gleichzeitig spielen, und mit dem eingebauten Editor lassen sich eigene Räume bauen. Erschienen 1988 bei Cascade Games.",
+    "en": "A Breakout variant. Each room is a playfield of its own with bricks and often several bats, placed horizontally or vertically on different sides and all controlled together. The rooms are linked in a grid; depending on the exit through which the ball leaves the field, play continues in a different one. Extras change ball and bats. Two players can play simultaneously, and the built-in editor lets you build your own rooms. Published by Cascade Games in 1988."
+  },
+  "synopsis": "Breakout-Variante. Jeder Raum ist ein eigenes Spielfeld mit Steinen und oft mehreren Schlägern, die waagerecht oder senkrecht an verschiedenen Seiten stehen und gemeinsam gesteuert werden. Die Räume hängen in einem Raster zusammen; je nach Ausgang, durch den der Ball das Feld verlässt, geht es in einem anderen weiter. Extras verändern Ball und Schläger. Zwei Spieler können gleichzeitig spielen, und mit dem eingebauten Editor lassen sich eigene Räume bauen. Erschienen 1988 bei Cascade Games.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

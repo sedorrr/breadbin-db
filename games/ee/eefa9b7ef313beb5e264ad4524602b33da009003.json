@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "eefa9b7ef313beb5e264ad4524602b33da009003",
+  "md5": "37c4d9bc2fc80d3ffe98452e54dc1c61",
+  "crc32": "d5febcef",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Captured.d64"
+  ],
+  "title": "Captured",
+  "year": "1986",
+  "publisher": "American Action",
+  "genres": [
+    "Plattform",
+    "Multi Screen"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/1f/1f800e500857d5d7f6c196b43f2901f643636cea.png",
+    "sstitle": "images/2d/2d748034dca4cae12519570461fb52770d686a49.png"
+  },
+  "more_images": {
+    "ss2": "images/4e/4e085b0b644725189b26ea636d7404f4c8cfbc0e.png"
+  },
+  "texts": {
+    "de": "Plattformspiel mit umschaltenden Bildschirmen. Man erwacht in einem unbekannten großen Gebäude und sucht den Code, der die Tür des Gefängnisses öffnet. Dabei bewegt man sich über Plattformen und weicht Hindernissen und Kreaturen aus; jede Berührung kostet eines von fünf Leben. Entwickelt von Greve Graphics, erschienen 1986 bei American Action. Programm: Bengt Caroli; Grafik: Nils Hård; Musik: Lars Hård.",
+    "en": "A flick-screen platform game. You wake up in an unknown large building and search for the code that unlocks the door of your prison. You make your way across platforms while avoiding obstacles and creatures; each touch costs one of five lives. Developed by Greve Graphics and published by American Action in 1986. Code: Bengt Caroli; graphics: Nils Hård; music: Lars Hård."
+  },
+  "synopsis": "Plattformspiel mit umschaltenden Bildschirmen. Man erwacht in einem unbekannten großen Gebäude und sucht den Code, der die Tür des Gefängnisses öffnet. Dabei bewegt man sich über Plattformen und weicht Hindernissen und Kreaturen aus; jede Berührung kostet eines von fünf Leben. Entwickelt von Greve Graphics, erschienen 1986 bei American Action. Programm: Bengt Caroli; Grafik: Nils Hård; Musik: Lars Hård.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

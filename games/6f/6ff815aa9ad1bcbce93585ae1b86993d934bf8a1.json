@@ -20,12 +20,26 @@
     "ss": "images/be/beb53cafbd7d5309f3e186ff2d748dda04d8dc9b.png",
     "sstitle": "images/d2/d2a890cd0bbf25a83325dfeba9872412125098c5.png"
   },
+  "texts": {
+    "de": "Man spielt ein Filmmonster, das eine Großstadt heimsucht. Zur Wahl stehen sechs Ungeheuer, darunter Godzilla, ein Riesenroboter, eine Riesenwespe und ein Schleimklumpen, mehrere Städte wie New York, Tokio oder London und fünf Aufgaben: wüten, entkommen, den Nachwuchs suchen, ein Wahrzeichen zerstören oder sich satt fressen. Aus schräger Draufsicht zertrampelt man Gebäude, während Polizei, Panzer und Hubschrauber angreifen. Das Ganze ist wie ein Kinobesuch mit Vorprogramm aufgemacht. Erschienen 1986 bei Epyx.",
+    "en": "You play a movie monster terrorising a big city. There is a choice of six creatures, including Godzilla, a giant robot, a giant wasp and a blob, several cities such as New York, Tokyo or London, and five scenarios: go berserk, escape, search for your offspring, destroy a landmark or eat your fill. In an angled overhead view you trample buildings while police, tanks and helicopters attack. The whole thing is presented like a visit to the cinema, complete with supporting programme. Published by Epyx in 1986."
+  },
+  "synopsis": "Man spielt ein Filmmonster, das eine Großstadt heimsucht. Zur Wahl stehen sechs Ungeheuer, darunter Godzilla, ein Riesenroboter, eine Riesenwespe und ein Schleimklumpen, mehrere Städte wie New York, Tokio oder London und fünf Aufgaben: wüten, entkommen, den Nachwuchs suchen, ein Wahrzeichen zerstören oder sich satt fressen. Aus schräger Draufsicht zertrampelt man Gebäude, während Polizei, Panzer und Hubschrauber angreifen. Das Ganze ist wie ein Kinobesuch mit Vorprogramm aufgemacht. Erschienen 1986 bei Epyx.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

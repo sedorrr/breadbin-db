@@ -21,12 +21,26 @@
     "ss": "images/8f/8fbb85a1e4b7ae8b1d47c3067bdfe53c2e1f0798.png",
     "sstitle": "images/e6/e6d789f6a72424ed5bbea3fbfc182c1fb16d9acc.png"
   },
+  "texts": {
+    "de": "Rennspiel aus der Cockpitsicht. Man wählt einen von fünf Sportwagen, darunter Ferrari Testarossa, Lamborghini Countach und Porsche 911 Turbo, und fährt eine kurvige Bergstraße hinauf, auf der einen Seite die Felswand, auf der anderen der Abgrund. Geschaltet wird von Hand; man überholt den Gegenverkehr und muss Polizeistreifen entkommen oder anhalten, wenn der Radarwarner anschlägt. An Tankstellen endet jede Etappe mit einer Wertung. Entwickelt von Distinctive Software, erschienen 1987 bei Accolade.",
+    "en": "A racing game seen from the cockpit. You pick one of five sports cars, including the Ferrari Testarossa, Lamborghini Countach and Porsche 911 Turbo, and drive up a winding mountain road with the rock face on one side and the drop on the other. Gears are changed manually; you overtake oncoming and slower traffic and have to outrun police patrols or pull over when the radar detector goes off. Each stage ends at a petrol station with a rating. Developed by Distinctive Software, published by Accolade in 1987."
+  },
+  "synopsis": "Rennspiel aus der Cockpitsicht. Man wählt einen von fünf Sportwagen, darunter Ferrari Testarossa, Lamborghini Countach und Porsche 911 Turbo, und fährt eine kurvige Bergstraße hinauf, auf der einen Seite die Felswand, auf der anderen der Abgrund. Geschaltet wird von Hand; man überholt den Gegenverkehr und muss Polizeistreifen entkommen oder anhalten, wenn der Radarwarner anschlägt. An Tankstellen endet jede Etappe mit einer Wertung. Entwickelt von Distinctive Software, erschienen 1987 bei Accolade.",
   "history": [
     {
       "date": "2026-11-21",
       "by": "Rumpelkammer",
       "contribution": 19,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

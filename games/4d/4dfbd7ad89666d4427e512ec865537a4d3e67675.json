@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "4dfbd7ad89666d4427e512ec865537a4d3e67675",
+  "md5": "bcc2c7df39193bf96a98bdd7da456f4f",
+  "crc32": "1dfa9dff",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "CaptainBlood.D64"
+  ],
+  "title": "Captain Blood",
+  "year": "1988",
+  "publisher": "Infogrames",
+  "genres": [
+    "Abenteuer",
+    "Verschiedenes"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/b6/b6a94c7ac7e29a9f256e3aa44f011adedd7dcedd.png",
+    "sstitle": "images/a0/a0c7487f538a633046c568469921db98fd20328d.png"
+  },
+  "texts": {
+    "de": "Science-Fiction-Abenteuer. Der Programmierer Bob Morlock ist in sein eigenes Spiel geraten und dabei in mehrere Klone zerfallen; als Captain Blood muss er die letzten fünf finden, bevor sein Körper versagt. Vom biologischen Raumschiff „Arche“ aus springt man durch den Hyperraum zu Planeten, steuert eine Sonde durch fraktale Schluchten zur Oberfläche und spricht mit Außerirdischen in einer Symbolsprache aus rund 120 Bildzeichen. Aus den Gesprächen ergeben sich Koordinaten und Hinweise. Entwickelt von ERE Informatique; die C64-Fassung erschien 1988 bei Infogrames.",
+    "en": "A science-fiction adventure. Programmer Bob Morlock has been drawn into his own game and split into several clones; as Captain Blood he must find the last five before his body fails. From the biological spaceship \"Ark\" you jump through hyperspace to planets, steer a probe through fractal canyons to the surface and talk to aliens in an icon language of about 120 symbols. The conversations yield coordinates and clues. Developed by ERE Informatique; the C64 version was published by Infogrames in 1988."
+  },
+  "synopsis": "Science-Fiction-Abenteuer. Der Programmierer Bob Morlock ist in sein eigenes Spiel geraten und dabei in mehrere Klone zerfallen; als Captain Blood muss er die letzten fünf finden, bevor sein Körper versagt. Vom biologischen Raumschiff „Arche“ aus springt man durch den Hyperraum zu Planeten, steuert eine Sonde durch fraktale Schluchten zur Oberfläche und spricht mit Außerirdischen in einer Symbolsprache aus rund 120 Bildzeichen. Aus den Gesprächen ergeben sich Koordinaten und Hinweise. Entwickelt von ERE Informatique; die C64-Fassung erschien 1988 bei Infogrames.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

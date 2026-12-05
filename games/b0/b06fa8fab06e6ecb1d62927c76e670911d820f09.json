@@ -20,12 +20,26 @@
     "ss": "images/01/012e2582d822ae641fb8c2dcbb0f97f3d0643cad.png",
     "sstitle": "images/95/95c7f01b46e2d79b561d4c14da270962577ed9bc.png"
   },
+  "texts": {
+    "de": "Horror-Abenteuer mit Rollenspielanteil aus der Ich-Perspektive. Elvira hat ein Schloss geerbt, in dem ihre Ahnin Emelda wiedererweckt werden soll. Man durchsucht Schloss, Garten und Katakomben, kämpft in Echtzeit gegen Wachen und Ungeheuer und sammelt Zutaten, aus denen Elvira in der Küche Zaubersprüche zubereitet. Ziel ist es, die Schlüssel zu einer Truhe zu finden, deren Inhalt Emelda aufhalten kann. Das Original stammt von Horror Soft; die C64-Fassung erschien 1991 bei Flair Software. Diese Datei ist die als „Enhanced Version“ bezeichnete Modulfassung.",
+    "en": "A first-person horror adventure with role-playing elements. Elvira has inherited a castle in which her ancestor Emelda is about to be resurrected. You search the castle, garden and catacombs, fight guards and monsters in real time and collect ingredients from which Elvira prepares spells in the kitchen. The aim is to find the keys to a chest whose contents can stop Emelda. The original is by Horror Soft; the C64 version was published by Flair Software in 1991. This file is the cartridge version labelled \"Enhanced Version\"."
+  },
+  "synopsis": "Horror-Abenteuer mit Rollenspielanteil aus der Ich-Perspektive. Elvira hat ein Schloss geerbt, in dem ihre Ahnin Emelda wiedererweckt werden soll. Man durchsucht Schloss, Garten und Katakomben, kämpft in Echtzeit gegen Wachen und Ungeheuer und sammelt Zutaten, aus denen Elvira in der Küche Zaubersprüche zubereitet. Ziel ist es, die Schlüssel zu einer Truhe zu finden, deren Inhalt Emelda aufhalten kann. Das Original stammt von Horror Soft; die C64-Fassung erschien 1991 bei Flair Software. Diese Datei ist die als „Enhanced Version“ bezeichnete Modulfassung.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

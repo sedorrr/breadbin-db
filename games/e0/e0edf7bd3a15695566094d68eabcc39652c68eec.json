@@ -24,16 +24,25 @@
     "ss2": "images/08/08993c609ef1e52bd3f7ec02923341b83eb30539.png"
   },
   "texts": {
-    "de": "Actionspiel mit Rollenspielanteilen in einer Welt nach der Katastrophe: Mutanten leben in Dörfern in einer Wüstenlandschaft und werden von Menschen bedroht, die sie auslöschen wollen. Der Spieler übernimmt einen Mutanten, zieht in der Draufsicht durch das Ödland, kämpft gegen Gegner, spricht mit Bewohnern und sammelt Gegenstände, um die Bedrohung abzuwenden. Gespräche und Handlung erscheinen in Textfenstern mit Bildern.\n\nDas Spiel von Origin Systems erschien zuerst für PC und Amiga, die C64-Fassung folgte. Diese Datei ist ein Modulabbild (CRT).",
-    "en": "An action game with role-playing elements in a post-apocalyptic world: mutants live in villages in a desert landscape and are threatened by humans who want to wipe them out. The player takes on the role of a mutant, travels the wasteland in top-down view, fights enemies, talks to inhabitants and collects items to avert the threat. Dialogue and story are shown in text windows with pictures.\n\nThe game by Origin Systems first appeared for PC and Amiga, followed by the C64 version. This file is a cartridge image (CRT)."
+    "de": "Action-Rollenspiel in einer Welt nach dem Atomkrieg. Menschen und Mutanten leben in Feindschaft, und ein Krieg droht. Als einer von drei Mutanten, die sich in ihren Fähigkeiten unterscheiden, zieht man aus der Draufsicht durch Ödland, Dörfer und Ruinen, redet mit Bewohnern, sammelt Waffen und Ausrüstung, kämpft in Echtzeit und sucht einen Weg, den Krieg zu verhindern. Das Spiel beruht auf der Technik von Times of Lore und erschien bei Origin Systems; diese Datei ist eine Modulfassung.",
+    "en": "An action role-playing game set in a world after nuclear war. Humans and mutants live in enmity, and war is looming. As one of three mutants with differing abilities you roam wasteland, villages and ruins in a top-down view, talk to inhabitants, collect weapons and equipment, fight in real time and look for a way to prevent the war. The game is based on the technology of Times of Lore and was published by Origin Systems; this file is a cartridge version."
   },
-  "synopsis": "Actionspiel mit Rollenspielanteilen in einer Welt nach der Katastrophe: Mutanten leben in Dörfern in einer Wüstenlandschaft und werden von Menschen bedroht, die sie auslöschen wollen. Der Spieler übernimmt einen Mutanten, zieht in der Draufsicht durch das Ödland, kämpft gegen Gegner, spricht mit Bewohnern und sammelt Gegenstände, um die Bedrohung abzuwenden. Gespräche und Handlung erscheinen in Textfenstern mit Bildern.\n\nDas Spiel von Origin Systems erschien zuerst für PC und Amiga, die C64-Fassung folgte. Diese Datei ist ein Modulabbild (CRT).",
+  "synopsis": "Action-Rollenspiel in einer Welt nach dem Atomkrieg. Menschen und Mutanten leben in Feindschaft, und ein Krieg droht. Als einer von drei Mutanten, die sich in ihren Fähigkeiten unterscheiden, zieht man aus der Draufsicht durch Ödland, Dörfer und Ruinen, redet mit Bewohnern, sammelt Waffen und Ausrüstung, kämpft in Echtzeit und sucht einen Weg, den Krieg zu verhindern. Das Spiel beruht auf der Technik von Times of Lore und erschien bei Origin Systems; diese Datei ist eine Modulfassung.",
   "history": [
     {
       "date": "2026-12-01",
       "by": "Rumpelkammer",
       "contribution": 38,
       "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
       "edited_by": [
         "Breadbin"
       ]

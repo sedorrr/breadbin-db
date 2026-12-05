@@ -20,12 +20,26 @@
     "ss": "images/5c/5c557060fa5d60c61f9700d8472a82d5f22ddc4e.png",
     "sstitle": "images/0b/0bb3d0d6d9f2b39de794d68eeb1645708bfd67c1.png"
   },
+  "texts": {
+    "de": "Plattform-Shoot'em-up in Seitenansicht. Als letzter Krieger sucht man auf den drei Planeten Geminus, Sirius und Arius nach Droiden und bringt sie zum Satelliten zurück. Auf dem Weg dorthin müssen die Bewohner der Planeten bekämpft und Gefahren umgangen werden. Die Figur läuft, springt, duckt sich und schießt. Entwickelt von Apex Computer Productions, erschienen 1989 bei Hewson. Programm: John Rowlands; Grafik und Musik: Steve Rowlands.",
+    "en": "A side-view platform shoot'em up. As the last warrior you search the three planets Geminus, Sirius and Arius for droids and return them to the satellite. On the way you have to fight the planets' inhabitants and avoid hazards. The character can run, jump, duck and fire. Developed by Apex Computer Productions and published by Hewson in 1989. Code: John Rowlands; graphics and music: Steve Rowlands."
+  },
+  "synopsis": "Plattform-Shoot'em-up in Seitenansicht. Als letzter Krieger sucht man auf den drei Planeten Geminus, Sirius und Arius nach Droiden und bringt sie zum Satelliten zurück. Auf dem Weg dorthin müssen die Bewohner der Planeten bekämpft und Gefahren umgangen werden. Die Figur läuft, springt, duckt sich und schießt. Entwickelt von Apex Computer Productions, erschienen 1989 bei Hewson. Programm: John Rowlands; Grafik und Musik: Steve Rowlands.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

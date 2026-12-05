@@ -20,12 +20,26 @@
     "ss": "images/aa/aab90ee4f806f832e8f3dc8513f92f237d55479a.png",
     "sstitle": "images/7c/7c696d4a26bd3682a414c3567090cd27ece610a7.png"
   },
+  "texts": {
+    "de": "Auf dem Skateboard rollt man über eine befahrene Schnellstraße, die in 3D-Ansicht auf den Spieler zuläuft. Man weicht Autos und Hindernissen aus und sammelt leere Flaschen ein, die am Straßenrand liegen oder aus den Autos geworfen werden, um sie beim Altglascontainer abzugeben. Gesteuert wird mit dem Joystick. Das Spiel erschien 1986 bei Mastertronic.",
+    "en": "You ride a skateboard along a busy highway shown in a 3D view scrolling towards the player. You dodge cars and obstacles and collect empty bottles lying by the roadside or thrown from the cars in order to hand them in at the bottle bank. Controlled by joystick. The game was published by Mastertronic in 1986."
+  },
+  "synopsis": "Auf dem Skateboard rollt man über eine befahrene Schnellstraße, die in 3D-Ansicht auf den Spieler zuläuft. Man weicht Autos und Hindernissen aus und sammelt leere Flaschen ein, die am Straßenrand liegen oder aus den Autos geworfen werden, um sie beim Altglascontainer abzugeben. Gesteuert wird mit dem Joystick. Das Spiel erschien 1986 bei Mastertronic.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

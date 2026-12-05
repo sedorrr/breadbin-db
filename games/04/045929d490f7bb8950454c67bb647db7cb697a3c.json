@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "sha1": "045929d490f7bb8950454c67bb647db7cb697a3c",
+  "md5": "04c85e5ac175162c1a895723f4ed069a",
+  "crc32": "37944077",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Castle_Shadowgate_plus_DS.d64"
+  ],
+  "title": "Castle Shadowgate",
+  "year": "2023",
+  "publisher": "Public Domain",
+  "developer": "ICOM Simulations",
+  "genres": [
+    "Abenteuer",
+    "Arcade 3D"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/4d/4d82944eb140b2523e0776941c21b093e2768699.png",
+    "sstitle": "images/ff/ff1772f3feac7c5af15620d91437827b86019ab6.png"
+  },
+  "more_images": {
+    "ss2": "images/d5/d58f922021d3df1c8d4b8d311f9b91b8acd3ec83.png"
+  },
+  "texts": {
+    "de": "Grafik-Adventure. C64-Umsetzung von Shadowgate (ICOM Simulations, 1987), das für den C64 nie offiziell erschien; sie lehnt sich stark an die NES-Fassung an. Man erkundet die Räume der Burg, löst Rätsel und muss gefährliche Entscheidungen überstehen; das Spiel ist mit Musik unterlegt. Die Umsetzung stammt von Donnie Russell und erschien 2023 kostenlos.",
+    "en": "A graphic adventure. A C64 port of Shadowgate (ICOM Simulations, 1987), which never had an official C64 release; it is heavily based on the NES version. You explore the rooms of the castle, solve puzzles and have to survive dangerous choices, with music throughout. The port is by Donnie Russell and was released for free in 2023."
+  },
+  "synopsis": "Grafik-Adventure. C64-Umsetzung von Shadowgate (ICOM Simulations, 1987), das für den C64 nie offiziell erschien; sie lehnt sich stark an die NES-Fassung an. Man erkundet die Räume der Burg, löst Rätsel und muss gefährliche Entscheidungen überstehen; das Spiel ist mit Musik unterlegt. Die Umsetzung stammt von Donnie Russell und erschien 2023 kostenlos.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

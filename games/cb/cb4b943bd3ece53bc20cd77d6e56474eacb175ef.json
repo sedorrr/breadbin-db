@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "sha1": "cb4b943bd3ece53bc20cd77d6e56474eacb175ef",
+  "md5": "219840529b318ebeadebc842c74ad77f",
+  "crc32": "34ef03c1",
+  "size": 287344,
+  "format": "CRT",
+  "files": [
+    "BugsBunny.crt"
+  ],
+  "title": "Bugs Bunny: Private Eye",
+  "year": "1993",
+  "publisher": "Not Published",
+  "developer": "PAL Developments",
+  "genres": [
+    "Plattform",
+    "Scrolling Screen"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/3e/3eec445bcb41778e1a74d991a005a7fb9c7a9c44.png",
+    "sstitle": "images/1b/1b856777993a11cdaa93f033ddcd498bde614cd4.png"
+  },
+  "texts": {
+    "de": "Plattformspiel mit scrollenden Levels. Als Bugs Bunny springt man über Plattformen und sammelt Gegenstände und Karotten ein; es gibt vier Levels. Das Spiel sollte bei Hi-Tec Software erscheinen, wurde aber nie veröffentlicht; die fertige Fassung, der nur Musik und letzte Fehlertests fehlten, wurde später wiedergefunden. Programm: Nick Taylor; Grafik: Ashley Routledge.",
+    "en": "A scrolling platform game. As Bugs Bunny you jump across platforms and collect items and carrots; there are four levels. The game was to be published by Hi-Tec Software but was never released; the complete version, missing only music and final bug testing, was recovered later. Code: Nick Taylor; graphics: Ashley Routledge."
+  },
+  "synopsis": "Plattformspiel mit scrollenden Levels. Als Bugs Bunny springt man über Plattformen und sammelt Gegenstände und Karotten ein; es gibt vier Levels. Das Spiel sollte bei Hi-Tec Software erscheinen, wurde aber nie veröffentlicht; die fertige Fassung, der nur Musik und letzte Fehlertests fehlten, wurde später wiedergefunden. Programm: Nick Taylor; Grafik: Ashley Routledge.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

@@ -20,12 +20,26 @@
     "ss": "images/cb/cbeca0001c1024ef3331ff866add55a63051a828.png",
     "sstitle": "images/b9/b998a38ffce8075995fc9d4fe70d5afdb710e159.png"
   },
+  "texts": {
+    "de": "Awesome SlamSibs Infinite ist ein Kampfspiel für ein oder zwei Spieler. Die Kämpfer treten auf einer Arena aus mehreren schwebenden Plattformen gegeneinander an; am unteren Bildrand zeigt eine Prozentanzeige je Kämpfer den erlittenen Schaden.\n\nDas Spiel erschien im Oktober 2026 auf der Zoo 2026 in Orivesi und belegte dort den ersten Platz im C64-Spielewettbewerb. Eine Vorabfassung war 2022 unter dem Namen Awesome Slam Siblings im Umlauf.\n\nDiese Fassung ist die EasyFlash-Veröffentlichung von TREX mit fünf Trainer-Optionen und Dokumentation (+5D).\n\nCode: Donovan, Trap · Grafik: Donovan, Sulevi",
+    "en": "Awesome SlamSibs Infinite is a fighting game for one or two players. The fighters face each other in an arena made of several floating platforms; a percentage display for each fighter at the bottom of the screen shows the damage taken.\n\nThe game was released in October 2026 at Zoo 2026 in Orivesi, where it took first place in the C64 game competition. A preview version circulated in 2022 under the name Awesome Slam Siblings.\n\nThis version is the EasyFlash release by TREX with five trainer options and documentation (+5D).\n\nCode: Donovan, Trap · Graphics: Donovan, Sulevi"
+  },
+  "synopsis": "Awesome SlamSibs Infinite ist ein Kampfspiel für ein oder zwei Spieler. Die Kämpfer treten auf einer Arena aus mehreren schwebenden Plattformen gegeneinander an; am unteren Bildrand zeigt eine Prozentanzeige je Kämpfer den erlittenen Schaden.\n\nDas Spiel erschien im Oktober 2026 auf der Zoo 2026 in Orivesi und belegte dort den ersten Platz im C64-Spielewettbewerb. Eine Vorabfassung war 2022 unter dem Namen Awesome Slam Siblings im Umlauf.\n\nDiese Fassung ist die EasyFlash-Veröffentlichung von TREX mit fünf Trainer-Optionen und Dokumentation (+5D).\n\nCode: Donovan, Trap · Grafik: Donovan, Sulevi",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

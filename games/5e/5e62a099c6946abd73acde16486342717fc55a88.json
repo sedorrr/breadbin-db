@@ -20,12 +20,26 @@
     "ss": "images/7b/7b13f4e7dfc4686ba1f2f84c22ebc10cdc0c11a5.png",
     "sstitle": "images/a0/a021d2ae43330de70d30501b216cafcb7b0b5de0.png"
   },
+  "texts": {
+    "de": "Spiel zum Film von 1992. Ripley muss in den Gängen der Strafkolonie Fiorina 161 innerhalb eines Zeitlimits alle gefangenen Häftlinge befreien und dann den Ausgang erreichen. Die weitläufigen Level bestehen aus Plattformen, Leitern und Schächten; bewaffnet ist Ripley mit Impulsgewehr, Flammenwerfer, Granatwerfer und Handgranaten, die Munition ist knapp. Ein Bewegungsmelder zeigt Aliens in der Nähe an. Entwickelt von Probe, erschienen 1993 bei Virgin Games. Diese Fassung hat laut Dateiname einen Trainer mit neun Optionen.",
+    "en": "The game of the 1992 film. In the corridors of the penal colony Fiorina 161, Ripley has to free all captured prisoners within a time limit and then reach the exit. The sprawling levels consist of platforms, ladders and shafts; Ripley is armed with a pulse rifle, flamethrower, grenade launcher and hand grenades, and ammunition is scarce. A motion tracker shows aliens nearby. Developed by Probe, published by Virgin Games in 1993. According to the file name this release has a trainer with nine options."
+  },
+  "synopsis": "Spiel zum Film von 1992. Ripley muss in den Gängen der Strafkolonie Fiorina 161 innerhalb eines Zeitlimits alle gefangenen Häftlinge befreien und dann den Ausgang erreichen. Die weitläufigen Level bestehen aus Plattformen, Leitern und Schächten; bewaffnet ist Ripley mit Impulsgewehr, Flammenwerfer, Granatwerfer und Handgranaten, die Munition ist knapp. Ein Bewegungsmelder zeigt Aliens in der Nähe an. Entwickelt von Probe, erschienen 1993 bei Virgin Games. Diese Fassung hat laut Dateiname einen Trainer mit neun Optionen.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

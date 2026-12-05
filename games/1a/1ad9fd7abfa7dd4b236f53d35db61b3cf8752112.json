@@ -20,12 +20,26 @@
     "ss": "images/e0/e07e4de49365d2b3a35116a6a1589436c48576b5.png",
     "sstitle": "images/30/30d38f85d106e9e50a7487c5ae4ffba36d7a7eef.png"
   },
+  "texts": {
+    "de": "Plattformspiel mit Rätselanteil. Als Stormlord muss man die Feen befreien, die eine böse Königin gefangen hält. Dazu sammelt man Gegenstände wie Schlüssel, Honigtopf oder Regenschirm und setzt sie an der richtigen Stelle ein; tragen kann man immer nur einen. Gegner werden mit Wurfgeschossen bekämpft, Sprungfedern schleudern die Figur über weite Strecken. Jeder Level muss vor Ablauf der Zeit geschafft sein. Das Original stammt von Raffaele Cecco; die C64-Fassung erschien 1989 bei Hewson.",
+    "en": "A platform game with puzzle elements. As Stormlord you have to free the fairies held captive by an evil queen. To do this you collect objects such as keys, a honey pot or an umbrella and use them in the right place; only one can be carried at a time. Enemies are fought with thrown missiles, and springboards catapult the character over long distances. Each level has to be completed before time runs out. The original is by Raffaele Cecco; the C64 version was published by Hewson in 1989."
+  },
+  "synopsis": "Plattformspiel mit Rätselanteil. Als Stormlord muss man die Feen befreien, die eine böse Königin gefangen hält. Dazu sammelt man Gegenstände wie Schlüssel, Honigtopf oder Regenschirm und setzt sie an der richtigen Stelle ein; tragen kann man immer nur einen. Gegner werden mit Wurfgeschossen bekämpft, Sprungfedern schleudern die Figur über weite Strecken. Jeder Level muss vor Ablauf der Zeit geschafft sein. Das Original stammt von Raffaele Cecco; die C64-Fassung erschien 1989 bei Hewson.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

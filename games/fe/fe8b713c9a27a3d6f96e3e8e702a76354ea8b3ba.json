@@ -20,12 +20,26 @@
     "ss": "images/d6/d6995dfa965c3e3ee507a04de0a7cb50128f951d.png",
     "sstitle": "images/85/85d9e02ad0d9043a2f1563cf9aca2bdcf9901937.png"
   },
+  "texts": {
+    "de": "Plattformspiel. Die pelzigen Fuzzy Wuzzies sind auf einer Insel gestrandet und von Dämonen verschleppt worden; Clyde Radcliffe zieht los, um sie zu befreien. In den scrollenden Leveln schießt und speit er Feuer auf Gegner und sammelt Zauberwesen, mit denen er im Laden einer Hexe bessere Waffen kauft. Am Ende jedes Abschnitts steht eine Folterkammer: ein Bildschirm, in dem man unter Zeitdruck herausfinden muss, wie sich die Maschinerie aufhalten lässt. Entwickelt von Apex (John und Steve Rowlands), erschienen 1990 bei Thalamus; diese Datei ist eine Modulfassung.",
+    "en": "A platform game. The furry Fuzzy Wuzzies have been stranded on an island and carried off by demons; Clyde Radcliffe sets out to free them. In the scrolling levels he shoots and breathes fire at enemies and collects magic creatures with which he buys better weapons in a witch's shop. Each section ends with a torture screen, where you have to work out against the clock how to stop the machinery. Developed by Apex (John and Steve Rowlands), published by Thalamus in 1990; this file is a cartridge version."
+  },
+  "synopsis": "Plattformspiel. Die pelzigen Fuzzy Wuzzies sind auf einer Insel gestrandet und von Dämonen verschleppt worden; Clyde Radcliffe zieht los, um sie zu befreien. In den scrollenden Leveln schießt und speit er Feuer auf Gegner und sammelt Zauberwesen, mit denen er im Laden einer Hexe bessere Waffen kauft. Am Ende jedes Abschnitts steht eine Folterkammer: ein Bildschirm, in dem man unter Zeitdruck herausfinden muss, wie sich die Maschinerie aufhalten lässt. Entwickelt von Apex (John und Steve Rowlands), erschienen 1990 bei Thalamus; diese Datei ist eine Modulfassung.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

@@ -23,12 +23,26 @@
   "more_images": {
     "ss2": "images/5a/5a7ae646c1b678f23eefedde4ab05c6e71181d01.png"
   },
+  "texts": {
+    "de": "Spiel zum Film von 1986 in der amerikanischen Fassung von Activision; für Europa entstand ein anderes Spiel gleichen Namens. Es folgt der Filmhandlung in einer Reihe einzelner Abschnitte: die Ausrüstung der Marines erkennen, das Landungsschiff durch einen Tunnel aus Ringen zur Kolonie steuern, vier Marines aus einem Raum voller Aliens herausführen, einen Gang verteidigen, mit Newt durch die Lüftungsschächte fliehen und zuletzt im Laderoboter gegen die Königin kämpfen. Erschienen 1986 bei Activision.",
+    "en": "The game of the 1986 film in Activision's American version; a different game of the same name was made for Europe. It follows the film's plot in a series of separate sections: identifying the marines' equipment, steering the dropship through a tunnel of rings to the colony, leading four marines out of a room full of aliens, defending a corridor, fleeing through the air ducts with Newt and finally fighting the queen in the power loader. Published by Activision in 1986."
+  },
+  "synopsis": "Spiel zum Film von 1986 in der amerikanischen Fassung von Activision; für Europa entstand ein anderes Spiel gleichen Namens. Es folgt der Filmhandlung in einer Reihe einzelner Abschnitte: die Ausrüstung der Marines erkennen, das Landungsschiff durch einen Tunnel aus Ringen zur Kolonie steuern, vier Marines aus einem Raum voller Aliens herausführen, einen Gang verteidigen, mit Newt durch die Lüftungsschächte fliehen und zuletzt im Laderoboter gegen die Königin kämpfen. Erschienen 1986 bei Activision.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

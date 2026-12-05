@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "sha1": "f6a51bd6d9e9d5aa65461ee7af4a0303ffbe9c08",
+  "md5": "10b59e2874e70219f72653090b8fe3e5",
+  "crc32": "81737a26",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "build_2023_04_27.d64"
+  ],
+  "title": "Deathflood: Dungeon of Doom",
+  "year": "2023",
+  "publisher": "poly.play",
+  "developer": "Windigo Productions",
+  "genres": [
+    "Plattform",
+    "Multi Screen"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/32/320f0fc45309e7f0a2bda7308c2c157782364de2.png",
+    "sstitle": "images/46/469b34c08e51d61307e8b4fcaee77e27c0f0d7e3.png"
+  },
+  "texts": {
+    "de": "Plattformspiel. Man ist tief in einem dunklen Verlies eingeschlossen, voller Kreaturen und Fallen, und das Wasser steigt unaufhörlich; Ziel ist es, lebend zu entkommen. Es gibt drei Welten mit jeweils eigener Grafik, eigenen Gegnern, eigenem Spielablauf und eigener Musik. Von Windigo Productions (2023); eine Ausgabe in der Schachtel erschien bei poly.play.",
+    "en": "A platform game. You are locked deep down in a dark dungeon full of creatures and traps, with a constantly rising flood; the goal is to escape alive. There are three worlds, each with its own graphics, foes, gameplay and soundtrack. By Windigo Productions (2023); a boxed edition was published by poly.play."
+  },
+  "synopsis": "Plattformspiel. Man ist tief in einem dunklen Verlies eingeschlossen, voller Kreaturen und Fallen, und das Wasser steigt unaufhörlich; Ziel ist es, lebend zu entkommen. Es gibt drei Welten mit jeweils eigener Grafik, eigenen Gegnern, eigenem Spielablauf und eigener Musik. Von Windigo Productions (2023); eine Ausgabe in der Schachtel erschien bei poly.play.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

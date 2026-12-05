@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "688e12e5a1a25220dcb44f56bf0a447726b75fff",
+  "md5": "916060b0a5a2d03d3d9846438ec01f9f",
+  "crc32": "55784545",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Castlewars+6MDGT[ExCeSs].d64"
+  ],
+  "title": "Castle Wars",
+  "year": "2020",
+  "publisher": "Unofficial Conversion",
+  "genres": [
+    "Strategie",
+    "Krieg"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/9a/9a74847d27abddb869a3ae490908653e6d7613d9.png",
+    "sstitle": "images/e9/e923e8e9f66328b5bb04118bda88f392ec755f3d.png"
+  },
+  "texts": {
+    "de": "Kartenspiel für einen Spieler gegen den Computer oder für zwei. Beide Seiten besitzen eine Burg und eine Mauer. Reihum spielt man eine Karte aus: Bausteine erhöhen Burg oder Mauer, Waffen greifen den Gegner an, Kristalle ermöglichen Zauber; jede Karte kostet Rohstoffe, die Baumeister, Soldaten und Magier jede Runde nachliefern. Es gewinnt, wer seine Burg auf volle Höhe bringt oder die gegnerische zerstört. Inoffizielle C64-Umsetzung von 2020. Diese Fassung stammt von Excess und hat einen Trainer mit sechs Optionen.",
+    "en": "A card game for one player against the computer or for two. Each side has a castle and a wall. In turn you play a card: bricks raise castle or wall, weapons attack the opponent, crystals power spells; each card costs resources that builders, soldiers and mages supply every round. The winner is whoever builds their castle to full height or destroys the opponent's. An unofficial C64 conversion from 2020. This release is by Excess and includes a trainer with six options."
+  },
+  "synopsis": "Kartenspiel für einen Spieler gegen den Computer oder für zwei. Beide Seiten besitzen eine Burg und eine Mauer. Reihum spielt man eine Karte aus: Bausteine erhöhen Burg oder Mauer, Waffen greifen den Gegner an, Kristalle ermöglichen Zauber; jede Karte kostet Rohstoffe, die Baumeister, Soldaten und Magier jede Runde nachliefern. Es gewinnt, wer seine Burg auf volle Höhe bringt oder die gegnerische zerstört. Inoffizielle C64-Umsetzung von 2020. Diese Fassung stammt von Excess und hat einen Trainer mit sechs Optionen.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

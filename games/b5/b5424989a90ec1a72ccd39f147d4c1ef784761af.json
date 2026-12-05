@@ -20,12 +20,26 @@
     "ss": "images/73/73e3295fcc6140ec9f8db33df5c740a604f9d887.png",
     "sstitle": "images/83/830a1b3d9f146cd6b8088690d8ef916194e530ad.png"
   },
+  "texts": {
+    "de": "Fortsetzung von Test Drive. Diesmal fährt man in einem Ferrari F40 oder Porsche 959 gegen die Uhr oder im direkten Duell gegen den jeweils anderen Wagen, den der Computer steuert. Die Strecke führt aus der Cockpitsicht über Landstraßen durch wechselnde Landschaften; Verkehr und Polizei sind wieder dabei, jede Etappe endet an einer Tankstelle. Weitere Wagen und Strecken erschienen als Zusatzdisketten. Erschienen 1989 bei Accolade.",
+    "en": "The sequel to Test Drive. This time you drive a Ferrari F40 or Porsche 959 against the clock or in a direct duel against the other car, controlled by the computer. Seen from the cockpit, the route leads along country roads through changing scenery; traffic and police are back, and each stage ends at a petrol station. Further cars and routes were released as add-on disks. Published by Accolade in 1989."
+  },
+  "synopsis": "Fortsetzung von Test Drive. Diesmal fährt man in einem Ferrari F40 oder Porsche 959 gegen die Uhr oder im direkten Duell gegen den jeweils anderen Wagen, den der Computer steuert. Die Strecke führt aus der Cockpitsicht über Landstraßen durch wechselnde Landschaften; Verkehr und Polizei sind wieder dabei, jede Etappe endet an einer Tankstelle. Weitere Wagen und Strecken erschienen als Zusatzdisketten. Erschienen 1989 bei Accolade.",
   "history": [
     {
       "date": "2026-11-21",
       "by": "Rumpelkammer",
       "contribution": 19,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

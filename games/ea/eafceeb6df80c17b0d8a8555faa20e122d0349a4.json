@@ -20,12 +20,26 @@
     "ss": "images/49/4906fa7f8b762769ec3ae1b4344a60a5168a694f.png",
     "sstitle": "images/05/050f8f32da1b5979503905d3f776857b1b03cfed.png"
   },
+  "texts": {
+    "de": "Fortsetzung von Arkanoid nach dem Taito-Spielautomaten. Wieder räumt man mit Schläger und Ball Steinmauern ab, diesmal mit neuen Steinarten und zusätzlichen Kapseln. Nach jeder Runde wählt man zwischen einem linken und einem rechten Ausgang und damit zwischen zwei verschiedenen Folgerunden. Am Ende wartet erneut Doh. C64-Fassung von Imagine, 1988.",
+    "en": "The sequel to Arkanoid, based on the Taito arcade game. Once again you clear walls of bricks with bat and ball, this time with new brick types and additional capsules. After each round you choose between a left and a right exit and thus between two different follow-up rounds. Doh waits at the end once more. C64 version by Imagine, 1988."
+  },
+  "synopsis": "Fortsetzung von Arkanoid nach dem Taito-Spielautomaten. Wieder räumt man mit Schläger und Ball Steinmauern ab, diesmal mit neuen Steinarten und zusätzlichen Kapseln. Nach jeder Runde wählt man zwischen einem linken und einem rechten Ausgang und damit zwischen zwei verschiedenen Folgerunden. Am Ende wartet erneut Doh. C64-Fassung von Imagine, 1988.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

@@ -23,12 +23,26 @@
   "more_images": {
     "ss2": "images/7f/7f66dc25eda63b830a8e802cf743cb75331e961e.png"
   },
+  "texts": {
+    "de": "Lebenssimulation des Psychologen Peter J. Favaro. Man durchlebt ein ganzes Leben in sieben Abschnitten von der Geburt bis ins hohe Alter. Auf einer Karte wählt man Symbole für einzelne Erlebnisse, liest eine kurze Szene und entscheidet per Auswahl, wie die Figur fühlt und handelt. Die Entscheidungen verändern Werte wie Selbstvertrauen, Gesundheit oder soziale Fähigkeiten und damit den weiteren Lebensweg. Dies ist die Fassung mit männlicher Hauptfigur; Activision veröffentlichte das Spiel 1986 getrennt für beide Geschlechter.",
+    "en": "A life simulation by psychologist Peter J. Favaro. You live through an entire life in seven stages, from birth to old age. On a map you pick icons representing individual experiences, read a short scene and choose how your character feels and acts. The decisions change values such as confidence, health or social skills and with them the further course of life. This is the version with a male protagonist; Activision published the game separately for both sexes in 1986."
+  },
+  "synopsis": "Lebenssimulation des Psychologen Peter J. Favaro. Man durchlebt ein ganzes Leben in sieben Abschnitten von der Geburt bis ins hohe Alter. Auf einer Karte wählt man Symbole für einzelne Erlebnisse, liest eine kurze Szene und entscheidet per Auswahl, wie die Figur fühlt und handelt. Die Entscheidungen verändern Werte wie Selbstvertrauen, Gesundheit oder soziale Fähigkeiten und damit den weiteren Lebensweg. Dies ist die Fassung mit männlicher Hauptfigur; Activision veröffentlichte das Spiel 1986 getrennt für beide Geschlechter.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

@@ -23,12 +23,26 @@
   "more_images": {
     "ss2": "images/f2/f2db10a40213b0cf875a0b7379ad12190bebdf47.png"
   },
+  "texts": {
+    "de": "Mit dem Motorrad fährt man durch eine Stadt in schräger Draufsicht und sucht 40 Gegenstände, die als Teile verstreut liegen und das Motorrad für das abschließende Beschleunigungsrennen ausrüsten. Der Weg führt über Straßen, Baustellen, Rampen und einen See; Sprit ist knapp und muss nachgetankt werden. Hauptfigur ist Clumsy Colin, die Werbefigur einer britischen Knabbermarke. Erschienen 1985 bei Mastertronic; Musik: Rob Hubbard.",
+    "en": "You ride a motorbike through a town shown in an angled overhead view, looking for 40 items scattered around that equip the bike for the final drag race. The route leads across roads, building sites, ramps and a lake; fuel is short and has to be topped up. The hero is Clumsy Colin, the mascot of a British snack brand. Published by Mastertronic in 1985; music: Rob Hubbard."
+  },
+  "synopsis": "Mit dem Motorrad fährt man durch eine Stadt in schräger Draufsicht und sucht 40 Gegenstände, die als Teile verstreut liegen und das Motorrad für das abschließende Beschleunigungsrennen ausrüsten. Der Weg führt über Straßen, Baustellen, Rampen und einen See; Sprit ist knapp und muss nachgetankt werden. Hauptfigur ist Clumsy Colin, die Werbefigur einer britischen Knabbermarke. Erschienen 1985 bei Mastertronic; Musik: Rob Hubbard.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

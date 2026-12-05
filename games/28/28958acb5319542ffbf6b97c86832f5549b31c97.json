@@ -20,12 +20,26 @@
     "ss": "images/2b/2bf8bb2b656cfebed6d9bd8d62f39a84e77f74b4.png",
     "sstitle": "images/e2/e268f96fdca1a403f2085205b283e3fb7db32c4e.png"
   },
+  "texts": {
+    "de": "Fortsetzung von Impossible Mission. Elvin Atombender hat sich in einer Festung aus acht Türmen verschanzt. Als Agent durchsucht man die Räume der Türme nach Zahlencodes, um die Durchgänge zum nächsten Turm zu öffnen, und nach Musikstücken in Tresoren, die zusammen den Zugang zum mittleren Turm freigeben. Roboter verschiedener Bauart bewachen die Räume; gegen sie helfen Bomben, Minen und Befehle, die man an Terminals einsetzt. Das Zeitlimit beträgt acht Stunden. Erschienen 1988 bei Epyx.",
+    "en": "The sequel to Impossible Mission. Elvin Atombender has entrenched himself in a fortress of eight towers. As an agent you search the rooms of the towers for number codes that open the passages to the next tower, and for pieces of music locked in safes that together grant access to the central tower. Robots of various kinds guard the rooms; bombs, mines and commands entered at terminals help against them. The time limit is eight hours. Published by Epyx in 1988."
+  },
+  "synopsis": "Fortsetzung von Impossible Mission. Elvin Atombender hat sich in einer Festung aus acht Türmen verschanzt. Als Agent durchsucht man die Räume der Türme nach Zahlencodes, um die Durchgänge zum nächsten Turm zu öffnen, und nach Musikstücken in Tresoren, die zusammen den Zugang zum mittleren Turm freigeben. Roboter verschiedener Bauart bewachen die Räume; gegen sie helfen Bomben, Minen und Befehle, die man an Terminals einsetzt. Das Zeitlimit beträgt acht Stunden. Erschienen 1988 bei Epyx.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

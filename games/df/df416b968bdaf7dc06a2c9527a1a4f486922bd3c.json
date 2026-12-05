@@ -21,12 +21,26 @@
     "ss": "images/8c/8c806842a58b89322c9baf9aee34ab4396b48a8f.png",
     "sstitle": "images/44/44ff5f1c8ea280f6a69ea45e9739cbefbf0e46c4.png"
   },
+  "texts": {
+    "de": "Arcade-Fußball aus der Vogelperspektive, angelehnt an Sensible Soccer und Kick Off. Auf dem Feld stehen vier Tore mit vier Torhütern, eines an jeder Seite. Für einen oder zwei Spieler. Von Eduardo Maronas Monks (emmonks), erschienen 2026, in C mit dem Compiler cc65 geschrieben. Diese Fassung stammt von Blazon und hat eine Anleitung.",
+    "en": "Top-down arcade football inspired by Sensible Soccer and Kick Off. The pitch has four goals with four goalkeepers, one on each side. For one or two players. By Eduardo Maronas Monks (emmonks), released in 2026 and written in C with the cc65 compiler. This release is by Blazon and includes documentation."
+  },
+  "synopsis": "Arcade-Fußball aus der Vogelperspektive, angelehnt an Sensible Soccer und Kick Off. Auf dem Feld stehen vier Tore mit vier Torhütern, eines an jeder Seite. Für einen oder zwei Spieler. Von Eduardo Maronas Monks (emmonks), erschienen 2026, in C mit dem Compiler cc65 geschrieben. Diese Fassung stammt von Blazon und hat eine Anleitung.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

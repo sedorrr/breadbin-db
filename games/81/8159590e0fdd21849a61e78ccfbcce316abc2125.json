@@ -20,12 +20,26 @@
     "ss": "images/56/56327fc42492ad6a36402a9214db4a6e44cc9ee1.png",
     "sstitle": "images/e2/e2d4aeee9433c03008d3fb42e767dfeb97235848.png"
   },
+  "texts": {
+    "de": "U-Boot-Simulation im Pazifikkrieg. Als Kommandant eines amerikanischen U-Boots spürt man japanische Geleitzüge auf und greift sie mit Torpedos und Deckgeschütz an. Man wechselt zwischen Brücke, Periskop, Seekarte, Instrumenten und Schadensanzeige und muss auf Tauchtiefe, Batterien, Treibstoff und Zerstörer mit Wasserbomben achten. Zur Wahl stehen Übungen, einzelne Geleitzugangriffe und ganze Feindfahrten. Das Spiel von Sid Meier erschien 1985 bei MicroProse.",
+    "en": "A submarine simulation set in the Pacific War. As commander of an American submarine you track down Japanese convoys and attack them with torpedoes and the deck gun. You switch between bridge, periscope, chart, gauges and damage report and have to watch depth, batteries, fuel and destroyers with depth charges. There are training scenarios, single convoy actions and complete war patrols to choose from. The game by Sid Meier was published by MicroProse in 1985."
+  },
+  "synopsis": "U-Boot-Simulation im Pazifikkrieg. Als Kommandant eines amerikanischen U-Boots spürt man japanische Geleitzüge auf und greift sie mit Torpedos und Deckgeschütz an. Man wechselt zwischen Brücke, Periskop, Seekarte, Instrumenten und Schadensanzeige und muss auf Tauchtiefe, Batterien, Treibstoff und Zerstörer mit Wasserbomben achten. Zur Wahl stehen Übungen, einzelne Geleitzugangriffe und ganze Feindfahrten. Das Spiel von Sid Meier erschien 1985 bei MicroProse.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

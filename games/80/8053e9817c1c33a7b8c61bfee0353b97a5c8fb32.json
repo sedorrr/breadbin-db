@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "8053e9817c1c33a7b8c61bfee0353b97a5c8fb32",
+  "md5": "ad82e925909a5129a6a2e19cd0ee0236",
+  "crc32": "150dc823",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Bug Bomber+6.d64"
+  ],
+  "title": "Bugbomber",
+  "year": "1992",
+  "publisher": "Kingsoft",
+  "genres": [
+    "Arcade",
+    "Bomberman"
+  ],
+  "players": "1-4",
+  "images": {
+    "ss": "images/f6/f6aa9403eca8ff2214cd16af5f656f40dd3763ea.png",
+    "sstitle": "images/3c/3c56765c8390fa8ce494740410d390e9189192ea.png"
+  },
+  "texts": {
+    "de": "Spiel für bis zu vier Spieler in der Art von Bomberman. In einem Labyrinth aus der Vogelperspektive legt man Bomben, um Mauern wegzusprengen und die Gegner zu treffen. Zusätzlich legt man Eier, aus denen Helfer schlüpfen, die selbstständig Gegner jagen, Bomben legen oder Wege freiräumen. Extras verbessern Bomben und Tempo. Erschienen 1992 bei Kingsoft. Diese Fassung hat laut Dateiname einen Trainer mit sechs Optionen.",
+    "en": "A game for up to four players in the manner of Bomberman. In a maze seen from above you lay bombs to blast away walls and hit your opponents. You can also lay eggs that hatch into helpers which hunt opponents, lay bombs or clear paths on their own. Extras improve bombs and speed. Published by Kingsoft in 1992. According to the file name this release has a trainer with six options."
+  },
+  "synopsis": "Spiel für bis zu vier Spieler in der Art von Bomberman. In einem Labyrinth aus der Vogelperspektive legt man Bomben, um Mauern wegzusprengen und die Gegner zu treffen. Zusätzlich legt man Eier, aus denen Helfer schlüpfen, die selbstständig Gegner jagen, Bomben legen oder Wege freiräumen. Extras verbessern Bomben und Tempo. Erschienen 1992 bei Kingsoft. Diese Fassung hat laut Dateiname einen Trainer mit sechs Optionen.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

@@ -21,16 +21,25 @@
     "sstitle": "images/41/41d73176161930b4af113100e1f872853fcdc1e6.png"
   },
   "texts": {
-    "de": "Fantasy-Rollenspiel mit Dungeon-Ansicht aus der Ich-Perspektive: Der Spieler wählt einen Champion und stellt aus weiteren Figuren eine Gruppe von vier zusammen, die sich Feld für Feld durch Burgen und Verliese bewegt. Gekämpft wird in Echtzeit, dazu kommen Zaubersprüche, Gegenstände, Schlüssel und Rätsel. Mit anderen Figuren kann man sprechen, handeln und sie anwerben.\n\nUmsetzung des Amiga- und Atari-ST-Spiels, herausgegeben 1990 von Image Works. Diese Datei enthält das Spiel als Diskettenabbild (D64).",
-    "en": "Fantasy role-playing game with a first-person dungeon view: the player chooses a champion and recruits further characters into a party of four, which moves square by square through castles and dungeons. Combat takes place in real time, alongside spells, items, keys and puzzles. Other characters can be talked to, traded with and recruited.\n\nConversion of the Amiga and Atari ST game, published in 1990 by Image Works. This file contains the game as a disk image (D64)."
+    "de": "Rollenspiel aus der Ich-Perspektive im Stil von Dungeon Master. Aus 16 Recken wählt man einen Anführer und stellt nach und nach eine Vierergruppe zusammen, um die Türme der Bloodwych zu durchqueren, Kristalle zu sammeln und den Magier Zendick aufzuhalten. Gekämpft und gezaubert wird in Echtzeit; mit anderen Figuren kann man reden, handeln und sie anwerben. Zwei Spieler können gleichzeitig auf geteiltem Bildschirm spielen, jeder mit eigener Gruppe. Erschienen 1990 bei Image Works.",
+    "en": "A first-person role-playing game in the style of Dungeon Master. From 16 champions you choose a leader and gradually assemble a party of four to make your way through the towers of the Bloodwych, collect crystals and stop the mage Zendick. Fighting and spellcasting happen in real time; you can talk to other characters, trade with them and recruit them. Two players can play simultaneously on a split screen, each with their own party. Published by Image Works in 1990."
   },
-  "synopsis": "Fantasy-Rollenspiel mit Dungeon-Ansicht aus der Ich-Perspektive: Der Spieler wählt einen Champion und stellt aus weiteren Figuren eine Gruppe von vier zusammen, die sich Feld für Feld durch Burgen und Verliese bewegt. Gekämpft wird in Echtzeit, dazu kommen Zaubersprüche, Gegenstände, Schlüssel und Rätsel. Mit anderen Figuren kann man sprechen, handeln und sie anwerben.\n\nUmsetzung des Amiga- und Atari-ST-Spiels, herausgegeben 1990 von Image Works. Diese Datei enthält das Spiel als Diskettenabbild (D64).",
+  "synopsis": "Rollenspiel aus der Ich-Perspektive im Stil von Dungeon Master. Aus 16 Recken wählt man einen Anführer und stellt nach und nach eine Vierergruppe zusammen, um die Türme der Bloodwych zu durchqueren, Kristalle zu sammeln und den Magier Zendick aufzuhalten. Gekämpft und gezaubert wird in Echtzeit; mit anderen Figuren kann man reden, handeln und sie anwerben. Zwei Spieler können gleichzeitig auf geteiltem Bildschirm spielen, jeder mit eigener Gruppe. Erschienen 1990 bei Image Works.",
   "history": [
     {
       "date": "2026-12-01",
       "by": "Rumpelkammer",
       "contribution": 38,
       "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
       "edited_by": [
         "Breadbin"
       ]

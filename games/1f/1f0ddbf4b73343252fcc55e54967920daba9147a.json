@@ -20,12 +20,26 @@
     "ss": "images/d2/d2f5325a2c3842bc7f345c26dfd4cc6c49149b55.png",
     "sstitle": "images/54/54a3af7b30e6efef6850b5808d7bed6f1956b9c6.png"
   },
+  "texts": {
+    "de": "Langsames 2D-Weltraumspiel in Vektorgrafik für einen Spieler oder zu zweit im Koop-Modus (Pilot und Bordschütze). Von orlof, erschienen 2023; das Spiel wurde später durch den Nachfolger Ad Astra 2420 ersetzt. Diese Fassung (V1.01) stammt von Laxity und hat einen Trainer mit drei Optionen und eine Anleitung.",
+    "en": "A slow-paced 2D space game in vector graphics for a single player or two players in co-op (pilot and gunner). By orlof, released in 2023; the game was later replaced by its successor Ad Astra 2420. This release (V1.01) is by Laxity and includes a trainer with three options and documentation."
+  },
+  "synopsis": "Langsames 2D-Weltraumspiel in Vektorgrafik für einen Spieler oder zu zweit im Koop-Modus (Pilot und Bordschütze). Von orlof, erschienen 2023; das Spiel wurde später durch den Nachfolger Ad Astra 2420 ersetzt. Diese Fassung (V1.01) stammt von Laxity und hat einen Trainer mit drei Optionen und eine Anleitung.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

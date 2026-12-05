@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "41bc42da676871710fd37148cfb30120afeb3de8",
+  "md5": "fa4606c37a8a5f7e9dde7360d842cb0b",
+  "crc32": "490ea5f1",
+  "size": 175531,
+  "format": "D64",
+  "files": [
+    "CASTLE-WOLFENSTEIN-8DG-HF.d64"
+  ],
+  "title": "Castle Wolfenstein",
+  "year": "1983",
+  "publisher": "Muse Software",
+  "genres": [
+    "Abenteuer",
+    "Arcade 2D"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/39/39b7cc36a807cf35e71e08df3453a79d2bfec3c8.png",
+    "sstitle": "images/81/8139763fa036ee65c77bb3a98563d9f2071f811d.png"
+  },
+  "texts": {
+    "de": "Schleichspiel aus der Vogelperspektive. Als gefangener alliierter Soldat im Zweiten Weltkrieg muss man aus einer Burg entkommen und möglichst die geheimen Kriegspläne mitnehmen. Man schleicht von Raum zu Raum, überrascht oder erschießt Wachen, durchsucht sie und öffnet Truhen mit Munition, Granaten, Uniformen und Schutzwesten. In Uniform lassen sich einfache Wachen täuschen, die SS-Wachen nicht. Die Wachen rufen den Spieler mit digitalisierter Sprache an. Das Spiel von Silas Warner erschien 1983 bei Muse Software für den C64.",
+    "en": "A stealth game seen from above. As a captured Allied soldier in the Second World War you have to escape from a castle, ideally taking the secret war plans with you. You sneak from room to room, surprise or shoot guards, search them and open chests containing ammunition, grenades, uniforms and bulletproof vests. A uniform fools ordinary guards, but not the SS. The guards challenge the player in digitised speech. The game by Silas Warner was released for the C64 by Muse Software in 1983."
+  },
+  "synopsis": "Schleichspiel aus der Vogelperspektive. Als gefangener alliierter Soldat im Zweiten Weltkrieg muss man aus einer Burg entkommen und möglichst die geheimen Kriegspläne mitnehmen. Man schleicht von Raum zu Raum, überrascht oder erschießt Wachen, durchsucht sie und öffnet Truhen mit Munition, Granaten, Uniformen und Schutzwesten. In Uniform lassen sich einfache Wachen täuschen, die SS-Wachen nicht. Die Wachen rufen den Spieler mit digitalisierter Sprache an. Das Spiel von Silas Warner erschien 1983 bei Muse Software für den C64.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

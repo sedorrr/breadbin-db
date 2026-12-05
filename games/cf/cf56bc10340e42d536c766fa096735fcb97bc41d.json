@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "cf56bc10340e42d536c766fa096735fcb97bc41d",
+  "md5": "73b79f201c2217b2097d7261aee7ef81",
+  "crc32": "a7dddf23",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "CHAMONIX.D64"
+  ],
+  "title": "Chamonix Challenge",
+  "year": "1987",
+  "publisher": "Infogrames",
+  "genres": [
+    "Sport",
+    "Verschiedenes"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/16/16b03c19a6de510a3186090ae8b820a156710685.png",
+    "sstitle": "images/d0/d0faec95b3857daca4d9cb7cc99ddf0c952a3ae6.png"
+  },
+  "more_images": {
+    "ss2": "images/81/817e6049ab2c1a44a0aa6c4dac9b56080b9c987a.png"
+  },
+  "texts": {
+    "de": "Bergsteigersimulation, in Frankreich als Bivouac erschienen. Man wählt eine Route im Mont-Blanc-Massiv, die Jahreszeit und packt den Rucksack mit Ausrüstung und Verpflegung. Der Aufstieg besteht aus mehreren Abschnitten: Wandern auf dem Zustieg, Gletscher mit Spalten, Eiswand und Felswand, an der man Hände und Füße einzeln setzt. Dabei muss man auf Kräfte, Kälte, Hunger und Wetter achten und rechtzeitig biwakieren. Erschienen 1987 bei Infogrames.",
+    "en": "A mountaineering simulation, released in France as Bivouac. You choose a route in the Mont Blanc massif and the season, and pack your rucksack with equipment and provisions. The ascent consists of several sections: hiking on the approach, a glacier with crevasses, an ice wall and a rock face where hands and feet are placed individually. You have to keep an eye on strength, cold, hunger and weather and bivouac in time. Published by Infogrames in 1987."
+  },
+  "synopsis": "Bergsteigersimulation, in Frankreich als Bivouac erschienen. Man wählt eine Route im Mont-Blanc-Massiv, die Jahreszeit und packt den Rucksack mit Ausrüstung und Verpflegung. Der Aufstieg besteht aus mehreren Abschnitten: Wandern auf dem Zustieg, Gletscher mit Spalten, Eiswand und Felswand, an der man Hände und Füße einzeln setzt. Dabei muss man auf Kräfte, Kälte, Hunger und Wetter achten und rechtzeitig biwakieren. Erschienen 1987 bei Infogrames.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

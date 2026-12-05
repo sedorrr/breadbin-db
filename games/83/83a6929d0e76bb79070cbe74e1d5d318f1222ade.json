@@ -19,12 +19,26 @@
     "ss": "images/09/0997db62429883dfa0b40884c308f060ef3904b9.png",
     "sstitle": "images/49/4965182bce25bfe6164c85dc7348c74b2c17269f.png"
   },
+  "texts": {
+    "de": "Umsetzung des gleichnamigen Brettspiels aus dem Warhammer-40.000-Universum. Man führt einen Trupp Space Marines der Blood Angels, Imperial Fists oder Ultramarines durch die Gänge eines verlassenen Raumschiffs, in dem Orks, Chaos-Marines, Symbionten und ein Cybot lauern. Gespielt wird rundenweise: Jeder Marine darf sich bewegen und schießen oder kämpfen, danach ziehen die Außerirdischen. Vor jeder der zwölf Missionen wählt man Waffen und Befehlskarten. Erschienen 1992 bei Gremlin Graphics.",
+    "en": "A conversion of the board game of the same name from the Warhammer 40,000 universe. You lead a squad of Space Marines of the Blood Angels, Imperial Fists or Ultramarines through the corridors of an abandoned starship where Orks, Chaos Marines, Genestealers and a Dreadnought lurk. Play is turn-based: each marine may move and shoot or fight, then the aliens take their turn. Before each of the twelve missions you select weapons and order cards. Published by Gremlin Graphics in 1992."
+  },
+  "synopsis": "Umsetzung des gleichnamigen Brettspiels aus dem Warhammer-40.000-Universum. Man führt einen Trupp Space Marines der Blood Angels, Imperial Fists oder Ultramarines durch die Gänge eines verlassenen Raumschiffs, in dem Orks, Chaos-Marines, Symbionten und ein Cybot lauern. Gespielt wird rundenweise: Jeder Marine darf sich bewegen und schießen oder kämpfen, danach ziehen die Außerirdischen. Vor jeder der zwölf Missionen wählt man Waffen und Befehlskarten. Erschienen 1992 bei Gremlin Graphics.",
   "history": [
     {
       "date": "2026-11-21",
       "by": "Rumpelkammer",
       "contribution": 19,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

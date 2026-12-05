@@ -6,7 +6,8 @@
   "size": 402256,
   "format": "CRT",
   "files": [
-    "Caren and the Tangled Tentacles v1.2 [EasyFlash].crt"
+    "Caren and the Tangled Tentacles v1.2 [EasyFlash].crt",
+    "caren_priorart_ef.crt"
   ],
   "screenscraper_id": "122269",
   "title": "Caren and the Tangled Tentacles",
@@ -23,6 +24,7 @@
     "en": "Caren and the Tangled Tentacles is a graphic adventure in the style of the LucasArts classics with a verb menu. The heroine Caren explores rooms, collects and combines items and solves puzzles while talking to odd characters, with nods to Day of the Tentacle already present in the title. The game was made for the Forum64 adventure competition in 2015 and later expanded several times, most recently in 2018 with the much larger \"Thank You Edition\". It is bilingual (German and English).\n\nDisk versions and EasyFlash cartridges are common, including the expanded 2018 version and a ZZAP! 64 covermount. It is played with a joystick in port 2.\n\nCode: Martin Wendt · Graphics: Oliver Lindau · Music: Kamil Wolnikowski"
   },
   "images": {
+    "ss": "images/67/67ae1657e5ba57cf87332d7d8ecf5194068565a7.png",
     "sstitle": "images/42/427540f08351e24f3971ff88de05d90fe959d80a.png"
   },
   "history": [
@@ -31,6 +33,12 @@
       "by": "Breadbin",
       "contribution": 20,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed"
     }
   ]
 }

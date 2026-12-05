@@ -20,12 +20,26 @@
     "ss": "images/db/db9674a0c16d4a02fde7aec1a06548dcd2f80629.png",
     "sstitle": "images/34/344342a8bb9a70a2eeb2f020db18b64864d9506d.png"
   },
+  "texts": {
+    "de": "Fortsetzung von Creatures. Clyde Radcliffe muss seine Kinder retten, die ein Dämon entführt hat und in Folterkammern festhält. Das Spiel besteht vor allem aus solchen Folterkammern: Bildschirmen, in denen man unter Zeitdruck herausfinden muss, wie sich die Maschinerie mit den vorhandenen Gegenständen und Wesen aufhalten lässt. Dazwischen liegen Abschnitte, in denen man die Geretteten über Wasser trägt oder ein Ungeheuer bekämpft. Entwickelt von Apex (John und Steve Rowlands), erschienen 1992 bei Thalamus; diese Datei ist eine Modulfassung.",
+    "en": "The sequel to Creatures. Clyde Radcliffe has to rescue his children, who have been kidnapped by a demon and are being held in torture chambers. The game consists mainly of such torture screens, in which you have to work out against the clock how to stop the machinery using the objects and creatures at hand. In between are sections where you carry the rescued across water or fight a monster. Developed by Apex (John and Steve Rowlands), published by Thalamus in 1992; this file is a cartridge version."
+  },
+  "synopsis": "Fortsetzung von Creatures. Clyde Radcliffe muss seine Kinder retten, die ein Dämon entführt hat und in Folterkammern festhält. Das Spiel besteht vor allem aus solchen Folterkammern: Bildschirmen, in denen man unter Zeitdruck herausfinden muss, wie sich die Maschinerie mit den vorhandenen Gegenständen und Wesen aufhalten lässt. Dazwischen liegen Abschnitte, in denen man die Geretteten über Wasser trägt oder ein Ungeheuer bekämpft. Entwickelt von Apex (John und Steve Rowlands), erschienen 1992 bei Thalamus; diese Datei ist eine Modulfassung.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

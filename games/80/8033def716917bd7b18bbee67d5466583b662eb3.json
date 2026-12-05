@@ -21,16 +21,25 @@
     "sstitle": "images/b7/b7ef6649e8cf9e4e7bd2ef0615f7cb8172d732af.png"
   },
   "texts": {
-    "de": "Neuumsetzung des Stern-Automaten Berzerk (1980): Ein Strichmännchen läuft durch ein Labyrinth aus Räumen und schießt auf Roboter, die zurückfeuern. Die Wände sind elektrisch geladen, jede Berührung kostet ein Leben. Wer sich zu lange in einem Raum aufhält, wird vom hüpfenden Smiley Evil Otto verfolgt, der sich nicht abschießen lässt; über die Ausgänge geht es in den nächsten Raum.\n\nVeröffentlicht von RGCD (2013). Diese Datei ist ein Crack der „Special Edition“ von Onslaught und Laxity mit vier Trainer-Optionen und Anleitung.",
-    "en": "Remake of Stern's arcade game Berzerk (1980): a stick figure walks through a maze of rooms and shoots robots that fire back. The walls are electrified and touching them costs a life. Anyone who stays in a room too long is chased by the bouncing smiley Evil Otto, who cannot be shot; the exits lead to the next room.\n\nPublished by RGCD (2013). This file is a crack of the \"Special Edition\" by Onslaught and Laxity with four trainer options and docs."
+    "de": "Neufassung des Stern-Spielautomaten Berzerk für den C64. Man läuft durch ein Labyrinth aus Räumen und schießt auf Roboter, die zurückfeuern; Wände und Roboter sind bei Berührung tödlich. Wer zu lange in einem Raum bleibt, wird vom unverwundbaren Evil Otto verfolgt. Die Roboter sprechen mit digitalisierter Sprache. Programmiert von Martin Piper, als Modul bei RGCD erschienen; dies ist die „Special Edition“ von 2013. Diese Fassung stammt von Onslaught und Laxity und hat einen Trainer mit vier Optionen.",
+    "en": "A new version of the Stern arcade game Berzerk for the C64. You run through a maze of rooms shooting robots that fire back; touching walls or robots is fatal. Anyone who stays in a room too long is pursued by the invulnerable Evil Otto. The robots talk in digitised speech. Programmed by Martin Piper and released on cartridge by RGCD; this is the \"Special Edition\" from 2013. This release is by Onslaught and Laxity and includes a trainer with four options."
   },
-  "synopsis": "Neuumsetzung des Stern-Automaten Berzerk (1980): Ein Strichmännchen läuft durch ein Labyrinth aus Räumen und schießt auf Roboter, die zurückfeuern. Die Wände sind elektrisch geladen, jede Berührung kostet ein Leben. Wer sich zu lange in einem Raum aufhält, wird vom hüpfenden Smiley Evil Otto verfolgt, der sich nicht abschießen lässt; über die Ausgänge geht es in den nächsten Raum.\n\nVeröffentlicht von RGCD (2013). Diese Datei ist ein Crack der „Special Edition“ von Onslaught und Laxity mit vier Trainer-Optionen und Anleitung.",
+  "synopsis": "Neufassung des Stern-Spielautomaten Berzerk für den C64. Man läuft durch ein Labyrinth aus Räumen und schießt auf Roboter, die zurückfeuern; Wände und Roboter sind bei Berührung tödlich. Wer zu lange in einem Raum bleibt, wird vom unverwundbaren Evil Otto verfolgt. Die Roboter sprechen mit digitalisierter Sprache. Programmiert von Martin Piper, als Modul bei RGCD erschienen; dies ist die „Special Edition“ von 2013. Diese Fassung stammt von Onslaught und Laxity und hat einen Trainer mit vier Optionen.",
   "history": [
     {
       "date": "2026-12-01",
       "by": "Rumpelkammer",
       "contribution": 38,
       "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
       "edited_by": [
         "Breadbin"
       ]

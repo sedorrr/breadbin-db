@@ -21,12 +21,26 @@
     "ss": "images/ce/ce9f5e5ddaca9385b8def0eed9205c6463893055.png",
     "sstitle": "images/1e/1e3cc66fe47af195a70c0e23682f567df90fedd5.png"
   },
+  "texts": {
+    "de": "Nachfolger von 4Goal: Arcade-Fußball aus der Vogelperspektive auf einem Feld mit vier Toren. Spieler 1 nutzt den Joystick in Port 2; hoch/runter bewegt die Torhüter im Westen und Osten, links/rechts die im Norden und Süden. Im Modus gegen den Computer (wahlweise mit Verteidiger) dauern die Partien 45 Sekunden. Im Torwart-Modus steuert Spieler 1 alle vier Torhüter gleichzeitig gegen Spieler 2 (Mensch oder Computer) und soll möglichst viele Schüsse halten. Drei Schwierigkeitsgrade (Easy, Normal, Hard), Bestenlisten. Code, Grafik und Musik: Eduardo Maronas Monks (emmonks), erschienen 2026. Diese Fassung stammt von Blazon und hat eine Anleitung.",
+    "en": "The sequel to 4Goal: top-down arcade football on a pitch with four goals. Player 1 uses the joystick in port 2; up/down moves the west and east goalkeepers, left/right the north and south ones. In the mode against the computer (with an optional defender) matches last 45 seconds. In goalkeeper mode player 1 controls all four goalkeepers at once against player 2 (human or computer) and has to make as many saves as possible. Three difficulty levels (easy, normal, hard) and high-score tables. Code, graphics and music: Eduardo Maronas Monks (emmonks), released in 2026. This release is by Blazon and includes documentation."
+  },
+  "synopsis": "Nachfolger von 4Goal: Arcade-Fußball aus der Vogelperspektive auf einem Feld mit vier Toren. Spieler 1 nutzt den Joystick in Port 2; hoch/runter bewegt die Torhüter im Westen und Osten, links/rechts die im Norden und Süden. Im Modus gegen den Computer (wahlweise mit Verteidiger) dauern die Partien 45 Sekunden. Im Torwart-Modus steuert Spieler 1 alle vier Torhüter gleichzeitig gegen Spieler 2 (Mensch oder Computer) und soll möglichst viele Schüsse halten. Drei Schwierigkeitsgrade (Easy, Normal, Hard), Bestenlisten. Code, Grafik und Musik: Eduardo Maronas Monks (emmonks), erschienen 2026. Diese Fassung stammt von Blazon und hat eine Anleitung.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

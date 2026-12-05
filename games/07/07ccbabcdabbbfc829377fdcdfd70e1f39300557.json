@@ -23,12 +23,26 @@
   "more_images": {
     "ss2": "images/0d/0d6744680ffb34c03b36ef0b80493760ed189fa7.png"
   },
+  "texts": {
+    "de": "Zweiter Teil der Rollenspielreihe Alternate Reality. Von Außerirdischen entführt, findet sich die Spielfigur in einer fremden Welt wieder und erkundet nun das Verlies unter der Stadt Xebec's Demise. Man bewegt sich aus der Ich-Perspektive durch vier Ebenen, kämpft gegen Monster, handelt, tritt Gilden bei und muss auf Hunger, Durst, Müdigkeit und Krankheiten achten. Das Spiel erschien 1987 bei Datasoft; diese Datei ist eine Modulfassung.",
+    "en": "The second part of the Alternate Reality role-playing series. Abducted by aliens, the player's character finds itself in a strange world and now explores the dungeon beneath the city of Xebec's Demise. You move through four levels in a first-person view, fight monsters, trade, join guilds and have to keep an eye on hunger, thirst, fatigue and disease. The game was published by Datasoft in 1987; this file is a cartridge version."
+  },
+  "synopsis": "Zweiter Teil der Rollenspielreihe Alternate Reality. Von Außerirdischen entführt, findet sich die Spielfigur in einer fremden Welt wieder und erkundet nun das Verlies unter der Stadt Xebec's Demise. Man bewegt sich aus der Ich-Perspektive durch vier Ebenen, kämpft gegen Monster, handelt, tritt Gilden bei und muss auf Hunger, Durst, Müdigkeit und Krankheiten achten. Das Spiel erschien 1987 bei Datasoft; diese Datei ist eine Modulfassung.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

@@ -19,12 +19,26 @@
     "ss": "images/57/57ce474bf7d9f79232e7a758842605ed4abb3a20.png",
     "sstitle": "images/33/33d967f83d08d534d7c7a1feff7d04de5621a63b.png"
   },
+  "texts": {
+    "de": "Denkspiel. In einem Labyrinth aus Wänden liegen einzelne Atome verstreut, die zu einem vorgegebenen Molekül zusammengeschoben werden müssen. Ein angestoßenes Atom gleitet so lange in die gewählte Richtung, bis es auf ein Hindernis trifft; daraus ergibt sich das Knobeln um die richtige Zugfolge. Jedes Level hat ein Zeitlimit. Zwei Spieler können abwechselnd spielen. Die C64-Fassung erschien 1990 bei Thalion Software. Diese Fassung stammt von Lazer und hat einen Trainer mit zwei Optionen.",
+    "en": "A puzzle game. Individual atoms are scattered in a maze of walls and have to be pushed together to form a given molecule. An atom, once nudged, slides in the chosen direction until it hits an obstacle, which is what makes finding the right sequence of moves a puzzle. Each level has a time limit. Two players can take turns. The C64 version was published by Thalion Software in 1990. This release is by Lazer and includes a trainer with two options."
+  },
+  "synopsis": "Denkspiel. In einem Labyrinth aus Wänden liegen einzelne Atome verstreut, die zu einem vorgegebenen Molekül zusammengeschoben werden müssen. Ein angestoßenes Atom gleitet so lange in die gewählte Richtung, bis es auf ein Hindernis trifft; daraus ergibt sich das Knobeln um die richtige Zugfolge. Jedes Level hat ein Zeitlimit. Zwei Spieler können abwechselnd spielen. Die C64-Fassung erschien 1990 bei Thalion Software. Diese Fassung stammt von Lazer und hat einen Trainer mit zwei Optionen.",
   "history": [
     {
       "date": "2026-11-21",
       "by": "Rumpelkammer",
       "contribution": 19,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

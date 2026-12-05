@@ -20,12 +20,26 @@
     "ss": "images/be/be50771c3bbbfe833f5f930697e5ba4a5639a3b0.png",
     "sstitle": "images/95/95ffe72ca11c11c495d776822afa17a35cc3e082.png"
   },
+  "texts": {
+    "de": "Plattform-Knobelspiel. Der Schurke Mysterio hat Mary Jane entführt und hält sie in einem Filmstudio voller Fallen gefangen. Spider-Man kann an Wänden und Decken laufen und sich an Netzfäden schwingen; so erreicht man Schalter, die Türen öffnen, Fallen abstellen oder die Schwerkraft umkehren. Die Räume sind als Filmkulissen gestaltet. Entwickelt von Oxford Digital Enterprises, erschienen 1990 bei Empire Software.",
+    "en": "A puzzle platformer. The villain Mysterio has kidnapped Mary Jane and is holding her in a film studio full of traps. Spider-Man can walk on walls and ceilings and swing on web lines to reach switches that open doors, disable traps or reverse gravity. The rooms are designed as film sets. Developed by Oxford Digital Enterprises, published by Empire Software in 1990."
+  },
+  "synopsis": "Plattform-Knobelspiel. Der Schurke Mysterio hat Mary Jane entführt und hält sie in einem Filmstudio voller Fallen gefangen. Spider-Man kann an Wänden und Decken laufen und sich an Netzfäden schwingen; so erreicht man Schalter, die Türen öffnen, Fallen abstellen oder die Schwerkraft umkehren. Die Räume sind als Filmkulissen gestaltet. Entwickelt von Oxford Digital Enterprises, erschienen 1990 bei Empire Software.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

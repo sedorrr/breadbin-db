@@ -20,12 +20,26 @@
     "ss": "images/01/0156774ce73fb211fd2feb770dcf2dafc0693205.png",
     "sstitle": "images/c5/c54d3738fdafaf8ab0c02c22a4521f69308b840a.png"
   },
+  "texts": {
+    "de": "Plattformspiel mit umschaltenden Bildschirmen. Die Kinder des Außerirdischen Bod wurden entführt und über mehrere Zeitalter verstreut; Bod reist ihnen hinterher. Er kann springen, sich ducken, schwimmen und stellenweise fliegen. In den Levels gibt es Tränke, Sprungfedern, Teleporter, versteckte Plattformen und Schalter, die Wände entfernen. Die Zeit ist begrenzt, ein Trank verlängert sie. Erschienen 1992 bei Zeppelin Games. Programm und Grafik: Kent Murray.",
+    "en": "A flick-screen platform game. The children of Bod the alien have been abducted and scattered across several eras, and Bod travels after them. He can jump, duck, swim and sometimes fly. The levels contain potions, springs, teleports, hidden platforms and switches that remove walls. There is a time limit, which a potion extends. Published by Zeppelin Games in 1992. Code and graphics: Kent Murray."
+  },
+  "synopsis": "Plattformspiel mit umschaltenden Bildschirmen. Die Kinder des Außerirdischen Bod wurden entführt und über mehrere Zeitalter verstreut; Bod reist ihnen hinterher. Er kann springen, sich ducken, schwimmen und stellenweise fliegen. In den Levels gibt es Tränke, Sprungfedern, Teleporter, versteckte Plattformen und Schalter, die Wände entfernen. Die Zeit ist begrenzt, ein Trank verlängert sie. Erschienen 1992 bei Zeppelin Games. Programm und Grafik: Kent Murray.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

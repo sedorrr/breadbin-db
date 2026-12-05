@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "sha1": "812aac3b3ec042ddb34dd6d456108e0323c4d627",
+  "md5": "145c35364656e033aa1a8def66964775",
+  "crc32": "695db339",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "California_Games_REM-125.d64"
+  ],
+  "title": "California Games",
+  "year": "1987",
+  "publisher": "US Gold",
+  "genres": [
+    "Sport",
+    "Multi-Event"
+  ],
+  "players": "1-8",
+  "images": {
+    "ss": "images/a4/a483a01434086e198ccb86ccade41208fa345fc9.png",
+    "sstitle": "images/fc/fc1bbcb0cb7b33da8fb15b654c45f528458c2b37.png"
+  },
+  "more_images": {
+    "ss2": "images/f3/f37f7e909e741dcbb4fd7c2653f9b22c22f88725.png",
+    "ss3": "images/b9/b9ff8a9a4fd40c2f345914691ef01068e937bfc4.png"
+  },
+  "texts": {
+    "de": "Sportspiel mit sechs Disziplinen aus Kalifornien: Skateboard in der Halfpipe, Footbag, Surfen, Rollschuhlaufen, BMX und Frisbee. Bis zu acht Spieler treten nacheinander an, jeder für einen Sponsor; gewertet werden Tricks, Zeit und Stil. Die Disziplinen lassen sich einzeln üben oder als ganzer Wettkampf spielen. Entwickelt von Epyx, erschienen 1987; in Europa von US Gold vertrieben. Diese Fassung stammt von Remember.",
+    "en": "A sports game with six Californian events: half-pipe skateboarding, footbag, surfing, roller skating, BMX and flying disc. Up to eight players compete in turn, each for a sponsor; tricks, time and style are scored. The events can be practised individually or played as a full competition. Developed by Epyx and released in 1987; distributed in Europe by US Gold. This release is by Remember."
+  },
+  "synopsis": "Sportspiel mit sechs Disziplinen aus Kalifornien: Skateboard in der Halfpipe, Footbag, Surfen, Rollschuhlaufen, BMX und Frisbee. Bis zu acht Spieler treten nacheinander an, jeder für einen Sponsor; gewertet werden Tricks, Zeit und Stil. Die Disziplinen lassen sich einzeln üben oder als ganzer Wettkampf spielen. Entwickelt von Epyx, erschienen 1987; in Europa von US Gold vertrieben. Diese Fassung stammt von Remember.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

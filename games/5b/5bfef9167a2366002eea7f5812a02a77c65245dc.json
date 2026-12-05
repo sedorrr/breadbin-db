@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "sha1": "5bfef9167a2366002eea7f5812a02a77c65245dc",
+  "md5": "f4548f8a277acb6aa7ce78fe0ff10b2b",
+  "crc32": "8700134b",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Cats'n Critters+3D[EX].d64"
+  ],
+  "title": "Cats'n Critters",
+  "year": "2024",
+  "publisher": "Public Domain",
+  "developer": "NellyByte Software",
+  "genres": [
+    "Arcade",
+    "Sammeln"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/f9/f927668b08e365b9dd9c41bc4d32a1c5f19b5a61.png",
+    "sstitle": "images/36/362a6838a030fc09e9f2e1861eff5444c7512f39.png"
+  },
+  "texts": {
+    "de": "Plattformspiel für einen oder zwei Spieler. Die Katzen Maple und Button sollen ihren Garten von lästigem Getier befreien: Sie fangen möglichst viele Schmetterlinge und setzen Magie gegen die Tiere ein. Von NellyByte Software, erschienen 2024. Diese Fassung stammt von Excess und hat einen Trainer mit drei Optionen und eine Anleitung.",
+    "en": "A platform game for one or two players. The cats Maple and Button set out to rid their garden of menacing critters: they catch as many butterflies as possible and use magic against the critters. By NellyByte Software, released in 2024. This release is by Excess and includes a trainer with three options and documentation."
+  },
+  "synopsis": "Plattformspiel für einen oder zwei Spieler. Die Katzen Maple und Button sollen ihren Garten von lästigem Getier befreien: Sie fangen möglichst viele Schmetterlinge und setzen Magie gegen die Tiere ein. Von NellyByte Software, erschienen 2024. Diese Fassung stammt von Excess und hat einen Trainer mit drei Optionen und eine Anleitung.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

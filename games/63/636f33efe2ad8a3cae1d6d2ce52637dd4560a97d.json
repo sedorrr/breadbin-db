@@ -25,16 +25,25 @@
     "ss3": "images/0b/0bcdd4c196899773cd241fc6b926b4414db57e00.png"
   },
   "texts": {
-    "de": "Umsetzung des Atari-Games-Automaten: Rennspiel in der Draufsicht nach einem Atomkrieg. Bewaffnete Wagen fahren auf festen Strecken gegeneinander und können sich gegenseitig abschießen; Hindernisse und Gefahren auf der Bahn ändern sich von Runde zu Runde. Eingesammelte Schraubenschlüssel werden zwischen den Rennen gegen Verbesserungen wie Raketen, Reifen oder mehr Tempo getauscht. Zwei Spieler können gleichzeitig fahren, freie Plätze übernehmen computergesteuerte Wagen.\n\nDie C64-Fassung erschien 1990 bei Domark unter dem Label Tengen, umgesetzt von Teque London. Diese Datei ist ein Crack von Legend, NEI und Exodus als Diskettenabbild (D64) mit drei Trainer-Optionen.",
-    "en": "Conversion of the Atari Games arcade machine: an overhead racing game set after a nuclear war. Armed cars race each other on fixed tracks and can shoot one another; obstacles and hazards on the track change from round to round. Wrenches collected on the way are traded between races for upgrades such as missiles, tyres or more speed. Two players can race at the same time; free slots are taken by computer-controlled cars.\n\nThe C64 version was released in 1990 by Domark under the Tengen label, converted by Teque London. This file is a crack by Legend, NEI and Exodus as a disk image (D64) with three trainer options."
+    "de": "Umsetzung des Atari-Spielautomaten. Rennen aus der Vogelperspektive auf einem Bildschirm, im Stil von Super Sprint, aber in einer Welt nach dem Atomkrieg: Die Wagen sind bewaffnet und schießen aufeinander. Gefahren wird gegen Computerwagen oder zu zweit über Rundkurse mit Toren, Abkürzungen und Hindernissen. Mit eingesammelten Schraubenschlüsseln kauft man zwischen den Rennen bessere Reifen, mehr Tempo, Schilde und Raketen. C64-Fassung von Domark, 1990. Diese Fassung stammt von Legend und hat einen Trainer mit drei Optionen.",
+    "en": "A conversion of the Atari arcade game. Single-screen overhead racing in the style of Super Sprint, but set in a world after nuclear war: the cars are armed and fire at each other. You race against computer cars or a second player on circuits with gates, shortcuts and obstacles. Collected wrenches buy better tyres, more speed, shields and missiles between races. C64 version by Domark, 1990. This release is by Legend and includes a trainer with three options."
   },
-  "synopsis": "Umsetzung des Atari-Games-Automaten: Rennspiel in der Draufsicht nach einem Atomkrieg. Bewaffnete Wagen fahren auf festen Strecken gegeneinander und können sich gegenseitig abschießen; Hindernisse und Gefahren auf der Bahn ändern sich von Runde zu Runde. Eingesammelte Schraubenschlüssel werden zwischen den Rennen gegen Verbesserungen wie Raketen, Reifen oder mehr Tempo getauscht. Zwei Spieler können gleichzeitig fahren, freie Plätze übernehmen computergesteuerte Wagen.\n\nDie C64-Fassung erschien 1990 bei Domark unter dem Label Tengen, umgesetzt von Teque London. Diese Datei ist ein Crack von Legend, NEI und Exodus als Diskettenabbild (D64) mit drei Trainer-Optionen.",
+  "synopsis": "Umsetzung des Atari-Spielautomaten. Rennen aus der Vogelperspektive auf einem Bildschirm, im Stil von Super Sprint, aber in einer Welt nach dem Atomkrieg: Die Wagen sind bewaffnet und schießen aufeinander. Gefahren wird gegen Computerwagen oder zu zweit über Rundkurse mit Toren, Abkürzungen und Hindernissen. Mit eingesammelten Schraubenschlüsseln kauft man zwischen den Rennen bessere Reifen, mehr Tempo, Schilde und Raketen. C64-Fassung von Domark, 1990. Diese Fassung stammt von Legend und hat einen Trainer mit drei Optionen.",
   "history": [
     {
       "date": "2026-12-01",
       "by": "Rumpelkammer",
       "contribution": 38,
       "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
       "edited_by": [
         "Breadbin"
       ]

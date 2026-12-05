@@ -24,12 +24,26 @@
     "ss2": "images/3a/3ada695ec2b5099f48b759f59da947d6487d2d0f.png",
     "ss3": "images/bf/bf2ad27fafc1ee29d2909c7e160e293d7646b698.png"
   },
+  "texts": {
+    "de": "Umsetzung des Sega-Spielautomaten. Mit kleinen Buggys fährt man Rennen auf Strecken, die wie Achterbahnen aus Brücken, Steilkurven und Kuppen gebaut sind; man sieht den Wagen von hinten. Es gibt fünf Kurse mit je fünf Strecken und zwölf Fahrer zur Auswahl. Wer mindestens Dritter wird, kommt auf die nächste Strecke. C64-Fassung von Activision, 1990.",
+    "en": "A conversion of the Sega arcade game. You race small buggies on tracks built like roller coasters out of bridges, banked bends and crests, with the car seen from behind. There are five courses of five tracks each and twelve drivers to choose from. Finishing at least third takes you to the next track. C64 version by Activision, 1990."
+  },
+  "synopsis": "Umsetzung des Sega-Spielautomaten. Mit kleinen Buggys fährt man Rennen auf Strecken, die wie Achterbahnen aus Brücken, Steilkurven und Kuppen gebaut sind; man sieht den Wagen von hinten. Es gibt fünf Kurse mit je fünf Strecken und zwölf Fahrer zur Auswahl. Wer mindestens Dritter wird, kommt auf die nächste Strecke. C64-Fassung von Activision, 1990.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

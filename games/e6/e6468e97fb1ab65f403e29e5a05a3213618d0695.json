@@ -20,12 +20,26 @@
     "ss": "images/16/16d9bff29dbe1e851e01f7f509dec233cc489043.png",
     "sstitle": "images/c6/c6d96a0498bee6eaf281487c90e320a9929efdcf.png"
   },
+  "texts": {
+    "de": "Umsetzung des Taito-Spielautomaten in vier Szenen. Ein Forscher will seine Gefährtin aus der Gewalt von Kannibalen befreien: Er schwingt sich von Liane zu Liane, schwimmt durch einen Fluss voller Krokodile und muss dabei rechtzeitig Luft holen, läuft einen Hang hinauf, über den Felsbrocken herabrollen, und springt zuletzt über die Kannibalen hinweg zu der Gefangenen über dem Kessel. Danach beginnt alles schwieriger von vorn. C64-Fassung von Atarisoft, 1983.",
+    "en": "A conversion of the Taito arcade game in four scenes. An explorer sets out to free his companion from cannibals: he swings from vine to vine, swims through a river full of crocodiles while coming up for air in time, runs up a slope with boulders rolling down, and finally leaps over the cannibals to reach the captive above the cauldron. Then it all starts again at a higher difficulty. C64 version by Atarisoft, 1983."
+  },
+  "synopsis": "Umsetzung des Taito-Spielautomaten in vier Szenen. Ein Forscher will seine Gefährtin aus der Gewalt von Kannibalen befreien: Er schwingt sich von Liane zu Liane, schwimmt durch einen Fluss voller Krokodile und muss dabei rechtzeitig Luft holen, läuft einen Hang hinauf, über den Felsbrocken herabrollen, und springt zuletzt über die Kannibalen hinweg zu der Gefangenen über dem Kessel. Danach beginnt alles schwieriger von vorn. C64-Fassung von Atarisoft, 1983.",
   "history": [
     {
       "date": "2026-11-21",
       "by": "Rumpelkammer",
       "contribution": 19,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

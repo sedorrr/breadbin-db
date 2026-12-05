@@ -20,12 +20,26 @@
     "ss": "images/a0/a0153f92dfdbb24ed3ccef3038345823d1d023d6.png",
     "sstitle": "images/a7/a7762b75f9e98c0046f2853a1ac73baa3621f891.png"
   },
+  "texts": {
+    "de": "Umsetzung des Atari-Spielautomaten. Man fährt mit dem Skateboard durch eine Stadt in schräger Draufsicht, sammelt mit Tricks Punkte und verdient damit Eintrittskarten für die vier Skateparks: Rampe, Abfahrt, Sprung und Slalom. Dort gibt es Medaillen und Geld, mit dem man in den Läden bessere Ausrüstung kauft. Wer zu lange trödelt, wird von einem Bienenschwarm verfolgt. C64-Fassung von US Gold, 1987. Diese Fassung stammt von Wanderer und hat einen Trainer mit fünf Optionen.",
+    "en": "A conversion of the Atari arcade game. You skate through a city shown in an angled overhead view, score points with tricks and thereby earn tickets to the four skate parks: ramp, downhill, jump and slalom. There you win medals and money, which buys better equipment in the shops. Anyone who dawdles too long is chased by a swarm of bees. C64 version by US Gold, 1987. This release is by Wanderer and includes a trainer with five options."
+  },
+  "synopsis": "Umsetzung des Atari-Spielautomaten. Man fährt mit dem Skateboard durch eine Stadt in schräger Draufsicht, sammelt mit Tricks Punkte und verdient damit Eintrittskarten für die vier Skateparks: Rampe, Abfahrt, Sprung und Slalom. Dort gibt es Medaillen und Geld, mit dem man in den Läden bessere Ausrüstung kauft. Wer zu lange trödelt, wird von einem Bienenschwarm verfolgt. C64-Fassung von US Gold, 1987. Diese Fassung stammt von Wanderer und hat einen Trainer mit fünf Optionen.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

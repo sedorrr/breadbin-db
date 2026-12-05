@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "5910d9d22c2449ccdd6822395e102d0af27f9045",
+  "md5": "ec058a1a482fd67384f7a0f8ddc27321",
+  "crc32": "5b77ade8",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Bucket Wars (Dual) 1.3 +2 ONSLAUGHT.d64"
+  ],
+  "title": "Bucket Wars",
+  "year": "2020",
+  "publisher": "Protovision",
+  "genres": [
+    "Abenteuer",
+    "RPG 2D"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/92/922d6c3aa8d9ba5c36cedee16647831c5f20b52f.png",
+    "sstitle": "images/3e/3e61eca085d16bb27e3953ae29626b75398c56ba.png"
+  },
+  "texts": {
+    "de": "Kleines Taktik-Rollenspiel auf einem Raster. Man zieht seine Einheiten und greift an; Ziel ist es, den eigenen Lord in die Mitte der gegnerischen Festung zu bringen und den feindlichen Lord zu besiegen. Die Einheiten unterscheiden sich in ihrer Reichweite sowie in Stärken und Schwächen; hält man den Feuerknopf auf einer Einheit gedrückt, erscheint ein Menü bzw. ihre Werte. Das Original Bucket Wars 128 gewann einen C128-Programmierwettbewerb von 2019; die C64-Fassung stammt von Oziphantom mit Grafik von Robin Levy (2020). Diese Fassung (1.3) stammt von Onslaught und hat einen Trainer mit zwei Optionen.",
+    "en": "A small tactics RPG played on a grid. You move your units and attack; the goal is to get your lord into the centre of the opposing fort while killing the enemy lord. Units differ in movement range and in their strengths and weaknesses; holding fire on a unit opens a menu or its stats. The original Bucket Wars 128 won a 2019 C128 coding competition; the C64 version is by Oziphantom with graphics by Robin Levy (2020). This release (1.3) is by Onslaught and includes a trainer with two options."
+  },
+  "synopsis": "Kleines Taktik-Rollenspiel auf einem Raster. Man zieht seine Einheiten und greift an; Ziel ist es, den eigenen Lord in die Mitte der gegnerischen Festung zu bringen und den feindlichen Lord zu besiegen. Die Einheiten unterscheiden sich in ihrer Reichweite sowie in Stärken und Schwächen; hält man den Feuerknopf auf einer Einheit gedrückt, erscheint ein Menü bzw. ihre Werte. Das Original Bucket Wars 128 gewann einen C128-Programmierwettbewerb von 2019; die C64-Fassung stammt von Oziphantom mit Grafik von Robin Levy (2020). Diese Fassung (1.3) stammt von Onslaught und hat einen Trainer mit zwei Optionen.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

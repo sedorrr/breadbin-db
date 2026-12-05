@@ -23,12 +23,26 @@
   "more_images": {
     "ss2": "images/b1/b106237488e7dcc56dde3d42baaa56131c6496fc.png"
   },
+  "texts": {
+    "de": "Plattform-Knobelspiel auf einzelnen Bildschirmen. Man steuert eine Figur und zugleich ihr Phantom, das Alter Ego, das sich je nach Level waagerecht oder senkrecht gespiegelt mitbewegt. Per Feuerknopf tauscht man die Plätze mit dem Phantom; die Zahl der Wechsel ist begrenzt. Ziel ist es, in jedem Level alle springenden Pixel einzusammeln, einige davon erreicht nur das Phantom. Das Original von Denis Grachev (RetroSouls) erschien 2011 für den ZX Spectrum, die C64-Fassung 2014. Diese Fassung stammt von Laxity und hat einen Trainer mit fünf Optionen.",
+    "en": "A single-screen puzzle platformer. You control a hero and, at the same time, a phantom alter ego that mirrors your movement horizontally or vertically depending on the level. Pressing fire swaps places with the phantom; the number of swaps is limited. The goal is to collect all the jumping pixels on each screen, some of which only the phantom can reach. The original by Denis Grachev (RetroSouls) appeared for the ZX Spectrum in 2011, the C64 version in 2014. This release is by Laxity and includes a trainer with five options."
+  },
+  "synopsis": "Plattform-Knobelspiel auf einzelnen Bildschirmen. Man steuert eine Figur und zugleich ihr Phantom, das Alter Ego, das sich je nach Level waagerecht oder senkrecht gespiegelt mitbewegt. Per Feuerknopf tauscht man die Plätze mit dem Phantom; die Zahl der Wechsel ist begrenzt. Ziel ist es, in jedem Level alle springenden Pixel einzusammeln, einige davon erreicht nur das Phantom. Das Original von Denis Grachev (RetroSouls) erschien 2011 für den ZX Spectrum, die C64-Fassung 2014. Diese Fassung stammt von Laxity und hat einen Trainer mit fünf Optionen.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

@@ -21,16 +21,25 @@
     "sstitle": "images/4e/4e37f085fa8a24d4f6f6d4a70c48497da323c533.png"
   },
   "texts": {
-    "de": "Back to the Future III ist das Spiel zum dritten Teil der Filmreihe. In mehreren Abschnitten nach Szenen des Films, die im Wilden Westen von 1885 spielen, stellt man unter anderem die Rettung Claras durch Doc Brown zu Pferd, eine Schießbude auf dem Stadtfest und die Fahrt mit der Dampflok nach. Die Abschnitte unterscheiden sich in der Spielart und werden nacheinander gespielt.\n\nDie C64-Fassung erschien 1991 bei Image Works (Mirrorsoft). Diese Datei ist ein D81-Abbild, also im Format des 3,5-Zoll-Laufwerks 1581.\n\nCode: Simon Nicol · Grafik: Hugh Riley · Musik: Charles Deenen (Umsetzung)",
-    "en": "Back to the Future III is the game of the third film in the series. In several sections based on scenes from the film, set in the Wild West of 1885, the player re-enacts, among other things, Doc Brown rescuing Clara on horseback, a shooting gallery at the town festival and the ride on the steam locomotive. The sections differ in style of play and are played one after another.\n\nThe C64 version was released in 1991 by Image Works (Mirrorsoft). This file is a D81 image, i.e. in the format of the 1581 3.5-inch drive.\n\nCode: Simon Nicol · Graphics: Hugh Riley · Music: Charles Deenen (conversion)"
+    "de": "Spiel zum dritten Film der Reihe, der im Wilden Westen von 1885 spielt. Es besteht aus vier Abschnitten: Doc Brown reitet der durchgehenden Kutsche von Clara hinterher und weicht dabei Hindernissen aus, Marty tritt an einer Schießbude an, wirft im Kampf gegen Buford Tannens Bande mit Kuchenblechen und sammelt zuletzt auf dem fahrenden Zug die Scheite ein, die die Lok auf Tempo bringen. Entwickelt von Probe, erschienen 1991 bei Image Works.",
+    "en": "The game of the third film in the series, set in the Wild West of 1885. It consists of four sections: Doc Brown rides after Clara's runaway buckboard, dodging obstacles on the way; Marty takes part in a shooting gallery, throws pie plates in the fight against Buford Tannen's gang, and finally collects the logs on the moving train that bring the locomotive up to speed. Developed by Probe, published by Image Works in 1991."
   },
-  "synopsis": "Back to the Future III ist das Spiel zum dritten Teil der Filmreihe. In mehreren Abschnitten nach Szenen des Films, die im Wilden Westen von 1885 spielen, stellt man unter anderem die Rettung Claras durch Doc Brown zu Pferd, eine Schießbude auf dem Stadtfest und die Fahrt mit der Dampflok nach. Die Abschnitte unterscheiden sich in der Spielart und werden nacheinander gespielt.\n\nDie C64-Fassung erschien 1991 bei Image Works (Mirrorsoft). Diese Datei ist ein D81-Abbild, also im Format des 3,5-Zoll-Laufwerks 1581.\n\nCode: Simon Nicol · Grafik: Hugh Riley · Musik: Charles Deenen (Umsetzung)",
+  "synopsis": "Spiel zum dritten Film der Reihe, der im Wilden Westen von 1885 spielt. Es besteht aus vier Abschnitten: Doc Brown reitet der durchgehenden Kutsche von Clara hinterher und weicht dabei Hindernissen aus, Marty tritt an einer Schießbude an, wirft im Kampf gegen Buford Tannens Bande mit Kuchenblechen und sammelt zuletzt auf dem fahrenden Zug die Scheite ein, die die Lok auf Tempo bringen. Entwickelt von Probe, erschienen 1991 bei Image Works.",
   "history": [
     {
       "date": "2026-12-01",
       "by": "Rumpelkammer",
       "contribution": 38,
       "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
       "edited_by": [
         "Breadbin"
       ]

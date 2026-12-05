@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "bc8c0625f7e19874e43d5e7d676a9566bbb78203",
+  "md5": "b81b1123717057730dd66671daddc683",
+  "crc32": "c43eb22d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Buggy Boy.d64"
+  ],
+  "title": "Buggy Boy",
+  "year": "1987",
+  "publisher": "Elite",
+  "genres": [
+    "Rennen",
+    "Cars"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/f8/f849a2106912ccb40b2bfb67a8b7fabaa35dcfe7.png",
+    "sstitle": "images/47/473612b55214912392eeecb9ce503a528016c5c1.png"
+  },
+  "texts": {
+    "de": "Umsetzung des Tatsumi-Spielautomaten. Mit einem Buggy fährt man gegen die Uhr über fünf Strecken: den Rundkurs Offroad und die Etappenkurse Nord, Süd, Ost und West. Punkte gibt es für eingesammelte Fahnen und durchfahrene Tore; über Baumstämme kann man springen, über Steine auf zwei Rädern fahren. Felsen, Zäune und Wasser kosten Zeit. C64-Fassung von Elite, 1987.",
+    "en": "A conversion of the Tatsumi arcade game. You drive a buggy against the clock over five courses: the Offroad circuit and the stage courses North, South, East and West. Points are scored for collecting flags and driving through gates; logs send the buggy jumping, small rocks tip it onto two wheels. Boulders, fences and water cost time. C64 version by Elite, 1987."
+  },
+  "synopsis": "Umsetzung des Tatsumi-Spielautomaten. Mit einem Buggy fährt man gegen die Uhr über fünf Strecken: den Rundkurs Offroad und die Etappenkurse Nord, Süd, Ost und West. Punkte gibt es für eingesammelte Fahnen und durchfahrene Tore; über Baumstämme kann man springen, über Steine auf zwei Rädern fahren. Felsen, Zäune und Wasser kosten Zeit. C64-Fassung von Elite, 1987.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

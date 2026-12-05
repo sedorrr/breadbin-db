@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "481f7bb9ebfa23e77cabc04f5c329ece2e7f8be3",
+  "md5": "b29f709b5ff265f4323ca78ad54dd383",
+  "crc32": "059c8871",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Chessmaster2100-Hotline.d64"
+  ],
+  "title": "The Fidelity Chessmaster 2100",
+  "year": "1988",
+  "publisher": "The Software Toolworks",
+  "genres": [
+    "Brettspiele",
+    "Schach"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/73/73d2c79d223e3750b4f9742d048736a7d893e419.png",
+    "sstitle": "images/a0/a05e4d45b28d45d8aab5df152fe4e4ea26215b6d.png"
+  },
+  "texts": {
+    "de": "Schachprogramm aus der Chessmaster-Reihe. Man spielt gegen den Computer in vielen Spielstärken oder zu zweit am selben Gerät. Das Brett lässt sich in 2D oder 3D anzeigen; das Programm nimmt Züge zurück, schlägt Züge vor, zeigt seine Überlegungen und kennt eine Eröffnungsbibliothek sowie eine Sammlung klassischer Partien. Erschienen 1988 bei The Software Toolworks. Diese Fassung stammt von Hotline.",
+    "en": "A chess program from the Chessmaster series. You play against the computer at many skill levels or with two players on the same machine. The board can be shown in 2D or 3D; the program takes back moves, suggests moves, shows its thinking and includes an opening library and a collection of classic games. Published by The Software Toolworks in 1988. This release is by Hotline."
+  },
+  "synopsis": "Schachprogramm aus der Chessmaster-Reihe. Man spielt gegen den Computer in vielen Spielstärken oder zu zweit am selben Gerät. Das Brett lässt sich in 2D oder 3D anzeigen; das Programm nimmt Züge zurück, schlägt Züge vor, zeigt seine Überlegungen und kennt eine Eröffnungsbibliothek sowie eine Sammlung klassischer Partien. Erschienen 1988 bei The Software Toolworks. Diese Fassung stammt von Hotline.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

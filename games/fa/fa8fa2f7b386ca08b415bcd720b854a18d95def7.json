@@ -19,12 +19,26 @@
     "ss": "images/ad/adda7583aa87066e6a22ac61d0a36122ea6526c3.png",
     "sstitle": "images/a4/a4f5a25962e2867d7a93f583a3abe69d7ada2d37.png"
   },
+  "texts": {
+    "de": "Grafik-Adventure in der deutschen Fassung. Dave will seine Freundin Sandy aus dem Haus des verrückten Dr. Fred befreien und nimmt zwei von sechs Freunden mit, die sich in ihren Fähigkeiten unterscheiden. Man wechselt zwischen den drei Figuren und steuert sie mit dem Fadenkreuz: Aus einer Liste von Verben und den Gegenständen im Bild baut man Befehle zusammen. Je nach Auswahl der Figuren gibt es verschiedene Lösungswege und Enden; Zwischenszenen zeigen, was die Hausbewohner gerade tun. Das Spiel von Ron Gilbert und Gary Winnick erschien 1987 bei Lucasfilm Games und belegt zwei Diskettenseiten.",
+    "en": "A graphic adventure, here in its German version. Dave wants to free his girlfriend Sandy from the house of the mad Dr. Fred and takes along two of six friends with differing abilities. You switch between the three characters and control them with a crosshair, building commands from a list of verbs and the objects on screen. Depending on the choice of characters there are different solutions and endings; cut-scenes show what the inhabitants of the house are up to. The game by Ron Gilbert and Gary Winnick was published by Lucasfilm Games in 1987 and takes up two disk sides."
+  },
+  "synopsis": "Grafik-Adventure in der deutschen Fassung. Dave will seine Freundin Sandy aus dem Haus des verrückten Dr. Fred befreien und nimmt zwei von sechs Freunden mit, die sich in ihren Fähigkeiten unterscheiden. Man wechselt zwischen den drei Figuren und steuert sie mit dem Fadenkreuz: Aus einer Liste von Verben und den Gegenständen im Bild baut man Befehle zusammen. Je nach Auswahl der Figuren gibt es verschiedene Lösungswege und Enden; Zwischenszenen zeigen, was die Hausbewohner gerade tun. Das Spiel von Ron Gilbert und Gary Winnick erschien 1987 bei Lucasfilm Games und belegt zwei Diskettenseiten.",
   "history": [
     {
       "date": "2026-11-21",
       "by": "Rumpelkammer",
       "contribution": 19,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

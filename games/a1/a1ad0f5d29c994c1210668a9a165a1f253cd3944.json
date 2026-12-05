@@ -24,16 +24,25 @@
     "ss2": "images/49/4912a3de9b4bc03aee78282331a7f6348d557707.png"
   },
   "texts": {
-    "de": "Die Drachen Bub und Bob kämpfen sich durch 100 Bildschirme, um ihre Freundinnen zu retten. Gegner werden in Blasen eingeschlossen und durch Zerplatzen in Früchte und Punkte verwandelt; dabei tauchen immer wieder Sonderblasen und Extras auf. Zu zweit wird gleichzeitig gespielt, und nur wer zu zweit durchhält, sieht das richtige Ende. Umsetzung des Taito-Automaten.\n\nDiese Datei enthält das Spiel als Diskettenabbild (D64).\n\nCode: Stephen Ruddy · Grafik: Andrew R. Threlfall · Musik: Peter Clarke (Komposition: Tadashi Kimijima)",
-    "en": "The dragons Bub and Bob fight their way through 100 screens to rescue their girlfriends. Enemies are trapped in bubbles and turned into fruit and points by bursting them; special bubbles and extras keep appearing along the way. Two players play simultaneously, and only those who make it through as a pair see the true ending. Conversion of the Taito arcade game.\n\nThis file contains the game as a disk image (D64).\n\nCode: Stephen Ruddy · Graphics: Andrew R. Threlfall · Music: Peter Clarke (composition: Tadashi Kimijima)"
+    "de": "Umsetzung des Taito-Spielautomaten. Die Drachen Bub und Bob spucken Blasen, in denen sich Gegner fangen; bringt man die Blase zum Platzen, wird der Gegner zu Früchten und anderen Punktebringern. So räumt man 100 Bildschirme nacheinander leer, allein oder zu zweit gleichzeitig. Auf den Blasen kann man auch reiten, um höhere Plattformen zu erreichen; Extras wie Wasser-, Feuer- und Blitzblasen helfen. Entwickelt von Software Creations, erschienen 1987 bei Firebird.",
+    "en": "A conversion of the Taito arcade game. The dragons Bub and Bob blow bubbles that trap enemies; burst the bubble and the enemy turns into fruit and other bonus items. In this way you clear 100 screens one after another, alone or with two players at the same time. You can also ride the bubbles to reach higher platforms; extras such as water, fire and lightning bubbles help. Developed by Software Creations, published by Firebird in 1987."
   },
-  "synopsis": "Die Drachen Bub und Bob kämpfen sich durch 100 Bildschirme, um ihre Freundinnen zu retten. Gegner werden in Blasen eingeschlossen und durch Zerplatzen in Früchte und Punkte verwandelt; dabei tauchen immer wieder Sonderblasen und Extras auf. Zu zweit wird gleichzeitig gespielt, und nur wer zu zweit durchhält, sieht das richtige Ende. Umsetzung des Taito-Automaten.\n\nDiese Datei enthält das Spiel als Diskettenabbild (D64).\n\nCode: Stephen Ruddy · Grafik: Andrew R. Threlfall · Musik: Peter Clarke (Komposition: Tadashi Kimijima)",
+  "synopsis": "Umsetzung des Taito-Spielautomaten. Die Drachen Bub und Bob spucken Blasen, in denen sich Gegner fangen; bringt man die Blase zum Platzen, wird der Gegner zu Früchten und anderen Punktebringern. So räumt man 100 Bildschirme nacheinander leer, allein oder zu zweit gleichzeitig. Auf den Blasen kann man auch reiten, um höhere Plattformen zu erreichen; Extras wie Wasser-, Feuer- und Blitzblasen helfen. Entwickelt von Software Creations, erschienen 1987 bei Firebird.",
   "history": [
     {
       "date": "2026-12-01",
       "by": "Rumpelkammer",
       "contribution": 38,
       "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
       "edited_by": [
         "Breadbin"
       ]

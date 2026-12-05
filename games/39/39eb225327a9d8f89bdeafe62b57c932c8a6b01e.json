@@ -20,12 +20,26 @@
     "ss": "images/f3/f368134d4d4a3cb79268d5bc701a94f18402e506.png",
     "sstitle": "images/67/671a0a71576d3ffd4a0a7f7224a8e268a43149ea.png"
   },
+  "texts": {
+    "de": "Umsetzung des Arcadia-Spielautomaten. Man wählt eines von zwei Ungeheuern, einen Oger oder eine Echse, und verwüstet Ortschaften verschiedener Epochen. In den zerstörten Gebäuden sucht man nach Eiern des Vogels Roch; um jedes gefundene Ei kämpft man anschließend im Zweikampf gegen das andere Ungeheuer. Wer fünf Eier besitzt, tritt am Vulkan zum Kampf um das goldene Ei an. C64-Fassung von Melbourne House, 1989. Diese Fassung stammt von Fairlight und hat einen Trainer mit vier Optionen.",
+    "en": "A conversion of the Arcadia arcade game. You choose one of two monsters, an ogre or a lizard, and lay waste to settlements of various eras. In the destroyed buildings you look for eggs of the Roc; for each egg found you then fight a duel against the other monster. Whoever holds five eggs goes on to the volcano to fight for the golden egg. C64 version by Melbourne House, 1989. This release is by Fairlight and includes a trainer with four options."
+  },
+  "synopsis": "Umsetzung des Arcadia-Spielautomaten. Man wählt eines von zwei Ungeheuern, einen Oger oder eine Echse, und verwüstet Ortschaften verschiedener Epochen. In den zerstörten Gebäuden sucht man nach Eiern des Vogels Roch; um jedes gefundene Ei kämpft man anschließend im Zweikampf gegen das andere Ungeheuer. Wer fünf Eier besitzt, tritt am Vulkan zum Kampf um das goldene Ei an. C64-Fassung von Melbourne House, 1989. Diese Fassung stammt von Fairlight und hat einen Trainer mit vier Optionen.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

@@ -19,12 +19,26 @@
     "ss": "images/60/60d7b7e624a3827453d0609d3f605ef6c2fd740d.png",
     "sstitle": "images/f6/f6a1565ce3e785b91405ebb280ac1adad3a7819c.png"
   },
+  "texts": {
+    "de": "Jump 'n' Run. Giana ist in einer Traumwelt gefangen und muss 32 Level durchqueren, um einen großen Diamanten zu finden und aufzuwachen. Man springt über Abgründe und auf Gegner, sammelt Kristalle und stößt von unten gegen Blöcke, die Extras freigeben: Ein Ball verwandelt Giana in ihre Punkerfassung, die Steine zerschlagen kann, weitere Extras bringen Schüsse. Im Spiel zu zweit wechseln sich Giana und Maria ab. Erschienen 1987 bei Rainbow Arts. Programm: Armin Gessert, Grafik: Manfred Trenz, Musik: Chris Hülsbeck.",
+    "en": "A jump 'n' run. Giana is trapped in a dream world and has to cross 32 levels to find a giant diamond and wake up. You jump over chasms and onto enemies, collect crystals and hit blocks from below to release extras: a ball turns Giana into her punk form, which can smash bricks, and further extras provide shots. In the two-player game Giana and Maria take turns. Published by Rainbow Arts in 1987. Code: Armin Gessert, graphics: Manfred Trenz, music: Chris Hülsbeck."
+  },
+  "synopsis": "Jump 'n' Run. Giana ist in einer Traumwelt gefangen und muss 32 Level durchqueren, um einen großen Diamanten zu finden und aufzuwachen. Man springt über Abgründe und auf Gegner, sammelt Kristalle und stößt von unten gegen Blöcke, die Extras freigeben: Ein Ball verwandelt Giana in ihre Punkerfassung, die Steine zerschlagen kann, weitere Extras bringen Schüsse. Im Spiel zu zweit wechseln sich Giana und Maria ab. Erschienen 1987 bei Rainbow Arts. Programm: Armin Gessert, Grafik: Manfred Trenz, Musik: Chris Hülsbeck.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

@@ -19,12 +19,26 @@
     "ss": "images/bb/bb7c4169bf9e002801607582d5739a1161ac7f91.png",
     "sstitle": "images/fb/fb0311949b350792a30a30355727bc15e9bd494e.png"
   },
+  "texts": {
+    "de": "Plattformspiel, das im 13. Jahrhundert spielt. Der Katharer Jean Raymond flieht vor Kreuzrittern in eine verlassene Abtei und entdeckt, dass unter ihr etwas Böses haust. Man läuft und springt durch die Räume der Abtei und ihrer Gewölbe, weicht Gegnern und Fallen aus – wehren kann man sich nicht – und sammelt zwölf Kreuze. Schriftrollen geben Hinweise, Glocken und Schalter öffnen Wege. Das Original stammt von Locomalito (2010); die C64-Umsetzung erschien 2019 bei Double Sided Games. Programm: Antonio Savona, Grafik: Saul Cross, Musik: Gaetano Chiummo.",
+    "en": "A platform game set in the 13th century. The Cathar Jean Raymond flees from crusaders into an abandoned abbey and discovers that something evil dwells beneath it. You run and jump through the rooms of the abbey and its vaults, avoid enemies and traps – you cannot fight back – and collect twelve crosses. Scrolls give hints, bells and switches open paths. The original is by Locomalito (2010); the C64 conversion was published by Double Sided Games in 2019. Code: Antonio Savona, graphics: Saul Cross, music: Gaetano Chiummo."
+  },
+  "synopsis": "Plattformspiel, das im 13. Jahrhundert spielt. Der Katharer Jean Raymond flieht vor Kreuzrittern in eine verlassene Abtei und entdeckt, dass unter ihr etwas Böses haust. Man läuft und springt durch die Räume der Abtei und ihrer Gewölbe, weicht Gegnern und Fallen aus – wehren kann man sich nicht – und sammelt zwölf Kreuze. Schriftrollen geben Hinweise, Glocken und Schalter öffnen Wege. Das Original stammt von Locomalito (2010); die C64-Umsetzung erschien 2019 bei Double Sided Games. Programm: Antonio Savona, Grafik: Saul Cross, Musik: Gaetano Chiummo.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

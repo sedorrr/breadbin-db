@@ -19,12 +19,26 @@
     "ss": "images/54/542f723941440d16902716b549b70946e6f71429.png",
     "sstitle": "images/91/91a36a30f5f6bb4247c86495f2da10fccdf18a70.png"
   },
+  "texts": {
+    "de": "Umsetzung von „Schiffe versenken“. Beide Seiten verteilen ihre Flotte verdeckt auf einem Raster und feuern dann abwechselnd Salven auf das gegnerische Feld; je mehr eigene Schiffe noch schwimmen, desto mehr Schüsse hat eine Salve. Die Treffer werden in einer animierten Szene gezeigt. Spielbar gegen den Computer oder zu zweit. Erschienen 1987 bei Elite Systems.",
+    "en": "A conversion of the pencil-and-paper game Battleships. Both sides secretly place their fleet on a grid and then take turns firing salvos at the opposing field; the more of your own ships are still afloat, the more shots a salvo has. Hits are shown in an animated scene. Playable against the computer or by two players. Published by Elite Systems in 1987."
+  },
+  "synopsis": "Umsetzung von „Schiffe versenken“. Beide Seiten verteilen ihre Flotte verdeckt auf einem Raster und feuern dann abwechselnd Salven auf das gegnerische Feld; je mehr eigene Schiffe noch schwimmen, desto mehr Schüsse hat eine Salve. Die Treffer werden in einer animierten Szene gezeigt. Spielbar gegen den Computer oder zu zweit. Erschienen 1987 bei Elite Systems.",
   "history": [
     {
       "date": "2026-11-21",
       "by": "Rumpelkammer",
       "contribution": 19,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

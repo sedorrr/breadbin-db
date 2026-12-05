@@ -20,12 +20,26 @@
     "ss": "images/7c/7c06e35f549397857a82017a264a85e5b90a62ee.png",
     "sstitle": "images/9d/9d0cfa15c3ad59a5a647513806409b27e7d587e9.png"
   },
+  "texts": {
+    "de": "Rennspiel mit Schießeinlagen. Zwei Fahnder verfolgen in einem Sportwagen Drogenschmuggler über mehrere Etappen durch verschiedene Länder. Man sieht den Wagen von hinten, weicht dem Verkehr aus und muss die Wagen der Schmuggler innerhalb der Zeit stellen, indem man sie rammt oder vom Beifahrersitz aus beschießt. Turbos bringen kurzzeitig mehr Tempo. Programmiert von Chris Butler, erschienen 1991 bei System 3; diese Datei ist eine Modulfassung.",
+    "en": "A racing game with shooting. Two agents in a sports car pursue drug smugglers over several stages through various countries. You see the car from behind, avoid the traffic and have to stop the smugglers' cars within the time limit by ramming them or firing at them from the passenger seat. Turbos give a short burst of extra speed. Programmed by Chris Butler, published by System 3 in 1991; this file is a cartridge version."
+  },
+  "synopsis": "Rennspiel mit Schießeinlagen. Zwei Fahnder verfolgen in einem Sportwagen Drogenschmuggler über mehrere Etappen durch verschiedene Länder. Man sieht den Wagen von hinten, weicht dem Verkehr aus und muss die Wagen der Schmuggler innerhalb der Zeit stellen, indem man sie rammt oder vom Beifahrersitz aus beschießt. Turbos bringen kurzzeitig mehr Tempo. Programmiert von Chris Butler, erschienen 1991 bei System 3; diese Datei ist eine Modulfassung.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

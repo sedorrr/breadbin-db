@@ -23,12 +23,26 @@
   "more_images": {
     "ss2": "images/68/6836bb9e2b733a6f27891c2057d18dd58d0d159e.png"
   },
+  "texts": {
+    "de": "Brettspiel mit Kampfeinlagen. Licht und Finsternis stehen sich auf einem schachähnlichen Brett gegenüber, jede Seite mit eigenen Fabelwesen wie Einhorn, Golem, Drache oder Gestaltwandler und einem Zauberer mit sieben Sprüchen. Zieht eine Figur auf ein besetztes Feld, wird der Kampf in einer Arena in Echtzeit mit dem Joystick ausgetragen. Die Farbe vieler Felder wechselt im Verlauf und stärkt mal die eine, mal die andere Seite. Es gewinnt, wer alle fünf Kraftpunkte besetzt oder den Gegner vernichtet. Entwickelt von Free Fall Associates, erschienen 1983 bei Electronic Arts.",
+    "en": "A board game with combat interludes. Light and Dark face each other on a chess-like board, each side with its own mythical creatures such as unicorn, golem, dragon or shapeshifter and a wizard with seven spells. When a piece moves onto an occupied square, the fight is played out in an arena in real time with the joystick. The colour of many squares changes over time, favouring one side and then the other. The winner is whoever occupies all five power points or wipes out the opponent. Developed by Free Fall Associates, published by Electronic Arts in 1983."
+  },
+  "synopsis": "Brettspiel mit Kampfeinlagen. Licht und Finsternis stehen sich auf einem schachähnlichen Brett gegenüber, jede Seite mit eigenen Fabelwesen wie Einhorn, Golem, Drache oder Gestaltwandler und einem Zauberer mit sieben Sprüchen. Zieht eine Figur auf ein besetztes Feld, wird der Kampf in einer Arena in Echtzeit mit dem Joystick ausgetragen. Die Farbe vieler Felder wechselt im Verlauf und stärkt mal die eine, mal die andere Seite. Es gewinnt, wer alle fünf Kraftpunkte besetzt oder den Gegner vernichtet. Entwickelt von Free Fall Associates, erschienen 1983 bei Electronic Arts.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

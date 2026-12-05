@@ -20,12 +20,26 @@
     "ss": "images/c2/c27ae586d3b3fce5d07c97dbaf5a81c7eafbbe6a.png",
     "sstitle": "images/71/710e9897f35655b87c83ecbf1451b584c106a02c.png"
   },
+  "texts": {
+    "de": "Spiel zum Film von 1987. Als RoboCop geht man durch die Straßen von Detroit und schießt auf Verbrecher, die aus Fenstern, Türen und von Motorrädern angreifen. Zwischen den seitlich scrollenden Abschnitten gibt es Zwischenspiele: eine Geiselnahme aus der Sicht des Zielvisiers und ein Phantombild, das unter Zeitdruck zusammengesetzt wird. Munition und Energie sind begrenzt, dazu läuft die Zeit. Erschienen 1988 bei Ocean; diese Datei ist eine Modulfassung.",
+    "en": "The game of the 1987 film. As RoboCop you walk the streets of Detroit shooting criminals who attack from windows, doorways and motorbikes. Between the side-scrolling sections there are interludes: a hostage situation seen through the gun sight and a photofit picture to be assembled against the clock. Ammunition and energy are limited, and time is running too. Published by Ocean in 1988; this file is a cartridge version."
+  },
+  "synopsis": "Spiel zum Film von 1987. Als RoboCop geht man durch die Straßen von Detroit und schießt auf Verbrecher, die aus Fenstern, Türen und von Motorrädern angreifen. Zwischen den seitlich scrollenden Abschnitten gibt es Zwischenspiele: eine Geiselnahme aus der Sicht des Zielvisiers und ein Phantombild, das unter Zeitdruck zusammengesetzt wird. Munition und Energie sind begrenzt, dazu läuft die Zeit. Erschienen 1988 bei Ocean; diese Datei ist eine Modulfassung.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

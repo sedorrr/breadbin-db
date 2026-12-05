@@ -20,12 +20,26 @@
     "ss": "images/b1/b12c4f0bb796cafa1d02c11916c903ae1ad2b551.png",
     "sstitle": "images/92/92e6cce63181eab5cedaf16eaad5ae86735c079a.png"
   },
+  "texts": {
+    "de": "Sportspiel in vier Disziplinen, angelehnt an das Lied „19“ von Paul Hardcastle. Als Rekrut durchläuft man die Grundausbildung: Hindernisbahn, Schießstand, Geländefahrt mit dem Jeep und waffenloser Nahkampf gegen den Ausbilder. Für jede Disziplin gibt es eine Wertung. Erschienen 1988 bei Cascade Games; ein zweiter Teil war angekündigt, erschien aber nicht.",
+    "en": "A four-event sports game inspired by the song \"19\" by Paul Hardcastle. As a recruit you go through basic training: assault course, shooting range, cross-country jeep driving and unarmed combat against the instructor. Each event is scored. Published by Cascade Games in 1988; a second part was announced but never released."
+  },
+  "synopsis": "Sportspiel in vier Disziplinen, angelehnt an das Lied „19“ von Paul Hardcastle. Als Rekrut durchläuft man die Grundausbildung: Hindernisbahn, Schießstand, Geländefahrt mit dem Jeep und waffenloser Nahkampf gegen den Ausbilder. Für jede Disziplin gibt es eine Wertung. Erschienen 1988 bei Cascade Games; ein zweiter Teil war angekündigt, erschien aber nicht.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

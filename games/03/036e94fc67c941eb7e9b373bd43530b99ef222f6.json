@@ -24,16 +24,25 @@
     "ss2": "images/1f/1fefcc3c91918efda64125f531bdb6d331565c12.png"
   },
   "texts": {
-    "de": "Fortsetzung des Rollenspiels „Briley Witch Chronicles“ von Witchsoft: Man erkundet Häuser, Dörfer und die Umgebung aus der Draufsicht, spricht mit Figuren und erfüllt Aufgaben. Gespräche und Hinweise erscheinen in einem Textfenster am unteren Rand, oft mit dem Kater Smokey. Spielstände lassen sich fortsetzen.\n\nDiese Datei ist ein Modulabbild (CRT) der Fassung 1.0.",
-    "en": "Sequel to the role-playing game \"Briley Witch Chronicles\" by Witchsoft: the player explores houses, villages and the surroundings from a top-down view, talks to characters and completes tasks. Conversations and hints appear in a text window at the bottom, often featuring the cat Smokey. Saved games can be continued.\n\nThis file is a cartridge image (CRT) of version 1.0."
+    "de": "Fortsetzung des Rollenspiels Briley Witch Chronicles. Die Geschichte der Hexe Briley Forester und ihres Katers Smokey im Dorf Maepole wird weitererzählt. Wie im ersten Teil erkundet man die Spielwelt aus der Draufsicht, spricht mit Bewohnern, löst Aufgaben und bestreitet rundenbasierte Kämpfe. Das Spiel erschien 2023 als Modul. Entwicklung: Sarah Jane Avory.",
+    "en": "The sequel to the role-playing game Briley Witch Chronicles. It continues the story of the witch Briley Forester and her cat Smokey in the village of Maepole. As in the first part, you explore the world from a top-down view, talk to the inhabitants, solve quests and fight turn-based battles. The game was released as a cartridge in 2023. Developed by Sarah Jane Avory."
   },
-  "synopsis": "Fortsetzung des Rollenspiels „Briley Witch Chronicles“ von Witchsoft: Man erkundet Häuser, Dörfer und die Umgebung aus der Draufsicht, spricht mit Figuren und erfüllt Aufgaben. Gespräche und Hinweise erscheinen in einem Textfenster am unteren Rand, oft mit dem Kater Smokey. Spielstände lassen sich fortsetzen.\n\nDiese Datei ist ein Modulabbild (CRT) der Fassung 1.0.",
+  "synopsis": "Fortsetzung des Rollenspiels Briley Witch Chronicles. Die Geschichte der Hexe Briley Forester und ihres Katers Smokey im Dorf Maepole wird weitererzählt. Wie im ersten Teil erkundet man die Spielwelt aus der Draufsicht, spricht mit Bewohnern, löst Aufgaben und bestreitet rundenbasierte Kämpfe. Das Spiel erschien 2023 als Modul. Entwicklung: Sarah Jane Avory.",
   "history": [
     {
       "date": "2026-12-01",
       "by": "Rumpelkammer",
       "contribution": 38,
       "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
       "edited_by": [
         "Breadbin"
       ]

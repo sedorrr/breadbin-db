@@ -20,12 +20,26 @@
     "ss": "images/df/df1d3dab3b62a797e4ee8e29bf6f77e5ecc710aa.png",
     "sstitle": "images/37/376ba35f052fb930e50381e2d0d8f3f504031869.png"
   },
+  "texts": {
+    "de": "Fußballspiel mit 24 Nationalmannschaften. Einziger Spielmodus ist eine Meisterschaft nach dem Vorbild der Weltmeisterschaft mit ausgelosten Gruppen; ein zweiter Spieler kann eine zweite Mannschaft übernehmen. Erschienen 1990 bei Ocean.",
+    "en": "A football game with 24 national teams. The only game mode is a championship modelled on the World Cup with randomly drawn groups; a second player can take control of a second team. Published by Ocean in 1990."
+  },
+  "synopsis": "Fußballspiel mit 24 Nationalmannschaften. Einziger Spielmodus ist eine Meisterschaft nach dem Vorbild der Weltmeisterschaft mit ausgelosten Gruppen; ein zweiter Spieler kann eine zweite Mannschaft übernehmen. Erschienen 1990 bei Ocean.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

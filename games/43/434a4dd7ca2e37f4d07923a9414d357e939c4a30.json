@@ -20,12 +20,26 @@
     "ss": "images/47/4708d1cf8ba4989cd907d8f8b0dd65c4e3a65580.png",
     "sstitle": "images/8f/8f2983a414c1122e9615680154b98d81f658a2c1.png"
   },
+  "texts": {
+    "de": "Dartspiel. Gespielt wird 501 gegen eine Reihe von Computergegnern im Turnier oder gegen einen zweiten Spieler. Eine Hand bewegt sich unruhig vor der Scheibe; mit dem Joystick lenkt man sie und wirft im richtigen Moment. Als Übung gibt es außerdem „Round the Clock“. Erschienen 1986 bei Mastertronic unter dem Label MAD.",
+    "en": "A darts game. You play 501 against a series of computer opponents in a tournament or against a second player. A hand moves unsteadily in front of the board; you guide it with the joystick and throw at the right moment. There is also a \"Round the Clock\" practice mode. Published in 1986 by Mastertronic on its MAD label."
+  },
+  "synopsis": "Dartspiel. Gespielt wird 501 gegen eine Reihe von Computergegnern im Turnier oder gegen einen zweiten Spieler. Eine Hand bewegt sich unruhig vor der Scheibe; mit dem Joystick lenkt man sie und wirft im richtigen Moment. Als Übung gibt es außerdem „Round the Clock“. Erschienen 1986 bei Mastertronic unter dem Label MAD.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

@@ -21,12 +21,26 @@
     "ss": "images/b2/b20fa183f9edef31cb0c7ee4659ab8371b1631c0.png",
     "sstitle": "images/de/de81e8e4cb694c2df7a92e987a6ffd41acfac88f.png"
   },
+  "texts": {
+    "de": "Inoffizielle C64-Umsetzung des isometrischen Abenteuers, das Ultimate Play the Game 1985 für andere Heimcomputer veröffentlichte. Auf einem Raumschiff, das seine tiefgefrorene Besatzung zu einem fernen Planeten bringt, sind die Kälteschlafkammern ausgefallen. Als Wartungsroboter Alien 8 durchquert man die Räume des Schiffs, schiebt und stapelt Gegenstände, weicht Fallen aus und bringt die fehlenden Ventile in die Kammern, bevor das Schiff sein Ziel erreicht. Umsetzung von Rod & Emu, 2019. Diese Fassung (V1.20) stammt von Excess.",
+    "en": "An unofficial C64 conversion of the isometric adventure that Ultimate Play the Game published for other home computers in 1985. On a starship carrying its deep-frozen crew to a distant planet, the cryogenic chambers have failed. As the maintenance robot Alien 8 you cross the rooms of the ship, push and stack objects, avoid traps and bring the missing valves to the chambers before the ship reaches its destination. Conversion by Rod & Emu, 2019. This release (V1.20) is by Excess."
+  },
+  "synopsis": "Inoffizielle C64-Umsetzung des isometrischen Abenteuers, das Ultimate Play the Game 1985 für andere Heimcomputer veröffentlichte. Auf einem Raumschiff, das seine tiefgefrorene Besatzung zu einem fernen Planeten bringt, sind die Kälteschlafkammern ausgefallen. Als Wartungsroboter Alien 8 durchquert man die Räume des Schiffs, schiebt und stapelt Gegenstände, weicht Fallen aus und bringt die fehlenden Ventile in die Kammern, bevor das Schiff sein Ziel erreicht. Umsetzung von Rod & Emu, 2019. Diese Fassung (V1.20) stammt von Excess.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

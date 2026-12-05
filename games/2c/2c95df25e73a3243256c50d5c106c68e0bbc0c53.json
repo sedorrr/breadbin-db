@@ -23,12 +23,26 @@
   "more_images": {
     "ss2": "images/84/84aeee31f82c78cd4300e6d25a5a9576ef4c9bd7.png"
   },
+  "texts": {
+    "de": "Interaktiver Comic um den Privatagenten Steve Keene. Die Geschichte wird in Comicbildern erzählt; an vielen Stellen wählt man Antworten oder Handlungen aus und bestimmt so, wie es weitergeht. Zwischen den Bildfolgen sind mehrere kleine Geschicklichkeitsspiele eingestreut. Erschienen 1987 bei Accolade, entwickelt von Distinctive Software. Diese Datei ist eine EasyFlash-Fassung von TRX mit einer Trainer-Option.",
+    "en": "An interactive comic featuring private agent Steve Keene. The story is told in comic panels; at many points you choose replies or actions and so decide how things continue. Several small arcade games are interspersed between the panel sequences. Published by Accolade in 1987, developed by Distinctive Software. This file is an EasyFlash version by TRX with one trainer option."
+  },
+  "synopsis": "Interaktiver Comic um den Privatagenten Steve Keene. Die Geschichte wird in Comicbildern erzählt; an vielen Stellen wählt man Antworten oder Handlungen aus und bestimmt so, wie es weitergeht. Zwischen den Bildfolgen sind mehrere kleine Geschicklichkeitsspiele eingestreut. Erschienen 1987 bei Accolade, entwickelt von Distinctive Software. Diese Datei ist eine EasyFlash-Fassung von TRX mit einer Trainer-Option.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

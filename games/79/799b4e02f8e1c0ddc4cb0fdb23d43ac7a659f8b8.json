@@ -25,16 +25,25 @@
     "ss3": "images/49/49c2c59a26dc47c7e7e7d3e46d0e2f835f413a8e.png"
   },
   "texts": {
-    "de": "Zwei Barbaren treten mit Schwertern gegeneinander an, bis einer am Boden liegt; im Spiel gegen den Computer kämpft man sich durch eine Reihe von Gegnern bis zum Zauberer Drax, um die Prinzessin zu befreien. Das Spiel bietet viele Hiebe, Tritte, Rollen und Paraden, die per Joystick ausgelöst werden. Bekannt ist es für den Enthauptungsschlag, nach dem ein kleiner Gnom den Kopf vom Feld schafft, und für die umstrittene Verpackung mit Maria Whittaker. Zu zweit kämpfen zwei Spieler gegeneinander.\n\nDiese Datei enthält das Spiel als Diskettenabbild (D64). Es erschien auf Kassette und Diskette, später auch in Sammlungen und als Modulumsetzung. Gesteuert wird mit dem Joystick, im Zweispielermodus mit zwei Joysticks.\n\nCode: Stanley Schembri · Grafik: Gary Carr · Musik: Richard Joseph",
-    "en": "Two barbarians fight with swords until one of them falls; against the computer the player works through a series of opponents up to the sorcerer Drax in order to free the princess. The game offers many slashes, kicks, rolls and blocks, all triggered with the joystick. It is known for its decapitation move, after which a small goblin drags the head off the screen, and for the controversial cover featuring Maria Whittaker. In two-player mode two players fight each other.\n\nThis file contains the game as a disk image (D64). It was released on tape and disk and later appeared in compilations and as a cartridge conversion. It is played with the joystick, two joysticks in two-player mode.\n\nCode: Stanley Schembri · Graphics: Gary Carr · Music: Richard Joseph"
+    "de": "Schwertkampfspiel. Zwei Barbaren stehen sich in seitlicher Ansicht gegenüber und kämpfen mit Hieben, Tritten, Kopfstößen, Rollen und Paraden, bis die Energie eines Kämpfers aufgebraucht ist; ein genau gesetzter Drehschlag köpft den Gegner sofort. Allein kämpft man sich durch eine Reihe immer stärkerer Gegner bis zum Zauberer Drax, um Prinzessin Mariana zu befreien, zu zweit tritt man gegeneinander an. Erschienen 1987 bei Palace Software.",
+    "en": "A sword-fighting game. Two barbarians face each other in a side view and fight with slashes, kicks, headbutts, rolls and parries until one fighter's energy is used up; a precisely timed spinning blow beheads the opponent at once. Alone you fight your way through a series of ever stronger opponents to the sorcerer Drax to free Princess Mariana; with two players you compete against each other. Published by Palace Software in 1987."
   },
-  "synopsis": "Zwei Barbaren treten mit Schwertern gegeneinander an, bis einer am Boden liegt; im Spiel gegen den Computer kämpft man sich durch eine Reihe von Gegnern bis zum Zauberer Drax, um die Prinzessin zu befreien. Das Spiel bietet viele Hiebe, Tritte, Rollen und Paraden, die per Joystick ausgelöst werden. Bekannt ist es für den Enthauptungsschlag, nach dem ein kleiner Gnom den Kopf vom Feld schafft, und für die umstrittene Verpackung mit Maria Whittaker. Zu zweit kämpfen zwei Spieler gegeneinander.\n\nDiese Datei enthält das Spiel als Diskettenabbild (D64). Es erschien auf Kassette und Diskette, später auch in Sammlungen und als Modulumsetzung. Gesteuert wird mit dem Joystick, im Zweispielermodus mit zwei Joysticks.\n\nCode: Stanley Schembri · Grafik: Gary Carr · Musik: Richard Joseph",
+  "synopsis": "Schwertkampfspiel. Zwei Barbaren stehen sich in seitlicher Ansicht gegenüber und kämpfen mit Hieben, Tritten, Kopfstößen, Rollen und Paraden, bis die Energie eines Kämpfers aufgebraucht ist; ein genau gesetzter Drehschlag köpft den Gegner sofort. Allein kämpft man sich durch eine Reihe immer stärkerer Gegner bis zum Zauberer Drax, um Prinzessin Mariana zu befreien, zu zweit tritt man gegeneinander an. Erschienen 1987 bei Palace Software.",
   "history": [
     {
       "date": "2026-12-01",
       "by": "Rumpelkammer",
       "contribution": 38,
       "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
       "edited_by": [
         "Breadbin"
       ]

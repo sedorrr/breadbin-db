@@ -20,12 +20,26 @@
     "ss": "images/a0/a046728490a50c927113fd5d2a04a1f159839efa.png",
     "sstitle": "images/70/70108897605691ced551ae3b2f88809001ba6338.png"
   },
+  "texts": {
+    "de": "Unterwasser-Abenteuer mit Geschicklichkeitsanteil. Die füllige Meerjungfrau Myrtle hat sich in einen Taucher verliebt, der vor ihr flieht und in einem Schiffswrack in Not gerät. Man schwimmt durch die Räume des Wracks und der Umgebung, weicht Meerestieren aus, sammelt Gegenstände und setzt sie an der richtigen Stelle ein, um den Taucher zu erreichen, bevor seine Luft verbraucht ist. Flaschen mit Starkbier füllen Myrtles Energie auf. Erschienen 1986 bei Activision (Electric Dreams). Diese Fassung stammt von Nostalgia.",
+    "en": "An underwater adventure with arcade elements. The plump mermaid Myrtle has fallen in love with a diver, who flees from her and gets into trouble in a shipwreck. You swim through the rooms of the wreck and its surroundings, avoid sea creatures, collect objects and use them in the right place to reach the diver before his air runs out. Bottles of stout replenish Myrtle's energy. Published in 1986 by Activision (Electric Dreams). This release is by Nostalgia."
+  },
+  "synopsis": "Unterwasser-Abenteuer mit Geschicklichkeitsanteil. Die füllige Meerjungfrau Myrtle hat sich in einen Taucher verliebt, der vor ihr flieht und in einem Schiffswrack in Not gerät. Man schwimmt durch die Räume des Wracks und der Umgebung, weicht Meerestieren aus, sammelt Gegenstände und setzt sie an der richtigen Stelle ein, um den Taucher zu erreichen, bevor seine Luft verbraucht ist. Flaschen mit Starkbier füllen Myrtles Energie auf. Erschienen 1986 bei Activision (Electric Dreams). Diese Fassung stammt von Nostalgia.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

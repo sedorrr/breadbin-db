@@ -23,12 +23,26 @@
   "more_images": {
     "ss2": "images/c8/c850ef67167ec3ef7a1db8ec39747f1ce8e81534.png"
   },
+  "texts": {
+    "de": "Action-Spiel in zwei getrennt geladenen Teilen. Ein Soldat der Astro Marine Corps läuft und schießt sich durch seitlich scrollende Landschaften fremder Planeten voller großer Kreaturen. Extras bringen Granaten, stärkere Waffen und Schutz; ein Zeitlimit treibt voran. Für den zweiten Teil braucht man den Code, den man am Ende des ersten erhält. Entwickelt von Creepsoft, erschienen 1990 bei Dinamic.",
+    "en": "An action game in two separately loaded parts. A soldier of the Astro Marine Corps runs and guns his way through side-scrolling landscapes of alien planets full of large creatures. Extras provide grenades, stronger weapons and protection, and a time limit keeps you moving. The second part requires the code given at the end of the first. Developed by Creepsoft, published by Dinamic in 1990."
+  },
+  "synopsis": "Action-Spiel in zwei getrennt geladenen Teilen. Ein Soldat der Astro Marine Corps läuft und schießt sich durch seitlich scrollende Landschaften fremder Planeten voller großer Kreaturen. Extras bringen Granaten, stärkere Waffen und Schutz; ein Zeitlimit treibt voran. Für den zweiten Teil braucht man den Code, den man am Ende des ersten erhält. Entwickelt von Creepsoft, erschienen 1990 bei Dinamic.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

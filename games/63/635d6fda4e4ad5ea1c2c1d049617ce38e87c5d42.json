@@ -20,12 +20,26 @@
     "ss": "images/fb/fba0cce1af44c07b8ee1284d0e442125ca447496.png",
     "sstitle": "images/b8/b8d36711e98da2f01ad560669ca42da6e36153b1.png"
   },
+  "texts": {
+    "de": "Action-Plattformspiel von X-Ample Architectures, 1991 bei CP Verlag als Golden Disk 64 erschienen. Man steuert eine Figur über die Plattformen einer futuristischen Umgebung. Das Spiel umfasst mehrere Disketten. Programm: Ivo-Jürgen Herzeg; Grafik: Thomas Heinrich und Michael Martin Detert; Musik und Soundeffekte: Thomas Detert.",
+    "en": "An action platform game by X-Ample Architectures, published by CP Verlag in 1991 as a Golden Disk 64 release. You guide a character across the platforms of a futuristic setting. The game comes on several disks. Code: Ivo-Jürgen Herzeg; graphics: Thomas Heinrich and Michael Martin Detert; music and sound effects: Thomas Detert."
+  },
+  "synopsis": "Action-Plattformspiel von X-Ample Architectures, 1991 bei CP Verlag als Golden Disk 64 erschienen. Man steuert eine Figur über die Plattformen einer futuristischen Umgebung. Das Spiel umfasst mehrere Disketten. Programm: Ivo-Jürgen Herzeg; Grafik: Thomas Heinrich und Michael Martin Detert; Musik und Soundeffekte: Thomas Detert.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

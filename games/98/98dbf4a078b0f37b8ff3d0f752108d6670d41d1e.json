@@ -23,12 +23,26 @@
   "more_images": {
     "ss2": "images/8c/8c1600c298d139ce38a322f3ef42b9fff8cdef41.png"
   },
+  "texts": {
+    "de": "Shoot'em-up nach dem Vorbild von Pooyan, angelehnt an Pigs from Space (1984). Aus einem UFO schweben Außerirdische herab; von einem Seil an der Klippe aus schießt man auf sie. Am Boden gilt es außerdem, Bier zurück ins Devlab zu bringen. Angezeigt werden Punkte, Leben und Level. Von Devlab/TSA, erschienen 2026. Code und Grafik: JustEpyx; Musik: Fieser Wolf. Diese Fassung stammt von Laxity und hat einen Trainer mit drei Optionen, einen Highscore-Speicher und eine Anleitung.",
+    "en": "A shoot'em up in the style of Pooyan, inspired by Pigs from Space (1984). Aliens float down from a UFO, and you shoot at them while hanging from a rope at the cliff. On the ground you also have to bring beer back to the Devlab. The display shows score, lives and level. By Devlab/TSA, released in 2026. Code and graphics: JustEpyx; music: Fieser Wolf. This release is by Laxity and includes a trainer with three options, a high-score saver and documentation."
+  },
+  "synopsis": "Shoot'em-up nach dem Vorbild von Pooyan, angelehnt an Pigs from Space (1984). Aus einem UFO schweben Außerirdische herab; von einem Seil an der Klippe aus schießt man auf sie. Am Boden gilt es außerdem, Bier zurück ins Devlab zu bringen. Angezeigt werden Punkte, Leben und Level. Von Devlab/TSA, erschienen 2026. Code und Grafik: JustEpyx; Musik: Fieser Wolf. Diese Fassung stammt von Laxity und hat einen Trainer mit drei Optionen, einen Highscore-Speicher und eine Anleitung.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

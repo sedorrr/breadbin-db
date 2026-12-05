@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "96ca1edd213fdbdb0dd0eee45c15f693dc4019e2",
+  "md5": "1d2e19b2d6d15ed4a296f8961d3a4ea0",
+  "crc32": "88abe5a2",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "centau-1.d64"
+  ],
+  "title": "Centauri Alliance",
+  "year": "1990",
+  "publisher": "Brøderbund",
+  "genres": [
+    "Abenteuer",
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/d9/d992e727d8cba164e2cae5e5fba9bc04b54cad4a.png",
+    "sstitle": "images/34/3480cd4348db89100c9064a4576edb3fb050f5bf.png"
+  },
+  "texts": {
+    "de": "Science-Fiction-Rollenspiel von Michael Cranford, dem Entwickler von The Bard's Tale. Man stellt eine Gruppe aus Angehörigen verschiedener Völker der Centauri-Allianz zusammen und erkundet Planeten und Stationen aus der Ich-Perspektive. Die rundenbasierten Kämpfe werden auf einem Sechseckfeld ausgetragen; statt Magie gibt es psionische Kräfte. Das Spiel erschien 1990 bei Brøderbund und belegt mehrere Diskettenseiten.",
+    "en": "A science-fiction role-playing game by Michael Cranford, the developer of The Bard's Tale. You assemble a party from the various races of the Centauri Alliance and explore planets and stations from a first-person view. The turn-based battles take place on a hex grid; psionic powers take the place of magic. The game was published by Brøderbund in 1990 and spans several disk sides."
+  },
+  "synopsis": "Science-Fiction-Rollenspiel von Michael Cranford, dem Entwickler von The Bard's Tale. Man stellt eine Gruppe aus Angehörigen verschiedener Völker der Centauri-Allianz zusammen und erkundet Planeten und Stationen aus der Ich-Perspektive. Die rundenbasierten Kämpfe werden auf einem Sechseckfeld ausgetragen; statt Magie gibt es psionische Kräfte. Das Spiel erschien 1990 bei Brøderbund und belegt mehrere Diskettenseiten.",
+  "history": [
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

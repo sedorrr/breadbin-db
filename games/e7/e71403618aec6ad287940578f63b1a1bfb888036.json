@@ -23,12 +23,26 @@
   "more_images": {
     "ss2": "images/95/950e908c1cfae6ebee7f021463d021790ea3d187.png"
   },
+  "texts": {
+    "de": "Fortsetzung von Archon. Vier Magier, die Adepten, kämpfen für Ordnung und Chaos auf einem Brett aus den vier Elementen Erde, Wasser, Luft und Feuer. Mit magischer Energie beschwören sie Elementarwesen und Dämonen, bewegen sie über das Brett und sprechen Zauber; treffen zwei Figuren aufeinander, wird in einer Arena in Echtzeit gekämpft. Es gewinnt, wer alle Kraftpunkte hält, den Gegner vernichtet oder die Apokalypse für sich entscheidet. Entwickelt von Free Fall Associates, erschienen 1984 bei Electronic Arts.",
+    "en": "The sequel to Archon. Four mages, the Adepts, fight for Order and Chaos on a board made up of the four elements earth, water, air and fire. They use magical energy to summon elementals and demons, move them across the board and cast spells; when two pieces meet, the fight takes place in an arena in real time. The winner is whoever holds all power points, destroys the opponent or wins the Apocalypse. Developed by Free Fall Associates, published by Electronic Arts in 1984."
+  },
+  "synopsis": "Fortsetzung von Archon. Vier Magier, die Adepten, kämpfen für Ordnung und Chaos auf einem Brett aus den vier Elementen Erde, Wasser, Luft und Feuer. Mit magischer Energie beschwören sie Elementarwesen und Dämonen, bewegen sie über das Brett und sprechen Zauber; treffen zwei Figuren aufeinander, wird in einer Arena in Echtzeit gekämpft. Es gewinnt, wer alle Kraftpunkte hält, den Gegner vernichtet oder die Apokalypse für sich entscheidet. Entwickelt von Free Fall Associates, erschienen 1984 bei Electronic Arts.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Rumpelkammer",
       "contribution": 29,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

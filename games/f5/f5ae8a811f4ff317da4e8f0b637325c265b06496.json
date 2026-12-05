@@ -20,12 +20,26 @@
     "ss": "images/33/33a8eacfbc785f2bbfb0aea50cd06a74b2b0a6a7.png",
     "sstitle": "images/5b/5b64fbdb6ef07b79bcae42f1842d6410df00a2fb.png"
   },
+  "texts": {
+    "de": "Spiel zum Film von 1990. Als Kammerjäger Delbert McClintock fährt man von Stadt zu Stadt und befreit Häuser von giftigen Spinnen. In seitlicher Ansicht durchsucht man die Räume, besprüht die Spinnen mit Gift, legt Bomben und muss in jedem Haus die Königin finden, bevor die eigene Gesundheit durch Bisse aufgebraucht ist. Am Ende führt der Weg in den Dschungel zum Ursprung der Plage. Erschienen 1991 bei Walt Disney Computer Software.",
+    "en": "The game of the 1990 film. As exterminator Delbert McClintock you travel from town to town ridding houses of poisonous spiders. In a side view you search the rooms, spray the spiders with poison, lay bombs and have to find the queen in each house before your health is used up by bites. In the end the trail leads into the jungle to the source of the plague. Published by Walt Disney Computer Software in 1991."
+  },
+  "synopsis": "Spiel zum Film von 1990. Als Kammerjäger Delbert McClintock fährt man von Stadt zu Stadt und befreit Häuser von giftigen Spinnen. In seitlicher Ansicht durchsucht man die Räume, besprüht die Spinnen mit Gift, legt Bomben und muss in jedem Haus die Königin finden, bevor die eigene Gesundheit durch Bisse aufgebraucht ist. Am Ende führt der Weg in den Dschungel zum Ursprung der Plage. Erschienen 1991 bei Walt Disney Computer Software.",
   "history": [
     {
       "date": "2026-11-24",
       "by": "Rumpelkammer",
       "contribution": 25,
       "action": "added"
+    },
+    {
+      "date": "2026-12-05",
+      "by": "Rumpelkammer",
+      "contribution": 47,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }
