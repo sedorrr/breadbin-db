@@ -21,25 +21,16 @@
     "sstitle": "images/b5/b5794fe0faa4debb39f5e6657035442169198bd2.png"
   },
   "texts": {
-    "de": "Geschicklichkeitsspiel in sieben Prüfungen. Als Aztekenkrieger läuft man zuerst auf eine Pyramide zu und weicht dabei Speeren aus, die von beiden Seiten geworfen werden. Danach folgen die Treppe der Pyramide mit herabrollenden Steinen, ein Tempel voller Fallen, ein Raum mit Schlangen und Skorpionen, ein Bodenmuster mit tödlichen Feldern, ein See mit Piranhas und zuletzt eine Brücke mit Lücken. Jede Prüfung wird anders gesteuert. Das Spiel von Paul Norman erschien 1983 bei Cosmi.",
-    "en": "A game of skill in seven trials. As an Aztec warrior you first run towards a pyramid while dodging spears thrown from both sides. Then come the pyramid's staircase with boulders rolling down, a temple full of traps, a room with snakes and scorpions, a floor pattern with deadly tiles, a lake with piranhas and finally a bridge with gaps. Each trial is controlled differently. The game by Paul Norman was published by Cosmi in 1983."
+    "de": "Ein aztekischer Krieger muss eine Reihe von Prüfungen bestehen, von denen jede ein anderes Spielprinzip hat. Gleich zu Beginn läuft er durch eine Gasse, in der von beiden Seiten Speere auf ihn geworfen werden; später folgen unter anderem die Stufen einer Pyramide. Insgesamt gibt es sieben Abschnitte, die von durchgehender Musik begleitet werden.\n\nCosmi veröffentlichte die C64-Fassung 1983; ein oder zwei Spieler treten abwechselnd an, gesteuert wird mit dem Joystick in Port 2. Diese Datei enthält das Spiel als Diskettenabbild (D64).\n\nCode: Paul Norman · Grafik: Paul Norman · Musik: Paul Norman",
+    "en": "An Aztec warrior has to pass a series of trials, each with a different style of play. Right at the start he runs down an alley while spears are thrown at him from both sides; later stages include the steps of a pyramid. There are seven stages in all, accompanied by continuous music.\n\nCosmi released the C64 version in 1983; one or two players take turns, using a joystick in port 2. This file contains the game as a disk image (D64).\n\nCode: Paul Norman · Graphics: Paul Norman · Music: Paul Norman"
   },
-  "synopsis": "Geschicklichkeitsspiel in sieben Prüfungen. Als Aztekenkrieger läuft man zuerst auf eine Pyramide zu und weicht dabei Speeren aus, die von beiden Seiten geworfen werden. Danach folgen die Treppe der Pyramide mit herabrollenden Steinen, ein Tempel voller Fallen, ein Raum mit Schlangen und Skorpionen, ein Bodenmuster mit tödlichen Feldern, ein See mit Piranhas und zuletzt eine Brücke mit Lücken. Jede Prüfung wird anders gesteuert. Das Spiel von Paul Norman erschien 1983 bei Cosmi.",
+  "synopsis": "Ein aztekischer Krieger muss eine Reihe von Prüfungen bestehen, von denen jede ein anderes Spielprinzip hat. Gleich zu Beginn läuft er durch eine Gasse, in der von beiden Seiten Speere auf ihn geworfen werden; später folgen unter anderem die Stufen einer Pyramide. Insgesamt gibt es sieben Abschnitte, die von durchgehender Musik begleitet werden.\n\nCosmi veröffentlichte die C64-Fassung 1983; ein oder zwei Spieler treten abwechselnd an, gesteuert wird mit dem Joystick in Port 2. Diese Datei enthält das Spiel als Diskettenabbild (D64).\n\nCode: Paul Norman · Grafik: Paul Norman · Musik: Paul Norman",
   "history": [
     {
       "date": "2026-12-01",
       "by": "Rumpelkammer",
       "contribution": 38,
       "action": "added",
-      "edited_by": [
-        "Breadbin"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "by": "Rumpelkammer",
-      "contribution": 47,
-      "action": "changed",
       "edited_by": [
         "Breadbin"
       ]

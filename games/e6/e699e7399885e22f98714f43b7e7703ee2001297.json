@@ -24,25 +24,16 @@
     "ss2": "images/e2/e23533c7e60e3aad6abbbb8f35ee6729668df821.png"
   },
   "texts": {
-    "de": "Geschicklichkeitsspiel aus der Vogelperspektive. Ein Tennisball hüpft unablässig über eine senkrecht scrollende Landschaft aus Platten; landet er daneben, zwischen Mauern oder auf einem Gegner, ist ein Ball verloren. Der Spieler lenkt nur die Richtung. Pfeilfelder schleudern den Ball weit voran, Fragezeichen bringen Bonus oder Strafe, und zwischen den Leveln gibt es eine Bonusrunde. Erschienen 1986 bei Gremlin Graphics. Diese Datei ist laut Dateiname die „Competition Edition“.",
-    "en": "A game of skill seen from above. A tennis ball bounces constantly across a vertically scrolling landscape of slabs; if it lands beside them, between walls or on an enemy, a ball is lost. The player only steers the direction. Arrow tiles fling the ball far ahead, question marks bring a bonus or a penalty, and there is a bonus round between levels. Published by Gremlin Graphics in 1986. According to the file name this is the \"Competition Edition\"."
+    "de": "Der Spieler steuert einen springenden Tennisball von oben gesehen über senkrecht scrollende Strecken. Der Ball muss stets auf festen Feldern landen; daneben fällt er in die Tiefe. Hindernisse, Mauern und Gegner versperren den Weg, Fragezeichenfelder bringen Überraschungen, und ein Zähler am unteren Rand zeigt die Sprünge an.\n\nOriginal von Gremlin Graphics. Diese Datei ist eine einzelne PRG-Datei mit dem Zusatz „Competition Edition“ im Namen. Gesteuert wird mit dem Joystick in Port 2.\n\nErstellt von: C. P. Shrigley, Andrew Green, Robert Toone",
+    "en": "The player steers a bouncing tennis ball, seen from above, over vertically scrolling courses. The ball must always land on solid tiles; next to them it falls into the depths. Obstacles, walls and enemies block the way, question-mark tiles bring surprises, and a counter at the bottom shows the jumps.\n\nOriginal by Gremlin Graphics. This file is a single PRG file with “Competition Edition” in its name. Controlled with a joystick in port 2.\n\nCreated by: C. P. Shrigley, Andrew Green, Robert Toone"
   },
-  "synopsis": "Geschicklichkeitsspiel aus der Vogelperspektive. Ein Tennisball hüpft unablässig über eine senkrecht scrollende Landschaft aus Platten; landet er daneben, zwischen Mauern oder auf einem Gegner, ist ein Ball verloren. Der Spieler lenkt nur die Richtung. Pfeilfelder schleudern den Ball weit voran, Fragezeichen bringen Bonus oder Strafe, und zwischen den Leveln gibt es eine Bonusrunde. Erschienen 1986 bei Gremlin Graphics. Diese Datei ist laut Dateiname die „Competition Edition“.",
+  "synopsis": "Der Spieler steuert einen springenden Tennisball von oben gesehen über senkrecht scrollende Strecken. Der Ball muss stets auf festen Feldern landen; daneben fällt er in die Tiefe. Hindernisse, Mauern und Gegner versperren den Weg, Fragezeichenfelder bringen Überraschungen, und ein Zähler am unteren Rand zeigt die Sprünge an.\n\nOriginal von Gremlin Graphics. Diese Datei ist eine einzelne PRG-Datei mit dem Zusatz „Competition Edition“ im Namen. Gesteuert wird mit dem Joystick in Port 2.\n\nErstellt von: C. P. Shrigley, Andrew Green, Robert Toone",
   "history": [
     {
       "date": "2026-12-01",
       "by": "Rumpelkammer",
       "contribution": 38,
       "action": "added",
-      "edited_by": [
-        "Breadbin"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "by": "Rumpelkammer",
-      "contribution": 47,
-      "action": "changed",
       "edited_by": [
         "Breadbin"
       ]

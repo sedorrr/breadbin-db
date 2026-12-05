@@ -24,25 +24,16 @@
     "ss2": "images/59/59eb5adb9db0a07a011903c36c56db2d015b938c.png"
   },
   "texts": {
-    "de": "Umsetzung des Tehkan-Spielautomaten. Jack springt und schwebt über Plattformen vor Hintergründen wie der Sphinx oder der Akropolis und sammelt alle Bomben eines Bildschirms ein. Wer sie in der Reihenfolge nimmt, in der ihre Lunten brennen, erhält einen Bonus. Vögel, Mumien und andere Gegner verfolgen ihn; eine Kraftkugel macht sie kurzzeitig wehrlos. C64-Fassung von Elite, 1986.",
-    "en": "A conversion of the Tehkan arcade game. Jack jumps and glides across platforms in front of backdrops such as the Sphinx or the Acropolis and collects all the bombs on a screen. Taking them in the order in which their fuses are lit earns a bonus. Birds, mummies and other enemies pursue him; a power ball renders them harmless for a short time. C64 version by Elite, 1986."
+    "de": "Umsetzung des Tecmo-Automaten: Der Held Jack hüpft und schwebt über einen festen Bildschirm und entschärft Bomben. Wer sie in der richtigen Reihenfolge einsammelt, erhält Zusatzpunkte. Roboter, Vögel und andere Gegner werden mit der Zeit schneller und zahlreicher; Extras frieren sie kurz ein oder bringen ein Leben.\n\nDie C64-Fassung erschien 1986 bei Elite; diese Datei ist ein Diskettenabbild (D64).\n\nCode: Chris Harvey · Musik: Mark Cooksey",
+    "en": "Conversion of the Tecmo arcade game: the hero Jack hops and floats around a fixed screen defusing bombs. Collecting them in the right order earns bonus points. Robots, birds and other enemies become faster and more numerous over time; power-ups briefly freeze them or grant a life.\n\nThe C64 version was released in 1986 by Elite; this file is a disk image (D64).\n\nCode: Chris Harvey · Music: Mark Cooksey"
   },
-  "synopsis": "Umsetzung des Tehkan-Spielautomaten. Jack springt und schwebt über Plattformen vor Hintergründen wie der Sphinx oder der Akropolis und sammelt alle Bomben eines Bildschirms ein. Wer sie in der Reihenfolge nimmt, in der ihre Lunten brennen, erhält einen Bonus. Vögel, Mumien und andere Gegner verfolgen ihn; eine Kraftkugel macht sie kurzzeitig wehrlos. C64-Fassung von Elite, 1986.",
+  "synopsis": "Umsetzung des Tecmo-Automaten: Der Held Jack hüpft und schwebt über einen festen Bildschirm und entschärft Bomben. Wer sie in der richtigen Reihenfolge einsammelt, erhält Zusatzpunkte. Roboter, Vögel und andere Gegner werden mit der Zeit schneller und zahlreicher; Extras frieren sie kurz ein oder bringen ein Leben.\n\nDie C64-Fassung erschien 1986 bei Elite; diese Datei ist ein Diskettenabbild (D64).\n\nCode: Chris Harvey · Musik: Mark Cooksey",
   "history": [
     {
       "date": "2026-12-01",
       "by": "Rumpelkammer",
       "contribution": 38,
       "action": "added",
-      "edited_by": [
-        "Breadbin"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "by": "Rumpelkammer",
-      "contribution": 47,
-      "action": "changed",
       "edited_by": [
         "Breadbin"
       ]

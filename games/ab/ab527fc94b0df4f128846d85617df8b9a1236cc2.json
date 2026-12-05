@@ -21,25 +21,16 @@
     "sstitle": "images/47/478fdba7287039e42d31b9a0e03f0d1752ad6f97.png"
   },
   "texts": {
-    "de": "C64-Umsetzung des Stern-Spielautomaten von 1980. Man läuft durch ein Labyrinth aus Räumen und schießt auf Roboter, die zurückfeuern; Wände und Roboter sind bei Berührung tödlich. Wer zu lange in einem Raum bleibt, wird vom unverwundbaren Evil Otto verfolgt. Durch einen der Ausgänge gelangt man in den nächsten Raum. Diese Fassung (V1.1) erschien 2022 und hat laut Dateiname eine Trainer-Option.",
-    "en": "A C64 conversion of the 1980 Stern arcade game. You run through a maze of rooms shooting robots that fire back; touching walls or robots is fatal. Anyone who stays in a room too long is pursued by the invulnerable Evil Otto. One of the exits leads to the next room. This version (V1.1) appeared in 2022 and, according to the file name, has one trainer option."
+    "de": "Inoffizielle Umsetzung des Stern-Automaten von 1980: Der Spieler läuft durch ein Labyrinth aus elektrisch geladenen Wänden und schießt auf Roboter, die ihrerseits zurückfeuern. Die Wände dürfen nicht berührt werden. Wer zu lange in einem Raum bleibt, wird vom hüpfenden Smiley „Evil Otto“ verfolgt, der durch Wände geht und nicht abgeschossen werden kann.\n\nNeuumsetzung von Arlasoft aus dem Jahr 2022 für PAL-Rechner, hier Fassung 1.1 (behebt unter anderem, dass man nahe explodierenden Robotern stirbt, und macht den letzten Roboter eines Raums schneller). Diese Datei ist ein Crack von Menace als Diskettenabbild (D64) mit einer Trainer-Option und Anleitung.",
+    "en": "Unofficial conversion of the 1980 Stern arcade game: the player walks through a maze of electrified walls and shoots robots that fire back. The walls must not be touched. Anyone who stays too long in a room is chased by the bouncing smiley “Evil Otto”, who passes through walls and cannot be shot.\n\nNew conversion by Arlasoft from 2022 for PAL machines, here version 1.1 (among other things it fixes dying near exploding robots and makes the last robot in a room faster). This file is a crack by Menace as a disk image (D64) with one trainer option and documentation."
   },
-  "synopsis": "C64-Umsetzung des Stern-Spielautomaten von 1980. Man läuft durch ein Labyrinth aus Räumen und schießt auf Roboter, die zurückfeuern; Wände und Roboter sind bei Berührung tödlich. Wer zu lange in einem Raum bleibt, wird vom unverwundbaren Evil Otto verfolgt. Durch einen der Ausgänge gelangt man in den nächsten Raum. Diese Fassung (V1.1) erschien 2022 und hat laut Dateiname eine Trainer-Option.",
+  "synopsis": "Inoffizielle Umsetzung des Stern-Automaten von 1980: Der Spieler läuft durch ein Labyrinth aus elektrisch geladenen Wänden und schießt auf Roboter, die ihrerseits zurückfeuern. Die Wände dürfen nicht berührt werden. Wer zu lange in einem Raum bleibt, wird vom hüpfenden Smiley „Evil Otto“ verfolgt, der durch Wände geht und nicht abgeschossen werden kann.\n\nNeuumsetzung von Arlasoft aus dem Jahr 2022 für PAL-Rechner, hier Fassung 1.1 (behebt unter anderem, dass man nahe explodierenden Robotern stirbt, und macht den letzten Roboter eines Raums schneller). Diese Datei ist ein Crack von Menace als Diskettenabbild (D64) mit einer Trainer-Option und Anleitung.",
   "history": [
     {
       "date": "2026-12-01",
       "by": "Rumpelkammer",
       "contribution": 38,
       "action": "added",
-      "edited_by": [
-        "Breadbin"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "by": "Rumpelkammer",
-      "contribution": 47,
-      "action": "changed",
       "edited_by": [
         "Breadbin"
       ]
