@@ -180,10 +180,41 @@ function betreiber_felder(array $orig, ?array $edit): array
     }
     $vorher = mit_edits($orig, null);
     $nachher = mit_edits($orig, $edit);
+    $claude = claude_werte($edit);
     $aus = [];
     foreach (array_keys(VG_FELDER) as $f) {
         if ($f === 'kind' ? vg_art($vorher) !== vg_art($nachher) : vg_wert($vorher, $f) !== vg_wert($nachher, $f)) {
+            // Von Claude ergänzt und vom Betreiber nicht mehr geändert: kein Haken – Claude füllt nur Lücken und ersetzt
+            // nie den Bestand (Fehler bei #47: 39 Bestandstexte durch ältere Claude-Texte ersetzt, 2026-12-05).
+            if (array_key_exists($f, $claude)
+                && ($claude[$f] === null || $claude[$f] === ($f === 'kind' ? vg_art($nachher) : vg_wert($nachher, $f)))) {
+                continue;
+            }
             $aus[] = $f;
+        }
+    }
+    return $aus;
+}
+
+/**
+ * Von Claude ergänzte Felder einer Bearbeitung: [feld => geschriebener Wert wie vg_wert()], null = Wert unbekannt
+ * (ältere Einträge ohne `werte`; dann gilt das Feld immer als Claudes).
+ */
+function claude_werte(array $edit): array
+{
+    $aus = [];
+    $ct = is_array($edit['claude_texte'] ?? null) ? $edit['claude_texte'] : [];
+    foreach (['de' => 'text_de', 'en' => 'text_en'] as $sp => $f) {
+        if (($ct[$sp] ?? '') !== '') {
+            $aus[$f] = isset($ct['werte'][$f]) ? (string)$ct['werte'][$f] : null;
+        }
+    }
+    $cf = is_array($edit['claude_felder'] ?? null) ? $edit['claude_felder'] : [];
+    $namen = ['Art' => ['kind', 'genres', 'players'], 'Gruppe' => ['group'], 'Party' => ['party'], 'Jahr' => ['year'],
+        'Mitwirkende' => ['developer'], 'Platz' => ['place']];
+    foreach ((array)($cf['felder'] ?? []) as $name) {
+        foreach ($namen[$name] ?? [] as $f) {
+            $aus[$f] = isset($cf['werte'][$f]) ? (string)$cf['werte'][$f] : null;
         }
     }
     return $aus;

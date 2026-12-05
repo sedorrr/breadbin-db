@@ -800,6 +800,13 @@ function claude_texte_ablegen(array $c, array $b, array $erg, array $texte): arr
         }
         if ($gesetzt) {
             $e['claude_texte']['zeit'] = gmdate('Y-m-d\TH:i:s\Z');
+            // Geschriebenen Wert merken: solange er so bleibt, zählt er nicht als Haken des Betreibers (betreiber_felder()).
+            $mit = mit_edits($erg['spiele'][$sha1], $e);
+            foreach (['de' => 'text_de', 'en' => 'text_en'] as $sp => $f) {
+                if (($e['claude_texte'][$sp] ?? '') !== '') {
+                    $e['claude_texte']['werte'][$f] = vg_wert($mit, $f);
+                }
+            }
             $ed[$sha1] = bearbeitet_von($e, vp_bearbeiter($c));
             $auf = array_values(array_diff($auf, [$sha1]));
         }
@@ -866,7 +873,17 @@ function claude_felder_ablegen(array $c, array $b, array $erg, array $felder): a
         }
         if ($gesetzt) {
             $e['claude_felder'] = ['felder' => array_values(array_unique(array_merge($e['claude_felder']['felder'] ?? [], $gesetzt))),
-                'quellen' => mb_substr(trim((string)($f['quellen'] ?? '')), 0, 300), 'zeit' => gmdate('Y-m-d\TH:i:s\Z')];
+                'quellen' => mb_substr(trim((string)($f['quellen'] ?? '')), 0, 300), 'zeit' => gmdate('Y-m-d\TH:i:s\Z'),
+                'werte' => $e['claude_felder']['werte'] ?? []];
+            // Geschriebene Werte merken (wie claude_texte): unverändert zählen sie nicht als Haken des Betreibers.
+            $mit = mit_edits($erg['spiele'][$sha1], $e);
+            $namen = ['Art' => ['kind', 'genres', 'players'], 'Gruppe' => ['group'], 'Party' => ['party'], 'Jahr' => ['year'],
+                'Mitwirkende' => ['developer'], 'Platz' => ['place']];
+            foreach ($gesetzt as $name) {
+                foreach ($namen[$name] ?? [] as $feld) {
+                    $e['claude_felder']['werte'][$feld] = $feld === 'kind' ? vg_art($mit) : vg_wert($mit, $feld);
+                }
+            }
             $ed[$sha1] = bearbeitet_von($e, vp_bearbeiter($c));
             $n += count($gesetzt);
         }
