@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b655486d19ca3de26b07db5f972817cf41a2ed42",
+  "md5": "f84ad7ad22b58a3a7424b0764b01565d",
+  "crc32": "1eaf62a7",
+  "size": 23086,
+  "format": "PRG",
+  "files": [
+    "BEACON_+4D.prg"
+  ],
+  "title": "Beacon +4D",
+  "year": "2026",
+  "publisher": "Kpatronas",
+  "developer": "Kpatronas",
+  "genres": [
+    "Shoot'em Up",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "„Beacon“: Die Sterne sind erloschen, die Dunkelheit kam hinterher, und sie ist hungrig. Am Rand dessen, was übrig ist, steht Halcyon, das letzte Leuchtfeuer; man ist sein Geschütz und hält das Licht bis zum Morgen. Ein Schutzring aus 16 Teilen umgibt den Kern: Was den Ring erreicht, beschädigt ihn, und durch eine Lücke treffen die Gegner den Kern und kosten ein Herz. Dauerfeuer heizt den Lauf auf, Abschüsse laden eine Schockwelle auf.\n\nGesteuert wird mit dem Joystick in Port 2 (der Lauf dreht sich in die gedrückte Richtung und zielt beim Loslassen auf den nächsten Gegner) oder mit einem Paddle in Port 1; Feuer schießt (halten für Dauerfeuer), Leertaste löst die Schockwelle aus, P pausiert. Eine Bestenliste „Keepers of the Light“ ist eingebaut.\n\nVon Kpatronas, 2026.\n\nCrack von Bad Karma, 3. Dezember 2026, als einzelne Programmdatei mit Trainer (unbegrenzte Herzen, unzerstörbarer Ring, keine Laufhitze, Startlevel wählbar) und Anleitung.",
+  "texts": {
+    "de": "„Beacon“: Die Sterne sind erloschen, die Dunkelheit kam hinterher, und sie ist hungrig. Am Rand dessen, was übrig ist, steht Halcyon, das letzte Leuchtfeuer; man ist sein Geschütz und hält das Licht bis zum Morgen. Ein Schutzring aus 16 Teilen umgibt den Kern: Was den Ring erreicht, beschädigt ihn, und durch eine Lücke treffen die Gegner den Kern und kosten ein Herz. Dauerfeuer heizt den Lauf auf, Abschüsse laden eine Schockwelle auf.\n\nGesteuert wird mit dem Joystick in Port 2 (der Lauf dreht sich in die gedrückte Richtung und zielt beim Loslassen auf den nächsten Gegner) oder mit einem Paddle in Port 1; Feuer schießt (halten für Dauerfeuer), Leertaste löst die Schockwelle aus, P pausiert. Eine Bestenliste „Keepers of the Light“ ist eingebaut.\n\nVon Kpatronas, 2026.\n\nCrack von Bad Karma, 3. Dezember 2026, als einzelne Programmdatei mit Trainer (unbegrenzte Herzen, unzerstörbarer Ring, keine Laufhitze, Startlevel wählbar) und Anleitung.",
+    "en": "\"Beacon\": the stars went out, the dark came after them, and it is hungry. At the edge of what is left stands Halcyon, the last beacon; you are its turret and hold the light until dawn. A shield ring of 16 segments guards the core: whatever reaches the ring cracks it, and through a gap the enemies hit the core and cost a heart. Continuous fire heats the barrel, and kills charge a shockwave.\n\nIt is controlled with a joystick in port 2 (the barrel turns while you push and aims at the nearest enemy when you let go) or with a paddle in port 1; fire shoots (hold for a steady stream), space releases the shockwave, P pauses. A \"Keepers of the Light\" high-score table is built in.\n\nBy Kpatronas, 2026.\n\nCracked by Bad Karma, 3 December 2026, as a single program file with a trainer (unlimited hearts, indestructible ring, no barrel heat, selectable start level) and documentation."
+  },
+  "images": {
+    "ss": "images/81/816af1e6829537b95d991a932cebcb7d6fe329e8.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

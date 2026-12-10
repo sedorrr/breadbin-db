@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "399762ce1742dbb3d53ee5826af7ee4f7915e821",
+  "md5": "7814c1abedb3d7e5ac6a867274c67209",
+  "crc32": "cee88c9f",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Lumin64+2D [HF+EX].d64"
+  ],
+  "title": "Lumin64 +2D",
+  "year": "2026",
+  "publisher": "BuzzwordEnabled",
+  "developer": "BuzzwordEnabled",
+  "genres": [
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Lumin64 ist ein Fallblock-Puzzle nach dem Vorbild von „Lumines“. Auf ein Spielfeld von 16 × 10 Feldern fallen 2 × 2 große Blöcke aus zwei Farben, die man drehen und ablegen muss, sodass gleichfarbige 2 × 2-Quadrate entstehen. Eine Zeitlinie wandert im Takt der Musik über das Feld und löscht die fertigen Quadrate; das Spiel ist verloren, wenn die Blöcke oben anstoßen. Kettensteine räumen alle verbundenen Blöcke derselben Farbe ab, Ketten bringen Kombo-Anzeigen bis x9.\n\nEs gibt 32 Stufen mit eigenem Aussehen und je einem eigenen SID-Stück nach gemeinfreien klassischen Themen.\n\nVon BuzzwordEnabled, 5. Dezember 2026.\n\nCrack von Excess und Hokuto Force, 6. Dezember 2026 (Kennung +2D, Trainer von Black Beard; die Trainer-Optionen sind auf CSDb nicht beschrieben). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Lumin64 ist ein Fallblock-Puzzle nach dem Vorbild von „Lumines“. Auf ein Spielfeld von 16 × 10 Feldern fallen 2 × 2 große Blöcke aus zwei Farben, die man drehen und ablegen muss, sodass gleichfarbige 2 × 2-Quadrate entstehen. Eine Zeitlinie wandert im Takt der Musik über das Feld und löscht die fertigen Quadrate; das Spiel ist verloren, wenn die Blöcke oben anstoßen. Kettensteine räumen alle verbundenen Blöcke derselben Farbe ab, Ketten bringen Kombo-Anzeigen bis x9.\n\nEs gibt 32 Stufen mit eigenem Aussehen und je einem eigenen SID-Stück nach gemeinfreien klassischen Themen.\n\nVon BuzzwordEnabled, 5. Dezember 2026.\n\nCrack von Excess und Hokuto Force, 6. Dezember 2026 (Kennung +2D, Trainer von Black Beard; die Trainer-Optionen sind auf CSDb nicht beschrieben). Das Original ist ebenfalls in der Datenbank.",
+    "en": "Lumin64 is a falling-block puzzle modelled on \"Lumines\". Two-colour 2 × 2 blocks drop onto a 16 × 10 playfield, and you rotate and place them so that single-colour 2 × 2 squares form. A timeline sweeps across the field in time with the music and erases the finished squares; the game is lost when the blocks reach the top. Chain gems clear every connected block of the same colour, and chains bring combo callouts up to x9.\n\nThere are 32 levels with their own look, each with its own SID piece based on public-domain classical themes.\n\nBy BuzzwordEnabled, 5 December 2026.\n\nCrack by Excess and Hokuto Force, 6 December 2026 (tag +2D, trainer by Black Beard; the trainer options are not described on CSDb). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/54/5448693d08a2cfb3d4e2d78aa5d54c90ed349fd6.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0115b5ce21ca1bb0f2b2d214da6f8b6b8386b37e",
+  "md5": "ffc6a0d3178f13f909a68823c30d17aa",
+  "crc32": "3a660ef2",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "lest-c64.d64"
+  ],
+  "title": "LEST",
+  "year": "2026",
+  "publisher": "needlestack",
+  "developer": "needlestack",
+  "genres": [
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "LEST ist ein Rätselspiel aus der Ich-Perspektive in 3D für den unerweiterten C64. In zehn Stufen bewegt man sich durch Räume, deren Gefahren und Rätsel Zeitgefühl und räumliches Denken verlangen; gekämpft wird nicht. Gegenstände wie Kugeln kann man aufheben und wieder ablegen; wird man erwischt, beginnt man von vorn. Einige Stufen bringen eigene Besonderheiten mit, etwa ein ausfallendes Licht oder Kugelblitze.\n\nGesteuert wird mit dem Joystick (Port 1 oder 2: vor/zurück, drehen, mit gedrücktem Feuerknopf seitlich gehen, Feuer zum Aufheben und Ablegen) oder der Tastatur (E/D vor und zurück, Komma/Punkt drehen, S/F seitlich, Leertaste aufheben/ablegen). Das Bild entsteht im Zeichenmodus aus eigenen Wandkanten-Zeichen, alle Figuren und Gegenstände sind Hardware-Sprites. Es gibt eine Diskettenfassung (mit Schnelllader, braucht ein echtes bzw. echt emuliertes 1541-Laufwerk, kein SD2IEC) und eine EasyFlash-Fassung; PAL und NTSC werden erkannt, auf NTSC läuft es etwas besser.\n\nVon needlestack, Fassung 1.0.1 vom 3. Dezember 2026 (1.0 erschien am 1. Dezember); Musik mit GoatTracker 2, Lader von Krill.",
+  "texts": {
+    "de": "LEST ist ein Rätselspiel aus der Ich-Perspektive in 3D für den unerweiterten C64. In zehn Stufen bewegt man sich durch Räume, deren Gefahren und Rätsel Zeitgefühl und räumliches Denken verlangen; gekämpft wird nicht. Gegenstände wie Kugeln kann man aufheben und wieder ablegen; wird man erwischt, beginnt man von vorn. Einige Stufen bringen eigene Besonderheiten mit, etwa ein ausfallendes Licht oder Kugelblitze.\n\nGesteuert wird mit dem Joystick (Port 1 oder 2: vor/zurück, drehen, mit gedrücktem Feuerknopf seitlich gehen, Feuer zum Aufheben und Ablegen) oder der Tastatur (E/D vor und zurück, Komma/Punkt drehen, S/F seitlich, Leertaste aufheben/ablegen). Das Bild entsteht im Zeichenmodus aus eigenen Wandkanten-Zeichen, alle Figuren und Gegenstände sind Hardware-Sprites. Es gibt eine Diskettenfassung (mit Schnelllader, braucht ein echtes bzw. echt emuliertes 1541-Laufwerk, kein SD2IEC) und eine EasyFlash-Fassung; PAL und NTSC werden erkannt, auf NTSC läuft es etwas besser.\n\nVon needlestack, Fassung 1.0.1 vom 3. Dezember 2026 (1.0 erschien am 1. Dezember); Musik mit GoatTracker 2, Lader von Krill.",
+    "en": "LEST is a first-person 3D puzzle game for the unexpanded C64. Over ten levels you move through rooms whose hazards and puzzles call for timing and spatial thinking; there is no combat. Objects such as orbs can be picked up and put down again; if you are caught, you start again. Some levels bring features of their own, such as a failing light or ball lightning.\n\nIt is played with a joystick (port 1 or 2: forward/back, turn, strafe while holding fire, fire to pick up and put down) or the keyboard (E/D forward and back, comma/full stop to turn, S/F to strafe, space to pick up/put down). The picture is drawn in character mode from custom wall-edge characters, and all figures and objects are hardware sprites. There is a disk version (with a fast loader that needs a real or truly emulated 1541 drive, not an SD2IEC) and an EasyFlash version; PAL and NTSC are detected, and it plays slightly better on NTSC.\n\nBy needlestack, version 1.0.1 of 3 December 2026 (1.0 appeared on 1 December); music made with GoatTracker 2, loader by Krill."
+  },
+  "images": {
+    "ss": "images/29/2981ebbb7f5ee2d7fae748004beddcb7286c7760.png",
+    "sstitle": "images/ec/ec8a61c55821c8df2c9d94565c7907ae193d7cdb.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

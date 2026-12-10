@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "785c1238c37c28ab400e6d9e7276030544336f33",
+  "md5": "e4ce54529f112544d46b53e487b5ec57",
+  "crc32": "de12ec6f",
+  "size": 976816,
+  "format": "CRT",
+  "files": [
+    "breed64.crt"
+  ],
+  "title": "Breed64",
+  "year": "2026",
+  "publisher": "IT-Dummkopfen",
+  "developer": "Slaxx",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Breed64 ist ein Actionspiel mit Draufsicht: Eine Raumstation ist von Käfern überrannt. In jeder der drei Stufen muss man alle Schlüsselkarten einsammeln (5, 8 und 12) und dann über die Treppe unter einem „LIFT“-Schild zur nächsten Stufe entkommen. Ein Pfeil unten rechts zeigt zur nächsten Schlüsselkarte, danach zum nächsten Aufzug. Je Stufe liegen fünf Erste-Hilfe-Kästen (Gesundheit zurück auf 90) und eine versteckte Superkarte; Türen öffnen sich von selbst. Die Gesundheit beginnt bei 100, bei 0 ist das Spiel vorbei.\n\nVor dem Start wählt man den Schwierigkeitsgrad (Leicht, Normal, Schwer – ein Käferbiss kostet 2, 5 oder 10 Punkte Gesundheit). Gesteuert wird mit dem Joystick in Port 2 in acht Richtungen, Feuer schießt in Blickrichtung; M schaltet die Musik ab. Das Spiel ist ein Modul (CRT); eine Kurzanleitung liegt als PDF bei.\n\nVon Slaxx (IT-Dummkopfen), 5. Dezember 2026; Idee, Musik und Grafik: Slaxx.",
+  "texts": {
+    "de": "Breed64 ist ein Actionspiel mit Draufsicht: Eine Raumstation ist von Käfern überrannt. In jeder der drei Stufen muss man alle Schlüsselkarten einsammeln (5, 8 und 12) und dann über die Treppe unter einem „LIFT“-Schild zur nächsten Stufe entkommen. Ein Pfeil unten rechts zeigt zur nächsten Schlüsselkarte, danach zum nächsten Aufzug. Je Stufe liegen fünf Erste-Hilfe-Kästen (Gesundheit zurück auf 90) und eine versteckte Superkarte; Türen öffnen sich von selbst. Die Gesundheit beginnt bei 100, bei 0 ist das Spiel vorbei.\n\nVor dem Start wählt man den Schwierigkeitsgrad (Leicht, Normal, Schwer – ein Käferbiss kostet 2, 5 oder 10 Punkte Gesundheit). Gesteuert wird mit dem Joystick in Port 2 in acht Richtungen, Feuer schießt in Blickrichtung; M schaltet die Musik ab. Das Spiel ist ein Modul (CRT); eine Kurzanleitung liegt als PDF bei.\n\nVon Slaxx (IT-Dummkopfen), 5. Dezember 2026; Idee, Musik und Grafik: Slaxx.",
+    "en": "Breed64 is a top-down action game: a space station has been overrun by bugs. In each of the three levels you must collect every keycard (5, 8 and 12) and then escape to the next level up the stairs under a \"LIFT\" sign. An arrow at the lower right points to the nearest keycard, and afterwards to the nearest lift. Each level holds five first-aid kits (health back up to 90) and one hidden super card; doors open by themselves. Health starts at 100, and at 0 the game is over.\n\nBefore starting you pick a difficulty (Easy, Normal, Hard – a bug bite costs 2, 5 or 10 health). It is played with a joystick in port 2 in eight directions, fire shoots in the direction you are facing, and M turns the music off. The game is a cartridge (CRT); a quick guide comes as a PDF.\n\nBy Slaxx (IT-Dummkopfen), 5 December 2026; idea, music and graphics: Slaxx."
+  },
+  "images": {
+    "sstitle": "images/b8/b88efcc37831f8e5cb2b0b7d34b544d40cd4f828.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

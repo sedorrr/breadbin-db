@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d292eee04a3431044fec3d5f4a1718f922267851",
+  "md5": "ead4f0fe4f288e7611328884902861c4",
+  "crc32": "90a3dc54",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Ouch!Run +2D [Shadow].d64"
+  ],
+  "title": "Ouch!Run +2D",
+  "year": "2026",
+  "publisher": "unbekannt",
+  "developer": "unbekannt",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Ouch!Run ist ein schnelles Straßenrennspiel im Stil von „Out Run“ für den C64 und den C64 Ultimate, laut Anleitung von Grund auf in 6510-Assembler geschrieben. Mit einem roten Cabrio fährt man auf einer Pseudo-3D-Straße mit Kurven und Hügeln, Verkehr, Palmen, Kiefern, Kakteen, Schildern und Zuschauern gegen die Uhr und muss jeden Kontrollpunkt erreichen, bevor die Zeit abläuft. Die 15 Abschnitte sind als Pyramide mit fünf Stufen angelegt: Am Ende jedes Abschnitts gabelt sich die Straße, und man wählt links oder rechts. Geschaltet wird zwischen LOW und HIGH (hochschalten bei 150 km/h, Höchstgeschwindigkeit 293 km/h); wer eine Palme trifft, überschlägt sich, wer ein anderes Auto rammt, dreht sich.\n\nGesteuert wird mit dem Joystick in Port 2: Feuer gibt Gas, unten bremst, oben schaltet, links/rechts lenkt. Auf dem Titelbild öffnet Feuer das Autoradio mit drei eigenen Stücken („Coastline“, „Neon Wave“, „Palm Drive“). Eine Bestenliste der acht besten Fahrer wird auf Diskette gespeichert. Das Programm misst beim Start die Rechengeschwindigkeit: Auf dem normalen C64 wird die Straße in Doppelzeilen mit etwa 10–20 Bildern pro Sekunde gezeichnet, mit dem Turbo des C64 Ultimate bzw. Ultimate 64 in voller Auflösung mit 50 Bildern pro Sekunde, mehr Objekten und Wolken. Gemacht für PAL; laut Anleitung ist das Spiel kostenlos (mit freiwilliger Spende).\n\nDer Autor des Originals ist in diesem Crack nicht genannt; eine Originalquelle wurde nicht gefunden.\n\nCrack von Shadow (Stormfront), 4. Dezember 2026 (Kennung +2D), mit Anleitung im Vorspann und Trainer: unbegrenzte Zeit und keine Zusammenstöße mit dem Verkehr (mit eingeschaltetem Trainer wird die Bestenliste nicht gespeichert).",
+  "texts": {
+    "de": "Ouch!Run ist ein schnelles Straßenrennspiel im Stil von „Out Run“ für den C64 und den C64 Ultimate, laut Anleitung von Grund auf in 6510-Assembler geschrieben. Mit einem roten Cabrio fährt man auf einer Pseudo-3D-Straße mit Kurven und Hügeln, Verkehr, Palmen, Kiefern, Kakteen, Schildern und Zuschauern gegen die Uhr und muss jeden Kontrollpunkt erreichen, bevor die Zeit abläuft. Die 15 Abschnitte sind als Pyramide mit fünf Stufen angelegt: Am Ende jedes Abschnitts gabelt sich die Straße, und man wählt links oder rechts. Geschaltet wird zwischen LOW und HIGH (hochschalten bei 150 km/h, Höchstgeschwindigkeit 293 km/h); wer eine Palme trifft, überschlägt sich, wer ein anderes Auto rammt, dreht sich.\n\nGesteuert wird mit dem Joystick in Port 2: Feuer gibt Gas, unten bremst, oben schaltet, links/rechts lenkt. Auf dem Titelbild öffnet Feuer das Autoradio mit drei eigenen Stücken („Coastline“, „Neon Wave“, „Palm Drive“). Eine Bestenliste der acht besten Fahrer wird auf Diskette gespeichert. Das Programm misst beim Start die Rechengeschwindigkeit: Auf dem normalen C64 wird die Straße in Doppelzeilen mit etwa 10–20 Bildern pro Sekunde gezeichnet, mit dem Turbo des C64 Ultimate bzw. Ultimate 64 in voller Auflösung mit 50 Bildern pro Sekunde, mehr Objekten und Wolken. Gemacht für PAL; laut Anleitung ist das Spiel kostenlos (mit freiwilliger Spende).\n\nDer Autor des Originals ist in diesem Crack nicht genannt; eine Originalquelle wurde nicht gefunden.\n\nCrack von Shadow (Stormfront), 4. Dezember 2026 (Kennung +2D), mit Anleitung im Vorspann und Trainer: unbegrenzte Zeit und keine Zusammenstöße mit dem Verkehr (mit eingeschaltetem Trainer wird die Bestenliste nicht gespeichert).",
+    "en": "Ouch!Run is a fast road racer in the style of \"Out Run\" for the C64 and the C64 Ultimate, written from scratch in 6510 assembly according to its instructions. In a red convertible you drive along a pseudo-3D road with curves and hills, traffic, palms, pines, cacti, signs and crowds against the clock and must reach each checkpoint before time runs out. The 15 stages are laid out as a five-level pyramid: at the end of each stage the road splits and you choose left or right. You shift between LOW and HIGH (shift up at 150 km/h, top speed 293 km/h); hit a palm tree and the car flips, hit another car and it spins.\n\nIt is played with a joystick in port 2: fire accelerates, down brakes, up changes gear, left/right steers. On the title screen fire opens the car radio with three original tunes (\"Coastline\", \"Neon Wave\", \"Palm Drive\"). A Best Drivers table with the top eight is saved to disk. The program measures the CPU speed at start-up: on a stock C64 the road is drawn in pairs of lines at about 10–20 frames per second, with the turbo of the C64 Ultimate or Ultimate 64 at full resolution at 50 frames per second, with more objects and clouds. Made for PAL; according to its instructions the game is free (with an optional donation).\n\nThe author of the original is not named in this crack; no source for the original was found.\n\nCrack by Shadow (Stormfront), 4 December 2026 (tag +2D), with instructions in the intro and a trainer: unlimited time and no collisions with traffic (the high-score table is not saved while the trainer is on)."
+  },
+  "images": {
+    "ss": "images/16/16e9278229a1496cd3d9f7a1a25b7432f91d60ae.png",
+    "sstitle": "images/6e/6e20f8e7a29df64f63f73a3dd3f2052c93897424.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

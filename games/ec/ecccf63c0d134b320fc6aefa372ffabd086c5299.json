@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ecccf63c0d134b320fc6aefa372ffabd086c5299",
+  "md5": "c905fdc51634d87b58c6296c44fe2114",
+  "crc32": "783d929a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Mappy +2D [HF+EX].d64"
+  ],
+  "title": "Mappy (Broken Bytes) +2D",
+  "year": "2026",
+  "publisher": "Broken Bytes",
+  "developer": "Antonio Savona",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung von Namcos Automatenspiel „Mappy“ (1983). Als Polizeimaus Mappy durchsucht man eine Villa nach gestohlener Beute, während Goro und die Meowkies einen von Stockwerk zu Stockwerk jagen. Mit Trampolinen wechselt man die Etage, zuschlagende Türen betäuben die Katzen, und eine Mikrowellentür fegt sie aus dem Weg. Wer gleiche Schätze nacheinander einsammelt, erhöht den Multiplikator; erwischt man Goro hinter einem Schatz, gibt es 1.000 Punkte extra. In den Bonusrunden lässt man Ballons platzen, bevor die Musik endet; eine animierte Anleitung zeigt vor dem Spiel die Grundlagen.\n\nGesteuert wird mit dem Joystick in Port 2. Das Spiel läuft auf PAL- und NTSC-Rechnern ohne Speichererweiterung und gibt es als Kassettenfassung (TAP) und als EasyFlash-Modul, das die Bestenliste speichert. Kostenlos; Spenden gehen laut Autoren an UNICEF.\n\nVon Broken Bytes (Code Antonio Savona, Grafik Steve Day, Musik Saul Cross), 2026.\n\nCrack von Excess und Hokuto Force, 7. Dezember 2026, Diskettenfassung mit Trainer (zwei Optionen). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Eine Umsetzung von Namcos Automatenspiel „Mappy“ (1983). Als Polizeimaus Mappy durchsucht man eine Villa nach gestohlener Beute, während Goro und die Meowkies einen von Stockwerk zu Stockwerk jagen. Mit Trampolinen wechselt man die Etage, zuschlagende Türen betäuben die Katzen, und eine Mikrowellentür fegt sie aus dem Weg. Wer gleiche Schätze nacheinander einsammelt, erhöht den Multiplikator; erwischt man Goro hinter einem Schatz, gibt es 1.000 Punkte extra. In den Bonusrunden lässt man Ballons platzen, bevor die Musik endet; eine animierte Anleitung zeigt vor dem Spiel die Grundlagen.\n\nGesteuert wird mit dem Joystick in Port 2. Das Spiel läuft auf PAL- und NTSC-Rechnern ohne Speichererweiterung und gibt es als Kassettenfassung (TAP) und als EasyFlash-Modul, das die Bestenliste speichert. Kostenlos; Spenden gehen laut Autoren an UNICEF.\n\nVon Broken Bytes (Code Antonio Savona, Grafik Steve Day, Musik Saul Cross), 2026.\n\nCrack von Excess und Hokuto Force, 7. Dezember 2026, Diskettenfassung mit Trainer (zwei Optionen). Das Original ist ebenfalls in der Datenbank.",
+    "en": "A conversion of Namco's 1983 arcade game \"Mappy\". As the police mouse Mappy you search a mansion for stolen loot while Goro and the Meowkies chase you from floor to floor. Trampolines take you between floors, slamming doors stuns the cats, and a microwave door sweeps them out of the way. Collecting matching treasures one after another raises the multiplier; catching Goro behind a treasure earns a 1,000-point bonus. In the bonus rounds you pop balloons before the music ends; animated instructions show the basics before play.\n\nIt is controlled with a joystick in port 2. The game runs on PAL and NTSC machines without a memory expansion and comes as a tape version (TAP) and as an EasyFlash cartridge that saves the high scores. Free; donations go to UNICEF according to the authors.\n\nBy Broken Bytes (code Antonio Savona, graphics Steve Day, music Saul Cross), 2026.\n\nCracked by Excess and Hokuto Force, 7 December 2026, disk version with a trainer (two options). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/34/34d5d3fdb67e7fbbe36bb08f36ac639d78c9631d.png",
+    "sstitle": "images/fb/fb055ed9aee83c812bde5871e718d1d5a4bab237.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

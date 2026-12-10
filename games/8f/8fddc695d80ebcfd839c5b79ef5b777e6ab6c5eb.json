@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "8fddc695d80ebcfd839c5b79ef5b777e6ab6c5eb",
+  "md5": "b4653d2de6e61798e241deeeabc669c1",
+  "crc32": "49bcffd9",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Zork_III_r17_FINAL.d64"
+  ],
+  "title": "Zork III: The Dungeon Master &DSMap",
+  "year": "1984",
+  "publisher": "Infocom",
+  "developer": "Marc Blank, Dave Lebling",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "„Zork III: The Dungeon Master“ ist der dritte Teil der Zork-Reihe von Infocom. Man steigt tiefer in das Große Unterirdische Reich hinab und muss sich in Prüfungen bewähren, um am Ende dem Dungeon Master gegenüberzutreten. Statt Schätzen zählt hier ein „Potential“ von höchstens 7 Punkten. Gesteuert wird über Texteingaben in ganzen Sätzen; einige Ereignisse (etwa ein Kampf mit einer verhüllten Gestalt oder ein Erdbeben) hängen vom Zufall bzw. vom Zeitpunkt ab.\n\nDiese Fassung beruht auf Release 17 (Seriennummer 840727) von 1984.\n\nVon Infocom (Marc Blank, Dave Lebling), C64-Fassung Release 17, 1984.\n\nCrack von Hackersoft (Paladin), 6. Dezember 2026: von der Originaldiskette, vollständig dateikopierbar, läuft auf jedem Laufwerk (1541, 1571, 1581, SD2IEC, ab Gerätenummer 8), mit DreamLoad-Schnelllader und kleinen gepackten Spielständen; dazu Lösung, Lösungsmitschrift und Karte (&DSMap). Die Spieldaten sind unverändert.",
+  "texts": {
+    "de": "„Zork III: The Dungeon Master“ ist der dritte Teil der Zork-Reihe von Infocom. Man steigt tiefer in das Große Unterirdische Reich hinab und muss sich in Prüfungen bewähren, um am Ende dem Dungeon Master gegenüberzutreten. Statt Schätzen zählt hier ein „Potential“ von höchstens 7 Punkten. Gesteuert wird über Texteingaben in ganzen Sätzen; einige Ereignisse (etwa ein Kampf mit einer verhüllten Gestalt oder ein Erdbeben) hängen vom Zufall bzw. vom Zeitpunkt ab.\n\nDiese Fassung beruht auf Release 17 (Seriennummer 840727) von 1984.\n\nVon Infocom (Marc Blank, Dave Lebling), C64-Fassung Release 17, 1984.\n\nCrack von Hackersoft (Paladin), 6. Dezember 2026: von der Originaldiskette, vollständig dateikopierbar, läuft auf jedem Laufwerk (1541, 1571, 1581, SD2IEC, ab Gerätenummer 8), mit DreamLoad-Schnelllader und kleinen gepackten Spielständen; dazu Lösung, Lösungsmitschrift und Karte (&DSMap). Die Spieldaten sind unverändert.",
+    "en": "\"Zork III: The Dungeon Master\" is the third part of Infocom's Zork series. You descend deeper into the Great Underground Empire and must prove yourself in trials before finally facing the Dungeon Master. Instead of treasures, the game counts a \"potential\" of at most 7 points. It is played by typing commands in full sentences; some events (such as a fight with a hooded figure or an earthquake) depend on chance or on timing.\n\nThis version is based on release 17 (serial number 840727) from 1984.\n\nBy Infocom (Marc Blank, Dave Lebling), C64 version release 17, 1984.\n\nCrack by Hackersoft (Paladin), 6 December 2026: from the original disk, fully file-copyable, runs on any drive (1541, 1571, 1581, SD2IEC, device number 8 and up), with the DreamLoad fast loader and small packed save games; with a walkthrough, a solution transcript and a map (&DSMap). The story data is unchanged."
+  },
+  "images": {
+    "ss": "images/5d/5d9606c53d629f5d997474efa1984099e303cb79.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

@@ -22,7 +22,8 @@
     "en": "\"Telescope\" is an observation and investigation game for the C64, released as an EasyFlash cartridge. According to the texts in the program, you look out through a telescope from a high floor, gather clues and finally name one person; a wrong choice is answered with \"not enough proof\", and you only get one attempt.\n\nIt is controlled with a joystick in port 2 or the keyboard (WASD or cursor keys, space bar, plus N, C, F and Z). There are tabs and selection lists in which fire opens or closes texts.\n\nBy Piershaw Software, 2026.\n\nCrack version by Bad Karma, 1 December 2026, as an EasyFlash cartridge with a trainer (three options) and documentation."
   },
   "images": {
-    "ss": "images/1f/1f51ffb1c1df2bd3a1ac6a0480d0ca1565ac7476.png"
+    "ss": "images/1f/1f51ffb1c1df2bd3a1ac6a0480d0ca1565ac7476.png",
+    "sstitle": "images/14/148bb69576bbfc9521aa454997a18551f682b5ad.png"
   },
   "history": [
     {
@@ -30,6 +31,12 @@
       "by": "Breadbin",
       "contribution": 44,
       "action": "added"
+    },
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "changed"
     }
   ]
 }

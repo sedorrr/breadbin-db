@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c7a4ea4c8fc0b99d44f58ee944004a11350a1aec",
+  "md5": "3ded3bd645e498006622b64b6d84f744",
+  "crc32": "a00d1f58",
+  "size": 19509,
+  "format": "PRG",
+  "files": [
+    "pressurecooker.prg"
+  ],
+  "title": "Pressure Cooker (Broken Bytes)",
+  "year": "2026",
+  "publisher": "Broken Bytes",
+  "developer": "Antonio Savona",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung von Garry Kitchens Atari-2600-Spiel „Pressure Cooker“ (Activision, 1983), so als wäre es 1984 auf den C64 gekommen. Als Koch fängt man die heranfliegenden Zutaten, die man braucht, und schlägt die anderen mit dem Feuerknopf zurück, belegt die Burger auf dem Fließband nach den Bestellungen unten im Bild und schließt sie mit dem oberen Brötchen ab. Den fertigen Burger trägt man nach unten und wirft ihn in die Rutsche mit der Farbe der Bestellung. Verpasste Zutaten und falsche Lieferungen kosten Leistungspunkte; sind sie aufgebraucht, ist das Spiel vorbei.\n\nGesteuert wird mit dem Joystick in Port 2. Im Menü wählt man die Anfangsstufe (1–16), eine von vier Varianten und die Musik. Neue Bitmap-Grafik, ein Ladebild und neue SID-Musik; läuft auf PAL und NTSC.\n\nVon Broken Bytes (Code Antonio Savona, Grafik Steven Day, Musik Saul Cross), 2026.",
+  "texts": {
+    "de": "Eine Umsetzung von Garry Kitchens Atari-2600-Spiel „Pressure Cooker“ (Activision, 1983), so als wäre es 1984 auf den C64 gekommen. Als Koch fängt man die heranfliegenden Zutaten, die man braucht, und schlägt die anderen mit dem Feuerknopf zurück, belegt die Burger auf dem Fließband nach den Bestellungen unten im Bild und schließt sie mit dem oberen Brötchen ab. Den fertigen Burger trägt man nach unten und wirft ihn in die Rutsche mit der Farbe der Bestellung. Verpasste Zutaten und falsche Lieferungen kosten Leistungspunkte; sind sie aufgebraucht, ist das Spiel vorbei.\n\nGesteuert wird mit dem Joystick in Port 2. Im Menü wählt man die Anfangsstufe (1–16), eine von vier Varianten und die Musik. Neue Bitmap-Grafik, ein Ladebild und neue SID-Musik; läuft auf PAL und NTSC.\n\nVon Broken Bytes (Code Antonio Savona, Grafik Steven Day, Musik Saul Cross), 2026.",
+    "en": "A conversion of Garry Kitchen's Atari 2600 game \"Pressure Cooker\" (Activision, 1983), as if it had made the leap to the C64 in 1984. As the cook you catch the incoming ingredients you need and bounce the others back with the fire button, build the burgers on the conveyor according to the orders at the bottom of the screen and finish them with a top bun. You carry the finished burger downstairs and drop it into the chute matching the order's colour. Missed ingredients and wrong deliveries cost performance points; when they run out, the game is over.\n\nIt is controlled with a joystick in port 2. In the menu you choose the starting level (1-16), one of four variations and the music. New bitmap graphics, a loading picture and new SID music; runs on PAL and NTSC.\n\nBy Broken Bytes (code Antonio Savona, graphics Steven Day, music Saul Cross), 2026."
+  },
+  "images": {
+    "ss": "images/ee/ee1934f8bb993e9d5c8d90fdcf2aab416b9b0a57.png",
+    "sstitle": "images/df/df49c1d2d8d2cd049820fadb8d6d532207ffce1a.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

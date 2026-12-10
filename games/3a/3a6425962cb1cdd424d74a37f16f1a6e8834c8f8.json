@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3a6425962cb1cdd424d74a37f16f1a6e8834c8f8",
+  "md5": "72d0a3209ea20c30597d741ce194b5a7",
+  "crc32": "350e9d1c",
+  "size": 12775,
+  "format": "PRG",
+  "files": [
+    "CATZ_+2D.prg"
+  ],
+  "title": "Catz +2D",
+  "year": "2026",
+  "publisher": "Retro Reactance",
+  "developer": "Retro Reactance",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "„Catz“: Als Vektorkatze auf Beutezug fängt man im Garten jedes Tier der Runde – Mäuse im Garten, Schmetterlinge und den roten Punkt –, bevor die Zeit abläuft. Oben zeigt die Leiste Runde, gefangene und noch zu fangende Tiere und die Restzeit. Jede Runde bringt mehr zu fangen, eine geschaffte Runde gibt Zeitbonus, mehrere Fänge hintereinander ergeben eine Kombo. Die Grafik besteht aus Vektorlinien.\n\nGesteuert wird mit dem Joystick in Port 2 oder W/A/D und Leertaste: links/rechts laufen, hoch klettern, Feuer halten zum Sprung auf die Beute.\n\nVon Retro Reactance, 2026.\n\nCrack von Bad Karma, 5. Dezember 2026, als einzelne Programmdatei mit Trainer (Rundenzeit angehalten, Startrunde wählbar) und Anleitung.",
+  "texts": {
+    "de": "„Catz“: Als Vektorkatze auf Beutezug fängt man im Garten jedes Tier der Runde – Mäuse im Garten, Schmetterlinge und den roten Punkt –, bevor die Zeit abläuft. Oben zeigt die Leiste Runde, gefangene und noch zu fangende Tiere und die Restzeit. Jede Runde bringt mehr zu fangen, eine geschaffte Runde gibt Zeitbonus, mehrere Fänge hintereinander ergeben eine Kombo. Die Grafik besteht aus Vektorlinien.\n\nGesteuert wird mit dem Joystick in Port 2 oder W/A/D und Leertaste: links/rechts laufen, hoch klettern, Feuer halten zum Sprung auf die Beute.\n\nVon Retro Reactance, 2026.\n\nCrack von Bad Karma, 5. Dezember 2026, als einzelne Programmdatei mit Trainer (Rundenzeit angehalten, Startrunde wählbar) und Anleitung.",
+    "en": "\"Catz\": as a vector cat on the prowl you catch every critter in the round - mice in the garden, butterflies and the red dot - before the time runs out. The top line shows the round, the critters caught and still to catch and the time left. Each round brings more to catch, a cleared round gives a time bonus, and catches in a row build a combo. The graphics are made of vector lines.\n\nIt is controlled with a joystick in port 2 or W/A/D and space: left/right runs, up climbs, hold fire to pounce.\n\nBy Retro Reactance, 2026.\n\nCracked by Bad Karma, 5 December 2026, as a single program file with a trainer (round timer stopped, selectable start round) and documentation."
+  },
+  "images": {
+    "ss": "images/21/2196fe3d425080121c081fac8bf70231487a3da3.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

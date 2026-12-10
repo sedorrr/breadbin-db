@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "6294e62768376e0554397e7f1b525d39b6a2a391",
+  "md5": "cfc88cbf57c22a436b0cc60b2d0bd524",
+  "crc32": "cf5ee605",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "the_sands_of_egypt.d64"
+  ],
+  "title": "The Sands of Egypt",
+  "year": "2026",
+  "publisher": "Exodus",
+  "developer": "Hangman (C64-Umsetzung); Vorlage: Datasoft (James Garon, Ralph Burris, Brian Mountford)",
+  "genres": [
+    "Grafik-Adventure"
+  ],
+  "players": "1",
+  "synopsis": "„The Sands of Egypt“ ist ein Grafik-Adventure, das im Jahr 1893 spielt: Als Sir Percy of Oxford wird man von der eigenen Expedition, die das Grab des Ra gefunden hat, nachts in der Wüste zurückgelassen – nur mit einem Kompass, ohne Wasser und Vorräte. Man muss regelmäßig trinken, um zu überleben, und eine Wasserquelle finden. Oben auf dem Bildschirm ist der jeweilige Ort abgebildet, teils bewegt, unten tippt man Befehle in der Form „Verb Nomen“ oder kurz, etwa N für Norden.\n\nDas Spiel erschien 1982/1983 von Datasoft für TRS-80 Color Computer, Atari 8-Bit und Apple II; eine C64-Fassung gab es damals nicht. Diese Umsetzung für den C64 auf einer Diskette nennt im Titelbild Datasoft sowie Brian Mountford, James Garon und Ralph Burris; die Titelmusik ist „Cobra“ von Ben Daglish.\n\nC64-Umsetzung von Hangman (Exodus), 6. Dezember 2026; Original von Datasoft, 1982.",
+  "texts": {
+    "de": "„The Sands of Egypt“ ist ein Grafik-Adventure, das im Jahr 1893 spielt: Als Sir Percy of Oxford wird man von der eigenen Expedition, die das Grab des Ra gefunden hat, nachts in der Wüste zurückgelassen – nur mit einem Kompass, ohne Wasser und Vorräte. Man muss regelmäßig trinken, um zu überleben, und eine Wasserquelle finden. Oben auf dem Bildschirm ist der jeweilige Ort abgebildet, teils bewegt, unten tippt man Befehle in der Form „Verb Nomen“ oder kurz, etwa N für Norden.\n\nDas Spiel erschien 1982/1983 von Datasoft für TRS-80 Color Computer, Atari 8-Bit und Apple II; eine C64-Fassung gab es damals nicht. Diese Umsetzung für den C64 auf einer Diskette nennt im Titelbild Datasoft sowie Brian Mountford, James Garon und Ralph Burris; die Titelmusik ist „Cobra“ von Ben Daglish.\n\nC64-Umsetzung von Hangman (Exodus), 6. Dezember 2026; Original von Datasoft, 1982.",
+    "en": "\"The Sands of Egypt\" is a graphic adventure set in 1893: as Sir Percy of Oxford you are left behind in the desert at night by your own expedition, which has found the Tomb of Ra – with only a compass, no water and no supplies. You must drink regularly to survive and find a source of water. The top of the screen shows a picture of the current location, sometimes animated, and below it you type commands in \"verb noun\" form or short ones such as N for north.\n\nThe game was released in 1982/1983 by Datasoft for the TRS-80 Color Computer, the Atari 8-bit and the Apple II; there was no C64 version at the time. This C64 conversion on one disk names Datasoft and Brian Mountford, James Garon and Ralph Burris on its title screen; the title music is \"Cobra\" by Ben Daglish.\n\nC64 conversion by Hangman (Exodus), 6 December 2026; original by Datasoft, 1982."
+  },
+  "images": {
+    "sstitle": "images/51/512a0cce8143943fbcf8ddcc6189f8335d198d99.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

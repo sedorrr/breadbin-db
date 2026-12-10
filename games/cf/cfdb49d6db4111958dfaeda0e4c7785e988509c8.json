@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "cfdb49d6db4111958dfaeda0e4c7785e988509c8",
+  "md5": "bdc1e358428e1f46526d03c03ddfbce8",
+  "crc32": "30f3754e",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "balls.d64"
+  ],
+  "title": "Balls n' Balances",
+  "year": "2026",
+  "publisher": "Emanuele Feronato",
+  "developer": "Emanuele Feronato",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "„Balls n' Balances“ ist ein Puzzlespiel. Ein Kran lässt nummerierte Kugeln auf vier Waagen fallen; die Zahl ist das Gewicht. Die schwerere Seite einer Waage sinkt, und die Seite, die nach oben geht, wirft ihre oberste Kugel um so viele Spalten weiter, wie der Gewichtsunterschied beträgt. Eine Kugel, die über eine Wand fliegt, kommt von der anderen Wand zurück und ist dann um 2 schwerer. Drei oder mehr Kugeln einer Farbe in einer Reihe – waagerecht, senkrecht oder diagonal – verschwinden. Das Spiel endet nie von selbst: Alle 50 Kugeln steigt die Stufe, mit schwereren Kugeln und alle zwei Stufen einer Farbe mehr (8 bis 10); vorbei ist es, wenn eine Kugel über der roten Linie liegen bleibt.\n\nGesteuert wird mit dem Joystick in Port 2 (oder A/D bzw. Cursortasten, Abwurf mit Feuer, Leertaste oder Return). Für PAL; der kommentierte C-Quelltext (Oscar64) ist ebenfalls erhältlich.\n\nVon Emanuele Feronato, 2026.",
+  "texts": {
+    "de": "„Balls n' Balances“ ist ein Puzzlespiel. Ein Kran lässt nummerierte Kugeln auf vier Waagen fallen; die Zahl ist das Gewicht. Die schwerere Seite einer Waage sinkt, und die Seite, die nach oben geht, wirft ihre oberste Kugel um so viele Spalten weiter, wie der Gewichtsunterschied beträgt. Eine Kugel, die über eine Wand fliegt, kommt von der anderen Wand zurück und ist dann um 2 schwerer. Drei oder mehr Kugeln einer Farbe in einer Reihe – waagerecht, senkrecht oder diagonal – verschwinden. Das Spiel endet nie von selbst: Alle 50 Kugeln steigt die Stufe, mit schwereren Kugeln und alle zwei Stufen einer Farbe mehr (8 bis 10); vorbei ist es, wenn eine Kugel über der roten Linie liegen bleibt.\n\nGesteuert wird mit dem Joystick in Port 2 (oder A/D bzw. Cursortasten, Abwurf mit Feuer, Leertaste oder Return). Für PAL; der kommentierte C-Quelltext (Oscar64) ist ebenfalls erhältlich.\n\nVon Emanuele Feronato, 2026.",
+    "en": "\"Balls n' Balances\" is a puzzle game. A crane drops numbered balls onto four balances; the number is the weight. The heavier side of a balance goes down, and the side that goes up throws its top ball as many columns as the weight difference. A ball thrown past a wall comes back from the other wall, 2 weight heavier. Three or more balls of one colour in a line - horizontal, vertical or diagonal - disappear. The game never ends by itself: every 50 balls the level goes up, with heavier balls and one more colour every two levels (8 to 10); it is over when a ball settles above the red line.\n\nIt is controlled with a joystick in port 2 (or A/D or the cursor keys; drop with fire, space or Return). Made for PAL; the commented C source code (Oscar64) is also available.\n\nBy Emanuele Feronato, 2026."
+  },
+  "images": {
+    "ss": "images/2b/2b3e52e3a9119e7fc917878110b7c1cc50cd892e.png",
+    "sstitle": "images/f3/f36f728d4ec809acd83d9d71f20d0ca6d31796dd.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

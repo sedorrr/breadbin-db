@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "356860463acc06f353fc0e63f0d74910ebd32db7",
+  "md5": "4e5ea0ee6eb499bb8e83ce0c4500a862",
+  "crc32": "f44e4dfb",
+  "size": 26625,
+  "format": "PRG",
+  "files": [
+    "lumin64.prg"
+  ],
+  "title": "Lumin64",
+  "year": "2026",
+  "publisher": "BuzzwordEnabled",
+  "developer": "BuzzwordEnabled",
+  "genres": [
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Lumin64 ist ein Fallblock-Puzzle nach dem Vorbild von „Lumines“. Auf ein Spielfeld von 16 × 10 Feldern fallen 2 × 2 große Blöcke aus zwei Farben, die man drehen und ablegen muss, sodass gleichfarbige 2 × 2-Quadrate entstehen. Eine Zeitlinie wandert im Takt der Musik über das Feld und löscht die fertigen Quadrate; das Spiel ist verloren, wenn die Blöcke oben anstoßen. Kettensteine räumen alle verbundenen Blöcke derselben Farbe ab, Ketten bringen Kombo-Anzeigen bis x9.\n\nEs gibt 32 Stufen mit eigenem Aussehen (abwechselnd kantige Blöcke und runde Kugeln) und je einem eigenen dreistimmigen SID-Stück nach gemeinfreien klassischen Themen, etwa „Für Elise“, „Schwanensee“, „In der Halle des Bergkönigs“ oder „Hummelflug“. Die Zeitlinie besteht aus Hardware-Sprites. Das Spiel ist eine einzelne PRG-Datei.\n\nVon BuzzwordEnabled, 5. Dezember 2026; Code und Grafik: BuzzwordEnabled.",
+  "texts": {
+    "de": "Lumin64 ist ein Fallblock-Puzzle nach dem Vorbild von „Lumines“. Auf ein Spielfeld von 16 × 10 Feldern fallen 2 × 2 große Blöcke aus zwei Farben, die man drehen und ablegen muss, sodass gleichfarbige 2 × 2-Quadrate entstehen. Eine Zeitlinie wandert im Takt der Musik über das Feld und löscht die fertigen Quadrate; das Spiel ist verloren, wenn die Blöcke oben anstoßen. Kettensteine räumen alle verbundenen Blöcke derselben Farbe ab, Ketten bringen Kombo-Anzeigen bis x9.\n\nEs gibt 32 Stufen mit eigenem Aussehen (abwechselnd kantige Blöcke und runde Kugeln) und je einem eigenen dreistimmigen SID-Stück nach gemeinfreien klassischen Themen, etwa „Für Elise“, „Schwanensee“, „In der Halle des Bergkönigs“ oder „Hummelflug“. Die Zeitlinie besteht aus Hardware-Sprites. Das Spiel ist eine einzelne PRG-Datei.\n\nVon BuzzwordEnabled, 5. Dezember 2026; Code und Grafik: BuzzwordEnabled.",
+    "en": "Lumin64 is a falling-block puzzle modelled on \"Lumines\". Two-colour 2 × 2 blocks drop onto a 16 × 10 playfield, and you rotate and place them so that single-colour 2 × 2 squares form. A timeline sweeps across the field in time with the music and erases the finished squares; the game is lost when the blocks reach the top. Chain gems clear every connected block of the same colour, and chains bring combo callouts up to x9.\n\nThere are 32 levels with their own look (alternating bevelled blocks and round orbs), each with its own three-voice SID piece based on public-domain classical themes such as \"Für Elise\", \"Swan Lake\", \"In the Hall of the Mountain King\" or \"Flight of the Bumblebee\". The timeline is made of hardware sprites. The game is a single PRG file.\n\nBy BuzzwordEnabled, 5 December 2026; code and graphics: BuzzwordEnabled."
+  },
+  "images": {
+    "ss": "images/54/5448693d08a2cfb3d4e2d78aa5d54c90ed349fd6.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

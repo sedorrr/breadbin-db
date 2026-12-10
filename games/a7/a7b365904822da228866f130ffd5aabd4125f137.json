@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "a7b365904822da228866f130ffd5aabd4125f137",
+  "md5": "63ced9246beb14f12aff12c6b95bf443",
+  "crc32": "97300170",
+  "size": 1050688,
+  "format": "CRT",
+  "files": [
+    "Gruds_in_Space_EasyFlash.crt"
+  ],
+  "title": "Gruds in Space (EasyFlash)",
+  "year": "2026",
+  "publisher": "Binary Legends",
+  "developer": "Sirius Software (Vorlage, 1983: Chuck Sommerville, Joseph Dudar)",
+  "genres": [
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "In „Gruds in Space“ ist man Pilot eines Erdenschiffs und muss Treibstoff für die Raumflotte der Erde finden und zu einem Frachter auf dem Pluto bringen. Auf der Reise durch das Sonnensystem löst man Rätsel, sammelt und benutzt Gegenstände und wehrt sich gegen die außerirdischen Gruds. Gesteuert wird über Texteingaben; zu jedem Ort gibt es ein Bild.\n\nDiese Fassung ist ein EasyFlash-Modul vom 4. Dezember 2026. Ein Startmenü bietet „Start the Game“, „Read Documentation“ und „Read Walkthrough“ (Auswahl mit Cursortasten und Return oder Joystick in Port 2); die Grafik ist für die richtige Darstellung auf NTSC- und PAL-Geräten angepasst.\n\nModul von Binary Legends (Website Ricky DeRocher), 2026; Original von Sirius Software, 1983 (Chuck Sommerville, Joseph Dudar).",
+  "texts": {
+    "de": "In „Gruds in Space“ ist man Pilot eines Erdenschiffs und muss Treibstoff für die Raumflotte der Erde finden und zu einem Frachter auf dem Pluto bringen. Auf der Reise durch das Sonnensystem löst man Rätsel, sammelt und benutzt Gegenstände und wehrt sich gegen die außerirdischen Gruds. Gesteuert wird über Texteingaben; zu jedem Ort gibt es ein Bild.\n\nDiese Fassung ist ein EasyFlash-Modul vom 4. Dezember 2026. Ein Startmenü bietet „Start the Game“, „Read Documentation“ und „Read Walkthrough“ (Auswahl mit Cursortasten und Return oder Joystick in Port 2); die Grafik ist für die richtige Darstellung auf NTSC- und PAL-Geräten angepasst.\n\nModul von Binary Legends (Website Ricky DeRocher), 2026; Original von Sirius Software, 1983 (Chuck Sommerville, Joseph Dudar).",
+    "en": "In \"Gruds in Space\" you are the pilot of an Earth ship who must find fuel for Earth's space fleet and bring it to a freighter on Pluto. On the journey through the solar system you solve puzzles, collect and use objects and fend off the alien Gruds. It is played by typing commands, with a picture for each location.\n\nThis version is an EasyFlash cartridge from 4 December 2026. A start menu offers \"Start the Game\", \"Read Documentation\" and \"Read Walkthrough\" (choose with the cursor keys and Return or a joystick in port 2); the graphics have been patched to display correctly on NTSC and PAL machines.\n\nCartridge by Binary Legends (website: Ricky DeRocher), 2026; original by Sirius Software, 1983 (Chuck Sommerville, Joseph Dudar)."
+  },
+  "images": {
+    "sstitle": "images/4d/4ddab7e1de60d8157b0ab217971faaa8e626e373.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

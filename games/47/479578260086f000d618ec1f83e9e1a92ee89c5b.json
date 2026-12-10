@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "479578260086f000d618ec1f83e9e1a92ee89c5b",
+  "md5": "38b0dd0277989b1701f3ef94b175028b",
+  "crc32": "0af8f4e8",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Dahlver_Nar_FINAL.d64"
+  ],
+  "title": "Dahlver Nar &DSMap",
+  "year": "1985",
+  "publisher": "E. Jeffery Coons",
+  "developer": "E. Jeffery Coons",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "„Dahlver Nar“ ist der erste Teil der Castle-Blackmoor-Reihe, ein Textabenteuer im Fantasy-Stil, erstellt mit „Adventure Writer“ von CodeWriter. Man beginnt auf einem Felsvorsprung, hat nur eine freie Hand (wer zwei Dinge zugleich hält, lässt alles fallen) und findet unter anderem einen Ring, mit dem man unter Wasser atmen kann – außerhalb des Wassers schnürt er einem aber die Luft ab. Fallen wie eine Flasche, eine schleimige Kugel und eine verschrumpelte Hand gilt es zu meiden. Das Spiel enthält keinen Zufall: dieselben Befehle führen immer zum selben Ergebnis.\n\nDas Original war Freeware (Seriennummer 61501A) und bestand aus drei Dateien.\n\nVon E. Jeffery Coons, 1984/1985.\n\nCrack von Hackersoft (Paladin), 6. Dezember 2026: alles in einer Datei mit Titelbild und Anleitung (Taste D), Speichern und Laden direkt auf Diskette am Ladelaufwerk, behobener falscher „I/O Error“ nach dem Speichern und weitere Ladekorrekturen; dazu Lösung, Lösungsmitschrift und Karte (&DSMap). Das Spiel selbst ist unverändert.",
+  "texts": {
+    "de": "„Dahlver Nar“ ist der erste Teil der Castle-Blackmoor-Reihe, ein Textabenteuer im Fantasy-Stil, erstellt mit „Adventure Writer“ von CodeWriter. Man beginnt auf einem Felsvorsprung, hat nur eine freie Hand (wer zwei Dinge zugleich hält, lässt alles fallen) und findet unter anderem einen Ring, mit dem man unter Wasser atmen kann – außerhalb des Wassers schnürt er einem aber die Luft ab. Fallen wie eine Flasche, eine schleimige Kugel und eine verschrumpelte Hand gilt es zu meiden. Das Spiel enthält keinen Zufall: dieselben Befehle führen immer zum selben Ergebnis.\n\nDas Original war Freeware (Seriennummer 61501A) und bestand aus drei Dateien.\n\nVon E. Jeffery Coons, 1984/1985.\n\nCrack von Hackersoft (Paladin), 6. Dezember 2026: alles in einer Datei mit Titelbild und Anleitung (Taste D), Speichern und Laden direkt auf Diskette am Ladelaufwerk, behobener falscher „I/O Error“ nach dem Speichern und weitere Ladekorrekturen; dazu Lösung, Lösungsmitschrift und Karte (&DSMap). Das Spiel selbst ist unverändert.",
+    "en": "\"Dahlver Nar\" is the first part of the Castle Blackmoor series, a fantasy text adventure made with CodeWriter's \"Adventure Writer\". You start on a rock ledge, have only one free hand (holding two things at once makes you drop everything) and find, among other things, a ring that lets you breathe under water – but out of the water it chokes you. Traps such as a flask, a slimy sphere and a shrivelled hand are to be avoided. The game has no randomness: the same commands always lead to the same result.\n\nThe original was freeware (serial number 61501A) and consisted of three files.\n\nBy E. Jeffery Coons, 1984/1985.\n\nCrack by Hackersoft (Paladin), 6 December 2026: everything in one file with a title screen and instructions (key D), saving and loading directly to disk on the drive the game was loaded from, a fixed false \"I/O Error\" after saving and further loading fixes; with a walkthrough, a solution transcript and a map (&DSMap). The game itself is unchanged."
+  },
+  "images": {
+    "ss": "images/aa/aad5e338f7b74755616426984097434bd1cbb797.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

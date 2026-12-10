@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7d7fb281163a7e8d56c70a1ff1630bdc3e56ce18",
+  "md5": "cdba0d0ec135f9af2ea93e615097c3e8",
+  "crc32": "d1e74c6f",
+  "size": 51193,
+  "format": "PRG",
+  "files": [
+    "Gacek_C64.prg"
+  ],
+  "title": "Gacek",
+  "year": "2026",
+  "publisher": "Shanti77",
+  "developer": "Shanti77",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "„Gacek“ ist ein Plattformspiel nach dem Vorbild der Automatenfassung von „Bomb Jack“. In 63 Leveln sammelt man alle Bomben ein; wer nur die brennenden nimmt, bekommt zusätzliche Punkte. Der Buchstabe B erhöht den Punktemultiplikator, P verwandelt die Gegner in Smileys, die man einsammeln kann, und E bringt ein Extraleben. Ursprünglich für Atari XL/XE geschrieben (1. Platz im ABBUC Software Contest 2021), gibt es das Spiel jetzt auch für den C64; die Klänge der C64-Fassung wurden von der Atari-Fassung übertragen.\n\nVon Shanti77, 2026 (C64-Fassung).",
+  "texts": {
+    "de": "„Gacek“ ist ein Plattformspiel nach dem Vorbild der Automatenfassung von „Bomb Jack“. In 63 Leveln sammelt man alle Bomben ein; wer nur die brennenden nimmt, bekommt zusätzliche Punkte. Der Buchstabe B erhöht den Punktemultiplikator, P verwandelt die Gegner in Smileys, die man einsammeln kann, und E bringt ein Extraleben. Ursprünglich für Atari XL/XE geschrieben (1. Platz im ABBUC Software Contest 2021), gibt es das Spiel jetzt auch für den C64; die Klänge der C64-Fassung wurden von der Atari-Fassung übertragen.\n\nVon Shanti77, 2026 (C64-Fassung).",
+    "en": "\"Gacek\" is a platform game modelled on the arcade version of \"Bomb Jack\". Across 63 levels you collect all the bombs; taking only the lit ones earns extra points. The letter B raises the score multiplier, P turns the enemies into smiley faces you can collect, and E gives an extra life. Originally written for the Atari XL/XE (first place in the ABBUC Software Contest 2021), the game is now also available for the C64; the sounds of the C64 version were carried over from the Atari version.\n\nBy Shanti77, 2026 (C64 version)."
+  },
+  "images": {
+    "ss": "images/0f/0f365e2e50fdb1964a212aeefe4924336034d0a2.png",
+    "sstitle": "images/fe/fe3f9f3e7b50b6b17789afbffa093164fd4c1e9c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}

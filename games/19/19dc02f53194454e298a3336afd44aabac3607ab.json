@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "19dc02f53194454e298a3336afd44aabac3607ab",
+  "md5": "dcba7b9b17f0ac74caaeac95d77054e1",
+  "crc32": "c9e6ca93",
+  "size": 9193,
+  "format": "PRG",
+  "files": [
+    "tankbattleB64.prg"
+  ],
+  "title": "TankBattle64 II",
+  "year": "2026",
+  "publisher": "dcoterel1964",
+  "developer": "dcoterel1964",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "2",
+  "synopsis": "„TankBattle64 II“ ist ein Panzerduell für zwei Spieler mit zwei Joysticks. Das Spiel beginnt ohne Vorspann direkt auf dem Schlachtfeld; neu gegenüber dem Vorgänger sind Anzeigen für Munition und Treibstoff sowie Stationen zum Auftanken und Nachladen. Wer zuerst zehn Abschüsse erzielt, gewinnt.\n\nVon dcoterel1964, 2026.",
+  "texts": {
+    "de": "„TankBattle64 II“ ist ein Panzerduell für zwei Spieler mit zwei Joysticks. Das Spiel beginnt ohne Vorspann direkt auf dem Schlachtfeld; neu gegenüber dem Vorgänger sind Anzeigen für Munition und Treibstoff sowie Stationen zum Auftanken und Nachladen. Wer zuerst zehn Abschüsse erzielt, gewinnt.\n\nVon dcoterel1964, 2026.",
+    "en": "\"TankBattle64 II\" is a tank duel for two players with two joysticks. The game starts straight on the battlefield without an intro; new compared with the predecessor are gauges for ammunition and fuel and stations for refuelling and resupplying. The first to score ten kills wins.\n\nBy dcoterel1964, 2026."
+  },
+  "images": {
+    "ss": "images/97/9793a06a1a9a1fced52a09855bf88217580c056e.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Breadbin",
+      "contribution": 48,
+      "action": "added"
+    }
+  ]
+}
