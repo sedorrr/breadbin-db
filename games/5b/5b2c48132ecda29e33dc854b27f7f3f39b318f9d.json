@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "5b2c48132ecda29e33dc854b27f7f3f39b318f9d",
+  "md5": "bb53a08aa97419f2f7980a9368d161f3",
+  "crc32": "3dde7105",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "CRIMTIME.D64"
+  ],
+  "title": "Crime Time",
+  "year": "1990",
+  "publisher": "Starbyte Software",
+  "genres": [
+    "Abenteuer"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/41/416caa2f4d982006275988467bbad56a79b8ed5a.png",
+    "sstitle": "images/a9/a9c88ea226ca555776ba259216da00274a9819b3.png"
+  },
+  "texts": {
+    "de": "Grafik-Adventure mit Befehlsmenü: Man beginnt in einem schäbigen Hotelzimmer und steuert die Hauptfigur über Befehle wie Untersuchen, Aktivieren, Nehmen, Öffnen und Reden sowie eine Kompassrose für die Richtungen.\n\nVon Starbyte Software, 1990.",
+    "en": "Graphic adventure with a command menu: you start in a shabby hotel room and control the main character with commands such as examine, activate, take, open and talk to, plus a compass rose for directions.\n\nBy Starbyte Software, 1990."
+  },
+  "synopsis": "Grafik-Adventure mit Befehlsmenü: Man beginnt in einem schäbigen Hotelzimmer und steuert die Hauptfigur über Befehle wie Untersuchen, Aktivieren, Nehmen, Öffnen und Reden sowie eine Kompassrose für die Richtungen.\n\nVon Starbyte Software, 1990.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

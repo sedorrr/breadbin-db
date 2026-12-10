@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "ca1848a4def5740499dd9f9b9a96a5a7a93c262f",
+  "md5": "8f975d63f80322975b5fff6dc96d2218",
+  "crc32": "094f8e62",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Commando.d64"
+  ],
+  "title": "Commando",
+  "year": "1985",
+  "publisher": "Elite",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/bc/bc2e39df80d4ea5a464b7124861ceac2278cf3c5.png",
+    "sstitle": "images/be/be208fa42e5fbea9edf1a2aadd02353c830e3b92.png"
+  },
+  "more_images": {
+    "ss2": "images/6a/6a26fff3fe539fce7e1ac14e431218dbd7d9d9ec.png",
+    "ss3": "images/64/640cf7a24b9d96b413e57b9dedca3341a98c8824.png"
+  },
+  "texts": {
+    "de": "Umsetzung des Capcom-Automaten: Als Soldat Super Joe kämpft man sich allein durch ein vertikal scrollendes Kriegsgebiet. Gegen die anstürmenden Soldaten helfen das Maschinengewehr und ein begrenzter Vorrat an Handgranaten; am Ende jedes Abschnitts strömen Gegner aus einem Tor.\n\nVon Elite, 1985; Programm: Chris Butler, Musik: Rob Hubbard.",
+    "en": "Conversion of the Capcom arcade game: as the soldier Super Joe you fight alone through a vertically scrolling war zone. A machine gun and a limited supply of grenades deal with the charging soldiers; at the end of each section enemies pour out of a gate.\n\nBy Elite, 1985; code: Chris Butler, music: Rob Hubbard."
+  },
+  "synopsis": "Umsetzung des Capcom-Automaten: Als Soldat Super Joe kämpft man sich allein durch ein vertikal scrollendes Kriegsgebiet. Gegen die anstürmenden Soldaten helfen das Maschinengewehr und ein begrenzter Vorrat an Handgranaten; am Ende jedes Abschnitts strömen Gegner aus einem Tor.\n\nVon Elite, 1985; Programm: Chris Butler, Musik: Rob Hubbard.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "1b791eaf7023edee41552b8621cac390f46c94d5",
+  "md5": "67e745656317be3a6aea51b4ed6d6b9c",
+  "crc32": "9a0be298",
+  "size": 32505,
+  "format": "T64",
+  "files": [
+    "CO_&_CO.T64"
+  ],
+  "title": "Co & Co",
+  "year": "1985",
+  "publisher": "Radarsoft",
+  "genres": [
+    "Plattform",
+    "Scrolling Screen"
+  ],
+  "players": "2",
+  "images": {
+    "ss": "images/c3/c3b4b1ce6e2505248a76df35a5f73e485b6c00a2.png",
+    "sstitle": "images/b8/b8e4c13df18e6817167be8da50779969ad554536.png"
+  },
+  "texts": {
+    "de": "Plattformspiel für zwei Spieler: Zwei Figuren bewegen sich über Plattformen und Leitern auf einem Bildschirm; eine Zeitanzeige läuft ab.\n\nVon Radarsoft, 1985.",
+    "en": "Platform game for two players: two figures move across platforms and ladders on one screen while a timer runs down.\n\nBy Radarsoft, 1985."
+  },
+  "synopsis": "Plattformspiel für zwei Spieler: Zwei Figuren bewegen sich über Plattformen und Leitern auf einem Bildschirm; eine Zeitanzeige läuft ab.\n\nVon Radarsoft, 1985.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

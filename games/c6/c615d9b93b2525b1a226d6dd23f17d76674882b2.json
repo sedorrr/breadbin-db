@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "c615d9b93b2525b1a226d6dd23f17d76674882b2",
+  "md5": "1d1f9c35eb7f640b3a53f5ae1d1f5759",
+  "crc32": "9ef64618",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Dino Eggs.d64"
+  ],
+  "title": "Dino Eggs",
+  "year": "1983",
+  "publisher": "Micro Fun",
+  "genres": [
+    "Plattform",
+    "Single Screen"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/e7/e7f228ad27220a0028d534ee8c617dfc72fb364c.png",
+    "sstitle": "images/ce/ce63b93f3041cf07a1668ae651c8d4238f4d2272.png"
+  },
+  "texts": {
+    "de": "Ein Zeitreisender sammelt in der Urzeit Dinosauriereier und Jungtiere ein und bringt sie in die Gegenwart. Auf mehreren Ebenen klettert er an Ranken, weicht Schlangen, Spinnen und herabfallenden Steinen aus und hält mit Feuer den riesigen Fuß der Dinosauriermutter fern.\n\nVon Micro Fun, 1983; Programm: David H. Schroeder.",
+    "en": "A time traveller collects dinosaur eggs and babies in prehistoric times and takes them back to the present. On several levels he climbs vines, dodges snakes, spiders and falling rocks, and keeps the mother dinosaur's huge foot away with fire.\n\nBy Micro Fun, 1983; code: David H. Schroeder."
+  },
+  "synopsis": "Ein Zeitreisender sammelt in der Urzeit Dinosauriereier und Jungtiere ein und bringt sie in die Gegenwart. Auf mehreren Ebenen klettert er an Ranken, weicht Schlangen, Spinnen und herabfallenden Steinen aus und hält mit Feuer den riesigen Fuß der Dinosauriermutter fern.\n\nVon Micro Fun, 1983; Programm: David H. Schroeder.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

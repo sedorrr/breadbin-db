@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "sha1": "79bc9d8e58e1c45243763cc43f6f25e305e46b6a",
+  "md5": "2d8f129b39ddbf8628e0a994bc0b8f40",
+  "crc32": "498dee86",
+  "size": 238096,
+  "format": "CRT",
+  "files": [
+    "dan_dare_trilogy.crt"
+  ],
+  "title": "Dan Dare Trilogy",
+  "year": "2018",
+  "publisher": "Unofficial Collection",
+  "developer": "Virgin Games",
+  "genres": [
+    "Plattform",
+    "Multi Screen"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/ff/ffb68f04a0082d35f7d2c29d3b043b5ade77325a.png",
+    "sstitle": "images/b0/b0dbe3f0cd135163b90f7a03dae31e6bba76cdbc.png"
+  },
+  "more_images": {
+    "ss2": "images/04/04eda769a563f41921c1ae64a92cf27f240baf08.png",
+    "ss3": "images/ee/eef46bccf730922700d262512c703081d419b7e2.png"
+  },
+  "texts": {
+    "de": "Inoffizielle Zusammenstellung der drei Dan-Dare-Spiele von Virgin Games auf einem Modul: Dan Dare – Pilot of the Future, Dan Dare II – Mekon's Revenge und Dan Dare III – The Escape. Der Weltraumheld aus dem britischen Comic kämpft darin gegen seinen Erzfeind, den Mekon.\n\nZusammenstellung von 2018 als Modul-Abbild (CRT).",
+    "en": "Unofficial compilation of Virgin Games' three Dan Dare games on one cartridge: Dan Dare – Pilot of the Future, Dan Dare II – Mekon's Revenge and Dan Dare III – The Escape. The space hero from the British comic fights his arch-enemy, the Mekon.\n\nCompilation from 2018 as a cartridge image (CRT)."
+  },
+  "synopsis": "Inoffizielle Zusammenstellung der drei Dan-Dare-Spiele von Virgin Games auf einem Modul: Dan Dare – Pilot of the Future, Dan Dare II – Mekon's Revenge und Dan Dare III – The Escape. Der Weltraumheld aus dem britischen Comic kämpft darin gegen seinen Erzfeind, den Mekon.\n\nZusammenstellung von 2018 als Modul-Abbild (CRT).",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

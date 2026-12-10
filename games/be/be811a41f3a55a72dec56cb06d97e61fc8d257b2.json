@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "be811a41f3a55a72dec56cb06d97e61fc8d257b2",
+  "md5": "355a337ec4b1116d7e24a84b0b7093d1",
+  "crc32": "16379a44",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "CircusAttractions.d64"
+  ],
+  "title": "Circus Attractions",
+  "year": "1989",
+  "publisher": "Rainbow Arts",
+  "genres": [
+    "Sport",
+    "Sammlung"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/20/201f918414d8f81b86f5f49345b64151e36d0bd0.png",
+    "sstitle": "images/ee/ee634970ac861bd6159afad627612625add9e016.png"
+  },
+  "texts": {
+    "de": "Sportspiel im Zirkus mit mehreren Nummern, darunter Trampolin, Jonglieren, Messerwerfen, Seiltanz und eine Clownsnummer. Jede Nummer hat eine eigene Steuerung; zwei Spieler können gegeneinander antreten.\n\nVon Rainbow Arts, 1989.",
+    "en": "Circus sports game with several acts, among them trampoline, juggling, knife throwing, tightrope walking and a clown act. Each act has its own controls; two players can compete against each other.\n\nBy Rainbow Arts, 1989."
+  },
+  "synopsis": "Sportspiel im Zirkus mit mehreren Nummern, darunter Trampolin, Jonglieren, Messerwerfen, Seiltanz und eine Clownsnummer. Jede Nummer hat eine eigene Steuerung; zwei Spieler können gegeneinander antreten.\n\nVon Rainbow Arts, 1989.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

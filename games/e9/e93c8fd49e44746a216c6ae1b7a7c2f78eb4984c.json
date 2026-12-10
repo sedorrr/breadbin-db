@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "sha1": "e93c8fd49e44746a216c6ae1b7a7c2f78eb4984c",
+  "md5": "aa81a170bcb930f530a44228e1c9a9fa",
+  "crc32": "e3b81888",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Delta.d64"
+  ],
+  "title": "Delta",
+  "year": "1987",
+  "publisher": "Thalamus",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/f2/f2e402562ae8031c7047d40eddb5f88bbf66efdd.png",
+    "sstitle": "images/de/de3ff0389a5f6b7ccd4e853fbdfa84e2f7e3fa9d.png"
+  },
+  "more_images": {
+    "ss2": "images/99/9960664fed92af4fc80b14827e1eb44c6c66639a.png"
+  },
+  "texts": {
+    "de": "Horizontal scrollendes Shoot'em Up: Man steuert ein Raumschiff durch Wellen angreifender Gegner. Wer bestimmte Gegnerformationen vollständig abschießt, erhält Zusätze wie schnellere Schüsse, mehr Tempo oder einen Schutzschild. Zwei Spieler spielen abwechselnd.\n\nVon Thalamus, 1987; Programm: Stavros Fasoulas, Musik: Rob Hubbard.",
+    "en": "Horizontally scrolling shoot 'em up: you pilot a spaceship through waves of attacking enemies. Wiping out certain enemy formations completely earns add-ons such as faster shots, more speed or a shield. Two players take turns.\n\nBy Thalamus, 1987; code: Stavros Fasoulas, music: Rob Hubbard."
+  },
+  "synopsis": "Horizontal scrollendes Shoot'em Up: Man steuert ein Raumschiff durch Wellen angreifender Gegner. Wer bestimmte Gegnerformationen vollständig abschießt, erhält Zusätze wie schnellere Schüsse, mehr Tempo oder einen Schutzschild. Zwei Spieler spielen abwechselnd.\n\nVon Thalamus, 1987; Programm: Stavros Fasoulas, Musik: Rob Hubbard.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

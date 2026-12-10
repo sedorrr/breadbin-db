@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "d26ee6c8986e7d08df74dd8c3aece7614329ba5a",
+  "md5": "63d55a10cdffee04a0490a4ec01b4ac7",
+  "crc32": "6dbed42b",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "combat-school(LT).d64"
+  ],
+  "title": "Combat School",
+  "year": "1987",
+  "publisher": "Ocean",
+  "genres": [
+    "Sport",
+    "Verschiedenes"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/58/58b7ec986d0a1d049f4102477d7c8f68714f6c93.png",
+    "sstitle": "images/b8/b8a6b6f3bc73cdf6714014a9ad46a4a30901e0f8.png"
+  },
+  "texts": {
+    "de": "Umsetzung des Konami-Automaten: Rekruten durchlaufen eine Ausbildung mit mehreren Prüfungen, darunter Hindernisparcours, Schießstand und Armdrücken. Wer die Mindestpunktzahl verfehlt, muss nachsitzen; am Ende wartet ein echter Einsatz. Zwei Spieler treten gleichzeitig an.\n\nVon Ocean, 1987.",
+    "en": "Conversion of the Konami arcade game: recruits go through training with several tests, including assault courses, a firing range and arm wrestling. Missing the qualifying score means a penalty round; a real mission awaits at the end. Two players can compete at the same time.\n\nBy Ocean, 1987."
+  },
+  "synopsis": "Umsetzung des Konami-Automaten: Rekruten durchlaufen eine Ausbildung mit mehreren Prüfungen, darunter Hindernisparcours, Schießstand und Armdrücken. Wer die Mindestpunktzahl verfehlt, muss nachsitzen; am Ende wartet ein echter Einsatz. Zwei Spieler treten gleichzeitig an.\n\nVon Ocean, 1987.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

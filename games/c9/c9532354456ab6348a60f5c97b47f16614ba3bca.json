@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "c9532354456ab6348a60f5c97b47f16614ba3bca",
+  "md5": "31b8d068bbf8c8ce43801749c201da95",
+  "crc32": "6f9177a9",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Der Wildkatzberg v1.1.d64"
+  ],
+  "title": "Der Wildkatzberg",
+  "year": "2024",
+  "publisher": "Public Domain",
+  "developer": "Jürgen Pop",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/a9/a9d030a01fbb185e175388447ca49d04ece231e5.png",
+    "sstitle": "images/e8/e88a7540b7b8ea1a665db189bf184e91fbfe74b9.png"
+  },
+  "texts": {
+    "de": "Deutschsprachiges Textadventure am Wildkatzberg: Man beginnt auf dem Parkplatz am Fuß des Berges, wo eine Frau ihren verlorenen Ring sucht, und folgt dem Weg bergauf. Befehle werden über die Tastatur eingegeben; zu jedem Ort zeigt das Spiel eine Beschreibung und die vorhandenen Gegenstände. Ein Begleiter namens Hektor ist mit dabei.\n\nVon Jürgen Popp, 2024 (Fassung 1.1).",
+    "en": "German-language text adventure on the Wildkatzberg: you start in the car park at the foot of the mountain, where a woman is looking for her lost ring, and follow the path uphill. Commands are typed on the keyboard; for each location the game shows a description and the objects present. A companion called Hektor comes along.\n\nBy Jürgen Popp, 2024 (version 1.1)."
+  },
+  "synopsis": "Deutschsprachiges Textadventure am Wildkatzberg: Man beginnt auf dem Parkplatz am Fuß des Berges, wo eine Frau ihren verlorenen Ring sucht, und folgt dem Weg bergauf. Befehle werden über die Tastatur eingegeben; zu jedem Ort zeigt das Spiel eine Beschreibung und die vorhandenen Gegenstände. Ein Begleiter namens Hektor ist mit dabei.\n\nVon Jürgen Popp, 2024 (Fassung 1.1).",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

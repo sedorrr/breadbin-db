@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "497e549ba114f54282faa605081e3f46495072bd",
+  "md5": "4435bfa2e6ec21519e14843dc69f674c",
+  "crc32": "a75c1348",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Death_Saw_Challenge.d64"
+  ],
+  "title": "Death Saw Challenge",
+  "year": "2020",
+  "publisher": "Public Domain",
+  "developer": "The New Dimension",
+  "genres": [
+    "Arcade"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/f1/f127f960d0fcf0dca7d79c0a505fb91093c18f6d.png",
+    "sstitle": "images/f2/f24767440dfa5ae41e28df79c5041c27deca0bb4.png"
+  },
+  "texts": {
+    "de": "Geschicklichkeitsspiel in Draufsicht: Man bewegt eine Figur über einen gekachelten Boden und weicht kreisenden Sägeblättern aus.\n\nVon The New Dimension, 2020.",
+    "en": "Top-down skill game: you move a figure across a tiled floor and dodge circling saw blades.\n\nBy The New Dimension, 2020."
+  },
+  "synopsis": "Geschicklichkeitsspiel in Draufsicht: Man bewegt eine Figur über einen gekachelten Boden und weicht kreisenden Sägeblättern aus.\n\nVon The New Dimension, 2020.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

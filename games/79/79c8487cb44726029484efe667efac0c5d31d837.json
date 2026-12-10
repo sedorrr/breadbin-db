@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "79c8487cb44726029484efe667efac0c5d31d837",
+  "md5": "d72a60c5ba3d3ef763f47ac485e767a7",
+  "crc32": "00e672d1",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "dagonsawakening.d64"
+  ],
+  "title": "Dagon's Awakening",
+  "year": "2023",
+  "publisher": "BOBR Games",
+  "genres": [
+    "Abenteuer",
+    "Verschiedenes"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/a6/a647fd80a480b2e04f710fe16ab22df6263308bf.png",
+    "sstitle": "images/5b/5b84688ef13b257def129b24bc60441ca299d47f.png"
+  },
+  "more_images": {
+    "ss2": "images/01/018c838684c76c8481eace4ba9978678e5eeb874.png"
+  },
+  "texts": {
+    "de": "Abenteuer auf See: Als Kapitän trifft man in Textfenstern Entscheidungen, etwa wenn die Mannschaft ein Wesen aus der Tiefe sichtet und man ausweichen oder die große Harpune einsetzen kann.\n\nVon BOBR Games, 2023.",
+    "en": "Adventure at sea: as the captain you make decisions in text windows, for example when the crew spots a Deep One and you can either steer around it or use the great harpoon.\n\nBy BOBR Games, 2023."
+  },
+  "synopsis": "Abenteuer auf See: Als Kapitän trifft man in Textfenstern Entscheidungen, etwa wenn die Mannschaft ein Wesen aus der Tiefe sichtet und man ausweichen oder die große Harpune einsetzen kann.\n\nVon BOBR Games, 2023.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

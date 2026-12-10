@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "b7ed80e2d712f355866641c6914e0dd677caa91b",
+  "md5": "005c61bf8036c49b61bca91a37702e39",
+  "crc32": "6c336445",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "count duckula.d64"
+  ],
+  "title": "Count Duckula",
+  "year": "1989",
+  "publisher": "Alternative Software",
+  "genres": [
+    "Plattform",
+    "Multi Screen"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/8e/8e94c7da8317952ec41088d14d0892599f361dc4.png",
+    "sstitle": "images/52/52ac1d57c2ff78f4f68bf70136cf02d8a69a5ce5.png"
+  },
+  "texts": {
+    "de": "Jump'n'Run zur Zeichentrickserie Graf Duckula: Der vegetarische Vampir-Erpel erkundet eine ägyptische Pyramide über mehrere Stockwerke mit Treppen und Plattformen. Mumien und andere Gegner stellen sich in den Weg, und die Zeit ist begrenzt.\n\nVon Alternative Software, 1989.",
+    "en": "Platform game based on the cartoon series Count Duckula: the vegetarian vampire duck explores an Egyptian pyramid across several floors of stairs and platforms. Mummies and other enemies block the way, and time is limited.\n\nBy Alternative Software, 1989."
+  },
+  "synopsis": "Jump'n'Run zur Zeichentrickserie Graf Duckula: Der vegetarische Vampir-Erpel erkundet eine ägyptische Pyramide über mehrere Stockwerke mit Treppen und Plattformen. Mumien und andere Gegner stellen sich in den Weg, und die Zeit ist begrenzt.\n\nVon Alternative Software, 1989.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

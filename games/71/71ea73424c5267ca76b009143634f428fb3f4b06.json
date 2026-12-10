@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "sha1": "71ea73424c5267ca76b009143634f428fb3f4b06",
+  "md5": "b57e9dde03a56f4e01d9b86c1232f7c8",
+  "crc32": "7e3675e7",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "FishTycoon-1.0.4.d64"
+  ],
+  "title": "Fish Tycoon",
+  "year": "2025",
+  "publisher": "TooIzzi Games",
+  "genres": [
+    "Strategie",
+    "Verschiedenes"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/1e/1ec210973efb30f3e009760d94b1f1db60e7e66e.png",
+    "sstitle": "images/38/38602cb20b3843f75d560e553f73fdd4d0e05269.png"
+  },
+  "more_images": {
+    "ss2": "images/cc/ccf02bb65e271787a8e083da13dd7a495b587603.png",
+    "ss3": "images/02/028bf5c9420546b69593707cf72c8759f6b9992a.png"
+  },
+  "texts": {
+    "de": "Wirtschaftsspiel ums Angeln: Mit einem Boot fährt man vom Hafen zu See, Fluss oder Meer, angelt und verkauft den Fang. Treibstoff, Köder und Angelschnüre müssen gekauft werden; jede Strecke verbraucht unterschiedlich viel Treibstoff. Level-Codes erlauben den Wiedereinstieg.\n\nVon TooIzzi Games, 2025 (Fassung 1.0.4).",
+    "en": "Fishing business game: you take a boat from the harbour to the lake, river or sea, fish and sell the catch. Fuel, bait and fishing lines have to be bought, and each route uses a different amount of fuel. Level codes let you resume later.\n\nBy TooIzzi Games, 2025 (version 1.0.4)."
+  },
+  "synopsis": "Wirtschaftsspiel ums Angeln: Mit einem Boot fährt man vom Hafen zu See, Fluss oder Meer, angelt und verkauft den Fang. Treibstoff, Köder und Angelschnüre müssen gekauft werden; jede Strecke verbraucht unterschiedlich viel Treibstoff. Level-Codes erlauben den Wiedereinstieg.\n\nVon TooIzzi Games, 2025 (Fassung 1.0.4).",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

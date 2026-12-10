@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "483a6a751410f60cafd4770ac145ca1a7bac89d2",
+  "md5": "27fbef87a87fee872cb6ac47d5b3f7c7",
+  "crc32": "dad4d269",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Cool Croc Twins.d64"
+  ],
+  "title": "Cool Croc Twins",
+  "year": "1992",
+  "publisher": "Arcade Masters",
+  "genres": [
+    "Plattform",
+    "Single Screen"
+  ],
+  "players": "1-2",
+  "images": {
+    "ss": "images/90/900fdd2e90657e95fa992a7484e0dd50f0f9fc91.png",
+    "sstitle": "images/c8/c883c437090110c770e1efa58a4f7b5639fbb71e.png"
+  },
+  "more_images": {
+    "ss2": "images/60/60c744b9632d2396f82b45c6eb26cfbb697e76ad.png"
+  },
+  "texts": {
+    "de": "Plattformspiel mit festen Bildschirmen: Zwei Krokodile hüpfen über die Plattformen eines Bildes und müssen alle Schalter betätigen, während Gegner sie verfolgen. Zwei Spieler können gleichzeitig spielen.\n\nVon Arcade Masters, 1992.",
+    "en": "Single-screen platform game: two crocodiles bounce across the platforms of each screen and have to hit all the switches while enemies chase them. Two players can play at the same time.\n\nBy Arcade Masters, 1992."
+  },
+  "synopsis": "Plattformspiel mit festen Bildschirmen: Zwei Krokodile hüpfen über die Plattformen eines Bildes und müssen alle Schalter betätigen, während Gegner sie verfolgen. Zwei Spieler können gleichzeitig spielen.\n\nVon Arcade Masters, 1992.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

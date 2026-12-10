@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "6d6105910d3c6b68b4216b23f7a710e8320fe194",
+  "md5": "cfb5f97efe92166c5598c785b13bcde8",
+  "crc32": "d9f6bb8b",
+  "size": 976816,
+  "format": "CRT",
+  "files": [
+    "eob v1.00 20221121.crt"
+  ],
+  "title": "Eye of the Beholder",
+  "year": "2022",
+  "publisher": "Unofficial Conversion",
+  "genres": [
+    "Abenteuer",
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/8e/8ef5d11938d9596f0e3e502b7ca69bfd736c9fed.png",
+    "sstitle": "images/6a/6a0f2dd7fa4535b35cc3e0c36085e84d1a57c0c0.png"
+  },
+  "texts": {
+    "de": "Umsetzung des Rollenspiels Eye of the Beholder für den C64: Eine Gruppe aus vier Abenteurern steigt im Auftrag der Herren von Tiefwasser in die Kanalisation unter der Stadt und weiter in die Tiefe hinab. Die Gänge werden in Ich-Perspektive Feld für Feld erkundet, gekämpft wird in Echtzeit; Rätsel, Schalter und Fallen kommen hinzu.\n\nVon JackAsser, 21. November 2022, als EasyFlash-Modul (CRT); Code: JackAsser, Grafik: ilesj, Mirage, Twoflower, Veto, Musik: Algorithm, Linus.",
+    "en": "C64 conversion of the role-playing game Eye of the Beholder: a party of four adventurers is sent by the Lords of Waterdeep into the sewers beneath the city and on down into the depths. The corridors are explored square by square in a first-person view, and combat takes place in real time; puzzles, switches and traps add to the challenge.\n\nBy JackAsser, 21 November 2022, as an EasyFlash cartridge (CRT); code: JackAsser, graphics: ilesj, Mirage, Twoflower, Veto, music: Algorithm, Linus."
+  },
+  "synopsis": "Umsetzung des Rollenspiels Eye of the Beholder für den C64: Eine Gruppe aus vier Abenteurern steigt im Auftrag der Herren von Tiefwasser in die Kanalisation unter der Stadt und weiter in die Tiefe hinab. Die Gänge werden in Ich-Perspektive Feld für Feld erkundet, gekämpft wird in Echtzeit; Rätsel, Schalter und Fallen kommen hinzu.\n\nVon JackAsser, 21. November 2022, als EasyFlash-Modul (CRT); Code: JackAsser, Grafik: ilesj, Mirage, Twoflower, Veto, Musik: Algorithm, Linus.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

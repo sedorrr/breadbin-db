@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "2990c8ab8a1f28cfff536ff625f7011bef832422",
+  "md5": "3133542503995e235b5fb07bce08310c",
+  "crc32": "bdc52e6b",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Die Bohrinsel v1.1.d64"
+  ],
+  "title": "Die Bohrinsel",
+  "year": "2024",
+  "publisher": "Public Domain",
+  "developer": "Jürgen Popp",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/97/97d1116190081192b2eaedd5f495dc56eebd00e2.png",
+    "sstitle": "images/89/8988f45dc16b6c9af535978778d5a6de02c10b22.png"
+  },
+  "texts": {
+    "de": "Deutschsprachiges Textadventure auf der Gasbohrinsel JP-69: Man beginnt auf der Plattform mit dem Hubschrauberlandeplatz und erkundet die Anlage. Befehle werden über die Tastatur eingegeben; zu jedem Ort zeigt das Spiel eine Beschreibung, die erkennbaren Gegenstände und die möglichen Richtungen. Ein Begleiter namens Hektor ist mit dabei.\n\nVon Jürgen Popp, 2024 (Fassung 1.1).",
+    "en": "German-language text adventure on the gas platform JP-69: you start on the deck with the helipad and explore the installation. Commands are typed on the keyboard; for each location the game shows a description, the visible objects and the possible directions. A companion called Hektor comes along.\n\nBy Jürgen Popp, 2024 (version 1.1)."
+  },
+  "synopsis": "Deutschsprachiges Textadventure auf der Gasbohrinsel JP-69: Man beginnt auf der Plattform mit dem Hubschrauberlandeplatz und erkundet die Anlage. Befehle werden über die Tastatur eingegeben; zu jedem Ort zeigt das Spiel eine Beschreibung, die erkennbaren Gegenstände und die möglichen Richtungen. Ein Begleiter namens Hektor ist mit dabei.\n\nVon Jürgen Popp, 2024 (Fassung 1.1).",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

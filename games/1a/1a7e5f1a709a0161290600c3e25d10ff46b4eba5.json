@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "1a7e5f1a709a0161290600c3e25d10ff46b4eba5",
+  "md5": "d9a96ff09c165e5e09353c7b5e6c9bfc",
+  "crc32": "cb584e61",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Der Omega-Tower - v1.1.d64"
+  ],
+  "title": "Der Omega-Tower",
+  "year": "2024",
+  "publisher": "Public Domain",
+  "developer": "Jürgen Popp",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/83/8301ee408453fb1a36a0cb2f90a42b91d7a4731a.png",
+    "sstitle": "images/3a/3afec84563b63ca8642a881768f05dd5df350265.png"
+  },
+  "texts": {
+    "de": "Deutschsprachiges Textadventure: Das Spiel beginnt in der Eingangshalle des Omega-Towers, in der die Gäste vom Empfangschef begrüßt werden. Man gibt Befehle über die Tastatur ein; zu jedem Ort zeigt das Spiel eine Beschreibung, die erkennbaren Gegenstände und die möglichen Richtungen.\n\nVon Jürgen Popp, 2024 (Fassung 1.1).",
+    "en": "German-language text adventure: the game starts in the entrance hall of the Omega Tower, where guests are welcomed by the head receptionist. Commands are typed on the keyboard; for each location the game shows a description, the visible objects and the possible directions.\n\nBy Jürgen Popp, 2024 (version 1.1)."
+  },
+  "synopsis": "Deutschsprachiges Textadventure: Das Spiel beginnt in der Eingangshalle des Omega-Towers, in der die Gäste vom Empfangschef begrüßt werden. Man gibt Befehle über die Tastatur ein; zu jedem Ort zeigt das Spiel eine Beschreibung, die erkennbaren Gegenstände und die möglichen Richtungen.\n\nVon Jürgen Popp, 2024 (Fassung 1.1).",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

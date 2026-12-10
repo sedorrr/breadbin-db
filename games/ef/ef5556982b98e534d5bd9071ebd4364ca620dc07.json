@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "sha1": "ef5556982b98e534d5bd9071ebd4364ca620dc07",
+  "md5": "8d64d5b65c1041345b4ec68f986a9c64",
+  "crc32": "d27f702c",
+  "size": 525376,
+  "format": "CRT",
+  "files": [
+    "DaffyDuck.crt"
+  ],
+  "title": "Daffy Duck",
+  "year": "1992",
+  "publisher": "Not Published",
+  "developer": "PAL Developments",
+  "genres": [
+    "Plattform",
+    "Scrolling Screen"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/21/211c76904c6d19624a64e9f843a32f32f76a9128.png",
+    "sstitle": "images/a0/a094479dc8f6bbfbe44769d94169be55d83caf60.png"
+  },
+  "more_images": {
+    "ss2": "images/e9/e9ed50265583fef269e9314d896f29859c4c1ef8.png",
+    "ss3": "images/1d/1d0479dae5821328af967efca49d5da15a4677e6.png"
+  },
+  "texts": {
+    "de": "Seitlich scrollendes Jump'n'Run mit der Zeichentrickfigur Daffy Duck: Daffy läuft durch Straßen und Gebäude und weicht Gegnern aus; die Energie ist begrenzt.\n\nVon PAL Developments, 1992, nie offiziell erschienen. Diese Datei ist ein Modul-Abbild (CRT).",
+    "en": "Side-scrolling platform game featuring the cartoon character Daffy Duck: Daffy runs through streets and buildings dodging enemies; energy is limited.\n\nBy PAL Developments, 1992, never officially released. This file is a cartridge image (CRT)."
+  },
+  "synopsis": "Seitlich scrollendes Jump'n'Run mit der Zeichentrickfigur Daffy Duck: Daffy läuft durch Straßen und Gebäude und weicht Gegnern aus; die Energie ist begrenzt.\n\nVon PAL Developments, 1992, nie offiziell erschienen. Diese Datei ist ein Modul-Abbild (CRT).",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

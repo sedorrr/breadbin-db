@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "99874e0dd9090d9b7da384c9160dbd1e665897cd",
+  "md5": "f51fe82512bb48871df6778293328472",
+  "crc32": "049f91d1",
+  "size": 238096,
+  "format": "CRT",
+  "files": [
+    "Die_Hard_2_1991_Grandslam.crt"
+  ],
+  "title": "Die Hard 2: Die Harder",
+  "year": "1991",
+  "publisher": "Grandslam",
+  "genres": [
+    "Shooter",
+    "Fadenkreuz"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/9d/9d61cc94d8cb7f625d9602f66677c10f8e1248e2.png",
+    "sstitle": "images/c5/c560438310d2fc534c1cff0bb020573d913cd82a.png"
+  },
+  "texts": {
+    "de": "Spiel zum Film Stirb langsam 2: Als John McClane kämpft man auf einem Flughafen gegen Terroristen. Gezielt wird mit einem Fadenkreuz über das scrollende Bild, ähnlich wie bei Operation Wolf; Munition ist knapp, Unbeteiligte dürfen nicht getroffen werden.\n\nVon Grandslam, 1991. Diese Datei ist ein Modul-Abbild (CRT).",
+    "en": "Game of the film Die Hard 2: as John McClane you fight terrorists at an airport. You aim with a crosshair across the scrolling screen, similar to Operation Wolf; ammunition is scarce and bystanders must not be hit.\n\nBy Grandslam, 1991. This file is a cartridge image (CRT)."
+  },
+  "synopsis": "Spiel zum Film Stirb langsam 2: Als John McClane kämpft man auf einem Flughafen gegen Terroristen. Gezielt wird mit einem Fadenkreuz über das scrollende Bild, ähnlich wie bei Operation Wolf; Munition ist knapp, Unbeteiligte dürfen nicht getroffen werden.\n\nVon Grandslam, 1991. Diese Datei ist ein Modul-Abbild (CRT).",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

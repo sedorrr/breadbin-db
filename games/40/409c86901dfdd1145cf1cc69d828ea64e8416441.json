@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "409c86901dfdd1145cf1cc69d828ea64e8416441",
+  "md5": "165be813f1bc3730826eecfd984337bd",
+  "crc32": "ed9612db",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Die drei Musketiere disk 1.d64"
+  ],
+  "title": "Die drei Musketiere",
+  "year": "2015",
+  "publisher": "Public Domain",
+  "developer": "M.J.",
+  "genres": [
+    "Abenteuer / Grafik / Text"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/98/98889200bad2a70ab6b04005e84c08ba9898d390.png",
+    "sstitle": "images/d9/d909efe85272c03f938055910b0777dbce86be0d.png"
+  },
+  "texts": {
+    "de": "Deutschsprachiges Grafik-Textadventure nach dem Roman Die drei Musketiere. Zu jedem Ort zeigt das Spiel ein digitalisiertes Bild, eine Beschreibung und die möglichen Richtungen; Befehle werden über die Tastatur eingegeben. Das Spiel umfasst drei Disketten.\n\nVon M.J., 2015. Diese Datei ist Diskette 1.",
+    "en": "German-language graphic text adventure based on the novel The Three Musketeers. For each location the game shows a digitised picture, a description and the possible directions; commands are typed on the keyboard. The game comes on three disks.\n\nBy M.J., 2015. This file is disk 1."
+  },
+  "synopsis": "Deutschsprachiges Grafik-Textadventure nach dem Roman Die drei Musketiere. Zu jedem Ort zeigt das Spiel ein digitalisiertes Bild, eine Beschreibung und die möglichen Richtungen; Befehle werden über die Tastatur eingegeben. Das Spiel umfasst drei Disketten.\n\nVon M.J., 2015. Diese Datei ist Diskette 1.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

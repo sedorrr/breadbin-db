@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "2db467b716eb2662ba806598dd7b25b80828153c",
+  "md5": "13492548c3d870dfe5395cc813dfc167",
+  "crc32": "bd71fb54",
+  "size": 147808,
+  "format": "CRT",
+  "files": [
+    "dark-fusion+2.crt"
+  ],
+  "title": "Dark Fusion",
+  "year": "1989",
+  "publisher": "Gremlin Graphics",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/92/923d4d5450e233382e2f95a874740911d5f08043.png",
+    "sstitle": "images/e2/e2becf7a5460a3d64aaf9f7a45c553096cfe4f0c.png"
+  },
+  "texts": {
+    "de": "Horizontal scrollendes Actionspiel: Ein Krieger kämpft sich zu Fuß durch außerirdische Abschnitte voller Gegner. In bestimmten Abschnitten verwandelt er sich in ein Raumschiff und fliegt weiter; am Ende jeder Stufe wartet ein Endgegner.\n\nVon Gremlin Graphics. Diese Datei ist ein Modul-Abbild (CRT) mit Trainer.",
+    "en": "Horizontally scrolling action game: a warrior fights his way on foot through alien stages full of enemies. In certain sections he transforms into a spaceship and continues flying; each level ends with a boss.\n\nBy Gremlin Graphics. This file is a cartridge image (CRT) with trainer."
+  },
+  "synopsis": "Horizontal scrollendes Actionspiel: Ein Krieger kämpft sich zu Fuß durch außerirdische Abschnitte voller Gegner. In bestimmten Abschnitten verwandelt er sich in ein Raumschiff und fliegt weiter; am Ende jeder Stufe wartet ein Endgegner.\n\nVon Gremlin Graphics. Diese Datei ist ein Modul-Abbild (CRT) mit Trainer.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

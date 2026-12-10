@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "sha1": "61af746c4e2cd2609c28c8d137b3119914ff4a3f",
+  "md5": "82e7e1bb3bb054dfa7b1e7316618a3fe",
+  "crc32": "69dc69be",
+  "size": 51194,
+  "format": "PRG",
+  "files": [
+    "Die Kaufmannsgilde.prg",
+    "kaufmannsgilde.prg"
+  ],
+  "title": "Die Kaufmannsgilde",
+  "year": "2024",
+  "publisher": "Komoda & Amiga Plus",
+  "developer": "Windigo Productions",
+  "genres": [
+    "Strategie",
+    "Handel"
+  ],
+  "players": "1-4",
+  "images": {
+    "ss": "images/d2/d2eab6a9dbc2d406437f29cff0b75456ac6be4b3.png",
+    "sstitle": "images/b8/b8b369447bca6d9f32bd2367a7a20a547660fc1f.png"
+  },
+  "texts": {
+    "de": "Handelsspiel für bis zu vier Spieler im mittelalterlichen Deutschland: Die Kaufleute reisen auf einer Karte zwischen Städten wie Hamburg, Bremen, Magdeburg, Erfurt, Mainz, Regensburg und Augsburg, setzen Aktionspunkte ein und handeln mit Waren, um ihr Vermögen zu mehren.\n\nVon Windigo Productions, veröffentlicht von K&A plus, 15. Mai 2024; Grafik: Katon, Musik: Eiswuxe.",
+    "en": "Trading game for up to four players set in medieval Germany: the merchants travel on a map between cities such as Hamburg, Bremen, Magdeburg, Erfurt, Mainz, Regensburg and Augsburg, spend action points and trade goods to increase their wealth.\n\nBy Windigo Productions, published by K&A plus, 15 May 2024; graphics: Katon, music: Eiswuxe."
+  },
+  "synopsis": "Handelsspiel für bis zu vier Spieler im mittelalterlichen Deutschland: Die Kaufleute reisen auf einer Karte zwischen Städten wie Hamburg, Bremen, Magdeburg, Erfurt, Mainz, Regensburg und Augsburg, setzen Aktionspunkte ein und handeln mit Waren, um ihr Vermögen zu mehren.\n\nVon Windigo Productions, veröffentlicht von K&A plus, 15. Mai 2024; Grafik: Katon, Musik: Eiswuxe.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

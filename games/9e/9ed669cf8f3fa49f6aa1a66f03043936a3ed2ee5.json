@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "9ed669cf8f3fa49f6aa1a66f03043936a3ed2ee5",
+  "md5": "07c46f0aac36d310d42ddcd922100754",
+  "crc32": "266cd846",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Die Polarstation v1.5.d64"
+  ],
+  "title": "Die Polarstation",
+  "year": "2022",
+  "publisher": "Public Domain",
+  "developer": "Jürgen Popp",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/07/0730db85230e5830fa7e6686946434f2181e0c9e.png",
+    "sstitle": "images/c0/c0776c15aa1138b095762b8f1038c82e3fb011be.png"
+  },
+  "texts": {
+    "de": "Deutschsprachiges Textadventure im ewigen Eis: Nach einem Fallschirmsprung landet man auf einer riesigen Eisfläche, nicht weit von einer Polarstation. Befehle werden über die Tastatur eingegeben; zu jedem Ort zeigt das Spiel eine Beschreibung, was man sieht, was man besitzt und die möglichen Richtungen.\n\nVon Jürgen Popp, 2022 (Fassung 1.5).",
+    "en": "German-language text adventure in the polar ice: after a parachute jump you land on a vast ice field not far from a polar station. Commands are typed on the keyboard; for each location the game shows a description, what you see, what you carry and the possible directions.\n\nBy Jürgen Popp, 2022 (version 1.5)."
+  },
+  "synopsis": "Deutschsprachiges Textadventure im ewigen Eis: Nach einem Fallschirmsprung landet man auf einer riesigen Eisfläche, nicht weit von einer Polarstation. Befehle werden über die Tastatur eingegeben; zu jedem Ort zeigt das Spiel eine Beschreibung, was man sieht, was man besitzt und die möglichen Richtungen.\n\nVon Jürgen Popp, 2022 (Fassung 1.5).",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

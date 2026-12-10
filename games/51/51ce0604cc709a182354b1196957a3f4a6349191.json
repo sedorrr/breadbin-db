@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "sha1": "51ce0604cc709a182354b1196957a3f4a6349191",
+  "md5": "921aa4128b11bfe088ef6e76d1fdf5a1",
+  "crc32": "4e1e9904",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Commando Libya [Wally].d64"
+  ],
+  "title": "Blizzard! Part I: Commando Libya",
+  "year": "1986",
+  "publisher": "Not Published",
+  "developer": "Robert Pfitzner",
+  "genres": [
+    "Shoot'em Up",
+    "Verschiedenes"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/f0/f0e01014c8ac2e28488b8adc3c3056e65f4925be.png",
+    "sstitle": "images/26/268c96936e216c3a21b2a070d99a6f92c853bd33.png"
+  },
+  "texts": {
+    "de": "Unveröffentlichtes Actionspiel: In einer Wüstenlandschaft greifen Soldaten an, und man wehrt sich mit einem Geschütz am unteren Bildrand.\n\nVon Robert Pfitzner, 1986, nie offiziell erschienen.",
+    "en": "Unreleased action game: soldiers attack in a desert landscape, and you fight back with a gun at the bottom of the screen.\n\nBy Robert Pfitzner, 1986, never officially released."
+  },
+  "synopsis": "Unveröffentlichtes Actionspiel: In einer Wüstenlandschaft greifen Soldaten an, und man wehrt sich mit einem Geschütz am unteren Bildrand.\n\nVon Robert Pfitzner, 1986, nie offiziell erschienen.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

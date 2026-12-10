@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "08f3b51e47ad83d0e38c1362ec03be0bf07df56a",
+  "md5": "d7446c4daf72256506e6948edb4b5be6",
+  "crc32": "5cb8347a",
+  "size": 394048,
+  "format": "CRT",
+  "files": [
+    "jupiter_lander_2_(PAL).crt"
+  ],
+  "title": "Jupiter Fracture",
+  "year": "2025",
+  "publisher": "Commodore",
+  "genres": [
+    "Arcade",
+    "Lander"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/b5/b5e37073df97f6286702e53d86ea2db7eb3282f3.png",
+    "sstitle": "images/20/201199762289e54406288f155e4bd13c9e8b8eb8.png"
+  },
+  "more_images": {
+    "ss2": "images/f0/f0d8dc40d381df1ce76993a56f02d8b4537cea65.png"
+  },
+  "texts": {
+    "de": "Landespiel nach dem Vorbild von Jupiter Lander: Man steuert eine Landefähre durch zerklüftete Höhlen und setzt sie behutsam auf Landeplätzen mit unterschiedlichen Punktemultiplikatoren auf. Treibstoff ist begrenzt.\n\nErschienen 2025 als Modul-Abbild (CRT).",
+    "en": "Landing game modelled on Jupiter Lander: you steer a landing craft through jagged caves and set it down gently on landing pads with different score multipliers. Fuel is limited.\n\nReleased in 2025 as a cartridge image (CRT)."
+  },
+  "synopsis": "Landespiel nach dem Vorbild von Jupiter Lander: Man steuert eine Landefähre durch zerklüftete Höhlen und setzt sie behutsam auf Landeplätzen mit unterschiedlichen Punktemultiplikatoren auf. Treibstoff ist begrenzt.\n\nErschienen 2025 als Modul-Abbild (CRT).",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

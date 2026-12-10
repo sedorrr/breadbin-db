@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "sha1": "54b43b22bbc0248bacda8c1ce0da2b1853d54f95",
+  "md5": "e06cd4a00595898fd7f48e4679d1c66b",
+  "crc32": "d4424265",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "CRIME_AND_PUNISHMENT+D.d64"
+  ],
+  "title": "Crime and Punishment",
+  "year": "1984",
+  "publisher": "Imagic",
+  "genres": [
+    "Strategie",
+    "Verschiedenes"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/58/5840245caf8a1d201ab65b874a600fdb6133ed56.png",
+    "sstitle": "images/a4/a4130ba7a60a33ff4ae2187e6a27b65ba3fa3308.png"
+  },
+  "more_images": {
+    "ss2": "images/2b/2b9f921be0bcec5f34ff61dd763614504f641218.png",
+    "ss3": "images/d8/d824d64e3a9a023c21c967248a0b4680dc7106c5.png",
+    "ss4": "images/c8/c89ed1fa442da5a5a15af2480d2490a62cf38024.png"
+  },
+  "texts": {
+    "de": "Man ist Richter und verurteilt Angeklagte: Zu jedem Fall werden Tat und Umstände geschildert, dann wählt man das Strafmaß im Rahmen der gesetzlichen Vorgaben.\n\nVon Imagic, 1984.",
+    "en": "You play a judge passing sentence on defendants: each case describes the offence and circumstances, then you choose the sentence within the limits of the law.\n\nBy Imagic, 1984."
+  },
+  "synopsis": "Man ist Richter und verurteilt Angeklagte: Zu jedem Fall werden Tat und Umstände geschildert, dann wählt man das Strafmaß im Rahmen der gesetzlichen Vorgaben.\n\nVon Imagic, 1984.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

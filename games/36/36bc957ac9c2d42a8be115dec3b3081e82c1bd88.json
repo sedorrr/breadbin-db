@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "36bc957ac9c2d42a8be115dec3b3081e82c1bd88",
+  "md5": "ef6215caec2ff324d51c7500744c090f",
+  "crc32": "a24f4e45",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Continental Circus.d64"
+  ],
+  "title": "Continental Circus",
+  "year": "1989",
+  "publisher": "Virgin Games",
+  "genres": [
+    "Fahren",
+    "Formel 1"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/2a/2aae057dde4267b073b2dac875dc8badb57393e7.png",
+    "sstitle": "images/27/2774d9e3781ecb02701e63afba938fff9340a0fd.png"
+  },
+  "texts": {
+    "de": "Umsetzung des Taito-Automaten: Formel-1-Rennen auf Strecken in aller Welt, gesehen von hinter dem Wagen. In jedem Rennen muss man eine vorgegebene Platzierung erreichen, um zum nächsten zu kommen. Nach Zusammenstößen kann der Wagen Feuer fangen und muss an die Box.\n\nVon Virgin Games, 1989.",
+    "en": "Conversion of the Taito arcade game: Formula One races on tracks around the world, seen from behind the car. Each race requires a set finishing position to go on to the next. After collisions the car can catch fire and has to go into the pits.\n\nBy Virgin Games, 1989."
+  },
+  "synopsis": "Umsetzung des Taito-Automaten: Formel-1-Rennen auf Strecken in aller Welt, gesehen von hinter dem Wagen. In jedem Rennen muss man eine vorgegebene Platzierung erreichen, um zum nächsten zu kommen. Nach Zusammenstößen kann der Wagen Feuer fangen und muss an die Box.\n\nVon Virgin Games, 1989.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

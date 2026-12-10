@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "sha1": "b89d71a1476104ef812919914ba726efb28a3044",
+  "md5": "b6edd75a6c371a7afc85467d1e685dd1",
+  "crc32": "d5f70667",
+  "size": 7285,
+  "format": "PRG",
+  "files": [
+    "Color Catcher_broti.prg"
+  ],
+  "title": "Color-Catcher",
+  "year": "2004",
+  "publisher": "Public Domain",
+  "developer": "Stefan Bisitz",
+  "genres": [
+    "Arcade",
+    "Fangen"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/d8/d8c0445577811e52dad6f76074529ab8b60a6c4d.png",
+    "sstitle": "images/bd/bd55e1eed5fd601ed6d82a23c6a10e1a2baf5537.png"
+  },
+  "more_images": {
+    "ss2": "images/97/97ba261af3d5a41229e0063a95b71db2090c8d3c.png"
+  },
+  "texts": {
+    "de": "Fangspiel: Man bewegt einen Fänger am unteren Bildrand und fängt die herabfallenden Gegenstände auf. Punkte, Level und Leben werden rechts angezeigt; die Oberfläche ist deutsch.\n\nVon Stefan Bisitz, 2004.",
+    "en": "Catching game: you move a catcher along the bottom of the screen and catch the falling objects. Score, level and lives are shown on the right; the interface is in German.\n\nBy Stefan Bisitz, 2004."
+  },
+  "synopsis": "Fangspiel: Man bewegt einen Fänger am unteren Bildrand und fängt die herabfallenden Gegenstände auf. Punkte, Level und Leben werden rechts angezeigt; die Oberfläche ist deutsch.\n\nVon Stefan Bisitz, 2004.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

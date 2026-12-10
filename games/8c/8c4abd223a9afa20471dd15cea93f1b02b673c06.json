@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "8c4abd223a9afa20471dd15cea93f1b02b673c06",
+  "md5": "b94b36f685a6ce96869cc8d047a569e8",
+  "crc32": "7e938662",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "CRILLON.D64"
+  ],
+  "title": "Crillion",
+  "year": "1988",
+  "publisher": "Happy Computer",
+  "genres": [
+    "Arcade",
+    "Breakout Spiele"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/5e/5e6966c8e52438b05350272d3cc15100e2a34a2c.png",
+    "sstitle": "images/03/03eb6162b9b74a3d823e2af16686e1459863c2a0.png"
+  },
+  "more_images": {
+    "ss2": "images/2e/2e291f487cd5c0e36eae79b81ddf7d4a77098c7c.png"
+  },
+  "texts": {
+    "de": "Geschicklichkeitsspiel mit einer springenden Kugel: Die Kugel hüpft ständig auf und ab und wird nur seitlich gesteuert. Sie zerstört Blöcke ihrer eigenen Farbe; Farbfelder ändern die Farbe der Kugel, Totenkopf-Blöcke kosten ein Leben. Ein Bild ist geschafft, wenn alle Blöcke weg sind, solange der Bonus noch läuft.\n\nErschienen 1988 in der Zeitschrift Happy Computer.",
+    "en": "Skill game with a bouncing ball: the ball keeps bouncing up and down and is only steered sideways. It destroys blocks of its own colour; colour tiles change the ball's colour, and skull blocks cost a life. A screen is completed when all blocks are gone while the bonus is still running.\n\nPublished in 1988 in the magazine Happy Computer."
+  },
+  "synopsis": "Geschicklichkeitsspiel mit einer springenden Kugel: Die Kugel hüpft ständig auf und ab und wird nur seitlich gesteuert. Sie zerstört Blöcke ihrer eigenen Farbe; Farbfelder ändern die Farbe der Kugel, Totenkopf-Blöcke kosten ein Leben. Ein Bild ist geschafft, wenn alle Blöcke weg sind, solange der Bonus noch läuft.\n\nErschienen 1988 in der Zeitschrift Happy Computer.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "e5f52f9ce2b1c2c5d576727f2bff909542bfa07b",
+  "md5": "16b4dcdea3313ca45b62bf4735b16bff",
+  "crc32": "09b718d7",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Mission Elevator.d64"
+  ],
+  "title": "Mission Elevator",
+  "year": "1986",
+  "publisher": "Euro Gold",
+  "genres": [
+    "Plattform",
+    "Single Screen"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/1b/1b726c7ef07f7d9cc2381dec4d724cf97751ce19.png",
+    "sstitle": "images/7b/7b2f16f753630f32bfd91f0508c07547fbe2e19a.png"
+  },
+  "texts": {
+    "de": "Ein Agent ist in einem Hotel unterwegs, in dem Gangster eine Bombe versteckt haben. Mit dem Aufzug fährt er durch die Stockwerke, durchsucht die Zimmer nach Hinweisen auf den Code und wehrt sich gegen bewaffnete Gegner. Die Zeit bis zur Explosion läuft ab.\n\nVon Euro Gold, 1986.",
+    "en": "An agent is in a hotel where gangsters have hidden a bomb. He rides the lift between floors, searches the rooms for clues to the code and fights off armed enemies. The time until the explosion is running out.\n\nBy Euro Gold, 1986."
+  },
+  "synopsis": "Ein Agent ist in einem Hotel unterwegs, in dem Gangster eine Bombe versteckt haben. Mit dem Aufzug fährt er durch die Stockwerke, durchsucht die Zimmer nach Hinweisen auf den Code und wehrt sich gegen bewaffnete Gegner. Die Zeit bis zur Explosion läuft ab.\n\nVon Euro Gold, 1986.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

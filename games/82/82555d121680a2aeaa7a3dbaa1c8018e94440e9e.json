@@ -23,7 +23,11 @@
     "en": "Extended, unofficial fan remake of Lemmings for the C64: skills are handed out to the lemmings so that enough of them reach the exit safely. 123 levels drawn from original maps, rare conversions and new designs, each with its own character set, plus a star rating, level select using the classic passwords and a jukebox. Won the mixed competition at BREAKOUT 2026.\n\nCartridge game, PAL only; released as EasyFlash and GMod2 images (lemmings-easy.crt is the EasyFlash version), progress and best scores are saved to the cartridge; separate THEC64 version without saving. Controlled with a mouse or joystick. An update after 15.08.2026 fixed menu flickering with the joystick and hangs when saving on EasyFlash. The crack by Quantum (lemmings_reloaded+4_qdos_iffl.d81) runs from a D81 disk in IFFL format with four trainers and requires a Retro Replay cartridge, whose additional RAM is used for music and code; according to the crackers, it does not run correctly with the Retro Replay emulation of the Ultimate 64 (firmware 3.15a).\n\nCode: Jorg · Graphics and level design: Hend · Music: Nordischsound (30 SID tunes) · Testing: Courage · Crack (D81): L.A.Style, X-Large (Quantum)"
   },
   "images": {
+    "ss": "images/d5/d5fdf1ea72459447a7d7bc4226ef9ee5c5c6cdd7.png",
     "sstitle": "images/8f/8ff727fc4120ab3b4c121ef26e56bf7488c4dc90.png"
+  },
+  "more_images": {
+    "ss2": "images/96/9673a8b577900ec86d6fde3aa59545e30e1a20cf.png"
   },
   "history": [
     {
@@ -36,6 +40,12 @@
       "date": "2026-11-09",
       "by": "Breadbin",
       "contribution": 9,
+      "action": "changed"
+    },
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
       "action": "changed"
     }
   ]

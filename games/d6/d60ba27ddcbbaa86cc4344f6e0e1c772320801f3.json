@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "d60ba27ddcbbaa86cc4344f6e0e1c772320801f3",
+  "md5": "801b27f8d3674651971b63d7bcfbaa37",
+  "crc32": "74356d62",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Deflektor.d64"
+  ],
+  "title": "Deflektor",
+  "year": "1987",
+  "publisher": "Gremlin Graphics",
+  "genres": [
+    "Arcade",
+    "Verschiedenes"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/14/144ff15c3512e6f6e05c5739e2dcd9e7b2b7469d.png",
+    "sstitle": "images/88/8822fa4c594324ed2482c6ad6fc6b86baf737b80.png"
+  },
+  "texts": {
+    "de": "Denkspiel mit Laserstrahl: Man dreht Spiegel auf dem Spielfeld so, dass der Strahl alle Zellen trifft und danach den Empfänger erreicht. Prismen, Mauern, Minen und Gremlins stören; wird der Strahl auf sich selbst zurückgelenkt, steigt die Überlastung. Die Energie des Lasers ist begrenzt.\n\nVon Gremlin Graphics, 1987; Spielidee: Costa Panayi.",
+    "en": "Laser puzzle: you rotate mirrors on the playfield so that the beam hits every cell and then reaches the receiver. Prisms, walls, mines and gremlins get in the way, and reflecting the beam back into itself raises the overload. The laser's energy is limited.\n\nBy Gremlin Graphics, 1987; design: Costa Panayi."
+  },
+  "synopsis": "Denkspiel mit Laserstrahl: Man dreht Spiegel auf dem Spielfeld so, dass der Strahl alle Zellen trifft und danach den Empfänger erreicht. Prismen, Mauern, Minen und Gremlins stören; wird der Strahl auf sich selbst zurückgelenkt, steigt die Überlastung. Die Energie des Lasers ist begrenzt.\n\nVon Gremlin Graphics, 1987; Spielidee: Costa Panayi.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

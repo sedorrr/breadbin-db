@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "sha1": "3e25fecede7fc2fe04e6c3a77d2261bea9c56231",
+  "md5": "3b94ab0c4eb41964a18d019723c4f20e",
+  "crc32": "8185a3c8",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Cruisin_For_A_Bruisin.d64"
+  ],
+  "title": "Cruisin' for a Bruisin'",
+  "year": "2024",
+  "publisher": "Zzap! 64",
+  "developer": "Megastyle",
+  "genres": [
+    "Fahren",
+    "Horizontal"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/e0/e049538b5840d50ed08b7726f202ea7d32686937.png",
+    "sstitle": "images/6c/6c1d5fcc96479cd62a674e5daa07fa2d38d79955.png"
+  },
+  "texts": {
+    "de": "Geschicklichkeitsspiel: Ein Auto fährt über schwebende farbige Plattformen und springt von einer zur nächsten, ohne abzustürzen.\n\nVon Megastyle, 1. Februar 2024; Code: Docster, Grafik und Musik: Rotteroy.",
+    "en": "Skill game: a car drives across floating coloured platforms and jumps from one to the next without falling.\n\nBy Megastyle, 1 February 2024; code: Docster, graphics and music: Rotteroy."
+  },
+  "synopsis": "Geschicklichkeitsspiel: Ein Auto fährt über schwebende farbige Plattformen und springt von einer zur nächsten, ohne abzustürzen.\n\nVon Megastyle, 1. Februar 2024; Code: Docster, Grafik und Musik: Rotteroy.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

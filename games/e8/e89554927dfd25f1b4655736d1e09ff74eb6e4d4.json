@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "sha1": "e89554927dfd25f1b4655736d1e09ff74eb6e4d4",
+  "md5": "a8cb85aefeb806ab5e02843981e3e8c7",
+  "crc32": "c78a67d5",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "CommandoArcadeSE_N0S_FL_Universal.d64"
+  ],
+  "title": "Commando Arcade",
+  "year": "2015",
+  "publisher": "Public Domain",
+  "developer": "Nostalgia",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/e2/e29174062fd9ba2a0f7beb62acdad142c536fbc9.png",
+    "sstitle": "images/e5/e57972369d8cc88c40140c4ffd164e71be872ba3.png"
+  },
+  "more_images": {
+    "ss2": "images/97/9792780b0011895ba78186cfefad962ec1009f6b.png",
+    "ss3": "images/55/556b832dcda69d846af90e9f6e40d92a7e0690bd.png",
+    "ss4": "images/08/08d42f1789682fecdc784673ce987abfe2115892.png"
+  },
+  "texts": {
+    "de": "Überarbeitete Fassung von Elites Commando aus dem Jahr 1985, die sich stärker am Capcom-Automaten orientiert: Super Joe kämpft sich mit Maschinengewehr und Handgranaten durch ein vertikal scrollendes Kriegsgebiet.\n\nVon Nostalgia, 21. März 2015 (Special Edition); Code: Fungus, Tom-Cat, Grafik und Design: STE'86, Tom-Cat, Musik: 6R6.",
+    "en": "Reworked version of Elite's 1985 Commando that follows the Capcom arcade game more closely: Super Joe fights his way through a vertically scrolling war zone with a machine gun and grenades.\n\nBy Nostalgia, 21 March 2015 (Special Edition); code: Fungus, Tom-Cat, graphics and design: STE'86, Tom-Cat, music: 6R6."
+  },
+  "synopsis": "Überarbeitete Fassung von Elites Commando aus dem Jahr 1985, die sich stärker am Capcom-Automaten orientiert: Super Joe kämpft sich mit Maschinengewehr und Handgranaten durch ein vertikal scrollendes Kriegsgebiet.\n\nVon Nostalgia, 21. März 2015 (Special Edition); Code: Fungus, Tom-Cat, Grafik und Design: STE'86, Tom-Cat, Musik: 6R6.",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "by": "Rumpelkammer",
+      "contribution": 49,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}
