@@ -1,6 +1,6 @@
 {
-  "version": "0.9.7",
+  "version": "0.9.8",
   "url": "https://breadbin.8bitcavern.de",
-  "notes_de": "Rückmeldung zu Einsendungen: Stand und Nachricht der Prüfenden im Einsende-Dialog. Dazu Genre-Vorschläge, BMX-PRG-Start auch mit „Via disk image“ und „Neu suchen“ ohne gemerkte Kennung",
-  "notes_en": "Feedback on submissions: state and reviewers’ message in the submit dialog. Plus genre suggestions, BMX PRG start with “Via disk image” and “Search again” without a stored ID"
+  "notes_de": "BMC64: Bildschirmfotos ab 5.6.1 und Diskette einlegen ohne Neustart. Dazu: eigene Einträge übernehmen spätere Gemeinschaftsangaben, Bearbeiten mehrerer Spiele leert keine Felder mehr",
+  "notes_en": "BMC64: screenshots from 5.6.1 and disk insert without restart. Plus: own entries take over later community details, editing several games no longer empties fields"
 }
