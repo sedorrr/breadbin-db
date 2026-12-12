@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "36d7179edcb76b0866d58842cc8b8bebe498ab6b",
+  "md5": "241deadd313f2482f375db1b99483bbc",
+  "crc32": "efcf7274",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "SAVIOROF.D64"
+  ],
+  "title": "Savior of Lost Souls",
+  "year": "2026",
+  "publisher": "virtualjames",
+  "developer": "VirtualJames",
+  "genres": [
+    "Abenteuer / Text",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Savior of Lost Souls ist ein Textadventure mit Raumbildern, in dem man Lavek spielt, einen uralten Seelenwächter. Man muss fünf Aufgaben erfüllen, Sally finden und Peter Rutherford aufhalten, bevor die Energie aufgebraucht ist; jeder Zug kostet Energie, deshalb sollte man zwischendurch rasten. Mit dem Befehl HELP erhält man die Kommandos. Das Spiel ist kurz (25 Räume) und enthält zwei Easter Eggs.\n\nDie Vorlage erschien im Februar 2026 in BASIC für den ZX81 mit 16-KB-Erweiterung; danach wurde das Spiel im Textadventure-Baukasten The Scroll neu gebaut und erscheint nun auch für ZX Spectrum, Plus/4, Amstrad CPC und den C64 (Dezember 2026). Die C64-Fassung läuft auf dem DAAD-Interpreter von Tim Gilberts und Andrés Samudio; jedes Raumbild wird beim Betreten von der Diskette nachgeladen, SAVE und LOAD nutzen die Diskette. Start mit LOAD\"*\",8,1.\n\nGeschichte und Konzept: James R. Bateman (nach seinem Buch) · Design und Programmierung: VirtualJames · Grafik: VirtualFrankie",
+  "texts": {
+    "de": "Savior of Lost Souls ist ein Textadventure mit Raumbildern, in dem man Lavek spielt, einen uralten Seelenwächter. Man muss fünf Aufgaben erfüllen, Sally finden und Peter Rutherford aufhalten, bevor die Energie aufgebraucht ist; jeder Zug kostet Energie, deshalb sollte man zwischendurch rasten. Mit dem Befehl HELP erhält man die Kommandos. Das Spiel ist kurz (25 Räume) und enthält zwei Easter Eggs.\n\nDie Vorlage erschien im Februar 2026 in BASIC für den ZX81 mit 16-KB-Erweiterung; danach wurde das Spiel im Textadventure-Baukasten The Scroll neu gebaut und erscheint nun auch für ZX Spectrum, Plus/4, Amstrad CPC und den C64 (Dezember 2026). Die C64-Fassung läuft auf dem DAAD-Interpreter von Tim Gilberts und Andrés Samudio; jedes Raumbild wird beim Betreten von der Diskette nachgeladen, SAVE und LOAD nutzen die Diskette. Start mit LOAD\"*\",8,1.\n\nGeschichte und Konzept: James R. Bateman (nach seinem Buch) · Design und Programmierung: VirtualJames · Grafik: VirtualFrankie",
+    "en": "Savior of Lost Souls is a text adventure with room pictures in which you play Lavek, an ancient soul guardian. You must complete five tasks, find Sally and stop Peter Rutherford before your energy runs out; every move costs energy, so you should rest in between. The command HELP lists the commands. The game is short (25 rooms) and contains two easter eggs.\n\nThe original appeared in February 2026 in BASIC for the ZX81 with a 16K RAM pack; the game was then rebuilt in the text adventure maker The Scroll and now also appears for the ZX Spectrum, Plus/4, Amstrad CPC and the C64 (December 2026). The C64 version runs on the DAAD interpreter by Tim Gilberts and Andres Samudio; each room's picture is loaded from the disk on entering, and SAVE and LOAD use the disk. Start with LOAD\"*\",8,1.\n\nStory and concept: James R. Bateman (based on his book) · Design and programming: VirtualJames · Artwork: VirtualFrankie"
+  },
+  "images": {
+    "ss": "images/ff/ffe3b84fa93275d7cf3cc43f2f299f15a240dd1e.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

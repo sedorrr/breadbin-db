@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9d80880ab33a068824a2b40bf5ddfe131cd4366f",
+  "md5": "b41ebe6af371f5b79002d2e0b921152a",
+  "crc32": "9c6fa6ef",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "abissi.d64"
+  ],
+  "title": "Abissi",
+  "year": "2026",
+  "publisher": "Retrofixer",
+  "developer": "Mirco Gaggiottini (Retrofixer)",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Unterwasser-Actionspiel („Abissi“ = Die Abgründe): Ein Taucher erkundet geflutete Höhlen voller Münzen, Edelsteine, Goldbarren und Schatztruhen und bringt sie zum Boot an der Oberfläche zurück. Je mehr er in einer Fahrt mitbringt, desto mehr Punkte gibt es, aber der Sauerstoff nimmt ständig ab, und Felsberührung kostet ein Leben. Zehn Levels (Bucht, Blaue Grotte, Wrack, Strömungen, Krakenhöhle, Canyon, Korallenlabyrinth, Schwarzer Abgrund, Versunkene Stadt, Höhle des Megalodon) mit zwei Bossen: dem Riesenkraken, der sich im Seegras versteckt, Tinte spritzt und Babykraken freisetzt, und dem Megalodon, der den Spieler durch die Höhle jagt.\n\nGegner sind Fische, Quallen, Krabben, Muränen, Barrakudas, Haie und Kraken. Nur drei Harpunen stehen zur Verfügung, die am Boot (oder in den Bosshöhlen) aufgefüllt werden. Dazu kommen Sauerstoffflaschen, Blasensäulen, Strömungen, Schlüssel und Tore; Kollisionen laufen über die Sprite-Kollision des C64. Nach Level 10 beginnt das Spiel schwerer von vorn. SID-Musik und farbiges Abschlussbild.\n\nTechnisches: PAL, Joystick in Port 2, Texte im Spiel italienisch (PUNTI = Punkte, LIVELLO = Level, O2 = Sauerstoff); Anleitung englisch/italienisch. Ein Ladevorgang, danach kein Plattenzugriff.\n\nEntwicklung: Mirco Gaggiottini",
+  "texts": {
+    "de": "Unterwasser-Actionspiel („Abissi“ = Die Abgründe): Ein Taucher erkundet geflutete Höhlen voller Münzen, Edelsteine, Goldbarren und Schatztruhen und bringt sie zum Boot an der Oberfläche zurück. Je mehr er in einer Fahrt mitbringt, desto mehr Punkte gibt es, aber der Sauerstoff nimmt ständig ab, und Felsberührung kostet ein Leben. Zehn Levels (Bucht, Blaue Grotte, Wrack, Strömungen, Krakenhöhle, Canyon, Korallenlabyrinth, Schwarzer Abgrund, Versunkene Stadt, Höhle des Megalodon) mit zwei Bossen: dem Riesenkraken, der sich im Seegras versteckt, Tinte spritzt und Babykraken freisetzt, und dem Megalodon, der den Spieler durch die Höhle jagt.\n\nGegner sind Fische, Quallen, Krabben, Muränen, Barrakudas, Haie und Kraken. Nur drei Harpunen stehen zur Verfügung, die am Boot (oder in den Bosshöhlen) aufgefüllt werden. Dazu kommen Sauerstoffflaschen, Blasensäulen, Strömungen, Schlüssel und Tore; Kollisionen laufen über die Sprite-Kollision des C64. Nach Level 10 beginnt das Spiel schwerer von vorn. SID-Musik und farbiges Abschlussbild.\n\nTechnisches: PAL, Joystick in Port 2, Texte im Spiel italienisch (PUNTI = Punkte, LIVELLO = Level, O2 = Sauerstoff); Anleitung englisch/italienisch. Ein Ladevorgang, danach kein Plattenzugriff.\n\nEntwicklung: Mirco Gaggiottini",
+    "en": "Underwater action game (\"Abissi\" = The Abyss): a diver explores flooded caves full of coins, gems, gold bars and treasure chests and carries them back to the boat on the surface. The more is brought in one trip, the more points are scored, but oxygen keeps dropping and touching the rock costs a life. Ten levels (bay, blue grotto, wreck, currents, octopus lair, canyon, coral maze, black abyss, sunken city, megalodon's cave) with two bosses: the giant octopus, which hides in the seaweed, sprays ink and releases baby octopuses, and the megalodon, which chases the player across its cave.\n\nEnemies are fish, jellyfish, crabs, moray eels, barracudas, sharks and octopuses. Only three harpoons are available, refilled at the boat (or in the boss caves). Also oxygen tanks, bubble columns, currents, keys and gates; collisions use the C64's hardware sprite collision. After level 10 the game restarts, harder. SID music and a full-colour ending picture.\n\nTechnical: PAL, joystick in port 2, in-game text in Italian (PUNTI = score, LIVELLO = level, O2 = oxygen); readme in English and Italian. One load, no further disk access.\n\nDevelopment: Mirco Gaggiottini"
+  },
+  "images": {
+    "ss": "images/41/4151e21651d23c112f89213a758393415d42cdd9.png",
+    "sstitle": "images/56/563d21ba787173fd2474d42edf50263257a13949.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "116da6fc1b6bda4aa465dda0169f51fe6cc1d65a",
+  "md5": "b2823acc65ab342beb712b1a8e9ba340",
+  "crc32": "99240881",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Zone13_C64.d64"
+  ],
+  "title": "Zone 13",
+  "year": "2026",
+  "publisher": "Binary Legends",
+  "developer": "Jon Mattson (Original), Binary Legends (C64-Umsetzung)",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Zone 13 ist ein Puzzlespiel mit 40 mitgelieferten Levels und einem Konstruktionsset, mit dem sich eigene Levels bauen lassen. Das Spiel erschien ursprünglich 1990 auf der Diskette Loadstar 128 Nr. 10 für den C128 im 80-Zeichen-Modus.\n\nDie C64-Fassung von Binary Legends (Dezember 2026) setzt dieses C128-Spiel auf den C64 um. Eine ausführliche Dokumentation liegt auf der Diskette bei. Verfügbar als D64 und D81.\n\nOriginal: Jon Mattson · C64-Umsetzung: Binary Legends",
+  "texts": {
+    "de": "Zone 13 ist ein Puzzlespiel mit 40 mitgelieferten Levels und einem Konstruktionsset, mit dem sich eigene Levels bauen lassen. Das Spiel erschien ursprünglich 1990 auf der Diskette Loadstar 128 Nr. 10 für den C128 im 80-Zeichen-Modus.\n\nDie C64-Fassung von Binary Legends (Dezember 2026) setzt dieses C128-Spiel auf den C64 um. Eine ausführliche Dokumentation liegt auf der Diskette bei. Verfügbar als D64 und D81.\n\nOriginal: Jon Mattson · C64-Umsetzung: Binary Legends",
+    "en": "Zone 13 is a puzzle game with 40 included levels and a construction set for building your own. It was first published in 1990 on Loadstar 128 issue 10 for the C128 in 80-column mode.\n\nThe C64 version by Binary Legends (December 2026) converts that C128 game to the C64. Full documentation is included on the disk. Available as D64 and D81.\n\nOriginal: Jon Mattson · C64 conversion: Binary Legends"
+  },
+  "images": {
+    "ss": "images/2a/2a380fb438dbfb7390c76975f464c4b53f1b0655.png",
+    "sstitle": "images/29/299da89539007a212ce72097220b916d4d0a2e1f.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

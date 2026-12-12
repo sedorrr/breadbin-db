@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "44265b1fafdbcc810aa5a9717efe111b14573d7c",
+  "md5": "9177cf7eb7316b02b037e7286233268c",
+  "crc32": "bcbc3ffc",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "mobius_marble.d64"
+  ],
+  "title": "Mobius Marble",
+  "year": "2026",
+  "publisher": "Technician Ted",
+  "developer": "Technician Ted (Ted Soft)",
+  "genres": [
+    "Geschicklichkeit",
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Geistiger Nachfolger von Marble Madness (im Sinne von Gyroscope und Quedex): Eine Glaskugel rollt durch senkrecht scrollende Welten, die von den Grafiken M. C. Eschers inspiriert sind – Städte am Felsen, Treppen, die in sich zurücklaufen, Pfade, die sich durch Dimensionen falten. Die Kugel hat Gewicht und Schwung (Trägheitsphysik); wer zu stark schiebt, rollt über den Rand. Brücken zerbröckeln Feld für Feld hinter einem, Sprite-Gegner stoßen die Kugel aus der Bahn.\n\nDie Beschreibung auf itch nennt sieben, die beiliegende Anleitung der Sondereditions-Fassung acht Welten. Das Modul bietet Trainingsgelände, Zeitrennen mit Geisterkugel der eigenen Bestzeit, Kampfarena (sechs Arenen, in denen gegnerische Kugeln vom Rand gestoßen werden), einen Bonus-Parcours nach dem Durchspielen sowie eine Hall of Fame; die Diskettenfassung (v1.4.3) hat Lenkübung und Übungsmodus statt Training und Zeitrennen.\n\nTechnisches: PAL. Joystick in Port 2 oder Tasten (Q/A/O/P, Leertaste), RUN/STOP = Pause. Special Edition als EasyFlash-Modul (speichert Bestzeiten und erreichte Welten auf dem Modul), dazu D64 und PRG. Teil von „Arcade Classics Reimagined Vol 03“.\n\nEntwicklung: Ted Soft 2026",
+  "texts": {
+    "de": "Geistiger Nachfolger von Marble Madness (im Sinne von Gyroscope und Quedex): Eine Glaskugel rollt durch senkrecht scrollende Welten, die von den Grafiken M. C. Eschers inspiriert sind – Städte am Felsen, Treppen, die in sich zurücklaufen, Pfade, die sich durch Dimensionen falten. Die Kugel hat Gewicht und Schwung (Trägheitsphysik); wer zu stark schiebt, rollt über den Rand. Brücken zerbröckeln Feld für Feld hinter einem, Sprite-Gegner stoßen die Kugel aus der Bahn.\n\nDie Beschreibung auf itch nennt sieben, die beiliegende Anleitung der Sondereditions-Fassung acht Welten. Das Modul bietet Trainingsgelände, Zeitrennen mit Geisterkugel der eigenen Bestzeit, Kampfarena (sechs Arenen, in denen gegnerische Kugeln vom Rand gestoßen werden), einen Bonus-Parcours nach dem Durchspielen sowie eine Hall of Fame; die Diskettenfassung (v1.4.3) hat Lenkübung und Übungsmodus statt Training und Zeitrennen.\n\nTechnisches: PAL. Joystick in Port 2 oder Tasten (Q/A/O/P, Leertaste), RUN/STOP = Pause. Special Edition als EasyFlash-Modul (speichert Bestzeiten und erreichte Welten auf dem Modul), dazu D64 und PRG. Teil von „Arcade Classics Reimagined Vol 03“.\n\nEntwicklung: Ted Soft 2026",
+    "en": "Spiritual successor to Marble Madness (in the vein of Gyroscope and Quedex): a glass marble rolls through vertically scrolling worlds inspired by the prints of M. C. Escher - towns hanging off cliffs, staircases that loop back on themselves, paths that fold through dimensions. The marble has weight and momentum (inertia physics); push too hard and it goes over the edge. Bridges crumble tile by tile behind the player, and sprite enemies knock the marble off course.\n\nThe itch page mentions seven levels, the manual of the Special Edition eight worlds. The cartridge offers a training ground, time trials with a ghost marble of the player's best run, a combat arena (six arenas where hostile marbles are knocked off the edge), a bonus trial after finishing the game and a Hall of Fame; the disk version (v1.4.3) has a steering lesson and practice mode instead of training and time trials.\n\nTechnical: PAL. Joystick in port 2 or keys (Q/A/O/P, Space), RUN/STOP pauses. The Special Edition is an EasyFlash cartridge (saves best times and reached worlds on the cartridge), plus D64 and PRG. Part of \"Arcade Classics Reimagined Vol 03\".\n\nDevelopment: Ted Soft 2026"
+  },
+  "images": {
+    "ss": "images/56/56aec4fc4a7f7afc1857ea8be82c87aa3ae75e90.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "db48142c3baadc6e872be9b18b13d4917076d192",
+  "md5": "d13a950f4db34ae82fb62e2d863e89bc",
+  "crc32": "e193edb8",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Santa's_the_right_driver_by_BCO.d64"
+  ],
+  "title": "Santa's the Right Driver",
+  "year": "2026",
+  "publisher": "Fourseasons",
+  "developer": "Alberto (BCO) Sgaggero",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Am Heiligabend hebt Santas Schlitten beim Beladen plötzlich ohne ihn ab und rast eine belebte Autobahn hinunter; Geschenke fliegen in alle Richtungen. Santa läuft zu Fuß hinterher, kann wegen seiner Hüfte aber nur nach rechts laufen. Man führt ihn über drei Fahrspuren, sammelt die gefallenen Geschenke ein und weicht dem Verkehr aus, um alle 180 Geschenke zu bergen.\n\nEin Knopfdruck (Feuer oder Leertaste) wechselt auf die nächste Spur rechts, von der letzten springt er zurück zur ersten. Das Tempo steigt mit jedem Geschenk; alle 36 Geschenke beginnt ein neuer Level (fünf Levels). Ein Stern gibt 100 Punkte und vier Sekunden Unverwundbarkeit, ein Treffer durch ein Auto beendet den Lauf. Wer alle 180 Geschenke schafft, sieht ein besonderes Ende. Mit Intro-Geschichte, Anleitungsbildschirm (Taste I), Hiscore für die laufende Sitzung und „Jingle Bells“ auf dem SID.\n\nFür PAL-C64 (64 KB) gedacht, auf NTSC-Geräten läuft das Spiel zu schnell. Joystick in Port 2 oder Tastatur; RUN/STOP pausiert. Spiel, Programmierung und Musikarrangement: Alberto (BCO) Sgaggero.",
+  "texts": {
+    "de": "Am Heiligabend hebt Santas Schlitten beim Beladen plötzlich ohne ihn ab und rast eine belebte Autobahn hinunter; Geschenke fliegen in alle Richtungen. Santa läuft zu Fuß hinterher, kann wegen seiner Hüfte aber nur nach rechts laufen. Man führt ihn über drei Fahrspuren, sammelt die gefallenen Geschenke ein und weicht dem Verkehr aus, um alle 180 Geschenke zu bergen.\n\nEin Knopfdruck (Feuer oder Leertaste) wechselt auf die nächste Spur rechts, von der letzten springt er zurück zur ersten. Das Tempo steigt mit jedem Geschenk; alle 36 Geschenke beginnt ein neuer Level (fünf Levels). Ein Stern gibt 100 Punkte und vier Sekunden Unverwundbarkeit, ein Treffer durch ein Auto beendet den Lauf. Wer alle 180 Geschenke schafft, sieht ein besonderes Ende. Mit Intro-Geschichte, Anleitungsbildschirm (Taste I), Hiscore für die laufende Sitzung und „Jingle Bells“ auf dem SID.\n\nFür PAL-C64 (64 KB) gedacht, auf NTSC-Geräten läuft das Spiel zu schnell. Joystick in Port 2 oder Tastatur; RUN/STOP pausiert. Spiel, Programmierung und Musikarrangement: Alberto (BCO) Sgaggero.",
+    "en": "On Christmas Eve Santa's sleigh suddenly takes off without him while he is loading it and heads straight down a busy highway, with presents flying off in every direction. Santa chases on foot, but because of his hip he can only run to the right. You guide him across three lanes, collect the fallen presents and dodge traffic to recover all 180 gifts.\n\nOne button (fire or space bar) moves Santa one lane to the right; from the last lane he wraps back to the first. The speed rises with every gift; every 36 gifts a new level starts (five levels). A star gives 100 points and four seconds of invincibility, and one hit by a car ends the run. Recovering all 180 gifts unlocks a special ending. It has an intro story, a how-to-play screen (key I), a session hi-score and \"Jingle Bells\" on the SID.\n\nDesigned for a PAL C64 (64 KB); on NTSC machines the game runs too fast. Joystick in port 2 or keyboard; RUN/STOP pauses. Game, programming and music arrangement: Alberto (BCO) Sgaggero."
+  },
+  "images": {
+    "ss": "images/58/583a10acb2bd85dd565c3c1c526fc14e5a1c3cf9.png",
+    "sstitle": "images/c7/c735704e679a0223b081209a1814b840a065786c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

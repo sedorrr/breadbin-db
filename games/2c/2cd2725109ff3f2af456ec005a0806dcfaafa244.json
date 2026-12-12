@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2cd2725109ff3f2af456ec005a0806dcfaafa244",
+  "md5": "9b493641fb9d6db5c0850d0ece57f1bd",
+  "crc32": "422d6bc1",
+  "size": 21337,
+  "format": "PRG",
+  "files": [
+    "kickball.prg"
+  ],
+  "title": "Kick Ball",
+  "year": "2026",
+  "publisher": "C-RETRO PRODUCTION",
+  "developer": "C-RETRO PRODUCTION",
+  "genres": [
+    "Sport",
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Tischfußball-Spiel, lose angelehnt an das Tischspiel Tipp-Kick, als unabhängiges Fan-Projekt ohne Verbindung zu dessen Herstellern. Zwei Figuren, ein Ball, zwei Tore: Man steuert die Figur über das Feld, lädt den Schuss auf und versucht, den Ball im gegnerischen Tor unterzubringen und das eigene sauber zu halten.\n\nDrei Modi: Arcade (mit Banden), Original (mit Abstoß, Eckball und Einwurf) und Turnier im K.-o.-System mit 15 Computergegnern, Elfmeterschießen mit Sudden Death und Spiel um Platz 3 (nur Einzelspieler). Spieler gegen Spieler oder gegen den Computer in drei Stärken, drei einstellbare Halbzeitlängen. Als PRG und D64.",
+  "texts": {
+    "de": "Tischfußball-Spiel, lose angelehnt an das Tischspiel Tipp-Kick, als unabhängiges Fan-Projekt ohne Verbindung zu dessen Herstellern. Zwei Figuren, ein Ball, zwei Tore: Man steuert die Figur über das Feld, lädt den Schuss auf und versucht, den Ball im gegnerischen Tor unterzubringen und das eigene sauber zu halten.\n\nDrei Modi: Arcade (mit Banden), Original (mit Abstoß, Eckball und Einwurf) und Turnier im K.-o.-System mit 15 Computergegnern, Elfmeterschießen mit Sudden Death und Spiel um Platz 3 (nur Einzelspieler). Spieler gegen Spieler oder gegen den Computer in drei Stärken, drei einstellbare Halbzeitlängen. Als PRG und D64.",
+    "en": "A table-football game loosely inspired by the tabletop game Tipp-Kick, an independent fan project with no connection to its makers. Two figures, one ball, two goals: you move your figure across the field, charge your shot and try to score in the opponent's goal while keeping your own clean.\n\nThree modes: Arcade (with boards), Original (with goal kicks, corner kicks and throw-ins) and a single-elimination tournament with 15 computer opponents, penalty shootout with sudden death and a third-place match (single player only). Player vs. player or vs. the computer at three strengths, with three selectable halftime lengths. Provided as PRG and D64."
+  },
+  "images": {
+    "ss": "images/0e/0ed655933edbd5cb7d5dbecf9c17d08a883903a7.png",
+    "sstitle": "images/e4/e4d14e805b3f207f08651815b3c88d7129a1db8b.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4bad33a6b8e8e81dd37601915e9052d9032ed9a5",
+  "md5": "722fe644a0b2239cf921415b798250fa",
+  "crc32": "1dab68e2",
+  "size": 229888,
+  "format": "CRT",
+  "files": [
+    "pirateraider3.crt"
+  ],
+  "title": "Pirate Raider III",
+  "year": "2026",
+  "publisher": "chadlung",
+  "developer": "chadlung",
+  "genres": [
+    "Action",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Dritter Teil der Pirate-Raider-Reihe: Der Spieler ist Kapitän eines Piratenschiffs in der Karibik, wo Handelsschiffe mit Gold unterwegs sind. Die Royal Navy patrouilliert, manche Händler haben Begleitschiffe, und Gerüchte erzählen von einem verfluchten Schiff, das sich kaum beschädigen lässt. Um ein Handelsschiff zu entern und zu plündern, muss man zuerst seine Segel herunterschießen; wird das Schiff versenkt, geht das Gold mit unter, und je mehr Schaden, desto geringer die Beute.\n\nDas Spiel ist mehr als reine Ballerei: Meldungen auf dem Bildschirm, Schiffszustand, Mannschaft und Geld wollen im Blick behalten werden. Kanone und Schiff lassen sich mit dem Beutegold in der Geheimbasis verbessern, Munition kann gewählt werden (Spezialmunition macht bei Fehlschüssen weniger Schaden an Händlern und hilft beim Herunterholen der Segel). Je kleiner die Mannschaft, desto schwerer fällt selbst Einfaches; auch die Royal Navy rüstet auf. Die Grafik ist bewusst im Stil von 1983/84 gehalten.\n\nTechnisches: EasyFlash-Modul (CRT).\n\nEntwicklung: chadlung",
+  "texts": {
+    "de": "Dritter Teil der Pirate-Raider-Reihe: Der Spieler ist Kapitän eines Piratenschiffs in der Karibik, wo Handelsschiffe mit Gold unterwegs sind. Die Royal Navy patrouilliert, manche Händler haben Begleitschiffe, und Gerüchte erzählen von einem verfluchten Schiff, das sich kaum beschädigen lässt. Um ein Handelsschiff zu entern und zu plündern, muss man zuerst seine Segel herunterschießen; wird das Schiff versenkt, geht das Gold mit unter, und je mehr Schaden, desto geringer die Beute.\n\nDas Spiel ist mehr als reine Ballerei: Meldungen auf dem Bildschirm, Schiffszustand, Mannschaft und Geld wollen im Blick behalten werden. Kanone und Schiff lassen sich mit dem Beutegold in der Geheimbasis verbessern, Munition kann gewählt werden (Spezialmunition macht bei Fehlschüssen weniger Schaden an Händlern und hilft beim Herunterholen der Segel). Je kleiner die Mannschaft, desto schwerer fällt selbst Einfaches; auch die Royal Navy rüstet auf. Die Grafik ist bewusst im Stil von 1983/84 gehalten.\n\nTechnisches: EasyFlash-Modul (CRT).\n\nEntwicklung: chadlung",
+    "en": "Third part of the Pirate Raider series: the player captains a pirate ship in the Caribbean, where gold-carrying merchant ships are at sea. The Royal Navy is lurking, some merchants hire escorts, and rumours tell of a cursed ship that can hardly be damaged. To board and plunder a merchant ship, its sails must first be shot down; if it is sunk, the gold goes down with it, and the more damage dealt, the smaller the payoff.\n\nIt is more than mindless shooting: on-screen messages, ship health, crew and budget all need watching. Cannon and ship can be upgraded with the loot in the secret base, and the ammo load-out can be chosen (special ammo does less damage on missed shots at merchants and helps bring sails down). The smaller the crew, the harder even simple things get; the Royal Navy upgrades as well. The graphics are deliberately kept in the style of 1983/84.\n\nTechnical: EasyFlash cartridge (CRT).\n\nDevelopment: chadlung"
+  },
+  "images": {
+    "ss": "images/83/83340603d52ffa46e6ab16befbdb8207db77c46e.png",
+    "sstitle": "images/26/2664830b0bd93d16f1da1ea8fd210e6615386f22.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

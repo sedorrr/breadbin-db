@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "90d3110a7c96864b9997cde9e48ad6c824db331b",
+  "md5": "1dfcff85990a05430e38093df8010ce7",
+  "crc32": "342f746e",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Beltrunner +2D [Shadow].d64"
+  ],
+  "title": "Beltrunner +2D",
+  "year": "2026",
+  "publisher": "drmortalwombat",
+  "developer": "drmortalwombat",
+  "genres": [
+    "Action",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraumspiel im Jahr 2773: Ein verrückt gewordener Sonnenstern bestrahlt die inneren Planeten, die Menschheit lebt im Asteroidengürtel, wo mehrere Fraktionen um die Vorherrschaft kämpfen. Man ist der jüngste Spross einer Familie von „Rock Hoppern“, die als Frachtfahrer oder Söldner in den billigen Sektoren arbeitet. Ein Hinweis, dass Außerirdische die Sonne absichtlich an ihre Grenzen treiben, führt zu einer Reise zum geheimnisvollen Asteroiden gegenüber auf der galaktischen Ebene.\n\nNur für PAL-C64 ausgelegt; zum Speichern wird ein echtes 1541-Laufwerk oder echte Laufwerksemulation benötigt. Musik: Crisps.\n\nCrack von Shadow, 9. Dezember 2026 (Kennung +2D: zwei Trainer-Optionen und eine Anleitung; Trainer, Verknüpfung und Anleitung von Stormfront). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Weltraumspiel im Jahr 2773: Ein verrückt gewordener Sonnenstern bestrahlt die inneren Planeten, die Menschheit lebt im Asteroidengürtel, wo mehrere Fraktionen um die Vorherrschaft kämpfen. Man ist der jüngste Spross einer Familie von „Rock Hoppern“, die als Frachtfahrer oder Söldner in den billigen Sektoren arbeitet. Ein Hinweis, dass Außerirdische die Sonne absichtlich an ihre Grenzen treiben, führt zu einer Reise zum geheimnisvollen Asteroiden gegenüber auf der galaktischen Ebene.\n\nNur für PAL-C64 ausgelegt; zum Speichern wird ein echtes 1541-Laufwerk oder echte Laufwerksemulation benötigt. Musik: Crisps.\n\nCrack von Shadow, 9. Dezember 2026 (Kennung +2D: zwei Trainer-Optionen und eine Anleitung; Trainer, Verknüpfung und Anleitung von Stormfront). Das Original ist ebenfalls in der Datenbank.",
+    "en": "A space game set in the year 2773: a sun gone mad bombards the inner planets, and humanity has settled in the asteroid belt, where several factions battle for supremacy. You are the youngest offspring of a family of rock hoppers who work as freight haulers or mercenaries in the cheap sectors. Information that aliens are deliberately pushing the sun to its limits sets you on a journey to the mysterious asteroid at 180 degrees of the galactic plane.\n\nDesigned for the PAL C64 only; saving requires a real 1541 or true drive emulation. Music: Crisps.\n\nCrack by Shadow, 9 December 2026 (tag +2D: two trainer options and documentation; trainer, linking and docs by Stormfront). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/08/08e141410408f441f11910e69e81bd4670d9c9d7.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

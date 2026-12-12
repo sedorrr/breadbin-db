@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c7dbc0cb014330e1a01e53980e981c969d5790bc",
+  "md5": "93cc95d3fc961ea054c2bd31cc5195d3",
+  "crc32": "3c25e88f",
+  "size": 9569,
+  "format": "PRG",
+  "files": [
+    "santaclauss.prg"
+  ],
+  "title": "Santa Clauss",
+  "year": "2026",
+  "publisher": "Marco Cerutti's Games",
+  "developer": "Marco Cerutti",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "In diesem Weihnachtsspiel steuert man den Schlitten und fängt die Geschenke auf, die der Wind herausgerissen hat. Dabei muss man vor den verrückten Rentieren auf der Hut sein. In jedem Level sind zehn Geschenke zu bergen; berühren sie den Boden, verliert man ein Leben.\n\nDie Datei ist ein einzelnes PRG. Steuerung und Technik nicht näher angegeben.",
+  "texts": {
+    "de": "In diesem Weihnachtsspiel steuert man den Schlitten und fängt die Geschenke auf, die der Wind herausgerissen hat. Dabei muss man vor den verrückten Rentieren auf der Hut sein. In jedem Level sind zehn Geschenke zu bergen; berühren sie den Boden, verliert man ein Leben.\n\nDie Datei ist ein einzelnes PRG. Steuerung und Technik nicht näher angegeben.",
+    "en": "In this Christmas game you steer the sleigh and catch the presents the wind has torn from it, while watching out for the crazy reindeer. You need to recover ten gifts in each level; if they touch the ground you lose a life.\n\nThe file is a single PRG. Controls and technical details are not stated."
+  },
+  "images": {
+    "ss": "images/03/034378cb4f221c3e5ae7bbc70dabdd375f4a4f5c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

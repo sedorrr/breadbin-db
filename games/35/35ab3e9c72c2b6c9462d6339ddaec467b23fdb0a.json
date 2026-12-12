@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "35ab3e9c72c2b6c9462d6339ddaec467b23fdb0a",
+  "md5": "5b73743a98e081446688730ee1c55cc1",
+  "crc32": "4ceb8b80",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "knight_quest.d64"
+  ],
+  "title": "Knight Quest",
+  "year": "2026",
+  "publisher": "DR-Soft retro game development",
+  "developer": "DR-Soft retro game development",
+  "genres": [
+    "Abenteuer",
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Knight Quest („The Chronicle of Valoria“) ist ein Abenteuer in isometrischer 2:1-Ansicht. Im Königreich Valoria hat der Tyrann Lord Ironwood die östliche Zitadelle besetzt; Banditen, Wölfe und königliche Wachen patrouillieren auf Straßen und Pfaden. Als Sir Cedric zieht man vom Dorf Stonebrook aus, um das Land zu befreien. Man durchquert Wälder, Moore, Dörfer und Burgen, durchsucht Hütten nach besseren Schwertern (bis zum Runic Greatsword), Schilden, Gold und Tränken, jagt Hirsche und Wildschweine für Nahrung, trinkt an Brunnen und stärkt sich an Runenschreinen. Ziel ist der Schlüssel zur Ironwood-Burg, den man in der Sunken Swamp Hut nach dem Sieg über den Banditenwächter aus einer Truhe holt.\n\nBenötigt einen C64 (PAL oder NTSC) mit 1541-kompatiblem Laufwerk; läuft auch auf dem C64 Ultimate, C64 Mini/Maxi und in VICE. Die Diskette lädt Teile nach; starten mit LOAD\"*\",8,1 und RUN. Daneben gibt es eine Einzeldatei-PRG-Fassung ohne Disk. Englisch, Tastatur oder Joystick. Laut Autor nur in VICE getestet, nicht an Originalhardware.",
+  "texts": {
+    "de": "Knight Quest („The Chronicle of Valoria“) ist ein Abenteuer in isometrischer 2:1-Ansicht. Im Königreich Valoria hat der Tyrann Lord Ironwood die östliche Zitadelle besetzt; Banditen, Wölfe und königliche Wachen patrouillieren auf Straßen und Pfaden. Als Sir Cedric zieht man vom Dorf Stonebrook aus, um das Land zu befreien. Man durchquert Wälder, Moore, Dörfer und Burgen, durchsucht Hütten nach besseren Schwertern (bis zum Runic Greatsword), Schilden, Gold und Tränken, jagt Hirsche und Wildschweine für Nahrung, trinkt an Brunnen und stärkt sich an Runenschreinen. Ziel ist der Schlüssel zur Ironwood-Burg, den man in der Sunken Swamp Hut nach dem Sieg über den Banditenwächter aus einer Truhe holt.\n\nBenötigt einen C64 (PAL oder NTSC) mit 1541-kompatiblem Laufwerk; läuft auch auf dem C64 Ultimate, C64 Mini/Maxi und in VICE. Die Diskette lädt Teile nach; starten mit LOAD\"*\",8,1 und RUN. Daneben gibt es eine Einzeldatei-PRG-Fassung ohne Disk. Englisch, Tastatur oder Joystick. Laut Autor nur in VICE getestet, nicht an Originalhardware.",
+    "en": "Knight Quest (\"The Chronicle of Valoria\") is an adventure in 2:1 isometric view. In the kingdom of Valoria the tyrant Lord Ironwood has usurped the eastern citadel; bandits, wolves and royal guards patrol the roads and paths. As Sir Cedric you set out from the village of Stonebrook to liberate the kingdom. You cross forests, marshes, villages and castles, search huts for better swords (up to the Runic Greatsword), shields, gold and potions, hunt deer and wild boars for food, drink at wells and restore strength at rune shrines. The goal is the Ironwood Castle Key, taken from a chest in the Sunken Swamp Hut after defeating the bandit guardian.\n\nRequires a C64 (PAL or NTSC) with a 1541-compatible drive; also runs on the C64 Ultimate, C64 Mini/Maxi and in VICE. The disk is multi-load; start with LOAD\"*\",8,1 and RUN. A single-file PRG version without a disk is also provided. English; keyboard or joystick. According to the author tested only in VICE, not on original hardware."
+  },
+  "images": {
+    "ss": "images/35/35ef1d0445b8a5fd8d67daed1026952be2ddd338.png",
+    "sstitle": "images/fb/fbf4c6a1612e54082ab58a72e5612ee7dcd71d87.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

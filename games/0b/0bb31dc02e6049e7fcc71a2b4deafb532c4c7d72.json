@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0bb31dc02e6049e7fcc71a2b4deafb532c4c7d72",
+  "md5": "cca19e8bcbc986ac4f1dc51a46555314",
+  "crc32": "c79e1f33",
+  "size": 50212,
+  "format": "PRG",
+  "files": [
+    "beltrunner.prg"
+  ],
+  "title": "Beltrunner",
+  "year": "2026",
+  "publisher": "drmortalwombat",
+  "developer": "drmortalwombat",
+  "genres": [
+    "Action",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraumspiel im Jahr 2773: Ein verrückt gewordener Sonnenstern bestrahlt die inneren Planeten, die Menschheit lebt im Asteroidengürtel, wo mehrere Fraktionen um die Vorherrschaft kämpfen. Man ist der jüngste Spross einer Familie von „Rock Hoppern“, die als Frachtfahrer oder Söldner in den billigen Sektoren arbeitet. Ein Hinweis, dass Außerirdische die Sonne absichtlich an ihre Grenzen treiben, führt zu einer Reise zum geheimnisvollen Asteroiden gegenüber auf der galaktischen Ebene.\n\nNur für PAL-C64 ausgelegt; zum Speichern wird ein echtes 1541-Laufwerk oder echte Laufwerksemulation benötigt. Musik: Crisps.",
+  "texts": {
+    "de": "Weltraumspiel im Jahr 2773: Ein verrückt gewordener Sonnenstern bestrahlt die inneren Planeten, die Menschheit lebt im Asteroidengürtel, wo mehrere Fraktionen um die Vorherrschaft kämpfen. Man ist der jüngste Spross einer Familie von „Rock Hoppern“, die als Frachtfahrer oder Söldner in den billigen Sektoren arbeitet. Ein Hinweis, dass Außerirdische die Sonne absichtlich an ihre Grenzen treiben, führt zu einer Reise zum geheimnisvollen Asteroiden gegenüber auf der galaktischen Ebene.\n\nNur für PAL-C64 ausgelegt; zum Speichern wird ein echtes 1541-Laufwerk oder echte Laufwerksemulation benötigt. Musik: Crisps.",
+    "en": "A space game set in the year 2773: a sun gone mad bombards the inner planets, and humanity has settled in the asteroid belt, where several factions battle for supremacy. You are the youngest offspring of a family of rock hoppers who work as freight haulers or mercenaries in the cheap sectors. Information that aliens are deliberately pushing the sun to its limits sets you on a journey to the mysterious asteroid at 180 degrees of the galactic plane.\n\nDesigned for the PAL C64 only; saving requires a real 1541 or true drive emulation. Music: Crisps."
+  },
+  "images": {
+    "ss": "images/08/08e141410408f441f11910e69e81bd4670d9c9d7.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

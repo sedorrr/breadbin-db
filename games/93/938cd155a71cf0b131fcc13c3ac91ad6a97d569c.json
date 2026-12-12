@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "938cd155a71cf0b131fcc13c3ac91ad6a97d569c",
+  "md5": "5e34a6cfd469fcd9ae6e1b7748bada2a",
+  "crc32": "b43b19a5",
+  "size": 328384,
+  "format": "CRT",
+  "files": [
+    "World Fighter 3D TURBO.crt"
+  ],
+  "title": "World Fighter 3D Turbo",
+  "year": "2026",
+  "publisher": "Technician Ted",
+  "developer": "Technician Ted (Ted Soft)",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/89/893b54f326e4c5d9dd43dbc704e83d9bed184e0c.png"
+  },
+  "texts": {
+    "de": "Boxkampf-Spiel aus der Ich-Perspektive im Stil von Punch-Out: Auf einer Weltreise tritt der Spieler gegen vierzehn Kämpfer in vierzehn Städten an, zuletzt gegen den Großmeister. Man sieht das Gesicht des Gegners vor sich, liest dessen Ansatz („Tell“) vor dem Angriff, hält die passende Deckung (hoch, tief, seitlich, Diagonalen) und kontert. Acht Richtungen ergeben Jabs, Haken, Aufwärtshaken, Fronttritte und Beinfeger. Ein Kampf läuft über Energieleisten; zwei gewonnene Runden gewinnen den Kampf, bei Zeitablauf zählt die höhere Restenergie.\n\nDazu kommen Karte mit fliegendem Flugzeug, animierte Hintergründe, 14 SID-Titelmelodien, die Optionen Schwierigkeit, „Tell“-Blinken, Musik, Tempo (Normal oder Turbo, 25 % schneller) sowie ein Trainingsmodus. Der Spielstand der Tour wird im Flash des Moduls gespeichert und kann nach dem Einschalten fortgesetzt werden.\n\nTechnisches: EasyFlash-Modul, PAL, Joystick in Port 2 oder QAOP/Leertaste, F1 = Pause.\n\nEntwicklung: Ted Soft 2026",
+    "en": "First-person boxing game in the style of Punch-Out: on a world tour the player faces fourteen fighters in fourteen cities, finishing with the Grandmaster. The opponent's face fills the screen; the player reads his tell before the attack, holds the matching guard (high, low, sides, diagonals) and counters. Eight directions give jabs, hooks, uppercuts, front kicks and leg sweeps. Fights are decided by energy bars; two rounds won take the match, and if the clock runs out the higher remaining energy wins.\n\nFeatures include a map with a flying plane, animated backdrops, 14 SID tunes, options for difficulty, tell flash, music and speed (Normal or Turbo, 25 % faster) and a training mode. The tour progress is saved to the cartridge's flash and can be resumed after power-up.\n\nTechnical: EasyFlash cartridge, PAL, joystick in port 2 or QAOP/Space, F1 pauses.\n\nDevelopment: Ted Soft 2026"
+  },
+  "synopsis": "Boxkampf-Spiel aus der Ich-Perspektive im Stil von Punch-Out: Auf einer Weltreise tritt der Spieler gegen vierzehn Kämpfer in vierzehn Städten an, zuletzt gegen den Großmeister. Man sieht das Gesicht des Gegners vor sich, liest dessen Ansatz („Tell“) vor dem Angriff, hält die passende Deckung (hoch, tief, seitlich, Diagonalen) und kontert. Acht Richtungen ergeben Jabs, Haken, Aufwärtshaken, Fronttritte und Beinfeger. Ein Kampf läuft über Energieleisten; zwei gewonnene Runden gewinnen den Kampf, bei Zeitablauf zählt die höhere Restenergie.\n\nDazu kommen Karte mit fliegendem Flugzeug, animierte Hintergründe, 14 SID-Titelmelodien, die Optionen Schwierigkeit, „Tell“-Blinken, Musik, Tempo (Normal oder Turbo, 25 % schneller) sowie ein Trainingsmodus. Der Spielstand der Tour wird im Flash des Moduls gespeichert und kann nach dem Einschalten fortgesetzt werden.\n\nTechnisches: EasyFlash-Modul, PAL, Joystick in Port 2 oder QAOP/Leertaste, F1 = Pause.\n\nEntwicklung: Ted Soft 2026",
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

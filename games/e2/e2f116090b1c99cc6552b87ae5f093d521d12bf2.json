@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e2f116090b1c99cc6552b87ae5f093d521d12bf2",
+  "md5": "a991e81bdcd9a87c885908af022659e1",
+  "crc32": "32a7038e",
+  "size": 31233,
+  "format": "PRG",
+  "files": [
+    "dicedelver.prg"
+  ],
+  "title": "Dice Delver",
+  "year": "2026",
+  "publisher": "Gheezer",
+  "developer": "Gheezer",
+  "genres": [
+    "Rollenspiele",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Würfel-Dungeon-Crawler: Jeder Kampf besteht aus wenigen Würfen. Der Spieler hält die gewünschten Seiten fest, würfelt den Rest neu und schlägt dann zu. Schwerter treffen, Schilde blocken, Sterne heilen, Totenköpfe schaden einem selbst. Vier Dungeons mit zusammen 32 Ebenen und verzweigten Karten führen über Kämpfe, Elite-Gegner, Schreine und Truhen (manche beißen zurück) zu je einem Boss: Würfel-Lich, Würfel-Wyrm, Kraken und zum Schluss der Würfel-Lord.\n\nVierzehn Gegnerarten stören die Würfel auf eigene Weise (verfluchen Seiten, frieren sie ein, verknoten zwei Würfel, rauben Seiten oder verbannen einen Würfel). Mit Belohnungen werden Würfelseiten verbessert; es gibt Sonderwürfel (Gold zählt doppelt, Glas dreifach, kann aber zerbrechen, gezinkte Würfel würfeln Pech neu) und Aufstiegswahlen zwischen den Dungeons. Elite-Gegner geben einen fünften Würfel.\n\nSteuerung: Joystick in Port 2; M schaltet Musik und Ton um (SID). Läuft als einzelne PRG-Datei.\n\nCode/Umsetzung: Gheezer",
+  "texts": {
+    "de": "Würfel-Dungeon-Crawler: Jeder Kampf besteht aus wenigen Würfen. Der Spieler hält die gewünschten Seiten fest, würfelt den Rest neu und schlägt dann zu. Schwerter treffen, Schilde blocken, Sterne heilen, Totenköpfe schaden einem selbst. Vier Dungeons mit zusammen 32 Ebenen und verzweigten Karten führen über Kämpfe, Elite-Gegner, Schreine und Truhen (manche beißen zurück) zu je einem Boss: Würfel-Lich, Würfel-Wyrm, Kraken und zum Schluss der Würfel-Lord.\n\nVierzehn Gegnerarten stören die Würfel auf eigene Weise (verfluchen Seiten, frieren sie ein, verknoten zwei Würfel, rauben Seiten oder verbannen einen Würfel). Mit Belohnungen werden Würfelseiten verbessert; es gibt Sonderwürfel (Gold zählt doppelt, Glas dreifach, kann aber zerbrechen, gezinkte Würfel würfeln Pech neu) und Aufstiegswahlen zwischen den Dungeons. Elite-Gegner geben einen fünften Würfel.\n\nSteuerung: Joystick in Port 2; M schaltet Musik und Ton um (SID). Läuft als einzelne PRG-Datei.\n\nCode/Umsetzung: Gheezer",
+    "en": "Dice-rolling dungeon crawler: every fight is a few rolls. The player holds the faces they want, rerolls the rest and then strikes. Swords hit, shields block, stars heal and skulls hurt the player. Four dungeons with 32 depths in total and branching maps lead through fights, elites, shrines and chests (some bite back) to a boss in each: the Dice Lich, the Dice Wyrm, the Kraken and finally the Dice Lord.\n\nFourteen kinds of foe interfere with the dice in their own ways (cursing faces, freezing them, tangling two dice, stealing faces or banishing a die). Rewards upgrade dice faces; there are special dice (gold counts double, glass counts triple but may shatter, loaded dice reroll bad luck) and level-up choices between dungeons. Elites grant a fifth die.\n\nControls: joystick in port 2; M toggles music and sound (SID). Comes as a single PRG file.\n\nCode/implementation: Gheezer"
+  },
+  "images": {
+    "ss": "images/57/57fa83d4a203c6ed17fe4dc2c6bfdbac0858e89e.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

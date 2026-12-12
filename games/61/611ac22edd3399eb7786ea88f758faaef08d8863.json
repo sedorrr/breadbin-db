@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "611ac22edd3399eb7786ea88f758faaef08d8863",
+  "md5": "2e866f1f0eaceefa68e728795cd7b9b4",
+  "crc32": "fccd3727",
+  "size": 65728,
+  "format": "CRT",
+  "files": [
+    "planetcommand_gaiden.crt"
+  ],
+  "title": "Planet Command Gaiden",
+  "year": "2026",
+  "publisher": "Technician Ted",
+  "developer": "Technician Ted (Ted Soft)",
+  "genres": [
+    "Arcade",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Missile-Command-Variante: Statt aus einem Bunker am unteren Bildrand verteidigt der Spieler mit einer Raketenplattform, die um den Planeten kreist und nach außen feuert. Es gilt, die acht Städte jedes Planeten durch fünf Angriffswellen und einen Boss zu verteidigen, von der Erde bis zum Merkur, dann folgt ein letztes Gefecht gegen die Sonne; danach beginnt das Spiel erneut, schneller. Jeder Planet hat eigene Geschosse und ein anderes Steuerverhalten der Plattform (z. B. Jupiters sich teilende Raketen).\n\nFeuer startet eine Rakete, ein zweiter Druck zündet sie vorzeitig, Explosionen lösen Ketten aus. Es gibt drei Smart Bombs zu Beginn (weitere durch Abschuss zufälliger Mutterschiffe), bis zu drei Continues, Bonusstädte alle 10.000 Punkte, Bonus für perfekte Wellen und eine Hall of Fame. Die Option „Temporal Corridor“ hilft in der Not.\n\nTechnisches: PAL. Joystick in Port 2 oder Tastatur (O/P oder Z/X drehen, Leertaste/Return feuert, Q Smart Bomb, T Zeitkorridor, F1 Pause). Beiliegend als D64 (Hall of Fame wird auf der Diskette gespeichert), als Magic-Desk-Modul (64 KB) und als PRG. Teil der Sammlung „Arcade Classics Reimagined Vol 03“.\n\nEntwicklung: Ted Soft 2026",
+  "texts": {
+    "de": "Missile-Command-Variante: Statt aus einem Bunker am unteren Bildrand verteidigt der Spieler mit einer Raketenplattform, die um den Planeten kreist und nach außen feuert. Es gilt, die acht Städte jedes Planeten durch fünf Angriffswellen und einen Boss zu verteidigen, von der Erde bis zum Merkur, dann folgt ein letztes Gefecht gegen die Sonne; danach beginnt das Spiel erneut, schneller. Jeder Planet hat eigene Geschosse und ein anderes Steuerverhalten der Plattform (z. B. Jupiters sich teilende Raketen).\n\nFeuer startet eine Rakete, ein zweiter Druck zündet sie vorzeitig, Explosionen lösen Ketten aus. Es gibt drei Smart Bombs zu Beginn (weitere durch Abschuss zufälliger Mutterschiffe), bis zu drei Continues, Bonusstädte alle 10.000 Punkte, Bonus für perfekte Wellen und eine Hall of Fame. Die Option „Temporal Corridor“ hilft in der Not.\n\nTechnisches: PAL. Joystick in Port 2 oder Tastatur (O/P oder Z/X drehen, Leertaste/Return feuert, Q Smart Bomb, T Zeitkorridor, F1 Pause). Beiliegend als D64 (Hall of Fame wird auf der Diskette gespeichert), als Magic-Desk-Modul (64 KB) und als PRG. Teil der Sammlung „Arcade Classics Reimagined Vol 03“.\n\nEntwicklung: Ted Soft 2026",
+    "en": "A Missile Command variant: instead of a bunker at the bottom of the screen, the player controls a missile platform that orbits the planet and fires outwards. The aim is to defend each planet's eight cities through five waves and a boss, from Earth out to Mercury, followed by a last stand against the Sun; then the game loops, faster. Every planet has its own projectiles and the platform handles differently on each (Jupiter's missiles split, for example).\n\nFire launches a missile, a second press detonates it early, and blasts set off chains. The player starts with three smart bombs (more come from shooting down random motherships), up to three continues, bonus cities every 10,000 points, a bonus for perfect waves and a Hall of Fame. A \"temporal corridor\" helps when nearly dead.\n\nTechnical: PAL. Joystick in port 2 or keyboard (O/P or Z/X spin, Space/Return fire, Q smart bomb, T temporal corridor, F1 pause). Included as a D64 (Hall of Fame saved to the disk), a Magic Desk cartridge (64 KB) and a PRG. Part of the release \"Arcade Classics Reimagined Vol 03\".\n\nDevelopment: Ted Soft 2026"
+  },
+  "images": {
+    "ss": "images/3c/3cc3606030a3d96734e44b8c3602bdfb6659c732.png",
+    "sstitle": "images/49/495c072d95a501e6ae4789d1054e76d5df6098ed.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

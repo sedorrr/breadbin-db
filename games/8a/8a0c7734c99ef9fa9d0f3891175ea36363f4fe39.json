@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8a0c7734c99ef9fa9d0f3891175ea36363f4fe39",
+  "md5": "2b51777ab6fd91661bdf7d15b37b275c",
+  "crc32": "a30d094b",
+  "size": 19261,
+  "format": "PRG",
+  "files": [
+    "ai-inkspire+.prg"
+  ],
+  "title": "InkSpire +",
+  "year": "2026",
+  "publisher": "Gheezer",
+  "developer": "Gheezer",
+  "genres": [
+    "Action",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Isometrisches Action-Dungeon-Spiel: Lebendige Tinte hat einen alten Turm überflutet, und der Spieler muss sich durch zwölf Etagen in vier Abschnitten (Keller, Bibliothek, Gießerei, Turmspitze) nach oben kämpfen. Auf jeder Etage gilt es, drei Siegel zu brechen, um die Treppe zu öffnen. Die Räume sind handgebaut, werden aber bei jedem Spiel neu gemischt und gespiegelt, sodass jeder Durchgang anders aussieht.\n\nGegner holen vor dem Angriff aus und lassen sich ausweichen oder unterbrechen; es gibt Wanderer, Verfolger, Tintenspucker und Wächter, dazu je einen Tintenbestien-Boss am Ende eines Abschnitts. Auf jeder Etage wartet ein Laden (Tränke, Schlüssel, Verbesserungen, Überraschungsbeutel), außerdem acht Relikte, Schatzräume und eine Minikarte. Nach jedem Boss gibt es ein Passwort zum Weiterspielen. Steuerung: Joystick in Port 2 (Feuer = Schlag, Feuer halten = Trank, Doppeltippen = Ausweichsprung), M schaltet die Musik, Leertaste = Pause. Läuft als einzelne PRG-Datei.\n\nCode, Grafik und Musik: Gheezer (6502-Assembler, CBM prg Studio)\n\nCrack von AIliens, 9. Dezember 2026 (Kennung +, mit AIliens-Intro). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Isometrisches Action-Dungeon-Spiel: Lebendige Tinte hat einen alten Turm überflutet, und der Spieler muss sich durch zwölf Etagen in vier Abschnitten (Keller, Bibliothek, Gießerei, Turmspitze) nach oben kämpfen. Auf jeder Etage gilt es, drei Siegel zu brechen, um die Treppe zu öffnen. Die Räume sind handgebaut, werden aber bei jedem Spiel neu gemischt und gespiegelt, sodass jeder Durchgang anders aussieht.\n\nGegner holen vor dem Angriff aus und lassen sich ausweichen oder unterbrechen; es gibt Wanderer, Verfolger, Tintenspucker und Wächter, dazu je einen Tintenbestien-Boss am Ende eines Abschnitts. Auf jeder Etage wartet ein Laden (Tränke, Schlüssel, Verbesserungen, Überraschungsbeutel), außerdem acht Relikte, Schatzräume und eine Minikarte. Nach jedem Boss gibt es ein Passwort zum Weiterspielen. Steuerung: Joystick in Port 2 (Feuer = Schlag, Feuer halten = Trank, Doppeltippen = Ausweichsprung), M schaltet die Musik, Leertaste = Pause. Läuft als einzelne PRG-Datei.\n\nCode, Grafik und Musik: Gheezer (6502-Assembler, CBM prg Studio)\n\nCrack von AIliens, 9. Dezember 2026 (Kennung +, mit AIliens-Intro). Das Original ist ebenfalls in der Datenbank.",
+    "en": "Isometric action dungeon crawler: living ink has flooded an old tower, and the player has to fight upward through twelve floors in four bands (Cellar, Library, Foundry, Spire). Each floor requires breaking three seals to open the stairs. The rooms are hand-made but shuffled and mirrored at the start of every game, so each climb looks different.\n\nEnemies wind up before attacking, so they can be dodged or interrupted; the foes are wanderers, chasers, ink-spitting shooters and sentinels, with an Ink Beast boss at the end of each band. Every floor has a shop (potions, keys, upgrades, a mystery bag), plus eight relics, treasure rooms and a minimap. A password is given after each boss to resume from the start of a band. Controls: joystick in port 2 (fire = strike, hold fire = potion, double-tap = dash), M toggles music, Space pauses. Comes as a single PRG file.\n\nCode, graphics and music: Gheezer (6502 assembly, CBM prg Studio)\n\nCrack by AIliens, 9 December 2026 (tag +, with AIliens intro). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/33/33cebaf9279f33ad6d4450f95b9eb90eeca5d624.png",
+    "sstitle": "images/d8/d8acc62d38371f848995ff3a847e934181c9293c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "80bd1a6f6157feb77a4d59065f8f5a49dc58d886",
+  "md5": "457e41e8051b5323721b8176f27114e9",
+  "crc32": "486a12f0",
+  "size": 61142,
+  "format": "PRG",
+  "files": [
+    "mrpotato.prg"
+  ],
+  "title": "Mr Potato in Potatoland",
+  "year": "2026",
+  "publisher": "Crazy duck games",
+  "developer": "Crazy duck games",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Plattformspiel: Mr. Potatos Frau wurde entführt, und er muss sie in vier eigenständigen Levels befreien. In jedem Level gilt es, besessenen Kochmützen auszuweichen, den Schlüssel zu holen und durch die Tür zu verlassen. Jedes Level hat sein eigenes Musikstück. Der Entwickler beschreibt das Spiel als schwierig; getestet wurde es mit dem Emulator CCS64.\n\nTechnisches: einzelne PRG-Datei.\n\nEntwicklung: Crazy duck games",
+  "texts": {
+    "de": "Plattformspiel: Mr. Potatos Frau wurde entführt, und er muss sie in vier eigenständigen Levels befreien. In jedem Level gilt es, besessenen Kochmützen auszuweichen, den Schlüssel zu holen und durch die Tür zu verlassen. Jedes Level hat sein eigenes Musikstück. Der Entwickler beschreibt das Spiel als schwierig; getestet wurde es mit dem Emulator CCS64.\n\nTechnisches: einzelne PRG-Datei.\n\nEntwicklung: Crazy duck games",
+    "en": "Platformer: Mr. Potato's wife has been abducted, and he has to rescue her across four individual levels. In each level the task is to evade possessed cooking hats, get the key and leave through the door. Every level has its own music track. The developer lists the game as difficult; it was tested with the CCS64 emulator.\n\nTechnical: single PRG file.\n\nDevelopment: Crazy duck games"
+  },
+  "images": {
+    "ss": "images/27/270235af6f1c0475e8a5345e7115d4830b7a950a.png",
+    "sstitle": "images/4e/4ec47db237a92b1ca019c6eb9070cb72d4f41906.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4e9f3a66b0976163c83e13de61fecc9363dfdd96",
+  "md5": "88484fd55e0a0046cd3b1ede1bbdff9c",
+  "crc32": "4084f1ef",
+  "size": 993232,
+  "format": "CRT",
+  "files": [
+    "Der Schatz des verlorenen Tempels (EasyFlash-Modul).crt"
+  ],
+  "title": "The Treasure of the Lost Temple",
+  "year": "2026",
+  "publisher": "Commodore 64 Mania",
+  "developer": "Commodore 64 Mania",
+  "genres": [
+    "Abenteuer",
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Spielbuch für den C64 im Geist der „Fighting Fantasy“-Bücher. Hoch in den Vashar-Bergen liegt der Verlorene Tempel des Zauberers Zalthaar, der dort einen unermesslichen Schatz hütet; mehrere frühere Abenteurer sind nicht zurückgekehrt, nun versucht man selbst sein Glück. Über 500 Abschnitte in vier Kapiteln mit mehreren Enden, über 150 Illustrationen, eigener Held mit Punkten auf Gewandtheit, Ausdauer und Glück, Kämpfe und Glückstests mit animierten Würfeln, Wandermonster, Tränke, Mahlzeiten und Gold, vier Schwierigkeitsgrade, SID-Musik und eine Bildergalerie nach dem Durchspielen.\n\nEasyFlash-Modul (.crt), PAL; Spielstände am Kapitelanfang automatisch sowie jederzeit im Modul oder auf einer Diskette in Laufwerk 8. Die Fassungen gibt es auf Englisch, Französisch, Deutsch, Italienisch und Spanisch; hier liegen die englische und die deutsche Fassung vor (Der Schatz des verlorenen Tempels).",
+  "texts": {
+    "de": "Spielbuch für den C64 im Geist der „Fighting Fantasy“-Bücher. Hoch in den Vashar-Bergen liegt der Verlorene Tempel des Zauberers Zalthaar, der dort einen unermesslichen Schatz hütet; mehrere frühere Abenteurer sind nicht zurückgekehrt, nun versucht man selbst sein Glück. Über 500 Abschnitte in vier Kapiteln mit mehreren Enden, über 150 Illustrationen, eigener Held mit Punkten auf Gewandtheit, Ausdauer und Glück, Kämpfe und Glückstests mit animierten Würfeln, Wandermonster, Tränke, Mahlzeiten und Gold, vier Schwierigkeitsgrade, SID-Musik und eine Bildergalerie nach dem Durchspielen.\n\nEasyFlash-Modul (.crt), PAL; Spielstände am Kapitelanfang automatisch sowie jederzeit im Modul oder auf einer Diskette in Laufwerk 8. Die Fassungen gibt es auf Englisch, Französisch, Deutsch, Italienisch und Spanisch; hier liegen die englische und die deutsche Fassung vor (Der Schatz des verlorenen Tempels).",
+    "en": "A gamebook for the C64 in the spirit of the Fighting Fantasy books. Deep in the Vashar Mountains lies the Lost Temple of the sorcerer Zalthaar, who guards a countless treasure there; several earlier adventurers never returned, and now it is your turn. More than 500 sections in four chapters with several endings, over 150 illustrations, building your own hero by sharing points between Skill, Stamina and Luck, combat and luck tests with animated dice, wandering monsters, potions, meals and gold, four difficulty levels, SID music and an image gallery unlocked after completing the adventure.\n\nEasyFlash cartridge (.crt), PAL; the game saves automatically at the start of each chapter and at any time in the cartridge or on a disk in drive 8. The game exists in English, French, German, Italian and Spanish; the English and the German version (Der Schatz des verlorenen Tempels) are included here."
+  },
+  "images": {
+    "sstitle": "images/11/11f3a41c99e61da984488f0ac0ef63114a2b8888.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

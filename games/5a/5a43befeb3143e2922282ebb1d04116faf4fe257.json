@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5a43befeb3143e2922282ebb1d04116faf4fe257",
+  "md5": "274c0290a93a474b6c5012bc67decc2a",
+  "crc32": "364dc680",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Laika_1985.d64"
+  ],
+  "title": "Laika",
+  "year": "1985",
+  "publisher": "Luigi Recanatese",
+  "developer": "Luigi Recanatese",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Laika ist ein einfaches Snake-Spiel und das erste Spiel, das Luigi Recanatese um 1985 für den C64 schrieb; er hat es im Dezember 2026 auf itch.io veröffentlicht. Anders als bei sonstigen Snake-Spielen gibt es zwei Arten von Schwanz: Der Bauch wird länger, wenn man die Punkte frisst, und der Schwanz wird mit der Zeit schmaler.",
+  "texts": {
+    "de": "Laika ist ein einfaches Snake-Spiel und das erste Spiel, das Luigi Recanatese um 1985 für den C64 schrieb; er hat es im Dezember 2026 auf itch.io veröffentlicht. Anders als bei sonstigen Snake-Spielen gibt es zwei Arten von Schwanz: Der Bauch wird länger, wenn man die Punkte frisst, und der Schwanz wird mit der Zeit schmaler.",
+    "en": "Laika is a simple snake-style game and the first game Luigi Recanatese wrote for the C64, around 1985; he published it on itch.io in December 2026. Unlike other snake games it has two kinds of tail: the belly grows longer each time you eat the dots, and the tail narrows over time."
+  },
+  "images": {
+    "sstitle": "images/21/218a6d86004b017af1bf3adf91cf524403414dab.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

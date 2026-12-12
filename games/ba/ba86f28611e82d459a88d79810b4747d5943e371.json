@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ba86f28611e82d459a88d79810b4747d5943e371",
+  "md5": "7439f4badbcab22e795dc32b2622e8e2",
+  "crc32": "7e46e384",
+  "size": 1017856,
+  "format": "CRT",
+  "files": [
+    "LOTW.crt"
+  ],
+  "title": "La Ley del Oeste (La Llei de l'Oest) – Edición 40.º aniversario",
+  "year": "2026",
+  "publisher": "Commodore Plus",
+  "developer": "Commodore Plus (Original: Alan Miller)",
+  "genres": [
+    "Abenteuer",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Jubiläumsfassung zum 40. Jahrestag der spanischen Ausgabe von „Law of the West“ (Accolade, USA Mitte 1985; Code Alan Miller, Grafik Mimi Doggett, Musik Ed Bogas; in Spanien 1986 von Compulogical vertrieben). Im Wildwest-Städtchen Gold Gulch muss man als Sheriff einen Tag überstehen, mit elf Figuren sprechen oder handeln und den Frieden wahren; am Ende zeigt eine Statistik Ergebnis und Punktzahl.\n\nDas CRT-Modul enthält drei Textfassungen: die ursprüngliche spanische Übersetzung von 1986 samt ihren Fehlern, eine 2026 überarbeitete spanische Fassung mit korrigierten und ergänzten Dialogen sowie eine daraus abgeleitete katalanische Fassung (ohne Akzente wegen der Programmgrenzen). Neu ist außerdem, dass nach einer Partie ohne Neustart weitergespielt werden kann und die Höchstpunktzahl im Speicher bleibt.",
+  "texts": {
+    "de": "Jubiläumsfassung zum 40. Jahrestag der spanischen Ausgabe von „Law of the West“ (Accolade, USA Mitte 1985; Code Alan Miller, Grafik Mimi Doggett, Musik Ed Bogas; in Spanien 1986 von Compulogical vertrieben). Im Wildwest-Städtchen Gold Gulch muss man als Sheriff einen Tag überstehen, mit elf Figuren sprechen oder handeln und den Frieden wahren; am Ende zeigt eine Statistik Ergebnis und Punktzahl.\n\nDas CRT-Modul enthält drei Textfassungen: die ursprüngliche spanische Übersetzung von 1986 samt ihren Fehlern, eine 2026 überarbeitete spanische Fassung mit korrigierten und ergänzten Dialogen sowie eine daraus abgeleitete katalanische Fassung (ohne Akzente wegen der Programmgrenzen). Neu ist außerdem, dass nach einer Partie ohne Neustart weitergespielt werden kann und die Höchstpunktzahl im Speicher bleibt.",
+    "en": "Anniversary edition marking 40 years since the Spanish release of \"Law of the West\" (Accolade, US mid-1985; code by Alan Miller, graphics by Mimi Doggett, music by Ed Bogas; distributed in Spain in 1986 by Compulogical). In the Wild West town of Gold Gulch you play the sheriff who has to survive one day, talking or acting with eleven characters to keep the peace; a statistics screen at the end shows your result and score.\n\nThe CRT cartridge contains three text versions: the original 1986 Spanish translation including its errors, a 2026 revised Spanish version with corrected and extended dialogue, and a Catalan version derived from it (without accents due to program limits). New is also that you can start another game after finishing one without restarting, with the high score kept in memory."
+  },
+  "images": {
+    "ss": "images/0f/0fd4b6dc3acf1b8fedf5c53db8fc5310f77822cc.png",
+    "sstitle": "images/7d/7d0a0e0becfefd6bbc7ddb1d521ce38e66b359d8.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

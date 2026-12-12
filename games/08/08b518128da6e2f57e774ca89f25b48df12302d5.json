@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "08b518128da6e2f57e774ca89f25b48df12302d5",
+  "md5": "2979870e9a5cb6a13fc49e3b711e3042",
+  "crc32": "dc9690e3",
+  "size": 32896,
+  "format": "CRT",
+  "files": [
+    "isolate.crt"
+  ],
+  "title": "Isolate!",
+  "year": "2026",
+  "publisher": "mermik",
+  "developer": "Miklos Merenyi",
+  "genres": [
+    "Strategie",
+    "Brettspiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Isolate! ist ein rundenbasiertes Strategiespiel für zwei Frösche („Ember“ und „Tide“) auf einem Teich mit Seerosenblättern, die nach und nach versinken. Man hüpft mit seinem Frosch auf ein benachbartes Blatt, gerade oder diagonal; wer sich nicht mehr bewegen kann, verliert. Zu Beginn wählen beide Spieler ein Startblatt. Das Spiel ist lose an „Isola“ angelehnt. Es gibt zwei Regeln: „No way back“ (das verlassene Blatt versinkt) und „Isola“ (das Blatt bleibt, dafür versenkt man nach jedem Zug ein beliebiges leeres Blatt, um den Gegner einzuschließen).\n\nGespielt wird zu zweit (jeweils mit eigenem Joystick oder eigenen Tasten) oder gegen den Computer in drei Stärken (Calm, Choppy, Storm; die Suche ist in 6502-Assembler geschrieben, Storm denkt etwa zehn Sekunden voraus). Spielfelder 6×8, 7×7 oder 8×8, voll oder mit zufälligen Lücken; Wahl, wer beginnt (Spieler, Computer, Münzwurf); SID-Musik (eine Polka) und Effekte; Demospiel nach 30 Sekunden im Menü. Läuft auf PAL und NTSC. Ember: Joystick Port 2 oder WASD, Feuer/Leertaste; Tide: Joystick Port 1 oder IJKL/Cursor, Feuer/Return. Als D64, CRT und PRG, Version 1.1.0 (10.12.2026; erste Fassung 1.0.0 vom 28.11.2026). Der Titel erschien zuvor als Handy-Spiel.\n\nSpieldesign: Miklos Merenyi",
+  "texts": {
+    "de": "Isolate! ist ein rundenbasiertes Strategiespiel für zwei Frösche („Ember“ und „Tide“) auf einem Teich mit Seerosenblättern, die nach und nach versinken. Man hüpft mit seinem Frosch auf ein benachbartes Blatt, gerade oder diagonal; wer sich nicht mehr bewegen kann, verliert. Zu Beginn wählen beide Spieler ein Startblatt. Das Spiel ist lose an „Isola“ angelehnt. Es gibt zwei Regeln: „No way back“ (das verlassene Blatt versinkt) und „Isola“ (das Blatt bleibt, dafür versenkt man nach jedem Zug ein beliebiges leeres Blatt, um den Gegner einzuschließen).\n\nGespielt wird zu zweit (jeweils mit eigenem Joystick oder eigenen Tasten) oder gegen den Computer in drei Stärken (Calm, Choppy, Storm; die Suche ist in 6502-Assembler geschrieben, Storm denkt etwa zehn Sekunden voraus). Spielfelder 6×8, 7×7 oder 8×8, voll oder mit zufälligen Lücken; Wahl, wer beginnt (Spieler, Computer, Münzwurf); SID-Musik (eine Polka) und Effekte; Demospiel nach 30 Sekunden im Menü. Läuft auf PAL und NTSC. Ember: Joystick Port 2 oder WASD, Feuer/Leertaste; Tide: Joystick Port 1 oder IJKL/Cursor, Feuer/Return. Als D64, CRT und PRG, Version 1.1.0 (10.12.2026; erste Fassung 1.0.0 vom 28.11.2026). Der Titel erschien zuvor als Handy-Spiel.\n\nSpieldesign: Miklos Merenyi",
+    "en": "Isolate! is a turn-based strategy game for two frogs (\"Ember\" and \"Tide\") on a pond whose lily pads gradually sink. On your turn you hop your frog to a neighbouring pad, straight or diagonal; a frog with nowhere left to hop loses. At the start both players choose a starting pad. The game is loosely based on \"Isola\". There are two rule sets: \"No way back\" (the pad you leave sinks) and \"Isola\" (the pad stays, but after each hop you sink any empty pad to fence your opponent in).\n\nIt is played by two players (each with their own joystick or keys) or against the computer at three strengths (Calm, Choppy, Storm; the search is written in 6502 assembly, Storm thinks ahead for about ten seconds). Boards of 6x8, 7x7 or 8x8 pads, full or with random gaps; choice of who starts (player, computer, coin toss); SID music (a polka) and effects; a demo game after 30 seconds in the menu. Runs on PAL and NTSC. Ember: joystick port 2 or WASD, fire/space; Tide: joystick port 1 or IJKL/cursor keys, fire/Return. Available as D64, CRT and PRG, version 1.1.0 (10 Dec 2026; first version 1.0.0 of 28 Nov 2026). The title previously appeared as a phone game.\n\nGame design: Miklos Merenyi"
+  },
+  "images": {
+    "ss": "images/1d/1db76540f7533414749046bdefa9884bd6f4a106.png",
+    "sstitle": "images/21/2122990863611af28d325639afc4361064453728.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

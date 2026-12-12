@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "dd228054e4454879db140def09c31907c0ecd262",
+  "md5": "f504217c8e3cb946c29e524e4c6fc4f2",
+  "crc32": "28956f00",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "doreco_trunk_madness_de.d64"
+  ],
+  "title": "DoReCo Trunk Madness",
+  "year": "2026",
+  "publisher": "capfuture1975",
+  "developer": "capfuture1975",
+  "genres": [
+    "Puzzle",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Vor der jährlichen Retro-Computer-Veranstaltung DoReCo Party müssen die Kofferräume der Autos mit Retro-Technik beladen werden: Monitore, Joysticks, Netzteile, Gamepads, C64-, Amiga- und Atari-ST-Rechner sowie Konsolen (SNES, NES, Atari 2600, Mega Drive). Wie bei Tetris müssen die Teile die Ladefläche lückenlos füllen, ihre Gesamtfläche entspricht genau der des Kofferraums. Ein Level ist geschafft, wenn alle Teile in der vorgegebenen Zeit verstaut sind; sonst ist das Spiel vorbei.\n\nEs gibt sieben Levels mit wachsender Ladefläche: Mini (9×5, 2:30), Kleinwagen, Mittelklasse, Limousine, Kombi, Transporter und Wohnmobil (20×9, 5:30), mit 6 bis 12 Teilen. Steuerung per Joystick in Port 2: Teil wählen und aufnehmen mit Feuer, mit dem Stick bewegen, Feuer legt ab; Feuer + Hoch dreht, Feuer + Runter entfernt das Teil, Feuer + Links/Rechts zurück zur Auswahl. Tastatur: Cursor oder WASD, Leertaste dreht, Return setzt ab, N/B wählt, R leert den Kofferraum. Deutsche und englische Fassung als eigene Disketten (D64), im Download außerdem als CRT/EasyFlash und TAP.",
+  "texts": {
+    "de": "Vor der jährlichen Retro-Computer-Veranstaltung DoReCo Party müssen die Kofferräume der Autos mit Retro-Technik beladen werden: Monitore, Joysticks, Netzteile, Gamepads, C64-, Amiga- und Atari-ST-Rechner sowie Konsolen (SNES, NES, Atari 2600, Mega Drive). Wie bei Tetris müssen die Teile die Ladefläche lückenlos füllen, ihre Gesamtfläche entspricht genau der des Kofferraums. Ein Level ist geschafft, wenn alle Teile in der vorgegebenen Zeit verstaut sind; sonst ist das Spiel vorbei.\n\nEs gibt sieben Levels mit wachsender Ladefläche: Mini (9×5, 2:30), Kleinwagen, Mittelklasse, Limousine, Kombi, Transporter und Wohnmobil (20×9, 5:30), mit 6 bis 12 Teilen. Steuerung per Joystick in Port 2: Teil wählen und aufnehmen mit Feuer, mit dem Stick bewegen, Feuer legt ab; Feuer + Hoch dreht, Feuer + Runter entfernt das Teil, Feuer + Links/Rechts zurück zur Auswahl. Tastatur: Cursor oder WASD, Leertaste dreht, Return setzt ab, N/B wählt, R leert den Kofferraum. Deutsche und englische Fassung als eigene Disketten (D64), im Download außerdem als CRT/EasyFlash und TAP.",
+    "en": "Before the annual retro computer event DoReCo Party, the trunks of the cars have to be loaded with retro gear: monitors, joysticks, power supplies, gamepads, C64, Amiga and Atari ST computers and consoles (SNES, NES, Atari 2600, Mega Drive). As in Tetris, the items must fill the loading space completely; their total area exactly matches the trunk. A level is complete once all items are packed within the time limit; otherwise the game is over.\n\nThere are seven levels with growing loading space: Mini (9x5, 2:30), small car, midsize car, limousine, station wagon, van and camper (20x9, 5:30), with 6 to 12 pieces. Joystick control in port 2: select and pick up an item with fire, move it with the stick, fire puts it down; fire + up rotates, fire + down removes the item, fire + left/right returns to the item selection. Keyboard: cursor keys or WASD, space rotates, Return places, N/B select, R empties the trunk. German and English versions come as separate disks (D64); the download also includes CRT/EasyFlash and TAP."
+  },
+  "images": {
+    "sstitle": "images/e0/e028932ce4aa11e410f17b92ee4126f151008c1f.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "851518ffa9cca6727bf7dc1229c3cac82e017159",
+  "md5": "ad454524f4a20525c074aa426d3bc265",
+  "crc32": "25d251f2",
+  "size": 9739,
+  "format": "PRG",
+  "files": [
+    "ai-jokersgambit+.prg"
+  ],
+  "title": "Joker's Gambit +",
+  "year": "2026",
+  "publisher": "J&C Retro Games",
+  "developer": "J&C Chirillo",
+  "genres": [
+    "Action / Labyrinth",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Labyrinth-Jagd mit Kartenspiel-Element: In neun immer schwierigeren Irrgärten sammelt der Spieler zusammenpassende Spielkarten ein und weicht bis zu vier Jokern aus, die ihn jagen. Fünf Bonuskarten verleihen Fähigkeiten: Wild Card (ergänzt ein Paar oder bringt Punkte), Frozen Joker (friert die Verfolger ein), Royal Shield (schützt vor einer Kollision), Golden Ace (500 Punkte) und Reverse Joker (kehrt die Lage um).\n\nDas Spiel nutzt Hardware-Sprites, SID-Musik und -Effekte, sechsstellige Punkte, eine Bestenliste der fünf besten Ergebnisse der laufenden Sitzung mit Initialen (nicht dauerhaft gespeichert) und einen Demo-Modus. Es handelt sich um die vollständige Fassung mit allen neun Labyrinthen.\n\nTechnisches: Start per `LOAD\"JOKERS GAMBIT\",8,1` und RUN bzw. Autostart. Steuerung: Joystick in Port 2 oder W/A/S/D; M Musik, T Effekte, P Pause, Q + Y beenden. Dem Paket liegt ein achtseitiges Spielerhandbuch (PDF) bei.\n\nEntwicklung: J&C Chirillo; Herausgeber J&C Retro Games\n\nCrack von AIliens, 9. Dezember 2026 (Kennung +, mit AIliens-Intro). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Labyrinth-Jagd mit Kartenspiel-Element: In neun immer schwierigeren Irrgärten sammelt der Spieler zusammenpassende Spielkarten ein und weicht bis zu vier Jokern aus, die ihn jagen. Fünf Bonuskarten verleihen Fähigkeiten: Wild Card (ergänzt ein Paar oder bringt Punkte), Frozen Joker (friert die Verfolger ein), Royal Shield (schützt vor einer Kollision), Golden Ace (500 Punkte) und Reverse Joker (kehrt die Lage um).\n\nDas Spiel nutzt Hardware-Sprites, SID-Musik und -Effekte, sechsstellige Punkte, eine Bestenliste der fünf besten Ergebnisse der laufenden Sitzung mit Initialen (nicht dauerhaft gespeichert) und einen Demo-Modus. Es handelt sich um die vollständige Fassung mit allen neun Labyrinthen.\n\nTechnisches: Start per `LOAD\"JOKERS GAMBIT\",8,1` und RUN bzw. Autostart. Steuerung: Joystick in Port 2 oder W/A/S/D; M Musik, T Effekte, P Pause, Q + Y beenden. Dem Paket liegt ein achtseitiges Spielerhandbuch (PDF) bei.\n\nEntwicklung: J&C Chirillo; Herausgeber J&C Retro Games\n\nCrack von AIliens, 9. Dezember 2026 (Kennung +, mit AIliens-Intro). Das Original ist ebenfalls in der Datenbank.",
+    "en": "Maze chase with a card-matching element: across nine increasingly difficult mazes the player collects matching playing cards while avoiding up to four Jokers that hunt them. Five bonus cards grant abilities: Wild Card (completes a pair or gives points), Frozen Joker (freezes the pursuers), Royal Shield (protects against one collision), Golden Ace (500 points) and Reverse Joker (turns the tables).\n\nThe game uses hardware sprites, SID music and effects, six-digit scoring, a top-five leaderboard with initials for the current session (not saved permanently) and an attract mode. This is the full edition with all nine mazes.\n\nTechnical: start with `LOAD\"JOKERS GAMBIT\",8,1` and RUN, or autostart. Controls: joystick in port 2 or W/A/S/D; M music, T effects, P pause, Q then Y to quit. An eight-page player manual (PDF) is included in the package.\n\nDevelopment: J&C Chirillo; published by J&C Retro Games\n\nCrack by AIliens, 9 December 2026 (tag +, with AIliens intro). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/2c/2cb59cf3b18090e0b6fba923747328c4860348eb.png",
+    "sstitle": "images/fc/fcbe9a5b7354d202d37ce4d998b4c99aa6689bae.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1c58faf8f55e6d016a920104213af39db77e66b5",
+  "md5": "c8c8cd6a01085dad245f93a8e4e8a55c",
+  "crc32": "c3f6696e",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "slitta.d64"
+  ],
+  "title": "Christmas Sleigh (La Slitta di Natale)",
+  "year": "2026",
+  "publisher": "Retrofixer",
+  "developer": "Mirco Gaggiottini (Retrofixer)",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Weihnachts-Actionspiel: Die Grablins (englische Fassung; italienisch „Rubanatale“), grüne Kobolde mit Fledermausflügeln, wollen Weihnachten stehlen. Der Weihnachtsmann fliegt nachts im Rentierschlitten über scrollende Städte und muss in fünf Levels jeweils alle Geschenke zum Haus am Ende bringen. Die Grablins greifen von vorn und hinten an, klammern sich an den Schlitten und stehlen Geschenke (durch Rütteln am Joystick wirft man sie ab); manche tragen einen Kochtopf als Helm und brauchen zwei Treffer. Kaminrauch, Rauchwolken, Heißluftballons und Wolken nehmen zeitweise die Sicht. Der Weihnachtsmann wehrt sich mit einem Zuckerstock, der wie ein Bumerang zurückkehrt.\n\nEs gibt keine Leben, nur Geschenke: jedes verlorene bringt das Spielende näher, jedes gelieferte zählt Punkte (100 je übrig gebliebenes Geschenk bei der Landung; 20 Geschenke pro Level). Am Ende wartet ein Bosskampf auf einem Berg gegen den Grablin-König auf einem Hundeschlitten, den man mit Geschenken bewirft. Dazu SID-Musik (mit einem Stück Jingle Bells) und ein Abschlussbild.\n\nTechnisches: Es liegen eine englische und eine italienische Fassung (jeweils D64 und PRG, hier D64) bei; die Texte im Spiel sind übersetzt. PAL, Joystick in Port 2 (hoch/runter steuern, Feuer wirft, links + Feuer wirft nach hinten). Ein Ladevorgang, danach kein Plattenzugriff mehr.\n\nCode, Grafik, Musik, Levels: Mirco Gaggiottini",
+  "texts": {
+    "de": "Weihnachts-Actionspiel: Die Grablins (englische Fassung; italienisch „Rubanatale“), grüne Kobolde mit Fledermausflügeln, wollen Weihnachten stehlen. Der Weihnachtsmann fliegt nachts im Rentierschlitten über scrollende Städte und muss in fünf Levels jeweils alle Geschenke zum Haus am Ende bringen. Die Grablins greifen von vorn und hinten an, klammern sich an den Schlitten und stehlen Geschenke (durch Rütteln am Joystick wirft man sie ab); manche tragen einen Kochtopf als Helm und brauchen zwei Treffer. Kaminrauch, Rauchwolken, Heißluftballons und Wolken nehmen zeitweise die Sicht. Der Weihnachtsmann wehrt sich mit einem Zuckerstock, der wie ein Bumerang zurückkehrt.\n\nEs gibt keine Leben, nur Geschenke: jedes verlorene bringt das Spielende näher, jedes gelieferte zählt Punkte (100 je übrig gebliebenes Geschenk bei der Landung; 20 Geschenke pro Level). Am Ende wartet ein Bosskampf auf einem Berg gegen den Grablin-König auf einem Hundeschlitten, den man mit Geschenken bewirft. Dazu SID-Musik (mit einem Stück Jingle Bells) und ein Abschlussbild.\n\nTechnisches: Es liegen eine englische und eine italienische Fassung (jeweils D64 und PRG, hier D64) bei; die Texte im Spiel sind übersetzt. PAL, Joystick in Port 2 (hoch/runter steuern, Feuer wirft, links + Feuer wirft nach hinten). Ein Ladevorgang, danach kein Plattenzugriff mehr.\n\nCode, Grafik, Musik, Levels: Mirco Gaggiottini",
+    "en": "Christmas action game: the Grablins (Italian: \"Rubanatale\"), green imps with bat wings, want to steal Christmas. Santa flies over scrolling towns at night in his reindeer-drawn sleigh and must bring all the gifts to the house at the end of each of five levels. The Grablins attack from the front and from behind, grab onto the sleigh and steal gifts (shaking the joystick throws them off); some wear a cooking pot as a helmet and take two hits. Chimney smoke, puffs, hot-air balloons and clouds temporarily block the view. Santa fights back with a candy cane that returns like a boomerang.\n\nThere are no lives, only gifts: each one lost brings game over closer, and each delivered scores points (100 per gift left on landing; 20 gifts per level). The finale is a boss battle on a mountain against the Grablin King on a dog-drawn sleigh, who is hit by dropping gifts on him. Also SID music (including a bit of Jingle Bells) and an ending picture.\n\nTechnical: an English and an Italian version are included (each as D64 and PRG; the D64s are here) with the in-game text translated. PAL, joystick in port 2 (up/down steers, fire throws, left + fire throws backwards). One load, no further disk access.\n\nCode, graphics, music, levels: Mirco Gaggiottini"
+  },
+  "images": {
+    "ss": "images/1b/1b1fbfa438e59ba5bed885af2c46918b81743c91.png",
+    "sstitle": "images/c8/c8ae0e1e2159773c471b2408b6d842d34d08654f.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1eec98a5f24e5f4a6b9c553bda9f067d965ea77a",
+  "md5": "e027b2c91383e251752faffa17e3ff9f",
+  "crc32": "0c96b2cf",
+  "size": 1042480,
+  "format": "CRT",
+  "files": [
+    "FTL-1.0-EN.crt"
+  ],
+  "title": "Fear the Light",
+  "year": "2026",
+  "publisher": "Thunderlips79",
+  "developer": "Thunderlips79 (Palatium Soft)",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Interaktives Roguelike im Weltraum, vom Autor „Roguelight“ genannt: Die Sonne ist kaputt, das Schiff hat noch Luft, und jemand sendet ein Signal. Man legt Kurs fest, scannt Signale oder nutzt einen Lichtgeschwindigkeitssprung. Luft, Schilde und Rumpf sind begrenzt, während die Nova-Front näher rückt. Die Durchgänge sind kurz angelegt, auf Wiederholung ausgelegt.\n\nEasyFlash-Modul (.crt) für den C64 in PAL, in einer deutschen und einer englischen Fassung; läuft laut Autor in VICE und auf dem Ultimate 64. Der Autor spielte vorwiegend die deutsche Fassung.",
+  "texts": {
+    "de": "Interaktives Roguelike im Weltraum, vom Autor „Roguelight“ genannt: Die Sonne ist kaputt, das Schiff hat noch Luft, und jemand sendet ein Signal. Man legt Kurs fest, scannt Signale oder nutzt einen Lichtgeschwindigkeitssprung. Luft, Schilde und Rumpf sind begrenzt, während die Nova-Front näher rückt. Die Durchgänge sind kurz angelegt, auf Wiederholung ausgelegt.\n\nEasyFlash-Modul (.crt) für den C64 in PAL, in einer deutschen und einer englischen Fassung; läuft laut Autor in VICE und auf dem Ultimate 64. Der Autor spielte vorwiegend die deutsche Fassung.",
+    "en": "An interactive roguelike set in space, which the author calls a \"roguelight\": the sun is broken, the ship still has air, and someone is transmitting. You plot a course, scan a signal or spend a lightspeed jump. Air, shields and hull are limited while the nova front closes in. Runs are meant to be short and repeatable.\n\nEasyFlash cartridge (.crt) for the PAL C64, in a German and an English version; according to the author it runs in VICE and on the Ultimate 64. The author did most of the playtesting in the German version."
+  },
+  "images": {
+    "ss": "images/e3/e3711df82d0b74d522527e8b465144f13700b09b.png",
+    "sstitle": "images/a6/a647252c31f7303e573eb52d20032d9564f4269b.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

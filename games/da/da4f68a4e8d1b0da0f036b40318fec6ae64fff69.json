@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "da4f68a4e8d1b0da0f036b40318fec6ae64fff69",
+  "md5": "68149d9f33d8b2e131bd33b22460970b",
+  "crc32": "74c2d7af",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "8-Bit Birds +1D [Shadow].d64"
+  ],
+  "title": "8-Bit Birds +1D",
+  "year": "2026",
+  "publisher": "buzzwordenabled",
+  "developer": "buzzwordenabled",
+  "genres": [
+    "Puzzle",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "C64-Umsetzung im Stil von Angry Birds, entstanden laut Autor an einem Abend und etwa 25 KB groß. Vögel werden auf Ziele abgeschossen; die Physik ist keine vollständige Starrkörper-Simulation, sondern überzeugend nachgebaut. Gegenüber dem Vorbild gibt es einen unbegrenzten Nachschub an Vögeln, und jedes Level wird mit einer Sternebewertung beurteilt. Technisch nutzt das Spiel eigene Zeichensätze, Sprite-Überlagerung, Rastersplits und weiches Scrolling.\n\nTechnisches: läuft auf einem normalen C64 ohne Beschleuniger oder REU. Steuerung: Joystick in Port 2 oder W/A/S/D + Leertaste; Q = zurück zum Titelbild, R = Level neu starten. Fassung v24 als D64.\n\nEntwicklung: buzzwordenabled\n\nCrack von Shadow, 8. Dezember 2026 (Kennung +1D: eine Trainer-Option und eine Anleitung; Trainer, Verknüpfung und Anleitung von Stormfront). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "C64-Umsetzung im Stil von Angry Birds, entstanden laut Autor an einem Abend und etwa 25 KB groß. Vögel werden auf Ziele abgeschossen; die Physik ist keine vollständige Starrkörper-Simulation, sondern überzeugend nachgebaut. Gegenüber dem Vorbild gibt es einen unbegrenzten Nachschub an Vögeln, und jedes Level wird mit einer Sternebewertung beurteilt. Technisch nutzt das Spiel eigene Zeichensätze, Sprite-Überlagerung, Rastersplits und weiches Scrolling.\n\nTechnisches: läuft auf einem normalen C64 ohne Beschleuniger oder REU. Steuerung: Joystick in Port 2 oder W/A/S/D + Leertaste; Q = zurück zum Titelbild, R = Level neu starten. Fassung v24 als D64.\n\nEntwicklung: buzzwordenabled\n\nCrack von Shadow, 8. Dezember 2026 (Kennung +1D: eine Trainer-Option und eine Anleitung; Trainer, Verknüpfung und Anleitung von Stormfront). Das Original ist ebenfalls in der Datenbank.",
+    "en": "C64 demake in the style of Angry Birds, made in an evening according to its author and about 25 KB in size. Birds are launched at targets; the physics is not a full rigid-body engine but convincingly faked. Compared with the original there is an unlimited supply of birds, and each level is judged with a star rating. Technically it uses custom character sets, hardware sprite layering, raster splits and smooth scrolling.\n\nTechnical: runs on a stock C64 without accelerator or REU. Controls: joystick in port 2 or W/A/S/D + Space; Q returns to the title, R resets a level. Version v24 as a D64.\n\nDevelopment: buzzwordenabled\n\nCrack by Shadow, 8 December 2026 (tag +1D: one trainer option and documentation; trainer, linking and docs by Stormfront). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/bc/bcffbaeb30a560df5043fe92d3be96d1b0f59c20.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

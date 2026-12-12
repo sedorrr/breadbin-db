@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "bc7b5e45f780a24a655676e8a1d6ecd7d8f7228c",
+  "md5": "e14effc87c8054ed25668362efaf20bf",
+  "crc32": "5e1b81c2",
+  "size": 29044,
+  "format": "PRG",
+  "files": [
+    "Star Raiders 64 v1.30 [S.D. Williams][2026].prg"
+  ],
+  "title": "Star Raiders 64",
+  "year": "2026",
+  "publisher": "S.D. Williams",
+  "developer": "S.D. Williams",
+  "genres": [
+    "Simulation",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Fan-Umsetzung von „Star Raiders“ (Atari, 1980, Entwurf Doug Neubauer, Atari 400/800). Man soll die angreifende Zylonenflotte vernichten, bevor sie die Sternenbasen zerstört, und blickt dazu aus dem Cockpit über Front- oder Heckansicht in ein 3D-Sternenfeld; Zylonenjäger, Kreuzer und Basisschiffe werden mit Photonentorpedos bekämpft. Mit Sektorkarte und Hyperwarp wählt man das Ziel, Langstreckenscan zeigt Gegner im Sektor, ein Angriffscomputer hilft beim Zielen. Energie ist knapp, Treffer legen Systeme lahm, an Sternenbasen wird aufgetankt und repariert.\n\nVier Schwierigkeitsstufen (Novice, Pilot, Warrior, Commander), am Ende gibt es einen Rang. Steuerung über Joystick in Port 2 (Feuer = Torpedos) und Tastatur (F1 Start, F3 Schwierigkeit, 0–9 Geschwindigkeit u. a.). Das Programm liegt als PRG vor, Version 1.30.",
+  "texts": {
+    "de": "Fan-Umsetzung von „Star Raiders“ (Atari, 1980, Entwurf Doug Neubauer, Atari 400/800). Man soll die angreifende Zylonenflotte vernichten, bevor sie die Sternenbasen zerstört, und blickt dazu aus dem Cockpit über Front- oder Heckansicht in ein 3D-Sternenfeld; Zylonenjäger, Kreuzer und Basisschiffe werden mit Photonentorpedos bekämpft. Mit Sektorkarte und Hyperwarp wählt man das Ziel, Langstreckenscan zeigt Gegner im Sektor, ein Angriffscomputer hilft beim Zielen. Energie ist knapp, Treffer legen Systeme lahm, an Sternenbasen wird aufgetankt und repariert.\n\nVier Schwierigkeitsstufen (Novice, Pilot, Warrior, Commander), am Ende gibt es einen Rang. Steuerung über Joystick in Port 2 (Feuer = Torpedos) und Tastatur (F1 Start, F3 Schwierigkeit, 0–9 Geschwindigkeit u. a.). Das Programm liegt als PRG vor, Version 1.30.",
+    "en": "A fan conversion of \"Star Raiders\" (Atari, 1980, designed by Doug Neubauer, Atari 400/800). You must wipe out the invading Zylon fleet before it destroys your starbases, looking from the cockpit through a front or aft viewscreen at a 3D starfield and shooting Zylon fighters, cruisers and basestars with photon torpedoes. The galactic chart and hyperwarp select the target sector, the long-range scan shows enemies in the sector and an attack computer helps with aiming. Energy is limited, hits knock out systems, and starbases refuel and repair.\n\nFour difficulty levels (Novice, Pilot, Warrior, Commander), with a rank at the end. Controlled with a joystick in port 2 (fire = torpedoes) and the keyboard (F1 start, F3 difficulty, 0-9 speed and more). Provided as a PRG, version 1.30."
+  },
+  "images": {
+    "sstitle": "images/eb/ebd9276aec1326c01bdaaff5c7c45e3b13158c0d.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

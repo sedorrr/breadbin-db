@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7b374f7bb5b9ebe37b97d6070c4922904aa0b626",
+  "md5": "25a8303bc481e878314c0f8bbea1a5ce",
+  "crc32": "564ca4bf",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "robotto.d64"
+  ],
+  "title": "Mr. Robotto",
+  "year": "2026",
+  "publisher": "Dimouse",
+  "developer": "Dimouse",
+  "genres": [
+    "Puzzle",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Mr. Robotto handelt von einem kleinen Roboter, der mit wenig Treibstoff über Planeten reist. Gedacht war eine Mischung aus Arcade- und Puzzlespiel. Das Projekt begann im Februar/März 2009 mit animierten Sprites und einem Titelbild; es entstand zunächst ein Windows-Prototyp (Allegro-Bibliothek), 2016 kamen Levelbilder von Olya Blau dazu, später folgte ein Portierungsversuch auf den Lvov-PC. Die C64-Fassung (Version 1.00) erschien im Dezember 2026.\n\nDas Level-Design stammt vom Autor. Läuft auf dem C64 oder in einem Emulator wie VICE.\n\nGeschrieben von Dimouse (2009–2026); Levelbilder: Olya Blau",
+  "texts": {
+    "de": "Mr. Robotto handelt von einem kleinen Roboter, der mit wenig Treibstoff über Planeten reist. Gedacht war eine Mischung aus Arcade- und Puzzlespiel. Das Projekt begann im Februar/März 2009 mit animierten Sprites und einem Titelbild; es entstand zunächst ein Windows-Prototyp (Allegro-Bibliothek), 2016 kamen Levelbilder von Olya Blau dazu, später folgte ein Portierungsversuch auf den Lvov-PC. Die C64-Fassung (Version 1.00) erschien im Dezember 2026.\n\nDas Level-Design stammt vom Autor. Läuft auf dem C64 oder in einem Emulator wie VICE.\n\nGeschrieben von Dimouse (2009–2026); Levelbilder: Olya Blau",
+    "en": "Mr. Robotto is about a small robot that travels around planets with only a small amount of fuel. It was planned as a mixture of arcade and puzzle genres. The project began in February/March 2009 with animated sprites and a title screen; a Windows prototype (Allegro library) came first, level splash screens by Olya Blau were added in 2016, and a port to the Lvov PC was later attempted. The C64 version (version 1.00) was released in December 2026.\n\nLevel design is by the author. Runs on a C64 or in an emulator such as VICE.\n\nWritten by Dimouse (2009-2026); level images: Olya Blau"
+  },
+  "images": {
+    "ss": "images/1d/1d84bff5e7be649300365d9fc91835f3303285c9.png",
+    "sstitle": "images/c7/c7f065c09a2f79ee0ccb0271a458519933bdff81.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3c29f45951897fc40b3eb73fb043151d689add0c",
+  "md5": "b8c4d3f778cd273e5e28860bd932da9f",
+  "crc32": "0c4be452",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "8bit_birds_c64_v24.d64"
+  ],
+  "title": "8-Bit Birds",
+  "year": "2026",
+  "publisher": "buzzwordenabled",
+  "developer": "buzzwordenabled",
+  "genres": [
+    "Puzzle",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "C64-Umsetzung im Stil von Angry Birds, entstanden laut Autor an einem Abend und etwa 25 KB groß. Vögel werden auf Ziele abgeschossen; die Physik ist keine vollständige Starrkörper-Simulation, sondern überzeugend nachgebaut. Gegenüber dem Vorbild gibt es einen unbegrenzten Nachschub an Vögeln, und jedes Level wird mit einer Sternebewertung beurteilt. Technisch nutzt das Spiel eigene Zeichensätze, Sprite-Überlagerung, Rastersplits und weiches Scrolling.\n\nTechnisches: läuft auf einem normalen C64 ohne Beschleuniger oder REU. Steuerung: Joystick in Port 2 oder W/A/S/D + Leertaste; Q = zurück zum Titelbild, R = Level neu starten. Fassung v24 als D64.\n\nEntwicklung: buzzwordenabled",
+  "texts": {
+    "de": "C64-Umsetzung im Stil von Angry Birds, entstanden laut Autor an einem Abend und etwa 25 KB groß. Vögel werden auf Ziele abgeschossen; die Physik ist keine vollständige Starrkörper-Simulation, sondern überzeugend nachgebaut. Gegenüber dem Vorbild gibt es einen unbegrenzten Nachschub an Vögeln, und jedes Level wird mit einer Sternebewertung beurteilt. Technisch nutzt das Spiel eigene Zeichensätze, Sprite-Überlagerung, Rastersplits und weiches Scrolling.\n\nTechnisches: läuft auf einem normalen C64 ohne Beschleuniger oder REU. Steuerung: Joystick in Port 2 oder W/A/S/D + Leertaste; Q = zurück zum Titelbild, R = Level neu starten. Fassung v24 als D64.\n\nEntwicklung: buzzwordenabled",
+    "en": "C64 demake in the style of Angry Birds, made in an evening according to its author and about 25 KB in size. Birds are launched at targets; the physics is not a full rigid-body engine but convincingly faked. Compared with the original there is an unlimited supply of birds, and each level is judged with a star rating. Technically it uses custom character sets, hardware sprite layering, raster splits and smooth scrolling.\n\nTechnical: runs on a stock C64 without accelerator or REU. Controls: joystick in port 2 or W/A/S/D + Space; Q returns to the title, R resets a level. Version v24 as a D64.\n\nDevelopment: buzzwordenabled"
+  },
+  "images": {
+    "ss": "images/bc/bcffbaeb30a560df5043fe92d3be96d1b0f59c20.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}

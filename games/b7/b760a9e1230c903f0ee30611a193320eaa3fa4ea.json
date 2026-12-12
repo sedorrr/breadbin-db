@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b760a9e1230c903f0ee30611a193320eaa3fa4ea",
+  "md5": "4e273ec4bc29a0b3bd8b33be4d9074b4",
+  "crc32": "0403832a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "carol.d64"
+  ],
+  "title": "A Christmas Carol",
+  "year": "2026",
+  "publisher": "Time Traveler 79",
+  "developer": "Time Traveler 79",
+  "genres": [
+    "Abenteuer",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Dickens' Weihnachtsgeschichte als Bilderbuch zum Lesen und Spielen: Man schlägt das Buch auf, blättert durch 19 illustrierte Doppelseiten (mit Blättergeräusch) und spielt danach jedes Kapitel als Geschicklichkeitsszene. Kapitel sind Prolog (Marley), die Weihnachten der Vergangenheit, der Gegenwart und der Zukunft sowie das Finale; insgesamt fünf Spielkapitel mit 18 Szenen und einem Bonuslevel. In jeder Szene sammelt man glückliche Erinnerungen, Freudentropfen und Hoffnungsflämmchen und meidet Goldmünzen, Schneebälle, Ratten und Raben, wodurch Scrooges Herz wärmer wird; sind alle acht roten Herzen erreicht, schaltet sich ein geheimes Ende frei.\n\nZu hören sind je Kapitel andere Weihnachts- und Volkslieder (u. a. Silent Night, Greensleeves, Jingle Bells), Glocken-, Ketten- und Blättergeräusche werden als Samples aus der REU gespielt. Die Texte im Spiel sind italienisch; die Anleitung ist italienisch und englisch.\n\nTechnisches: braucht eine REU (mindestens 256 KB, empfohlen 512 KB), PAL, Joystick in Port 2 (Buch: Feuer/rechts blättert vor, links zurück; Spiel: links/rechts laufen, Feuer oder hoch springen). Die Daten werden beim ersten Start von der Diskette in die REU geladen (dauert; mit dem beiliegenden REU-Abbild carol.reu entfällt das). Start: `LOAD\"CAROL\",8`, RUN.\n\nEntwicklung: Time Traveler",
+  "texts": {
+    "de": "Dickens' Weihnachtsgeschichte als Bilderbuch zum Lesen und Spielen: Man schlägt das Buch auf, blättert durch 19 illustrierte Doppelseiten (mit Blättergeräusch) und spielt danach jedes Kapitel als Geschicklichkeitsszene. Kapitel sind Prolog (Marley), die Weihnachten der Vergangenheit, der Gegenwart und der Zukunft sowie das Finale; insgesamt fünf Spielkapitel mit 18 Szenen und einem Bonuslevel. In jeder Szene sammelt man glückliche Erinnerungen, Freudentropfen und Hoffnungsflämmchen und meidet Goldmünzen, Schneebälle, Ratten und Raben, wodurch Scrooges Herz wärmer wird; sind alle acht roten Herzen erreicht, schaltet sich ein geheimes Ende frei.\n\nZu hören sind je Kapitel andere Weihnachts- und Volkslieder (u. a. Silent Night, Greensleeves, Jingle Bells), Glocken-, Ketten- und Blättergeräusche werden als Samples aus der REU gespielt. Die Texte im Spiel sind italienisch; die Anleitung ist italienisch und englisch.\n\nTechnisches: braucht eine REU (mindestens 256 KB, empfohlen 512 KB), PAL, Joystick in Port 2 (Buch: Feuer/rechts blättert vor, links zurück; Spiel: links/rechts laufen, Feuer oder hoch springen). Die Daten werden beim ersten Start von der Diskette in die REU geladen (dauert; mit dem beiliegenden REU-Abbild carol.reu entfällt das). Start: `LOAD\"CAROL\",8`, RUN.\n\nEntwicklung: Time Traveler",
+    "en": "Dickens' Christmas Carol as an illustrated book to read and play: the player opens the cover, turns through 19 illustrated double pages (with page-rustle sound) and then plays each chapter as a skill scene. The chapters are a prologue (Marley), Christmas Past, Present and Yet to Come, and the finale; five playable chapters with 18 scenes and a bonus level in total. In each scene the player collects happy memories, drops of joy and flames of hope while avoiding gold coins, snowballs, rats and crows, which warms Scrooge's heart; with all eight red hearts a secret ending unlocks.\n\nEach chapter has different Christmas and folk tunes (including Silent Night, Greensleeves, Jingle Bells), and bell, chain and page sounds are samples played from the REU. In-game text is Italian; the instructions are in Italian and English.\n\nTechnical: requires a REU (at least 256 KB, 512 KB recommended), PAL, joystick in port 2 (book: fire/right turns forward, left back; game: left/right walk, fire or up jumps). On first start the data is loaded from disk into the REU (slow; the included REU image carol.reu skips this). Start: `LOAD\"CAROL\",8`, RUN.\n\nDevelopment: Time Traveler"
+  },
+  "images": {
+    "ss": "images/05/05a1540c324be6be6a55d7cc8bec49b59aaee946.png",
+    "sstitle": "images/f0/f060ea836f69ec4521343ea5a494fb7a53446cd2.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-12",
+      "by": "Breadbin",
+      "contribution": 50,
+      "action": "added"
+    }
+  ]
+}
