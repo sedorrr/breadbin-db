@@ -7,8 +7,7 @@
   "format": "T64",
   "files": [
     "FIREFLY.T64",
-    "Firefly (1988)(Ocean Software)[cr HF].t64",
-    "FIREFLY.T64"
+    "Firefly (1988)(Ocean Software)[cr HF].t64"
   ],
   "title": "Firefly",
   "year": "1988",
@@ -38,6 +37,12 @@
       "edited_by": [
         "Breadbin"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "by": "anonym",
+      "contribution": 52,
+      "action": "changed"
     }
   ]
 }
