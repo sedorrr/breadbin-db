@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "4468da60b1a9e3c42bc5b4d5a9dc7e892d484ba0",
+  "md5": "894089418d404a6edecb3d7e82e4b858",
+  "crc32": "0d4c1c15",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "emberfall.d64"
+  ],
+  "title": "Emberfall",
+  "year": "2026",
+  "publisher": "Gheezer",
+  "developer": "Gheezer",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Rundenbasiertes Rollenspiel in 6502-Assembler. Die Sonne ist erloschen, ein gefallener Stern namens Vesper hat sie verschluckt, und das Land lebt vom Licht von sieben Glutschreinen, die Vesper nacheinander auslöscht. Der Spieler ist Lehrling eines Lampenanzünders aus Hearthmoor, dessen Schrein soeben dunkel geworden ist, und zieht mit der Laterne des Ältesten los. Das Laternenöl verbraucht sich außerhalb beleuchteter Gebiete: je weniger Öl, desto kleiner die Sicht und desto härter die Gegner; bei leerer Laterne sieht man nur die Nachbarfelder. Öl gibt es in Städten, von Gegnern oder durch den Zauber Glow. Sieben Bosse, die „Chor“-Wesen, halten je einen Schrein besetzt; jeder besiegte Boss öffnet einen neuen Teil der Welt (Aschewüste, Sumpfstadt auf Stelzen, Kristallberge, Salzküste, Banditenversteck, Kloster). Am Ende wartet die Umbralinsel mit einem Endkampf in zwei Phasen.\n\nGroße, weich scrollende Multicolor-Oberwelt von etwa 120 × 120 Feldern ohne Straßen, Kämpfe gegen ein bis drei Gegner mit Initiative, Fehlschlägen und Hinterhalten, Zauber (Spark, Mend, Glow, Ward, Flare, Hearthward, Sunburst), Waffen, Rüstungen und Tränke. SID-Musik und -Effekte, Speichern und Laden auf Diskette. Joystick in Port 2, PAL und NTSC, Spieldauer grob eine halbe Stunde laut Autor.\n\nCode, Grafik, Musik: Gheezer",
+  "texts": {
+    "de": "Rundenbasiertes Rollenspiel in 6502-Assembler. Die Sonne ist erloschen, ein gefallener Stern namens Vesper hat sie verschluckt, und das Land lebt vom Licht von sieben Glutschreinen, die Vesper nacheinander auslöscht. Der Spieler ist Lehrling eines Lampenanzünders aus Hearthmoor, dessen Schrein soeben dunkel geworden ist, und zieht mit der Laterne des Ältesten los. Das Laternenöl verbraucht sich außerhalb beleuchteter Gebiete: je weniger Öl, desto kleiner die Sicht und desto härter die Gegner; bei leerer Laterne sieht man nur die Nachbarfelder. Öl gibt es in Städten, von Gegnern oder durch den Zauber Glow. Sieben Bosse, die „Chor“-Wesen, halten je einen Schrein besetzt; jeder besiegte Boss öffnet einen neuen Teil der Welt (Aschewüste, Sumpfstadt auf Stelzen, Kristallberge, Salzküste, Banditenversteck, Kloster). Am Ende wartet die Umbralinsel mit einem Endkampf in zwei Phasen.\n\nGroße, weich scrollende Multicolor-Oberwelt von etwa 120 × 120 Feldern ohne Straßen, Kämpfe gegen ein bis drei Gegner mit Initiative, Fehlschlägen und Hinterhalten, Zauber (Spark, Mend, Glow, Ward, Flare, Hearthward, Sunburst), Waffen, Rüstungen und Tränke. SID-Musik und -Effekte, Speichern und Laden auf Diskette. Joystick in Port 2, PAL und NTSC, Spieldauer grob eine halbe Stunde laut Autor.\n\nCode, Grafik, Musik: Gheezer",
+    "en": "Turn-based RPG written in 6502 assembly. The sun has gone out, a fallen star called Vesper swallowed it, and the land lives on the light of seven Ember Shrines that Vesper snuffs out one by one. You play the apprentice of a lamplighter from Hearthmoor whose shrine has just gone dark, sent out with the elder's lantern. The lantern burns oil outside lit lands: the less oil, the smaller your view and the nastier the monsters; with an empty lantern you see only the adjacent tiles. Oil is bought in towns, taken from monsters or conjured with the Glow spell. Seven bosses, the Choir, each hold a shrine; each boss defeated opens a new region (ash desert, swamp town on stilts, crystal mountains, salt coast, bandit hideout, monastery). At the end the Umbral Isle waits with a two-phase final battle.\n\nA large smooth-scrolling multicolour overworld of about 120 × 120 tiles without roads, battles against one to three monsters with initiative, misses and ambushes, spells (Spark, Mend, Glow, Ward, Flare, Hearthward, Sunburst), weapons, armour and potions. SID music and effects, save and load to disk. Joystick in port 2, PAL and NTSC; the author estimates about half an hour of play.\n\nCode, graphics, music: Gheezer"
+  },
+  "images": {
+    "sstitle": "images/05/05ad6c285524a5a5fc5ce86875e5dc8400ecdc5d.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ea8ce735fa4979833bb795a6886aca956f4315d6",
+  "md5": "f32e3c87ff48c4b628300a0688a6220b",
+  "crc32": "1c4c8036",
+  "size": 22522,
+  "format": "PRG",
+  "files": [
+    "joust64+3d-bk.prg"
+  ],
+  "title": "Joust 64 V.90 +3D",
+  "year": "2026",
+  "publisher": "davelabs",
+  "developer": "davelabs",
+  "genres": [
+    "Arcade",
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Joust 64 ist eine Fan-Umsetzung der Atari-7800-Fassung des Williams-Automatenklassikers Joust. Als Ritter auf einem fliegenden Strauß schwebt man über einem Lavasee und stößt mit Reitern auf Geiern zusammen (Bounder, Hunter, Shadow Lord): Wer beim Zusammenstoß höher ist, gewinnt, der Verlierer hinterlässt ein Ei. Eier müssen eingesammelt werden, bevor sie schlüpfen; zu tief fliegende Spieler packt eine Lavahand, und gelegentlich greift ein Pterodaktylus an.\n\nEin oder zwei Spieler gleichzeitig (Spieler 2 reitet einen Storch). Vier Schwierigkeitsstufen von Beginner bis Expert, dazu Eierwellen, Überlebens- und Teamwellen, brennende Brücken und Pterodaktylus-Wellen. Gegenüber der Vorlage erscheint der Pterodaktylus erst ab fortgeschrittenen Stufen und bringt mehr Punkte; für die Bestenliste (26 Plätze, wird auf Diskette gespeichert) sind mindestens 10 000 Punkte nötig. Läuft auf PAL und NTSC. Spieler 1: Joystick in Port 2 oder Tastatur (Cursor-Tasten bzw. Komma/Punkt/Schrägstrich, Leertaste oder C= zum Flattern); Spieler 2: Joystick oder 1351-Maus in Port 1. Ein Fastloader ist nicht enthalten, empfohlen wird einer; ein C128 oder schnelle Laufwerke wie die 1571 laden deutlich schneller.\n\nCrack von Bad Karma, 7. Dezember 2026 (Kennung +3D; Trainer-Optionen hier nicht einzeln aufgeführt). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Joust 64 ist eine Fan-Umsetzung der Atari-7800-Fassung des Williams-Automatenklassikers Joust. Als Ritter auf einem fliegenden Strauß schwebt man über einem Lavasee und stößt mit Reitern auf Geiern zusammen (Bounder, Hunter, Shadow Lord): Wer beim Zusammenstoß höher ist, gewinnt, der Verlierer hinterlässt ein Ei. Eier müssen eingesammelt werden, bevor sie schlüpfen; zu tief fliegende Spieler packt eine Lavahand, und gelegentlich greift ein Pterodaktylus an.\n\nEin oder zwei Spieler gleichzeitig (Spieler 2 reitet einen Storch). Vier Schwierigkeitsstufen von Beginner bis Expert, dazu Eierwellen, Überlebens- und Teamwellen, brennende Brücken und Pterodaktylus-Wellen. Gegenüber der Vorlage erscheint der Pterodaktylus erst ab fortgeschrittenen Stufen und bringt mehr Punkte; für die Bestenliste (26 Plätze, wird auf Diskette gespeichert) sind mindestens 10 000 Punkte nötig. Läuft auf PAL und NTSC. Spieler 1: Joystick in Port 2 oder Tastatur (Cursor-Tasten bzw. Komma/Punkt/Schrägstrich, Leertaste oder C= zum Flattern); Spieler 2: Joystick oder 1351-Maus in Port 1. Ein Fastloader ist nicht enthalten, empfohlen wird einer; ein C128 oder schnelle Laufwerke wie die 1571 laden deutlich schneller.\n\nCrack von Bad Karma, 7. Dezember 2026 (Kennung +3D; Trainer-Optionen hier nicht einzeln aufgeführt). Das Original ist ebenfalls in der Datenbank.",
+    "en": "Joust 64 is a fan port of the Atari 7800 version of Williams' arcade classic Joust. You ride a flying ostrich as a knight over a lava lake and joust Buzzard Riders (Bounders, Hunters, Shadow Lords): whoever is higher when two riders meet wins, and the loser leaves an egg behind. Eggs must be collected before they hatch; a lava hand grabs anyone flying too low, and a pterodactyl occasionally attacks.\n\nOne or two players at the same time (player 2 rides a stork). Four difficulty levels from Beginner to Expert, plus egg waves, survival and team waves, burning bridges and pterodactyl waves. Compared with the original, the pterodactyl only appears on advanced levels and is worth more points; a score of at least 10,000 is needed to enter the high score table (26 places, saved to disk). Runs on PAL and NTSC. Player 1: joystick in port 2 or keyboard (cursor keys or comma/period/slash, space or C= to flap); player 2: joystick or 1351 mouse in port 1. No fast loader is included, one is recommended; a C128 or fast drives such as the 1571 load considerably faster.\n\nCrack by Bad Karma, 7 December 2026 (tag +3D; trainer options not listed here). The original is also in the database."
+  },
+  "images": {
+    "sstitle": "images/41/410eb0cad1cab122be5236dc3e0b2f11c0464d44.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

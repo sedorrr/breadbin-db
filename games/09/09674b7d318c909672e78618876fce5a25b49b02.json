@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "09674b7d318c909672e78618876fce5a25b49b02",
+  "md5": "ea256322f88b3f06cf50a80b4595bfc8",
+  "crc32": "6379f2db",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Turbo Cockpit.d64"
+  ],
+  "title": "Turbo Cockpit",
+  "year": "2026",
+  "publisher": "C-RETRO PRODUCTION",
+  "developer": "C-RETRO PRODUCTION",
+  "genres": [
+    "Rennen",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Rennspiel in Cockpitansicht, eine eigene Interpretation des Spielzeugs „Racing Cockpit“ von Tomy aus den frühen 1980er Jahren, das ein Lenkrad und eine Gangschaltung hatte. Ziel ist es, mit Lenken und Schalten die weiteste Strecke zurückzulegen. Es gibt eine Bestenliste (Taste H) mit Namenseingabe.\n\nSteuerung per Tastatur (Start SPACE, SHIFT+CRSR links/rechts bzw. CRSR lenken, A hochschalten, D runterschalten, RUN/STOP beenden) oder Joystick in Port 2 (Feuer startet, links/rechts lenkt, vor/zurück schaltet). Der Spieltext ist nur auf Deutsch. Version 1.4.2.\n\nEntwicklung: C-RETRO PRODUCTION",
+  "texts": {
+    "de": "Rennspiel in Cockpitansicht, eine eigene Interpretation des Spielzeugs „Racing Cockpit“ von Tomy aus den frühen 1980er Jahren, das ein Lenkrad und eine Gangschaltung hatte. Ziel ist es, mit Lenken und Schalten die weiteste Strecke zurückzulegen. Es gibt eine Bestenliste (Taste H) mit Namenseingabe.\n\nSteuerung per Tastatur (Start SPACE, SHIFT+CRSR links/rechts bzw. CRSR lenken, A hochschalten, D runterschalten, RUN/STOP beenden) oder Joystick in Port 2 (Feuer startet, links/rechts lenkt, vor/zurück schaltet). Der Spieltext ist nur auf Deutsch. Version 1.4.2.\n\nEntwicklung: C-RETRO PRODUCTION",
+    "en": "Racing game with a cockpit view, the author's own take on Tomy's early-1980s toy \"Racing Cockpit\", which had a steering wheel and a gearshift. The aim is to cover the longest distance by steering and changing gear. There is a high-score table (key H) with name entry.\n\nControl by keyboard (start with SPACE, SHIFT+CRSR left/right or CRSR to steer, A shift up, D shift down, RUN/STOP to quit) or joystick in port 2 (fire starts, left/right steers, up/down shifts). In-game text is in German only. Version 1.4.2.\n\nDevelopment: C-RETRO PRODUCTION"
+  },
+  "images": {
+    "ss": "images/4c/4cf4db5ec1d82d9e7f9bc440d78238364417697d.png",
+    "sstitle": "images/5d/5d24a3821e9f15d266b31573eabad442dee1ff6a.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

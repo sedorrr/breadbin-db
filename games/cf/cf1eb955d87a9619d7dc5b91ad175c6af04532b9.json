@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "cf1eb955d87a9619d7dc5b91ad175c6af04532b9",
+  "md5": "bcc8b24fcce6aa8cc95d200d8e8a1556",
+  "crc32": "d58c62cf",
+  "size": 26337,
+  "format": "PRG",
+  "files": [
+    "theshaft+8dh-bk.prg"
+  ],
+  "title": "The Shaft +8DH",
+  "year": "2026",
+  "publisher": "Revive8Bit",
+  "developer": "Revive8Bit",
+  "genres": [
+    "Plattform",
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Plattformspiel in einer abgeschotteten Welt: Die Menschheit lebt seit Generationen im „Schacht“, die Oberfläche gilt als giftig. Unten halten Mechaniker die Pumpen am Laufen, in der Mitte liegen die Anbauterrassen, oben herrscht die Elite. Als Mechaniker der untersten Ebene findet man ein verbotenes Artefakt, das die offizielle Geschichte als Lüge entlarvt, und muss nach oben klettern.\n\nVorliegend als D64 und als TAP; laut itch-Seite für den C64.\n\nCrack von Bad Karma, 10. Dezember 2026 (Kennung +8DH; Trainer-Optionen hier nicht einzeln aufgeführt). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Plattformspiel in einer abgeschotteten Welt: Die Menschheit lebt seit Generationen im „Schacht“, die Oberfläche gilt als giftig. Unten halten Mechaniker die Pumpen am Laufen, in der Mitte liegen die Anbauterrassen, oben herrscht die Elite. Als Mechaniker der untersten Ebene findet man ein verbotenes Artefakt, das die offizielle Geschichte als Lüge entlarvt, und muss nach oben klettern.\n\nVorliegend als D64 und als TAP; laut itch-Seite für den C64.\n\nCrack von Bad Karma, 10. Dezember 2026 (Kennung +8DH; Trainer-Optionen hier nicht einzeln aufgeführt). Das Original ist ebenfalls in der Datenbank.",
+    "en": "A platformer set in a sealed-off world: humanity has lived in the \"Shaft\" for generations, and the surface is said to be toxic. Mechanics keep the pumps running at the bottom, agricultural terraces sit in the middle, and the elite rule from the top. As a bottom-level mechanic you find a forbidden artifact proving the official history is a lie, and the only way to the truth is up.\n\nAvailable as a D64 and a TAP image; listed on itch.io for the C64.\n\nCrack by Bad Karma, 10 December 2026 (tag +8DH; trainer options not listed here). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/38/38a0479cf4c090d74bbba2278623a8a4f78e0ae9.png",
+    "sstitle": "images/ed/edbb3a530d48d36860735301c3b7395510cd0dfe.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

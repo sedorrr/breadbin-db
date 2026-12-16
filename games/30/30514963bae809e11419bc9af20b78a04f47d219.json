@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "30514963bae809e11419bc9af20b78a04f47d219",
+  "md5": "b3bbd9213e0fa3e1773ff7bc20225f0a",
+  "crc32": "2e2bf211",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Olafs_Tic_Tac_Toe.d64"
+  ],
+  "title": "Olaf's Tic Tac Toe – Classic Edition",
+  "year": "2026",
+  "publisher": "Olaf Entertainment",
+  "developer": "Olaf Entertainment (GtronX)",
+  "genres": [
+    "Brettspiele",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Tic Tac Toe gegen den Computer: Der Spieler tritt gegen ein grünes Krokodil namens Olaf an und muss drei Zeichen in eine Reihe bringen, bevor es ihm gelingt. Die Punktestände bleiben zwischen den Runden erhalten. Olaf ist als kleine Figur animiert, vor dem Spiel läuft ein animiertes Herausgeber-Intro mit SID-Melodie.\n\nFür den C64 (PAL), Steuerung per Joystick in Port 2, Sprache Englisch, als Maschinencode geschrieben (Katalognummer OE-0001, Version 1.0). Erschienen als Diskette (D64) und Kassette (TAP); die Bandfassung hat einen eigenen animierten Lader mit SID-Ladestück und lädt etwa 4 Minuten 11 Sekunden. Beide Fassungen enthalten dasselbe Spiel. Kostenlos, freiwillige Unterstützung möglich.",
+  "texts": {
+    "de": "Tic Tac Toe gegen den Computer: Der Spieler tritt gegen ein grünes Krokodil namens Olaf an und muss drei Zeichen in eine Reihe bringen, bevor es ihm gelingt. Die Punktestände bleiben zwischen den Runden erhalten. Olaf ist als kleine Figur animiert, vor dem Spiel läuft ein animiertes Herausgeber-Intro mit SID-Melodie.\n\nFür den C64 (PAL), Steuerung per Joystick in Port 2, Sprache Englisch, als Maschinencode geschrieben (Katalognummer OE-0001, Version 1.0). Erschienen als Diskette (D64) und Kassette (TAP); die Bandfassung hat einen eigenen animierten Lader mit SID-Ladestück und lädt etwa 4 Minuten 11 Sekunden. Beide Fassungen enthalten dasselbe Spiel. Kostenlos, freiwillige Unterstützung möglich.",
+    "en": "Tic Tac Toe against the computer: the player faces a green crocodile called Olaf and has to get three marks in a row before he does. Scores carry over between rounds. Olaf is shown as a small animated character, and an animated publisher intro with a SID jingle plays before the game.\n\nFor the C64 (PAL), joystick control in port 2, English language, written in machine code (catalogue number OE-0001, version 1.0). Released as a disk (D64) and a cassette (TAP); the tape version has its own animated loader with SID loading music and takes about 4 minutes 11 seconds to load. Both versions contain the same game. Free, voluntary support welcome."
+  },
+  "images": {
+    "ss": "images/93/933b6284b3dfaf8bd77e881c6485b5847d64a860.png",
+    "sstitle": "images/41/41c97e9ddd28a9bf6259375d32ac808605e75618.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

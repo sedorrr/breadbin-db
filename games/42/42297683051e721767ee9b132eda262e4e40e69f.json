@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "42297683051e721767ee9b132eda262e4e40e69f",
+  "md5": "771d708313d5b1f167cf161bbd5e74e5",
+  "crc32": "b4a2da3f",
+  "size": 993232,
+  "format": "CRT",
+  "files": [
+    "xmas2026.crt"
+  ],
+  "title": "XMas 2026 Raycast Madness",
+  "year": "2026",
+  "publisher": "IT-Dummkopfen",
+  "developer": "IT-Dummkopfen",
+  "genres": [
+    "Sammlung",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Weihnachtliches EasyFlash-Modul der Gruppe IT-Dummkopfen, das ihre Spiele der letzten Monate sammelt. Laut der Liesmich-Seite im Modul sind die meisten davon Raycasting-Versuche – also die Frage, wie gut ein C64 eine 3D-Welt in Echtzeit zeichnen kann –, die übrigen sind herkömmliche Spiele. Im Menü stehen unter „Raycast and 3D Games“ Coom 64 und Hunter Man (Action), Lightracer (Rennen), Ballcam Pinball (als experimentell bezeichnet) und SpaceRocks (braucht 4 MHz), unter „Non-Raycast Games“ Plan D (NES-Umsetzung) und Falschbier Reloaded (PICO-8-Umsetzung). Als Zugabe ist der Film „Bad Apple (Not Again)“ dabei, gemacht mit dem eigenen Werkzeug C64-Animator. Jedes Spiel hat eine eigene Liesmich-Seite mit Geschichte, Steuerung und Tipps.\n\nBedienung des Menüs mit W/S oder Joystick in Port 2, Start mit Enter. Erschienen am 12. Dezember 2026 als CRT (EasyFlash).\n\nMusik: Nordischsound, Slaxx · Grafik: Slaxx",
+  "texts": {
+    "de": "Weihnachtliches EasyFlash-Modul der Gruppe IT-Dummkopfen, das ihre Spiele der letzten Monate sammelt. Laut der Liesmich-Seite im Modul sind die meisten davon Raycasting-Versuche – also die Frage, wie gut ein C64 eine 3D-Welt in Echtzeit zeichnen kann –, die übrigen sind herkömmliche Spiele. Im Menü stehen unter „Raycast and 3D Games“ Coom 64 und Hunter Man (Action), Lightracer (Rennen), Ballcam Pinball (als experimentell bezeichnet) und SpaceRocks (braucht 4 MHz), unter „Non-Raycast Games“ Plan D (NES-Umsetzung) und Falschbier Reloaded (PICO-8-Umsetzung). Als Zugabe ist der Film „Bad Apple (Not Again)“ dabei, gemacht mit dem eigenen Werkzeug C64-Animator. Jedes Spiel hat eine eigene Liesmich-Seite mit Geschichte, Steuerung und Tipps.\n\nBedienung des Menüs mit W/S oder Joystick in Port 2, Start mit Enter. Erschienen am 12. Dezember 2026 als CRT (EasyFlash).\n\nMusik: Nordischsound, Slaxx · Grafik: Slaxx",
+    "en": "A Christmas EasyFlash cartridge by the group IT-Dummkopfen that collects their games of the past months. According to the readme page on the cartridge, most of them are raycasting experiments – how well can a C64 draw a 3D world in real time – while the others are conventional games. Under “Raycast and 3D Games” the menu lists Coom 64 and Hunter Man (action), Lightracer (racing), Ballcam Pinball (labelled experimental) and SpaceRocks (needs 4 MHz); under “Non-Raycast Games” Plan D (NES port) and Falschbier Reloaded (PICO-8 port). As a bonus it includes the film “Bad Apple (Not Again)”, made with the group's own C64-Animator tool. Each game has its own readme page with story, controls and tips.\n\nMenu control with W/S or a joystick in port 2, start with Enter. Released on 12 December 2026 as a CRT (EasyFlash).\n\nMusic: Nordischsound, Slaxx · Graphics: Slaxx"
+  },
+  "images": {
+    "ss": "images/8e/8edc4de34cd4e86a359ecdec58f121b818c09f09.png",
+    "sstitle": "images/9c/9ccb2302b648ef576b0d6e41181f60cc1d03d8bd.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

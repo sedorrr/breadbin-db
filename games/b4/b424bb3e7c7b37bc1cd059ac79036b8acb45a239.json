@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b424bb3e7c7b37bc1cd059ac79036b8acb45a239",
+  "md5": "5b3bc4b35485f482cc5faf729e1b2930",
+  "crc32": "e753f848",
+  "size": 33629,
+  "format": "PRG",
+  "files": [
+    "boxmas-+3pd--[s].prg"
+  ],
+  "title": "BoXmas +3PD",
+  "year": "2026",
+  "publisher": "Ems Tech",
+  "developer": "Neuronix",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Weihnachtliches Schiebepuzzle im Sokoban-Stil. Kurier Axel muss in jedem der acht Bezirke alle Pakete auf die Abgabeflächen vor den Häusern schieben; ziehen geht nicht. Steine lassen sich ebenfalls schieben und dienen als Hindernis oder Bremse. Auf Eisflächen rutschen Axel, Pakete und Steine weiter, bis sie auf ein Hindernis oder auf Schnee treffen; Pfeile lenken das Rutschen um, Eisrisse tragen nur einmal und werden danach zu Löchern, in denen Pakete und Steine verschwinden und Axel das Level neu beginnen lässt. Ein Schrittzähler zeigt Schritte und Limit (z. B. 12/66); wer das Limit einhält, bekommt einen goldenen Bonusdiamanten, am Ende werden alle acht Diamanten gezeigt. Nach jedem Bezirk gibt es ein sechsstelliges Passwort.\n\nEin Spieler, Joystick in Port 2: Feuerknopf nimmt den letzten Zug beliebig oft zurück, RUN/STOP startet das Level neu (zweimal schnell: Titelbild), M schaltet die Musik ab. Passwort per Tastatur oder Joystick eingeben. Ein PRG von rund 20 KB, in knapp zwei Wochen entstanden.\n\nCode: Neuronix · Grafik und Musik: Toolman\n\nCrack von Shadow, 13. Dezember 2026 (Kennung +3PD; Trainer von Stormfront, Verzeichnisgrafik von Logiker). Als PRG und als D64. Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Weihnachtliches Schiebepuzzle im Sokoban-Stil. Kurier Axel muss in jedem der acht Bezirke alle Pakete auf die Abgabeflächen vor den Häusern schieben; ziehen geht nicht. Steine lassen sich ebenfalls schieben und dienen als Hindernis oder Bremse. Auf Eisflächen rutschen Axel, Pakete und Steine weiter, bis sie auf ein Hindernis oder auf Schnee treffen; Pfeile lenken das Rutschen um, Eisrisse tragen nur einmal und werden danach zu Löchern, in denen Pakete und Steine verschwinden und Axel das Level neu beginnen lässt. Ein Schrittzähler zeigt Schritte und Limit (z. B. 12/66); wer das Limit einhält, bekommt einen goldenen Bonusdiamanten, am Ende werden alle acht Diamanten gezeigt. Nach jedem Bezirk gibt es ein sechsstelliges Passwort.\n\nEin Spieler, Joystick in Port 2: Feuerknopf nimmt den letzten Zug beliebig oft zurück, RUN/STOP startet das Level neu (zweimal schnell: Titelbild), M schaltet die Musik ab. Passwort per Tastatur oder Joystick eingeben. Ein PRG von rund 20 KB, in knapp zwei Wochen entstanden.\n\nCode: Neuronix · Grafik und Musik: Toolman\n\nCrack von Shadow, 13. Dezember 2026 (Kennung +3PD; Trainer von Stormfront, Verzeichnisgrafik von Logiker). Als PRG und als D64. Das Original ist ebenfalls in der Datenbank.",
+    "en": "A Christmas box-pushing puzzle in the style of Sokoban. Courier Axel has to push every gift onto the drop-off spots in front of the houses in each of eight districts; pulling is not possible. Stones can be pushed too and serve as obstacles or brakes. On ice, Axel, gifts and stones keep sliding until they hit an obstacle or reach snow again; arrows redirect the slide, ice cracks hold only once and then turn into holes, in which gifts and stones are lost and which make Axel restart the level. A step counter shows the steps against the limit (e.g. 12/66); staying within the limit earns a golden bonus diamond, and the ending shows all eight diamonds. After each district a six-character password is shown.\n\nOne player, joystick in port 2: the fire button undoes the last move as often as wanted, RUN/STOP restarts the level (twice in quick succession: title screen), M switches the music off. Passwords can be entered by keyboard or joystick. A PRG of about 20 KB, made in just under two weeks.\n\nCode: Neuronix · Graphics and music: Toolman\n\nCrack by Shadow, 13 December 2026 (tag +3PD; trainer by Stormfront, directory art by Logiker). As PRG and D64. The original is also in the database."
+  },
+  "images": {
+    "ss": "images/59/59907171fba8ae393eff0170903fa991cd2997af.png",
+    "sstitle": "images/b8/b827c45fe7f29c65c8419c971151b9ae5301699d.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "sha1": "57c9af9f49d3c5e7f81fbd8d4d3d1f06020e0ddd",
+  "md5": "cf338e413937bc9790ffeb868a25d264",
+  "crc32": "01cd7ad7",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Loop64 +2 [HF].d64"
+  ],
+  "title": "Loop64 +2",
+  "year": "2026",
+  "publisher": "Comet",
+  "developer": "Comet",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1-2",
+  "synopsis": "Rohrleitungs-Puzzle: Die Rohrstücke werden so gedreht, bis alle miteinander verbunden sind. 128 Level, allein, gegen den Computer oder gegen einen zweiten Spieler. C64-Umsetzung von „Loop“ von Kreyk29, angestoßen von Comet (Angaben aus dem Lauftext des Crack-Intros). Für einen Spieler laut Hokuto Force den Joystick in Port 1 benutzen.\n\nCrack von Hokuto Force, 12. Dezember 2026 (Kennung +2; Trainer und Verknüpfung von Black Beard, Original und Test von E$G). Eine eigenständige Originalfassung wurde nicht gefunden.",
+  "texts": {
+    "de": "Rohrleitungs-Puzzle: Die Rohrstücke werden so gedreht, bis alle miteinander verbunden sind. 128 Level, allein, gegen den Computer oder gegen einen zweiten Spieler. C64-Umsetzung von „Loop“ von Kreyk29, angestoßen von Comet (Angaben aus dem Lauftext des Crack-Intros). Für einen Spieler laut Hokuto Force den Joystick in Port 1 benutzen.\n\nCrack von Hokuto Force, 12. Dezember 2026 (Kennung +2; Trainer und Verknüpfung von Black Beard, Original und Test von E$G). Eine eigenständige Originalfassung wurde nicht gefunden.",
+    "en": "A pipe puzzle: rotate the pipe pieces until they are all connected. 128 levels, alone, against the computer or against a second player. A C64 version of “Loop” by Kreyk29, initiated by Comet (details from the crack intro's scroll text). According to Hokuto Force, use the joystick in port 1 for a single player.\n\nCrack by Hokuto Force, 12 December 2026 (tag +2; trainer and linking by Black Beard, original supply and testing by E$G). No standalone original release was found."
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

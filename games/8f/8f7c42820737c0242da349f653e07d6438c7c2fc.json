@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8f7c42820737c0242da349f653e07d6438c7c2fc",
+  "md5": "cf33891d958a47729d9e0298541c39d2",
+  "crc32": "3d649bd1",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "pow+2d-bk.d64"
+  ],
+  "title": "Pow! +2D",
+  "year": "2026",
+  "publisher": "ditherfox",
+  "developer": "ditherfox",
+  "genres": [
+    "Sport",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Pow! ist ein Snowboard-Rennspiel in Seitenansicht, angelehnt an Alto's Adventure. Man fährt fünf Bergabschnitte hinunter: in die Hocke gehen für Tempo, durch Schotter bremsen, Gruben, Klippen und Felsen überspringen. Hält man in der Luft Feuer, dreht man einen vollen Salto; sauber gelandet gibt es Belohnung. Auf Kabellinien lässt sich zusätzliches Tempo gewinnen, Vögeln muss man ausweichen, Schnee, Eis und Fels sind unterschiedliche Untergründe.\n\nDie fünf Abschnitte werden prozedural aufgebaut. Es gibt Abschnittsvorschauen, Checkpoint-Neustarts und Bestzeiten je Abschnitt; man startet mit drei Leben (höchstens sechs, je geschafftem Abschnitt eines mehr). Sterne und Saltos bleiben nach einem Sturz erhalten.\n\nBenötigt einen C64 (PAL) mit 512-KiB-REU oder VICE (x64sc).\n\nCrack von Bad Karma, 7. Dezember 2026 (Kennung +2D; braucht wie das Original eine REU). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Pow! ist ein Snowboard-Rennspiel in Seitenansicht, angelehnt an Alto's Adventure. Man fährt fünf Bergabschnitte hinunter: in die Hocke gehen für Tempo, durch Schotter bremsen, Gruben, Klippen und Felsen überspringen. Hält man in der Luft Feuer, dreht man einen vollen Salto; sauber gelandet gibt es Belohnung. Auf Kabellinien lässt sich zusätzliches Tempo gewinnen, Vögeln muss man ausweichen, Schnee, Eis und Fels sind unterschiedliche Untergründe.\n\nDie fünf Abschnitte werden prozedural aufgebaut. Es gibt Abschnittsvorschauen, Checkpoint-Neustarts und Bestzeiten je Abschnitt; man startet mit drei Leben (höchstens sechs, je geschafftem Abschnitt eines mehr). Sterne und Saltos bleiben nach einem Sturz erhalten.\n\nBenötigt einen C64 (PAL) mit 512-KiB-REU oder VICE (x64sc).\n\nCrack von Bad Karma, 7. Dezember 2026 (Kennung +2D; braucht wie das Original eine REU). Das Original ist ebenfalls in der Datenbank.",
+    "en": "Pow! is a side-view snowboard racer inspired by Alto's Adventure. You ride down five mountain stages: tuck for speed, brake through gravel, and jump over pits, cliffs and boulders. Holding fire in the air performs a full salto; landing it cleanly pays off. Cable lines give extra speed, birds must be dodged, and snow, ice and rock are different surfaces.\n\nThe five stages are procedurally built. There are stage previews, checkpoint respawns and per-stage best times; you start with three lives (six at most, one more for every stage cleared). Stars and saltos earned are kept after a crash.\n\nRequires a C64 (PAL) with a 512 KiB REU, or VICE (x64sc).\n\nCrack by Bad Karma, 7 December 2026 (tag +2D; like the original it needs a REU). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/7b/7be629b65106cd2fbcc810eb6c99218f8cc5d998.png",
+    "sstitle": "images/bb/bba9e728afc77bb8ff3ca69caa0cae0b95a3a92a.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

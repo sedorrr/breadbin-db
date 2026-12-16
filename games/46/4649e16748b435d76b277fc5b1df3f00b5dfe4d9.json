@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "4649e16748b435d76b277fc5b1df3f00b5dfe4d9",
+  "md5": "db3d43c61e3c45738ba53d8c57a79688",
+  "crc32": "5369c9ba",
+  "size": 172432,
+  "format": "CRT",
+  "files": [
+    "sendeschluss-en.crt"
+  ],
+  "title": "SENDESCHLUSS",
+  "year": "2026",
+  "publisher": "retro-modern",
+  "developer": "retro-modern.net",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Point-and-Click-Adventure in der Nacht zum 1. November 1986: Der Radiomoderator Jan Brenner moderiert die Nachtschicht „Brenner bei Nacht“ allein im Funkhaus. Um 3:14 Uhr klingelt das Telefon, und am Apparat ist er selbst. Gespielt wird mit der Maus ohne Verbliste: Maustaste auf einem Gegenstand halten, dann Auge, Hand oder Mund wählen; die rechte Taste öffnet die Tasche. Später im Spiel gibt es zwei Spielfiguren (Wechsel mit W). Das Spiel erschien als zwei Fassungen, jeweils auf Deutsch und Englisch.\n\nFassung für den normalen C64: EasyFlash-Modul (sendeschluss.crt deutsch, sendeschluss-en.crt englisch) mit acht Räumen und rund einer halben Stunde Spielzeit. Maus 1351 in Port 1 (Joystick geht auch), Taste S wechselt das Eingabegerät, Spielstände landen im Flash des Moduls.\n\nFassung für Ultimate 64 (Firmware ab 3.15) und C64 Ultimate (Firmware ab 1.2.1): je ein Ordner mit PRG (sende_de.prg bzw. sende_en.prg), Konfigurationsdatei und Datei .u64. Zwölf Räume über den ganzen Bildschirm (320 × 256 Punkte, bis in den Rahmen) mit je 16 eigenen Farben, Ton über Ultimate Audio, vier Speicherplätze auf USB-Stick oder SD-Karte. Benötigt 16-MB-REU, Maus (1351 in Port 1 oder USB-Maus), PAL-Monitor und rund 8 MB freien Platz; die Konfiguration schaltet REU, Turbo und Audio ein. Läuft nicht auf einem normalen C64, mit einem Ultimate-II-Modul oder in VICE. Gebaut mit FABULA Studio.",
+  "texts": {
+    "de": "Point-and-Click-Adventure in der Nacht zum 1. November 1986: Der Radiomoderator Jan Brenner moderiert die Nachtschicht „Brenner bei Nacht“ allein im Funkhaus. Um 3:14 Uhr klingelt das Telefon, und am Apparat ist er selbst. Gespielt wird mit der Maus ohne Verbliste: Maustaste auf einem Gegenstand halten, dann Auge, Hand oder Mund wählen; die rechte Taste öffnet die Tasche. Später im Spiel gibt es zwei Spielfiguren (Wechsel mit W). Das Spiel erschien als zwei Fassungen, jeweils auf Deutsch und Englisch.\n\nFassung für den normalen C64: EasyFlash-Modul (sendeschluss.crt deutsch, sendeschluss-en.crt englisch) mit acht Räumen und rund einer halben Stunde Spielzeit. Maus 1351 in Port 1 (Joystick geht auch), Taste S wechselt das Eingabegerät, Spielstände landen im Flash des Moduls.\n\nFassung für Ultimate 64 (Firmware ab 3.15) und C64 Ultimate (Firmware ab 1.2.1): je ein Ordner mit PRG (sende_de.prg bzw. sende_en.prg), Konfigurationsdatei und Datei .u64. Zwölf Räume über den ganzen Bildschirm (320 × 256 Punkte, bis in den Rahmen) mit je 16 eigenen Farben, Ton über Ultimate Audio, vier Speicherplätze auf USB-Stick oder SD-Karte. Benötigt 16-MB-REU, Maus (1351 in Port 1 oder USB-Maus), PAL-Monitor und rund 8 MB freien Platz; die Konfiguration schaltet REU, Turbo und Audio ein. Läuft nicht auf einem normalen C64, mit einem Ultimate-II-Modul oder in VICE. Gebaut mit FABULA Studio.",
+    "en": "Point-and-click adventure set on the night leading into 1 November 1986: radio host Jan Brenner is alone in the broadcasting house on the night shift of \"Brenner by Night\". At 3:14 the phone rings, and the voice on the line is his own. It is played with the mouse and has no verb list: hold the mouse button on an object, then pick eye, hand or mouth; the right button opens the bag. Later in the game there are two playable characters (switch with W). The game came out in two versions, each in German and English.\n\nVersion for the standard C64: EasyFlash cartridge (sendeschluss.crt German, sendeschluss-en.crt English) with eight rooms and about half an hour of play. 1351 mouse in port 1 (a joystick works too), the S key cycles the input device, saved games are written to the cartridge flash.\n\nVersion for the Ultimate 64 (firmware 3.15 or later) and the C64 Ultimate (firmware 1.2.1 or later): one folder per language with a PRG (sende_de.prg / sende_en.prg), a configuration file and a .u64 file. Twelve rooms filling the whole screen (320 × 256 pixels, into the border area), each with 16 colours of its own, sound through Ultimate Audio, four save slots on a USB stick or SD card. Requires a 16 MB REU, a mouse (1351 in port 1 or a USB mouse), a PAL monitor and about 8 MB of free space; the configuration file switches on REU, turbo and audio. It does not run on a standard C64, with an Ultimate II cartridge or in VICE. Built with FABULA Studio."
+  },
+  "images": {
+    "sstitle": "images/97/9776b47769af557b475787a9e99545c0ecffa9d6.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

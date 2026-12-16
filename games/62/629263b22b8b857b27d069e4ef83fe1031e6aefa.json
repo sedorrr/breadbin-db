@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "629263b22b8b857b27d069e4ef83fe1031e6aefa",
+  "md5": "1da30fef78b0b7d3d4a74b0f5396dab9",
+  "crc32": "2d441e54",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "4goalv2.d64"
+  ],
+  "title": "4GOAL v2",
+  "year": "2026",
+  "publisher": "emmonks",
+  "developer": "emmonks",
+  "genres": [
+    "Sport",
+    "Arcade"
+  ],
+  "players": "1-4",
+  "synopsis": "Fußballspiel im Arcade-Stil, ausgelegt auf Mehrspieler-Wettkämpfe zu Hause, bis zu vier Spieler gleichzeitig. Weiterentwicklung des ersten 4GOAL mit überarbeiteter Grafik und Spielbarkeit und nach Angabe des Autors der letzte Teil der Reihe. Spielmodi: Club World Cup, Worldcup mit Nationalmannschaften, C64 League mit von C64-Spielen inspirierten Teams, Champions League mit Klubs der 1980er, Turnier und Challenge (Team- und Battle-Royale-Modus), Goalkeeper (Torwartspiel für bis zu zwei Spieler) und ein eingebauter Joystick-Test für vier Spieler.\n\nSteuerung: Spieler 1 Joystick Port 2, Spieler 2 Joystick Port 1, Spieler 3 und 4 über Vier-Spieler-Adapter (CGA/Protovision) oder Tastatur (Spieler 3: W/S/A/D, Feuer Q; Spieler 4: I/K/J/L, Feuer O). Menüs bedient nur Spieler 1. In C geschrieben. Erschienen als Modul (CRT) und Diskette (D64). Kostenlos.\n\nCode, Grafik und Ton: emmonks",
+  "texts": {
+    "de": "Fußballspiel im Arcade-Stil, ausgelegt auf Mehrspieler-Wettkämpfe zu Hause, bis zu vier Spieler gleichzeitig. Weiterentwicklung des ersten 4GOAL mit überarbeiteter Grafik und Spielbarkeit und nach Angabe des Autors der letzte Teil der Reihe. Spielmodi: Club World Cup, Worldcup mit Nationalmannschaften, C64 League mit von C64-Spielen inspirierten Teams, Champions League mit Klubs der 1980er, Turnier und Challenge (Team- und Battle-Royale-Modus), Goalkeeper (Torwartspiel für bis zu zwei Spieler) und ein eingebauter Joystick-Test für vier Spieler.\n\nSteuerung: Spieler 1 Joystick Port 2, Spieler 2 Joystick Port 1, Spieler 3 und 4 über Vier-Spieler-Adapter (CGA/Protovision) oder Tastatur (Spieler 3: W/S/A/D, Feuer Q; Spieler 4: I/K/J/L, Feuer O). Menüs bedient nur Spieler 1. In C geschrieben. Erschienen als Modul (CRT) und Diskette (D64). Kostenlos.\n\nCode, Grafik und Ton: emmonks",
+    "en": "Arcade-style soccer game built for local multiplayer matches at home, with up to four players at once. A development of the original 4GOAL with reworked graphics and gameplay and, according to the author, the final entry in the series. Game modes: Club World Cup, Worldcup with national teams, C64 League with teams inspired by C64 games, Champions League with clubs of the 1980s, Tournament and Challenge (team and battle royale modes), Goalkeeper (a goalkeeper game for up to two players) and a built-in four-player joystick tester.\n\nControls: player 1 joystick port 2, player 2 joystick port 1, players 3 and 4 through a four-player adapter (CGA/Protovision) or the keyboard (player 3: W/S/A/D, fire Q; player 4: I/K/J/L, fire O). Only player 1 operates the menus. Written in C. Released as a cartridge (CRT) and a disk (D64). Free.\n\nCode, graphics and sound: emmonks"
+  },
+  "images": {
+    "sstitle": "images/88/884a84d1f8c66a803ae5b4eccc97297c944884d4.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

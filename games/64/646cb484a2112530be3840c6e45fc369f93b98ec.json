@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "646cb484a2112530be3840c6e45fc369f93b98ec",
+  "md5": "975c66d3cd905b3a5887c10b83e39116",
+  "crc32": "0c6bcdd2",
+  "size": 394082,
+  "format": "TAP",
+  "files": [
+    "relax_dangerous.tap"
+  ],
+  "title": "Build Dangerous II: Relax Dangerous",
+  "year": "2026",
+  "publisher": "Revive8Bit",
+  "developer": "Revive8Bit",
+  "genres": [
+    "Plattform",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Zweiter Teil der Reihe um Inspektor Thanos, die mit „Build Dangerous“ begann. Thanos ist mit seiner Frau Tasha im Urlaub bei einem Reisebüro, das vom Schurken aus dem ersten Teil geführt wird, und jede Attraktion ist lebensgefährlich. Als Plattformspiel muss er wie gewohnt jede Falle finden, bevor die Touristen eintreten. Die Handlung läuft über sechs Reiseziele bis zu einem Hotel in einem Vulkan.\n\nErschienen im Dezember 2026 als Disk (D64) und als Band (TAP). Handbuch auf Englisch und Griechisch als PDF beim Spiel.\n\nProgrammierung und Grafik: Revive8Bit",
+  "texts": {
+    "de": "Zweiter Teil der Reihe um Inspektor Thanos, die mit „Build Dangerous“ begann. Thanos ist mit seiner Frau Tasha im Urlaub bei einem Reisebüro, das vom Schurken aus dem ersten Teil geführt wird, und jede Attraktion ist lebensgefährlich. Als Plattformspiel muss er wie gewohnt jede Falle finden, bevor die Touristen eintreten. Die Handlung läuft über sechs Reiseziele bis zu einem Hotel in einem Vulkan.\n\nErschienen im Dezember 2026 als Disk (D64) und als Band (TAP). Handbuch auf Englisch und Griechisch als PDF beim Spiel.\n\nProgrammierung und Grafik: Revive8Bit",
+    "en": "Second game in the series about Inspector Thanos that began with \"Build Dangerous\". Thanos is on holiday with his wife Tasha, booked through an agency run by the villain of the first game, and every attraction is lethal. As a platformer he has to find every trap before the tourists walk in, as usual. The story takes in six destinations and ends at a hotel built inside a volcano.\n\nReleased in December 2026 on disk (D64) and on tape (TAP). English and Greek manuals (PDF) come with the game.\n\nCode and graphics: Revive8Bit"
+  },
+  "images": {
+    "ss": "images/81/81b199ca02dedabce25159ecb1479162b42dc1a1.png",
+    "sstitle": "images/54/547dd4e300480e6e7a34e0a5243726bdba633aa2.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

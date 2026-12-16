@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5b8103ca36a70b998713ad7c2a2f49e08e0eeaf1",
+  "md5": "a1b667108569b1cc1501615f3be9afd5",
+  "crc32": "a1972168",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "quirkafleeg-c64-v1.0.1.d64"
+  ],
+  "title": "Quirkafleeg",
+  "year": "2026",
+  "publisher": "Anders Strange",
+  "developer": "Anders Strange",
+  "genres": [
+    "Brettspiele",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Schachprogramm für den C64 und den C128 (im C64-Modus), komplett in 6502-Assembler geschrieben. Der Spieler führt Weiß und gibt Züge als Von- und Nach-Feld ein (e2e4, RETURN); alternativ wählt man Figur und Zielfeld mit Cursor, Joystick in Port 2 oder Buchstaben und Ziffern. Der Computer denkt auch während der Bedenkzeit des Spielers weiter (Pondering). Während der Suche zeigt er Bewertung, Suchtiefe und bisher besten Zug an; Züge erscheinen in Standardnotation. Es gibt acht Bedenkzeitstufen von 5 Sekunden pro Zug bis Turnierzeit, Uhren für beide Seiten, ein Eröffnungsbuch (F2 ein/aus), Tipp (?), Zug zurück und vor (− und +), das Brett drehen (F3), eine Stellungseingabe (s), die Partieliste (l) und eine Hilfeseite (F8). F1 lässt den Computer die Seite am Zug spielen, so kann man auch Schwarz übernehmen. Erkannt werden Matt, Patt, Dreifachwiederholung, 50-Züge-Regel und Remis durch Material.\n\nDas Programm schaltet BASIC und KERNAL sofort ab und belegt den ganzen Speicher. Auf einem C128 erkennt es den 2-MHz-Modus selbst (F4 schaltet zwischen 1,4-fach, 1 MHz und 2 MHz mit abgeschaltetem Bild). Die Datei ist gepackt (rund 25 KB, laufend 47 KB) und lädt von einer normalen 1541 etwa eine Minute (LOAD\"QUIRKAFLEEG\",8 und RUN). Version 1.0.1 vom 12. Dezember 2026; Freeware, laut Autor nur in Emulatoren getestet, nicht auf echter Hardware.\n\nCode: Anders Strange",
+  "texts": {
+    "de": "Schachprogramm für den C64 und den C128 (im C64-Modus), komplett in 6502-Assembler geschrieben. Der Spieler führt Weiß und gibt Züge als Von- und Nach-Feld ein (e2e4, RETURN); alternativ wählt man Figur und Zielfeld mit Cursor, Joystick in Port 2 oder Buchstaben und Ziffern. Der Computer denkt auch während der Bedenkzeit des Spielers weiter (Pondering). Während der Suche zeigt er Bewertung, Suchtiefe und bisher besten Zug an; Züge erscheinen in Standardnotation. Es gibt acht Bedenkzeitstufen von 5 Sekunden pro Zug bis Turnierzeit, Uhren für beide Seiten, ein Eröffnungsbuch (F2 ein/aus), Tipp (?), Zug zurück und vor (− und +), das Brett drehen (F3), eine Stellungseingabe (s), die Partieliste (l) und eine Hilfeseite (F8). F1 lässt den Computer die Seite am Zug spielen, so kann man auch Schwarz übernehmen. Erkannt werden Matt, Patt, Dreifachwiederholung, 50-Züge-Regel und Remis durch Material.\n\nDas Programm schaltet BASIC und KERNAL sofort ab und belegt den ganzen Speicher. Auf einem C128 erkennt es den 2-MHz-Modus selbst (F4 schaltet zwischen 1,4-fach, 1 MHz und 2 MHz mit abgeschaltetem Bild). Die Datei ist gepackt (rund 25 KB, laufend 47 KB) und lädt von einer normalen 1541 etwa eine Minute (LOAD\"QUIRKAFLEEG\",8 und RUN). Version 1.0.1 vom 12. Dezember 2026; Freeware, laut Autor nur in Emulatoren getestet, nicht auf echter Hardware.\n\nCode: Anders Strange",
+    "en": "A chess program for the C64 and for the C128 in C64 mode, written entirely in 6502 assembler. The player takes White and enters moves as from- and to-square (e2e4, RETURN); alternatively a piece and its target square can be picked with the cursor, a joystick in port 2, or letters and digits. The computer keeps thinking on the player's time (pondering). While searching it shows the score, depth and best move so far, and moves are shown in standard notation. There are eight time levels from 5 seconds per move to tournament time, clocks for both sides, an opening book (F2 on/off), hints (?), take back and replay (− and +), board flipping (F3), position set-up (s), a game list (l) and a help page (F8). F1 makes the computer play the side to move, so the player can also take Black. Checkmate, stalemate, threefold repetition, the 50-move rule and draws by material are recognised.\n\nThe program switches off BASIC and the KERNAL at once and takes over the whole memory. On a C128 it finds the 2 MHz mode by itself (F4 cycles through 1.4x, 1 MHz and 2 MHz with the screen off). The file is packed (about 25 KB, 47 KB once running) and takes about a minute to load from a standard 1541 (LOAD\"QUIRKAFLEEG\",8 and RUN). Version 1.0.1 of 12 December 2026; freeware, according to the author tested in emulators only, not on real hardware.\n\nCode: Anders Strange"
+  },
+  "images": {
+    "ss": "images/d5/d57927eb2c02e61609dce611a093eeffa4a74013.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

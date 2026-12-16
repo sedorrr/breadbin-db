@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "150917b4b4ee3f1580d37c327db24d4cef54ed31",
+  "md5": "bd5cf023bb976f955d2d95fe34c9fd5b",
+  "crc32": "47737b31",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Lumin8-BASE-10.d64"
+  ],
+  "title": "Lumin8",
+  "year": "2026",
+  "publisher": "buzzwordenabled",
+  "developer": "buzzwordenabled",
+  "genres": [
+    "Puzzle",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Von Lumines inspiriertes Fallblock-Puzzle: Zweifarbige Blöcke werden gedreht und fallen gelassen, um massive 2×2-Quadrate zu bilden. Eine Zeitlinie läuft im Takt der Musik über das Feld und löscht die Treffer; je mehr Quadrate in einem Durchlauf erfasst werden, desto höher der Multiplikator. Es gibt 32 Stufen mit eigener Blockgrafik und Farbpalette und 32 eigene SID-Stücke, dazu Kettenreaktionen, Spezialsteine, Bonus für ein leeres Feld, endlos steigendes Tempo, ein eingebautes Tutorial und Steuerung per Tastatur oder Joystick.\n\nDie D81 erkennt die Hardware selbst: Im Modus BASE (normaler C64, ohne Speichererweiterung) gibt es alle 32 Stufen mit statischen Hintergründen und dreistimmiger SID-Musik; im Modus EXTREME GFX (REU mit mindestens 512 KB) kommen animierte Hintergründe und zusätzliche Effekte hinzu, wählbar mit drei- oder sechsstimmiger SID-Musik (zweiter SID bei $D420). Ohne passende REU startet automatisch BASE. Für 1541-Nutzer gibt es zusätzlich eine eigenständige D64 (nur BASE).",
+  "texts": {
+    "de": "Von Lumines inspiriertes Fallblock-Puzzle: Zweifarbige Blöcke werden gedreht und fallen gelassen, um massive 2×2-Quadrate zu bilden. Eine Zeitlinie läuft im Takt der Musik über das Feld und löscht die Treffer; je mehr Quadrate in einem Durchlauf erfasst werden, desto höher der Multiplikator. Es gibt 32 Stufen mit eigener Blockgrafik und Farbpalette und 32 eigene SID-Stücke, dazu Kettenreaktionen, Spezialsteine, Bonus für ein leeres Feld, endlos steigendes Tempo, ein eingebautes Tutorial und Steuerung per Tastatur oder Joystick.\n\nDie D81 erkennt die Hardware selbst: Im Modus BASE (normaler C64, ohne Speichererweiterung) gibt es alle 32 Stufen mit statischen Hintergründen und dreistimmiger SID-Musik; im Modus EXTREME GFX (REU mit mindestens 512 KB) kommen animierte Hintergründe und zusätzliche Effekte hinzu, wählbar mit drei- oder sechsstimmiger SID-Musik (zweiter SID bei $D420). Ohne passende REU startet automatisch BASE. Für 1541-Nutzer gibt es zusätzlich eine eigenständige D64 (nur BASE).",
+    "en": "Falling-block puzzle inspired by Lumines: two-colour blocks are rotated and dropped to form solid 2×2 squares. A timeline sweeps across the field in time with the music and clears the matches; the more squares are caught in one pass, the bigger the multiplier. There are 32 stages, each with its own block artwork and colour palette, and 32 original SID tracks, plus chain reactions, special gems, a board-clearing bonus, endlessly rising tempo, a built-in tutorial and keyboard or joystick control.\n\nThe D81 detects the hardware by itself: in BASE mode (standard C64, no memory expansion) there are all 32 stages with static backgrounds and three-voice SID music; in EXTREME GFX mode (REU of at least 512 KB) animated backgrounds and extra effects are added, with a choice of three- or six-voice SID music (second SID at $D420). Without a suitable REU, BASE starts automatically. For 1541 users there is also a standalone D64 (BASE only)."
+  },
+  "images": {
+    "ss": "images/ac/ac28797722be5a35214031ffb35c2a3bfe18fedb.png",
+    "sstitle": "images/ba/ba6530a0609654553688a3fc2086221112f1bffb.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

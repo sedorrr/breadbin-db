@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0252a79396869a5502de262fba8c0c38defa9ad6",
+  "md5": "c0b6549ea021d77c8f3670b19194a52e",
+  "crc32": "5e192092",
+  "size": 23222,
+  "format": "PRG",
+  "files": [
+    "shikaku2.prg"
+  ],
+  "title": "Shikaku II",
+  "year": "2026",
+  "publisher": "Aries Pixel Factory",
+  "developer": "Zsolt Prievara (PZsolt)",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Fortsetzung des japanischen Logikrätsels Shikaku, dessen Vorgänger auf der Cover-Diskette der ZZAP! 64 erschien. Das Spielfeld ist in Rechtecke zu teilen, so dass jedes Rechteck genau eine Zahl enthält und seine Fläche dieser Zahl entspricht. Drei Modi: Zen-Modus mit 64 festen Rätseln ohne Zeitlimit, Arcade-Modus mit 64 zufällig erzeugten Rätseln, der mit 15 Sekunden beginnt und je gelöstem Level 15 Sekunden gutschreibt, und Quick Play mit einem zufälligen Rätsel in 60 Sekunden. Rätsel bis 12 × 6 Felder mit eindeutiger Lösung, Levelcode-System, eigene Highscores für alle drei Modi, Bambus-Aufmachung mit SID-Musik.\n\nBedienung per Tastatur oder Joystick, PAL und NTSC. Als D64 und PRG erschienen, ein 13-seitiges Handbuch (PDF) liegt bei. Kostenlos, freiwillige Unterstützung möglich.\n\nCode und Spieldesign: Zsolt Prievara · Musik: János Hegedűs (Hege8) · Grafikwerkzeug: Gábor Varga (GDTools-GFX)",
+  "texts": {
+    "de": "Fortsetzung des japanischen Logikrätsels Shikaku, dessen Vorgänger auf der Cover-Diskette der ZZAP! 64 erschien. Das Spielfeld ist in Rechtecke zu teilen, so dass jedes Rechteck genau eine Zahl enthält und seine Fläche dieser Zahl entspricht. Drei Modi: Zen-Modus mit 64 festen Rätseln ohne Zeitlimit, Arcade-Modus mit 64 zufällig erzeugten Rätseln, der mit 15 Sekunden beginnt und je gelöstem Level 15 Sekunden gutschreibt, und Quick Play mit einem zufälligen Rätsel in 60 Sekunden. Rätsel bis 12 × 6 Felder mit eindeutiger Lösung, Levelcode-System, eigene Highscores für alle drei Modi, Bambus-Aufmachung mit SID-Musik.\n\nBedienung per Tastatur oder Joystick, PAL und NTSC. Als D64 und PRG erschienen, ein 13-seitiges Handbuch (PDF) liegt bei. Kostenlos, freiwillige Unterstützung möglich.\n\nCode und Spieldesign: Zsolt Prievara · Musik: János Hegedűs (Hege8) · Grafikwerkzeug: Gábor Varga (GDTools-GFX)",
+    "en": "Sequel to the Japanese logic puzzle Shikaku, whose predecessor appeared on the ZZAP! 64 cover disk. The grid has to be divided into rectangles so that each rectangle contains exactly one number and its area matches that number. Three modes: Zen mode with 64 fixed puzzles and no time limit, Arcade mode with 64 randomly generated puzzles that starts with 15 seconds and adds 15 seconds for every solved level, and Quick Play with one random puzzle to solve in 60 seconds. Puzzles up to 12 × 6 cells with unique solutions, a level code system, separate high scores for all three modes, and a bamboo-themed presentation with SID music.\n\nKeyboard or joystick control, PAL and NTSC. Released as D64 and PRG, with a 13-page player's manual (PDF). Free, voluntary support welcome.\n\nCode and game design: Zsolt Prievara· Music: János Hegedűs (Hege8) · Graphics tool: Gábor Varga (GDTools-GFX)"
+  },
+  "images": {
+    "ss": "images/7a/7a339981e043a76dff01b65f5e3fe374f49e5808.png",
+    "sstitle": "images/77/77d4811da37d34098e80e6b003c096635b75d72a.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2ff5a6eeffd81294bb31be7fd52e34f6493173d0",
+  "md5": "b913b063539169c45f4cfeedbb3fcbba",
+  "crc32": "f99a192b",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "SNOWBALL_SNIPER-4.d64"
+  ],
+  "title": "Snowball Sniper",
+  "year": "2026",
+  "publisher": "Mjnurney",
+  "developer": "Mjnurney",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Bei der jährlichen Schneeballschlacht am 24. Dezember tritt der Weihnachtsmann gegen die Elfen an. Der Spieler wechselt zwischen zwei Zuständen: hinter der Schneewehe geduckt (Joystick hoch oder Leertaste zum Auftauchen) und im Fernrohr, in dem mit dem Joystick gezielt wird; am Rand scrollt ein zwei Bildschirme breites Panorama. Feuer halten füllt den Kraftbalken, beim Loslassen fliegt der Schneeball, der mit der Entfernung fällt und vom Wind abgetrieben wird. Die Elfen tauchen hinter drei Schneewällen (nah, mittel, weit) auf; je weiter, desto kleiner und desto mehr Kraft ist nötig. Pro Level hält der Weihnachtsmann fünf Treffer aus. Drei Level mit 6, 10 und 14 Elfen, wachsender Trefferquote und mehr gleichzeitigen Zielen.\n\nPAL-Diskette (D64), Start mit LOAD\"*\",8,1. Mit Highscore, Soundeffekten und „Jingle Bells“ auf Titel- und Siegbildschirm.",
+  "texts": {
+    "de": "Bei der jährlichen Schneeballschlacht am 24. Dezember tritt der Weihnachtsmann gegen die Elfen an. Der Spieler wechselt zwischen zwei Zuständen: hinter der Schneewehe geduckt (Joystick hoch oder Leertaste zum Auftauchen) und im Fernrohr, in dem mit dem Joystick gezielt wird; am Rand scrollt ein zwei Bildschirme breites Panorama. Feuer halten füllt den Kraftbalken, beim Loslassen fliegt der Schneeball, der mit der Entfernung fällt und vom Wind abgetrieben wird. Die Elfen tauchen hinter drei Schneewällen (nah, mittel, weit) auf; je weiter, desto kleiner und desto mehr Kraft ist nötig. Pro Level hält der Weihnachtsmann fünf Treffer aus. Drei Level mit 6, 10 und 14 Elfen, wachsender Trefferquote und mehr gleichzeitigen Zielen.\n\nPAL-Diskette (D64), Start mit LOAD\"*\",8,1. Mit Highscore, Soundeffekten und „Jingle Bells“ auf Titel- und Siegbildschirm.",
+    "en": "In the annual Santa versus elves snowball fight on 24 December, Santa takes on the elves. The player switches between two states: ducked behind the snowdrift (push up or press Space to pop up) and looking through a scope, aimed with the joystick; at the edge the view pans across a panorama two screens wide. Holding fire fills the power bar, and releasing throws the snowball, which drops with distance and drifts with the wind. The elves pop up behind three snow banks (near, middle, far); the farther, the smaller they are and the more power is needed. Santa can take five hits per level. Three levels with 6, 10 and 14 elves, rising elf accuracy and more simultaneous targets.\n\nPAL disk (D64), start with LOAD\"*\",8,1. With high score, sound effects and \"Jingle Bells\" on the title and victory screens."
+  },
+  "images": {
+    "ss": "images/b2/b2c0ecf8acb7cf35358b707ce104215f4095260c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

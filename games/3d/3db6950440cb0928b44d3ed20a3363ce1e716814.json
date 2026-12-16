@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3db6950440cb0928b44d3ed20a3363ce1e716814",
+  "md5": "782cd0600fafbbd2bc7fd9c5970c5a6d",
+  "crc32": "44f86dfd",
+  "size": 303760,
+  "format": "CRT",
+  "files": [
+    "noxa+10dh-bk.crt"
+  ],
+  "title": "Nox Atra +10DH",
+  "year": "2026",
+  "publisher": "Philippe Lightbeing",
+  "developer": "Philippe Lightbeing",
+  "genres": [
+    "Rollenspiele",
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Erkundungsspiel in einem Schloss, frei angelehnt an „L'Aigle d'Or“ (Loriciels, 1984/85, ursprünglich von Louis-Marie Rocques für Oric und Thomson geschrieben), aber ausdrücklich nicht dasselbe Spiel. Man durchstreift die Räume, kauft beim Händler mit dem mitgeführten Gold Fläschchen, Fackel, Seil und Brecheisen und kann Dinge aufheben, öffnen, trinken, lesen, erklimmen, überspringen oder sich hinknien. Dazu gibt es ein Inventar, einen Titelbildschirm mit animiertem Intro und Musik.\n\nDas Spiel liegt als D81 vor (fünf Sprachfassungen passen nicht auf eine 1541-Diskette): Englisch, Französisch, Deutsch, Italienisch und Spanisch, gewählt über ein Menü vor dem Laden. Start mit LOAD\"MAIN\",8 und RUN; nur PAL, ohne Emulator wird ein Fastloader empfohlen. Laut Autor nur in VICE (PAL) getestet.\n\nCode, Grafik und Ton: Philippe Lightbeing\n\nCrack von Bad Karma, 11. Dezember 2026 (Kennung +10DH, nur PAL; als PRG und als Modul). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Erkundungsspiel in einem Schloss, frei angelehnt an „L'Aigle d'Or“ (Loriciels, 1984/85, ursprünglich von Louis-Marie Rocques für Oric und Thomson geschrieben), aber ausdrücklich nicht dasselbe Spiel. Man durchstreift die Räume, kauft beim Händler mit dem mitgeführten Gold Fläschchen, Fackel, Seil und Brecheisen und kann Dinge aufheben, öffnen, trinken, lesen, erklimmen, überspringen oder sich hinknien. Dazu gibt es ein Inventar, einen Titelbildschirm mit animiertem Intro und Musik.\n\nDas Spiel liegt als D81 vor (fünf Sprachfassungen passen nicht auf eine 1541-Diskette): Englisch, Französisch, Deutsch, Italienisch und Spanisch, gewählt über ein Menü vor dem Laden. Start mit LOAD\"MAIN\",8 und RUN; nur PAL, ohne Emulator wird ein Fastloader empfohlen. Laut Autor nur in VICE (PAL) getestet.\n\nCode, Grafik und Ton: Philippe Lightbeing\n\nCrack von Bad Karma, 11. Dezember 2026 (Kennung +10DH, nur PAL; als PRG und als Modul). Das Original ist ebenfalls in der Datenbank.",
+    "en": "A castle exploration game loosely inspired by \"L'Aigle d'Or\" (Loriciels, 1984/85, originally written by Louis-Marie Rocques for Oric and Thomson computers), though explicitly not the same game. You roam the rooms, buy a vial, torch, rope and crowbar from the merchant with the gold you carry, and can pick up, open, drink, read, climb, jump or kneel. It also has an inventory and a title screen with an animated intro and music.\n\nThe game comes as a D81 because five language versions do not fit on a 1541 disk: English, French, German, Italian and Spanish, chosen from a menu before loading. Start with LOAD\"MAIN\",8 and RUN; PAL only, and a fastloader is recommended when not using an emulator. The author only tested it in VICE (PAL).\n\nCode, graphics and sound: Philippe Lightbeing\n\nCrack by Bad Karma, 11 December 2026 (tag +10DH, PAL only; as PRG and as cartridge). The original is also in the database."
+  },
+  "images": {
+    "sstitle": "images/95/9538f5820ec065e777c4bbe958eb066bec34d39f.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

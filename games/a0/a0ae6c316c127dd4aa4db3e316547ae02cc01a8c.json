@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a0ae6c316c127dd4aa4db3e316547ae02cc01a8c",
+  "md5": "dc089b6d8e8f33300b77ff0b1e9da695",
+  "crc32": "fc7c868f",
+  "size": 419031,
+  "format": "TAP",
+  "files": [
+    "Olafs_Chimney_Chaos.tap"
+  ],
+  "title": "Olaf's Chimney Chaos",
+  "year": "2026",
+  "publisher": "Olaf Entertainment",
+  "developer": "Olaf Entertainment (GtronX)",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Der Weihnachtsmann wirft in großer Eile Geschenke durch den Kamin, und Olaf muss sie aus dem Kamin holen und in die passenden Kisten tragen. Ein roter Stern bringt 15 Punkte, ein grüner Baum 5 und eine blaue Glocke 10. Nach je acht richtig einsortierten Geschenken steigt der Level. Ein falsch abgelegtes Geschenk oder ein überlaufender Kamin kostet ein Leben. Gelegentlich bringt Magnus eine heiße Schokolade, die Olaf vorübergehend schneller macht. Fortsetzung von „Olaf's Mole Odyssey – Christmas Edition“, erschienen im Dezember 2026.\n\nFür den C64 (PAL empfohlen), Joystick in Port 2: Feuer nimmt Geschenke auf, legt sie ab oder trinkt die Schokolade, F1 schaltet die Musik um, Leertaste pausiert. Zehn beste Ergebnisse werden dauerhaft gespeichert. Erschienen als Diskette (D64) und Kassette (TAP) mit animiertem Bandlader; beide enthalten dasselbe Spiel. Anleitung auf Deutsch und Englisch liegt dem Download bei. Kostenlos, freiwillige Unterstützung möglich.",
+  "texts": {
+    "de": "Der Weihnachtsmann wirft in großer Eile Geschenke durch den Kamin, und Olaf muss sie aus dem Kamin holen und in die passenden Kisten tragen. Ein roter Stern bringt 15 Punkte, ein grüner Baum 5 und eine blaue Glocke 10. Nach je acht richtig einsortierten Geschenken steigt der Level. Ein falsch abgelegtes Geschenk oder ein überlaufender Kamin kostet ein Leben. Gelegentlich bringt Magnus eine heiße Schokolade, die Olaf vorübergehend schneller macht. Fortsetzung von „Olaf's Mole Odyssey – Christmas Edition“, erschienen im Dezember 2026.\n\nFür den C64 (PAL empfohlen), Joystick in Port 2: Feuer nimmt Geschenke auf, legt sie ab oder trinkt die Schokolade, F1 schaltet die Musik um, Leertaste pausiert. Zehn beste Ergebnisse werden dauerhaft gespeichert. Erschienen als Diskette (D64) und Kassette (TAP) mit animiertem Bandlader; beide enthalten dasselbe Spiel. Anleitung auf Deutsch und Englisch liegt dem Download bei. Kostenlos, freiwillige Unterstützung möglich.",
+    "en": "Santa is in such a hurry that he drops presents down the chimney, and Olaf has to take them from the fireplace and carry them to the matching crates. A red star is worth 15 points, a green tree 5 and a blue bell 10. Every eight correctly sorted presents raise the level. A wrongly placed present or an overflowing fireplace costs a life. Now and then Magnus brings a hot chocolate that gives Olaf a temporary speed boost. Sequel to \"Olaf's Mole Odyssey – Christmas Edition\", released in December 2026.\n\nFor the C64 (PAL recommended), joystick in port 2: fire picks up and drops presents or drinks the chocolate, F1 toggles the music, Space pauses. The top ten scores are saved persistently. Released as a disk (D64) and a cassette (TAP) with an animated tape loader; both contain the same game. Manuals in German and English come with the download. Free, voluntary support welcome."
+  },
+  "images": {
+    "ss": "images/73/734c4afb09d646bc508de2aa2f13c5b2a3051789.png",
+    "sstitle": "images/1e/1ed57e50258b36f043779d59694c91cf076272fc.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

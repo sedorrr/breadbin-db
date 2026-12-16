@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8ac4a4c53ceec1e6cb570a15d5b356816b2959c1",
+  "md5": "7e3ac8e57800770e8f0ccffac54ef781",
+  "crc32": "1e0ff92a",
+  "size": 131392,
+  "format": "CRT",
+  "files": [
+    "3-dwarfs.crt"
+  ],
+  "title": "3 Dwarfs",
+  "year": "2026",
+  "publisher": "Retro Pixel Corp",
+  "developer": "Konstantinos Patronas",
+  "genres": [
+    "Puzzle",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Rätsel-Plattformspiel um drei Zwerge mit je einer eigenen Fähigkeit: Eitri bricht durch Wände, Brokk schießt auf unerreichbare Ziele, Dvalin schützt mit seinem Schild vor Pfeilen, trägt die anderen und gleitet auf heißer Luft. Alle drei müssen den Ausgang jedes Raums erreichen; man wechselt zwischen ihnen und kann einen Zwerg auf einer Platte stehen oder mit erhobenem Schild zurücklassen. Die 31 Räume verteilen sich auf fünf nordische Welten mit eigenen Kacheln, Farben und SID-Melodien. Dazu kommen Eis, Eiszapfen, Aufwinde, Lava, brüchige Böden, Feuerstrahlen, Kisten, Bomben, Untote, Federn, bewegliche Plattformen und Lokis falsche Wände; ein Bossraum mit Loki ist durch List zu lösen. Mit „Follow me“ folgen die beiden anderen Zwerge dem gesteuerten, auch über Leitern. Jeder Raum hat ein Passwort. Erschienen im Oktober 2026.\n\nDie Vollversion liegt als 128-KB-Modul (Magic-Desk-Typ, etwa für Kung Fu Flash oder Ultimate-Cartridge) und als D64 vor, bei der jede Welt beim Erreichen nachgeladen wird (LOAD\"*\",8,1 und RUN). Weiches Scrolling in alle Richtungen, die zwei Sprites hohen Zwerge sind über den Bildschirm gemultiplext. Steuerung: Joystick in Port 2; Tastatur: Pfeiltasten, X Fähigkeit, Leertaste nächster Zwerg, F „Follow me“, I Gegenstand, R Neustart. Ein Handbuch (PDF) liegt dem Spiel bei; Demo (erste Welt, sechs Räume) wird separat angeboten.\n\nCode, Grafik und Musik: Konstantinos Patronas (Retro Pixel Corp)",
+  "texts": {
+    "de": "Rätsel-Plattformspiel um drei Zwerge mit je einer eigenen Fähigkeit: Eitri bricht durch Wände, Brokk schießt auf unerreichbare Ziele, Dvalin schützt mit seinem Schild vor Pfeilen, trägt die anderen und gleitet auf heißer Luft. Alle drei müssen den Ausgang jedes Raums erreichen; man wechselt zwischen ihnen und kann einen Zwerg auf einer Platte stehen oder mit erhobenem Schild zurücklassen. Die 31 Räume verteilen sich auf fünf nordische Welten mit eigenen Kacheln, Farben und SID-Melodien. Dazu kommen Eis, Eiszapfen, Aufwinde, Lava, brüchige Böden, Feuerstrahlen, Kisten, Bomben, Untote, Federn, bewegliche Plattformen und Lokis falsche Wände; ein Bossraum mit Loki ist durch List zu lösen. Mit „Follow me“ folgen die beiden anderen Zwerge dem gesteuerten, auch über Leitern. Jeder Raum hat ein Passwort. Erschienen im Oktober 2026.\n\nDie Vollversion liegt als 128-KB-Modul (Magic-Desk-Typ, etwa für Kung Fu Flash oder Ultimate-Cartridge) und als D64 vor, bei der jede Welt beim Erreichen nachgeladen wird (LOAD\"*\",8,1 und RUN). Weiches Scrolling in alle Richtungen, die zwei Sprites hohen Zwerge sind über den Bildschirm gemultiplext. Steuerung: Joystick in Port 2; Tastatur: Pfeiltasten, X Fähigkeit, Leertaste nächster Zwerg, F „Follow me“, I Gegenstand, R Neustart. Ein Handbuch (PDF) liegt dem Spiel bei; Demo (erste Welt, sechs Räume) wird separat angeboten.\n\nCode, Grafik und Musik: Konstantinos Patronas (Retro Pixel Corp)",
+    "en": "A puzzle platformer about three dwarfs, each with an ability of his own: Eitri charges through walls, Brokk shoots targets nobody can reach, and Dvalin's shield stops arrows, carries the others and glides on hot air. All three have to reach the exit of every room, so the player switches between them and may leave one standing on a plate or holding his shield up. The 31 rooms are spread over five Norse realms, each with its own tiles, colours and SID tune. Hazards and helpers include ice, icicles, updrafts, lava, crumbling floors, fire jets, crates, bombs, undead, springs, moving platforms and Loki's fake walls; a boss room with Loki has to be solved by outwitting him. A \"Follow me\" command makes the other two dwarfs walk after the one being controlled, ladders included. Every room has a password. Released in October 2026.\n\nThe full game comes as a 128 KB cartridge (Magic Desk type, e.g. for a Kung Fu Flash or an Ultimate cartridge) and as a D64 that loads each world as you reach it (LOAD\"*\",8,1 and RUN). It features smooth scrolling in all directions, with the two-sprite-tall dwarfs multiplexed down the screen. Control: joystick in port 2; keyboard: cursor keys, X ability, SPACE next dwarf, F follow me, I item, R restart. A manual (PDF) accompanies the game; a demo (the first world, six rooms) is offered separately.\n\nCode, graphics and music: Konstantinos Patronas (Retro Pixel Corp)"
+  },
+  "images": {
+    "ss": "images/6d/6decbece5415069c7240f6801031b5ca2cc8a2c0.png",
+    "sstitle": "images/a7/a7b94904687a24df8a805ba747394eb95701ceb4.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

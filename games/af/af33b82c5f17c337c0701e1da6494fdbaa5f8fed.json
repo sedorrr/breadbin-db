@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "af33b82c5f17c337c0701e1da6494fdbaa5f8fed",
+  "md5": "cf9330b8cf71d3fbbe5c81314b1fd347",
+  "crc32": "68e8585a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "kabulspy_lado6.d64"
+  ],
+  "title": "Kabul Spy",
+  "year": "2026",
+  "publisher": "asapreta",
+  "developer": "asapreta",
+  "genres": [
+    "Abenteuer",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Grafik-Textadventure im Afghanistan der 1980er Jahre: Der Spieler ist ein Agent, der den von der KGB entführten Professor Paul Eisenstadt finden und zurückbringen soll. Die Reise beginnt an einem kleinen Flughafen in Pakistan und führt durch Städte, Wüsten, Wälder, Höhlen und Militärposten bis nach Kabul, wo der Kontaktmann Hisrin wartet. Es gibt 115 Orte mit je einem eigenen Multicolor-Bitmapbild, 470 Punkte und drei Enden. Der Parser versteht ganze Sätze wie „PEGAR LAMPARINA“ oder „DAR DINHEIRO AO GUARDA“; im Spiel gibt AJUDA an vielen Stellen einen Hinweis.\n\nDie Vorlage ist das Grafikadventure Kabul Spy von Tim Wilson (Sirius Software, Apple II, 1982); diese Fassung ist ein nicht kommerzielles Fanprojekt, das für den C64 neu gebaut wurde und gegenüber dem Original neue Szenen und Rätsel enthält. Spieltext durchgehend portugiesisch (mit Akzenten). Läuft auf PAL und NTSC ohne Erweiterung. Es gibt fünf Spieldisketten plus eine Spielstanddiskette (D64, Schnelllader Bitfire für das 1541-Laufwerk) sowie ein einziges D81-Image mit dem ganzen Spiel für Emulatoren, 1581 und SD2IEC. Spielstände auf Diskette oder im Speicher. Musik für jede Region, dazu Effekte. Handbuch (PDF) und Etiketten liegen dem Paket bei.\n\nIdee und Drehbuch der erweiterten Fassung: asapreta · Original: Tim Wilson",
+  "texts": {
+    "de": "Grafik-Textadventure im Afghanistan der 1980er Jahre: Der Spieler ist ein Agent, der den von der KGB entführten Professor Paul Eisenstadt finden und zurückbringen soll. Die Reise beginnt an einem kleinen Flughafen in Pakistan und führt durch Städte, Wüsten, Wälder, Höhlen und Militärposten bis nach Kabul, wo der Kontaktmann Hisrin wartet. Es gibt 115 Orte mit je einem eigenen Multicolor-Bitmapbild, 470 Punkte und drei Enden. Der Parser versteht ganze Sätze wie „PEGAR LAMPARINA“ oder „DAR DINHEIRO AO GUARDA“; im Spiel gibt AJUDA an vielen Stellen einen Hinweis.\n\nDie Vorlage ist das Grafikadventure Kabul Spy von Tim Wilson (Sirius Software, Apple II, 1982); diese Fassung ist ein nicht kommerzielles Fanprojekt, das für den C64 neu gebaut wurde und gegenüber dem Original neue Szenen und Rätsel enthält. Spieltext durchgehend portugiesisch (mit Akzenten). Läuft auf PAL und NTSC ohne Erweiterung. Es gibt fünf Spieldisketten plus eine Spielstanddiskette (D64, Schnelllader Bitfire für das 1541-Laufwerk) sowie ein einziges D81-Image mit dem ganzen Spiel für Emulatoren, 1581 und SD2IEC. Spielstände auf Diskette oder im Speicher. Musik für jede Region, dazu Effekte. Handbuch (PDF) und Etiketten liegen dem Paket bei.\n\nIdee und Drehbuch der erweiterten Fassung: asapreta · Original: Tim Wilson",
+    "en": "Graphic text adventure set in 1980s Afghanistan: you play an agent sent to find Professor Paul Eisenstadt, who was seized by the KGB, and bring him home. The journey starts at a small airport in Pakistan and leads through towns, deserts, forests, caves and military posts to Kabul, where the contact Hisrin waits. There are 115 locations, each with its own multicolour bitmap picture, 470 points and three endings. The parser accepts full phrases such as \"PEGAR LAMPARINA\" or \"DAR DINHEIRO AO GUARDA\"; typing AJUDA in the game gives a hint in many places.\n\nIt is based on the graphic adventure Kabul Spy by Tim Wilson (Sirius Software, Apple II, 1982); this version is a non-profit fan project rebuilt for the C64, with new scenes and puzzles compared to the original. All game text is in Portuguese (with accents). Runs on PAL and NTSC with no expansion. The package has five game disks plus one save disk (D64, with the Bitfire fast loader for the 1541) and a single D81 image holding the whole game for emulators, 1581 drives and SD2IEC. Saves go to disk or memory. Music for every region plus sound effects. A manual (PDF) and printable disk labels are included.\n\nConcept and script of the extended edition: asapreta · Original: Tim Wilson"
+  },
+  "images": {
+    "ss": "images/74/749765807cfcdf24a68c7ae43c69a64a543babc9.png",
+    "sstitle": "images/fa/fa5a6289ef88fff21df10cc7a346a61c806a249f.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

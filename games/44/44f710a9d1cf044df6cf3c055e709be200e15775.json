@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "44f710a9d1cf044df6cf3c055e709be200e15775",
+  "md5": "5ad2d1419e1303573fa69f68572fe9fc",
+  "crc32": "ba21f2bf",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "unconverted.d64"
+  ],
+  "title": "The Activision Unconverted",
+  "year": "2026",
+  "publisher": "Broken Bytes",
+  "developer": "Antonio Savona",
+  "genres": [
+    "Sammlung",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Sammlung von fünf inoffiziellen C64-Umsetzungen von Activision-Spielen für den Atari 2600, in einem Menü mit Auswahl nach links/rechts. Enthalten: Chopper Command (einen Lastwagenkonvoi gegen Flugzeuge verteidigen), Keystone Kapers (einen Dieb durch ein Kaufhaus jagen), Frostbite (beim Überqueren des Eises ein Iglu bauen), Crackpots (Blumentöpfe auf Insekten werfen, die am Haus hochklettern) und Pressure Cooker (Burgerbestellungen zusammenstellen und in die richtige Rutsche geben). Jedes Spiel hat Titelbild, eigene Musik und eine Top-5-Tabelle, die auf dem Modul bzw. der Diskette gespeichert wird.\n\nJoystick in Port 2; Run/Stop führt zurück zum Titelbild, ein zweites Mal zum Menü. PAL und NTSC. Fassungen: EasyFlash-Modul (CRT) und Diskette (D64, Laden mit LOAD\"*\",8,1; Diskette beschreibbar lassen, damit Bestenlisten gesichert werden). Kostenlos, Spenden gehen laut Autor an UNICEF.\n\nCode: Antonio Savona · Grafik: Steven Day · Musik und Effekte: Saul Cross",
+  "texts": {
+    "de": "Sammlung von fünf inoffiziellen C64-Umsetzungen von Activision-Spielen für den Atari 2600, in einem Menü mit Auswahl nach links/rechts. Enthalten: Chopper Command (einen Lastwagenkonvoi gegen Flugzeuge verteidigen), Keystone Kapers (einen Dieb durch ein Kaufhaus jagen), Frostbite (beim Überqueren des Eises ein Iglu bauen), Crackpots (Blumentöpfe auf Insekten werfen, die am Haus hochklettern) und Pressure Cooker (Burgerbestellungen zusammenstellen und in die richtige Rutsche geben). Jedes Spiel hat Titelbild, eigene Musik und eine Top-5-Tabelle, die auf dem Modul bzw. der Diskette gespeichert wird.\n\nJoystick in Port 2; Run/Stop führt zurück zum Titelbild, ein zweites Mal zum Menü. PAL und NTSC. Fassungen: EasyFlash-Modul (CRT) und Diskette (D64, Laden mit LOAD\"*\",8,1; Diskette beschreibbar lassen, damit Bestenlisten gesichert werden). Kostenlos, Spenden gehen laut Autor an UNICEF.\n\nCode: Antonio Savona · Grafik: Steven Day · Musik und Effekte: Saul Cross",
+    "en": "Compilation of five unofficial C64 conversions of Activision's Atari 2600 games, chosen from a menu with left/right. Included are Chopper Command (defend a convoy of trucks against attacking aircraft), Keystone Kapers (chase a thief through a department store), Frostbite (build an igloo while crossing the ice), Crackpots (drop flowerpots on bugs climbing a building) and Pressure Cooker (assemble burger orders and send them down the right chute). Each game has its own title screen, music and top-five table, saved to the cartridge or the disk.\n\nJoystick in port 2; Run/Stop returns to the title screen, a second press to the menu. PAL and NTSC. Versions: EasyFlash cartridge (CRT) and disk (D64, load with LOAD\"*\",8,1; keep the disk write-enabled so high scores can be saved). Free; the author says donations go to UNICEF.\n\nCode: Antonio Savona · Graphics: Steven Day · Music and effects: Saul Cross"
+  },
+  "images": {
+    "ss": "images/b5/b59f178bb54135f9f157df0524cc4088c196f4ec.png",
+    "sstitle": "images/00/00d0fea15a0557193ccf35a9271be8fd1e515e29.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

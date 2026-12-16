@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "fd4e4dd2d6f1326354bc4e431c5dcbb8bf3c61d7",
+  "md5": "0c8b34910d35b9f7592f8b8721b7d2dd",
+  "crc32": "c479420c",
+  "size": 492007,
+  "format": "TAP",
+  "files": [
+    "VOLLEY_SMASH_v1.0_TAPE.tap"
+  ],
+  "title": "Volley Smash",
+  "year": "2026",
+  "publisher": "Pierinolartista",
+  "developer": "ScotognoSoft",
+  "genres": [
+    "Sport",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Volleyball-Spiel in 6502-Assembler, angelehnt an das Spielgefühl von Volleyball-Automaten. Ein Turnier mit fünf Stufen gegen zehn Nationalmannschaften; das Publikum springt bei Punkten auf, eine Anzeigetafel zeigt den Stand. Gesteuert wird mit nur einem Feuerknopf, dessen Wirkung vom Zeitpunkt abhängt: Aufschlag (Feuer halten zum Hochwerfen, nach vorn drücken für den Sprungaufschlag, im höchsten Punkt ein Superaufschlag, zwei je Spiel), Annahme (Feuer lässt den Spieler hechten), Zuspiel (Richtung wählt Schnellangriff, Pipe oder hohen Ball), Angriff (Sprung, die Richtung bestimmt den Schlag) und Block am Netz (richtig getimt ein „Roll Block“). Fünf Ziele (Pokal mit jeder Nation, auf HARD, ohne Gegenpunkt, ohne Blockpunkt, ein Spiel ohne Schmetterball) werden in einem achtstelligen Passwort gespeichert.\n\nJoystick oder Tastatur, ein oder zwei Spieler am selben Gerät. Die Veröffentlichung erfolgt auf Band (TAP, Laden mit SHIFT+RUN/STOP, dauert einige Minuten, danach startet das Spiel selbst); zusätzlich liegt ein D64 bei. Handbuch auf Englisch und Italienisch (PDF).\n\nDirektion: Pierinolartista · Programmierung: ScotognoSoft",
+  "texts": {
+    "de": "Volleyball-Spiel in 6502-Assembler, angelehnt an das Spielgefühl von Volleyball-Automaten. Ein Turnier mit fünf Stufen gegen zehn Nationalmannschaften; das Publikum springt bei Punkten auf, eine Anzeigetafel zeigt den Stand. Gesteuert wird mit nur einem Feuerknopf, dessen Wirkung vom Zeitpunkt abhängt: Aufschlag (Feuer halten zum Hochwerfen, nach vorn drücken für den Sprungaufschlag, im höchsten Punkt ein Superaufschlag, zwei je Spiel), Annahme (Feuer lässt den Spieler hechten), Zuspiel (Richtung wählt Schnellangriff, Pipe oder hohen Ball), Angriff (Sprung, die Richtung bestimmt den Schlag) und Block am Netz (richtig getimt ein „Roll Block“). Fünf Ziele (Pokal mit jeder Nation, auf HARD, ohne Gegenpunkt, ohne Blockpunkt, ein Spiel ohne Schmetterball) werden in einem achtstelligen Passwort gespeichert.\n\nJoystick oder Tastatur, ein oder zwei Spieler am selben Gerät. Die Veröffentlichung erfolgt auf Band (TAP, Laden mit SHIFT+RUN/STOP, dauert einige Minuten, danach startet das Spiel selbst); zusätzlich liegt ein D64 bei. Handbuch auf Englisch und Italienisch (PDF).\n\nDirektion: Pierinolartista · Programmierung: ScotognoSoft",
+    "en": "Volleyball game in 6502 assembly, aiming for the feel of arcade volleyball. A tournament of five stages against ten national teams; the crowd gets to its feet when you score and a scoreboard shows the result. Play uses a single fire button whose effect depends on timing: serve (hold fire to toss, push forward for a jump serve, hit it at the top of the toss for a super serve, two per match), receive (fire makes the player dive), set (direction picks quick, pipe or high ball), attack (jump, direction chooses the shot) and block at the net (well timed it is a \"roll block\"). Five objectives (win the cup with every nation, on HARD, without conceding, without a block point, a match without spiking) are kept in an eight-letter password.\n\nJoystick or keyboard, one or two players on the same machine. The main release is on tape (TAP, loaded with SHIFT+RUN/STOP, takes a few minutes and then starts by itself); a D64 is included as well. English and Italian manuals (PDF).\n\nDirection: Pierinolartista · Code: ScotognoSoft"
+  },
+  "images": {
+    "ss": "images/81/8160bb4eac118d58292113c9d1ea509cad466e14.png",
+    "sstitle": "images/e8/e8e577be63dfe7ce7f619badc62c02e204f51632.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

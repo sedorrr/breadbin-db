@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d41483fb6ae400a6c5487e3ac46b273a15a9eba6",
+  "md5": "4495d06ff2340c83a8f33ca4c5a5c95b",
+  "crc32": "428c8c1c",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Solomon's Quest+2 [HF+EX].d64"
+  ],
+  "title": "Solomon's Quest +2D",
+  "year": "2026",
+  "publisher": "last_ninja_6502",
+  "developer": "last_ninja_6502",
+  "genres": [
+    "Rollenspiele",
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Höhlenabenteuer mit Rollenspielelementen: Der Onkel Solomon ist auf der Suche nach der Verlorenen Stadt aus Gold verschwunden und hat nur Tagebuch und Karte hinterlassen. Der Spieler steigt bei Lampenlicht durch zehn zufällig erzeugte Höhlen, die nach unten gefährlicher werden, sucht zu jeder verschlossenen Tür den Schlüssel, sammelt Schriftrollen mit der Geschichte des Onkels, kämpft gegen Gegner in Echtzeit und handelt mit dem Händler der Höhle. Das Lampenöl muss reichen, ohne Licht wird es gefährlich. Es gibt Waffen und Rüstungen zum Finden und Verbessern, eine Sichtbeschränkung (Nebel des Krieges) und Speichern auf Diskette.\n\nDas Spiel hat Clay Alberts 1987 in BASIC begonnen und nicht beendet; sein Bruder hat die beschädigten Disketten gerettet und das Spiel anhand der Notizen in 6502-Assembler fertiggestellt und im Dezember 2026 veröffentlicht. Joystick in Port 2, FIRE öffnet das Menü. Handbuch als PDF.\n\nBegonnen von Clay Alberts, fertiggestellt von last_ninja_6502\n\nCrack von Excess und Hokuto Force, 13. Dezember 2026 (Kennung +2D; Trainer von Sentinel, Verknüpfung von Black Beard). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Höhlenabenteuer mit Rollenspielelementen: Der Onkel Solomon ist auf der Suche nach der Verlorenen Stadt aus Gold verschwunden und hat nur Tagebuch und Karte hinterlassen. Der Spieler steigt bei Lampenlicht durch zehn zufällig erzeugte Höhlen, die nach unten gefährlicher werden, sucht zu jeder verschlossenen Tür den Schlüssel, sammelt Schriftrollen mit der Geschichte des Onkels, kämpft gegen Gegner in Echtzeit und handelt mit dem Händler der Höhle. Das Lampenöl muss reichen, ohne Licht wird es gefährlich. Es gibt Waffen und Rüstungen zum Finden und Verbessern, eine Sichtbeschränkung (Nebel des Krieges) und Speichern auf Diskette.\n\nDas Spiel hat Clay Alberts 1987 in BASIC begonnen und nicht beendet; sein Bruder hat die beschädigten Disketten gerettet und das Spiel anhand der Notizen in 6502-Assembler fertiggestellt und im Dezember 2026 veröffentlicht. Joystick in Port 2, FIRE öffnet das Menü. Handbuch als PDF.\n\nBegonnen von Clay Alberts, fertiggestellt von last_ninja_6502\n\nCrack von Excess und Hokuto Force, 13. Dezember 2026 (Kennung +2D; Trainer von Sentinel, Verknüpfung von Black Beard). Das Original ist ebenfalls in der Datenbank.",
+    "en": "Cave adventure with role-playing elements: the player's uncle Solomon vanished while searching for the Lost City of Gold and left only a journal and a map. By lamplight you descend through ten randomly generated caves that get more dangerous the deeper you go, find the key for each locked door, collect scrolls telling your uncle's story, fight enemies in real time and trade with the cave merchant. Lamp oil has to last, because without light things turn dangerous. There are weapons and armour to find and upgrade, limited sight (fog of war) and saving to disk.\n\nClay Alberts began the game in BASIC in 1987 and never finished it; his brother recovered the damaged disks and completed it from the notes in 6502 assembly, releasing it in December 2026. Joystick in port 2, FIRE opens the menu. A manual (PDF) is included.\n\nStarted by Clay Alberts, completed by last_ninja_6502\n\nCrack by Excess and Hokuto Force, 13 December 2026 (tag +2D; trainer by Sentinel, linking by Black Beard). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/c0/c034c248b458a8767d0b0d4d0f9ac50e01110ce6.png",
+    "sstitle": "images/90/909dd3e1a9dfe156e15d5579dbcdbcbb03193429.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}

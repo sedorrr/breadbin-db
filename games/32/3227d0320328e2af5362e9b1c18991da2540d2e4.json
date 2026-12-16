@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3227d0320328e2af5362e9b1c18991da2540d2e4",
+  "md5": "1673e35c97d57c57e13ddfa7f2729b6c",
+  "crc32": "452a6c38",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "xfleet64.d64"
+  ],
+  "title": "XFleet64",
+  "year": "2026",
+  "publisher": "CodeBiters",
+  "developer": "CodeBiters",
+  "genres": [
+    "Strategie",
+    "Brettspiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Seeschlacht-Spiel nach dem Prinzip „Schiffe versenken“ mit Online-Anbindung. Auf einem Feld von 10 × 10 Feldern setzt jeder fünf Schiffe (Länge 5, 4, 3, 3, 2) und beschießt das gegnerische Meer. Drei Modi: SINGLE gegen den Computer, PVSP gegen einen anderen Spieler über eine Lobby (90 Sekunden zum Aufstellen, 30 Sekunden je Zug, der Server entscheidet) und ARENA, eine gemeinsame Schlacht gegen eine Imperiumsflotte mit Schutzschild. Vor dem Spiel wählt man Marine (Raketen) oder Piraten (Kanonenkugeln in Flugbahn mit Schatten). Es gibt Bestenlisten: eigene SINGLE-Rekorde auf der Diskette, Welt-Rekorde für ARENA und PVSP vom Server.\n\nFür PAL-C64 mit Laufwerk, Ultimate/TeensyROM oder Emulator (nur SINGLE offline). Joystick in Port 2. Für Online-Modi ein WLAN-Modem am Userport mit 2400 Baud, SwiftLink oder Ultimate-Modem; Modemwahl über C= beim Startbild. Laden mit LOAD\"*\",8. Multicolor-Bitmap-Grafik, SID-Musik und 22 Soundeffekte. Eine C128-Fassung (XFleet128) ist angekündigt.\n\nCode, Grafik, Musik: CodeBiters",
+  "texts": {
+    "de": "Seeschlacht-Spiel nach dem Prinzip „Schiffe versenken“ mit Online-Anbindung. Auf einem Feld von 10 × 10 Feldern setzt jeder fünf Schiffe (Länge 5, 4, 3, 3, 2) und beschießt das gegnerische Meer. Drei Modi: SINGLE gegen den Computer, PVSP gegen einen anderen Spieler über eine Lobby (90 Sekunden zum Aufstellen, 30 Sekunden je Zug, der Server entscheidet) und ARENA, eine gemeinsame Schlacht gegen eine Imperiumsflotte mit Schutzschild. Vor dem Spiel wählt man Marine (Raketen) oder Piraten (Kanonenkugeln in Flugbahn mit Schatten). Es gibt Bestenlisten: eigene SINGLE-Rekorde auf der Diskette, Welt-Rekorde für ARENA und PVSP vom Server.\n\nFür PAL-C64 mit Laufwerk, Ultimate/TeensyROM oder Emulator (nur SINGLE offline). Joystick in Port 2. Für Online-Modi ein WLAN-Modem am Userport mit 2400 Baud, SwiftLink oder Ultimate-Modem; Modemwahl über C= beim Startbild. Laden mit LOAD\"*\",8. Multicolor-Bitmap-Grafik, SID-Musik und 22 Soundeffekte. Eine C128-Fassung (XFleet128) ist angekündigt.\n\nCode, Grafik, Musik: CodeBiters",
+    "en": "Naval battle game in the Battleship tradition with online play. On a 10 × 10 grid each side places five ships (lengths 5, 4, 3, 3, 2) and fires at the opposing sea. Three modes: SINGLE against the computer, PVSP against another player via a lobby (90 seconds to deploy, 30 seconds per turn, the server acts as referee), and ARENA, a shared battle against an Empire fleet that has a deflector shield. Before play you pick Navy (missiles) or Pirates (cannon balls flying in an arc with a shadow). There are high-score tables: your own SINGLE records are saved on the disk, world records for ARENA and PVSP come from the server.\n\nFor a PAL C64 with a drive, an Ultimate/TeensyROM setup or an emulator (SINGLE only when offline). Joystick in port 2. The online modes need a WiFi modem on the user port at 2400 baud, a SwiftLink or an Ultimate modem; the modem is chosen by holding C= at the splash screen. Load with LOAD\"*\",8. Multicolour bitmap graphics, SID music and 22 sound effects. A C128 version (XFleet128) is announced.\n\nCode, graphics, music: CodeBiters"
+  },
+  "images": {
+    "sstitle": "images/97/97243de42f2a405fd8c06e1bb3127d190402a548.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "Breadbin",
+      "contribution": 53,
+      "action": "added"
+    }
+  ]
+}
