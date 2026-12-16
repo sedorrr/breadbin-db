@@ -11,6 +11,7 @@
   "title": "jump bird",
   "year": "2025",
   "publisher": "2b3 laxity",
+  "developer": "Matthias Toerk, Marcus Wagner",
   "genres": [
     "Plattform"
   ],
@@ -18,12 +19,26 @@
     "ss": "images/ff/ffa7456c99c21b1dad3000b4fb9a607d1b4cb23b.png",
     "sstitle": "images/8f/8fbc0870ed482b7b7d700a9642543928d794f95a.png"
   },
+  "texts": {
+    "de": "Neuauflage eines Spiels von 1984, das Matthias Toerk programmiert hat und das das 64'er-Magazin als „Listing des Monats“ veröffentlichte.\nDas Spiel enthält auch die Original-Level.\nTipp: Um ein Ei einzusammeln, muss man darauf springen – bloßes Vorbeilaufen reicht nicht.",
+    "en": "This is a remake of a gane from 1984, coded by Matthias Toerk and published by 64’er Magazin as the “Listing of the Month\". \nThis game also includes the original levels.\nHint: You have to jump onto an egg to collect it, not just walk by."
+  },
+  "synopsis": "Neuauflage eines Spiels von 1984, das Matthias Toerk programmiert hat und das das 64'er-Magazin als „Listing des Monats“ veröffentlichte.\nDas Spiel enthält auch die Original-Level.\nTipp: Um ein Ei einzusammeln, muss man darauf springen – bloßes Vorbeilaufen reicht nicht.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Friti",
       "contribution": 30,
       "action": "added"
+    },
+    {
+      "date": "2026-12-16",
+      "by": "anonym",
+      "contribution": 51,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

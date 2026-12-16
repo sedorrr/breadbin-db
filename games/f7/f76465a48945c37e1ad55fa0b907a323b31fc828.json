@@ -8,18 +8,37 @@
   "files": [
     "jump_bird_2025_2b4_laxity.d64"
   ],
-  "title": "jump bird",
+  "title": "jump bird 2025",
   "year": "2025",
-  "publisher": "2b3 laxity",
+  "publisher": "Laxity",
+  "developer": "Matthias Toerk, Marcus Wagner",
   "genres": [
     "Plattform"
   ],
+  "images": {
+    "ss": "images/8f/8f376cfad344be32acbce4000f0dbeede89b6a34.png",
+    "sstitle": "images/d6/d6d6907b9dc1b8a09c9c0a7c065e42c9ed28a6e5.png"
+  },
+  "texts": {
+    "de": "Neuauflage eines Spiels von 1984, das Matthias Toerk programmiert hat und das das 64'er-Magazin als „Listing des Monats“ veröffentlichte.\nDas Spiel enthält auch die Original-Level.\nTipp: Um ein Ei einzusammeln, muss man darauf springen – bloßes Vorbeilaufen reicht nicht.",
+    "en": "This is a remake of a gane from 1984, coded by Matthias Toerk and published by 64’er Magazin as the “Listing of the Month\". \nThis game also includes the original levels.\nHint: You have to jump onto an egg to collect it, not just walk by."
+  },
+  "synopsis": "Neuauflage eines Spiels von 1984, das Matthias Toerk programmiert hat und das das 64'er-Magazin als „Listing des Monats“ veröffentlichte.\nDas Spiel enthält auch die Original-Level.\nTipp: Um ein Ei einzusammeln, muss man darauf springen – bloßes Vorbeilaufen reicht nicht.",
   "history": [
     {
       "date": "2026-11-27",
       "by": "Friti",
       "contribution": 30,
       "action": "added"
+    },
+    {
+      "date": "2026-12-16",
+      "by": "anonym",
+      "contribution": 51,
+      "action": "changed",
+      "edited_by": [
+        "Breadbin"
+      ]
     }
   ]
 }

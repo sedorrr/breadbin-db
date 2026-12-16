@@ -12,10 +12,12 @@
   "title": "Firefly",
   "year": "1988",
   "publisher": "Ocean Software",
+  "developer": "Special FX",
   "genres": [
     "Puzzle",
     "Arcade"
   ],
+  "players": "1",
   "images": {
     "ss": "images/a4/a4d1daef12ffd4b37768a3d9fa58bc9c2353d715.png",
     "sstitle": "images/2d/2d20b555ca5621be96f55228879d9391c69a23a5.png"
@@ -37,6 +39,12 @@
       "edited_by": [
         "Breadbin"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "by": "anonym",
+      "contribution": 51,
+      "action": "changed"
     }
   ]
 }

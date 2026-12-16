@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "04c0ca55ff96016095346c31611cb2e54505ae9d",
+  "md5": "7c7ef641b96093975fd08b06f6cbd012",
+  "crc32": "aa5a0f40",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "arise_move.d64",
+    "Move (1998)(Arise)[h Warriors of the Wasteland].d64"
+  ],
+  "title": "Move",
+  "year": "1998",
+  "images": {
+    "ss": "images/fd/fd0d6278ec9b5ff2ab72fc41a7a090a07aba6b78.png",
+    "sstitle": "images/2a/2a5c82b942f232d6653d83f1e945d5f63f05135c.png"
+  },
+  "more_images": {
+    "ss2": "images/da/dac36c468d88ffee5e7fbfe13df4a443c1b593aa.png",
+    "ss3": "images/44/448af0a73d33c2d2c9f5b0b91414315f5314f9fd.png"
+  },
+  "kind": "demo",
+  "group": "Arise",
+  "party": "Astrosyn 1997",
+  "texts": {
+    "de": "Demo von Arise. 1. Platz auf der Demoparty Astrosyn '97 in Koszalin, Polen.",
+    "en": "Demo by Arise. 1st place at the Astrosyn '97 demo party in Koszalin, Poland."
+  },
+  "synopsis": "Demo von Arise. 1. Platz auf der Demoparty Astrosyn '97 in Koszalin, Polen.",
+  "place": 1,
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "anonym",
+      "contribution": 51,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ef172807bd7abe601b3a545926b3e93944467f2b",
+  "md5": "97e0eb405b3a6ed2d12deefc857eb7d0",
+  "crc32": "7a79828e",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "envisage_2088.d64"
+  ],
+  "title": "Envisage 2088",
+  "year": "2022",
+  "images": {
+    "sstitle": "images/24/24721a4e9656f74836f4cde43e70fb8775b90974.png"
+  },
+  "kind": "intro",
+  "group": "Crescent",
+  "texts": {
+    "de": "Intro für die Crack Intro Music Competition 2022, dort auf dem 11. Platz.",
+    "en": "Intro made for the Crack Intro Music Competition 2022. Ended up in 11th place."
+  },
+  "synopsis": "Intro für die Crack Intro Music Competition 2022, dort auf dem 11. Platz.",
+  "developer": "Musik: Wisdom",
+  "party": "Crack Intro Music Competition 2022",
+  "place": 11,
+  "history": [
+    {
+      "date": "2026-12-16",
+      "by": "anonym",
+      "contribution": 51,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}
