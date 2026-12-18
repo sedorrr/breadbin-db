@@ -1,6 +1,6 @@
 {
-  "version": "0.9.8",
+  "version": "0.9.9",
   "url": "https://breadbin.8bitcavern.de",
-  "notes_de": "BMC64: Bildschirmfotos ab 5.6.1 und Diskette einlegen ohne Neustart. Dazu: eigene Einträge übernehmen spätere Gemeinschaftsangaben, Bearbeiten mehrerer Spiele leert keine Felder mehr",
-  "notes_en": "BMC64: screenshots from 5.6.1 and disk insert without restart. Plus: own entries take over later community details, editing several games no longer empties fields"
+  "notes_de": "Erweiterungen (Plugins): Abgleich, Spielstände sichern, Fernbedienung, Merkzettel, C64-Farben. Dazu: aufgeräumte Seitenleiste, Fortschritt beim Laden der Gemeinschaftsdaten, Einschalten auch beim C64 Ultimate",
+  "notes_en": "Extensions (plugins): Sync, Back up savegames, Remote control, Pin list, C64 colours. Plus: tidier sidebar, progress while loading community data, power on for the C64 Ultimate too"
 }
