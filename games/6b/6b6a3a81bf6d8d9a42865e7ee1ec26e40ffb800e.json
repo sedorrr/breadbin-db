@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "6b6a3a81bf6d8d9a42865e7ee1ec26e40ffb800e",
+  "md5": "be1bbbd16c3ccefc88c0c1542e04ae2f",
+  "crc32": "ac58f0a9",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Limbo.D64"
+  ],
+  "title": "Limbo",
+  "year": "1989",
+  "publisher": "Argus Specialist Publications Ltd./Commodore Disk User",
+  "developer": "Steven Patullo",
+  "genres": [
+    "Arcade"
+  ],
+  "players": "1",
+  "images": {
+    "ss": "images/c3/c38bb58fa3bb196850623f3603e7fea65145d0db.png",
+    "sstitle": "images/3c/3ce90906706cf5a318b95af850b99815aaa59292.png"
+  },
+  "texts": {
+    "de": "Enthalten in Commodore Disk User 1989/12 und Your Commodore 1990/08 (Tape #07).\nVorläufer von Limbo II",
+    "en": "Included in Commodore Disk User 1989/12, Your Commodore 1990/08 (Tape #07).\nPrecursor to Limbo II"
+  },
+  "synopsis": "Enthalten in Commodore Disk User 1989/12 und Your Commodore 1990/08 (Tape #07).\nVorläufer von Limbo II",
+  "history": [
+    {
+      "date": "2026-12-18",
+      "by": "anonym",
+      "contribution": 54,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}
