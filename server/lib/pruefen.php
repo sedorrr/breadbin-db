@@ -6,6 +6,8 @@ declare(strict_types=1);
 const BB_KINDS = ['sstitle', 'ss', 'box-2D'];
 // Weitere Spielszenen (ab Breadbin 0.9.4) stehen im eigenen Feld more_images – ältere Fassungen überlesen es.
 const BB_EXTRA_KINDS = ['ss2', 'ss3', 'ss4'];
+// Freigeschaltete Plattformen (Feld platform, fehlt beim C64; vorbereitet seit Breadbin 0.9.9).
+const BB_PLATFORMS = ['c64'];
 
 /** Alle Bilder eines Spiels (images und more_images) als Bildart => Pfad. */
 function bb_alle_bilder(array $g): array
@@ -159,6 +161,9 @@ function pruefe_spiel(string $rel, array $g, string $sha1Pfad): array
     }
     if (isset($g['genres']) && (!is_array($g['genres']) || array_filter($g['genres'], fn($x) => !is_string($x)))) {
         $p[] = "$rel: genres muss eine Liste von Texten sein / must be a list of strings";
+    }
+    if (array_key_exists('platform', $g) && !in_array($g['platform'], BB_PLATFORMS, true)) {
+        $p[] = "$rel: Plattform noch nicht freigeschaltet (nur c64) / platform not enabled yet";
     }
     $sid = $g['screenscraper_id'] ?? '';
     if ($sid !== '' && !(is_string($sid) && ctype_digit($sid))) {

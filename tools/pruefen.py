@@ -20,7 +20,10 @@ DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # Felder einer Spieldatei (wie SharedGame in der App); alles andere zeigt die Prüfseite nicht und gehört nicht hinein.
 GAME_KEYS = {"version", "sha1", "md5", "crc32", "size", "format", "files", "screenscraper_id", "title", "year", "publisher",
              "developer", "genres", "players", "synopsis", "texts", "images", "more_images", "history", "kind", "group",
-             "party", "place"}
+             "party", "place", "platform"}
+# Freigeschaltete Plattformen (Feld platform, fehlt beim C64). Vorbereitet seit Breadbin 0.9.9; weitere erst, wenn die
+# App sie kennt und sie eine eigene Datei (breadbin-db-<plattform>.zip) bekommen.
+PLATFORMS = {"c64"}
 
 
 def check_history(rel, hist):
@@ -128,6 +131,9 @@ def check_games():
                 bad(rel, "files muss eine Liste sein / must be a list")
             if "history" in g:
                 check_history(rel, g["history"])
+            if "platform" in g and g["platform"] not in PLATFORMS:
+                bad(rel, f"Plattform {g['platform']!r} noch nicht freigeschaltet (nur c64, Feld bei C64 weglassen) "
+                         "/ platform not enabled yet")
             sid = g.get("screenscraper_id", "")
             if sid and not (isinstance(sid, str) and sid.isdigit()):
                 bad(rel, "screenscraper_id nur Ziffern / digits only")
