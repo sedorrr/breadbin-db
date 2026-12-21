@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8d7f3c94a84b399a5d53537ffdee3661b6e8d2c3",
+  "md5": "86e1a811352d6d848f754f1fb35317e8",
+  "crc32": "0cb0ef9b",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "fighterpilot.d64"
+  ],
+  "title": "Fighter Pilot (2026)",
+  "year": "2026",
+  "publisher": "Dornbi",
+  "developer": "Peter Dornbach",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Fighter Pilot ist ein 3D-Kampfflugsimulator mit zwölf Missionen: Man fängt angreifende Flugzeuge ab, stellt Bomber, greift einen feindlichen Stützpunkt an und verteidigt den eigenen Flugplatz. Jäger machen aktiv Jagd auf den Spieler, Bomber schießen zurück. Munition und Schäden an Triebwerk, Öl, Treibstoff, Steuerung und Hydraulik werden verfolgt; das Flugmodell kennt Strömungsabriss, Klappen, Fahrwerk und Treibstoff. Man kann landen, um aufzutanken und nachzuladen, und bekommt nach jeder Mission eine Auswertung. Die ersten drei Missionen sind offen, jede geschaffte schaltet die nächste frei.\n\nDie Engine stammt von Plane Pilot; im Kampf erreicht sie fast acht Bilder pro Sekunde. Blick nach vorn, links, rechts und nach hinten, Vollbildkarte, SID-Klang und Titelmusik. Steuerung per Tastatur oder Joystick in Port 2 (u. a. I/J/K/L Rollen und Nicken, A/S Gieren, +/- Schub, F Klappen, G Fahrwerk, Leertaste/Feuer Schießen). Freie Software unter GPL v3, mit dem Compiler oscar64 gebaut; Quelltext auf GitHub. Beigelegt sind eine D64-Diskette und eine einzelne PRG-Datei.\n\nCode: Peter Dornbach",
+  "texts": {
+    "de": "Fighter Pilot ist ein 3D-Kampfflugsimulator mit zwölf Missionen: Man fängt angreifende Flugzeuge ab, stellt Bomber, greift einen feindlichen Stützpunkt an und verteidigt den eigenen Flugplatz. Jäger machen aktiv Jagd auf den Spieler, Bomber schießen zurück. Munition und Schäden an Triebwerk, Öl, Treibstoff, Steuerung und Hydraulik werden verfolgt; das Flugmodell kennt Strömungsabriss, Klappen, Fahrwerk und Treibstoff. Man kann landen, um aufzutanken und nachzuladen, und bekommt nach jeder Mission eine Auswertung. Die ersten drei Missionen sind offen, jede geschaffte schaltet die nächste frei.\n\nDie Engine stammt von Plane Pilot; im Kampf erreicht sie fast acht Bilder pro Sekunde. Blick nach vorn, links, rechts und nach hinten, Vollbildkarte, SID-Klang und Titelmusik. Steuerung per Tastatur oder Joystick in Port 2 (u. a. I/J/K/L Rollen und Nicken, A/S Gieren, +/- Schub, F Klappen, G Fahrwerk, Leertaste/Feuer Schießen). Freie Software unter GPL v3, mit dem Compiler oscar64 gebaut; Quelltext auf GitHub. Beigelegt sind eine D64-Diskette und eine einzelne PRG-Datei.\n\nCode: Peter Dornbach",
+    "en": "Fighter Pilot is a 3D combat flight simulator with twelve missions: intercept attacking planes, catch bombers, strike an enemy base and defend your own airfield. Fighters hunt the player, bombers shoot back. Ammunition and damage to engine, oil, fuel, controls and hydraulics are tracked; the flight model includes stalls, flaps, landing gear and fuel. You can land to refuel and rearm and get a debrief after each mission. The first three missions are open, and each one completed unlocks the next.\n\nThe engine comes from Plane Pilot; in combat it reaches almost eight frames per second. Views ahead, left, right and back over the tail, a full-screen map, SID sound and title music. Controlled by keyboard or joystick in port 2 (among others I/J/K/L roll and pitch, A/S yaw, +/- throttle, F flaps, G gear, space/fire to shoot). Free software under the GPL v3, built with the oscar64 compiler; source code on GitHub. A D64 disk image and a single PRG file are included.\n\nCode: Peter Dornbach"
+  },
+  "images": {
+    "ss": "images/5d/5d3cbb9e03128c6c98fe698f0568e4ff00134d3f.png",
+    "sstitle": "images/1a/1a8314761f72a27320a2ab2b7a49afab485c361b.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

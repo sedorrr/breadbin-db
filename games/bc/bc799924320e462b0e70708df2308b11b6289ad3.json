@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "bc799924320e462b0e70708df2308b11b6289ad3",
+  "md5": "9e06c57ccd056be6c7c69dd0e7482378",
+  "crc32": "8466a3b5",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "battleroyale.d64"
+  ],
+  "title": "Battle Royale",
+  "year": "2026",
+  "publisher": "Slopmasters",
+  "developer": "Slopmasters",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Battle Royale aus der Vogelperspektive für den unerweiterten C64: 80 Spieler, eine Insel, ein Sieger. Man landet mit 79 computergesteuerten Gegnern auf der Insel, sucht Waffen und Rüstung und bleibt im schrumpfenden Kreis; wer als Letzter steht, gewinnt. Bis zu fünf Gegner in der Nähe kämpfen im Detail (sie gehen in Deckung, laden nach, heilen sich, werfen Granaten und verfolgen den Spieler), der Rest kämpft außerhalb des Sichtfelds weiter, hörbar an fernem Schussgeräusch und sinkender Spielerzahl. Jeder Gegner hat ein Temperament (Feigling, Draufgänger, Plünderer, Mörder) und kann ohne Munition dastehen.\n\nDie Inseln werden in etwa vier Sekunden aus einem vierstelligen Code erzeugt (65.536 Inseln, Küsten, Flüsse, Brücken, Dörfer, Bauernhöfe, Militärlager, Bunker, Wälder, Kisten); wer den Code teilt, spielt auf derselben Insel, die Landestelle ist jedoch immer zufällig. Sieben Waffen von Fäusten bis Scharfschützengewehr, Helme, Westen und Rucksäcke in drei Stufen, Verbandszeug, Medikits, Limonade, Pillen, Splitter-, Rauch- und Brandgranaten, Zielfernrohre bis 8fach, zwei Luftabwürfe je Partie. In Sträuchern oder Rauch versteckt, färbt sich die Spielfigur grün. Acht Gaskreise schließen sich und färben das Gras rot. Inselkarte mit Ortsnamen, Gas und Luftabwürfen; nach dem Ausscheiden kann man den Gegner beobachten.\n\nJoystick in Port 2 (acht Richtungen, Feuer = schießen oder schlagen); Tasten 1/2 Waffen, 3 Fäuste, R nachladen, E Waffe tauschen, H heilen, B Boost, Q nächstes Wurfobjekt, Leertaste werfen, M Karte. Als D64 und TAP, in 6510-Maschinensprache geschrieben.",
+  "texts": {
+    "de": "Battle Royale aus der Vogelperspektive für den unerweiterten C64: 80 Spieler, eine Insel, ein Sieger. Man landet mit 79 computergesteuerten Gegnern auf der Insel, sucht Waffen und Rüstung und bleibt im schrumpfenden Kreis; wer als Letzter steht, gewinnt. Bis zu fünf Gegner in der Nähe kämpfen im Detail (sie gehen in Deckung, laden nach, heilen sich, werfen Granaten und verfolgen den Spieler), der Rest kämpft außerhalb des Sichtfelds weiter, hörbar an fernem Schussgeräusch und sinkender Spielerzahl. Jeder Gegner hat ein Temperament (Feigling, Draufgänger, Plünderer, Mörder) und kann ohne Munition dastehen.\n\nDie Inseln werden in etwa vier Sekunden aus einem vierstelligen Code erzeugt (65.536 Inseln, Küsten, Flüsse, Brücken, Dörfer, Bauernhöfe, Militärlager, Bunker, Wälder, Kisten); wer den Code teilt, spielt auf derselben Insel, die Landestelle ist jedoch immer zufällig. Sieben Waffen von Fäusten bis Scharfschützengewehr, Helme, Westen und Rucksäcke in drei Stufen, Verbandszeug, Medikits, Limonade, Pillen, Splitter-, Rauch- und Brandgranaten, Zielfernrohre bis 8fach, zwei Luftabwürfe je Partie. In Sträuchern oder Rauch versteckt, färbt sich die Spielfigur grün. Acht Gaskreise schließen sich und färben das Gras rot. Inselkarte mit Ortsnamen, Gas und Luftabwürfen; nach dem Ausscheiden kann man den Gegner beobachten.\n\nJoystick in Port 2 (acht Richtungen, Feuer = schießen oder schlagen); Tasten 1/2 Waffen, 3 Fäuste, R nachladen, E Waffe tauschen, H heilen, B Boost, Q nächstes Wurfobjekt, Leertaste werfen, M Karte. Als D64 und TAP, in 6510-Maschinensprache geschrieben.",
+    "en": "A top-down battle royale for the stock C64: 80 players, one island, one winner. You drop onto the island with 79 computer-controlled rivals, scrounge for guns and armour and stay inside the shrinking circle; the last one standing wins. Up to five rivals nearby fight in full detail (they take cover, reload, heal, throw grenades and chase the player), while the others fight on out of sight, which you hear as distant gunfire and a falling player count. Every rival has a temperament (coward, brave fool, looter or murderer) and can run out of ammo.\n\nIslands are generated in about four seconds from a four-digit code (65,536 islands with coastlines, rivers, bridges, towns, farms, military camps, bunkers, forests and crates); sharing a code lets a friend play the same island, but the landing spot is always random. Seven weapons from fists to sniper rifle, helmets, vests and backpacks in three levels, bandages, medkits, soda, pills, frag, smoke and molotov grenades, scopes up to 8x, and two airdrops per match. Hiding in shrubs or smoke turns the player green. Eight gas circles close in and turn the grass red. There is an island map with place names, gas and airdrops, and after elimination you can spectate the player who got you.\n\nJoystick in port 2 (8 directions, fire to shoot or punch); keys 1/2 guns, 3 fists, R reload, E swap gun, H heal, B boost, Q next throwable, space throw, M map. Available as D64 and TAP, written in 6510 machine code."
+  },
+  "images": {
+    "ss": "images/6b/6bc5b53031a6618b5a89d56ff9d7afb41fea40d3.png",
+    "sstitle": "images/9d/9defd2beee0089e6a77c9752fa11b1db499dfb88.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "e6f142461b9a9967fdaa2dbebddef7ff5c74bb17",
+  "md5": "962ccf7dee697e509010322e25167009",
+  "crc32": "14040d95",
+  "size": 1050688,
+  "format": "CRT",
+  "files": [
+    "votm.crt"
+  ],
+  "title": "Voice of the Mummy",
+  "year": "2026",
+  "publisher": "Hall Closet Games",
+  "developer": "Greg Sargent",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1-4",
+  "synopsis": "Umsetzung des Milton-Bradley-Brettspiels Voice of the Mummy von 1971 (Spiel Nr. 4165). Zwei bis vier Forscher steigen in drei Ebenen einer Grabkammer auf und sammeln Juwelen. Landet man auf einem Mumienfeld, zieht man per Feuer den Hebel, und die Stimme der Mumie aus der Schallplatte des Originalspiels erklingt; alle 40 Nachrichten sind enthalten, ihr Text steht unter dem Spielbrett. Sobald der Große Juwel die Mitte verlässt, beginnt das Rennen zum Tempel: Wer den Träger trifft, stiehlt den Juwel, wer einen Rivalen trifft, gibt die Kobra weiter. Der große Juwel bringt fünf Punkte, die Kobra kostet fünf. Wer den Tempel mit genauem Wurf ohne Kobra erreicht, beendet das Spiel und erhält einen Bonus; die höchste Punktzahl gewinnt.\n\nAlleine gegen den Computer (Stufe leicht oder normal je Gegner) oder zu mehreren an einem C64. Das Spiel liegt als 1-MB-EasyFlash-Modul (.crt) vor, läuft in PAL und NTSC und wird per Tastatur oder Joystick in Port 2 gesteuert. Auf dem Titelbild läuft ein SID-Arrangement des Triumphmarschs aus Verdis Aida.\n\nCode/Idee: Greg Sargent",
+  "texts": {
+    "de": "Umsetzung des Milton-Bradley-Brettspiels Voice of the Mummy von 1971 (Spiel Nr. 4165). Zwei bis vier Forscher steigen in drei Ebenen einer Grabkammer auf und sammeln Juwelen. Landet man auf einem Mumienfeld, zieht man per Feuer den Hebel, und die Stimme der Mumie aus der Schallplatte des Originalspiels erklingt; alle 40 Nachrichten sind enthalten, ihr Text steht unter dem Spielbrett. Sobald der Große Juwel die Mitte verlässt, beginnt das Rennen zum Tempel: Wer den Träger trifft, stiehlt den Juwel, wer einen Rivalen trifft, gibt die Kobra weiter. Der große Juwel bringt fünf Punkte, die Kobra kostet fünf. Wer den Tempel mit genauem Wurf ohne Kobra erreicht, beendet das Spiel und erhält einen Bonus; die höchste Punktzahl gewinnt.\n\nAlleine gegen den Computer (Stufe leicht oder normal je Gegner) oder zu mehreren an einem C64. Das Spiel liegt als 1-MB-EasyFlash-Modul (.crt) vor, läuft in PAL und NTSC und wird per Tastatur oder Joystick in Port 2 gesteuert. Auf dem Titelbild läuft ein SID-Arrangement des Triumphmarschs aus Verdis Aida.\n\nCode/Idee: Greg Sargent",
+    "en": "A conversion of the 1971 Milton Bradley board game Voice of the Mummy (game no. 4165). Two to four explorers climb three levels of a tomb collecting jewels. Landing on a Mummy space, you press fire to pull the lever and the Mummy's voice from the original board game record plays; all 40 messages are included and their words are shown beneath the board. Once the Great Jewel leaves the center, the race to the temple begins: catch its carrier to steal it, catch a rival to hand off the Cobra. The Great Jewel is worth five points, the Cobra costs five. Reaching your temple by exact count without the Cobra ends the game and earns a bonus; the highest score wins.\n\nPlay solo against the computer (easy or normal per opponent) or share one C64. The game is a 1 MB EasyFlash cartridge image (.crt), runs in PAL and NTSC and is controlled by keyboard or a joystick in port 2. The title screen plays a SID arrangement of the Triumphal March from Verdi's Aida.\n\nCode/Idea: Greg Sargent"
+  },
+  "images": {
+    "ss": "images/4c/4c277475ffdb1cc19b60647afe5a53b0ae374091.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

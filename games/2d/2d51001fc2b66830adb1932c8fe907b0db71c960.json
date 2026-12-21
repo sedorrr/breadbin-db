@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2d51001fc2b66830adb1932c8fe907b0db71c960",
+  "md5": "c6e9e980a5360cdab593d8da8ba1841c",
+  "crc32": "b9884bb6",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "midnightcruiser.d64"
+  ],
+  "title": "3D Midnight Cruiser",
+  "year": "2026",
+  "publisher": "Fernando64JJ",
+  "developer": "Fernando64JJ",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1-2",
+  "synopsis": "Nächtliches Motorradrennen durch sechs Weltstädte: Tokio, New York, London, Paris, Dubai und Rio. Jede Stadt hat ein eigenes Stadtbild, einen eigenen Kurs und einen Gegner, der zu Beginn Sprüche klopft; wer ihn besiegt, bekommt einen Bonus. Gefahren werden drei Runden gegen elf Fahrer, die ersten drei Plätze schalten die nächste Stadt frei. Unterwegs gibt es Nitro, Windschatten, knappe Vorbeifahrten, Edelsteine, Verkehr und Polizei sowie Sprunghügel, Straßensperren und Gewitter. Gelbe Steine und Kontrollpunkte geben Zeit, blaue Nitro. Nach jeder Stadt folgt eine Ergebnisseite, dann die Werkstatt, in der Motor, Grip und Nitro verbessert werden. Wer alle sechs Städte gewinnt, schaltet die Stufe „King“ frei.\n\nSchwierigkeitsstufen Easy, Normal, Hard und King. Zwei Spieler fahren abwechselnd, dazu gibt es einen Übungsmodus mit Geist der besten Runde. Joystick in Port 2: Feuer = Gas, unten = Bremse, oben = Nitro, Leertaste = Pause. Für PAL-Geräte gemacht. Die Diskette muss im Laufwerk bleiben, denn Stadtseiten werden nachgeladen und Punkte, Städte, Einstellungen und Bestrunden darauf gespeichert (nicht schreibgeschützt). Start mit LOAD\"*\",8,1. Frei kopierbar und weitergebbar.\n\nCode, Musik und Klang: Fernando64JJ (geschrieben in Fernando 64)",
+  "texts": {
+    "de": "Nächtliches Motorradrennen durch sechs Weltstädte: Tokio, New York, London, Paris, Dubai und Rio. Jede Stadt hat ein eigenes Stadtbild, einen eigenen Kurs und einen Gegner, der zu Beginn Sprüche klopft; wer ihn besiegt, bekommt einen Bonus. Gefahren werden drei Runden gegen elf Fahrer, die ersten drei Plätze schalten die nächste Stadt frei. Unterwegs gibt es Nitro, Windschatten, knappe Vorbeifahrten, Edelsteine, Verkehr und Polizei sowie Sprunghügel, Straßensperren und Gewitter. Gelbe Steine und Kontrollpunkte geben Zeit, blaue Nitro. Nach jeder Stadt folgt eine Ergebnisseite, dann die Werkstatt, in der Motor, Grip und Nitro verbessert werden. Wer alle sechs Städte gewinnt, schaltet die Stufe „King“ frei.\n\nSchwierigkeitsstufen Easy, Normal, Hard und King. Zwei Spieler fahren abwechselnd, dazu gibt es einen Übungsmodus mit Geist der besten Runde. Joystick in Port 2: Feuer = Gas, unten = Bremse, oben = Nitro, Leertaste = Pause. Für PAL-Geräte gemacht. Die Diskette muss im Laufwerk bleiben, denn Stadtseiten werden nachgeladen und Punkte, Städte, Einstellungen und Bestrunden darauf gespeichert (nicht schreibgeschützt). Start mit LOAD\"*\",8,1. Frei kopierbar und weitergebbar.\n\nCode, Musik und Klang: Fernando64JJ (geschrieben in Fernando 64)",
+    "en": "A night motorbike race through six world cities: Tokyo, New York, London, Paris, Dubai and Rio. Each city has its own skyline, circuit and a boss who taunts you at the start; beating him earns a bonus. Races run for three laps against eleven riders, and a top-three finish opens the next city. On the road you meet nitro, slipstreaming, near misses, gems, traffic and the police, along with crests to jump, road blocks and lightning storms. Yellow gems and checkpoints add time, blue gems give nitro. After each city a results page follows, then the garage where engine, grip and nitro are upgraded. Winning all six cities opens the King level.\n\nDifficulty levels are Easy, Normal, Hard and King. Two players take turns, and a practice mode offers a ghost of your best lap. Joystick in port 2: fire = throttle, down = brake, up = nitro, space = pause. Made for PAL machines. The disk has to stay in the drive, since city pages are loaded from it and scores, cities, settings and best laps are saved to it (not write-protected). Start with LOAD\"*\",8,1. Free to copy and pass on.\n\nCode, music and sound: Fernando64JJ (written in Fernando 64)"
+  },
+  "images": {
+    "ss": "images/8c/8c9ecb718f95b80cceefdb5b29f9c5504271465c.png",
+    "sstitle": "images/3b/3b22ed6ac7939e027ef5d557ddb56296f156c6f8.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

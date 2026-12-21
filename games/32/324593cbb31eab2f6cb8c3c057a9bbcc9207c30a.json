@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "324593cbb31eab2f6cb8c3c057a9bbcc9207c30a",
+  "md5": "b0b3f200b5bcc0192ae18f659c280de4",
+  "crc32": "fb40d21c",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "commodwar64_1.05.d64"
+  ],
+  "title": "Commodwar64",
+  "year": "2026",
+  "publisher": "DarthKegRaider",
+  "developer": "DarthKegRaider",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Rundenstrategiespiel im Geist von Advance Wars, als Nachbau für den C64 gedacht und nach Angabe des Autors keine Verbindung zu Nintendos Spiel. Auf einem Schlachtfeld aus 16 x 10 Feldern bauen ein oder zwei Spieler Infanterie, Mechs, Artillerie und Panzer, jede Einheit mit eigenen Eigenschaften. Wirtschaftlicher Vorteil entsteht durch das Erobern von Städten und Fabriken. Gewonnen wird, indem man alle gegnerischen Einheiten besiegt oder das gegnerische Hauptquartier einnimmt. Es gibt 18 Karten; der Computergegner folgt keinem festen Skript, man kann ihn schlagen. Bildschirmmeldungen zeigen Bedienung und Taktik an, mit F1 ruft man jederzeit die Hilfe auf.\n\nLäuft ohne Speichererweiterung. Steuerung per Tastatur (WASD oder Cursortasten) oder Joystick. Version 1.05 als D64 mit einem elfseitigen Handbuch als PDF auf der Quellseite. Nach Angabe des Autors getestet am PAL-C64 Ultimate (mit Standard-KERNAL und JiffyDOS 6.01), am Pi1541 und mit echter 1541 sowie in BMC64 und VICE.\n\nCode, Grafik, Text und Klang: DarthKegRaider (in C mit cc65)",
+  "texts": {
+    "de": "Rundenstrategiespiel im Geist von Advance Wars, als Nachbau für den C64 gedacht und nach Angabe des Autors keine Verbindung zu Nintendos Spiel. Auf einem Schlachtfeld aus 16 x 10 Feldern bauen ein oder zwei Spieler Infanterie, Mechs, Artillerie und Panzer, jede Einheit mit eigenen Eigenschaften. Wirtschaftlicher Vorteil entsteht durch das Erobern von Städten und Fabriken. Gewonnen wird, indem man alle gegnerischen Einheiten besiegt oder das gegnerische Hauptquartier einnimmt. Es gibt 18 Karten; der Computergegner folgt keinem festen Skript, man kann ihn schlagen. Bildschirmmeldungen zeigen Bedienung und Taktik an, mit F1 ruft man jederzeit die Hilfe auf.\n\nLäuft ohne Speichererweiterung. Steuerung per Tastatur (WASD oder Cursortasten) oder Joystick. Version 1.05 als D64 mit einem elfseitigen Handbuch als PDF auf der Quellseite. Nach Angabe des Autors getestet am PAL-C64 Ultimate (mit Standard-KERNAL und JiffyDOS 6.01), am Pi1541 und mit echter 1541 sowie in BMC64 und VICE.\n\nCode, Grafik, Text und Klang: DarthKegRaider (in C mit cc65)",
+    "en": "A turn-based strategy game in the spirit of Advance Wars, described by the author as his own re-imagining and de-make for the C64, not affiliated with Nintendo's game. On a 16 x 10 tile battlefield, one or two players build infantry, mechs, artillery and tanks, each with its own characteristics. An economic advantage comes from capturing cities and factories. You win by defeating every enemy unit or capturing the enemy HQ. There are 18 maps; the computer opponent is not pre-scripted, so it can be beaten. On-screen messages show controls and tactics, and F1 opens the in-game help at any time.\n\nNo memory expansion required. Controls: keyboard (WASD or cursor keys) or joystick. Version 1.05 as a D64; an 11-page PDF manual is offered on the source page. According to the author it was tested on a PAL C64 Ultimate (stock KERNAL and JiffyDOS 6.01), with a Pi1541 and a real 1541, and in BMC64 and VICE.\n\nCode, graphics, text and sound: DarthKegRaider (C with cc65)"
+  },
+  "images": {
+    "ss": "images/8b/8b90f86bac1049ef9adcff4b0c01e100dbd2ff21.png",
+    "sstitle": "images/58/5845bd380b49f3e53fc359b76a56f5ae25a9beca.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

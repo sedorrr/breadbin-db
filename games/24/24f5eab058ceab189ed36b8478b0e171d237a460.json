@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "24f5eab058ceab189ed36b8478b0e171d237a460",
+  "md5": "6aabd0433e9aa3ae51d75e203d2ce91b",
+  "crc32": "b29ed07f",
+  "size": 1050688,
+  "format": "CRT",
+  "files": [
+    "lemmings-reloaded-plus-1.1.0-easyflash.crt"
+  ],
+  "title": "Lemmings Reloaded Plus",
+  "year": "2026",
+  "publisher": "LunaticLab",
+  "developer": "LunaticLab",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Inoffizielles, nichtkommerzielles Fan-Projekt als Hommage an Lemmings (DMA Design, 1991; C64-Fassung von E&E Software, 1994). Die erweiterte Fassung „Plus“ (1.1.0, 15. Dezember 2026) erweitert die erste Veröffentlichung vom August 2026. Sie enthält 127 Level: 123 reguläre (drei mehr als in der Amiga-Fassung), teils klassisch, teils von anderen Systemen übernommen, teils neu, dazu vier Weihnachtslevel. 35 SID-Stücke (über eine Stunde) werden im Verlauf freigeschaltet und lassen sich in einer Jukebox mit Seite A und B anhören. Ein optionales Sternesystem (Bronze, Silber, Gold) gibt auch den „Fun“-Leveln eine Herausforderung; alle Leistungen werden auf dem Modul gespeichert. Die Levelauswahl erlaubt, erreichte Level wiederzuspielen, Sterne anzusehen und klassische Zugangscodes einzugeben; das erste Level jeder Stufe ist von Anfang an offen.\n\nNeu in Plus: vier Weihnachtslevel, fünf SID-Stücke von Nordischsound, Jukebox-Seite B, offenes erstes Level je Stufe, viele Fehlerbehebungen und ein Konverter, der Spielstände der früheren Fassung übernimmt (nur auf GMod2 bleibt der Stand direkt erhalten; bei EasyFlash helfen die Zugangscodes). Nur als Modul (EasyFlash und GMod2), nur PAL, Maus (1351 oder USB) stark empfohlen, auch Joystick möglich. Läuft auf echtem C64 mit EasyFlash/GMod2, am C64 Ultimate bzw. Ultimate-64-Familie, TheC64 Mini/Maxi und in VICE. Englisch.\n\nCode: Jorg · Grafik und Leveldesign: Hend · Musik: Nordischsound · Haupttester: Courage",
+  "texts": {
+    "de": "Inoffizielles, nichtkommerzielles Fan-Projekt als Hommage an Lemmings (DMA Design, 1991; C64-Fassung von E&E Software, 1994). Die erweiterte Fassung „Plus“ (1.1.0, 15. Dezember 2026) erweitert die erste Veröffentlichung vom August 2026. Sie enthält 127 Level: 123 reguläre (drei mehr als in der Amiga-Fassung), teils klassisch, teils von anderen Systemen übernommen, teils neu, dazu vier Weihnachtslevel. 35 SID-Stücke (über eine Stunde) werden im Verlauf freigeschaltet und lassen sich in einer Jukebox mit Seite A und B anhören. Ein optionales Sternesystem (Bronze, Silber, Gold) gibt auch den „Fun“-Leveln eine Herausforderung; alle Leistungen werden auf dem Modul gespeichert. Die Levelauswahl erlaubt, erreichte Level wiederzuspielen, Sterne anzusehen und klassische Zugangscodes einzugeben; das erste Level jeder Stufe ist von Anfang an offen.\n\nNeu in Plus: vier Weihnachtslevel, fünf SID-Stücke von Nordischsound, Jukebox-Seite B, offenes erstes Level je Stufe, viele Fehlerbehebungen und ein Konverter, der Spielstände der früheren Fassung übernimmt (nur auf GMod2 bleibt der Stand direkt erhalten; bei EasyFlash helfen die Zugangscodes). Nur als Modul (EasyFlash und GMod2), nur PAL, Maus (1351 oder USB) stark empfohlen, auch Joystick möglich. Läuft auf echtem C64 mit EasyFlash/GMod2, am C64 Ultimate bzw. Ultimate-64-Familie, TheC64 Mini/Maxi und in VICE. Englisch.\n\nCode: Jorg · Grafik und Leveldesign: Hend · Musik: Nordischsound · Haupttester: Courage",
+    "en": "An unofficial, non-commercial fan project and tribute to Lemmings (DMA Design, 1991; C64 version by E&E Software, 1994). The extended \"Plus\" edition (1.1.0, 15 December 2026) builds on the first release of August 2026. It has 127 levels: 123 regular ones (three more than the Amiga version), a mix of classic stages, ports from other systems and new levels, plus four Christmas levels. 35 SID tracks (over an hour) are unlocked as you progress and can be played in a jukebox with side A and B. An optional star rating system (Bronze, Silver, Gold) gives even the \"Fun\" levels a challenge; all achievements are saved on the cartridge. Level Select lets you replay reached levels, see star ratings and enter classic access codes; the first level of every rating is open from the start.\n\nNew in Plus: four Christmas levels, five SID tracks by Nordischsound, jukebox side B, the first level of each rating open, many fixes and a converter for taking over savegames from the earlier version (the save stays on a GMod2 cartridge when it is flashed; on EasyFlash, level access codes help instead). Cartridge only (EasyFlash and GMod2), PAL only, a mouse (1351 or USB) is strongly recommended, joystick also works. Runs on a real C64 with EasyFlash/GMod2, on the C64 Ultimate and Ultimate 64 family, TheC64 Mini/Maxi and in VICE. English.\n\nCode: Jorg · Graphics and level design: Hend · Music: Nordischsound · Principal tester: Courage"
+  },
+  "images": {
+    "ss": "images/07/07cd457e58bd2f7bdc369405ba509414d7640564.png",
+    "sstitle": "images/b4/b4a4b1d3bed1e1d9732125aa4443c4e7a285dbc7.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

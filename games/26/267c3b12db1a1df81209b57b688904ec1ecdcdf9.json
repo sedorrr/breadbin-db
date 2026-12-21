@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "267c3b12db1a1df81209b57b688904ec1ecdcdf9",
+  "md5": "522365dd9cc817147f4c63cc5a70a374",
+  "crc32": "8885a164",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Rollick [Hoodlum].d64"
+  ],
+  "title": "Rollick (Hoodlum)",
+  "year": "2026",
+  "publisher": "Konstantinos Patronas",
+  "developer": "Konstantinos Patronas",
+  "genres": [
+    "Plattform",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Plattformspiel um Bo, einen Gummiball auf dem langen Weg nach Hause. Man kann den Ball nicht stark anschieben: Man startet ihn mit einem guten Anlauf, lenkt ihn nach links und rechts und springt im richtigen Moment, den Rest erledigen Hänge, Rampen, Federn, Bumper, Boost-Felder und bewegliche Plattformen. Es gibt echte Rollphysik (Hänge beschleunigen und bremsen, Rampen schleudern in die Luft, harte Landungen prellen), und der Start am Anfang und an jedem Kontrollpunkt wird durch Halten und Loslassen der Feuertaste bestimmt. Hinzu kommen Federn, Bumper, Boost-Felder, Einwegbretter, Lifte und fallende Plattformen, Gegner, die kriechen, fliegen, hüpfen und fallen (Draufspringen besiegt sie), sowie Tore und Schalter. 15 lange, weich scrollende Level in fünf Welten (grüne Hügel, Sonnenuntergangs-Canyon, Kristallhöhlen, Frostgipfel, Stadt bei Nacht), jeweils mit drei Parallax-Ebenen. Je 50 Edelsteine geben einen Extraball. Musik und Effekte über den SID, Bestenliste auf Modul oder Diskette.\n\nJoystick in Port 2 oder Tastatur (A, D und Leertaste). Vollversion als EasyFlash-Modul und als D64; auf der Quellseite zusätzlich eine Demo-Diskette mit den ersten drei Levels und ein Handbuch als PDF. Alles kostenlos.\n\nFassung von Hoodlum, 27. November 2026 (mit Vorspann, ohne Trainer). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Plattformspiel um Bo, einen Gummiball auf dem langen Weg nach Hause. Man kann den Ball nicht stark anschieben: Man startet ihn mit einem guten Anlauf, lenkt ihn nach links und rechts und springt im richtigen Moment, den Rest erledigen Hänge, Rampen, Federn, Bumper, Boost-Felder und bewegliche Plattformen. Es gibt echte Rollphysik (Hänge beschleunigen und bremsen, Rampen schleudern in die Luft, harte Landungen prellen), und der Start am Anfang und an jedem Kontrollpunkt wird durch Halten und Loslassen der Feuertaste bestimmt. Hinzu kommen Federn, Bumper, Boost-Felder, Einwegbretter, Lifte und fallende Plattformen, Gegner, die kriechen, fliegen, hüpfen und fallen (Draufspringen besiegt sie), sowie Tore und Schalter. 15 lange, weich scrollende Level in fünf Welten (grüne Hügel, Sonnenuntergangs-Canyon, Kristallhöhlen, Frostgipfel, Stadt bei Nacht), jeweils mit drei Parallax-Ebenen. Je 50 Edelsteine geben einen Extraball. Musik und Effekte über den SID, Bestenliste auf Modul oder Diskette.\n\nJoystick in Port 2 oder Tastatur (A, D und Leertaste). Vollversion als EasyFlash-Modul und als D64; auf der Quellseite zusätzlich eine Demo-Diskette mit den ersten drei Levels und ein Handbuch als PDF. Alles kostenlos.\n\nFassung von Hoodlum, 27. November 2026 (mit Vorspann, ohne Trainer). Das Original ist ebenfalls in der Datenbank.",
+    "en": "A platform game about Bo, a rubber ball on a long roll home. You can't push a ball very hard: you give it a good launch, nudge it left and right and time your jumps, and slopes, ramps, springs, bumpers, boost pads and moving platforms do the rest. The game has real rolling physics (slopes speed you up and slow you down, ramps throw you into the air, hard landings bounce), and the launch speed at the start and at each checkpoint is set by holding and releasing fire. There are also one-way planks, moving lifts and falling platforms, enemies that crawl, fly, hop and drop (jump on them to squash them), and gates and switches. 15 long, smoothly scrolling levels in five worlds (green hills, a sunset canyon, crystal caves, frost peaks and a town at night), each with three parallax layers. Every 50 gems give an extra ball. Music and sound effects on the SID, high scores saved on the cartridge or disk.\n\nJoystick in port 2 or keyboard (A, D and space). The full game comes as an EasyFlash cartridge and as a D64; the source page also offers a demo disk with the first three levels and a PDF manual. Everything is free.\n\nRelease by Hoodlum, 27 November 2026 (with intro, no trainer). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/fb/fb696d4b0d9a6f16daa380ed2471366e49c32f41.png",
+    "sstitle": "images/96/96812d9a10d8d8ebdd4f87018a276c89e2c6fefb.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a016148ad706263bd7657a75238e5fb5ffda2710",
+  "md5": "98dc13498dbd6af9c72ffee28cf33a71",
+  "crc32": "e92ed026",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "taximania-game-v1-wip7.d64"
+  ],
+  "title": "Taximania64",
+  "year": "2026",
+  "publisher": "Cooma1975",
+  "developer": "Cooma1975",
+  "genres": [
+    "Shooter",
+    "Geschicklichkeit"
+  ],
+  "players": "2-4",
+  "synopsis": "Partyspiel für zwei bis vier Spieler: Jeder steuert ein Fadenkreuz über eine Stadtszene und muss die Taxis im Verkehr treffen. Wer zuerst 20 Punkte hat, gewinnt. Ein Fehlschuss sperrt das eigene Fadenkreuz vier Sekunden lang.\n\nJoysticks in Port 1 und 2; Spieler 3 und 4 brauchen den 4-Spieler-Adapter von Protovision. Erschienen im Dezember 2026 auf itch.io als D64 und PRG (Fassung v1-wip7).",
+  "texts": {
+    "de": "Partyspiel für zwei bis vier Spieler: Jeder steuert ein Fadenkreuz über eine Stadtszene und muss die Taxis im Verkehr treffen. Wer zuerst 20 Punkte hat, gewinnt. Ein Fehlschuss sperrt das eigene Fadenkreuz vier Sekunden lang.\n\nJoysticks in Port 1 und 2; Spieler 3 und 4 brauchen den 4-Spieler-Adapter von Protovision. Erschienen im Dezember 2026 auf itch.io als D64 und PRG (Fassung v1-wip7).",
+    "en": "A party game for two to four players: each one moves a crosshair over a city scene and has to hit the taxis in the traffic. The first to reach 20 points wins. A missed shot locks your own crosshair for four seconds.\n\nJoysticks in ports 1 and 2; players 3 and 4 need the Protovision 4-player adapter. Released on itch.io in December 2026 as D64 and PRG (version v1-wip7)."
+  },
+  "images": {
+    "ss": "images/2c/2cc13a265dfebc6a50e48c232f05611b29c24808.png",
+    "sstitle": "images/f6/f65663748dc862ee63c9c12dd9759bad75b3f84c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

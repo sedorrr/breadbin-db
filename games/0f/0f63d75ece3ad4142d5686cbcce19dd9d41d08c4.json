@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0f63d75ece3ad4142d5686cbcce19dd9d41d08c4",
+  "md5": "bd371116347f45ad5171e8cf3ad30c52",
+  "crc32": "c17a951b",
+  "size": 38075,
+  "format": "PRG",
+  "files": [
+    "DustBorn-R1.0.prg"
+  ],
+  "title": "DustBorn – The Root Miner",
+  "year": "2026",
+  "publisher": "TooIzzi",
+  "developer": "Rodrigo Cesar Vertulo",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Der Windhund Marley frisst nur teures Premium-Hundefutter, und der Bergmann JoeDust muss dafür unter Tage Edelsteine sammeln. Man spielt JoeDust: Mit Spitzhacke und Seil steigt man in Minen hinab, baut Edelsteine ab und kehrt zurück, bevor Marley verhungert. Beim Abbau läuft ein Zeiger über eine Leiste, und man drückt im richtigen Moment Feuer: Grün ist ein Treffer, Grau leichter, Rot schwerer Schaden an der Spitzhacke; aufeinanderfolgende Treffer geben Kombo-Boni. Fledermäuse und Skorpione kosten Energie, Erdbeben erhöhen den Energieverbrauch. Energie, Seil und Spitzhacke müssen eingeteilt werden; im Laden an der Oberfläche kauft man Futter (ab 8 Dollar, im Spielverlauf teurer), Ersatzspitzhacke und neues Seil. Marleys Hunger wächst in Echtzeit; läuft sein Zähler ab, endet das Spiel.\n\n32 Stufen in acht Umgebungen mit je drei Tiefen, zufällig verteilten Edelsteinen und Gesteinsdichten, animiertes Ende und nach dem Durchspielen ein Endlosmodus. Joystick in Port 2, Leertaste pausiert. Englisch, Version R1.0, als D64 und PRG (Laden mit LOAD\"DUSTBORN\",8,1).\n\nCode, Grafik: Rodrigo Cesar Vertulo",
+  "texts": {
+    "de": "Der Windhund Marley frisst nur teures Premium-Hundefutter, und der Bergmann JoeDust muss dafür unter Tage Edelsteine sammeln. Man spielt JoeDust: Mit Spitzhacke und Seil steigt man in Minen hinab, baut Edelsteine ab und kehrt zurück, bevor Marley verhungert. Beim Abbau läuft ein Zeiger über eine Leiste, und man drückt im richtigen Moment Feuer: Grün ist ein Treffer, Grau leichter, Rot schwerer Schaden an der Spitzhacke; aufeinanderfolgende Treffer geben Kombo-Boni. Fledermäuse und Skorpione kosten Energie, Erdbeben erhöhen den Energieverbrauch. Energie, Seil und Spitzhacke müssen eingeteilt werden; im Laden an der Oberfläche kauft man Futter (ab 8 Dollar, im Spielverlauf teurer), Ersatzspitzhacke und neues Seil. Marleys Hunger wächst in Echtzeit; läuft sein Zähler ab, endet das Spiel.\n\n32 Stufen in acht Umgebungen mit je drei Tiefen, zufällig verteilten Edelsteinen und Gesteinsdichten, animiertes Ende und nach dem Durchspielen ein Endlosmodus. Joystick in Port 2, Leertaste pausiert. Englisch, Version R1.0, als D64 und PRG (Laden mit LOAD\"DUSTBORN\",8,1).\n\nCode, Grafik: Rodrigo Cesar Vertulo",
+    "en": "Marley the greyhound eats only expensive premium dog food, and the miner JoeDust has to collect gems underground to pay for it. You play JoeDust: with a pickaxe and a rope you descend into mines, mine gems and return before Marley starves. While mining, a pointer moves across a meter and you press fire at the right moment: green is a hit, gray causes minor and red heavy damage to the pickaxe; consecutive hits give combo bonuses. Bats and scorpions cost energy, earthquakes raise the energy cost of mining. Energy, rope and pickaxe must be managed; in the shop on the surface you buy food (from $8, rising as you progress), a spare pickaxe and a new rope. Marley's hunger grows in real time; if his timer runs out, the game ends.\n\n32 stages in eight environments with three depths each, randomly placed gems and rock densities, an animated ending and, after completing the campaign, an endless mode. Joystick in port 2, space pauses. English, version R1.0, as D64 and PRG (load with LOAD\"DUSTBORN\",8,1).\n\nCode, graphics: Rodrigo Cesar Vertulo"
+  },
+  "images": {
+    "ss": "images/6e/6eba3c7625a14a6a442bdc99a26fc8292bd031b5.png",
+    "sstitle": "images/7b/7b34b6daa5769aa4c726e006124ac9414eecefda.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

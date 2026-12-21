@@ -22,12 +22,22 @@
     "de": "Rohrleitungs-Puzzle: Die Rohrstücke werden so gedreht, bis alle miteinander verbunden sind. 128 Level, allein, gegen den Computer oder gegen einen zweiten Spieler. C64-Umsetzung von „Loop“ von Kreyk29, angestoßen von Comet (Angaben aus dem Lauftext des Crack-Intros). Für einen Spieler laut Hokuto Force den Joystick in Port 1 benutzen.\n\nCrack von Hokuto Force, 12. Dezember 2026 (Kennung +2; Trainer und Verknüpfung von Black Beard, Original und Test von E$G). Eine eigenständige Originalfassung wurde nicht gefunden.",
     "en": "A pipe puzzle: rotate the pipe pieces until they are all connected. 128 levels, alone, against the computer or against a second player. A C64 version of “Loop” by Kreyk29, initiated by Comet (details from the crack intro's scroll text). According to Hokuto Force, use the joystick in port 1 for a single player.\n\nCrack by Hokuto Force, 12 December 2026 (tag +2; trainer and linking by Black Beard, original supply and testing by E$G). No standalone original release was found."
   },
+  "images": {
+    "ss": "images/bd/bd77feafdb03b3aed0ea30096e77c32cad9c7f71.png",
+    "sstitle": "images/9f/9f8708fbb58f0daf627cbca9e3f82a2e6ebb7667.png"
+  },
   "history": [
     {
       "date": "2026-12-16",
       "by": "Breadbin",
       "contribution": 53,
       "action": "added"
+    },
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "changed"
     }
   ]
 }

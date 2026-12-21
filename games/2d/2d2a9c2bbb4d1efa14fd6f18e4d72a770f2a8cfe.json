@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2d2a9c2bbb4d1efa14fd6f18e4d72a770f2a8cfe",
+  "md5": "e24d81284a13290e636aab8192db1993",
+  "crc32": "2c80c59e",
+  "size": 796240,
+  "format": "CRT",
+  "files": [
+    "FastKaratekaLizsCopy.crt"
+  ],
+  "title": "Karateka Fast",
+  "year": "2026",
+  "publisher": "IceX",
+  "developer": "IceX",
+  "genres": [
+    "Beat'em Up",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Beschleunigte Fassung von Jordan Mechners „Karateka“ (Brøderbund, 1985) als Modul. Wie im Original kämpft man sich in Seitenansicht durch die Festung des Kriegsherrn Akuma, um Prinzessin Mariko zu befreien.\n\nLaut dem Autor sorgen ein schnellerer Grafikaufbau und Teile der Kulisse als Sprites für flüssigeres Scrollen; Zwischenszenen und Musik laufen ebenfalls schneller (Musik ohne Tonhöhenänderung). Einige kleine Fehler sind laut Autor noch enthalten. Erschienen am 14. Dezember 2026 als CRT, der Quelltext liegt auf CSDb bei.",
+  "texts": {
+    "de": "Beschleunigte Fassung von Jordan Mechners „Karateka“ (Brøderbund, 1985) als Modul. Wie im Original kämpft man sich in Seitenansicht durch die Festung des Kriegsherrn Akuma, um Prinzessin Mariko zu befreien.\n\nLaut dem Autor sorgen ein schnellerer Grafikaufbau und Teile der Kulisse als Sprites für flüssigeres Scrollen; Zwischenszenen und Musik laufen ebenfalls schneller (Musik ohne Tonhöhenänderung). Einige kleine Fehler sind laut Autor noch enthalten. Erschienen am 14. Dezember 2026 als CRT, der Quelltext liegt auf CSDb bei.",
+    "en": "A sped-up version of Jordan Mechner's “Karateka” (Brøderbund, 1985) as a cartridge image. As in the original, you fight your way through warlord Akuma's fortress in side view to rescue Princess Mariko.\n\nAccording to the author, faster drawing and parts of the scenery turned into sprites give smoother scrolling; cutscenes and music run faster too (music without pitch change). The author notes that a few minor bugs remain. Released on 14 December 2026 as a CRT; the source code is available on CSDb."
+  },
+  "images": {
+    "ss": "images/7a/7af0d3a923827badb30c11c67bd1a3115bb6c5de.png",
+    "sstitle": "images/1b/1bd167365389f645b57457415da9e6a4f8655b3b.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

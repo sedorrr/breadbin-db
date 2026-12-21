@@ -23,6 +23,7 @@
     "en": "A fan conversion of \"Star Raiders\" (Atari, 1980, designed by Doug Neubauer, Atari 400/800). You must wipe out the invading Zylon fleet before it destroys your starbases, looking from the cockpit through a front or aft viewscreen at a 3D starfield and shooting Zylon fighters, cruisers and basestars with photon torpedoes. The galactic chart and hyperwarp select the target sector, the long-range scan shows enemies in the sector and an attack computer helps with aiming. Energy is limited, hits knock out systems, and starbases refuel and repair.\n\nFour difficulty levels (Novice, Pilot, Warrior, Commander), with a rank at the end. Controlled with a joystick in port 2 (fire = torpedoes) and the keyboard (F1 start, F3 difficulty, 0-9 speed and more). Provided as a PRG, version 1.30."
   },
   "images": {
+    "ss": "images/e3/e35dd50be4b621130e6f49a3edeb2605f57fa783.png",
     "sstitle": "images/eb/ebd9276aec1326c01bdaaff5c7c45e3b13158c0d.png"
   },
   "history": [
@@ -31,6 +32,12 @@
       "by": "Breadbin",
       "contribution": 50,
       "action": "added"
+    },
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "changed"
     }
   ]
 }

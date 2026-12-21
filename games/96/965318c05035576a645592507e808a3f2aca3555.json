@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "965318c05035576a645592507e808a3f2aca3555",
+  "md5": "09426b84155860a3e45dc8a1b8e9d0f5",
+  "crc32": "2b6e2f62",
+  "size": 3345,
+  "format": "PRG",
+  "files": [
+    "brickpitdoppelplusgut.prg"
+  ],
+  "title": "Brick Pit ++",
+  "year": "2026",
+  "publisher": "Charles Grey (Iceout)",
+  "developer": "Charles Grey (Iceout)",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein kleines Geschicklichkeitsspiel: Mit dem Joystick in Port 2 räumt man alle Steine vom Bildschirm ab und meidet dabei die Fallen und den Bildschirmrand. Wer alle fünf Level schafft, hat gewonnen; nach dem Ende zeigt der Titelbildschirm den letzten Punktestand.\n\nEine Datei auf Diskette, auf CSDb am 17. Dezember 2026 veröffentlicht.\n\nCode: Charles Grey (Iceout)\n\nCrack von Sauf Park, 18. Dezember 2026 (Kennung ++; Trainer und Verknüpfung von Priest Maxi; eine Datei). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Ein kleines Geschicklichkeitsspiel: Mit dem Joystick in Port 2 räumt man alle Steine vom Bildschirm ab und meidet dabei die Fallen und den Bildschirmrand. Wer alle fünf Level schafft, hat gewonnen; nach dem Ende zeigt der Titelbildschirm den letzten Punktestand.\n\nEine Datei auf Diskette, auf CSDb am 17. Dezember 2026 veröffentlicht.\n\nCode: Charles Grey (Iceout)\n\nCrack von Sauf Park, 18. Dezember 2026 (Kennung ++; Trainer und Verknüpfung von Priest Maxi; eine Datei). Das Original ist ebenfalls in der Datenbank.",
+    "en": "A small skill game: with the joystick in port 2 you clear all the bricks from the screen while avoiding the traps and the screen edge. Clear all five levels to win; after the game the title screen shows the last score.\n\nA single file on disk, released on CSDb on 17 December 2026.\n\nCode: Charles Grey (Iceout)\n\nCrack by Sauf Park, 18 December 2026 (tag ++; trainer and linking by Priest Maxi; one file). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/eb/eb3ad69b5246179eee9f60767fa33a0079e53f97.png",
+    "sstitle": "images/2a/2a13412b3bb105b80d6366a3bb993da75bd4fd08.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

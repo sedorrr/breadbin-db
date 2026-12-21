@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e7db83c03594ee1befa3db9c1c9188f597b30d1a",
+  "md5": "e67ed20942fbc252a191e48434558edd",
+  "crc32": "8e09bc11",
+  "size": 385840,
+  "format": "CRT",
+  "files": [
+    "streets_of_beige.crt"
+  ],
+  "title": "Streets of Beige",
+  "year": "2026",
+  "publisher": "Technician Ted",
+  "developer": "Technician Ted (Ted Soft)",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Seitlich scrollendes Beat-'em-up im Stil der 16-Bit-Prügler der frühen Neunziger, als Parodie angelegt. Beigeport, 1987: Das Magnolia-Syndikat hat die ganze Stadt magnolienfarben überstrichen, und drei Einheimische wehren sich. Zur Wahl stehen Yuzo (DJ, ausgewogen), Blanche Fawn (Fahrlehrerin, schnell) und Barry Buff (Ex-Wrestler, langsam, aber kräftig). Fünf Abschnitte führen über die High Street, die Strandpromenade und die Pier, durch eine Keksfabrik und einen Hochhauslift bis ins Penthouse der Magnolia Towers, mit Bossen am Ende der Abschnitte (u. a. Tony Taupe, Shears Sheila, Mr. Woodchip, die Artex-Zwillinge und Mr. Magnolia).\n\nGroße Sprites, bis zu vier Kämpfer gleichzeitig, weich scrollende Straßen; Kombos, Sprungtritte, Blitzangriffe, Griffe, Knie, Würfe und ein Spezialangriff bei Umzingelung, dazu Essen und Wurfwaffen auf der Straße, Hilfe durch PC Bill (nur mit einem Helm im Vorrat) und eine Ruhmeshalle für Bestwerte. Zwei Spieler gleichzeitig an einem C64 (Spieler 1 Joystick in Port 2 oder Tastatur, Spieler 2 Port 1). EasyFlash-Modul (.crt); PAL empfohlen. Auf der Quellseite gibt es ein Handbuch als PDF und ein kurzes Videotutorial. Eigener SID-Soundtrack.\n\nCode und Klang: Technician Ted (Ted Soft)",
+  "texts": {
+    "de": "Seitlich scrollendes Beat-'em-up im Stil der 16-Bit-Prügler der frühen Neunziger, als Parodie angelegt. Beigeport, 1987: Das Magnolia-Syndikat hat die ganze Stadt magnolienfarben überstrichen, und drei Einheimische wehren sich. Zur Wahl stehen Yuzo (DJ, ausgewogen), Blanche Fawn (Fahrlehrerin, schnell) und Barry Buff (Ex-Wrestler, langsam, aber kräftig). Fünf Abschnitte führen über die High Street, die Strandpromenade und die Pier, durch eine Keksfabrik und einen Hochhauslift bis ins Penthouse der Magnolia Towers, mit Bossen am Ende der Abschnitte (u. a. Tony Taupe, Shears Sheila, Mr. Woodchip, die Artex-Zwillinge und Mr. Magnolia).\n\nGroße Sprites, bis zu vier Kämpfer gleichzeitig, weich scrollende Straßen; Kombos, Sprungtritte, Blitzangriffe, Griffe, Knie, Würfe und ein Spezialangriff bei Umzingelung, dazu Essen und Wurfwaffen auf der Straße, Hilfe durch PC Bill (nur mit einem Helm im Vorrat) und eine Ruhmeshalle für Bestwerte. Zwei Spieler gleichzeitig an einem C64 (Spieler 1 Joystick in Port 2 oder Tastatur, Spieler 2 Port 1). EasyFlash-Modul (.crt); PAL empfohlen. Auf der Quellseite gibt es ein Handbuch als PDF und ein kurzes Videotutorial. Eigener SID-Soundtrack.\n\nCode und Klang: Technician Ted (Ted Soft)",
+    "en": "A side-scrolling beat 'em up in the style of the 16-bit brawlers of the early 1990s, written as a parody. Beigeport, 1987: the Magnolia Syndicate has painted the whole town magnolia, and three locals fight back. The fighters are Yuzo (a DJ, all-rounder), Blanche Fawn (a driving instructor, fast) and Barry Buff (a retired wrestler, slow but strong). Five stages lead along the High Street, the seafront and the pier, through a biscuit factory and a tower block lift up to the penthouse of Magnolia Towers, with bosses at the end of the stages (including Tony Taupe, Shears Sheila, Mr. Woodchip, the Artex Twins and Mr. Magnolia).\n\nBig sprites, up to four fighters on screen, smooth-scrolling streets; combos, jump kicks, blitz attacks, grabs, knees, throws and a special move when surrounded, plus food and throwable weapons on the floor, help from PC Bill (only if you still have a helmet) and a hall of fame for high scores. Two players at once on one C64 (player 1 joystick in port 2 or keyboard, player 2 port 1). EasyFlash cartridge image (.crt); PAL recommended. The source page offers a PDF manual and a short video tutorial. Original SID soundtrack.\n\nCode and sound: Technician Ted (Ted Soft)"
+  },
+  "images": {
+    "ss": "images/39/39d7b9b2765cb44f01b0a331273ea7cbf83a73ba.png",
+    "sstitle": "images/0d/0df3b0ee3efa66b9831b32ef455c50cd87f7846c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "96c446544e4aae2b89962987820f59681f91e174",
+  "md5": "104398fbd09dbb7c632bdcf64e7e1d8b",
+  "crc32": "60471c8e",
+  "size": 34297,
+  "format": "PRG",
+  "files": [
+    "iks+_ldx40.prg"
+  ],
+  "title": "IKS+",
+  "year": "1987",
+  "publisher": "System 3 Software",
+  "developer": "System 3 Software",
+  "genres": [
+    "Beat'em Up",
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Fassung von „International Karate +“ (System 3, 1987) mit geändertem Hintergrundbild. Wie im Original kämpfen drei Karateka gleichzeitig auf dem Bildschirm, ein oder zwei Spieler treten gegen den Computer an; dazwischen gibt es Bonusrunden.\n\nGrafik-Hack von LDX#40, laut seinen Angaben 2005 durch Ändern eines VICE-Speicherabbilds entstanden und damals als Kulisse für ein C64-Livekonzert benutzt; der Name steht für „International Kunstscheisse +“. Veröffentlicht am 13. Dezember 2026 als PRG (umgesetzt mit Hilfe von Darklord/TREX und Clawed). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Fassung von „International Karate +“ (System 3, 1987) mit geändertem Hintergrundbild. Wie im Original kämpfen drei Karateka gleichzeitig auf dem Bildschirm, ein oder zwei Spieler treten gegen den Computer an; dazwischen gibt es Bonusrunden.\n\nGrafik-Hack von LDX#40, laut seinen Angaben 2005 durch Ändern eines VICE-Speicherabbilds entstanden und damals als Kulisse für ein C64-Livekonzert benutzt; der Name steht für „International Kunstscheisse +“. Veröffentlicht am 13. Dezember 2026 als PRG (umgesetzt mit Hilfe von Darklord/TREX und Clawed). Das Original ist ebenfalls in der Datenbank.",
+    "en": "A version of “International Karate +” (System 3, 1987) with a changed background picture. As in the original, three karate fighters battle on screen at once, with one or two players taking on the computer; bonus rounds come in between.\n\nGraphics hack by LDX#40; according to him it was made in 2005 by editing a VICE snapshot and used back then as the backdrop for a C64 live concert. The name stands for “International Kunstscheisse +”. Released on 13 December 2026 as a PRG (converted with help from Darklord/TREX and Clawed). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/62/6208dd69f94e7bc6e8133f94dc08c77bf5bfa6c9.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

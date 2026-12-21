@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "00b8480dd22f3eb2dfe9df096ea32833f0b658a1",
+  "md5": "94e319fa6676940754601e0b36207293",
+  "crc32": "6d4c0eee",
+  "size": 24950,
+  "format": "PRG",
+  "files": [
+    "bocce_v6.prg"
+  ],
+  "title": "Bocce",
+  "year": "2026",
+  "publisher": "nico8bit",
+  "developer": "nico8bit",
+  "genres": [
+    "Sport",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des italienischen Bocce-Spiels: Man spielt allein gegen den C64, je vier Kugeln und ein Pallino auf einem Sandplatz in der Draufsicht, umrahmt von blühenden Hecken und einem Holzrand. Es gelten die echten Regeln: Der Pallino muss zwischen Mittel- und Endlinie liegen (sonst wirft der Gegner, nach zwei ungültigen Würfen wird er platziert), es wirft, wer den Punkt nicht hat, und ein Punkt gibt es für jede Kugel, die näher am Pallino liegt als die beste gegnerische. Gespielt wird bis 12 oder 6 Punkte; Kugeln außerhalb des Feldes oder vor der Abwurflinie sind ungültig.\n\nZwei Wurfarten: „Accosto“ (die Kugel rollt am Boden) und „Volo“ (die Kugel fliegt über andere hinweg und trifft dort, wo sie landet). Drei Schwierigkeitsstufen (leicht, normal, Experte), Physik in Echtzeit mit Kugelstößen, leichterem Pallino, Banden und Reibung, bis zu zehn Sprites gleichzeitig über einen Raster-IRQ-Multiplexer in Assembler, SID-Klänge für Würfe, Treffer und Abpraller, Fanfare am Rundenende, gelegentlich Wind und Vogelgezwitscher. Steuerung: Joystick in Port 2 (Hoch/Runter zielen, Links/Rechts Wurfart, Feuer halten und loslassen für Kraft und Wurf) oder Tastatur (W/S oder Cursor, A/D, Leertaste). Zwei PRG-Dateien: eine italienische und eine englische Fassung (bocce_v6.prg, bocce_en_v6.prg).\n\nCode: nico8bit",
+  "texts": {
+    "de": "Umsetzung des italienischen Bocce-Spiels: Man spielt allein gegen den C64, je vier Kugeln und ein Pallino auf einem Sandplatz in der Draufsicht, umrahmt von blühenden Hecken und einem Holzrand. Es gelten die echten Regeln: Der Pallino muss zwischen Mittel- und Endlinie liegen (sonst wirft der Gegner, nach zwei ungültigen Würfen wird er platziert), es wirft, wer den Punkt nicht hat, und ein Punkt gibt es für jede Kugel, die näher am Pallino liegt als die beste gegnerische. Gespielt wird bis 12 oder 6 Punkte; Kugeln außerhalb des Feldes oder vor der Abwurflinie sind ungültig.\n\nZwei Wurfarten: „Accosto“ (die Kugel rollt am Boden) und „Volo“ (die Kugel fliegt über andere hinweg und trifft dort, wo sie landet). Drei Schwierigkeitsstufen (leicht, normal, Experte), Physik in Echtzeit mit Kugelstößen, leichterem Pallino, Banden und Reibung, bis zu zehn Sprites gleichzeitig über einen Raster-IRQ-Multiplexer in Assembler, SID-Klänge für Würfe, Treffer und Abpraller, Fanfare am Rundenende, gelegentlich Wind und Vogelgezwitscher. Steuerung: Joystick in Port 2 (Hoch/Runter zielen, Links/Rechts Wurfart, Feuer halten und loslassen für Kraft und Wurf) oder Tastatur (W/S oder Cursor, A/D, Leertaste). Zwei PRG-Dateien: eine italienische und eine englische Fassung (bocce_v6.prg, bocce_en_v6.prg).\n\nCode: nico8bit",
+    "en": "An adaptation of the Italian game of bocce: you play alone against the C64, four balls each and a jack on a sand court seen from above, framed by flowering hedges and a wooden border. The real rules apply: the jack must stop between the halfway line and the back line (otherwise the opponent throws, after two voids it is placed), the side without the point plays, and one point is scored for each ball closer to the jack than the opponent's best. Games go to 12 or 6 points; a ball is void if it lands beyond the court or before the throwing line.\n\nTwo ways to throw: accosto (the ball rolls along the ground) and volo (the ball flies over the others and hits where it lands). Three difficulty levels (easy, normal, expert), real-time physics with ball collisions, a lighter jack, walls and friction, up to ten sprites at once thanks to a raster-IRQ multiplexer in assembly, SID sound for throws, hits and bounces, an end-of-round fanfare and occasional wind and birdsong. Controls: joystick in port 2 (up/down aim, left/right throw type, hold and release fire for power and throw) or keyboard (W/S or cursor keys, A/D, space). Two PRG files: an Italian and an English version (bocce_v6.prg, bocce_en_v6.prg).\n\nCode: nico8bit"
+  },
+  "images": {
+    "ss": "images/59/59bd4290b25f0a86540f188c76007d627218dd2f.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

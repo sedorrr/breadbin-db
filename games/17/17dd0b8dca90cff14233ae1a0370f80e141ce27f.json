@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "17dd0b8dca90cff14233ae1a0370f80e141ce27f",
+  "md5": "216dabd02e4babf7362a17cf57eba9af",
+  "crc32": "5e9f7f02",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Gomoku +2 [HF].d64"
+  ],
+  "title": "Gomoku +2",
+  "year": "2026",
+  "publisher": "Fabrizio Caruso",
+  "developer": "Fabrizio Caruso",
+  "genres": [
+    "Brettspiele",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Gomoku (Fünf in einer Reihe) gegen den Computer: Abwechselnd werden Steine gesetzt; wer zuerst fünf eigene Steine waagerecht, senkrecht oder diagonal in einer Reihe hat, gewinnt. Es gibt drei Stufen. Joystick in Port 2: Cursor bewegen, Feuer setzt einen Stein. Laut Vorspann stammt das Spiel von Fabrizio Caruso (geschrieben mit Cross-Lib).\n\nCrack von Hokuto Force, 14. Dezember 2026 (Kennung +2; Trainer von Black Beard: gegnerische Steine übernehmen, Computer blockt nie). Die Fassung trägt auf CSDb den Zusatz „1.0 Release Version“. Ein Original wurde nicht gefunden.",
+  "texts": {
+    "de": "Gomoku (Fünf in einer Reihe) gegen den Computer: Abwechselnd werden Steine gesetzt; wer zuerst fünf eigene Steine waagerecht, senkrecht oder diagonal in einer Reihe hat, gewinnt. Es gibt drei Stufen. Joystick in Port 2: Cursor bewegen, Feuer setzt einen Stein. Laut Vorspann stammt das Spiel von Fabrizio Caruso (geschrieben mit Cross-Lib).\n\nCrack von Hokuto Force, 14. Dezember 2026 (Kennung +2; Trainer von Black Beard: gegnerische Steine übernehmen, Computer blockt nie). Die Fassung trägt auf CSDb den Zusatz „1.0 Release Version“. Ein Original wurde nicht gefunden.",
+    "en": "Gomoku (five in a row) against the computer: players take turns placing stones, and the first to line up five of their own across, down or diagonally wins. There are three levels. Joystick in port 2: move the cursor, fire places a stone. According to the intro the game is by Fabrizio Caruso (written with Cross-Lib).\n\nCrack by Hokuto Force, 14 December 2026 (tag +2; trainer by Black Beard: take CPU stones, CPU never blocks). CSDb lists it as \"1.0 Release Version\". No original was found."
+  },
+  "images": {
+    "ss": "images/b3/b3ac06ebd546fe45c196951601f1ae57c50d3b7c.png",
+    "sstitle": "images/13/13ae1c1f41144e180d82c504f90113d3758217cb.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

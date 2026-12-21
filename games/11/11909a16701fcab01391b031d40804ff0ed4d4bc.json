@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "11909a16701fcab01391b031d40804ff0ed4d4bc",
+  "md5": "e40d5d5ff61315471cdcba3ae3255dac",
+  "crc32": "84d6f3de",
+  "size": 40408,
+  "format": "PRG",
+  "files": [
+    "cozy christmas.prg"
+  ],
+  "title": "Cozy Christmas Mini Game",
+  "year": "2026",
+  "publisher": "LUKKAL Software",
+  "developer": "LUKKAL Software",
+  "genres": [
+    "Gelegenheitsspiel",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Ein kurzes, ruhiges Weihnachtsspiel ohne Punkte und ohne Zeitlimit: Man geht durch einen verschneiten Wald, sucht einen Baum aus, fällt ihn (mit animiertem Holzfäller) und zieht ihn nach Hause. Dort schmückt man ihn frei mit Lichterketten, Kugeln, Girlanden und Spitze. Danach fährt die Kamera durch eine Hütte mit flackerndem Kamin, einer schlafenden Katze und einem Fenster mit Abendhimmel, Schneefall, funkelndem Stern und gelegentlich einem Reh. Zu Beginn jeder Szene erscheinen kurze Tipps im Comicstil.\n\nGeschrieben in 6502-Assembler. Zwei Weihnachtslieder für den SID: Jingle Bells und Deck the Halls (eigene Arrangements), dazu ein Kaminknistern. Joystick in Port 2: Wald links/rechts gehen und mit Feuer hacken; beim Schmücken mit Joystick auswählen und mit Feuer setzen; im Raum mit Feuer die Musik wechseln. Eine Datei für beide Normen, PAL oder NTSC wird beim Start erkannt. Beigelegt sind eine D64-Diskette und eine einzelne PRG-Datei.",
+  "texts": {
+    "de": "Ein kurzes, ruhiges Weihnachtsspiel ohne Punkte und ohne Zeitlimit: Man geht durch einen verschneiten Wald, sucht einen Baum aus, fällt ihn (mit animiertem Holzfäller) und zieht ihn nach Hause. Dort schmückt man ihn frei mit Lichterketten, Kugeln, Girlanden und Spitze. Danach fährt die Kamera durch eine Hütte mit flackerndem Kamin, einer schlafenden Katze und einem Fenster mit Abendhimmel, Schneefall, funkelndem Stern und gelegentlich einem Reh. Zu Beginn jeder Szene erscheinen kurze Tipps im Comicstil.\n\nGeschrieben in 6502-Assembler. Zwei Weihnachtslieder für den SID: Jingle Bells und Deck the Halls (eigene Arrangements), dazu ein Kaminknistern. Joystick in Port 2: Wald links/rechts gehen und mit Feuer hacken; beim Schmücken mit Joystick auswählen und mit Feuer setzen; im Raum mit Feuer die Musik wechseln. Eine Datei für beide Normen, PAL oder NTSC wird beim Start erkannt. Beigelegt sind eine D64-Diskette und eine einzelne PRG-Datei.",
+    "en": "A short, calm Christmas game with no score and no timer: you walk through a snowy forest, pick a tree, chop it down (with an animated lumberjack) and drag it home. There you decorate it freely with lights, ornaments, garlands and a topper. Afterwards the camera pans through a cabin with a flickering fireplace, a dozing cat and a window showing an evening sky, falling snow, a twinkling star and the occasional deer. Short comic-style tips appear at the start of each scene.\n\nWritten in 6502 assembly. Two carols for the SID, Jingle Bells and Deck the Halls (original arrangements), plus a fire crackle. Joystick in port 2: walk left/right in the forest and chop with fire; pick items with the joystick and place them with fire when decorating; cycle the music with fire in the room. One file for both video standards, PAL or NTSC is detected at start. A D64 disk image and a single PRG file are included."
+  },
+  "images": {
+    "ss": "images/e5/e5bb457b4b30476f060297e4a4619ee45898a7d1.png",
+    "sstitle": "images/20/20d1d583d2a08705261ce3d92ff4128326474570.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

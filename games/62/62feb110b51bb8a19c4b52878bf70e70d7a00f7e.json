@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "62feb110b51bb8a19c4b52878bf70e70d7a00f7e",
+  "md5": "3d4ea4455362f2f2a7216912baace638",
+  "crc32": "18e36049",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "planepilot.d64"
+  ],
+  "title": "Plane Pilot",
+  "year": "2026",
+  "publisher": "Dornbi",
+  "developer": "Peter Dornbach",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Plane Pilot ist ein 3D-Flugsimulator mit 18 friedlichen Missionen, vom ersten Start bis zur Landung bei Nebel, Regen, Seitenwind und Böen. Aufgaben bestehen aus Wegpunkten; man startet, navigiert, landet und rollt auf den Pisten. Das Flugmodell kennt Strömungsabriss, Klappen, Fahrwerk, Treibstoff, Wind und Böen, dazu gibt es Nebel und Regen. Die ersten drei Missionen sind offen, jede geschaffte schaltet die nächste frei.\n\nLaut Autor läuft die Darstellung mit fast zehn Bildern pro Sekunde. Blick nach vorn, links, rechts und nach hinten, Vollbildkarte mit Flugweg und Wegpunkten, SID-Klang und Titelmusik. Steuerung per Tastatur oder Joystick in Port 2 (u. a. I/J/K/L Rollen und Nicken, A/S Gieren, +/- Schub, F Klappen, G Fahrwerk, B Bremsen). Freie Software unter GPL v3, mit dem Compiler oscar64 gebaut; Quelltext auf GitHub. Beigelegt sind eine D64-Diskette und eine einzelne PRG-Datei. Auf derselben Engine beruht Fighter Pilot.\n\nCode: Peter Dornbach",
+  "texts": {
+    "de": "Plane Pilot ist ein 3D-Flugsimulator mit 18 friedlichen Missionen, vom ersten Start bis zur Landung bei Nebel, Regen, Seitenwind und Böen. Aufgaben bestehen aus Wegpunkten; man startet, navigiert, landet und rollt auf den Pisten. Das Flugmodell kennt Strömungsabriss, Klappen, Fahrwerk, Treibstoff, Wind und Böen, dazu gibt es Nebel und Regen. Die ersten drei Missionen sind offen, jede geschaffte schaltet die nächste frei.\n\nLaut Autor läuft die Darstellung mit fast zehn Bildern pro Sekunde. Blick nach vorn, links, rechts und nach hinten, Vollbildkarte mit Flugweg und Wegpunkten, SID-Klang und Titelmusik. Steuerung per Tastatur oder Joystick in Port 2 (u. a. I/J/K/L Rollen und Nicken, A/S Gieren, +/- Schub, F Klappen, G Fahrwerk, B Bremsen). Freie Software unter GPL v3, mit dem Compiler oscar64 gebaut; Quelltext auf GitHub. Beigelegt sind eine D64-Diskette und eine einzelne PRG-Datei. Auf derselben Engine beruht Fighter Pilot.\n\nCode: Peter Dornbach",
+    "en": "Plane Pilot is a 3D flight simulator with 18 peaceful missions, from the first take-off to landing in fog, rain, crosswinds and gusts. Missions use waypoint objectives; you take off, navigate, land and taxi on the runways. The flight model includes stalls, flaps, landing gear, fuel, wind and gusts, plus fog and rain. The first three missions are open, and each one completed unlocks the next.\n\nAccording to the author it runs at almost ten frames per second. Views ahead, left, right and back over the tail, a full-screen map showing the flight path and waypoints, SID sound and title music. Controlled by keyboard or joystick in port 2 (among others I/J/K/L roll and pitch, A/S yaw, +/- throttle, F flaps, G gear, B brakes). Free software under the GPL v3, built with the oscar64 compiler; source code on GitHub. A D64 disk image and a single PRG file are included. Fighter Pilot is built on the same engine.\n\nCode: Peter Dornbach"
+  },
+  "images": {
+    "ss": "images/93/939fa28d05cb6441f674a3c5fa4cd9471bebb375.png",
+    "sstitle": "images/7c/7c4c1dbc100f3bccc87ebc2b4f0adc04e885fc76.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

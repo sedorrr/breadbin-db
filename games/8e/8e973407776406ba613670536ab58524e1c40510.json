@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8e973407776406ba613670536ab58524e1c40510",
+  "md5": "a0d86176055dfff2417c8f13b4629e37",
+  "crc32": "0d6fcd54",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "gem-descent.d64"
+  ],
+  "title": "Gem Descent",
+  "year": "2026",
+  "publisher": "dustinvogel",
+  "developer": "Dustin Vogel (Astray/SCL)",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein endloses Labyrinth scrollt langsam nach oben. Man gräbt sich durch die Erde nach unten, nimmt Edelsteine mit und darf den oberen Bildschirmrand nicht verlassen. Steine und Edelsteine fallen und rollen, Kreaturen folgen den Wänden oder jagen den Spieler, und je tiefer man kommt, desto schneller wird alles. Es gibt drei Edelsteinarten mit Kombos bis x4; Steine lassen sich schieben, und auf Kreaturen fallen gelassen verwandeln sie diese in Edelsteine. Dazu kommen Herzen, Bomben, eine Uhr, ein Magnet, Schlüssel und Teleporter, außerdem ein Maulwurf, Lava, ein Erdbeben und ein Endgegner. Alle 32 Meter wartet ein Ziel, gelegentlich ein goldener Edelstein.\n\nDemomodus, Infobildschirm zu allen Elementen, Highscore und größte Tiefe; bei Game Over „spricht“ der SID mit seinen drei Stimmen ohne Samples. Neben dem normalen Spiel (LOAD\"*\",8, RUN) gibt es eine Weihnachtsfassung (RUN XMAS) mit Schnee, Kohle, Zuckerwänden, Weihnachtsmann, einem bösen Schneemann und Jingle Bells. PAL und NTSC, Joystick in Port 2; P pausiert, M schaltet die Musik aus und an. Version 1.0, kostenlos, Lizenz CC BY-NC 4.0, mit Exomizer gepackt.\n\nCode: Dustin Vogel",
+  "texts": {
+    "de": "Ein endloses Labyrinth scrollt langsam nach oben. Man gräbt sich durch die Erde nach unten, nimmt Edelsteine mit und darf den oberen Bildschirmrand nicht verlassen. Steine und Edelsteine fallen und rollen, Kreaturen folgen den Wänden oder jagen den Spieler, und je tiefer man kommt, desto schneller wird alles. Es gibt drei Edelsteinarten mit Kombos bis x4; Steine lassen sich schieben, und auf Kreaturen fallen gelassen verwandeln sie diese in Edelsteine. Dazu kommen Herzen, Bomben, eine Uhr, ein Magnet, Schlüssel und Teleporter, außerdem ein Maulwurf, Lava, ein Erdbeben und ein Endgegner. Alle 32 Meter wartet ein Ziel, gelegentlich ein goldener Edelstein.\n\nDemomodus, Infobildschirm zu allen Elementen, Highscore und größte Tiefe; bei Game Over „spricht“ der SID mit seinen drei Stimmen ohne Samples. Neben dem normalen Spiel (LOAD\"*\",8, RUN) gibt es eine Weihnachtsfassung (RUN XMAS) mit Schnee, Kohle, Zuckerwänden, Weihnachtsmann, einem bösen Schneemann und Jingle Bells. PAL und NTSC, Joystick in Port 2; P pausiert, M schaltet die Musik aus und an. Version 1.0, kostenlos, Lizenz CC BY-NC 4.0, mit Exomizer gepackt.\n\nCode: Dustin Vogel",
+    "en": "An endless maze scrolls slowly upward. You dig down through the dirt, take the gems and must not leave the top of the screen. Rocks and gems fall and roll, creatures follow the walls or hunt the player, and the deeper you go, the faster everything gets. There are three kinds of gems with combos up to x4; rocks can be pushed and, dropped on creatures, turn them into gems. Also hearts, bombs, a clock, a magnet, keys and teleporters, plus a mole, lava, an earthquake and a boss. A goal appears every 32 meters, with a golden gem now and then.\n\nA self-playing demo, an info screen covering every element, a high score and the deepest depth; at game over the SID speaks using its three voices, without samples. Besides the normal game (LOAD\"*\",8, RUN) there is a Christmas version (RUN XMAS) with snow, coal, candy walls, Santa, an angry snowman and Jingle Bells. PAL and NTSC, joystick in port 2; P pauses, M switches the music off and on. Version 1.0, free, licensed CC BY-NC 4.0, packed with Exomizer.\n\nCode: Dustin Vogel"
+  },
+  "images": {
+    "ss": "images/15/1508843dd572a04816a496303bda853397edde72.png",
+    "sstitle": "images/94/946017d3be41ccef619e0f7b6af5b13ce924657c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

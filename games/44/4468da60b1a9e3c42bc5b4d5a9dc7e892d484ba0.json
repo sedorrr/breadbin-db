@@ -22,6 +22,7 @@
     "en": "Turn-based RPG written in 6502 assembly. The sun has gone out, a fallen star called Vesper swallowed it, and the land lives on the light of seven Ember Shrines that Vesper snuffs out one by one. You play the apprentice of a lamplighter from Hearthmoor whose shrine has just gone dark, sent out with the elder's lantern. The lantern burns oil outside lit lands: the less oil, the smaller your view and the nastier the monsters; with an empty lantern you see only the adjacent tiles. Oil is bought in towns, taken from monsters or conjured with the Glow spell. Seven bosses, the Choir, each hold a shrine; each boss defeated opens a new region (ash desert, swamp town on stilts, crystal mountains, salt coast, bandit hideout, monastery). At the end the Umbral Isle waits with a two-phase final battle.\n\nA large smooth-scrolling multicolour overworld of about 120 × 120 tiles without roads, battles against one to three monsters with initiative, misses and ambushes, spells (Spark, Mend, Glow, Ward, Flare, Hearthward, Sunburst), weapons, armour and potions. SID music and effects, save and load to disk. Joystick in port 2, PAL and NTSC; the author estimates about half an hour of play.\n\nCode, graphics, music: Gheezer"
   },
   "images": {
+    "ss": "images/59/59cb97fb8ed0e9322ae1c1fe107280f202b7c892.png",
     "sstitle": "images/05/05ad6c285524a5a5fc5ce86875e5dc8400ecdc5d.png"
   },
   "history": [
@@ -30,6 +31,12 @@
       "by": "Breadbin",
       "contribution": 53,
       "action": "added"
+    },
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "changed"
     }
   ]
 }

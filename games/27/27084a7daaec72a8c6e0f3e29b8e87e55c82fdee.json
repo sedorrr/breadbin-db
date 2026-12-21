@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "27084a7daaec72a8c6e0f3e29b8e87e55c82fdee",
+  "md5": "910d3fcb322c67072e38a33ec91184e8",
+  "crc32": "767009a2",
+  "size": 48129,
+  "format": "PRG",
+  "files": [
+    "last-signal-v11.prg"
+  ],
+  "title": "The Last Signal",
+  "year": "2026",
+  "publisher": "wpqrek",
+  "developer": "wpqrek",
+  "genres": [
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "The Last Signal ist ein Science-Fiction-Horror-Abenteuer mit einer Ego-Perspektive im Stil von Wolfenstein 3D. Man erwacht am 17. November 1987 allein auf der Forschungsstation ARK-7: Die Notstromversorgung läuft, der Funk ist ausgefallen, die Besatzung ist verschwunden. In einem Labyrinth aus Gängen, Laboren und unterirdischen Anlagen sammelt man Gegenstände und Dokumente, löst Rätsel und findet heraus, was die Forscher entdeckt haben. Es gibt drei verschiedene Enden.\n\nDie 3D-Engine läuft laut Autor mit etwa 25 Bildern pro Sekunde auf einem normalen PAL-C64 und erkennt PAL und NTSC automatisch. Weitere Merkmale: Karte von 64 × 64 Feldern, Wandschattierung nach Richtung, animierte Rastereffekte, mehrfarbige Sprite-Objekte, Minikarte mit Kompass, entdeckbare Stationskarte, Inventar und Dokumentenarchiv, SID-Soundtrack. Das ganze Spiel steckt in einer einzigen PRG-Datei von rund 47 KB.",
+  "texts": {
+    "de": "The Last Signal ist ein Science-Fiction-Horror-Abenteuer mit einer Ego-Perspektive im Stil von Wolfenstein 3D. Man erwacht am 17. November 1987 allein auf der Forschungsstation ARK-7: Die Notstromversorgung läuft, der Funk ist ausgefallen, die Besatzung ist verschwunden. In einem Labyrinth aus Gängen, Laboren und unterirdischen Anlagen sammelt man Gegenstände und Dokumente, löst Rätsel und findet heraus, was die Forscher entdeckt haben. Es gibt drei verschiedene Enden.\n\nDie 3D-Engine läuft laut Autor mit etwa 25 Bildern pro Sekunde auf einem normalen PAL-C64 und erkennt PAL und NTSC automatisch. Weitere Merkmale: Karte von 64 × 64 Feldern, Wandschattierung nach Richtung, animierte Rastereffekte, mehrfarbige Sprite-Objekte, Minikarte mit Kompass, entdeckbare Stationskarte, Inventar und Dokumentenarchiv, SID-Soundtrack. Das ganze Spiel steckt in einer einzigen PRG-Datei von rund 47 KB.",
+    "en": "The Last Signal is a science-fiction horror adventure with a first-person view in the style of Wolfenstein 3D. On 17 November 1987 you wake up alone at the ARK-7 research station: emergency power is on, communications are down and the crew has vanished. In a maze of corridors, laboratories and underground facilities you collect items and documents, solve puzzles and find out what the researchers discovered. There are three different endings.\n\nAccording to the author the 3D engine runs at about 25 frames per second on a standard PAL C64 and detects PAL and NTSC automatically. Further features: a 64 x 64 world map, directional wall shading, animated raster effects, multicolor sprite objects, a minimap with compass, a discoverable station map, an inventory and document archive, and a SID soundtrack. The whole game fits in a single PRG file of about 47 KB."
+  },
+  "images": {
+    "ss": "images/20/20ffecc589b07fd6ed1806acf08cee4fa6069f71.png",
+    "sstitle": "images/32/32f4ee7863158c106a0242e92a236a855a048d6c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

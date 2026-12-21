@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "c5b80c968956b84db5eba4d5dbf9542f143ffab5",
+  "md5": "dd9eaaff871d434ccd295f851ee1d2d2",
+  "crc32": "6529d77d",
+  "size": 763408,
+  "format": "CRT",
+  "files": [
+    "RidiculousRealityC64v1.crt"
+  ],
+  "title": "Ridiculous Reality",
+  "year": "2026",
+  "genres": [
+    "Puzzle",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Atari-8-Bit-Spiels Ridiculous Reality auf den C64. Ziel jedes Levels ist es, alle Schlüssel einzusammeln und die Tür zum nächsten Level zu erreichen. Dazu hält man die Feuertaste gedrückt, um die Räume neu anzuordnen. Wer feststeckt, startet das Level mit RUN/STOP neu. Vor jedem Level wird ein Passwort angezeigt, mit dem man später direkt dorthin springen kann; außerdem gibt es eine Taste zum Überspringen von Leveln. Das Spiel nutzt den ganzen Bildschirm mit zeichenweiser Farbgestaltung. Die dreistimmige Musik wurde ins SID-Format übertragen; gegenüber der Atari-Fassung fehlen Endbild-Scrolling und Soundeffekte. Laut Autor gibt es noch einige Darstellungsfehler beim Scrollen, und das Spiel wurde nicht bis zum Ende durchgespielt.\n\nEasyFlash-Modul (.crt). Fehler sollen auf CSDb gemeldet werden.\n\nOriginal (Atari 800): Martin „MatoSimi“ Šimeček (Programmierung, Projektleitung), Adam Wachowski (Spieldesign, Grafik), Michał „stRing“ Radecki (Musik, Leveldesign), Adam „Ooz“ Powroźnik (Titel- und Endbild, Grafik), Jakub Husak (Cartridge-Hardware und -Design)",
+  "texts": {
+    "de": "Umsetzung des Atari-8-Bit-Spiels Ridiculous Reality auf den C64. Ziel jedes Levels ist es, alle Schlüssel einzusammeln und die Tür zum nächsten Level zu erreichen. Dazu hält man die Feuertaste gedrückt, um die Räume neu anzuordnen. Wer feststeckt, startet das Level mit RUN/STOP neu. Vor jedem Level wird ein Passwort angezeigt, mit dem man später direkt dorthin springen kann; außerdem gibt es eine Taste zum Überspringen von Leveln. Das Spiel nutzt den ganzen Bildschirm mit zeichenweiser Farbgestaltung. Die dreistimmige Musik wurde ins SID-Format übertragen; gegenüber der Atari-Fassung fehlen Endbild-Scrolling und Soundeffekte. Laut Autor gibt es noch einige Darstellungsfehler beim Scrollen, und das Spiel wurde nicht bis zum Ende durchgespielt.\n\nEasyFlash-Modul (.crt). Fehler sollen auf CSDb gemeldet werden.\n\nOriginal (Atari 800): Martin „MatoSimi“ Šimeček (Programmierung, Projektleitung), Adam Wachowski (Spieldesign, Grafik), Michał „stRing“ Radecki (Musik, Leveldesign), Adam „Ooz“ Powroźnik (Titel- und Endbild, Grafik), Jakub Husak (Cartridge-Hardware und -Design)",
+    "en": "A port of the Atari 8-bit game Ridiculous Reality to the C64. The goal of each level is to collect all the keys and reach the door to the next level. To do so, you hold the fire button to rearrange the rooms. If you get stuck, RUN/STOP restarts the level. A password is shown before each level so you can jump straight to it later, and there is also a key for skipping levels. The game uses the full screen with per-character colour. The three-voice music was converted to SID; compared with the Atari version, the end-screen scrolling and the sound effects are missing. According to the author there are still some glitches in the scrolling, and the game has not been played through to the end.\n\nEasyFlash cartridge (.crt). Bugs are to be reported on CSDb.\n\nOriginal (Atari 800): Martin \"MatoSimi\" Simecek (programming, project lead), Adam Wachowski (game design, graphics), Michal \"stRing\" Radecki (music, level design), Adam \"Ooz\" Powroznik (title and ending artwork, graphics), Jakub Husak (cartridge hardware and design)"
+  },
+  "images": {
+    "ss": "images/fe/fe0996e98501ba811ea3714f4dbe325eaefe0c00.png",
+    "sstitle": "images/96/96aa29e92ba4b335b5457d6d6161654ff241cd2f.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

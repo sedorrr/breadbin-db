@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4fd528c7b08badb7cce917018571e07bee9122e2",
+  "md5": "b5f1a2ce325bb334f1d480acf33a6a5d",
+  "crc32": "88b6608a",
+  "size": 7158,
+  "format": "PRG",
+  "files": [
+    "pinnoid64-game-v3.prg"
+  ],
+  "title": "Pinnoid64",
+  "year": "2026",
+  "publisher": "Cooma1975",
+  "developer": "Cooma1975",
+  "genres": [
+    "Action / Breakout Spiele",
+    "Flipper"
+  ],
+  "players": "1",
+  "synopsis": "Mischung aus Flipper und Breakout: Mit dem Ball müssen alle Steine am oberen Rand des Tisches abgeräumt werden. Drei Level, unbegrenzt viele Bälle, dafür läuft die Zeit; die Bestzeit lässt sich vergleichen. Erschienen als D64 und PRG (Version 3).",
+  "texts": {
+    "de": "Mischung aus Flipper und Breakout: Mit dem Ball müssen alle Steine am oberen Rand des Tisches abgeräumt werden. Drei Level, unbegrenzt viele Bälle, dafür läuft die Zeit; die Bestzeit lässt sich vergleichen. Erschienen als D64 und PRG (Version 3).",
+    "en": "A mix of pinball and brick breaker: the ball has to knock out every brick at the top of the table. Three levels, unlimited balls, but the clock is running; best times can be compared. Released as D64 and PRG (version 3)."
+  },
+  "images": {
+    "ss": "images/28/286042020816bb8189ce2cd413dd8ac9d20d9a92.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

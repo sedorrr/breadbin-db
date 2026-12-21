@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e1f081c12014c363236ebdb7a8dfc66dc5f81c5a",
+  "md5": "059d9303907da512cd1d99c125e4eb82",
+  "crc32": "3f4cfe57",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Turtle_Challenge.d64"
+  ],
+  "title": "Turtle Challenge",
+  "year": "2026",
+  "publisher": "Wietje",
+  "developer": "Wietje",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Turtle Challenge ist ein Geschicklichkeitsspiel in fünf Leveln: Man hüpft auf den Rücken von Schildkröten über einen Fluss, sammelt Schätze auf Inseln, versucht sich an einem Hütchenspiel als Bonusrunde, weicht Krabben in der Wüste aus und endet mit einem „Turtle Jump“ aus der Vogelperspektive. Es gibt fünf Leben; blinkt eine Schildkröte, taucht sie gleich ab.\n\nGeschrieben in 6502-Maschinensprache für den C64 (PAL). Steuerung per Joystick in Port 2 oder Cursortasten, Sprung mit Feuer oder Leertaste; F1 startet, F5 zeigt die Anleitung, F7 wechselt die Sprache (Englisch und Niederländisch). Dreistimmige SID-Musik, Bestenliste mit Initialen, die auf der Diskette gespeichert wird (die Diskette darf daher nicht schreibgeschützt sein). Als Vorbilder nennt der Autor Turtle Bridge (VIC-20) und Turtle Jump (C64).\n\nCode: Wietje",
+  "texts": {
+    "de": "Turtle Challenge ist ein Geschicklichkeitsspiel in fünf Leveln: Man hüpft auf den Rücken von Schildkröten über einen Fluss, sammelt Schätze auf Inseln, versucht sich an einem Hütchenspiel als Bonusrunde, weicht Krabben in der Wüste aus und endet mit einem „Turtle Jump“ aus der Vogelperspektive. Es gibt fünf Leben; blinkt eine Schildkröte, taucht sie gleich ab.\n\nGeschrieben in 6502-Maschinensprache für den C64 (PAL). Steuerung per Joystick in Port 2 oder Cursortasten, Sprung mit Feuer oder Leertaste; F1 startet, F5 zeigt die Anleitung, F7 wechselt die Sprache (Englisch und Niederländisch). Dreistimmige SID-Musik, Bestenliste mit Initialen, die auf der Diskette gespeichert wird (die Diskette darf daher nicht schreibgeschützt sein). Als Vorbilder nennt der Autor Turtle Bridge (VIC-20) und Turtle Jump (C64).\n\nCode: Wietje",
+    "en": "Turtle Challenge is an action game in five levels: you hop across a river on the backs of turtles, collect treasure on islands, try your luck at a shell-game bonus round, dodge crabs in the desert and finish with a Turtle Jump seen from above. You have five lives; when a turtle flashes, it is about to dive.\n\nWritten in 6502 machine code for the C64 (PAL). Controlled with a joystick in port 2 or the cursor keys, jump with fire or space; F1 starts, F5 shows the instructions, F7 switches the language (English and Dutch). Three-voice SID music and a high-score table with initials that is saved to the disk, so the disk must not be write-protected. The author names Turtle Bridge (VIC-20) and Turtle Jump (C64) as inspirations.\n\nCode: Wietje"
+  },
+  "images": {
+    "ss": "images/0a/0a4c6c397fb8b0ae8e6dbbb91937807c08d9573b.png",
+    "sstitle": "images/26/26f94a677e4cef73cf1bd5a6a7da98ead79b4b91.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}

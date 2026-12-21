@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "f8a34eda856dcca7850dd4b0002636d19d470a23",
+  "md5": "04ba3e512e7d50859b74c1bca3ca8ca3",
+  "crc32": "2f6fce6a",
+  "size": 30798,
+  "format": "PRG",
+  "files": [
+    "spacebattles.prg"
+  ],
+  "title": "Space Battles",
+  "year": "2026",
+  "publisher": "Chris Garrett (makerhacks)",
+  "developer": "Chris Garrett",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Textbasiertes Rundenstrategiespiel nach dem Star-Trek-Spiel der 1970er: Als Kommandant des letzten Schiffs in einer von einer feindlichen Flotte überrannten Galaxis jagt man die Gegner Sektor für Sektor, dockt an Basen an, um zu reparieren, aufzutanken und aufzurüsten, und muss dabei den Kalender im Blick behalten, denn die Mission hat eine Frist. Wie im Vorbild gibt es Nah- und Fernbereichsscans, Phaser, Torpedos, Schilde und einen Schadensbericht; alles wird per getipptem Befehl gesteuert. Auf dem C64 gibt es benutzerdefinierte Zeichengrafik.\n\nDie Fassung wurde in crustyBASIC gebaut und liegt als PRG vor. Das Spiel gibt es auch für weitere Systeme (u. a. Plus/4, PET, ZX Spectrum, Amiga, Atari ST); hier ist nur die C64-Fassung beschrieben. Basis: Super Star Trek von Mike Mayfield (1974), überarbeitet von David Ahl (1978), auf 40 Spalten gebracht von electron.greg (2022–2023).",
+  "texts": {
+    "de": "Textbasiertes Rundenstrategiespiel nach dem Star-Trek-Spiel der 1970er: Als Kommandant des letzten Schiffs in einer von einer feindlichen Flotte überrannten Galaxis jagt man die Gegner Sektor für Sektor, dockt an Basen an, um zu reparieren, aufzutanken und aufzurüsten, und muss dabei den Kalender im Blick behalten, denn die Mission hat eine Frist. Wie im Vorbild gibt es Nah- und Fernbereichsscans, Phaser, Torpedos, Schilde und einen Schadensbericht; alles wird per getipptem Befehl gesteuert. Auf dem C64 gibt es benutzerdefinierte Zeichengrafik.\n\nDie Fassung wurde in crustyBASIC gebaut und liegt als PRG vor. Das Spiel gibt es auch für weitere Systeme (u. a. Plus/4, PET, ZX Spectrum, Amiga, Atari ST); hier ist nur die C64-Fassung beschrieben. Basis: Super Star Trek von Mike Mayfield (1974), überarbeitet von David Ahl (1978), auf 40 Spalten gebracht von electron.greg (2022–2023).",
+    "en": "A text-based turn-based strategy game after the 1970s Star Trek game: as commander of the last ship in a galaxy overrun by an alien fleet, you hunt the enemy sector by sector, dock at bases to repair, refuel and rearm, and have to watch the calendar, because the mission has a deadline. As in the original there are short and long range scans, phasers, torpedoes, shields and a damage report, all controlled by typed commands. On the C64 the display uses user-defined character graphics.\n\nThis version was built with crustyBASIC and comes as a PRG. The game also exists for other systems (including Plus/4, PET, ZX Spectrum, Amiga and Atari ST); only the C64 version is described here. It is based on Super Star Trek by Mike Mayfield (1974), modified by David Ahl (1978) and converted to 40 columns by electron.greg (2022-2023)."
+  },
+  "images": {
+    "ss": "images/0b/0b798ac3a3ec67f70f373a01700945b0040e4595.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-21",
+      "by": "Breadbin",
+      "contribution": 55,
+      "action": "added"
+    }
+  ]
+}
