@@ -150,7 +150,7 @@ function ersetzen_speichern(array $c, array $b, array $liste): void
 // veränderten Programm mitgeschicktes „homepage“ – fällt weg: Die Prüfseite zeigt es nicht, also darf es nicht hinein.
 const BB_SPIEL_FELDER = ['version', 'sha1', 'md5', 'crc32', 'size', 'format', 'files', 'screenscraper_id', 'title', 'year',
     'publisher', 'developer', 'genres', 'players', 'synopsis', 'texts', 'images', 'more_images', 'history', 'kind', 'group',
-    'party', 'place', 'platform'];
+    'party', 'place', 'platform', 'requires'];
 // Kennwerte der Datei: Sie beschreiben dieselbe Datei (gleiche SHA-1) und bleiben bei vorhandenen Spielen immer im Bestand.
 const BB_DATEI_FELDER = ['md5', 'crc32', 'size', 'format'];
 const BB_MAX_DATEINAMEN = 10;

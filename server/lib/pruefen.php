@@ -8,6 +8,8 @@ const BB_KINDS = ['sstitle', 'ss', 'box-2D'];
 const BB_EXTRA_KINDS = ['ss2', 'ss3', 'ss4'];
 // Freigeschaltete Plattformen (Feld platform, fehlt beim C64; vorbereitet seit Breadbin 0.9.9).
 const BB_PLATFORMS = ['c64'];
+// Zusatzhardware (Feld requires, fehlt, wenn keine nötig ist; seit Breadbin 0.9.10).
+const BB_REQUIRES = ['ultimate', 'ultimate_audio', 'upic', 'reu', 'reu16m'];
 
 /** Alle Bilder eines Spiels (images und more_images) als Bildart => Pfad. */
 function bb_alle_bilder(array $g): array
@@ -164,6 +166,12 @@ function pruefe_spiel(string $rel, array $g, string $sha1Pfad): array
     }
     if (array_key_exists('platform', $g) && !in_array($g['platform'], BB_PLATFORMS, true)) {
         $p[] = "$rel: Plattform noch nicht freigeschaltet (nur c64) / platform not enabled yet";
+    }
+    if (array_key_exists('requires', $g)) {
+        $r = $g['requires'];
+        if (!is_array($r) || !$r || array_diff($r, BB_REQUIRES) || count(array_unique($r)) !== count($r)) {
+            $p[] = "$rel: requires: Liste aus " . implode(', ', BB_REQUIRES) . ", leer weglassen / list of known values";
+        }
     }
     $sid = $g['screenscraper_id'] ?? '';
     if ($sid !== '' && !(is_string($sid) && ctype_digit($sid))) {

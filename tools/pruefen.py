@@ -20,10 +20,13 @@ DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # Felder einer Spieldatei (wie SharedGame in der App); alles andere zeigt die Prüfseite nicht und gehört nicht hinein.
 GAME_KEYS = {"version", "sha1", "md5", "crc32", "size", "format", "files", "screenscraper_id", "title", "year", "publisher",
              "developer", "genres", "players", "synopsis", "texts", "images", "more_images", "history", "kind", "group",
-             "party", "place", "platform"}
+             "party", "place", "platform", "requires"}
 # Freigeschaltete Plattformen (Feld platform, fehlt beim C64). Vorbereitet seit Breadbin 0.9.9; weitere erst, wenn die
 # App sie kennt und sie eine eigene Datei (breadbin-db-<plattform>.zip) bekommen.
 PLATFORMS = {"c64"}
+# Zusatzhardware (Feld requires, fehlt, wenn keine nötig ist; seit Breadbin 0.9.10). Die App überliest unbekannte Werte,
+# hier sind nur diese erlaubt.
+REQUIRES = ["ultimate", "ultimate_audio", "upic", "reu", "reu16m"]
 
 
 def check_history(rel, hist):
@@ -134,6 +137,11 @@ def check_games():
             if "platform" in g and g["platform"] not in PLATFORMS:
                 bad(rel, f"Plattform {g['platform']!r} noch nicht freigeschaltet (nur c64, Feld bei C64 weglassen) "
                          "/ platform not enabled yet")
+            if "requires" in g:
+                r = g["requires"]
+                if not (isinstance(r, list) and r and all(x in REQUIRES for x in r) and len(set(r)) == len(r)):
+                    bad(rel, f"requires: Liste aus {', '.join(REQUIRES)}, ohne Doppelte, leer weglassen "
+                             "/ list of known values")
             sid = g.get("screenscraper_id", "")
             if sid and not (isinstance(sid, str) and sid.isdigit()):
                 bad(rel, "screenscraper_id nur Ziffern / digits only")
