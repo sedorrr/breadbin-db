@@ -99,6 +99,15 @@ function vg_wert(array $g, string $feld): string
     return trim(str_replace("\r", '', (string)$v));
 }
 
+/** Feldwert für die Anzeige: Zusatzhardware mit den Bezeichnungen der App, sonst wie vg_wert(). */
+function vg_anzeige(string $feld, string $wert): string
+{
+    if ($feld !== 'requires' || $wert === '') {
+        return $wert;
+    }
+    return implode(', ', array_map(fn($x) => BB_REQUIRES_NAMEN[$x] ?? $x, explode(', ', $wert)));
+}
+
 /**
  * Vergleicht ein eingereichtes Spiel mit dem Stand.
  * Rückgabe: ['art' => 'neu'|'gleich'|'geaendert', 'felder' => [feld => [alt, neu]], 'bilder' => [art => [alt, neu]]]

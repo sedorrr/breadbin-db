@@ -98,6 +98,14 @@ function mit_edits(array $g, ?array $e): array
             unset($g['genres']);
         }
     }
+    // Zusatzhardware: leere Liste = keine nötig (Feld fehlt dann, wie in der App); ältere Bearbeitungen kennen es nicht.
+    if (array_key_exists('requires', $e)) {
+        if ($e['requires']) {
+            $g['requires'] = $e['requires'];
+        } else {
+            unset($g['requires']);
+        }
+    }
     foreach (($e['drop_images'] ?? []) as $art) {
         unset($g['images'][$art], $g['more_images'][$art]);
     }

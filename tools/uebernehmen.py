@@ -65,12 +65,12 @@ def ohne_herkunft(g):
 # hängt). Gleiche Regeln wie mit_bestand() in server/lib/beitrag.php; `_ersetzen` (vom Server) nennt die Felder, bei
 # denen die eingereichte Angabe gelten soll.
 VG_FELDER = ["title", "year", "publisher", "developer", "genres", "players", "text_de", "text_en", "screenscraper_id",
-             "kind", "group", "party", "place"]
+             "kind", "group", "party", "place", "platform", "requires"]
 BILDARTEN = {"images": ["sstitle", "ss", "box-2D"], "more_images": ["ss2", "ss3", "ss4"]}
 DATEI_FELDER = ["md5", "crc32", "size", "format"]
 SPIEL_FELDER = {"version", "sha1", "md5", "crc32", "size", "format", "files", "screenscraper_id", "title", "year",
                 "publisher", "developer", "genres", "players", "synopsis", "texts", "images", "more_images", "history",
-                "kind", "group", "party", "place", "edited_by"}
+                "kind", "group", "party", "place", "platform", "requires", "edited_by"}
 
 
 def texte(g):

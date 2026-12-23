@@ -122,6 +122,15 @@ if ($admin) {
                 // „bearbeitet von“: bisherige Bearbeitende behalten, den Betreiber nur bei echter Änderung eintragen
                 $alt = $ed[$sha1] ?? [];
                 $erg0 = pruefe_beitrag($c['daten_dir'] . '/' . $b['datei']);
+                // Benötigte Zusatzhardware; gleiche Auswahl in anderer Reihenfolge ist keine Änderung
+                $e['requires'] = array_values(array_intersect(BB_REQUIRES, (array)($_POST['requires'] ?? [])));
+                if (in_array('reu16m', $e['requires'], true)) { // 16 MB schließt REU ein (wie normalize_requires() in der App)
+                    $e['requires'] = array_values(array_diff($e['requires'], ['reu']));
+                }
+                $rOrig = (array)($erg0['spiele'][$sha1]['requires'] ?? []);
+                if (!array_diff($rOrig, $e['requires']) && !array_diff($e['requires'], $rOrig)) {
+                    $e['requires'] = array_values($rOrig);
+                }
                 $vorher = mit_edits($erg0['spiele'][$sha1] ?? [], $alt ?: null);
                 $nachher = mit_edits($erg0['spiele'][$sha1] ?? [], $e);
                 foreach (['bearbeitet_von', 'claude_texte', 'claude_felder'] as $k) {
@@ -869,6 +878,7 @@ if ($admin) {
             <span class="zeichen">
               <?php if ($art === 'neu'): ?><span class="chip neu">neu</span><?php elseif ($art === 'geaendert'): ?><span class="chip geaendert">geändert</span><?php elseif ($art === 'gleich'): ?><span class="chip">unverändert</span><?php endif ?>
               <?php if (vp_art_von($g) !== 'game'): ?><span class="chip geaendert"><?= h(VP_ARTEN[vp_art_von($g)] ?? vp_art_von($g)) ?></span><?php endif ?>
+              <?php if (($req = vg_wert($g, 'requires')) !== ''): ?><span class="chip" title="Benötigte Zusatzhardware">Benötigt: <?= h(vg_anzeige('requires', $req)) ?></span><?php endif ?>
               <?php if ($i['rot']): ?><span class="chip rot">● <?= $i['rot'] ?></span><?php endif ?>
               <?php if ($i['gelb']): ?><span class="chip gelb">● <?= $i['gelb'] ?></span><?php endif ?>
               <?php if ($em && $em['empfehlung'] !== 'uebernehmen'): ?><span class="chip <?= h($em['empfehlung']) ?>">Claude: <?= h(VP_EMPFEHLUNGEN[$em['empfehlung']] ?? '') ?></span><?php endif ?>
@@ -904,7 +914,7 @@ if ($admin) {
                           . ($an ? ' checked' : '') . '> eingereicht</label> <span class="st meta">' . ($an ? 'ersetzt Bestand' : 'Bestand bleibt') . '</span></td>';
                   }; ?>
                 <?php foreach ($v['felder'] as $f => [$alt, $neuw]): ?>
-                  <tr><th><?= h(VG_FELDER[$f]) ?></th><td><del><?= $alt === '' ? '–' : h($alt) ?></del></td><td><ins><?= $neuw === '' ? '–' : h($neuw) ?></ins></td><?= $wahlzelle($f, $alt) ?></tr>
+                  <tr><th><?= h(VG_FELDER[$f]) ?></th><td><del><?= $alt === '' ? '–' : h(vg_anzeige($f, $alt)) ?></del></td><td><ins><?= $neuw === '' ? '–' : h(vg_anzeige($f, $neuw)) ?></ins></td><?= $wahlzelle($f, $alt) ?></tr>
                 <?php endforeach ?>
                 <?php foreach ($v['bilder'] as $ba => [$alt, $neuw]): ?>
                   <tr><th><?= h(VG_BILDARTEN[$ba]) ?></th>
@@ -962,6 +972,11 @@ if ($admin) {
                     <label>Party <input name="party" value="<?= h(is_string($gF['party'] ?? null) ? $gF['party'] : '') ?>" maxlength="200"></label>
                   </div>
                   <label>Genres (mit Komma getrennt, nur bei Spielen) <input name="genres" value="<?= h(implode(', ', $gF['genres'] ?? [])) ?>"></label>
+                  <div class="meta">Benötigt (nichts angehakt = keine Zusatzhardware):
+                    <?php foreach (BB_REQUIRES_NAMEN as $wert => $name): ?>
+                      <label><input type="checkbox" name="requires[]" value="<?= h($wert) ?>" <?= in_array($wert, (array)($gF['requires'] ?? []), true) ? 'checked' : '' ?>> <?= h($name) ?></label>
+                    <?php endforeach ?>
+                  </div>
                   <label>Beschreibung (Deutsch) <textarea name="synopsis" rows="5" maxlength="20000"><?= h($tdeF) ?></textarea></label>
                   <label>Beschreibung (Englisch) <textarea name="synopsis_en" rows="5" maxlength="20000" lang="en"><?= h($tenF) ?></textarea></label>
                   <?php if (bb_alle_bilder($orig)): ?>
@@ -983,7 +998,7 @@ if ($admin) {
               $kurz = function (string $f, string $w, bool $neuW = false): string {
                   if (str_starts_with($f, 'bild:')) { return $w === '' ? '(fällt weg)' : ($neuW ? 'anderes Bild' : 'Bild'); }
                   if ($w === '') { return '(leer)'; }
-                  $w = preg_replace('/\s+/', ' ', $w);
+                  $w = preg_replace('/\s+/', ' ', vg_anzeige($f, $w));
                   return mb_strlen($w) > 60 ? mb_substr($w, 0, 57) . '…' : $w;
               };
               $tipZeilen = [];

@@ -10,6 +10,9 @@ const BB_EXTRA_KINDS = ['ss2', 'ss3', 'ss4'];
 const BB_PLATFORMS = ['c64'];
 // Zusatzhardware (Feld requires, fehlt, wenn keine nötig ist; seit Breadbin 0.9.10).
 const BB_REQUIRES = ['ultimate', 'ultimate_audio', 'upic', 'reu', 'reu16m'];
+// Bezeichnungen wie in der App (REQ_NAMES in ui/app.js)
+const BB_REQUIRES_NAMEN = ['ultimate' => 'Ultimate', 'ultimate_audio' => 'Ultimate Audio', 'upic' => 'UPIC', 'reu' => 'REU',
+    'reu16m' => 'REU 16 MB'];
 
 /** Alle Bilder eines Spiels (images und more_images) als Bildart => Pfad. */
 function bb_alle_bilder(array $g): array
