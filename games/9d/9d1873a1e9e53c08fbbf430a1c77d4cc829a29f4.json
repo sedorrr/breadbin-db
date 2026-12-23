@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "sha1": "9d1873a1e9e53c08fbbf430a1c77d4cc829a29f4",
+  "md5": "56bb9a8cebc4ff592799a39882ad740b",
+  "crc32": "c2e9bbcf",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Scigacz DP-10 w Akcji +5 [TRSI].d64"
+  ],
+  "title": "Scigacz DP-10 w Akcji +5",
+  "year": "1992",
+  "publisher": "Relax Comp",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Verschollenes polnisches Spiel, mit dem SEUCK (Shoot'em-Up Construction Kit) gemacht und 1992 von der kleinen Firma Relax Comp auf Kassette verkauft. Die Kassetten gingen verloren (vermutlich überschrieben oder vergessen); nach einer Suche in einem polnischen C64-Forum fanden Fans einige alte Bänder, und die zunächst unlesbare Aufnahme wurde von einem Forennutzer mit einem TapeMate64 und weiteren Tricks gerettet. Als Spiel gilt es als umstritten, aber archivierungswürdig. Der Titel lässt sich etwa als „Abfangjäger DP-10 im Einsatz“ übersetzen (englisch Racer/Interceptor DP-10 in Action).\n\nVeröffentlicht im Dezember 2026 von Tristar & Red Sector Inc. (TRSI) mit Trainer (+5, Sachy von Joker/TRSI), nur für PAL. Linking: The Mysterious Art of Abyss Connection, The Solaris Agency, TRSI; Directory Art: t0m3000 von ibex-crew/TRSI. Weil sich das Programm beim Start verschiebt, erforderte der Trainer zusätzliche Arbeit.",
+  "texts": {
+    "de": "Verschollenes polnisches Spiel, mit dem SEUCK (Shoot'em-Up Construction Kit) gemacht und 1992 von der kleinen Firma Relax Comp auf Kassette verkauft. Die Kassetten gingen verloren (vermutlich überschrieben oder vergessen); nach einer Suche in einem polnischen C64-Forum fanden Fans einige alte Bänder, und die zunächst unlesbare Aufnahme wurde von einem Forennutzer mit einem TapeMate64 und weiteren Tricks gerettet. Als Spiel gilt es als umstritten, aber archivierungswürdig. Der Titel lässt sich etwa als „Abfangjäger DP-10 im Einsatz“ übersetzen (englisch Racer/Interceptor DP-10 in Action).\n\nVeröffentlicht im Dezember 2026 von Tristar & Red Sector Inc. (TRSI) mit Trainer (+5, Sachy von Joker/TRSI), nur für PAL. Linking: The Mysterious Art of Abyss Connection, The Solaris Agency, TRSI; Directory Art: t0m3000 von ibex-crew/TRSI. Weil sich das Programm beim Start verschiebt, erforderte der Trainer zusätzliche Arbeit.",
+    "en": "A lost Polish game made with SEUCK (Shoot'em-Up Construction Kit) and sold on cassette in 1992 by the small company Relax Comp. The tapes were lost (probably overwritten or forgotten); after a search on a Polish C64 forum, fans found a few old tapes, and the initially unreadable recording was rescued by a forum user with a TapeMate64 and other tricks. As a game it is considered questionable but worth archiving. The title can be translated as \"Interceptor DP-10 in Action\" (also given as Racer DP-10 in Action).\n\nReleased in December 2026 by Tristar & Red Sector Inc. (TRSI) with a trainer (+5, Sachy of Joker/TRSI), PAL only. Linking: The Mysterious Art of Abyss Connection, The Solaris Agency, TRSI; directory art: t0m3000 of ibex-crew/TRSI. Because the program relocates itself at startup, the trainer needed extra work."
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 58,
+      "action": "added"
+    }
+  ]
+}
