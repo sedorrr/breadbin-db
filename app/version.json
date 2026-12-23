@@ -1,6 +1,6 @@
 {
-  "version": "0.9.9",
+  "version": "0.9.10",
   "url": "https://breadbin.8bitcavern.de",
-  "notes_de": "Erweiterungen (Plugins): Abgleich, Spielstände sichern, Fernbedienung, Merkzettel, C64-Farben. Dazu: aufgeräumte Seitenleiste, Fortschritt beim Laden der Gemeinschaftsdaten, Einschalten auch beim C64 Ultimate",
-  "notes_en": "Extensions (plugins): Sync, Back up savegames, Remote control, Pin list, C64 colours. Plus: tidier sidebar, progress while loading community data, power on for the C64 Ultimate too"
+  "notes_de": "SID-Musik einlesen und abspielen (freiwillig, nur lokal), Merkmal „Benötigt“ für Spiele mit Zusatzhardware, Bildschirmfotos vom Ultimate in den richtigen Farben und unter Windows ohne Firewall-Freigabe",
+  "notes_en": "Read and play SID music (optional, local only), “Requires” field for games that need extra hardware, screenshots from the Ultimate in the right colours and without a firewall exception on Windows"
 }
