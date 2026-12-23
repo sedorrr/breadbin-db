@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "7ce5fd92febef0692b09345ce272f923fb730d2b",
+  "md5": "b10e37d6917e8aead7f1605506333cb4",
+  "crc32": "85abc1d5",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "MYCO-RUNNER-C64U.D64"
+  ],
+  "title": "Myco Runner",
+  "year": "2026",
+  "publisher": "psinco.",
+  "developer": "Dawid Blachowski",
+  "genres": [
+    "Action",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Nur C64 Ultimate. Ein Pilzsammler läuft in einem einzigen Level vom Nachmittag bis zur Nacht durch den Wald zu seiner Hütte. Essbare Pilze werden gegessen, giftige übersprungen, tödliche darf man nie erwischen; unter den Pilzen sind auch zwei Psilocybin-Arten, die Punkte und Zeitlupe bringen. Gesteuert wird mit Joystick in einem der beiden Ports oder mit Leertaste und Cursortasten; je länger Feuer gehalten wird, desto höher und weiter der Sprung. Bestenliste auf der eigenen Diskette (MYCO.HI, nur auf Nachfrage gespeichert).\n\nBenötigt einen C64 Ultimate mit Firmware ab 1.2.0: Die Datei MYCO-RUNNER-C64U.cfg muss mit gleichem Namen neben dem D64 liegen und wird mit „Run Disk“ im Menü des Geräts angewendet; sie schaltet für die Sitzung Turbo, 16-MB-REU, zusätzliche SIDs, Ultimate Audio und Command Interface ein. In der Datenbank ist die „Commodore 64 Ultimate edition“ 1.2 vom 17.12.2026; daneben gibt es eine MEGA65-Fassung.",
+  "texts": {
+    "de": "Nur C64 Ultimate. Ein Pilzsammler läuft in einem einzigen Level vom Nachmittag bis zur Nacht durch den Wald zu seiner Hütte. Essbare Pilze werden gegessen, giftige übersprungen, tödliche darf man nie erwischen; unter den Pilzen sind auch zwei Psilocybin-Arten, die Punkte und Zeitlupe bringen. Gesteuert wird mit Joystick in einem der beiden Ports oder mit Leertaste und Cursortasten; je länger Feuer gehalten wird, desto höher und weiter der Sprung. Bestenliste auf der eigenen Diskette (MYCO.HI, nur auf Nachfrage gespeichert).\n\nBenötigt einen C64 Ultimate mit Firmware ab 1.2.0: Die Datei MYCO-RUNNER-C64U.cfg muss mit gleichem Namen neben dem D64 liegen und wird mit „Run Disk“ im Menü des Geräts angewendet; sie schaltet für die Sitzung Turbo, 16-MB-REU, zusätzliche SIDs, Ultimate Audio und Command Interface ein. In der Datenbank ist die „Commodore 64 Ultimate edition“ 1.2 vom 17.12.2026; daneben gibt es eine MEGA65-Fassung.",
+    "en": "C64 Ultimate only. A mushroom picker runs through a forest in a single level, from afternoon to nightfall, to his cottage. Edible mushrooms are eaten, poisonous ones jumped over, deadly ones must never be taken; among them are two psilocybin species that give points and slow motion. Played with a joystick in either port or with SPACE and the cursor keys; the longer fire is held, the higher and longer the jump. High scores are saved on the game's own disk (MYCO.HI, only when asked).\n\nNeeds a C64 Ultimate with firmware 1.2.0 or later: the file MYCO-RUNNER-C64U.cfg must sit next to the D64 under the same name and is applied with \"Run Disk\" in the machine's menu; it switches on turbo, 16 MB REU, extra SIDs, Ultimate Audio and the command interface for that session. The database has the \"Commodore 64 Ultimate edition\" 1.2 of 17 December 2026; there is also a MEGA65 version."
+  },
+  "images": {
+    "ss": "images/d6/d6f1e73d70b151b5d7ab06114e03c30716dc0e00.png",
+    "sstitle": "images/4f/4fa0f2341039743edf77f3f9c844acf9c40509de.png"
+  },
+  "requires": [
+    "ultimate",
+    "ultimate_audio",
+    "reu16m"
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

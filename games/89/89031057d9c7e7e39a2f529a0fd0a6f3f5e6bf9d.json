@@ -9,9 +9,9 @@
     "Starflight_EasyFlash.crt"
   ],
   "title": "Starflight (EasyFlash)",
-  "year": "2026",
-  "publisher": "Binary Legends",
-  "developer": "Binary Legends",
+  "year": "1989",
+  "publisher": "Electronic Arts",
+  "developer": "Binary Systems",
   "genres": [
     "Rollenspiele"
   ],
@@ -30,6 +30,12 @@
       "by": "Breadbin",
       "contribution": 39,
       "action": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "changed"
     }
   ]
 }

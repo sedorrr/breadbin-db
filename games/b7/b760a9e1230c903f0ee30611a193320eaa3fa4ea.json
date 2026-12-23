@@ -26,12 +26,21 @@
     "ss": "images/05/05a1540c324be6be6a55d7cc8bec49b59aaee946.png",
     "sstitle": "images/f0/f060ea836f69ec4521343ea5a494fb7a53446cd2.png"
   },
+  "requires": [
+    "reu"
+  ],
   "history": [
     {
       "date": "2026-12-12",
       "by": "Breadbin",
       "contribution": 50,
       "action": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "changed"
     }
   ]
 }

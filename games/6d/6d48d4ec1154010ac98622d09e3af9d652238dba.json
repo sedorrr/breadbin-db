@@ -24,12 +24,23 @@
   "images": {
     "sstitle": "images/97/9776b47769af557b475787a9e99545c0ecffa9d6.png"
   },
+  "requires": [
+    "ultimate",
+    "ultimate_audio",
+    "reu16m"
+  ],
   "history": [
     {
       "date": "2026-12-16",
       "by": "Breadbin",
       "contribution": 53,
       "action": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "changed"
     }
   ]
 }

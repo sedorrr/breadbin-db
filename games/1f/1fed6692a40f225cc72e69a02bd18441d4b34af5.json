@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "1fed6692a40f225cc72e69a02bd18441d4b34af5",
+  "md5": "c82897c9414869846a9cb1962ff23de4",
+  "crc32": "bd582c1c",
+  "size": 65728,
+  "format": "CRT",
+  "files": [
+    "chess64.crt"
+  ],
+  "title": "Chess XL",
+  "year": "2026",
+  "publisher": "Wrong Epoch",
+  "developer": "Elborix",
+  "genres": [
+    "Brettspiele",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Schachprogramm mit einem 12 KB großen neuronalen Netz, das jede Stellung bewertet; dazu zehn Spielstufen, ein Eröffnungsbuch, Nachdenken in der Zeit des Gegners (Pondering) und eine Tipp-Taste. Die Figuren zieht man mit Joystick oder Cursortasten (Feuer, RETURN oder Leertaste nimmt auf und setzt ab) oder tippt den Zug ein, etwa E2 E4. U nimmt einen Zug zurück, R dreht das Brett, T gibt einen Tipp, M lässt den Computer diese Seite spielen, eine beliebige Taste während des Rechnens erzwingt sofort einen Zug, S schaltet den Ton, RUN/STOP öffnet das Menü. Die „watch“-Programme sind Vorführungen, in denen der Computer gegen sich selbst spielt. Chess XL gibt es auch für Atari XL/XE, C128, Plus/4, MEGA65 und Commander X16; der Quelltext liegt auf GitHub.\n\nC64-Fassung (Version 1.0.2): chess64nn.prg mit neuronalem Netz (empfohlen) und chess64.prg mit klassischen, von Hand geschriebenen Regeln, jeweils auch als Band (TAP) und Modul (CRT), dazu ein Disk-Abbild. Für den C64 Ultimate / Ultimate 64 bzw. einen C64 mit REU gibt es eine eigene Fassung (chess64nn_ult.prg, Disk-Abbild chessxl_c64u.d64) mit großer Stellungstabelle in der REU: REU einschalten, dann laden (in VICE mit -reu -reusize 2048). Laut Autor nur in Emulatoren getestet; auf itch.io als „In development“ geführt.",
+  "texts": {
+    "de": "Schachprogramm mit einem 12 KB großen neuronalen Netz, das jede Stellung bewertet; dazu zehn Spielstufen, ein Eröffnungsbuch, Nachdenken in der Zeit des Gegners (Pondering) und eine Tipp-Taste. Die Figuren zieht man mit Joystick oder Cursortasten (Feuer, RETURN oder Leertaste nimmt auf und setzt ab) oder tippt den Zug ein, etwa E2 E4. U nimmt einen Zug zurück, R dreht das Brett, T gibt einen Tipp, M lässt den Computer diese Seite spielen, eine beliebige Taste während des Rechnens erzwingt sofort einen Zug, S schaltet den Ton, RUN/STOP öffnet das Menü. Die „watch“-Programme sind Vorführungen, in denen der Computer gegen sich selbst spielt. Chess XL gibt es auch für Atari XL/XE, C128, Plus/4, MEGA65 und Commander X16; der Quelltext liegt auf GitHub.\n\nC64-Fassung (Version 1.0.2): chess64nn.prg mit neuronalem Netz (empfohlen) und chess64.prg mit klassischen, von Hand geschriebenen Regeln, jeweils auch als Band (TAP) und Modul (CRT), dazu ein Disk-Abbild. Für den C64 Ultimate / Ultimate 64 bzw. einen C64 mit REU gibt es eine eigene Fassung (chess64nn_ult.prg, Disk-Abbild chessxl_c64u.d64) mit großer Stellungstabelle in der REU: REU einschalten, dann laden (in VICE mit -reu -reusize 2048). Laut Autor nur in Emulatoren getestet; auf itch.io als „In development“ geführt.",
+    "en": "Chess program with a 12 KB neural network that judges every position, plus ten levels, an opening book, pondering (thinking on the opponent's time) and a tip key. You move pieces with joystick or cursor keys (fire, RETURN or SPACE picks up and puts down) or type the move, e.g. E2 E4. U takes back, R flips the board, T gives a tip, M lets the computer play this side, any key while it thinks forces a move now, S toggles sound, RUN/STOP opens the menu. The \"watch\" programs are demos in which the computer plays itself. Chess XL also exists for Atari XL/XE, C128, Plus/4, MEGA65 and Commander X16; the source is on GitHub.\n\nC64 version (1.0.2): chess64nn.prg with the neural network (recommended) and chess64.prg with classic hand-written rules, each also as tape (TAP) and cartridge (CRT), plus a disk image. For the C64 Ultimate / Ultimate 64 or a C64 with an REU there is a separate version (chess64nn_ult.prg, disk image chessxl_c64u.d64) with a large transposition table in the REU: enable the REU, then load (in VICE with -reu -reusize 2048). According to the author tested in emulators only; listed as \"In development\" on itch.io."
+  },
+  "images": {
+    "sstitle": "images/7c/7c927b4aa23c1c6349d32351cdf19ecf6ecc8fc9.png"
+  },
+  "more_images": {
+    "ss2": "images/c2/c25709b5da5c4e1a0e6edf74240ee53ea7413212.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

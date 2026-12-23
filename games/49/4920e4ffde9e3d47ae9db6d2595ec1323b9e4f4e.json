@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4920e4ffde9e3d47ae9db6d2595ec1323b9e4f4e",
+  "md5": "029cb0e1221efe640b28ba08bf232a0a",
+  "crc32": "785dba0f",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Warlock-Der_Ketzer_[The_Heretic]_V1.1_+5PD_LAXITY.d64"
+  ],
+  "title": "Warlock: Der Ketzer V1.1 +5PD",
+  "year": "2026",
+  "publisher": "Haplo",
+  "developer": "Haplo",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Action aus der Draufsicht nach dem Vorbild des Ego-Shooters Heretic: 25 handgebaute Level mit Geheimbereichen, fünf Waffen und acht Gegnerarten, dazu Verbesserungen, Vorteile und Flüche. Kein Roguelike, kein endgültiger Tod; im Startmenü lässt sich ein Code eingeben.\n\nVon Haplo.\n\nCrack von Laxity, 21. Dezember 2026 (Kennung +5PD; Trainer, Verknüpfung und Anleitung von O'Dog). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Action aus der Draufsicht nach dem Vorbild des Ego-Shooters Heretic: 25 handgebaute Level mit Geheimbereichen, fünf Waffen und acht Gegnerarten, dazu Verbesserungen, Vorteile und Flüche. Kein Roguelike, kein endgültiger Tod; im Startmenü lässt sich ein Code eingeben.\n\nVon Haplo.\n\nCrack von Laxity, 21. Dezember 2026 (Kennung +5PD; Trainer, Verknüpfung und Anleitung von O'Dog). Das Original ist ebenfalls in der Datenbank.",
+    "en": "Top-down action modelled on the first-person shooter Heretic: 25 hand-built levels with secret areas, five weapons and eight enemy types, plus upgrades, perks and curses. Not a roguelike and no permadeath; a code can be entered in the start menu.\n\nBy Haplo.\n\nCrack by Laxity, 21 December 2026 (tag +5PD; trainer, linking and docs by O'Dog). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/da/da5c036c198b9ab546bcc48f1ad477438f1b530f.png",
+    "sstitle": "images/2a/2aa245cb936cb508e7d03bef01d7a0b42168683f.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

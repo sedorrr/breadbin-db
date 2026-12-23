@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7f11ee5cdbfecd75ddfc6779cf0ae29c52794822",
+  "md5": "050f832ce9ee4d557f445d810d79bbae",
+  "crc32": "60376453",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "keezen.d64"
+  ],
+  "title": "Keezen",
+  "year": "2026",
+  "publisher": "Wietje",
+  "developer": "Wietje",
+  "genres": [
+    "Brettspiele",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des niederländischen Brettspiels Keezen, bei dem Spielkarten statt Würfel entscheiden. Vier Farben, zwei Teams: Gelb und Blau gegen Rot und Grün. Man wählt seine Farbe, der Computer spielt Partner und beide Gegner; gewonnen hat das Team, das zuerst alle 8 Figuren ins Ziel bringt. Es gelten die vollständigen Regeln: 52 Karten, Austeilen 5-4-4, Spielzwang, sichere Startfelder, genauer Einlauf und Hilfe für den Partner, sobald die eigenen Figuren im Ziel sind. Ass und König bringen eine neue Figur ins Spiel, der Bube tauscht Figuren, die 4 geht rückwärts, die 7 lässt sich auf zwei Figuren aufteilen. Das Brett ist dem klassischen Holzbrett nachempfunden.\n\nDrei Computerstufen (leicht, normal, schwer), Figuren ziehen Feld für Feld mit Geräuschen, fünf große Schlaganimationen mit eigener Melodie (oder kurze Fassung), drei Hintergrundmelodien oder Musik aus. Englisch und Niederländisch (F4), vier Seiten eingebaute Anleitung. Steuerung per Tastatur oder Joystick in Port 2. Start mit LOAD\"KEEZEN\",8,1 und RUN. Handbuch (EN/NL) als PDF beim Download.\n\nCode/Design: Wietje",
+  "texts": {
+    "de": "Umsetzung des niederländischen Brettspiels Keezen, bei dem Spielkarten statt Würfel entscheiden. Vier Farben, zwei Teams: Gelb und Blau gegen Rot und Grün. Man wählt seine Farbe, der Computer spielt Partner und beide Gegner; gewonnen hat das Team, das zuerst alle 8 Figuren ins Ziel bringt. Es gelten die vollständigen Regeln: 52 Karten, Austeilen 5-4-4, Spielzwang, sichere Startfelder, genauer Einlauf und Hilfe für den Partner, sobald die eigenen Figuren im Ziel sind. Ass und König bringen eine neue Figur ins Spiel, der Bube tauscht Figuren, die 4 geht rückwärts, die 7 lässt sich auf zwei Figuren aufteilen. Das Brett ist dem klassischen Holzbrett nachempfunden.\n\nDrei Computerstufen (leicht, normal, schwer), Figuren ziehen Feld für Feld mit Geräuschen, fünf große Schlaganimationen mit eigener Melodie (oder kurze Fassung), drei Hintergrundmelodien oder Musik aus. Englisch und Niederländisch (F4), vier Seiten eingebaute Anleitung. Steuerung per Tastatur oder Joystick in Port 2. Start mit LOAD\"KEEZEN\",8,1 und RUN. Handbuch (EN/NL) als PDF beim Download.\n\nCode/Design: Wietje",
+    "en": "Conversion of the Dutch board game Keezen, in which playing cards replace the dice. Four colours, two teams: yellow and blue against red and green. You choose your colour, the computer plays your partner and both opponents; the first team to bring all 8 pawns home wins. The full rules apply: 52 cards, dealt 5-4-4, compulsory play, safe start holes, exact home entry and helping your partner once your own pawns are home. Ace and King bring a new pawn out, the Jack swaps pawns, the 4 walks backwards, the 7 can be split over two pawns. The board is modelled on the classic wooden one.\n\nThree computer levels (easy, normal, hard), pawns walk hole by hole with sound effects, five big capture animations each with its own tune (or a short version), three background tunes or music off. English and Dutch (F4), four pages of built-in instructions. Keyboard or joystick in port 2. Start with LOAD\"KEEZEN\",8,1 and RUN. Manual (EN/NL) as PDF in the download.\n\nCode/Design: Wietje"
+  },
+  "images": {
+    "ss": "images/00/0010dbd49ff2994f8203ec96167c1273a2653630.png",
+    "sstitle": "images/9c/9cab4d6942282bb209857e4ae63f46484415464c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

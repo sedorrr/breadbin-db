@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "sha1": "b57ec903d23a5fbd968a812f36140339c6a16d76",
+  "md5": "2b62781f336ffde89d8a9018b8cf35d1",
+  "crc32": "70ac4159",
+  "size": 30011,
+  "format": "PRG",
+  "files": [
+    "summer.prg"
+  ],
+  "title": "Summer Run",
+  "year": "2026",
+  "publisher": "BUZZWORDENABLED",
+  "developer": "BUZZWORDENABLED",
+  "genres": [
+    "Geschicklichkeit",
+    "Musik"
+  ],
+  "players": "1",
+  "synopsis": "Nur C64 Ultimate. Rhythmus-Lauf: Ein Junge mit Angelrute will mit trockenen Schuhen zur Großmutter, die das Mittagessen fertig hat, und springt dafür von Stein zu Stein den Bach hinunter. Pro Sprung tippt man eine Richtung an; man kann auf jedem Stein beliebig lange warten oder kurz vor der Landung schon den nächsten Sprung antippen, dann schwenkt die Kamera mit, das Schlagzeug setzt ein und es geht immer schneller. An Gabelungen führen beide Steine weiter. Wer danebenspringt, versucht dieselbe Strecke noch einmal; bei der Großmutter angekommen, verdoppelt sich die nächste Strecke (8, 16, 32 Sprünge). Joystick in Port 2 oder WASD. Die Bilder sind als 16-farbige UPIC-Animation aus der REU abgespielt, dazu PCM-Ton über Ultimate Audio; Musik „The Long Way Home“.\n\nBenötigt einen C64 Ultimate mit 16-MB-REU: Im Dateibrowser des Ultimate zuerst summer.cfg anwenden (Turbo, REU 16 MB, Ultimate Audio, Command Interface), dann summer.reu an Offset 0 in die REU laden und summer.prg starten. In der Datenbank ist Version 1.0 vom Dezember 2026.",
+  "texts": {
+    "de": "Nur C64 Ultimate. Rhythmus-Lauf: Ein Junge mit Angelrute will mit trockenen Schuhen zur Großmutter, die das Mittagessen fertig hat, und springt dafür von Stein zu Stein den Bach hinunter. Pro Sprung tippt man eine Richtung an; man kann auf jedem Stein beliebig lange warten oder kurz vor der Landung schon den nächsten Sprung antippen, dann schwenkt die Kamera mit, das Schlagzeug setzt ein und es geht immer schneller. An Gabelungen führen beide Steine weiter. Wer danebenspringt, versucht dieselbe Strecke noch einmal; bei der Großmutter angekommen, verdoppelt sich die nächste Strecke (8, 16, 32 Sprünge). Joystick in Port 2 oder WASD. Die Bilder sind als 16-farbige UPIC-Animation aus der REU abgespielt, dazu PCM-Ton über Ultimate Audio; Musik „The Long Way Home“.\n\nBenötigt einen C64 Ultimate mit 16-MB-REU: Im Dateibrowser des Ultimate zuerst summer.cfg anwenden (Turbo, REU 16 MB, Ultimate Audio, Command Interface), dann summer.reu an Offset 0 in die REU laden und summer.prg starten. In der Datenbank ist Version 1.0 vom Dezember 2026.",
+    "en": "C64 Ultimate only. Rhythm runner: a boy with a fishing rod wants to reach Grandma, who has lunch ready, with dry shoes and hops from stone to stone down the creek. Each jump is one tap of a direction; you may wait on any stone as long as you like, or tap just before landing to chain jumps, at which the camera swings round, the drums come in and the pace picks up. At forks either stone leads on. Miss a jump and you retry the same route; reach Grandma and the next run doubles in length (8, 16, 32 jumps). Joystick in port 2 or WASD. The pictures are a 16-colour UPIC animation played from the REU, with PCM sound through Ultimate Audio; music \"The Long Way Home\".\n\nNeeds a C64 Ultimate with a 16 MB REU: in the Ultimate's file browser first apply summer.cfg (turbo, 16 MB REU, Ultimate Audio, command interface), then load summer.reu into the REU at offset 0 and run summer.prg. The database has version 1.0 from December 2026."
+  },
+  "images": {
+    "ss": "images/2d/2d4f457bbb56ad9bdf5db600e39a3ec0f3e9676b.png",
+    "sstitle": "images/4b/4bea7c36f560853f3ce6c8eba764b61ba41d39e4.png"
+  },
+  "requires": [
+    "ultimate",
+    "ultimate_audio",
+    "upic",
+    "reu16m"
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

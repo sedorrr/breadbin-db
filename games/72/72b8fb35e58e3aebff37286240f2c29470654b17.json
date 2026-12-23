@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "72b8fb35e58e3aebff37286240f2c29470654b17",
+  "md5": "d20ac9b6d706d838244eeb81f1cf51fe",
+  "crc32": "67c46021",
+  "size": 1050688,
+  "format": "CRT",
+  "files": [
+    "Schwarze-Krone-DE-Disk.crt"
+  ],
+  "title": "Schwarze Krone",
+  "year": "2026",
+  "publisher": "Palatium Soft / Thunderlips",
+  "developer": "Thunderlips79",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Rundenbasiertes Horror-Roguelite: Man zieht los, um eine Krone zu holen, und kommt mit der Hand eines anderen zurück. Im Kampf hat man drei Aktionspunkte, zwei frische Fähigkeiten und sieht, was der Gegner vorhat; manchmal ist Wegrollen das Vernünftigste. Nach einem Kampf nimmt man eine Waffe, pfropft sich eine Hand auf oder schafft Platz für ein neues Organ – oder lässt alles liegen. Ein Homunculus, den man aufhebt, begleitet einen als Begleiter auf der Schulter. Die Grafik ist an mittelalterliche Holzschnitte angelehnt (C64-Hires, zwei Farben je 8×8-Zelle, viel Schwarz, feine Schraffur, vereinzeltes Rot). Enthält Pixelblut, Körperhorror und verstörende Bilder.\n\nDiese Fassung ist die deutschsprachige Disk-Fassung (CRT-Modul im ZIP, EasyFlash), ursprünglich auf Deutsch programmiert; sie speichert auf einer beiliegenden D64 in Laufwerk 8. Daneben gibt es englische Disk- und Modul-Fassungen sowie eine deutsche Flash-Fassung, die direkt im Modul speichert (experimentell, in VICE getestet, bis zu 200 Spielstände; am Ultimate 64 vor dem Ausschalten „Save Cartridge“). PAL. Joystick in Port 2 oder WASD, Feuer/Return bestätigt, I öffnet das Handbuch, F1 speichert im Kampf, F3 lädt im Titel (im Kampf zweimal).\n\nCode/Design: Thunderlips79 / Palatium Soft",
+  "texts": {
+    "de": "Rundenbasiertes Horror-Roguelite: Man zieht los, um eine Krone zu holen, und kommt mit der Hand eines anderen zurück. Im Kampf hat man drei Aktionspunkte, zwei frische Fähigkeiten und sieht, was der Gegner vorhat; manchmal ist Wegrollen das Vernünftigste. Nach einem Kampf nimmt man eine Waffe, pfropft sich eine Hand auf oder schafft Platz für ein neues Organ – oder lässt alles liegen. Ein Homunculus, den man aufhebt, begleitet einen als Begleiter auf der Schulter. Die Grafik ist an mittelalterliche Holzschnitte angelehnt (C64-Hires, zwei Farben je 8×8-Zelle, viel Schwarz, feine Schraffur, vereinzeltes Rot). Enthält Pixelblut, Körperhorror und verstörende Bilder.\n\nDiese Fassung ist die deutschsprachige Disk-Fassung (CRT-Modul im ZIP, EasyFlash), ursprünglich auf Deutsch programmiert; sie speichert auf einer beiliegenden D64 in Laufwerk 8. Daneben gibt es englische Disk- und Modul-Fassungen sowie eine deutsche Flash-Fassung, die direkt im Modul speichert (experimentell, in VICE getestet, bis zu 200 Spielstände; am Ultimate 64 vor dem Ausschalten „Save Cartridge“). PAL. Joystick in Port 2 oder WASD, Feuer/Return bestätigt, I öffnet das Handbuch, F1 speichert im Kampf, F3 lädt im Titel (im Kampf zweimal).\n\nCode/Design: Thunderlips79 / Palatium Soft",
+    "en": "Turn-based horror roguelite: you go looking for a crown and come back with somebody else's hand. In a fight you have three action points, two fresh skills and can see what the opponent intends to do; sometimes rolling away is the sensible thing. After a fight you take a weapon, graft on a hand or make room for a new organ, or leave everything where it is. A homunculus you pick up accompanies you, looking over your shoulder. The look is a medieval woodcut in C64 hi-res (two colours per 8×8 cell, lots of black, fine hatching, the occasional splash of red). Contains pixel blood, body horror and disturbing imagery.\n\nThis is the German disk version (CRT cartridge image inside the ZIP, EasyFlash), originally programmed in German; it saves to a bundled D64 in drive 8. English disk and cartridge versions also exist, as well as a German flash version that saves directly in the cartridge (experimental, tested in VICE, up to 200 saves; on the Ultimate 64 use \"Save Cartridge\" before switching off). PAL. Joystick in port 2 or WASD, fire/Return confirms, I opens the handbook, F1 saves in combat, F3 loads at the title (twice in combat).\n\nCode/Design: Thunderlips79 / Palatium Soft"
+  },
+  "images": {
+    "sstitle": "images/d7/d7cd965f588a5833c1a2101ddadca0b204e97539.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

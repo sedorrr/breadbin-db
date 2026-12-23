@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0173f425cb915bb018b9fcd0f091eef59b7f8992",
+  "md5": "a4a7e5f652f785182211bb510477a896",
+  "crc32": "6644f577",
+  "size": 48967,
+  "format": "PRG",
+  "files": [
+    "stepinxmas.prg"
+  ],
+  "title": "Step Into Christmas",
+  "year": "2026",
+  "publisher": "Chris Garrett (makerhacks)",
+  "developer": "Chris Garrett",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Kleines Weihnachts-Minispiel: Der Schlitten des Weihnachtsmanns hatte einen Unfall und alle Geschenke sind in einen riesigen Fabrikschornstein gekippt. Ein Elf muss per Fallschirm hinabsegeln und so viele Geschenkkisten wie möglich einsammeln, bevor am Weihnachtsmorgen die Dämmerung anbricht. Die Uhr startet bei 60 Sekunden; jedes Geschenk bringt 2 Sekunden, jede Berührung mit Fledermaus, Spinne oder Rauchwolke kostet 3. Je tiefer man fällt, desto mehr und schnellere Gegner gibt es.\n\nSteuerung: Joystick in Port 2 oder W A S D; links/rechts lenkt, hoch öffnet den Fallschirm und bremst den Fall. Läuft auf C64, C64 Ultimate oder im Emulator; D64 (LOAD\"*\",8, RUN) und PRG.\n\nCode/Design: Chris Garrett",
+  "texts": {
+    "de": "Kleines Weihnachts-Minispiel: Der Schlitten des Weihnachtsmanns hatte einen Unfall und alle Geschenke sind in einen riesigen Fabrikschornstein gekippt. Ein Elf muss per Fallschirm hinabsegeln und so viele Geschenkkisten wie möglich einsammeln, bevor am Weihnachtsmorgen die Dämmerung anbricht. Die Uhr startet bei 60 Sekunden; jedes Geschenk bringt 2 Sekunden, jede Berührung mit Fledermaus, Spinne oder Rauchwolke kostet 3. Je tiefer man fällt, desto mehr und schnellere Gegner gibt es.\n\nSteuerung: Joystick in Port 2 oder W A S D; links/rechts lenkt, hoch öffnet den Fallschirm und bremst den Fall. Läuft auf C64, C64 Ultimate oder im Emulator; D64 (LOAD\"*\",8, RUN) und PRG.\n\nCode/Design: Chris Garrett",
+    "en": "A silly little Christmas mini game: Santa's sleigh has had an accident and tipped all the gifts down a huge industrial chimney. An elf has to parachute down and rescue as many gift boxes as possible before dawn breaks on Christmas morning. The clock starts at 60 seconds; every gift adds 2 seconds, and every bat, spider or puff of smoke you bump into takes 3 away. The further you fall, the more and faster enemies appear.\n\nControls: joystick in port 2 or W A S D; left/right steers, up opens the parachute and slows the fall. Runs on a C64, a C64 Ultimate or an emulator; D64 (LOAD\"*\",8, RUN) and PRG.\n\nCode/Design: Chris Garrett"
+  },
+  "images": {
+    "ss": "images/80/80f6e80696b15bf5079578bd5ef23c6ea2274e05.png",
+    "sstitle": "images/b4/b48af2e55622f8823a736d1b56f0cd9c9584f3a4.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

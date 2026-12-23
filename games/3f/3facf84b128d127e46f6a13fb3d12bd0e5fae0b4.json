@@ -9,9 +9,9 @@
     "Knights_of_Legend_EasyFlash.crt"
   ],
   "title": "Knights of Legend (EasyFlash)",
-  "year": "2026",
-  "publisher": "Binary Legends",
-  "developer": "ORIGIN Systems (Vorlage, 1989)",
+  "year": "1990",
+  "publisher": "ORIGIN Systems",
+  "developer": "ORIGIN Systems",
   "genres": [
     "Rollenspiele"
   ],
@@ -30,6 +30,12 @@
       "by": "Breadbin",
       "contribution": 44,
       "action": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "changed"
     }
   ]
 }

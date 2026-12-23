@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9a6aab2ff65fc9e11f892dabe6e8d6cbe1a2a4bf",
+  "md5": "c4901c0f08fdfbe6d649335fa617b23f",
+  "crc32": "9714fbaf",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "El_Joe.d64"
+  ],
+  "title": "El Joe",
+  "year": "1987",
+  "publisher": "Luigi Recanatese",
+  "developer": "Luigi Recanatese",
+  "genres": [
+    "Geschicklichkeit",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Das Spiel entstand 1987 und ist das letzte einer Reihe des Autors, bevor er zum Amiga wechselte; jetzt auf itch.io veröffentlicht. Aufgabe ist, innerhalb einer vorgegebenen Zeit in Sekunden eine bestimmte Anzahl von Objekten zu treffen. Der Autor experimentierte damals mit einem Verfahren zum Sampeln von Audio, bei dem der Tonausgang an einen Joystick-Pin gelegt wird, um 1-Bit-Änderungen im Ton zu erkennen; das Spiel spricht damit den italienischen Satz „No, no. Non abbandonarmi. Ti ho preso, El Joe.“ (sinngemäß: „Nein, nein. Verlass mich nicht. Ich habe dich, El Joe.“).\n\nDas Spiel ist auf Italienisch; der Autor erwägt eine englische Fassung. Disk-Abbild (D64).\n\nCode/Design: Luigi Recanatese",
+  "texts": {
+    "de": "Das Spiel entstand 1987 und ist das letzte einer Reihe des Autors, bevor er zum Amiga wechselte; jetzt auf itch.io veröffentlicht. Aufgabe ist, innerhalb einer vorgegebenen Zeit in Sekunden eine bestimmte Anzahl von Objekten zu treffen. Der Autor experimentierte damals mit einem Verfahren zum Sampeln von Audio, bei dem der Tonausgang an einen Joystick-Pin gelegt wird, um 1-Bit-Änderungen im Ton zu erkennen; das Spiel spricht damit den italienischen Satz „No, no. Non abbandonarmi. Ti ho preso, El Joe.“ (sinngemäß: „Nein, nein. Verlass mich nicht. Ich habe dich, El Joe.“).\n\nDas Spiel ist auf Italienisch; der Autor erwägt eine englische Fassung. Disk-Abbild (D64).\n\nCode/Design: Luigi Recanatese",
+    "en": "The game was made in 1987 and is the last of the author's series before he switched to the Amiga; it has now been released on itch.io. The aim is to hit a certain number of objects within a certain number of seconds. At the time the author experimented with a way of sampling audio by connecting the audio output to a joystick pin to detect 1-bit variations in the sound; the game uses this to speak the Italian phrase \"No, no. Non abbandonarmi. Ti ho preso, El Joe.\" (roughly: \"No, no. Don't abandon me. I took you, El Joe.\").\n\nThe game is in Italian; the author is considering an English version. Disk image (D64).\n\nCode/Design: Luigi Recanatese"
+  },
+  "images": {
+    "sstitle": "images/ef/ef578bb37abca07928a2bd77c0bd94ecb98d7d53.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

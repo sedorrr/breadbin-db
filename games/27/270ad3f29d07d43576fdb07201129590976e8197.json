@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "270ad3f29d07d43576fdb07201129590976e8197",
+  "md5": "76f14018099ec6958824761e8f40fd93",
+  "crc32": "1ff64ff1",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "SPANDEX_ON_TOUR_Final.d64"
+  ],
+  "title": "Spandex on Tour",
+  "year": "2026",
+  "publisher": "Frogotten Software",
+  "developer": "Frogotten Software",
+  "genres": [
+    "Rennen",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Fünfköpfige Synth-Pop-Band der 1980er auf Tournee in einem Econoline-Tourbus durch zehn amerikanische Städte, von New York bis Los Angeles. Der Spieler muss das knappe Tourgeld einteilen, gefährliche Highways überstehen und die Auftritte bestehen. Drei Abschnitte wechseln sich ab: Auf der Fahrt gilt es, vor der Sperrstunde am Veranstaltungsort zu sein und dem Verkehr auszuweichen; ein Nitro-Stoß („Hairspray Nitro“) bringt kurz 127 mph, verbraucht aber doppelt so schnell Sprit. Beim Auftritt spielt man ein Rhythmusspiel mit drei Spuren (Cyan, Weiß, Pink); nach Genauigkeit richtet sich die Bezahlung, über 85 % Hype gibt einen Merchandising-Bonus, bei 0 Hype oder unter 70 % Genauigkeit geht es zurück nach New York. An der Tankstelle gibt man das Geld für Benzin, Reparaturen und Nitro aus. Ohne Sprit, mit Totalschaden oder verpasster Sperrstunde ist die Tour zu Ende.\n\nSteuerung wahlweise per Joystick (Port 1 oder 2) oder Tastatur (Leertaste, A/S, Z/X). PAL, D64.",
+  "texts": {
+    "de": "Fünfköpfige Synth-Pop-Band der 1980er auf Tournee in einem Econoline-Tourbus durch zehn amerikanische Städte, von New York bis Los Angeles. Der Spieler muss das knappe Tourgeld einteilen, gefährliche Highways überstehen und die Auftritte bestehen. Drei Abschnitte wechseln sich ab: Auf der Fahrt gilt es, vor der Sperrstunde am Veranstaltungsort zu sein und dem Verkehr auszuweichen; ein Nitro-Stoß („Hairspray Nitro“) bringt kurz 127 mph, verbraucht aber doppelt so schnell Sprit. Beim Auftritt spielt man ein Rhythmusspiel mit drei Spuren (Cyan, Weiß, Pink); nach Genauigkeit richtet sich die Bezahlung, über 85 % Hype gibt einen Merchandising-Bonus, bei 0 Hype oder unter 70 % Genauigkeit geht es zurück nach New York. An der Tankstelle gibt man das Geld für Benzin, Reparaturen und Nitro aus. Ohne Sprit, mit Totalschaden oder verpasster Sperrstunde ist die Tour zu Ende.\n\nSteuerung wahlweise per Joystick (Port 1 oder 2) oder Tastatur (Leertaste, A/S, Z/X). PAL, D64.",
+    "en": "A five-piece 1980s synth-pop band tours ten American cities in an Econoline tour van, from New York to Los Angeles. The player has to budget the limited tour cash, survive dangerous highways and get through the gigs. Three sections alternate: on the drive you must reach the venue before curfew while dodging traffic; a nitro burst (\"Hairspray Nitro\") briefly reaches 127 mph but burns fuel twice as fast. At the gig you play a three-lane rhythm game (cyan, white, pink); the pay depends on accuracy, over 85% hype gives a merchandise bonus, and at 0 hype or under 70% accuracy it is back to New York. At the service station you spend the money on gas, repairs and nitro. Running out of gas, wrecking the van or missing curfew ends the tour.\n\nControlled by joystick (port 1 or 2) or keyboard (Space, A/S, Z/X). PAL, D64."
+  },
+  "images": {
+    "ss": "images/25/25ea7770f2db27fdf1ac5dbbffe348c4679f370d.png",
+    "sstitle": "images/ce/ce9d91bf8ff77e96d59f8119573572f1c06c883f.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

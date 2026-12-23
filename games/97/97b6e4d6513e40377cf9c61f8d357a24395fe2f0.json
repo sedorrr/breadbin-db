@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "97b6e4d6513e40377cf9c61f8d357a24395fe2f0",
+  "md5": "9b1c5bf22ce77afd6431c0052c0e92b5",
+  "crc32": "0eb027a9",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "liftshaftrescue.d64"
+  ],
+  "title": "Lift Shaft Rescue",
+  "year": "2026",
+  "publisher": "Gheezer",
+  "developer": "Gheezer",
+  "genres": [
+    "Plattform",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Im Bergwerk von Deepvale ist der alte Schacht eingestürzt, acht Bergleute sitzen unter Tage fest. In diesem Flip-Screen-Plattformspiel fährt man in Fahrkörben durch vier weich scrollende Förderschächte, steigt an den Abzweigen aus und sucht sich durch Höhlen zu den Verschütteten. Immer nur ein Bergmann kann auf einmal nach oben gebracht werden, die Öllampe brennt dabei unablässig weiter, auch während der Fahrt. Die geretteten Bergleute folgen dem Spieler auf dem Fuß, der Rückweg muss also auch für sie gangbar sein.\n\nVier Schächte, sechs Ebenen tief; die Räume werden bei jedem Spiel aus 20 handgebauten Höhlenentwürfen neu gemischt. Es gibt Leitern, schmale Felsvorsprünge, Trittsteine über Gasgruben, Hebel für Tore, Durchgänge zwischen Nachbarschächten, Fledermäuse, Giftgas und von der Decke tropfende Säure; Gas, Säure und Fledermäuse kosten Lampenöl und werfen zurück zum Eingang des Raums. Ölkannen verlängern das Licht. Steuerung mit dem Joystick in Port 2 (links/rechts gehen, Feuer springen, hoch/runter Aufzug, Leitern, Hebel). Titel- und Siegbild sind hochauflösende Zeitungstitelseiten, dazu SID-Effekte und Musik. Disk-Abbild (und PRG).\n\nCode/Design: Gheezer",
+  "texts": {
+    "de": "Im Bergwerk von Deepvale ist der alte Schacht eingestürzt, acht Bergleute sitzen unter Tage fest. In diesem Flip-Screen-Plattformspiel fährt man in Fahrkörben durch vier weich scrollende Förderschächte, steigt an den Abzweigen aus und sucht sich durch Höhlen zu den Verschütteten. Immer nur ein Bergmann kann auf einmal nach oben gebracht werden, die Öllampe brennt dabei unablässig weiter, auch während der Fahrt. Die geretteten Bergleute folgen dem Spieler auf dem Fuß, der Rückweg muss also auch für sie gangbar sein.\n\nVier Schächte, sechs Ebenen tief; die Räume werden bei jedem Spiel aus 20 handgebauten Höhlenentwürfen neu gemischt. Es gibt Leitern, schmale Felsvorsprünge, Trittsteine über Gasgruben, Hebel für Tore, Durchgänge zwischen Nachbarschächten, Fledermäuse, Giftgas und von der Decke tropfende Säure; Gas, Säure und Fledermäuse kosten Lampenöl und werfen zurück zum Eingang des Raums. Ölkannen verlängern das Licht. Steuerung mit dem Joystick in Port 2 (links/rechts gehen, Feuer springen, hoch/runter Aufzug, Leitern, Hebel). Titel- und Siegbild sind hochauflösende Zeitungstitelseiten, dazu SID-Effekte und Musik. Disk-Abbild (und PRG).\n\nCode/Design: Gheezer",
+    "en": "A mine cave-in at Deepvale: the old pit has collapsed and eight miners are trapped below. In this flip-screen platformer you ride the cages through four smooth-scrolling lift shafts, step off at the side passages and work your way through the caves to the trapped men. Only one miner can be brought up at a time, and the oil lamp keeps burning the whole time, even while riding the lift. Rescued miners follow the player closely, so the route back has to work for them too.\n\nFour shafts, six levels deep; the rooms are reshuffled for every game from 20 hand-built cave designs. There are ladders, narrow ledges, stepping stones over gas pits, levers that open gates, passages linking neighbouring shafts, bats, poison gas and acid dripping from the roof; gas, acid and bats cost lamp oil and send you back to the doorway you came in by. Oil cans keep the light going. Joystick in port 2 (left/right walk, fire jump, up/down lift, ladders and levers). The title and win screens are hi-res newspaper front pages, with SID effects and music. Disk image (and PRG).\n\nCode/Design: Gheezer"
+  },
+  "images": {
+    "ss": "images/07/075b17dcb6e8d6fcd7aa5ba5c24407b06b623ab7.png",
+    "sstitle": "images/9c/9c7f1a70f0c82a695b3c131ed5824de0eafa267c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

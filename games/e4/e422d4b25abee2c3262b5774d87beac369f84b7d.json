@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e422d4b25abee2c3262b5774d87beac369f84b7d",
+  "md5": "07e43e7d66ca47eaa3210c91fcdf48f8",
+  "crc32": "85eccc84",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Santa Claus Hero +3D [CFN].d64"
+  ],
+  "title": "Santa Claus Hero +3D",
+  "year": "2026",
+  "publisher": "Luca Moretti",
+  "developer": "Luca Moretti",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1-2",
+  "synopsis": "Weihnachts-Plattformspiel. Monster haben Kerker, Friedhöfe und Spukwälder besetzt, und der Weihnachtsmann soll das Licht vor den Feiertagen zurückbringen. Er läuft, springt, klettert, schwingt an Lianen und rollt sich; in 12 Stufen (acht Level, ein tiefer Brunnen, drei Bonusstufen, jeweils mit eigenem Bild eingeleitet) sammelt er Münzen, Diamanten, Perlen und Geschenke und sucht den Ausgang. Gegner sind u. a. Spinnen, Fledermäuse, Zombies, Hexen, Wölfe und Schneemänner; zwei fliegende Bosse (Drache und Befana) und zum Schluss die Riesenspinne. Die Waffe wächst vom Schwert über die Wurfaxt zum Feuerball; ein magisches Rentier gibt 20 Schneebälle; dazu Schatzsuche, versteckte Bomben, Erdbeben und Lava. Mini-Karte (M), ein oder zwei Spieler abwechselnd, Highscore-Tabelle, Weihnachtslieder und eigene Stücke.\n\nSteuerung per Joystick in Port 2 (Port 1 auf dem Titel wählbar): Feuer = Angriff, Hoch = Sprung/Klettern, Fire 2 oder S = Schneeball. Hier vorliegend ist die Standard-EasyFlash-Fassung (V.B_81, CRT, PAL) für jeden C64; es gibt auch D64-Fassungen (eine Diskette oder zwei), NTSC-Fassungen und REU-Fassungen (ab 512 KB, mit zusätzlichen Farben, Details und kürzeren Ladezeiten). Sprache Englisch und Italienisch.\n\nCrack von Cracker Force Nijmegen, 22. Dezember 2026 (Kennung +3D; Crack, Trainer und Anleitung von LKP, Vorlage von Exile). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Weihnachts-Plattformspiel. Monster haben Kerker, Friedhöfe und Spukwälder besetzt, und der Weihnachtsmann soll das Licht vor den Feiertagen zurückbringen. Er läuft, springt, klettert, schwingt an Lianen und rollt sich; in 12 Stufen (acht Level, ein tiefer Brunnen, drei Bonusstufen, jeweils mit eigenem Bild eingeleitet) sammelt er Münzen, Diamanten, Perlen und Geschenke und sucht den Ausgang. Gegner sind u. a. Spinnen, Fledermäuse, Zombies, Hexen, Wölfe und Schneemänner; zwei fliegende Bosse (Drache und Befana) und zum Schluss die Riesenspinne. Die Waffe wächst vom Schwert über die Wurfaxt zum Feuerball; ein magisches Rentier gibt 20 Schneebälle; dazu Schatzsuche, versteckte Bomben, Erdbeben und Lava. Mini-Karte (M), ein oder zwei Spieler abwechselnd, Highscore-Tabelle, Weihnachtslieder und eigene Stücke.\n\nSteuerung per Joystick in Port 2 (Port 1 auf dem Titel wählbar): Feuer = Angriff, Hoch = Sprung/Klettern, Fire 2 oder S = Schneeball. Hier vorliegend ist die Standard-EasyFlash-Fassung (V.B_81, CRT, PAL) für jeden C64; es gibt auch D64-Fassungen (eine Diskette oder zwei), NTSC-Fassungen und REU-Fassungen (ab 512 KB, mit zusätzlichen Farben, Details und kürzeren Ladezeiten). Sprache Englisch und Italienisch.\n\nCrack von Cracker Force Nijmegen, 22. Dezember 2026 (Kennung +3D; Crack, Trainer und Anleitung von LKP, Vorlage von Exile). Das Original ist ebenfalls in der Datenbank.",
+    "en": "A Christmas platform game. Monsters have crept into dungeons, cemeteries and haunted forests, and Santa Claus has to bring the light back before the holidays. He runs, jumps, climbs, swings on vines and rolls; across 12 stages (eight levels, a deep well and three bonus stages, each introduced by its own picture) he collects coins, diamonds, pearls and gifts and finds the exit. Enemies include spiders, bats, zombies, witches, wolves and snowmen; there are two flying bosses (the Dragon and the Befana) and finally the Giant Spider. The weapon grows from sword to spinning axe to fireball; a magic reindeer gives 20 snowballs; there are also buried treasures, hidden bombs, earthquakes and lava. A mini map (M), one or two players taking turns, a high-score table, Christmas carols and original tunes.\n\nControlled with a joystick in port 2 (port 1 selectable on the title screen): fire = attack, up = jump/climb, Fire 2 or S = snowball. This is the standard EasyFlash edition (V.B_81, CRT, PAL) that runs on any C64; D64 versions (single disk or two disks), NTSC versions and REU versions (512 KB or more, with extra colours, detail and shorter loading) also exist. Language English and Italian.\n\nCrack by Cracker Force Nijmegen, 22 December 2026 (tag +3D; crack, trainer and docs by LKP, original supplied by Exile). The original is also in the database."
+  },
+  "images": {
+    "sstitle": "images/29/29efde637694ad47e5460e4a95c72b66c53243e8.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3bf2bd11d06f9c7735b4ae0d68d5869ac373b452",
+  "md5": "2eefd64eb0bfd45dce8bac8c74420d3e",
+  "crc32": "3e1bb6b6",
+  "size": 508960,
+  "format": "CRT",
+  "files": [
+    "seven-pieces-of-the-moon.crt"
+  ],
+  "title": "Seven Pieces of the Moon",
+  "year": "2026",
+  "publisher": "Vesa_Hei",
+  "developer": "Vesa Heikkinen",
+  "genres": [
+    "Action / Abenteuer",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Isometrisches Action-Abenteuer: Die Mondrolle hielt einst die sieben Welten im Frieden, in der Nacht der Finsternis zerriss der Schattenherr sie in sieben Stücke und versteckte sie. Als Kage sucht man die sieben Teile und fügt die Rolle wieder zusammen. Über 100 handgebaute isometrische Räume in 7 Welten (neblige Küste, verschneite Berge, Palastgärten, spukende Ruinen, ein Vulkan, die Stadt Edo bei Nacht, Wolkentempel), Geheimräume, Schwertkämpfe gegen Ninjas, Samurai, Mönche und andere, 7 Bosse (je einer bewacht ein Stück), Rätsel mit Wächtern (den Tiger beruhigen, den Himmelsdrachen füttern, den Weg öffnen). Wurfsterne, Reisbällchen als Energie, Extraleben und die Mondklinge; Gegenstände werden benutzt, indem man zum Wächter, zur verschlossenen Tür oder zur kaputten Brücke geht. Eine Pergamentkarte zeigt die besuchten Räume; animierte Räume (Schnee, Blütenblätter, Glühwürmchen, Vögel, Sterne), dreistimmige SID-Musik je Welt, Titelmelodie und Bossmusik, ganzseitiges Introbild und Story-Bildschirm; normaler und schwerer Modus.\n\nJoystick in Port 2 (laufen, kämpfen); Feuer greift an, hebt Gegenstände auf oder wirft einen Shuriken auf entfernte Gegner; Leertaste Kartenrolle, S Effekte an/aus, F1 (Titel) Geschichte und Credits, F3 normal/schwer. Magic-Desk-Modul (.crt); laut Autor auf einem echten C64 mit Kung Fu Flash 2 getestet.\n\nCode/Design: Vesa Heikkinen",
+  "texts": {
+    "de": "Isometrisches Action-Abenteuer: Die Mondrolle hielt einst die sieben Welten im Frieden, in der Nacht der Finsternis zerriss der Schattenherr sie in sieben Stücke und versteckte sie. Als Kage sucht man die sieben Teile und fügt die Rolle wieder zusammen. Über 100 handgebaute isometrische Räume in 7 Welten (neblige Küste, verschneite Berge, Palastgärten, spukende Ruinen, ein Vulkan, die Stadt Edo bei Nacht, Wolkentempel), Geheimräume, Schwertkämpfe gegen Ninjas, Samurai, Mönche und andere, 7 Bosse (je einer bewacht ein Stück), Rätsel mit Wächtern (den Tiger beruhigen, den Himmelsdrachen füttern, den Weg öffnen). Wurfsterne, Reisbällchen als Energie, Extraleben und die Mondklinge; Gegenstände werden benutzt, indem man zum Wächter, zur verschlossenen Tür oder zur kaputten Brücke geht. Eine Pergamentkarte zeigt die besuchten Räume; animierte Räume (Schnee, Blütenblätter, Glühwürmchen, Vögel, Sterne), dreistimmige SID-Musik je Welt, Titelmelodie und Bossmusik, ganzseitiges Introbild und Story-Bildschirm; normaler und schwerer Modus.\n\nJoystick in Port 2 (laufen, kämpfen); Feuer greift an, hebt Gegenstände auf oder wirft einen Shuriken auf entfernte Gegner; Leertaste Kartenrolle, S Effekte an/aus, F1 (Titel) Geschichte und Credits, F3 normal/schwer. Magic-Desk-Modul (.crt); laut Autor auf einem echten C64 mit Kung Fu Flash 2 getestet.\n\nCode/Design: Vesa Heikkinen",
+    "en": "Isometric action adventure: the Moon Scroll once kept the seven worlds in peace; on the night of the eclipse the Shadow Lord tore it into seven pieces and hid them. As Kage you find the seven pieces and make the scroll whole again. Over 100 hand-built isometric rooms across 7 worlds (misty shores, snowy mountains, palace gardens, haunted ruins, a volcano, the city of Edo by night, cloud temples), secret rooms, sword fights with ninjas, samurai, monks and other foes, 7 bosses (one guarding each piece), puzzles with guardians (calm the tiger, feed the sky dragon, open the way). Throwing stars, rice balls for energy, extra lives and the moon blade; items are used by walking up to a guardian, a locked door or a broken bridge. A parchment map shows the rooms visited; animated rooms (snow, petals, fireflies, birds, stars), 3-voice SID music for every world, a title tune and boss music, a full-screen intro picture and a story screen; normal and hard mode.\n\nJoystick in port 2 (walk, fight); fire attacks, picks up nearby items or throws a shuriken at a distant foe; Space map scroll, S sound effects on/off, F1 (title) story and credits, F3 normal/hard. Magic Desk cartridge image (.crt); according to the author tested on a real C64 with a Kung Fu Flash 2.\n\nCode/Design: Vesa Heikkinen"
+  },
+  "images": {
+    "ss": "images/e6/e6281c978d0176b23bac7cc697d3f164752bf5d0.png",
+    "sstitle": "images/3d/3d23b7957d490e62e1318c3e528afb0037a23f7b.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

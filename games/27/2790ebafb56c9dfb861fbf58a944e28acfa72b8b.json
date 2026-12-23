@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2790ebafb56c9dfb861fbf58a944e28acfa72b8b",
+  "md5": "6f2c9d63497522dc05ef85e183f0a6a1",
+  "crc32": "553c7c3f",
+  "size": 262720,
+  "format": "CRT",
+  "files": [
+    "SANTAGATE.CRT"
+  ],
+  "title": "SantaGate",
+  "year": "2026",
+  "publisher": "Ted Soft",
+  "developer": "Technician Ted",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Weihnachts-Shoot'em-Up in der Art von Defender und Stargate. Am Heiligabend entführen Humbugs mit schwarzen Ballons Santas Elfen, und Krampus will Weihnachten absagen. Mit dem Schlitten fliegt man horizontal scrollend über die Dächer, schießt die Ballons ab, fängt die fallenden Elfen (bis zu drei am Zuckerstangen-Haken) und liefert sie in der Grotte oder durch leuchtende Schornsteine ab. Je nach Hutfarbe der Elfen gibt es Belohnungen wie Punktefaktor, Schildreparatur, bessere Waffen oder ein Extraleben. Im Angebot sind 28 Wellen in sieben Regionen (von Holly Green über London und Manhattan bis zum Nordpol) mit je einem großen Flaggschiff als Endgegner, Bonusrunde „Present Storm“, Passwörter, Highscores, freischaltbare Schlittendesigns und zehn SID-Stücke.\n\nVier Modi: Christmas Eve (Kampagne), Midnight Madness (drei Minuten auf Punkte, F1), Arcade (endlose Wellen, F3) und Password (F5). Steuerung per Joystick in Port 2 oder Tastatur (Q/A/O/P, Leertaste). Das Modul ist ein 256-KiB-Magic-Desk-Modul (CRT), das beim Spielen eingesteckt bleiben muss, nur PAL. Auf der itch-Seite liegt außerdem eine Diskettenfassung.",
+  "texts": {
+    "de": "Weihnachts-Shoot'em-Up in der Art von Defender und Stargate. Am Heiligabend entführen Humbugs mit schwarzen Ballons Santas Elfen, und Krampus will Weihnachten absagen. Mit dem Schlitten fliegt man horizontal scrollend über die Dächer, schießt die Ballons ab, fängt die fallenden Elfen (bis zu drei am Zuckerstangen-Haken) und liefert sie in der Grotte oder durch leuchtende Schornsteine ab. Je nach Hutfarbe der Elfen gibt es Belohnungen wie Punktefaktor, Schildreparatur, bessere Waffen oder ein Extraleben. Im Angebot sind 28 Wellen in sieben Regionen (von Holly Green über London und Manhattan bis zum Nordpol) mit je einem großen Flaggschiff als Endgegner, Bonusrunde „Present Storm“, Passwörter, Highscores, freischaltbare Schlittendesigns und zehn SID-Stücke.\n\nVier Modi: Christmas Eve (Kampagne), Midnight Madness (drei Minuten auf Punkte, F1), Arcade (endlose Wellen, F3) und Password (F5). Steuerung per Joystick in Port 2 oder Tastatur (Q/A/O/P, Leertaste). Das Modul ist ein 256-KiB-Magic-Desk-Modul (CRT), das beim Spielen eingesteckt bleiben muss, nur PAL. Auf der itch-Seite liegt außerdem eine Diskettenfassung.",
+    "en": "A Christmas shoot'em up in the style of Defender and Stargate. On Christmas Eve, Humbugs abduct Santa's elves using black balloons, and Krampus wants to cancel Christmas. You fly the sleigh over the rooftops with horizontal scrolling, shoot the balloons, catch the falling elves (up to three on the candy-cane hook) and deliver them to the Grotto or down glowing chimneys. Depending on their hat colour, elves give rewards such as a score multiplier, shield repair, better weapons or an extra life. There are 28 waves in seven regions (from Holly Green via London and Manhattan to the North Pole), each ending with a large flagship, a \"Present Storm\" bonus round, passwords, high-score tables, unlockable sleigh designs and ten SID tunes.\n\nFour modes: Christmas Eve (campaign), Midnight Madness (three minutes for points, F1), Arcade (endless waves, F3) and Password (F5). Joystick in port 2 or keyboard (Q/A/O/P, Space). The game is a 256 KiB Magic Desk cartridge (CRT) that must stay plugged in during play, PAL only. The itch page also offers a disk version."
+  },
+  "images": {
+    "sstitle": "images/0d/0df4bd8eed0b2fa1bf5123529ffddba1ed42f490.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

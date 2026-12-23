@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7e5665d8ce8aa47b301b34a84153b56a3795c71c",
+  "md5": "3c35d70f9d002e8a62537de3a098f367",
+  "crc32": "61bbccb4",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "hullbreaker.d64"
+  ],
+  "title": "Hullbreaker",
+  "year": "2026",
+  "publisher": "Gheezer",
+  "developer": "Gheezer",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Vertikal scrollender Shooter: Man fliegt an fünf riesigen Kriegsschiffen entlang durch Wellen aus Darts, Weavern, Swoopern, Minen und Zickzack-Gegnern. Jedes Schiff endet in einem Bosskampf gegen das Schiff selbst (Hauler, Carrier, Dreadnought, Bastion, Leviathan). Geschütze (rot) und Triebwerke (gelb, starten zielsuchende Swooper) müssen abgeschossen werden, erst dann öffnet sich der violette Kern und schlägt zurück; wird er zerstört, bricht das Schiff auseinander.\n\nWaffen: Kanone (P, schnelle Schüsse) und Laser (L, durchdringender Strahl); gleiche Waffe nochmals aufnehmen steigert sie (Einzelschuss, Doppelschuss, Doppelschuss plus Streuung), die andere Buchstabe wechselt die Waffe. Schildbooster (S) füllen eine Schildleiste mit vier Abschnitten. Nach dem fünften Schiff beginnt die Flotte von vorn, schwerer. Zusatzschiff alle 50.000 Punkte. Bis zu 24 Sprites gleichzeitig (Sprite-Multiplexer), Titelbild als Multicolor-Bitmap mit Musik. Läuft auf PAL und NTSC. Joystick in Port 2. Disk-Abbild und PRG.\n\nCode/Design: Gheezer",
+  "texts": {
+    "de": "Vertikal scrollender Shooter: Man fliegt an fünf riesigen Kriegsschiffen entlang durch Wellen aus Darts, Weavern, Swoopern, Minen und Zickzack-Gegnern. Jedes Schiff endet in einem Bosskampf gegen das Schiff selbst (Hauler, Carrier, Dreadnought, Bastion, Leviathan). Geschütze (rot) und Triebwerke (gelb, starten zielsuchende Swooper) müssen abgeschossen werden, erst dann öffnet sich der violette Kern und schlägt zurück; wird er zerstört, bricht das Schiff auseinander.\n\nWaffen: Kanone (P, schnelle Schüsse) und Laser (L, durchdringender Strahl); gleiche Waffe nochmals aufnehmen steigert sie (Einzelschuss, Doppelschuss, Doppelschuss plus Streuung), die andere Buchstabe wechselt die Waffe. Schildbooster (S) füllen eine Schildleiste mit vier Abschnitten. Nach dem fünften Schiff beginnt die Flotte von vorn, schwerer. Zusatzschiff alle 50.000 Punkte. Bis zu 24 Sprites gleichzeitig (Sprite-Multiplexer), Titelbild als Multicolor-Bitmap mit Musik. Läuft auf PAL und NTSC. Joystick in Port 2. Disk-Abbild und PRG.\n\nCode/Design: Gheezer",
+    "en": "Vertically scrolling shooter: you fly up the hulls of five huge warships through waves of darts, weavers, swoopers, mines and zigzaggers. Each ship ends in a boss fight against the ship itself (Hauler, Carrier, Dreadnought, Bastion, Leviathan). Guns (red) and engines (yellow, which launch homing swoopers) have to be shot off; only then does the purple core open and fight back, and once destroyed the whole ship breaks apart.\n\nWeapons: cannon (P, fast bolts) and laser (L, piercing beam); picking up the same weapon again powers it up (single shot, twin shot, twin plus spread), the other letter switches weapon. Shield boosters (S) fill a four-section shield bar. After the fifth ship the fleet comes round again, tougher. Extra ship every 50,000 points. Up to 24 sprites on screen (sprite multiplexer), multicolour bitmap title screen with music. Runs on PAL and NTSC. Joystick in port 2. Disk image and PRG.\n\nCode/Design: Gheezer"
+  },
+  "images": {
+    "ss": "images/3f/3f2590442024d15b10b8683bfa2607c4319e6b55.png",
+    "sstitle": "images/bd/bde2ff9870ebb08656ab48725e1446b798d23d7f.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

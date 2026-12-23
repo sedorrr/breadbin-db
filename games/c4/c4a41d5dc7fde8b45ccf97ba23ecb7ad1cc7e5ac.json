@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c4a41d5dc7fde8b45ccf97ba23ecb7ad1cc7e5ac",
+  "md5": "d6613fd1378bee414ac33b99dc57fc5c",
+  "crc32": "1390008d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "dungeon64.d64"
+  ],
+  "title": "Dungeon 64",
+  "year": "2026",
+  "publisher": "Wietje",
+  "developer": "Wietje",
+  "genres": [
+    "Rollenspiele",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "C64-Umsetzung des PET-BASIC-Spiels „Dungeon“ von Brian Sawyer (Cursor-Magazin Nr. 15, 1979), komplett in Maschinensprache neu geschrieben. Man steigt in antike Ruinen hinab, sucht das Gold in den Räumen, kämpft gegen die Monster in der Dunkelheit oder flieht vor ihnen und versucht, lebend wieder hinauszukommen. Das Verlies aus Räumen und Gängen ist bei jedem Spiel anders, mit Türen und Tunneln, die man graben kann.\n\nFarbgrafik mit eigenem Zeichensatz, animierter Held und Monster, große Kampfbildschirme mit Sprites und Lebensbalken (ist ein Monster zu stark, kann man mit dem halben Gold verhandeln), SID-Musik (drei wählbare Stücke plus Kampfmusik je Monster), Intro, Siegbild und Ladebild mit Musik. Drei Schwierigkeitsstufen (mehr Räume und Monster in den höheren), einstellbare Geschwindigkeit, Hilfebildschirm, Randeffekte für 50 Hz PAL und 60 Hz NTSC. Steuerung per Tastatur (Q W E / A D / Z X C oder Cursortasten) oder Joystick in Port 2; Shift beziehungsweise Feuer plus Richtung gräbt durch Fels. Freies Fan-Port, Quelltext beiliegend.\n\nC64-Fassung, Grafik, Klang, Musik: Wietje · Original: Brian Sawyer",
+  "texts": {
+    "de": "C64-Umsetzung des PET-BASIC-Spiels „Dungeon“ von Brian Sawyer (Cursor-Magazin Nr. 15, 1979), komplett in Maschinensprache neu geschrieben. Man steigt in antike Ruinen hinab, sucht das Gold in den Räumen, kämpft gegen die Monster in der Dunkelheit oder flieht vor ihnen und versucht, lebend wieder hinauszukommen. Das Verlies aus Räumen und Gängen ist bei jedem Spiel anders, mit Türen und Tunneln, die man graben kann.\n\nFarbgrafik mit eigenem Zeichensatz, animierter Held und Monster, große Kampfbildschirme mit Sprites und Lebensbalken (ist ein Monster zu stark, kann man mit dem halben Gold verhandeln), SID-Musik (drei wählbare Stücke plus Kampfmusik je Monster), Intro, Siegbild und Ladebild mit Musik. Drei Schwierigkeitsstufen (mehr Räume und Monster in den höheren), einstellbare Geschwindigkeit, Hilfebildschirm, Randeffekte für 50 Hz PAL und 60 Hz NTSC. Steuerung per Tastatur (Q W E / A D / Z X C oder Cursortasten) oder Joystick in Port 2; Shift beziehungsweise Feuer plus Richtung gräbt durch Fels. Freies Fan-Port, Quelltext beiliegend.\n\nC64-Fassung, Grafik, Klang, Musik: Wietje · Original: Brian Sawyer",
+    "en": "C64 port of the PET BASIC game \"Dungeon\" by Brian Sawyer (Cursor magazine #15, 1979), rewritten entirely in machine code. You descend into ancient ruins, find the gold hidden in the rooms, fight or flee from the monsters lurking in the dark and try to get out alive. The rooms-and-corridors dungeon is different every game, with doors and tunnels you can dig.\n\nColour graphics with custom characters, animated hero and monsters, big battle screens with sprites and HP bars (if a monster is too strong, you can strike a \"half your gold\" deal), SID music (three selectable tunes plus a battle tune per monster), intro, victory screen and a loading splash screen with music. Three skill levels (more rooms and monsters at higher levels), adjustable speed, help screen, border effects for 50 Hz PAL and 60 Hz NTSC. Keyboard (Q W E / A D / Z X C or cursor keys) or joystick in port 2; Shift or fire plus direction digs through rock. Free fan port, source code included.\n\nC64 version, graphics, sound, music: Wietje · Original: Brian Sawyer"
+  },
+  "images": {
+    "ss": "images/61/61450a87c522d4f6122445f362561168859969f3.png",
+    "sstitle": "images/ad/adb1cb07324744186b1e4c45308233a42f2fda3e.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

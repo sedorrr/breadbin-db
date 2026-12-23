@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9c23c0081b7e8344313d77e67b3d3bf451b6d894",
+  "md5": "a8e99fb0484b4810eda7714f7188d61e",
+  "crc32": "bdf6308e",
+  "size": 131392,
+  "format": "CRT",
+  "files": [
+    "dripstone64.crt"
+  ],
+  "title": "Dripstone",
+  "year": "2026",
+  "publisher": "8 Bit Games",
+  "developer": "8 Bit Games",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Düsteres Höhlen-Plattformspiel. Die Glocken von Harrow Fell haben die ganze Nacht geläutet, vier Höhlengänger sind nicht wieder heraufgekommen. Tamsin Rook weckt die alte Lampenmotte und steigt hinab, um Wren Hale zu suchen. Der erste Abstieg heißt „The Weeping Halls“: Man klettert und springt über Felsvorsprünge zwischen Tropfsteinen, Pilzen und Fackeln; die Anzeige zeigt Lampenöl, Punkte, Leben und Abschnitt (1-1). Angaben aus dem Spiel selbst (Titelbild, Einleitung, Spielanzeige).\n\nErschienen als Diskette, als Diskettenfassung mit „crispy gfx“ und als Modul (CRT), das der Autor für Ungeduldige nachgereicht hat, weil ein Schnelllader erst mit einem späteren Update kommt. In der Datenbank ist das Modul.",
+  "texts": {
+    "de": "Düsteres Höhlen-Plattformspiel. Die Glocken von Harrow Fell haben die ganze Nacht geläutet, vier Höhlengänger sind nicht wieder heraufgekommen. Tamsin Rook weckt die alte Lampenmotte und steigt hinab, um Wren Hale zu suchen. Der erste Abstieg heißt „The Weeping Halls“: Man klettert und springt über Felsvorsprünge zwischen Tropfsteinen, Pilzen und Fackeln; die Anzeige zeigt Lampenöl, Punkte, Leben und Abschnitt (1-1). Angaben aus dem Spiel selbst (Titelbild, Einleitung, Spielanzeige).\n\nErschienen als Diskette, als Diskettenfassung mit „crispy gfx“ und als Modul (CRT), das der Autor für Ungeduldige nachgereicht hat, weil ein Schnelllader erst mit einem späteren Update kommt. In der Datenbank ist das Modul.",
+    "en": "Dark cave platformer. The bells of Harrow Fell rang all night, and four cavers never came up. Tamsin Rook wakes the old lamp-moth and goes down to look for Wren Hale. The first descent is called \"The Weeping Halls\": you climb and jump across rock ledges between stalactites, mushrooms and torches; the panel shows lamp oil, score, lives and stage (1-1). Details taken from the game itself (title screen, intro, in-game panel).\n\nReleased as a disk, as a disk version with \"crispy gfx\" and as a cartridge (CRT), which the author added for the impatient because a fast loader is only due in a later update. The database has the cartridge."
+  },
+  "images": {
+    "ss": "images/f1/f1d1237d462579e0544763d638c340e14a109460.png",
+    "sstitle": "images/ef/ef9428d92ca1f586945d40408185b2f142d1b4ac.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

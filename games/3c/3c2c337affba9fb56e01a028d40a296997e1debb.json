@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3c2c337affba9fb56e01a028d40a296997e1debb",
+  "md5": "b6ea323605120fa3ed3cab51f50da379",
+  "crc32": "5ce837e0",
+  "size": 51177,
+  "format": "PRG",
+  "files": [
+    "Rasteroid64-1.0.prg"
+  ],
+  "title": "Rasteroid 64",
+  "year": "2026",
+  "publisher": "buzzwordenabled",
+  "developer": "buzzwordenabled",
+  "genres": [
+    "Action",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Roguelike mit Twin-Stick-Anmutung: Ein Joystick, zwei Geschütze. Das Schiff schießt selbst, der Spieler steuert den Weg durch Schwärme, sammelt Edelsteine ein (jeder bringt das nächste Level näher und etwas Geld für den Shop) und entscheidet nach jeder überstandenen Welle in der „Foundry“, einem Shop, wofür er seine Credits ausgibt: Schild kaufen, ein Teil für später sichern oder neu würfeln. Sechs Gegnerarten (u. a. Diamanten, die den Spieler jagen, Quadrate, die Schüssen ausweichen, rosa Darts, die angreifen). Zwei Waffenschächte und ein Verteidigungsplatz lassen sich ausbauen, etwa ein durchdringendes Tangent mit einem Octaring in acht Richtungen kombinieren; es gibt auch Mythic-Upgrades. Es gibt keine letzte Welle.\n\nDreistimmiger SID mit vier Spielstücken, die auf das Geschehen reagieren, plus Sprachsample „RASTEROID!“. Alles in einem Ladevorgang ohne Ladebilder, ohne REU; weiches Scrolling, alle acht Hardware-Sprites, eigener Zeichensatz, der Shop liegt im RAM unter BASIC. Joystick in Port 2 empfohlen, Tastatur wird unterstützt. PRG und D64, jeweils für PAL und NTSC.\n\nCode/Design: buzzwordenabled",
+  "texts": {
+    "de": "Roguelike mit Twin-Stick-Anmutung: Ein Joystick, zwei Geschütze. Das Schiff schießt selbst, der Spieler steuert den Weg durch Schwärme, sammelt Edelsteine ein (jeder bringt das nächste Level näher und etwas Geld für den Shop) und entscheidet nach jeder überstandenen Welle in der „Foundry“, einem Shop, wofür er seine Credits ausgibt: Schild kaufen, ein Teil für später sichern oder neu würfeln. Sechs Gegnerarten (u. a. Diamanten, die den Spieler jagen, Quadrate, die Schüssen ausweichen, rosa Darts, die angreifen). Zwei Waffenschächte und ein Verteidigungsplatz lassen sich ausbauen, etwa ein durchdringendes Tangent mit einem Octaring in acht Richtungen kombinieren; es gibt auch Mythic-Upgrades. Es gibt keine letzte Welle.\n\nDreistimmiger SID mit vier Spielstücken, die auf das Geschehen reagieren, plus Sprachsample „RASTEROID!“. Alles in einem Ladevorgang ohne Ladebilder, ohne REU; weiches Scrolling, alle acht Hardware-Sprites, eigener Zeichensatz, der Shop liegt im RAM unter BASIC. Joystick in Port 2 empfohlen, Tastatur wird unterstützt. PRG und D64, jeweils für PAL und NTSC.\n\nCode/Design: buzzwordenabled",
+    "en": "A roguelike with a twin-stick feel: one stick, two guns. The ship handles the shooting, the player handles the route through the swarm, collects gems (each brings the next level closer and adds some spending money) and, after every survived wave, decides in the \"Foundry\" shop what to spend credits on: buy a shield, lock a part for later or reroll. Six kinds of enemies (among them diamonds that hunt you down, squares that dodge your shots and pink darts that charge). Two gun bays and one defence slot can be upgraded, for example pairing a piercing Tangent with an eight-way Octaring; there are also Mythic upgrades. There is no final wave.\n\nThree-voice SID with four gameplay tracks that react to the action, plus a \"RASTEROID!\" speech sample. All in one load with no loading screens and no REU; smooth scrolling, all eight hardware sprites, custom character graphics, and the shop lives in the RAM under BASIC. Joystick in port 2 recommended, keyboard controls are supported. PRG and D64, for PAL and NTSC.\n\nCode/Design: buzzwordenabled"
+  },
+  "images": {
+    "ss": "images/94/9456c190f95c37f7ad921d102912e55e6128a5d5.png",
+    "sstitle": "images/f4/f40676ca9a2c4e457731c3cc78273620616894c2.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

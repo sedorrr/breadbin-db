@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "92a731069bb60ad9cd9d921c6849a309ad953757",
+  "md5": "53e820423fb8171a8fc035e3a851c13e",
+  "crc32": "ff9e24fc",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "merge64.d64"
+  ],
+  "title": "Merge 64 – The Commodore Shop",
+  "year": "2026",
+  "publisher": "Wietje",
+  "developer": "Wietje",
+  "genres": [
+    "Puzzle",
+    "Gelegenheitsspiel"
+  ],
+  "players": "1",
+  "synopsis": "Merge-Spiel um einen eigenen Commodore-Computerladen: Zwei gleiche Geräte werden zu einem besseren zusammengesetzt, vom Taschenrechner und PET bis zu den seltensten Stücken im Laden. Dazu kommen Kunden mit Bestellungen, Besucher mit Geschenkkisten und ein Museum, das es zu vervollständigen gilt. 38 Maschinen in 6 Familien; Bonusspiel „Key Rain“.\n\nSechs Musikstücke in Dual-SID-Stereo (zweiter SID bei $D420, auch $D500 und $D440; sonst komplett auf einem SID), digitalisierte Sprache, Speichern auf Diskette (F5 im Spiel, Laden im Titelbild), Englisch und Niederländisch (F1), PAL und NTSC. Joystick in Port 2 oder Cursortasten und Leertaste; Feuer nimmt auf, setzt ab oder entnimmt einer Kiste etwas, F3 Museum, F7 oder 1–6 Musik. Die Diskette muss zum Speichern in Laufwerk 8 bleiben. Musik u. a. Invention Nr. 13 von J. S. Bach in neuem Arrangement. Inoffizielles Fan-Spiel; Handbuch als PDF beim Download.\n\nCode/Design: Wietje",
+  "texts": {
+    "de": "Merge-Spiel um einen eigenen Commodore-Computerladen: Zwei gleiche Geräte werden zu einem besseren zusammengesetzt, vom Taschenrechner und PET bis zu den seltensten Stücken im Laden. Dazu kommen Kunden mit Bestellungen, Besucher mit Geschenkkisten und ein Museum, das es zu vervollständigen gilt. 38 Maschinen in 6 Familien; Bonusspiel „Key Rain“.\n\nSechs Musikstücke in Dual-SID-Stereo (zweiter SID bei $D420, auch $D500 und $D440; sonst komplett auf einem SID), digitalisierte Sprache, Speichern auf Diskette (F5 im Spiel, Laden im Titelbild), Englisch und Niederländisch (F1), PAL und NTSC. Joystick in Port 2 oder Cursortasten und Leertaste; Feuer nimmt auf, setzt ab oder entnimmt einer Kiste etwas, F3 Museum, F7 oder 1–6 Musik. Die Diskette muss zum Speichern in Laufwerk 8 bleiben. Musik u. a. Invention Nr. 13 von J. S. Bach in neuem Arrangement. Inoffizielles Fan-Spiel; Handbuch als PDF beim Download.\n\nCode/Design: Wietje",
+    "en": "A merge game about running your own Commodore computer shop: drop two identical machines together and they become one better machine, from the pocket calculator and the PET up to the rarest pieces in the shop. Customers bring orders, visitors bring boxes of gifts, and a museum is there to be completed. 38 machines in 6 families; bonus mini game \"Key Rain\".\n\nSix songs in dual-SID stereo (second SID at $D420, $D500 and $D440 also work; otherwise complete on a single SID), digitised speech, saving to disk (F5 in game, load on the title screen), English and Dutch (F1), PAL and NTSC. Joystick in port 2 or cursor keys and space bar; fire picks up, puts down or takes an item from a crate, F3 museum, F7 or 1-6 music. The disk must stay in drive 8 for saving. Music includes Invention No. 13 by J. S. Bach in a new arrangement. Unofficial fan game; manual as PDF in the download.\n\nCode/Design: Wietje"
+  },
+  "images": {
+    "ss": "images/83/83371916bc1c9fa5f55823d71ddc65eaf421ae3b.png",
+    "sstitle": "images/8b/8b458a9a470ba512084d3d59fffb6f98ee15bd34.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

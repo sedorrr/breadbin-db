@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "018036dd41fa4b33f94a9eff8996df047be7b7e1",
+  "md5": "41c37138c1b698f52181627acf7adb14",
+  "crc32": "b3586e4b",
+  "size": 37359,
+  "format": "PRG",
+  "files": [
+    "BurgerTime.prg"
+  ],
+  "title": "BurgerTime (Arcade-Umsetzung)",
+  "year": "2026",
+  "publisher": "Astarothduke",
+  "developer": "Astarothduke",
+  "genres": [
+    "Arcade",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Inoffizielle Fan-Umsetzung des Spielhallenklassikers BurgerTime (Data East, 1982) für den C64, nach Angaben des Autors von Grund auf neu entwickelt und möglichst nah am Original. Als Koch Peter Pepper klettert man über Leitern und Plattformen, läuft über die Zutaten riesiger Hamburger, damit diese nach unten fallen, und weicht Mr. Hot Dog, Mr. Egg und Mr. Pickle aus. Mit begrenztem Pfefferspray betäubt man Gegner, man kann sie unter fallenden Zutaten zerquetschen und Kettenreaktionen auslösen. Alle sechs Spielhallen-Level, Bonusgegenstände (geben Punkte und einen zusätzlichen Pfefferschuss), Attract-Modus mit Spielvorführungen, Highscore-Tabelle mit Initialen. Nach dem sechsten Level beginnt ein neuer Durchgang.\n\nZwei Schwierigkeitsgrade: EASY und ARCADE. Joystick in Port 2 (links/rechts gehen, hoch/runter Leitern, Feuer Pfeffer); PAL empfohlen. Hier die stabile Fassung 1.0.1 (PRG und D64); daneben gibt es die experimentelle Fassung 1.1.0 mit umschaltbaren Darstellungsmodi (F1–F7), auch als TAP.\n\nSpiel: Astarothduke",
+  "texts": {
+    "de": "Inoffizielle Fan-Umsetzung des Spielhallenklassikers BurgerTime (Data East, 1982) für den C64, nach Angaben des Autors von Grund auf neu entwickelt und möglichst nah am Original. Als Koch Peter Pepper klettert man über Leitern und Plattformen, läuft über die Zutaten riesiger Hamburger, damit diese nach unten fallen, und weicht Mr. Hot Dog, Mr. Egg und Mr. Pickle aus. Mit begrenztem Pfefferspray betäubt man Gegner, man kann sie unter fallenden Zutaten zerquetschen und Kettenreaktionen auslösen. Alle sechs Spielhallen-Level, Bonusgegenstände (geben Punkte und einen zusätzlichen Pfefferschuss), Attract-Modus mit Spielvorführungen, Highscore-Tabelle mit Initialen. Nach dem sechsten Level beginnt ein neuer Durchgang.\n\nZwei Schwierigkeitsgrade: EASY und ARCADE. Joystick in Port 2 (links/rechts gehen, hoch/runter Leitern, Feuer Pfeffer); PAL empfohlen. Hier die stabile Fassung 1.0.1 (PRG und D64); daneben gibt es die experimentelle Fassung 1.1.0 mit umschaltbaren Darstellungsmodi (F1–F7), auch als TAP.\n\nSpiel: Astarothduke",
+    "en": "Unofficial fan conversion of the arcade classic BurgerTime (Data East, 1982) for the C64, developed from the ground up according to the author and aiming to stay as close to the original as possible. As chef Peter Pepper you climb ladders and platforms, walk across the ingredients of giant hamburgers so they fall down, and avoid Mr. Hot Dog, Mr. Egg and Mr. Pickle. With a limited supply of pepper you stun enemies, can crush them under falling ingredients and trigger chain reactions. All six arcade levels, bonus items (points and an extra pepper shot), an attract mode with gameplay demonstrations, a high-score table with initials entry. After the sixth level a new cycle starts.\n\nTwo difficulty modes: EASY and ARCADE. Joystick in port 2 (left/right move, up/down ladders, fire pepper); PAL recommended. This is the stable version 1.0.1 (PRG and D64); there is also an experimental version 1.1.0 with switchable rendering modes (F1-F7), also available as TAP.\n\nGame: Astarothduke"
+  },
+  "images": {
+    "ss": "images/c6/c634e6d0dcbb818e58627393fa9cd653df76deb1.png",
+    "sstitle": "images/44/443e412dcb13b6195c38831c3bcc7d5e659e3265.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

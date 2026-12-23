@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c515679022a5c4a8e36cde4448c370c8cfa85083",
+  "md5": "fc26ad6f38c891b21c2f6286113b412a",
+  "crc32": "adf83390",
+  "size": 47935,
+  "format": "PRG",
+  "files": [
+    "celeste-c64-pal.prg"
+  ],
+  "title": "Celeste C64",
+  "year": "2026",
+  "publisher": "antonioab",
+  "developer": "antonioab",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des PICO-8-Spiels Celeste (Classic) für den C64. Der Spieler klettert von 100 m bis zum Gipfel bei 3100 m durch 31 Bildschirme, springt, hängt sich an Wände, springt von ihnen ab und dasht in acht Richtungen durch die Luft. Unterwegs gibt es 18 Erdbeeren (lose, hinter brüchigen Blöcken oder in Truhen, für die ein Schlüssel nötig ist), Federn, bröckelnde Blöcke, Ballons, bewegliche Wolken und Stacheln. Zähler für Tode und Zeit je Bildschirm, fallender Schnee, scrollender Abspann und ein SID-Soundtrack auf dem Titelbild.\n\nAlles läuft mit einem einzigen Feuerknopf (One-Button-Steuerung): Sprung, Wandsprung und Dash hängen von der Situation ab, in der man drückt. Daher ist es keine exakte Kopie; die Räume wurden für den C64-Bildschirm neu gezeichnet. Nur für PAL gedacht, auf NTSC läuft das Spiel etwa 20 % schneller. Joystick in Port 2 (oder Port 1, wenn man dort auf dem Titel Feuer drückt). In XC=BASIC 3 geschrieben, Sprache Englisch.\n\nVorlage: Maddy Thorson und Noel Berry · Musik: aus „First Steps“ von Lena Raine für den SID arrangiert · C64-Umsetzung: antonioabgames",
+  "texts": {
+    "de": "Umsetzung des PICO-8-Spiels Celeste (Classic) für den C64. Der Spieler klettert von 100 m bis zum Gipfel bei 3100 m durch 31 Bildschirme, springt, hängt sich an Wände, springt von ihnen ab und dasht in acht Richtungen durch die Luft. Unterwegs gibt es 18 Erdbeeren (lose, hinter brüchigen Blöcken oder in Truhen, für die ein Schlüssel nötig ist), Federn, bröckelnde Blöcke, Ballons, bewegliche Wolken und Stacheln. Zähler für Tode und Zeit je Bildschirm, fallender Schnee, scrollender Abspann und ein SID-Soundtrack auf dem Titelbild.\n\nAlles läuft mit einem einzigen Feuerknopf (One-Button-Steuerung): Sprung, Wandsprung und Dash hängen von der Situation ab, in der man drückt. Daher ist es keine exakte Kopie; die Räume wurden für den C64-Bildschirm neu gezeichnet. Nur für PAL gedacht, auf NTSC läuft das Spiel etwa 20 % schneller. Joystick in Port 2 (oder Port 1, wenn man dort auf dem Titel Feuer drückt). In XC=BASIC 3 geschrieben, Sprache Englisch.\n\nVorlage: Maddy Thorson und Noel Berry · Musik: aus „First Steps“ von Lena Raine für den SID arrangiert · C64-Umsetzung: antonioabgames",
+    "en": "A C64 adaptation of the PICO-8 game Celeste (Classic). The player climbs from 100 m to the summit at 3100 m across 31 screens, jumping, grabbing walls, wall-jumping and dashing in eight directions through the air. On the way there are 18 strawberries (loose, behind breakable blocks or in chests that need a key), springs, crumbling blocks, balloons, moving clouds and spikes. Death and time counters on every screen, falling snow, scrolling credits and a SID soundtrack on the title screen.\n\nEverything uses a single fire button (one-button control): jump, wall jump and dash depend on the situation in which the button is pressed. It is therefore not an exact copy; the rooms were redrawn for the C64 screen. Made for PAL only; on NTSC the game runs about 20% faster. Joystick in port 2 (or port 1 if fire is pressed there on the title screen). Written in XC=BASIC 3, language English.\n\nOriginal: Maddy Thorson and Noel Berry · Music: arranged for the SID from \"First Steps\" by Lena Raine · C64 adaptation: antonioabgames"
+  },
+  "images": {
+    "ss": "images/4a/4a5a285abc459b586c54c012628ce46d18809e98.png",
+    "sstitle": "images/b1/b1ade45864d4fc0a639cd5ad2603c8487adb817c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

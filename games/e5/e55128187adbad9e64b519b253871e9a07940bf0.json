@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e55128187adbad9e64b519b253871e9a07940bf0",
+  "md5": "e5b2173d9b89bc65cdf953c9636c6064",
+  "crc32": "be8d1e7a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "pennellone-pazzo.d64"
+  ],
+  "title": "Pennellone Pazzo",
+  "year": "2026",
+  "publisher": "demoroby71",
+  "developer": "Demoroby71",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler ist ein Pinsel und soll alle Wege eines Labyrinths streichen. Hinter ihm färbt sich die Straße ein; ist die ganze Farbe verteilt, beginnt der nächste Level mit einer neuen Farbe. Zwei Fische jagen den Pinsel, jede Berührung kostet einen von fünf Pinseln (ein Extra-Pinsel je 10.000 Punkte). Zur Verteidigung lassen sich die Straßenwalzen in der Labyrinthmitte auf die Gegner zuschieben und quetschen Fische (500 Punkte); die Fische kehren nach einigen Sekunden aus ihren Käfigen zurück. Katze, Maus, ein Vögelchen und ein Rad, das vom geparkten Auto rollt, verschmutzen die frische Farbe und geben 1.000 Punkte, wenn man sie erwischt.\n\nSteuerung per Joystick in Port 2 (Feuer zum Starten) oder Tastatur (WASD, IJKL oder Cursortasten, Leertaste/Return zum Starten). Dem Paket liegt eine Anleitung auf Italienisch und Englisch bei. Spiel im Stil der Spielhallenklassiker der 1980er. Fassungen: D64 und PRG.",
+  "texts": {
+    "de": "Der Spieler ist ein Pinsel und soll alle Wege eines Labyrinths streichen. Hinter ihm färbt sich die Straße ein; ist die ganze Farbe verteilt, beginnt der nächste Level mit einer neuen Farbe. Zwei Fische jagen den Pinsel, jede Berührung kostet einen von fünf Pinseln (ein Extra-Pinsel je 10.000 Punkte). Zur Verteidigung lassen sich die Straßenwalzen in der Labyrinthmitte auf die Gegner zuschieben und quetschen Fische (500 Punkte); die Fische kehren nach einigen Sekunden aus ihren Käfigen zurück. Katze, Maus, ein Vögelchen und ein Rad, das vom geparkten Auto rollt, verschmutzen die frische Farbe und geben 1.000 Punkte, wenn man sie erwischt.\n\nSteuerung per Joystick in Port 2 (Feuer zum Starten) oder Tastatur (WASD, IJKL oder Cursortasten, Leertaste/Return zum Starten). Dem Paket liegt eine Anleitung auf Italienisch und Englisch bei. Spiel im Stil der Spielhallenklassiker der 1980er. Fassungen: D64 und PRG.",
+    "en": "The player is a paintbrush that has to paint every road of a maze. The road is coloured behind the brush; once all paint is laid, the next level starts with a new colour. Two fish chase the brush, and each touch costs one of five brushes (an extra brush for every 10,000 points). For defence, the steamrollers in the middle of the maze can be pushed toward the enemies and squash fish (500 points); the fish return from their cages after a few seconds. A cat, a mouse, a little bird and a wheel that rolls off a parked car dirty the fresh paint and are worth 1,000 points if caught.\n\nControlled with a joystick in port 2 (fire to start) or the keyboard (WASD, IJKL or cursor keys, Space/Return to start). The package includes a manual in Italian and English. A game in the style of 1980s arcade classics. Versions: D64 and PRG."
+  },
+  "images": {
+    "ss": "images/85/852ec47dc4c66a43b2999a8119dafd183b79cfb1.png",
+    "sstitle": "images/96/96852eb8a2efeb22b10fc9e1339e8d23d74c5976.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

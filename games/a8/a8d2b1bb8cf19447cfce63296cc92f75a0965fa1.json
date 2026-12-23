@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a8d2b1bb8cf19447cfce63296cc92f75a0965fa1",
+  "md5": "bfdaaf51f30fbc4f2279f9b2684b234d",
+  "crc32": "a3c7e50b",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "StreetSportsPogo.d64"
+  ],
+  "title": "Street Sports Pogo",
+  "year": "2026",
+  "publisher": "3DBigBoxGames",
+  "developer": "jmin",
+  "genres": [
+    "Sport",
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Pogo-Wettbewerb im Stil der Epyx-Reihe „Street Sports“ (als Hommage): Die „Pixel Punx“ jmin, Goerp und LDX#40 treten mit Pogostäben in einer Weitsprung-Disziplin gegeneinander an. Ein Sprung hat drei Phasen: In der Vorbereitung baut man durch schnelles Hin-und-her-Bewegen des Joysticks (links/rechts) Sprungkraft auf, dann stellt man mit dem Feuerknopf den Abflugwinkel ein (ideal sind 45° laut Anzeige), und bei der Landung müssen Anweisungen sofort mit Joystick links/rechts oder Feuer ausgeführt werden, sonst landet die Figur mit dem Gesicht auf der Straße. Jede der drei Figuren hat eigene Eigenschaften. Lokaler Mehrspieler möglich.\n\nAuf der Diskette befindet sich außerdem der 1:30 Minuten lange PETSCII-Kurzfilm „Bouncy Pogo Tales“ als Prolog. Der Download enthält zudem Handbuch und Schachtel als PDF. Freies Spiel, das nicht verkauft werden soll. Datei vom 12. Mai 2026, im Dezember 2026 auf itch.io eingestellt.\n\nSpiel, Handbuch, Webseite: jmin · Zusätzliches Konzept, Test: Goerp · Test: LDX#40 · Musik: Flotsam · Kurzfilm: Story/Code/Grafik jmin, Musik Kai the King",
+  "texts": {
+    "de": "Pogo-Wettbewerb im Stil der Epyx-Reihe „Street Sports“ (als Hommage): Die „Pixel Punx“ jmin, Goerp und LDX#40 treten mit Pogostäben in einer Weitsprung-Disziplin gegeneinander an. Ein Sprung hat drei Phasen: In der Vorbereitung baut man durch schnelles Hin-und-her-Bewegen des Joysticks (links/rechts) Sprungkraft auf, dann stellt man mit dem Feuerknopf den Abflugwinkel ein (ideal sind 45° laut Anzeige), und bei der Landung müssen Anweisungen sofort mit Joystick links/rechts oder Feuer ausgeführt werden, sonst landet die Figur mit dem Gesicht auf der Straße. Jede der drei Figuren hat eigene Eigenschaften. Lokaler Mehrspieler möglich.\n\nAuf der Diskette befindet sich außerdem der 1:30 Minuten lange PETSCII-Kurzfilm „Bouncy Pogo Tales“ als Prolog. Der Download enthält zudem Handbuch und Schachtel als PDF. Freies Spiel, das nicht verkauft werden soll. Datei vom 12. Mai 2026, im Dezember 2026 auf itch.io eingestellt.\n\nSpiel, Handbuch, Webseite: jmin · Zusätzliches Konzept, Test: Goerp · Test: LDX#40 · Musik: Flotsam · Kurzfilm: Story/Code/Grafik jmin, Musik Kai the King",
+    "en": "Pogo competition in the style of Epyx's \"Street Sports\" series (as a tribute): the \"Pixel Punx\" jmin, Goerp and LDX#40 compete on pogo sticks in a long-jump discipline. A jump has three phases: in the preparation you build jumping power by wiggling the joystick left and right, then you set the take-off angle with the fire button (the ideal is 45° according to the meter), and on landing you must carry out the displayed commands instantly with joystick left/right or fire, or the figure lands face first on the street. Each of the three characters has its own traits. Local multiplayer is possible.\n\nThe disk also holds the 1:30 minute PETSCII short film \"Bouncy Pogo Tales\" as a prologue. The download additionally contains the manual and the box as PDFs. Free game not meant to be sold. File dated 12 May 2026, listed on itch.io in December 2026.\n\nGame, manual, website: jmin · Additional concept, testing: Goerp · Testing: LDX#40 · Music: Flotsam · Short film: story/code/graphics jmin, music Kai the King"
+  },
+  "images": {
+    "ss": "images/68/686823cf83860c18f0e307e90b74cbc65b753f1b.png",
+    "sstitle": "images/f4/f4ec895161f06c9dc2dac191936899c23d7e2e9e.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

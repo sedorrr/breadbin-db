@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d249d2f23697a14ff346bd75108793be929fa680",
+  "md5": "9c45254ca2c94733725c3e220c062749",
+  "crc32": "5f8dd4b8",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Voidstrike64-v1.1.d64"
+  ],
+  "title": "Voidstrike 64",
+  "year": "2026",
+  "publisher": "Nelix",
+  "developer": "Nelix",
+  "genres": [
+    "Shoot'em Up / Vertikal",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Vertikal scrollendes Shoot'em-Up, eine Umsetzung des Android-Spiels Voidstrike, von Grund auf in 6502-Assembler geschrieben. Es gibt vier Welten zu je fünf Leveln, am Ende jeder Welt wartet ein Mutterschiff. Nach der vierten Welt beginnt das Spiel von vorn, mit schnellerem Feuer, mehr Gegnern, längeren Abschnitten, härteren Bossen und neuen Farben. Jeder Level hat eine Aufgabe (eine Zahl Schiffe abschießen, Münzen sammeln, eine Abschussserie aufbauen oder keinen Schaden nehmen), die Bonusmünzen bringt; zwischen den Leveln kauft man dafür Kanone, Panzerung, Rumpf, Schnellfeuer, Schilde und Extraschiffe. Verliert man ein Schiff, gehen alle Verbesserungen verloren.\n\nSteuerung per Joystick in Port 1 oder 2 oder per Tastatur (W, A, S, D, Leertaste); B oder Return zündet die Smartbombe, M schaltet die Musik um. Fassung 1.1 als Diskette mit Schnelllader (`LOAD\"*\",8,1`); auf der Seite liegt außerdem eine PRG-Datei.",
+  "texts": {
+    "de": "Vertikal scrollendes Shoot'em-Up, eine Umsetzung des Android-Spiels Voidstrike, von Grund auf in 6502-Assembler geschrieben. Es gibt vier Welten zu je fünf Leveln, am Ende jeder Welt wartet ein Mutterschiff. Nach der vierten Welt beginnt das Spiel von vorn, mit schnellerem Feuer, mehr Gegnern, längeren Abschnitten, härteren Bossen und neuen Farben. Jeder Level hat eine Aufgabe (eine Zahl Schiffe abschießen, Münzen sammeln, eine Abschussserie aufbauen oder keinen Schaden nehmen), die Bonusmünzen bringt; zwischen den Leveln kauft man dafür Kanone, Panzerung, Rumpf, Schnellfeuer, Schilde und Extraschiffe. Verliert man ein Schiff, gehen alle Verbesserungen verloren.\n\nSteuerung per Joystick in Port 1 oder 2 oder per Tastatur (W, A, S, D, Leertaste); B oder Return zündet die Smartbombe, M schaltet die Musik um. Fassung 1.1 als Diskette mit Schnelllader (`LOAD\"*\",8,1`); auf der Seite liegt außerdem eine PRG-Datei.",
+    "en": "A vertically scrolling shoot'em up, a port of the Android game Voidstrike, written from scratch in 6502 assembly. There are four worlds of five levels each, with a mothership waiting at the end of every world. After world four the game loops, with faster fire, more enemies, longer stages, tougher bosses and new colours. Every level has a mission (destroy a number of ships, collect coins, build a kill chain or take no damage) that pays bonus coins, which are spent between levels on cannon, armour, hull, rapid fire, shields and extra ships. Losing a ship loses all upgrades.\n\nControlled by joystick in port 1 or 2 or by keyboard (W, A, S, D, Space); B or Return fires the smart bomb, M toggles the music. Version 1.1 as a disk with a fast loader (`LOAD\"*\",8,1`); the page also offers a PRG file."
+  },
+  "images": {
+    "ss": "images/4e/4e72ca0cd3608ef8711b761f44ecce0b3117bbff.png",
+    "sstitle": "images/f3/f3a14b078ae620796688464bafe848d25e1fad31.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

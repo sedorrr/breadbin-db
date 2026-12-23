@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "32f57bcf8c2814ea9590457af790381010a5c769",
+  "md5": "ddd00591af1828525ba725fa8af67dd2",
+  "crc32": "71a7bd9c",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "lillo.d64"
+  ],
+  "title": "Lillo – La Cavalletta Veloce",
+  "year": "2026",
+  "publisher": "LamantiaMassimo",
+  "developer": "Massimo Lamantia",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Originelles Plattformspiel: Lillo, eine Heuschrecke in Turnschuhen, durchläuft 16 sehr lange Strecken, um am Ende endlich in den Winterschlaf zu gehen. Jedes Level ist 768 Spalten (rund 19 Bildschirme) lang, zusammen fast 307 Bildschirme, und das ganze Spiel passt in eine Datei von nur 25.669 Byte. Dazu dient die Bänder-Idee des Autors: Der Bildschirm ist in waagerechte Bänder (Himmel, Gegner, Hindernisse, Boden) geteilt, jedes Band hat einen Katalog von bis zu 256 Teilen, und die Karte speichert nur 4 Byte je Spalte; der C64 baut die Landschaft beim Laufen auf.\n\nLevel: Wiese und Dorf, Sonnenuntergang und Höhlen, Strand, Wüste, Sumpf, Mine, Stadtdächer, Vulkan, Dschungel, Burg, Sturm, verschneite Nacht, Mond, Herbstwald, Eis und Kristalle, Endburg. 4 Bosse, die verfolgen und angreifen (Level 4, 8, 13, 16). Gegner: Käfer, Schnecken, Bienen, springende Frösche, Spinnen sowie rote Igel, auf die man nicht springen darf. Tautropfen (50 Punkte), je Level ein geheimer goldener Stern (500 Punkte), Sprungfedern und Checkpoints; 5 Leben, ein Extraleben alle 130 Tropfen oder für einen besiegten Boss. Weiches Scrolling, SID-Musik und -Effekte; die Kamera läuft nur vorwärts. Geheimmenü im Titelbild: 1975 tippen, um alle 16 Level anzuwählen.\n\nTexte auf Italienisch oder Englisch (Titelbild links/rechts). Joystick in beiden Ports (links/rechts laufen, Feuer springen, länger halten für höhere Sprünge) oder Tastatur (A/D oder Z/X, springen mit Leertaste, W, Return, K, L oder Shift+Cursor unten). PAL empfohlen, NTSC nicht garantiert. ZIP mit PRG und D64; Anleitung auf Italienisch und Englisch.\n\nIdee der Bänder, Design, Regie: Massimo Lamantia",
+  "texts": {
+    "de": "Originelles Plattformspiel: Lillo, eine Heuschrecke in Turnschuhen, durchläuft 16 sehr lange Strecken, um am Ende endlich in den Winterschlaf zu gehen. Jedes Level ist 768 Spalten (rund 19 Bildschirme) lang, zusammen fast 307 Bildschirme, und das ganze Spiel passt in eine Datei von nur 25.669 Byte. Dazu dient die Bänder-Idee des Autors: Der Bildschirm ist in waagerechte Bänder (Himmel, Gegner, Hindernisse, Boden) geteilt, jedes Band hat einen Katalog von bis zu 256 Teilen, und die Karte speichert nur 4 Byte je Spalte; der C64 baut die Landschaft beim Laufen auf.\n\nLevel: Wiese und Dorf, Sonnenuntergang und Höhlen, Strand, Wüste, Sumpf, Mine, Stadtdächer, Vulkan, Dschungel, Burg, Sturm, verschneite Nacht, Mond, Herbstwald, Eis und Kristalle, Endburg. 4 Bosse, die verfolgen und angreifen (Level 4, 8, 13, 16). Gegner: Käfer, Schnecken, Bienen, springende Frösche, Spinnen sowie rote Igel, auf die man nicht springen darf. Tautropfen (50 Punkte), je Level ein geheimer goldener Stern (500 Punkte), Sprungfedern und Checkpoints; 5 Leben, ein Extraleben alle 130 Tropfen oder für einen besiegten Boss. Weiches Scrolling, SID-Musik und -Effekte; die Kamera läuft nur vorwärts. Geheimmenü im Titelbild: 1975 tippen, um alle 16 Level anzuwählen.\n\nTexte auf Italienisch oder Englisch (Titelbild links/rechts). Joystick in beiden Ports (links/rechts laufen, Feuer springen, länger halten für höhere Sprünge) oder Tastatur (A/D oder Z/X, springen mit Leertaste, W, Return, K, L oder Shift+Cursor unten). PAL empfohlen, NTSC nicht garantiert. ZIP mit PRG und D64; Anleitung auf Italienisch und Englisch.\n\nIdee der Bänder, Design, Regie: Massimo Lamantia",
+    "en": "Original platform game: Lillo, a grasshopper in sneakers, runs through 16 very long roads to finally go into hibernation at the end. Each level is 768 columns (about 19 screens) long, almost 307 screens in total, and the whole game fits in a file of only 25,669 bytes. This is achieved by the author's bands idea: the screen is divided into horizontal bands (sky, enemies, obstacles, ground), each band has a catalogue of up to 256 pieces and the map stores only 4 bytes per column; the C64 builds the landscape as Lillo runs.\n\nLevels: meadow and village, sunset and caves, beach, desert, swamp, mine, city rooftops, volcano, jungle, castle, storm, snowy night, moon, autumn woods, ice and crystals, final castle. 4 bosses that chase and charge (levels 4, 8, 13, 16). Enemies: beetles, snails, bees, jumping frogs, spiders and red hedgehogs that must not be stomped. Dew drops (50 points), one secret golden star per level (500 points), springs and checkpoints; 5 lives, an extra life every 130 drops or for beating a boss. Smooth scrolling, SID music and effects; the camera only moves forward. Secret menu on the title screen: type 1975 to try all 16 levels.\n\nTexts in Italian or English (left/right on the title screen). Joystick in either port (left/right run, fire jump, hold longer for higher jumps) or keyboard (A/D or Z/X, jump with Space, W, Return, K, L or Shift+Cursor down). PAL recommended, NTSC not guaranteed. ZIP with PRG and D64; instructions in Italian and English.\n\nBands idea, design, direction: Massimo Lamantia"
+  },
+  "images": {
+    "ss": "images/a7/a795c0e08cbf3b0140067b6dfbd7378614585592.png",
+    "sstitle": "images/1b/1b5eee07ca6937ca40474e71ebdddc1da1a41294.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

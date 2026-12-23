@@ -9,9 +9,9 @@
     "Gruds_in_Space_EasyFlash.crt"
   ],
   "title": "Gruds in Space (EasyFlash)",
-  "year": "2026",
-  "publisher": "Binary Legends",
-  "developer": "Sirius Software (Vorlage, 1983: Chuck Sommerville, Joseph Dudar)",
+  "year": "1983",
+  "publisher": "Sirius Software",
+  "developer": "Sirius Software (Chuck Sommerville, Joseph Dudar)",
   "genres": [
     "Abenteuer"
   ],
@@ -30,6 +30,12 @@
       "by": "Breadbin",
       "contribution": 48,
       "action": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "changed"
     }
   ]
 }

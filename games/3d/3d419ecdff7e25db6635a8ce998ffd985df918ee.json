@@ -6,7 +6,8 @@
   "size": 10020,
   "format": "PRG",
   "files": [
-    "myst64reu-0.93.prg"
+    "myst64reu-0.93.prg",
+    "Myst_64REU_3d419ecd.prg"
   ],
   "title": "Myst 64REU",
   "year": "2026",
@@ -25,6 +26,9 @@
     "ss": "images/9a/9a72a523a6c2af8dcc89ce7e3b1691d5dcbe81ee.png",
     "sstitle": "images/4e/4e51ea571186e9b2b48e707340485d4afd3006e1.png"
   },
+  "requires": [
+    "reu16m"
+  ],
   "history": [
     {
       "date": "2026-11-21",
@@ -36,6 +40,12 @@
       "date": "2026-11-22",
       "by": "Breadbin",
       "contribution": 22,
+      "action": "changed"
+    },
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
       "action": "changed"
     }
   ]

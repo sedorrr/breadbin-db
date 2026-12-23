@@ -9,9 +9,9 @@
     "Iron_Lord_German_EasyFlash.crt"
   ],
   "title": "Iron Lord (EasyFlash)",
-  "year": "2026",
-  "publisher": "Binary Legends",
-  "developer": "Ubi Soft (Vorlage, 1989)",
+  "year": "1989",
+  "publisher": "Ubi Soft",
+  "developer": "Ubi Soft",
   "genres": [
     "Action / Abenteuer",
     "Strategie"
@@ -32,6 +32,12 @@
       "by": "Breadbin",
       "contribution": 39,
       "action": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "changed"
     }
   ]
 }

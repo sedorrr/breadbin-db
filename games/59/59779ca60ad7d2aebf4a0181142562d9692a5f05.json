@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "59779ca60ad7d2aebf4a0181142562d9692a5f05",
+  "md5": "1f61f236f9399c5cc35ea45980de23fc",
+  "crc32": "f3745e84",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "charlie_browns_abcs_flt.d64"
+  ],
+  "title": "Charlie Brown's ABC's +D",
+  "year": "1984",
+  "publisher": "Random House",
+  "developer": "Richard Mann",
+  "genres": [
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Lernspiel für Kinder nach den Peanuts-Figuren (Charlie Brown), das das Alphabet und die Lage der Buchstaben auf der Tastatur vermittelt; gedacht für Kinder von etwa vier bis sieben Jahren. Auf der Diskette liegt je Buchstabe eine eigene Datei. Die C64-Fassung ist für NTSC-Rechner (Nordamerika) gedacht.\n\nCrack von Fairlight vom 20. Dezember 2026 (D64 und EasyFlash-Modul), einseitig: Crack, Docs und Test von Bacchus, Hilfe Mnemonic, mit dem Fairlight-Intro; Kennung +D. Der Cracker berichtet, das Spiel lade gepackte Dateien und entpacke sie im Speicher; durch eine Optimierung des Farbspeichers der Dateien und den Packer Dali für die Level sei etwa 100 Blöcke Platz frei geworden, so dass die Fassung auf eine Diskettenseite passt.",
+  "texts": {
+    "de": "Lernspiel für Kinder nach den Peanuts-Figuren (Charlie Brown), das das Alphabet und die Lage der Buchstaben auf der Tastatur vermittelt; gedacht für Kinder von etwa vier bis sieben Jahren. Auf der Diskette liegt je Buchstabe eine eigene Datei. Die C64-Fassung ist für NTSC-Rechner (Nordamerika) gedacht.\n\nCrack von Fairlight vom 20. Dezember 2026 (D64 und EasyFlash-Modul), einseitig: Crack, Docs und Test von Bacchus, Hilfe Mnemonic, mit dem Fairlight-Intro; Kennung +D. Der Cracker berichtet, das Spiel lade gepackte Dateien und entpacke sie im Speicher; durch eine Optimierung des Farbspeichers der Dateien und den Packer Dali für die Level sei etwa 100 Blöcke Platz frei geworden, so dass die Fassung auf eine Diskettenseite passt.",
+    "en": "An educational game for children based on the Peanuts characters (Charlie Brown) that teaches the alphabet and where the letters are on the keyboard; meant for children of about four to seven. The disk holds a separate file for each letter. The C64 version was made for NTSC machines (North America).\n\nCrack by Fairlight from 20 December 2026 (D64 and EasyFlash cartridge), single-sided: crack, docs and test by Bacchus, help Mnemonic, with the Fairlight intro; tag +D. The cracker states that the game loads packed files and unpacks them in memory; by optimising the colour memory of the files and using Dali as the packer for the levels, about 100 blocks became free, so it fits one disk side."
+  },
+  "images": {
+    "ss": "images/b8/b84cec3ac10ca1607247207243ccaf92105fdbaf.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "58501b2e47fe1a15b41726414f4d66f0dd76a9a1",
+  "md5": "e46a843fd9d5a9c54b7f08ef75b2eba7",
+  "crc32": "2b241130",
+  "size": 295552,
+  "format": "CRT",
+  "files": [
+    "Knights_Quest_C64.crt"
+  ],
+  "title": "Knight's Quest 64",
+  "year": "2026",
+  "publisher": "Ricky Derocher (Binary Legends)",
+  "developer": "Ricky Derocher",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "C64-Umsetzung eines C128-Rollenspiels von Jon Mattson, das 1991 in Loadstar 128 #12 erschienen ist. Gegenüber dem Original wurde der Zwei-Spieler-Modus gestrichen, weil der 80-Spalten-Bildschirm mit geteilter Ansicht nicht in die 40 Spalten des C64 passt. Neu sind eine Questübersicht im Optionsmenü und die Möglichkeit, die Reisemüdigkeit abzuschalten, die das Spiel sonst zu einer Folge aus kurzen Wegen und Rasten macht. Weil das Original die 128 KB des C128 komplett im Speicher hielt, greift die C64-Fassung beim Spielen auf die Diskette zu; eine REU ab 128 KB wird automatisch erkannt und kann das Spiel vorab laden. Mit dem EasyFlash-Modul entfällt der Diskettenzugriff ganz, auch Spielstände liegen dann im Modul.\n\nFassungen: D64, D81 sowie zwei EasyFlash-Module (eines mit Streaming für das längere Intro-Lied, eines ohne; bei Problemen die Fassung ohne Streaming verwenden). Anleitungen liegen auf Diskette und Modul bei.\n\nOriginal: Jon Mattson · C64-Umsetzung: Ricky Derocher",
+  "texts": {
+    "de": "C64-Umsetzung eines C128-Rollenspiels von Jon Mattson, das 1991 in Loadstar 128 #12 erschienen ist. Gegenüber dem Original wurde der Zwei-Spieler-Modus gestrichen, weil der 80-Spalten-Bildschirm mit geteilter Ansicht nicht in die 40 Spalten des C64 passt. Neu sind eine Questübersicht im Optionsmenü und die Möglichkeit, die Reisemüdigkeit abzuschalten, die das Spiel sonst zu einer Folge aus kurzen Wegen und Rasten macht. Weil das Original die 128 KB des C128 komplett im Speicher hielt, greift die C64-Fassung beim Spielen auf die Diskette zu; eine REU ab 128 KB wird automatisch erkannt und kann das Spiel vorab laden. Mit dem EasyFlash-Modul entfällt der Diskettenzugriff ganz, auch Spielstände liegen dann im Modul.\n\nFassungen: D64, D81 sowie zwei EasyFlash-Module (eines mit Streaming für das längere Intro-Lied, eines ohne; bei Problemen die Fassung ohne Streaming verwenden). Anleitungen liegen auf Diskette und Modul bei.\n\nOriginal: Jon Mattson · C64-Umsetzung: Ricky Derocher",
+    "en": "A C64 conversion of a C128 role-playing game by Jon Mattson, originally published in Loadstar 128 #12 in 1991. Compared with the original, two-player support was dropped because the 80-column split-screen mode does not fit the C64's 40 columns. New are quest information in the options menu and an option to turn off travel fatigue, which otherwise turns the game into a routine of short moves and rests. Because the original kept the full 128 KB of the C128 in memory, the C64 version needs disk access during play; a REU of 128 KB or more is detected automatically and can pre-load the game. With the EasyFlash cartridge no disk access is needed at all, and saved games are kept on the cartridge too.\n\nVersions: D64, D81 and two EasyFlash cartridges (one with streaming for the longer intro song, one without; use the non-streaming one if there are problems). Documentation is included on disk and cartridge.\n\nOriginal: Jon Mattson · C64 conversion: Ricky Derocher"
+  },
+  "images": {
+    "sstitle": "images/fd/fdd0a95cf37b2c745f37e22540bd29d7c1d17693.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

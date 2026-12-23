@@ -9,8 +9,8 @@
     "Dallas_Quest.crt"
   ],
   "title": "The Dallas Quest (EasyFlash)",
-  "year": "2026",
-  "publisher": "rickyderocher",
+  "year": "1984",
+  "publisher": "Datasoft",
   "developer": "Datasoft",
   "genres": [
     "Abenteuer / Text"
@@ -31,6 +31,12 @@
       "by": "Breadbin",
       "contribution": 39,
       "action": "added"
+    },
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "changed"
     }
   ]
 }

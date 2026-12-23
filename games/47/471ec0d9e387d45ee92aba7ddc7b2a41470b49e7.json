@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "471ec0d9e387d45ee92aba7ddc7b2a41470b49e7",
+  "md5": "0dafb7110ae552573e79bdcd17c68f53",
+  "crc32": "413f3e63",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "commodoku.d64"
+  ],
+  "title": "Commodoku",
+  "year": "2026",
+  "publisher": "Wietje",
+  "developer": "Wietje",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Logikrätsel: In jeder Zeile, jeder Spalte und jedem Farbbereich des Gitters muss genau ein „Kompie“ (das kleine Computer-Maskottchen) stehen, und Kompies dürfen sich nie berühren, auch nicht diagonal. Es gibt 7500 am Rechner erzeugte und geprüfte Rätsel mit genau einer Lösung, die sich ohne Raten lösen lässt; die Gitter wachsen von 5×5 bis 9×9. Pro Rätsel gibt es 3 Leben, Kreuze für Notizen und optional automatische Kreuze. Bei Hilfebedarf beantwortet man eine von 50 Commodore-Quizfragen, dann setzt sich ein Kompie selbst.\n\nAnimiertes Startbild und Titelbild mit blinzelndem Kompie, Chiptune-Musik in Mono oder Dual-SID (zweiter SID wird automatisch gefunden: $D420, $D440, $D500, $D600, $D700, $DE00, $DF00), Englisch und Niederländisch (F7), Tastatur oder Joystick (Port 1 oder 2), farbiger Rahmenbalken am Cursor. Die D64 enthält das volle Spiel (Rätsel werden blockweise zu je 100 nachgeladen, die Diskette muss im Laufwerk bleiben); das PRG enthält nur die ersten 1100 Rätsel. Für PAL gebaut; Handbuch (EN/NL) als PDF beim Download. Inoffizielles Fan-Spiel.\n\nCode/Design: Wietje",
+  "texts": {
+    "de": "Logikrätsel: In jeder Zeile, jeder Spalte und jedem Farbbereich des Gitters muss genau ein „Kompie“ (das kleine Computer-Maskottchen) stehen, und Kompies dürfen sich nie berühren, auch nicht diagonal. Es gibt 7500 am Rechner erzeugte und geprüfte Rätsel mit genau einer Lösung, die sich ohne Raten lösen lässt; die Gitter wachsen von 5×5 bis 9×9. Pro Rätsel gibt es 3 Leben, Kreuze für Notizen und optional automatische Kreuze. Bei Hilfebedarf beantwortet man eine von 50 Commodore-Quizfragen, dann setzt sich ein Kompie selbst.\n\nAnimiertes Startbild und Titelbild mit blinzelndem Kompie, Chiptune-Musik in Mono oder Dual-SID (zweiter SID wird automatisch gefunden: $D420, $D440, $D500, $D600, $D700, $DE00, $DF00), Englisch und Niederländisch (F7), Tastatur oder Joystick (Port 1 oder 2), farbiger Rahmenbalken am Cursor. Die D64 enthält das volle Spiel (Rätsel werden blockweise zu je 100 nachgeladen, die Diskette muss im Laufwerk bleiben); das PRG enthält nur die ersten 1100 Rätsel. Für PAL gebaut; Handbuch (EN/NL) als PDF beim Download. Inoffizielles Fan-Spiel.\n\nCode/Design: Wietje",
+    "en": "Logic puzzle: every row, every column and every colour area of the grid must contain exactly one \"Kompie\" (the little computer mascot), and Kompies may never touch, not even diagonally. There are 7,500 computer-generated and checked puzzles, each with exactly one solution reachable by logic alone; the grids grow from 5×5 to 9×9. Each puzzle gives 3 lives, crosses for notes and optional auto-crosses. If stuck, you answer one of 50 Commodore questions and a Kompie places itself on the board.\n\nAnimated start-up picture and a title screen with a blinking Kompie, chiptune music in mono or dual SID (a second SID is detected automatically at $D420, $D440, $D500, $D600, $D700, $DE00 or $DF00), English and Dutch (F7), keyboard or joystick (port 1 or 2), a coloured border bar that follows the cursor. The D64 holds the full game (puzzles are loaded in blocks of 100, so the disk must stay in the drive); the PRG contains only the first 1,100 puzzles. Built for PAL; manual (EN/NL) as PDF in the download. Unofficial fan game.\n\nCode/Design: Wietje"
+  },
+  "images": {
+    "ss": "images/a4/a4a15c9e4e5aa28bd071c0e388546b8a6777f1fd.png",
+    "sstitle": "images/ff/fff268d0d9a241108cc52c79b81e347e934a9fa3.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0579837c06f7b69781dac799df54c368e0134c4c",
+  "md5": "f7dec8f0e66e96e495b0ad7deb65b2a3",
+  "crc32": "5d06fd33",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Umi 30th Anniversary PAL.d64"
+  ],
+  "title": "Umi 30th Anniversary",
+  "year": "2026",
+  "publisher": "KabutoCoder",
+  "developer": "KabutoCoder",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "C64-Fassung zum 30. Jahrestag eines Windows-PC-Spiels von 1996. Umi soll vier Freunde befreien, deren Welten in Dunkelheit versunken sind. Dazu gibt es vier Abschnitte (Dschungel, Eis, Bauernhof, Strand) mit je sechs Leveln; jeder Abschnitt ist ein eigenes Arcade-Spiel: Im Dschungel sammelt Umi im Fluganzug je Level acht Buchstabenkisten und weicht Gegnern aus, in der Eiswelt schwebt Umi an Ballons zum Schlitten am Bildschirmende, auf dem Bauernhof beschützt ein Raumpanzer Figuren tragende Wesen vor UFOs, am Strand rettet Umi in einem Rettungsboot hypnotisierte Taucher. Sind die Welten freigeschaltet, kann man jederzeit zu ihnen zurückkehren. Im Weltenmenü steckt ein Easter Egg für die Funktionstasten.\n\nSteuerung per Joystick; Texte auf Englisch und Spanisch. Auf der Seite liegen eine PAL- und eine NTSC-Fassung; hier ist die PAL-Diskette.\n\nCode: KabutoCoder · Mitarbeit: Adrián Bonnette, José Manuel Fernández (Spidey-Metodologic), Pedro Urán, Hernán „H“ Beroldo",
+  "texts": {
+    "de": "C64-Fassung zum 30. Jahrestag eines Windows-PC-Spiels von 1996. Umi soll vier Freunde befreien, deren Welten in Dunkelheit versunken sind. Dazu gibt es vier Abschnitte (Dschungel, Eis, Bauernhof, Strand) mit je sechs Leveln; jeder Abschnitt ist ein eigenes Arcade-Spiel: Im Dschungel sammelt Umi im Fluganzug je Level acht Buchstabenkisten und weicht Gegnern aus, in der Eiswelt schwebt Umi an Ballons zum Schlitten am Bildschirmende, auf dem Bauernhof beschützt ein Raumpanzer Figuren tragende Wesen vor UFOs, am Strand rettet Umi in einem Rettungsboot hypnotisierte Taucher. Sind die Welten freigeschaltet, kann man jederzeit zu ihnen zurückkehren. Im Weltenmenü steckt ein Easter Egg für die Funktionstasten.\n\nSteuerung per Joystick; Texte auf Englisch und Spanisch. Auf der Seite liegen eine PAL- und eine NTSC-Fassung; hier ist die PAL-Diskette.\n\nCode: KabutoCoder · Mitarbeit: Adrián Bonnette, José Manuel Fernández (Spidey-Metodologic), Pedro Urán, Hernán „H“ Beroldo",
+    "en": "A C64 version made for the 30th anniversary of a 1996 Windows PC game. Umi has to free four friends whose worlds have fallen into darkness. There are four stages (jungle, ice, farm, beach) of six levels each, and every stage is its own arcade game: in the jungle Umi collects eight letter boxes per level in a flying suit while dodging enemies; in the ice world Umi descends on balloons toward a sledge at the end of the screen; on the farm a space tank protects creatures carrying shapes from UFOs; on the beach a lifeboat rescues hypnotised divers. Once unlocked, the worlds can be revisited at any time. The worlds menu hides an Easter egg for the function keys.\n\nJoystick control; texts in English and Spanish. The page offers a PAL and an NTSC disk; this is the PAL disk.\n\nCode: KabutoCoder · Collaborators: Adrián Bonnette, José Manuel Fernández (Spidey-Metodologic), Pedro Urán, Hernán \"H\" Beroldo"
+  },
+  "images": {
+    "ss": "images/25/254cc379f032d1b889267b326a875249f0c2943f.png",
+    "sstitle": "images/3e/3e41ad6eca6be953f7f7f3e9a7bda794c8ca4956.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}

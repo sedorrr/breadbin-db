@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "e4bc6b0f81a48d955a6933ce55f7ae49afc67864",
+  "md5": "ca7be277b8896c26080ab99e2aaf81a1",
+  "crc32": "677d199b",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "traz_flt.d64"
+  ],
+  "title": "Traz +3DHF",
+  "year": "1988",
+  "publisher": "Cascade Games",
+  "genres": [
+    "Action / Breakout Spiele",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "TRAZ („Transformable Arcade Zone“) ist ein Breakout-Spiel: Mit Schlägern lenkt man einen Ball in Steine. Der Kniff ist, dass sich die Schlägeranordnung von Level zu Level ändert; mal gibt es einen oben und einen unten, mal links und rechts, mal vier. Dazu kommen unzerstörbare Blöcke, Gegnergeneratoren und Glasbrecher, die den Ball ablenken. Es gibt 64 Level und einen Level-Editor; nach einem Level wählt man den nächsten auf einem 8×8-Raster. Zwei Spieler können gleichzeitig spielen (rote und blaue Schläger, die Farben wechseln zufällig). Hintergründe sind teils farbig und scrollend.\n\nCrack von Fairlight vom 14. Dezember 2026 (D64 und EasyFlash-Modul) mit Trainer, NTSC-Fix, Docs und Test von Bacchus, Hilfe Mnemonic, mit dem Fairlight-Intro; Kennung +3DHF. Die Seite enthält Anleitung und Lösungshilfe als PDF.",
+  "texts": {
+    "de": "TRAZ („Transformable Arcade Zone“) ist ein Breakout-Spiel: Mit Schlägern lenkt man einen Ball in Steine. Der Kniff ist, dass sich die Schlägeranordnung von Level zu Level ändert; mal gibt es einen oben und einen unten, mal links und rechts, mal vier. Dazu kommen unzerstörbare Blöcke, Gegnergeneratoren und Glasbrecher, die den Ball ablenken. Es gibt 64 Level und einen Level-Editor; nach einem Level wählt man den nächsten auf einem 8×8-Raster. Zwei Spieler können gleichzeitig spielen (rote und blaue Schläger, die Farben wechseln zufällig). Hintergründe sind teils farbig und scrollend.\n\nCrack von Fairlight vom 14. Dezember 2026 (D64 und EasyFlash-Modul) mit Trainer, NTSC-Fix, Docs und Test von Bacchus, Hilfe Mnemonic, mit dem Fairlight-Intro; Kennung +3DHF. Die Seite enthält Anleitung und Lösungshilfe als PDF.",
+    "en": "TRAZ (\"Transformable Arcade Zone\") is a Breakout game: bats steer a ball into bricks. The twist is that the bat layout changes from level to level; sometimes one at the top and one at the bottom, sometimes left and right, sometimes four. There are also unbreakable blocks, monster generators and glass refractors that deflect the ball. There are 64 levels and a level editor; after a level you pick the next on an 8x8 grid. Two players can play at once (red and blue bats, with the colours switched randomly). Backgrounds are partly colourful and scrolling.\n\nCrack by Fairlight from 14 December 2026 (D64 and EasyFlash cartridge) with trainer, NTSC fix, docs and test by Bacchus, help Mnemonic, with the Fairlight intro; tag +3DHF. The release page also has a manual and a walkthrough as PDF."
+  },
+  "images": {
+    "sstitle": "images/2f/2f7a4c8d24f444bd513a87b873de751498e55f56.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-23",
+      "by": "Breadbin",
+      "contribution": 57,
+      "action": "added"
+    }
+  ]
+}
