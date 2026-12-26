@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "eb98a4e629a02bc9ed4efa058da707c94d2c753a",
+  "md5": "e52e5d9a8a9e150d860d3041c156fe10",
+  "crc32": "d79d1dc7",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "genesis_project-is_that_all.d64"
+  ],
+  "title": "Is That All",
+  "year": "2021",
+  "publisher": "Genesis Project",
+  "developer": "Code: Shadow · Grafik: Facet · Musik: Stinsen",
+  "synopsis": "Demo der Gruppe Genesis Project, auf der Transmission64 (2021) auf Platz 6. Code: Shadow · Grafik: Facet · Musik: Stinsen.",
+  "texts": {
+    "de": "Demo der Gruppe Genesis Project, auf der Transmission64 (2021) auf Platz 6. Code: Shadow · Grafik: Facet · Musik: Stinsen.",
+    "en": "Demo by the group Genesis Project, placed 6th at Transmission64 (2021). Code: Shadow · Graphics: Facet · Music: Stinsen."
+  },
+  "images": {
+    "ss": "images/7e/7e7e97bac10c7a29a02fc6cc918a3adb691611a1.png",
+    "sstitle": "images/40/4069b308105ba06e0e3130d9f5395b2ae7607337.png"
+  },
+  "group": "Genesis Project",
+  "party": "Transmission64",
+  "kind": "demo",
+  "place": 6,
+  "history": [
+    {
+      "date": "2026-12-26",
+      "by": "anonym",
+      "contribution": 59,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

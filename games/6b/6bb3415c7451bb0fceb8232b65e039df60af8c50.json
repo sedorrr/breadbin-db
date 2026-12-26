@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "sha1": "6bb3415c7451bb0fceb8232b65e039df60af8c50",
+  "md5": "e9e9903257372e9339d11e53926d8d90",
+  "crc32": "130d6e83",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "FTS3UM2.D64"
+  ],
+  "title": "Follow The Sign III",
+  "year": "1996",
+  "publisher": "Byterapers",
+  "synopsis": "Demo „Unsound Minds“ (Follow The Sign 3) der Gruppe Byterapers, 1996, auf mehreren Diskseiten.",
+  "texts": {
+    "de": "Demo „Unsound Minds“ (Follow The Sign 3) der Gruppe Byterapers, 1996, auf mehreren Diskseiten.",
+    "en": "Demo “Unsound Minds” (Follow The Sign 3) by the group Byterapers, 1996, spread over several disk sides."
+  },
+  "images": {
+    "ss": "images/ea/eabe996773114bedd74d8f8b69b75384322d7f41.png",
+    "sstitle": "images/fa/fa5c945c48fd86897f2e1ae8aa44cc1ee725c803.png"
+  },
+  "more_images": {
+    "ss2": "images/8f/8f7eb216d7487d312827ac6e905995da278c7337.png",
+    "ss3": "images/03/03fcbbaae19e94960acb1deb1125ee433f25a0f5.png",
+    "ss4": "images/11/11c037e0fc1174abdc6244b8debfab48276fbc02.png"
+  },
+  "group": "Byterapers",
+  "kind": "demo",
+  "history": [
+    {
+      "date": "2026-12-26",
+      "by": "anonym",
+      "contribution": 59,
+      "action": "added",
+      "edited_by": [
+        "Breadbin"
+      ]
+    }
+  ]
+}

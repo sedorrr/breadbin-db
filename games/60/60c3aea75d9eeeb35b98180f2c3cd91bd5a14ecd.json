@@ -7,31 +7,26 @@
   "format": "PRG",
   "files": [
     "Is That All (2021-04-24)(Genesis Project).prg",
-    "genesis_project-is_that_all.prg",
-    "Is That All (2021-04-24)(Genesis Project).prg",
-    "genesis_project-is_that_all.prg",
-    "Is That All (2021-04-24)(Genesis Project).prg",
-    "genesis_project-is_that_all.prg",
-    "Is That All (2021-04-24)(Genesis Project).prg",
-    "genesis_project-is_that_all.prg",
-    "Is That All (2021-04-24)(Genesis Project).prg",
     "genesis_project-is_that_all.prg"
   ],
   "title": "Is That All",
   "year": "2021",
   "publisher": "Genesis Project",
-  "images": {
-    "sstitle": "images/71/711ed9316ae80548e0c4f8990a73ff4c9c8f0726.png"
-  },
+  "developer": "Code: Shadow · Grafik: Facet · Musik: Stinsen",
+  "genres": [
+    "Demo"
+  ],
+  "synopsis": "Demo der Gruppe Genesis Project, auf der Transmission64 (2021) auf Platz 6. Code: Shadow · Grafik: Facet · Musik: Stinsen.",
   "texts": {
     "de": "Demo der Gruppe Genesis Project, auf der Transmission64 (2021) auf Platz 6. Code: Shadow · Grafik: Facet · Musik: Stinsen.",
     "en": "Demo by the group Genesis Project, placed 6th at Transmission64 (2021). Code: Shadow · Graphics: Facet · Music: Stinsen."
   },
-  "synopsis": "Demo der Gruppe Genesis Project, auf der Transmission64 (2021) auf Platz 6. Code: Shadow · Grafik: Facet · Musik: Stinsen.",
-  "developer": "Code: Shadow · Grafik: Facet · Musik: Stinsen",
+  "images": {
+    "ss": "images/7e/7e7e97bac10c7a29a02fc6cc918a3adb691611a1.png",
+    "sstitle": "images/71/711ed9316ae80548e0c4f8990a73ff4c9c8f0726.png"
+  },
   "group": "Genesis Project",
   "party": "Transmission64",
-  "kind": "demo",
   "place": 6,
   "history": [
     {
@@ -42,6 +37,12 @@
       "edited_by": [
         "Breadbin"
       ]
+    },
+    {
+      "date": "2026-12-26",
+      "by": "anonym",
+      "contribution": 59,
+      "action": "changed"
     }
   ]
 }
