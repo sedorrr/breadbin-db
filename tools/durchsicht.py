@@ -349,6 +349,61 @@ def offen(_a):
     return 0
 
 
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# So viele 404 hintereinander, dann keine weiteren Bildabfragen (der Hoster sperrt sonst die Heim-IP).
+MAX_BILDFEHLER = 3
+
+
+def bild_schreiben(datei, inhalt):
+    """Erst vollständig daneben schreiben, dann umbenennen: ein Abbruch hinterlässt keine leere oder halbe Datei."""
+    with open(datei + ".teil", "wb") as f:
+        f.write(inhalt)
+    os.replace(datei + ".teil", datei)
+
+
+def bilder_holen(nr, spiele, ordner, repo=REPO):
+    """Bilder der Spiele nach `ordner` legen und je Bild `datei` eintragen. Bei Spielen im Bestand nennt der Server auch
+    Bilder, die nur im Bestand liegen; ausliefern kann er nur die des Beitrags (die haben `ok`). Bestandsbilder kommen
+    deshalb aus dem lokalen Daten-Repo. Rückgabe: Liste der fehlenden Bilder (Dateiname und Grund)."""
+    fehlend, fehler = [], 0
+    for g in spiele:
+        for art, b in (g.get("bilder") or {}).items():
+            datei = os.path.join(ordner, f"{g['sha1'][:8]}-{art}.{b['pfad'].rsplit('.', 1)[1]}")
+            lokal = os.path.join(repo, b["pfad"])
+            if os.path.isfile(datei) and os.path.getsize(datei):
+                pass
+            elif (re.fullmatch(r"images/[0-9a-f]{2}/[0-9a-f]{40}\.(png|jpg|gif|webp)", b["pfad"])
+                  and os.path.isfile(lokal) and os.path.getsize(lokal)):
+                with open(lokal, "rb") as f:
+                    bild_schreiben(datei, f.read())
+            else:
+                grund = None
+                if "ok" not in b:
+                    grund = "nur im Bestand, lokales Daten-Repo hat es nicht (git pull?)"
+                elif fehler >= MAX_BILDFEHLER:
+                    grund = f"nicht abgefragt nach {MAX_BILDFEHLER} Fehlern hintereinander"
+                else:
+                    try:
+                        inhalt = anfrage(f"id={nr}&bild={urllib.parse.quote(b['pfad'])}", roh=True)
+                        fehler = 0
+                        if inhalt:
+                            bild_schreiben(datei, inhalt)
+                        else:
+                            grund = "leere Antwort"
+                    except SystemExit as e:
+                        if "HTTP 404" not in str(e):
+                            raise
+                        fehler += 1
+                        grund = str(e)
+                if grund:
+                    if os.path.isfile(datei):  # leere Datei aus einem früheren Abbruch
+                        os.remove(datei)
+                    fehlend.append(f"{os.path.basename(datei)}: {grund}")
+                    continue
+            b["datei"] = datei
+    return fehlend
+
+
 def holen(a):
     d = anfrage(f"id={a.id}")
     ziel = a.ziel or os.path.join(ARBEIT, str(a.id))
@@ -377,12 +432,7 @@ def holen(a):
                 if q["vorschlag"]:
                     g["hinweise"].append({"stufe": "info", "regel": "angaben", "text": "Fehlende Angaben belegt: " + ", ".join(
                         f"{k} = {q['vorschlag'][k]} ({q['herkunft'][k]})" for k in q["vorschlag"])})
-        if not a.ohne_bilder:
-            for art, b in (g.get("bilder") or {}).items():
-                datei = os.path.join(ziel, "bilder", f"{g['sha1'][:8]}-{art}.{b['pfad'].rsplit('.', 1)[1]}")
-                if not os.path.exists(datei):
-                    open(datei, "wb").write(anfrage(f"id={a.id}&bild={urllib.parse.quote(b['pfad'])}", roh=True))
-                b["datei"] = datei
+    fehlend = [] if a.ohne_bilder else bilder_holen(a.id, d["spiele"], os.path.join(ziel, "bilder"))
     d["screenscraper_abgleich"] = bool(ss)
     d["assembly64_abgleich"] = bool(a64con)
     json.dump(d, open(os.path.join(ziel, "beitrag.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
@@ -392,6 +442,10 @@ def holen(a):
     print(f"Beitrag #{a.id}: {len(d['spiele'])} Spiele, {rot} rot, {gelb} gelb → {ziel}/beitrag.json"
           + ("" if ss else "  (ohne ScreenScraper-Abgleich: keine Bibliothek gefunden)")
           + ("" if a64con else "  (ohne Assembly64-Abgleich: tools/assembly64_index.py bauen)"))
+    if fehlend:
+        print(f"{len(fehlend)} Bilder fehlen:")
+        for x in fehlend:
+            print("  " + x)
     return 0
 
 
