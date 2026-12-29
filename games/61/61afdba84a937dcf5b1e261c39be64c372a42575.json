@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "61afdba84a937dcf5b1e261c39be64c372a42575",
+  "md5": "3fe7b70ec99997dc229b00b682daf3fa",
+  "crc32": "00894159",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Team Yankee.adf"
+  ],
+  "title": "Team Yankee",
+  "year": "1990",
+  "publisher": "Empire",
+  "developer": "Oxford Digital Enterprises",
+  "genres": [
+    "Simulation",
+    "Strategie"
+  ],
+  "synopsis": "Panzersimulation nach dem Roman „Team Yankee“ von Harold Coyle über einen Krieg zwischen NATO und Warschauer Pakt in Westdeutschland. Auf der Karte werden mehrere Züge in Stellung gebracht und Artillerieschläge geplant, in der 3D-Ansicht Turm und Geschütz bedient: Ziel suchen, mit dem Laser erfassen, laden und feuern. Nach dem ersten Treffer kennt der Gegner die Position und schießt zurück. Übungsszenarien führen in die Bedienung ein.\n\nEine Diskette. Crack von Prophecy.",
+  "texts": {
+    "de": "Panzersimulation nach dem Roman „Team Yankee“ von Harold Coyle über einen Krieg zwischen NATO und Warschauer Pakt in Westdeutschland. Auf der Karte werden mehrere Züge in Stellung gebracht und Artillerieschläge geplant, in der 3D-Ansicht Turm und Geschütz bedient: Ziel suchen, mit dem Laser erfassen, laden und feuern. Nach dem ersten Treffer kennt der Gegner die Position und schießt zurück. Übungsszenarien führen in die Bedienung ein.\n\nEine Diskette. Crack von Prophecy.",
+    "en": "A tank simulation based on Harold Coyle's novel “Team Yankee”, about a war between NATO and the Warsaw Pact in West Germany. Several platoons are positioned and artillery strikes planned on the map, while turret and gun are operated in the 3D view: find a target, get a laser lock, load and fire. After the first hit the enemy knows the position and returns fire. Training scenarios introduce the controls.\n\nOne disk. Crack by Prophecy."
+  },
+  "images": {
+    "ss": "images/12/12454165a3466778509ab882366d3a32a0c2fa09.png",
+    "sstitle": "images/4b/4b8662d5ab84a0d0157811b7904d067e2fed9077.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

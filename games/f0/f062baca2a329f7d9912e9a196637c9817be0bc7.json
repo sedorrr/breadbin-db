@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f062baca2a329f7d9912e9a196637c9817be0bc7",
+  "md5": "85398b7147b448ac1808167391625950",
+  "crc32": "4fc15a36",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Cisco Heat.adf"
+  ],
+  "title": "Cisco Heat",
+  "year": "1992",
+  "publisher": "Image Works",
+  "developer": "ICE Software",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Ein Polizist nimmt mit seinem Streifenwagen an einem Wettrennen quer durch San Francisco teil. Aus der Verfolgerperspektive geht es vorbei an Sehenswürdigkeiten wie der Golden Gate Bridge, mit der Hupe werden andere Wagen zur Seite gescheucht. Umsetzung des Automaten von Jaleco über fünf Etappen.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Zeit, Credits und Tasten im Spiel.",
+  "texts": {
+    "de": "Ein Polizist nimmt mit seinem Streifenwagen an einem Wettrennen quer durch San Francisco teil. Aus der Verfolgerperspektive geht es vorbei an Sehenswürdigkeiten wie der Golden Gate Bridge, mit der Hupe werden andere Wagen zur Seite gescheucht. Umsetzung des Automaten von Jaleco über fünf Etappen.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Zeit, Credits und Tasten im Spiel.",
+    "en": "A police officer takes his patrol car into a race across San Francisco. Seen from behind the car, the route leads past sights such as the Golden Gate Bridge, and the horn sends other vehicles out of the way. A conversion of Jaleco's arcade game spanning five stages.\n\nOne disk. Flashtro version with trainer: time, credits and in-game keys."
+  },
+  "images": {
+    "ss": "images/aa/aacc62aea0354b45d68d6a8199d8fec6efb2ee44.png",
+    "sstitle": "images/6d/6d548782242886a8df240584e1c1dafb745fbad8.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

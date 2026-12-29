@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "86b458b52df72ac96ea1bf357916dc57129f480c",
+  "md5": "95c251401fdf984c18cfa58b9a85c909",
+  "crc32": "bcd65f41",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "DezeniWorld_Amiga_Disk1.adf"
+  ],
+  "title": "Dezeni World",
+  "year": "2026",
+  "publisher": "Newsbeat",
+  "developer": "Newsbeat",
+  "genres": [
+    "Abenteuer / Grafik",
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Adventures Dezeni World von Hudson Soft (1985), Nachfolger von Dezeni Land. Dezeni Man schleicht sich in den Vergnügungspark, um den bösen Computer HAL3 zu stoppen. Befehle aus Verb und Nomen werden eingetippt; Bilder, Musik und Spiellogik entsprechen dem Original, und das Abenteuer ist leichter als seine Vorgänger.\n\nZwei Disketten. Texte in Japanisch, Englisch oder Spanisch; Befehle stets auf Englisch.\n\nOriginalspiel: Takashi Takebe, Shinichi Nakamoto",
+  "texts": {
+    "de": "Umsetzung des Adventures Dezeni World von Hudson Soft (1985), Nachfolger von Dezeni Land. Dezeni Man schleicht sich in den Vergnügungspark, um den bösen Computer HAL3 zu stoppen. Befehle aus Verb und Nomen werden eingetippt; Bilder, Musik und Spiellogik entsprechen dem Original, und das Abenteuer ist leichter als seine Vorgänger.\n\nZwei Disketten. Texte in Japanisch, Englisch oder Spanisch; Befehle stets auf Englisch.\n\nOriginalspiel: Takashi Takebe, Shinichi Nakamoto",
+    "en": "A conversion of Hudson Soft's 1985 adventure Dezeni World, the sequel to Dezeni Land. Dezeni Man sneaks into the theme park to stop the evil computer HAL3. Verb and noun commands are typed in; pictures, music and game logic follow the original, and the adventure is easier than its predecessors.\n\nTwo disks. Texts in Japanese, English or Spanish; commands are always in English.\n\nOriginalspiel: Takashi Takebe, Shinichi Nakamoto"
+  },
+  "images": {
+    "sstitle": "images/64/64af02569fd7245aee7665ee24b93acb63bf95a6.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

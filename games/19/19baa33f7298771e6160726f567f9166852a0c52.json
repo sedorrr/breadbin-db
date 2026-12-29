@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "19baa33f7298771e6160726f567f9166852a0c52",
+  "md5": "1f8d0199b7d9ed723fb3c10ac093a790",
+  "crc32": "f806f58a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "subbania.adf"
+  ],
+  "title": "Subbania",
+  "year": "2026",
+  "publisher": "IcarusLab",
+  "developer": "IcarusLab",
+  "genres": [
+    "Action / Abenteuer",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Unterwasser-Metroidvania nach dem Flash-Spiel von ektomarch (2013). Im Zweiten Weltkrieg verliert ein U-Boot vor Florida den Kontakt zur Flotte und taucht in dunkle Höhlen, Ruinen und Lavatunnel, wo die Lampe nur einen kleinen Kreis erhellt. Torpedo-Ausbauten, Bomben, Magnetstrahl und Hitzeschild erschließen nach und nach neue Gebiete.\n\nEine Diskette. 1 MB RAM, PAL; Joystick und Tastatur.\n\nOriginalspiel: ektomarch",
+  "texts": {
+    "de": "Unterwasser-Metroidvania nach dem Flash-Spiel von ektomarch (2013). Im Zweiten Weltkrieg verliert ein U-Boot vor Florida den Kontakt zur Flotte und taucht in dunkle Höhlen, Ruinen und Lavatunnel, wo die Lampe nur einen kleinen Kreis erhellt. Torpedo-Ausbauten, Bomben, Magnetstrahl und Hitzeschild erschließen nach und nach neue Gebiete.\n\nEine Diskette. 1 MB RAM, PAL; Joystick und Tastatur.\n\nOriginalspiel: ektomarch",
+    "en": "An underwater Metroidvania based on ektomarch's 2013 Flash game. During the Second World War a submarine loses contact with its fleet off Florida and dives into dark caves, ruins and lava tunnels where its lamp lights only a small circle. Torpedo upgrades, bombs, a magnet beam and a heat shield gradually open up new areas.\n\nOne disk. 1 MB RAM, PAL; joystick and keyboard.\n\nOriginalspiel: ektomarch"
+  },
+  "images": {
+    "ss": "images/d5/d53b7c886607ae20aa6a799d66c90afd0bfdae43.png",
+    "sstitle": "images/b6/b6b89bb6faf9aa47fa5d7519f84da3439b4b6651.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

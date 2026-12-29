@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8c55c1d9409859e9bf233f026671237392c8d9b8",
+  "md5": "1c04847748c9ad66e0191852ac4eec4e",
+  "crc32": "d3568804",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Crystal Hammer.adf"
+  ],
+  "title": "Crystal Hammer",
+  "year": "1988",
+  "publisher": "reLINE / Axxiom",
+  "developer": "reLINE",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Variante von Breakout: Mit einem Schläger hält man eine Kugel im Spiel und räumt damit Bildschirm für Bildschirm die Steinformationen ab. Zum Reagieren kommt das geschickte Manövrieren des Schlägers hinzu. Zwei Personen spielen abwechselnd.\n\nEine Diskette. Fassung mit Trainer von Yannick.E.",
+  "texts": {
+    "de": "Variante von Breakout: Mit einem Schläger hält man eine Kugel im Spiel und räumt damit Bildschirm für Bildschirm die Steinformationen ab. Zum Reagieren kommt das geschickte Manövrieren des Schlägers hinzu. Zwei Personen spielen abwechselnd.\n\nEine Diskette. Fassung mit Trainer von Yannick.E.",
+    "en": "A variation on the Breakout idea: a bat keeps the ball in play and clears away the brick formations screen by screen. Besides quick reactions it takes skilful manoeuvring of the bat. Two players take turns.\n\nOne disk. Version with trainer by Yannick.E."
+  },
+  "images": {
+    "ss": "images/98/980bb069816d94e7c327d575bb38130afb001864.png",
+    "sstitle": "images/51/514b7ba804f9ee3e19273ce24a1d7e03ec88f99d.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

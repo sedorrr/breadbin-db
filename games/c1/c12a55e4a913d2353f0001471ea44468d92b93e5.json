@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "c12a55e4a913d2353f0001471ea44468d92b93e5",
+  "md5": "b5c524205110cf8d5b0086116a72bef3",
+  "crc32": "6fea1a15",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Seconds Out.adf"
+  ],
+  "title": "Seconds Out",
+  "year": "1989",
+  "publisher": "Tynesoft",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Boxspiel, bei dem ein Herausforderer gegen den Champion antritt. Man sieht den Ring von schräg hinten über die Schulter des eigenen Boxers, darüber Porträts, Energieleisten und die Rundenzeit. Allein oder zu zweit wird Kampf für Kampf um den Titel geboxt.\n\nEine Diskette.",
+  "texts": {
+    "de": "Boxspiel, bei dem ein Herausforderer gegen den Champion antritt. Man sieht den Ring von schräg hinten über die Schulter des eigenen Boxers, darüber Porträts, Energieleisten und die Rundenzeit. Allein oder zu zweit wird Kampf für Kampf um den Titel geboxt.\n\nEine Diskette.",
+    "en": "A boxing game in which a challenger takes on the champion. The ring is seen from behind the player’s own boxer, with portraits, energy bars and the round timer above. One or two players box fight after fight for the title.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/8b/8bd2a5ed880cc1b4540fd8d1403e104fdf5958f1.png",
+    "sstitle": "images/09/0981e1c3080ec8e67dce0dbdf73ee1f06df97ec8.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

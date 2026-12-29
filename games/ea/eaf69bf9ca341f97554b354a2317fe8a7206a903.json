@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "eaf69bf9ca341f97554b354a2317fe8a7206a903",
+  "md5": "63c3741721c0df6c98c96ff1f8703f27",
+  "crc32": "bf1a4e92",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Alien Syndrome.adf"
+  ],
+  "title": "Alien Syndrome",
+  "year": "1988",
+  "publisher": "ACE",
+  "developer": "Softek",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Sega-Automaten: In der Ansicht von oben durchsucht man als Ricky oder Mary von Außerirdischen befallene Raumstationen, befreit die Gefangenen und muss vor Ablauf der Zeit den Ausgang erreichen. Am Ende jedes Abschnitts wartet ein großes Monster. Zu zweit spielt man gleichzeitig.\n\nEine Diskette. Fassung mit Trainer von Lightforce: Leben, keine Kollision und Startlevel.",
+  "texts": {
+    "de": "Umsetzung des Sega-Automaten: In der Ansicht von oben durchsucht man als Ricky oder Mary von Außerirdischen befallene Raumstationen, befreit die Gefangenen und muss vor Ablauf der Zeit den Ausgang erreichen. Am Ende jedes Abschnitts wartet ein großes Monster. Zu zweit spielt man gleichzeitig.\n\nEine Diskette. Fassung mit Trainer von Lightforce: Leben, keine Kollision und Startlevel.",
+    "en": "A conversion of the Sega arcade game: seen from above, Ricky or Mary search alien-infested space stations, free the hostages and have to reach the exit before time runs out. A large monster waits at the end of each stage. Two players can play at the same time.\n\nOne disk. Version with trainer by Lightforce: lives, no collision and starting level."
+  },
+  "images": {
+    "sstitle": "images/03/03df77937f3acc38a82413c5599cefe7b2d4555c.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

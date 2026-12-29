@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1d340f8aa4b1fd8294ebf2b058b2c55f1857b942",
+  "md5": "fba842a800d466244f62e7ffc5359f5b",
+  "crc32": "3e175383",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "After Burner (Sega).adf"
+  ],
+  "title": "After Burner",
+  "year": "1989",
+  "publisher": "Sega",
+  "developer": "Weebee Games",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Sega-Automaten: Mit einem F-14 Tomcat rast man, von hinten gesehen, durch 18 Abschnitte und schießt feindliche Flugzeuge mit Bordkanone und einem begrenzten Vorrat an wärmesuchenden Raketen ab. Gegnerischen Geschossen weicht man mit schnellen Manövern und Rollen aus.\n\nEine Diskette.",
+  "texts": {
+    "de": "Umsetzung des Sega-Automaten: Mit einem F-14 Tomcat rast man, von hinten gesehen, durch 18 Abschnitte und schießt feindliche Flugzeuge mit Bordkanone und einem begrenzten Vorrat an wärmesuchenden Raketen ab. Gegnerischen Geschossen weicht man mit schnellen Manövern und Rollen aus.\n\nEine Diskette.",
+    "en": "A conversion of the Sega arcade game: seen from behind, an F-14 Tomcat races through 18 stages, shooting down enemy aircraft with its cannon and a limited supply of heat-seeking missiles. Incoming fire is dodged with quick manoeuvres and barrel rolls.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/cb/cb7a6172fddf447cc65b82a3ad5f1de395b97932.png",
+    "sstitle": "images/14/144bbb60e5615f0ae679f73b87ead0bbca72c911.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "09e30b413ebe07d7ff7edf21aba9d03aaa90ed90",
+  "md5": "297317b00303f622cc5cc858b5ba85a1",
+  "crc32": "70e3b6ad",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Slayer.adf"
+  ],
+  "title": "Slayer",
+  "year": "1989",
+  "publisher": "Hewson",
+  "developer": "Micro Wish",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Horizontal scrollender Weltraum-Shooter in der Art von Scramble. Das Raumschiff fliegt durch enge Gänge, an deren Boden und Decke Anlagen sitzen, die man am besten abschießt. Extrawaffen und Schutzschilde helfen gegen die Gegnermassen, und am Ende jedes der drei Level wartet ein großer Endgegner.\n\nEine Diskette. Fassung mit Trainer von Conqueror & Zike: Leben und Startlevel.\n\nCode: Howie · Grafik: Mike Williams · Musik: Gary Biasillo",
+  "texts": {
+    "de": "Horizontal scrollender Weltraum-Shooter in der Art von Scramble. Das Raumschiff fliegt durch enge Gänge, an deren Boden und Decke Anlagen sitzen, die man am besten abschießt. Extrawaffen und Schutzschilde helfen gegen die Gegnermassen, und am Ende jedes der drei Level wartet ein großer Endgegner.\n\nEine Diskette. Fassung mit Trainer von Conqueror & Zike: Leben und Startlevel.\n\nCode: Howie · Grafik: Mike Williams · Musik: Gary Biasillo",
+    "en": "A horizontally scrolling space shooter in the style of Scramble. The ship flies through narrow passages lined on floor and ceiling with installations that are best shot away. Extra weapons and shields help against the hordes of enemies, and a large boss waits at the end of each of the three levels.\n\nOne disk. Version with trainer by Conqueror & Zike: lives and starting level.\n\nCode: Howie · Graphics: Mike Williams · Music: Gary Biasillo"
+  },
+  "images": {
+    "ss": "images/62/62bd2346ec9d8f4ae92a853a3a5e3e063de33a2f.png",
+    "sstitle": "images/cc/ccebaac684c084f23ecb5c209ab7e6ea1fd6b8d5.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

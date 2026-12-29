@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "7df07b0d0afff4fb8ccbcf321ec6f42c04c06273",
+  "md5": "ff79841a917589bc37ab8dd3a644e6e4",
+  "crc32": "22baa384",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Zork II - The Wizard of Frobozz.adf"
+  ],
+  "title": "Zork II: The Wizard of Frobozz",
+  "year": "1986",
+  "publisher": "Infocom",
+  "developer": "Infocom",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Zweiter Teil der Zork-Reihe. Das Textabenteuer führt erneut in das Große Unterirdische Reich, diesmal in den Herrschaftsbereich des Zauberers von Frobozz, der immer wieder auftaucht und mit Zaubersprüchen dazwischenfunkt. Man erkundet Räume, sammelt Schätze und löst Rätsel. Befehle werden auf Englisch eingetippt.\n\nEine Diskette.\n\nAutoren: Marc Blank und Dave Lebling",
+  "texts": {
+    "de": "Zweiter Teil der Zork-Reihe. Das Textabenteuer führt erneut in das Große Unterirdische Reich, diesmal in den Herrschaftsbereich des Zauberers von Frobozz, der immer wieder auftaucht und mit Zaubersprüchen dazwischenfunkt. Man erkundet Räume, sammelt Schätze und löst Rätsel. Befehle werden auf Englisch eingetippt.\n\nEine Diskette.\n\nAutoren: Marc Blank und Dave Lebling",
+    "en": "The second part of the Zork series. The text adventure leads back into the Great Underground Empire, this time into the realm of the Wizard of Frobozz, who keeps turning up and interfering with his spells. The player explores rooms, collects treasures and solves puzzles. Commands are typed in English.\n\nOne disk.\n\nAuthors: Marc Blank and Dave Lebling"
+  },
+  "images": {
+    "ss": "images/58/58cccb9c4cc2a684691a5aad1aaa531edbfbc223.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "667278a5121aaeef6c4ff55094203731e07af6e9",
+  "md5": "14277fb62df13d0814028153b0d59aa6",
+  "crc32": "059239ce",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Pac-Land.adf"
+  ],
+  "title": "Pac-Land",
+  "year": "1989",
+  "publisher": "Grandslam",
+  "developer": "Mr. Micro",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten von Namco: Pac-Man läuft und springt durch seitlich scrollende Landschaften, um eine verirrte Fee ins Feenland zurückzubringen. Dabei weicht er Hindernissen und Geistern aus; große Kraftpillen machen die Geister kurzzeitig verwundbar. Zwei Spieler wechseln sich ab.\n\nEine Diskette. Fassung mit Trainer von The Band: Zeit und Leben.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Namco: Pac-Man läuft und springt durch seitlich scrollende Landschaften, um eine verirrte Fee ins Feenland zurückzubringen. Dabei weicht er Hindernissen und Geistern aus; große Kraftpillen machen die Geister kurzzeitig verwundbar. Zwei Spieler wechseln sich ab.\n\nEine Diskette. Fassung mit Trainer von The Band: Zeit und Leben.",
+    "en": "A conversion of Namco's arcade game: Pac-Man runs and jumps through side-scrolling scenery to bring a lost fairy back to Fairyland. He avoids obstacles and ghosts, and large power pellets make the ghosts vulnerable for a while. Two players take turns.\n\nOne disk. Version with trainer by The Band: time and lives."
+  },
+  "images": {
+    "ss": "images/28/28b7a0edca9d8cd8b4a05e75f80dc14edd7647d9.png",
+    "sstitle": "images/d2/d2ac210eac86a000773fca545c2bbcaf25814b88.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

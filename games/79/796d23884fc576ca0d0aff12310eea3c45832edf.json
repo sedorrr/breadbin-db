@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "796d23884fc576ca0d0aff12310eea3c45832edf",
+  "md5": "a244aae9eab17d3d3b4da07b6c19ddf3",
+  "crc32": "c62d8f4f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Onslaught.adf"
+  ],
+  "title": "Onslaught",
+  "year": "1989",
+  "publisher": "Hewson",
+  "developer": "Realms",
+  "genres": [
+    "Action",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Ein Krieger will möglichst viele Gebiete einer Fantasiewelt erobern. Nach der Wahl auf der Karte kämpft man sich in seitlich scrollenden Schlachtfeldern durch Massen von Gegnern, um die feindliche Standarte zu erreichen, und misst sich auch in magischen Duellen. Die Darstellung der Kämpfe ist drastisch.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Energie und keine Kollision.",
+  "texts": {
+    "de": "Ein Krieger will möglichst viele Gebiete einer Fantasiewelt erobern. Nach der Wahl auf der Karte kämpft man sich in seitlich scrollenden Schlachtfeldern durch Massen von Gegnern, um die feindliche Standarte zu erreichen, und misst sich auch in magischen Duellen. Die Darstellung der Kämpfe ist drastisch.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Energie und keine Kollision.",
+    "en": "A warrior sets out to conquer as many regions of a fantasy world as possible. After choosing a territory on the map, he fights through masses of enemies on side-scrolling battlefields to reach the enemy standard, and also faces magical duels. The combat is portrayed graphically.\n\nOne disk. Flashtro version with trainer: energy and no collision."
+  },
+  "images": {
+    "ss": "images/d1/d19848c626ec34f8b750d2c8c5d38f5cbd23592e.png",
+    "sstitle": "images/2c/2cfe62b64200a40fa99e9c0bcfaf1055a3c3e154.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

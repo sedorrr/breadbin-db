@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d028df5ac1d2ee525701d17131caa6a463be3445",
+  "md5": "27468578b6bd731b3f3194bb578d0306",
+  "crc32": "d3096b56",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Ogre.adf"
+  ],
+  "title": "Ogre",
+  "year": "1986",
+  "publisher": "Origin Systems",
+  "developer": "MicroMagic",
+  "genres": [
+    "Strategie",
+    "Brettspiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Science-Fiction-Brettspiels von Steve Jackson: Ein riesiger, selbstständig handelnder Kampfpanzer, der Ogre, greift eine Kommandozentrale an. Die Verteidiger halten mit Panzern, Geschützen und Infanterie dagegen. Gezogen wird rundenweise auf einer Sechseckkarte, allein oder zu zweit.\n\nEine Diskette.",
+  "texts": {
+    "de": "Umsetzung des Science-Fiction-Brettspiels von Steve Jackson: Ein riesiger, selbstständig handelnder Kampfpanzer, der Ogre, greift eine Kommandozentrale an. Die Verteidiger halten mit Panzern, Geschützen und Infanterie dagegen. Gezogen wird rundenweise auf einer Sechseckkarte, allein oder zu zweit.\n\nEine Diskette.",
+    "en": "A conversion of Steve Jackson’s science fiction board game: a giant self-directed battle tank, the Ogre, attacks a command post. The defenders fight back with tanks, artillery and infantry. Moves are made in turns on a hexagonal map, by one or two players.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/83/8335d0811e6e179716b489ab9db09be997bee5a6.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

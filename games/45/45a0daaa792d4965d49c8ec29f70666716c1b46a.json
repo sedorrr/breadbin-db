@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "45a0daaa792d4965d49c8ec29f70666716c1b46a",
+  "md5": "a6c9564406ce3479a67514e6bb555d89",
+  "crc32": "1db72b1f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "GOI.adf"
+  ],
+  "title": "Gates of Integrity",
+  "year": "2026",
+  "publisher": "Tarjan",
+  "developer": "Tarjan",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Rollenspiel in der Art des ersten Bard's Tale: Man stellt eine Gruppe zusammen, um die Stadt Anroburg vor dem bösen Magier Thargorim zu retten, erkundet Verliese voller Todesfallen und lässt die Figuren aufsteigen. Die Kämpfe laufen rundenbasiert, gespeichert wird nur in der Gilde, die Bedienung erfolgt über die Tastatur.\n\nEine Diskette.",
+  "texts": {
+    "de": "Rollenspiel in der Art des ersten Bard's Tale: Man stellt eine Gruppe zusammen, um die Stadt Anroburg vor dem bösen Magier Thargorim zu retten, erkundet Verliese voller Todesfallen und lässt die Figuren aufsteigen. Die Kämpfe laufen rundenbasiert, gespeichert wird nur in der Gilde, die Bedienung erfolgt über die Tastatur.\n\nEine Diskette.",
+    "en": "A role-playing game in the manner of the first Bard's Tale: the player assembles a party to save the town of Anroburg from the evil mage Thargorim, explores dungeons full of death traps and levels up the characters. Combat is turn-based, saving is possible only in the guild, and the interface is keyboard-driven.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/50/509125ff75adff70d26c84761b86dcaf7d0f40ef.png",
+    "sstitle": "images/9c/9c55ece379d1dc6fd80214fddc393ff4c9298e79.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

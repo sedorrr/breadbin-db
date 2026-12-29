@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "176cc2629ff0e6ed7df60bf3e5a8d2462882bf96",
+  "md5": "b5df74fd31f9a5eab96af42c6aeda6c2",
+  "crc32": "e2990197",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Conqueror.adf"
+  ],
+  "title": "Conqueror",
+  "year": "1990",
+  "publisher": "Rainbow Arts",
+  "developer": "PMC",
+  "genres": [
+    "Simulation",
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Panzergefechte in ausgefüllter 3D-Grafik aus schräger Ansicht: Man befehligt einen eigenen Trupp, kann jederzeit zwischen den Fahrzeugen wechseln und sie über eine Karte verlegen, während die Schlacht weiterläuft. Für abgeschossene Gegner gibt es Mittel zum Kauf neuer Panzer. Zu zweit lassen sich Fahrer und Schütze aufteilen.\n\nEine Diskette. Crack von Quartex mit Trainer von ACU.",
+  "texts": {
+    "de": "Panzergefechte in ausgefüllter 3D-Grafik aus schräger Ansicht: Man befehligt einen eigenen Trupp, kann jederzeit zwischen den Fahrzeugen wechseln und sie über eine Karte verlegen, während die Schlacht weiterläuft. Für abgeschossene Gegner gibt es Mittel zum Kauf neuer Panzer. Zu zweit lassen sich Fahrer und Schütze aufteilen.\n\nEine Diskette. Crack von Quartex mit Trainer von ACU.",
+    "en": "Tank combat in solid 3D graphics from an isometric view: the player commands a platoon, can switch between vehicles at any time and redeploy them on a map while the battle goes on. Destroyed enemies earn resources for buying new tanks. Two players can split the roles of driver and gunner.\n\nOne disk. Crack by Quartex with trainer by ACU."
+  },
+  "images": {
+    "ss": "images/95/95ec88bbf0cc1342afd676ea3f4d8814a9d9b4f4.png",
+    "sstitle": "images/ef/ef2e55706efaf25d9eeccd032d031362ceba1051.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

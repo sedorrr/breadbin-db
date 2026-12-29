@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "971ef9a5a3d9fa4045b4d0ae2910380828fae3b9",
+  "md5": "3694b8fe8d205e7a3424e03a8ac4d089",
+  "crc32": "7f0bcd08",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Curly Monkey for Amiga.adf"
+  ],
+  "title": "Curly Monkey",
+  "year": "2026",
+  "publisher": "BREADPIXEL Games",
+  "developer": "BREADPIXEL Games",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Der Affe Curly Monkey wehrt sich in einem von Schlangen wimmelnden Dschungel mit einem Bananen-Bumerang. Am Ende jedes Abschnitts wartet ein Edelstein, den man einsammeln muss, um in weitere Teile des Dschungels zu gelangen. Das Spiel ist kurz und für einen Spieler ausgelegt.\n\nEine Diskette.",
+  "texts": {
+    "de": "Der Affe Curly Monkey wehrt sich in einem von Schlangen wimmelnden Dschungel mit einem Bananen-Bumerang. Am Ende jedes Abschnitts wartet ein Edelstein, den man einsammeln muss, um in weitere Teile des Dschungels zu gelangen. Das Spiel ist kurz und für einen Spieler ausgelegt.\n\nEine Diskette.",
+    "en": "The monkey Curly Monkey fights his way through a snake-infested jungle with a banana boomerang. A gem waits at the end of each stage and has to be collected to reach further parts of the jungle. It is a short game for one player.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/fd/fd8e78b288fc2e39f14f2b933f73df53f50607e8.png",
+    "sstitle": "images/2e/2e12cf4b8e63aa01203e4906ea5d60cf075403bf.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1e0996b43f0ed43fe20e31f80e06d1c1985d7bb7",
+  "md5": "9566c260a4b846151da376a5df79f6ef",
+  "crc32": "65b9ee4a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Magic Boy.adf"
+  ],
+  "title": "Magic Boy",
+  "year": "1993",
+  "publisher": "Empire",
+  "developer": "Blue Turtle",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-2",
+  "synopsis": "Jump-’n’-Run um einen Zauberlehrling, der ein Meister seines Fachs werden will. Gegner werden beschossen, in einen Sack gesteckt und fortgeworfen. Die Reise führt durch die vier Welten Sand Land, Wet World, Plastic Place und Future Zone, unterwegs helfen Extras. Zwei Personen spielen abwechselnd.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, keine Kollision, Zeit und Tasten im Spiel.",
+  "texts": {
+    "de": "Jump-’n’-Run um einen Zauberlehrling, der ein Meister seines Fachs werden will. Gegner werden beschossen, in einen Sack gesteckt und fortgeworfen. Die Reise führt durch die vier Welten Sand Land, Wet World, Plastic Place und Future Zone, unterwegs helfen Extras. Zwei Personen spielen abwechselnd.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, keine Kollision, Zeit und Tasten im Spiel.",
+    "en": "A platform game about an apprentice wizard who wants to become a master of his craft. Enemies are shot, stuffed into a bag and thrown away. The journey leads through the four worlds Sand Land, Wet World, Plastic Place and Future Zone, with power-ups to help along the way. Two players take turns.\n\nOne disk. Flashtro version with trainer: lives, no collision, time and in-game keys."
+  },
+  "images": {
+    "ss": "images/f7/f787d26e223b5fff003979cf59f6fb06611453ee.png",
+    "sstitle": "images/32/32a48eb455d4513128cd6b9c55c8906b795282b4.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

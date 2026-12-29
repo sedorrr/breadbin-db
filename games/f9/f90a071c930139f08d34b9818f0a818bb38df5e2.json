@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f90a071c930139f08d34b9818f0a818bb38df5e2",
+  "md5": "ab6a2c7daf701244f2f25c2d1000ed3c",
+  "crc32": "1ca23c68",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "ATF II - Advanced Tactical Fighter II.adf"
+  ],
+  "title": "ATF II: Advanced Tactical Fighter II",
+  "year": "1990",
+  "publisher": "Digital Integration",
+  "genres": [
+    "Simulation",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Actionbetontes Flugspiel mit dem Kampfjet ATF. In einer Reihe von Einsätzen gilt es, gegnerische Ziele auszuschalten, darunter Flugzeuge, Radaranlagen, Stützpunkte und U-Boote. Der Schwerpunkt liegt mehr auf schnellen Kämpfen als auf einer detailgetreuen Nachbildung des Fliegens.\n\nEine Diskette.",
+  "texts": {
+    "de": "Actionbetontes Flugspiel mit dem Kampfjet ATF. In einer Reihe von Einsätzen gilt es, gegnerische Ziele auszuschalten, darunter Flugzeuge, Radaranlagen, Stützpunkte und U-Boote. Der Schwerpunkt liegt mehr auf schnellen Kämpfen als auf einer detailgetreuen Nachbildung des Fliegens.\n\nEine Diskette.",
+    "en": "An action-oriented flying game with the ATF fighter jet. Across a series of missions the player has to take out enemy targets, including aircraft, radar installations, bases and submarines. The emphasis is on quick combat rather than on a detailed recreation of flying.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/4a/4a0692b6563f5acf3bd13a82980dcb5ccea88be8.png",
+    "sstitle": "images/f5/f5dc58b2a5c977e8e01c918514425846b4229801.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

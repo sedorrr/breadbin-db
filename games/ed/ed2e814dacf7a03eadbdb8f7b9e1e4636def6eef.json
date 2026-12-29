@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ed2e814dacf7a03eadbdb8f7b9e1e4636def6eef",
+  "md5": "d9a66395b40cf7a398eaf3baacf74b2b",
+  "crc32": "ccd7fff8",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Wicked.adf"
+  ],
+  "title": "Wicked",
+  "year": "1989",
+  "publisher": "Electric Dreams",
+  "developer": "Binary Vision",
+  "genres": [
+    "Strategie",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Echtzeit-Strategie-Actionspiel mit Gruselmotiven. In Sternbildern des Tierkreises bekämpfen sich Licht und Finsternis: Die Spielfigur verbreitet Sporen des Guten, schießt auf Wächter des Bösen und drängt dessen wuchernde Gewächse zurück, bis das Feld erobert ist.\n\nEine Diskette.",
+  "texts": {
+    "de": "Echtzeit-Strategie-Actionspiel mit Gruselmotiven. In Sternbildern des Tierkreises bekämpfen sich Licht und Finsternis: Die Spielfigur verbreitet Sporen des Guten, schießt auf Wächter des Bösen und drängt dessen wuchernde Gewächse zurück, bis das Feld erobert ist.\n\nEine Diskette.",
+    "en": "A real-time strategy action game with horror imagery. Light and darkness battle in the signs of the zodiac: the player spreads spores of good, shoots the guardians of evil and drives back its creeping growth until the field has been won.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/5e/5e507cc3f035d797e4b1954866ba9e672980d84f.png",
+    "sstitle": "images/83/8395aa44a67e4b43fcf025f2354aabfb117c1d7f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

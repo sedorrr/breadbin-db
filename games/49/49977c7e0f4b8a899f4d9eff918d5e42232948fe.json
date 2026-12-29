@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "49977c7e0f4b8a899f4d9eff918d5e42232948fe",
+  "md5": "daa5f7e14cd1eff6bcf3e8e7561a54e1",
+  "crc32": "4d1aec63",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "World Games.adf"
+  ],
+  "title": "World Games",
+  "year": "1987",
+  "publisher": "Epyx",
+  "developer": "Westwood",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-8",
+  "synopsis": "Sportsammlung mit landestypischen Disziplinen aus aller Welt, etwa Gewichtheben, Fassspringen, Klippenspringen, Baumstammwerfen, Bullenreiten oder Sumo. Bis zu acht Personen treten nacheinander an.\n\nEine Diskette.",
+  "texts": {
+    "de": "Sportsammlung mit landestypischen Disziplinen aus aller Welt, etwa Gewichtheben, Fassspringen, Klippenspringen, Baumstammwerfen, Bullenreiten oder Sumo. Bis zu acht Personen treten nacheinander an.\n\nEine Diskette.",
+    "en": "A sports collection of events typical of countries around the world, such as weightlifting, barrel jumping, cliff diving, caber toss, bull riding and sumo. Up to eight players take turns.\n\nOne disk."
+  },
+  "images": {
+    "sstitle": "images/cb/cb990e5f4c28895535eb8fbadbfa3d4619c77450.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

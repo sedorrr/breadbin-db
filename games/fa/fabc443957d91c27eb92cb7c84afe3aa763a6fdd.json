@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "fabc443957d91c27eb92cb7c84afe3aa763a6fdd",
+  "md5": "e2dd7e633f2078f498414e95b87a7f1c",
+  "crc32": "891e0629",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Katakis (1989)(Rainbow Arts).adf"
+  ],
+  "title": "Katakis",
+  "year": "1988",
+  "publisher": "Rainbow Arts",
+  "developer": "Factor 5",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Von R-Type geprägter Shooter: Ein Raumschiff kämpft in sechs seitlich scrollenden Levels gegen die Maschinenintelligenzen des Planeten Katakis. Extras bringen Streuschüsse, abprallende Laser, Zielraketen und Begleitsatelliten; durch Halten des Feuerknopfs lädt sich ein starker Schuss auf.\n\nEine Diskette.",
+  "texts": {
+    "de": "Von R-Type geprägter Shooter: Ein Raumschiff kämpft in sechs seitlich scrollenden Levels gegen die Maschinenintelligenzen des Planeten Katakis. Extras bringen Streuschüsse, abprallende Laser, Zielraketen und Begleitsatelliten; durch Halten des Feuerknopfs lädt sich ein starker Schuss auf.\n\nEine Diskette.",
+    "en": "A shooter strongly influenced by R-Type: a lone spaceship fights the machine intelligences of the planet Katakis across six side-scrolling levels. Power-ups add spread shots, bouncing lasers, homing fire and protective satellites, and holding the fire button charges a power shot.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/cb/cb0b01f36c5b59ea9e03e5eaf99352f6310bbd89.png",
+    "sstitle": "images/48/48b37b5c8eba800de088e3b390275e975162db6f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

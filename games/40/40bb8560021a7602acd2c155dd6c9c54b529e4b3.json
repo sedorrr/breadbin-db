@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "40bb8560021a7602acd2c155dd6c9c54b529e4b3",
+  "md5": "d3ea2eabe757dd7218f014ac604cecb4",
+  "crc32": "aaa0c54d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Continental Circus.adf"
+  ],
+  "title": "Continental Circus",
+  "year": "1989",
+  "publisher": "Virgin Mastertronic",
+  "developer": "Teque",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Formel-Rennen aus der Verfolgerperspektive auf Strecken rund um die Welt. Um weiterzukommen, muss in jedem Lauf eine vorgegebene Platzierung erreicht werden; beschädigte Wagen sollten rechtzeitig an die Box. Umsetzung des Automaten von Taito, der mit 3D-Brille gespielt wurde.\n\nEine Diskette. Crack von The Medway Boys und Ikari mit Trainer von Miracle.",
+  "texts": {
+    "de": "Formel-Rennen aus der Verfolgerperspektive auf Strecken rund um die Welt. Um weiterzukommen, muss in jedem Lauf eine vorgegebene Platzierung erreicht werden; beschädigte Wagen sollten rechtzeitig an die Box. Umsetzung des Automaten von Taito, der mit 3D-Brille gespielt wurde.\n\nEine Diskette. Crack von The Medway Boys und Ikari mit Trainer von Miracle.",
+    "en": "Formula racing seen from behind the car on tracks around the world. A required position has to be reached in each race to carry on, and a damaged car should head for the pits in time. A conversion of Taito's arcade game, which was played with 3D glasses.\n\nOne disk. Crack by The Medway Boys and Ikari with trainer by Miracle."
+  },
+  "images": {
+    "ss": "images/20/206815f032b845dda2138279ec940803bfcc585a.png",
+    "sstitle": "images/29/29492bcdcfc0069e432f92096df1c6204b994a70.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "de7e4324a295b52924545cdcbd43346a0bf2ce85",
+  "md5": "8428451c94101d84221cd5501d3054fa",
+  "crc32": "780d9fa8",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Airball.adf"
+  ],
+  "title": "Airball",
+  "year": "1989",
+  "publisher": "Microdeal",
+  "genres": [
+    "Action / Abenteuer",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein böser Zauberer hat die Spielfigur in einen Luftball mit einem kleinen Leck verwandelt. Um wieder Mensch zu werden, muss man in einem Labyrinth aus 150 isometrischen Räumen das Zauberbuch und die Zutaten finden. Manche Stellen lassen sich nur mit bestimmten Gegenständen überwinden.\n\nEine Diskette. Fassung mit Trainer von Black Monks: Leben.",
+  "texts": {
+    "de": "Ein böser Zauberer hat die Spielfigur in einen Luftball mit einem kleinen Leck verwandelt. Um wieder Mensch zu werden, muss man in einem Labyrinth aus 150 isometrischen Räumen das Zauberbuch und die Zutaten finden. Manche Stellen lassen sich nur mit bestimmten Gegenständen überwinden.\n\nEine Diskette. Fassung mit Trainer von Black Monks: Leben.",
+    "en": "An evil wizard has turned the hero into a ball of air with a slow leak. To become human again, the player has to find the spellbook and the ingredients in a maze of 150 isometric rooms. Some places can only be passed with the help of particular objects.\n\nOne disk. Version with trainer by Black Monks: lives."
+  },
+  "images": {
+    "ss": "images/80/804ae82ee2b9756ac8c1cdde5bedfddd3868bc63.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

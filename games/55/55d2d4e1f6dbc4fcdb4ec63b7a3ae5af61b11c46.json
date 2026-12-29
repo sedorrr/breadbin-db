@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "55d2d4e1f6dbc4fcdb4ec63b7a3ae5af61b11c46",
+  "md5": "851675226c5d536dcc72ec8b3249d967",
+  "crc32": "027280b0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Mission Elevator.adf"
+  ],
+  "title": "Mission Elevator",
+  "year": "1987",
+  "publisher": "Eurogold",
+  "developer": "Micro-Partner",
+  "genres": [
+    "Action",
+    "Plattform"
+  ],
+  "synopsis": "Terroristen haben in einem Hochhaushotel eine Bombe gelegt, die entschärft werden muss. Man fährt mit Aufzügen durch die Etagen, durchsucht Möbel, weicht Gegnern aus und sucht den Portier mit dem Schlüssel zum nächsten Gebäudeabschnitt. Die Teile des Stoppcodes sind über die Abschnitte verteilt, Hinweise geben Gegner und der Barmann.\n\nEine Diskette.",
+  "texts": {
+    "de": "Terroristen haben in einem Hochhaushotel eine Bombe gelegt, die entschärft werden muss. Man fährt mit Aufzügen durch die Etagen, durchsucht Möbel, weicht Gegnern aus und sucht den Portier mit dem Schlüssel zum nächsten Gebäudeabschnitt. Die Teile des Stoppcodes sind über die Abschnitte verteilt, Hinweise geben Gegner und der Barmann.\n\nEine Diskette.",
+    "en": "Terrorists have planted a bomb in a high-rise hotel, and it has to be defused. The player rides lifts between floors, searches furniture, evades enemies and tracks down the porter holding the key to the next section of the building. The parts of the stop code are spread across these sections, with clues from enemies and the barman.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/96/960cdd76747f88f3205c499d0fb1c215ce3788cd.png",
+    "sstitle": "images/81/815774d0aa44ecee4a96cf673ee219d89850a0a6.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

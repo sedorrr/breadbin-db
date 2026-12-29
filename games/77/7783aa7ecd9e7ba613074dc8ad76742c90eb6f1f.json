@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7783aa7ecd9e7ba613074dc8ad76742c90eb6f1f",
+  "md5": "92f478e748c2b5a48d0e83f8070d22ae",
+  "crc32": "225830b0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "kid-graticulous-v1.21.adf"
+  ],
+  "title": "Kid Graticulous",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Neufassung des 8-Bit-Klassikers Kid Grid. Eine Figur läuft die Linien eines Gitters ab, um die Felder einzufärben, und weicht dabei den Verfolgern aus, die sich eine begrenzte Zahl von Malen mit dem Feuerknopf betäuben lassen. Fragezeichenfelder bringen Boni. Die Schwierigkeit ist in mehreren Stufen wählbar.\n\nEine Diskette. Für den Amiga 500 mit 512 KB.",
+  "texts": {
+    "de": "Neufassung des 8-Bit-Klassikers Kid Grid. Eine Figur läuft die Linien eines Gitters ab, um die Felder einzufärben, und weicht dabei den Verfolgern aus, die sich eine begrenzte Zahl von Malen mit dem Feuerknopf betäuben lassen. Fragezeichenfelder bringen Boni. Die Schwierigkeit ist in mehreren Stufen wählbar.\n\nEine Diskette. Für den Amiga 500 mit 512 KB.",
+    "en": "A new take on the 8-bit classic Kid Grid. A character runs along the lines of a grid to colour in the squares while avoiding pursuers, which can be stunned with the fire button a limited number of times. Question mark squares award bonuses. Several difficulty levels can be selected.\n\nOne disk. For the Amiga 500 with 512 KB."
+  },
+  "images": {
+    "ss": "images/00/006d7405a49725f567c32c025009316f4734215c.png",
+    "sstitle": "images/64/64c722fc1b625036134193820f4ed7ac55cd07c5.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

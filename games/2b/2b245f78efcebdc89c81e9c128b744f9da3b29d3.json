@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "2b245f78efcebdc89c81e9c128b744f9da3b29d3",
+  "md5": "f1896d41aaa1e25d2d4569aa441e137e",
+  "crc32": "a2ec68f0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Galactic Conqueror.adf"
+  ],
+  "title": "Galactic Conqueror",
+  "year": "1988",
+  "publisher": "Titus",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Mit dem Raumjäger Thunder Cloud II greift man Planeten an, die der Feind besetzt hat, während dessen Truppen auf die Raumstation Gallion vorrücken. Die Actionabschnitte am Boden, in der Luft und im All werden in Pseudo-3D von hinten gezeigt. Auf einer Galaxiekarte, auf der die Invasion in Echtzeit fortschreitet, wählt man die Ziele.\n\nEine Diskette.",
+  "texts": {
+    "de": "Mit dem Raumjäger Thunder Cloud II greift man Planeten an, die der Feind besetzt hat, während dessen Truppen auf die Raumstation Gallion vorrücken. Die Actionabschnitte am Boden, in der Luft und im All werden in Pseudo-3D von hinten gezeigt. Auf einer Galaxiekarte, auf der die Invasion in Echtzeit fortschreitet, wählt man die Ziele.\n\nEine Diskette.",
+    "en": "Flying the space fighter Thunder Cloud II, the player strikes enemy-held planets while hostile forces close in on the space station Gallion. Action stages on the ground, in the air and in space are shown in pseudo-3D from behind. Targets are chosen on a galactic map where the invasion advances in real time.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/97/97bf707ed193948938d3a50f483bd31841dae46c.png",
+    "sstitle": "images/ed/edf90443f0c23329d09059a22c748393c937bd15.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

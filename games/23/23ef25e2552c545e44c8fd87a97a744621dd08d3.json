@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "23ef25e2552c545e44c8fd87a97a744621dd08d3",
+  "md5": "806d408cab2ec203b545ee70bdce18db",
+  "crc32": "6a3c0932",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Chase H.Q..adf"
+  ],
+  "title": "Chase H.Q.",
+  "year": "1989",
+  "publisher": "Ocean",
+  "developer": "Teque",
+  "genres": [
+    "Rennen",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Als Polizist verfolgt man in einem schwarzen Sportwagen flüchtende Verbrecher. Unter Zeitdruck muss das Zielfahrzeug im dichten Verkehr eingeholt und dann so lange gerammt werden, bis es aufgibt. Turboschübe helfen beim Aufholen. Umsetzung des Automaten von Taito.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Zeit, Credits und Tasten im Spiel.",
+  "texts": {
+    "de": "Als Polizist verfolgt man in einem schwarzen Sportwagen flüchtende Verbrecher. Unter Zeitdruck muss das Zielfahrzeug im dichten Verkehr eingeholt und dann so lange gerammt werden, bis es aufgibt. Turboschübe helfen beim Aufholen. Umsetzung des Automaten von Taito.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Zeit, Credits und Tasten im Spiel.",
+    "en": "A police officer in a black sports car chases fleeing criminals. Against the clock the target vehicle has to be caught up with in heavy traffic and then rammed until it gives up. Turbo boosts help to close the gap. A conversion of Taito's arcade game.\n\nOne disk. Flashtro version with trainer: time, credits and in-game keys."
+  },
+  "images": {
+    "ss": "images/37/3781b0fb47edd73050de6473cc3cdad8ffaf0956.png",
+    "sstitle": "images/a7/a7b532d56044f1b481e7852edcf9505b64db571b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

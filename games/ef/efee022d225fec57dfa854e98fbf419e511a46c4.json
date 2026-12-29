@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "efee022d225fec57dfa854e98fbf419e511a46c4",
+  "md5": "83fc8f4ef5c23118c525951bbbe6470f",
+  "crc32": "4c5bc390",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Licence to Kill.adf"
+  ],
+  "title": "Licence to Kill",
+  "year": "1989",
+  "publisher": "Domark",
+  "developer": "Quixel",
+  "genres": [
+    "Action",
+    "Shoot'em Up / Vertikal"
+  ],
+  "synopsis": "Actionspiel zum James-Bond-Film von 1989, meist mit vertikal scrollender Draufsicht. Bond verfolgt den Drogenboss Sanchez in sechs Abschnitten, die der Filmhandlung folgen: mit dem Hubschrauber, zu Fuß, unter Wasser, auf Wasserski und am Steuer eines Tanklastzugs.\n\nEine Diskette. Fassung mit Trainer von Bamiga Sector One: Leben und Zeit.",
+  "texts": {
+    "de": "Actionspiel zum James-Bond-Film von 1989, meist mit vertikal scrollender Draufsicht. Bond verfolgt den Drogenboss Sanchez in sechs Abschnitten, die der Filmhandlung folgen: mit dem Hubschrauber, zu Fuß, unter Wasser, auf Wasserski und am Steuer eines Tanklastzugs.\n\nEine Diskette. Fassung mit Trainer von Bamiga Sector One: Leben und Zeit.",
+    "en": "An action game tied to the 1989 James Bond film, mostly viewed from above with vertical scrolling. Bond pursues the drug lord Sanchez through six sections that follow the plot of the film: by helicopter, on foot, underwater, on water skis and at the wheel of a tanker truck.\n\nOne disk. Version with trainer by Bamiga Sector One: lives and time."
+  },
+  "images": {
+    "ss": "images/2b/2b3b4aa6fa5d72a6d024ce0c8a49095c7a335ced.png",
+    "sstitle": "images/3e/3e0eee96a2ac4ed5e62d096ac6a9c7c55d882652.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

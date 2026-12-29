@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b25c7d2141a01748f6aebaa7c295c9ea0aacc382",
+  "md5": "d93f0dd9b2d86a5bc5d29824c2dd2a1e",
+  "crc32": "850ed35b",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Millennium 2.2.adf"
+  ],
+  "title": "Millennium 2.2",
+  "year": "1989",
+  "publisher": "Electric Dreams",
+  "developer": "Ian Bird",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Nachdem die Erde verwüstet wurde, verwaltet man von der Mondbasis aus Rohstoffe, Energie und Forschung. Sonden und Schiffe erschließen Planeten und Monde des Sonnensystems, Kolonien entstehen, und Angriffe müssen abgewehrt werden. Ziel ist es, die Erde wieder bewohnbar zu machen; Nachfolger ist „Deuteros“.\n\nEine Diskette. Sprache: Englisch.",
+  "texts": {
+    "de": "Nachdem die Erde verwüstet wurde, verwaltet man von der Mondbasis aus Rohstoffe, Energie und Forschung. Sonden und Schiffe erschließen Planeten und Monde des Sonnensystems, Kolonien entstehen, und Angriffe müssen abgewehrt werden. Ziel ist es, die Erde wieder bewohnbar zu machen; Nachfolger ist „Deuteros“.\n\nEine Diskette. Sprache: Englisch.",
+    "en": "With Earth devastated, resources, energy and research are managed from the Moon base. Probes and ships open up planets and moons of the solar system, colonies are founded and attacks have to be repelled. The goal is to make Earth habitable again; the successor is “Deuteros”.\n\nOne disk. Language: English."
+  },
+  "images": {
+    "ss": "images/c3/c36c17a2509a26ae2678db963a0ee12d823fc37c.png",
+    "sstitle": "images/62/62831d4244168192beb3703f73f206191aebed90.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

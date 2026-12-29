@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "83fc3148c92dded734d2602cb09351b8bcc6277a",
+  "md5": "832cbfbacfa816bf3e0fa1e39350d3a2",
+  "crc32": "2d6acfcd",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "EqSpectre.adf"
+  ],
+  "title": "Equilibrium Spectre",
+  "year": "2026",
+  "publisher": "7TowersoftGames",
+  "developer": "7TowersoftGames",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Das Spielfeld liegt auf einer Wippe. Man räumt gleiche Farben ab, doch jeder Stein hat Gewicht: Wird eine Seite leichter, kippt der Balken und die übrigen Steine rutschen schräg zur tieferen Seite. Entscheidend ist daher die Reihenfolge der Züge. Neigt sich der Balken zu weit, rutscht das ganze Feld herunter. Es gibt sechzig Level.\n\nEine Diskette. Benötigt einen AGA-Rechner (Amiga 1200).",
+  "texts": {
+    "de": "Das Spielfeld liegt auf einer Wippe. Man räumt gleiche Farben ab, doch jeder Stein hat Gewicht: Wird eine Seite leichter, kippt der Balken und die übrigen Steine rutschen schräg zur tieferen Seite. Entscheidend ist daher die Reihenfolge der Züge. Neigt sich der Balken zu weit, rutscht das ganze Feld herunter. Es gibt sechzig Level.\n\nEine Diskette. Benötigt einen AGA-Rechner (Amiga 1200).",
+    "en": "The board is mounted on a pivot. Matching colours clears tiles, but every tile has weight: when one side gets lighter, the beam tilts and the remaining tiles slide diagonally towards the low side, so the order of moves matters. If the beam leans too far, the whole board slides off. There are sixty levels.\n\nOne disk. Requires an AGA machine (Amiga 1200)."
+  },
+  "images": {
+    "ss": "images/83/83f3207916f32f56d5cccb9feaa6e6c3dc9d71dc.png",
+    "sstitle": "images/c7/c7282da30686d761b8580631013608406f60e327.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

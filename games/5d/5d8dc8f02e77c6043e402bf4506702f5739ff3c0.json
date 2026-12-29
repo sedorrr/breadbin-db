@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5d8dc8f02e77c6043e402bf4506702f5739ff3c0",
+  "md5": "6c1195c690b44e07e5ec80420cbc01e8",
+  "crc32": "d2f332be",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "HOTPOP.adf"
+  ],
+  "title": "Hot Pop",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1-2",
+  "synopsis": "Remake des C64-Klassikers Hot Pop (in Japan Nuts & Milk) von 1984: Man klettert, springt und federt sich per Trampolin durch die Runden zur Liebsten im Häuschen oben, sammelt Früchte und weicht Gegnern aus. Levels und Regeln entsprechen dem Original; ein Leveleditor ist dabei.\n\nEine Diskette. 512 KB Chip-RAM; 1–2 Spieler abwechselnd am selben Joystick.",
+  "texts": {
+    "de": "Remake des C64-Klassikers Hot Pop (in Japan Nuts & Milk) von 1984: Man klettert, springt und federt sich per Trampolin durch die Runden zur Liebsten im Häuschen oben, sammelt Früchte und weicht Gegnern aus. Levels und Regeln entsprechen dem Original; ein Leveleditor ist dabei.\n\nEine Diskette. 512 KB Chip-RAM; 1–2 Spieler abwechselnd am selben Joystick.",
+    "en": "A remake of the 1984 Commodore 64 game Hot Pop (Nuts & Milk in Japan): the player climbs, jumps and uses trampolines to reach a sweetheart in the little house at the top, collecting fruit and avoiding enemies. Levels and rules follow the original, and a level editor is included.\n\nOne disk. 512 KB of chip RAM; 1–2 players taking turns on the same joystick."
+  },
+  "images": {
+    "ss": "images/6e/6ea55f5766c89266d1ef4568822f669546eaca8a.png",
+    "sstitle": "images/30/30a5ebd64e3afc5acdf1c316644692148f4d32c3.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

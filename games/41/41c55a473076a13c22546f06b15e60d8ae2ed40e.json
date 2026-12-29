@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "41c55a473076a13c22546f06b15e60d8ae2ed40e",
+  "md5": "422ccd2ad2aeada8df11d45f2d873711",
+  "crc32": "d5eb6a98",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "inviyya_2021_may_29.adf"
+  ],
+  "title": "Inviyya",
+  "year": "2021",
+  "publisher": "Tigerskunk",
+  "developer": "Tigerskunk",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Horizontal scrollendes Shoot ’em Up von Tigerskunk für klassische Amiga-Rechner. Man steuert ein Raumschiff durch die Level, weicht dem gegnerischen Feuer aus und schießt die Angreifer ab. Die Veröffentlichung war im April 2021, später folgten eine neu abgestimmte Fassung und ein zusätzliches Level.\n\nEine Diskette.",
+  "texts": {
+    "de": "Horizontal scrollendes Shoot ’em Up von Tigerskunk für klassische Amiga-Rechner. Man steuert ein Raumschiff durch die Level, weicht dem gegnerischen Feuer aus und schießt die Angreifer ab. Die Veröffentlichung war im April 2021, später folgten eine neu abgestimmte Fassung und ein zusätzliches Level.\n\nEine Diskette.",
+    "en": "A horizontally scrolling shoot ’em up by Tigerskunk for classic Amiga computers. The player steers a spaceship through the levels, dodges enemy fire and shoots down the attackers. It was released in April 2021, followed later by a rebalanced version and an additional level.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/45/457e4eb2b5f32854c5437394ac42d4e7afc94806.png",
+    "sstitle": "images/da/da729b0804ae35c1faa355edcaa666c5ce29e20f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

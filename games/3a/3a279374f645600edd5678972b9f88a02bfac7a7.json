@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3a279374f645600edd5678972b9f88a02bfac7a7",
+  "md5": "00660c29922abb69ae30eba9acc65a58",
+  "crc32": "f5eb8e2b",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Rocketball.adf"
+  ],
+  "title": "RocketBall",
+  "year": "2026",
+  "publisher": "korn3n70",
+  "developer": "Massimo Bonomo",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Amiga-Umsetzung des C64-Spiels Rocketball (IJK Software, 1985), angelehnt an den Film „Rollerball“: Zwei Teams aus je fünf Rollschuhfahrern kämpfen auf einer Steilbahn um eine Stahlkugel, die ins Tor in der Wand geworfen werden muss. Neben der originalgetreuen Fassung gibt es ein Remake mit neuer Grafik, Ansager, Motorrädern und neuen Regeln.\n\nEine Diskette. Originalfassung ab A500 mit 1 MB; das Remake braucht einen schnellen Amiga und Festplatte.\n\nCode: Massimo Bonomo · Originalspiel: John Sinclair · Musik (Original): L. Pilling",
+  "texts": {
+    "de": "Amiga-Umsetzung des C64-Spiels Rocketball (IJK Software, 1985), angelehnt an den Film „Rollerball“: Zwei Teams aus je fünf Rollschuhfahrern kämpfen auf einer Steilbahn um eine Stahlkugel, die ins Tor in der Wand geworfen werden muss. Neben der originalgetreuen Fassung gibt es ein Remake mit neuer Grafik, Ansager, Motorrädern und neuen Regeln.\n\nEine Diskette. Originalfassung ab A500 mit 1 MB; das Remake braucht einen schnellen Amiga und Festplatte.\n\nCode: Massimo Bonomo · Originalspiel: John Sinclair · Musik (Original): L. Pilling",
+    "en": "An Amiga conversion of the C64 game Rocketball (IJK Software, 1985), inspired by the film “Rollerball”: two teams of five skaters fight on a banked track for a steel ball that has to be thrown into the goal in the wall. Besides the faithful edition there is a remake with new graphics, an announcer, motorbikes and new rules.\n\nOne disk. Original edition runs on an A500 with 1 MB; the remake needs a fast Amiga and a hard disk.\n\nCode: Massimo Bonomo · Originalspiel: John Sinclair · Music (Original): L. Pilling"
+  },
+  "images": {
+    "ss": "images/69/69db641746c6c226aba6562a92358fe010780e81.png",
+    "sstitle": "images/ad/ad20ac2fca6e6797b2eaac9ed319dd5ce9e92d91.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

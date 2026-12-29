@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f06ea877b3cd127b7c324314b508e2d97cfb04e4",
+  "md5": "fe1b3f7c3295c52d66f831af3dd91cbf",
+  "crc32": "247ec0ad",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Titan.adf"
+  ],
+  "title": "Titan",
+  "year": "1989",
+  "publisher": "Titus",
+  "developer": "Titus",
+  "genres": [
+    "Action / Breakout Spiele",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Breakout-Variante in Labyrinthen, die in alle Richtungen scrollen. Ein kleiner Schläger lässt sich frei bewegen und muss den Ball so lenken, dass alle zerstörbaren Blöcke eines Levels verschwinden. In den insgesamt 80 Labyrinthen kommen Hindernisse wie Teleporter und Totenköpfe hinzu, deren Berührung ein Leben kostet.\n\nEine Diskette. Crack von World of Wonders.",
+  "texts": {
+    "de": "Breakout-Variante in Labyrinthen, die in alle Richtungen scrollen. Ein kleiner Schläger lässt sich frei bewegen und muss den Ball so lenken, dass alle zerstörbaren Blöcke eines Levels verschwinden. In den insgesamt 80 Labyrinthen kommen Hindernisse wie Teleporter und Totenköpfe hinzu, deren Berührung ein Leben kostet.\n\nEine Diskette. Crack von World of Wonders.",
+    "en": "A Breakout variant set in mazes that scroll in all directions. A small bat can be moved freely and has to guide the ball so that every destructible block of a level disappears. The 80 mazes add obstacles such as teleporters and skulls, which cost a life on contact.\n\nOne disk. Crack by World of Wonders."
+  },
+  "images": {
+    "ss": "images/cb/cb47bb9ce5281e843b5cbed01a7fb08fea0900fa.png",
+    "sstitle": "images/5d/5d254111cc769195b41aa154b09496fc8952f442.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

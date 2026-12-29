@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "812452c08749da81ddaabc6d6570e9674b1bbb85",
+  "md5": "da7efd4ca1d91784f18f33b25e1b01f4",
+  "crc32": "f3321d6c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Nicky Boom.adf"
+  ],
+  "title": "Nicky Boom",
+  "year": "1992",
+  "publisher": "Microïds",
+  "developer": "Microïds",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Der Junge Nicky will seinen Großvater aus der Gewalt einer bösen Hexe befreien. Er läuft und springt durch seitlich und nach oben und unten scrollende Level, wehrt sich gegen Gegner und sammelt Gegenstände und Boni ein. Das Spiel ist auch als „Nicky Boum“ bekannt.\n\nEine Diskette. Fassung mit Trainer von Anthrox: Leben, Energie, Bomben, Schlüssel und Tasten im Spiel.",
+  "texts": {
+    "de": "Der Junge Nicky will seinen Großvater aus der Gewalt einer bösen Hexe befreien. Er läuft und springt durch seitlich und nach oben und unten scrollende Level, wehrt sich gegen Gegner und sammelt Gegenstände und Boni ein. Das Spiel ist auch als „Nicky Boum“ bekannt.\n\nEine Diskette. Fassung mit Trainer von Anthrox: Leben, Energie, Bomben, Schlüssel und Tasten im Spiel.",
+    "en": "A boy called Nicky sets out to rescue his grandfather from a wicked witch. He runs and jumps through levels that scroll in several directions, fights off enemies and collects items and bonuses. The game is also known as “Nicky Boum”.\n\nOne disk. Version with trainer by Anthrox: lives, energy, bombs, keys and in-game keys."
+  },
+  "images": {
+    "ss": "images/e4/e42c90146581a238835913b4eeedd1a7e417c8db.png",
+    "sstitle": "images/27/27476baa4d377b91073e6e7ab0b10516457035f8.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

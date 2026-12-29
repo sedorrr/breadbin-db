@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "32d10275eb79a9931f3b7716ccefde3149f6b84a",
+  "md5": "96ad34c6fbbab1ab251c378a4e278cea",
+  "crc32": "925e5b2f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "EbonStar.adf"
+  ],
+  "title": "EbonStar",
+  "year": "1988",
+  "publisher": "MicroIllusions",
+  "developer": "The Dreamers Guild",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1-4",
+  "synopsis": "Bis zu vier Raumschiffe kreisen in einem futuristischen Duell um ein wanderndes Schwarzes Loch. Man beschießt die Gegner so, dass sie hineingezogen werden, und muss sich selbst vor dem Sog in Acht nehmen. Das Schwarze Loch bringt außerdem neue Widersacher hervor. Gespielt wird mit Blick von oben, alle Teilnehmer gleichzeitig.\n\nEine Diskette.",
+  "texts": {
+    "de": "Bis zu vier Raumschiffe kreisen in einem futuristischen Duell um ein wanderndes Schwarzes Loch. Man beschießt die Gegner so, dass sie hineingezogen werden, und muss sich selbst vor dem Sog in Acht nehmen. Das Schwarze Loch bringt außerdem neue Widersacher hervor. Gespielt wird mit Blick von oben, alle Teilnehmer gleichzeitig.\n\nEine Diskette.",
+    "en": "Up to four spaceships circle a wandering black hole in a futuristic duel. Players shoot their rivals so that they are drawn into it while staying clear of its pull themselves. The black hole also spawns new opponents. The action is seen from above, with all participants playing simultaneously.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/a8/a87a6264fd19c39075746ab1bdaf66c010fb7190.png",
+    "sstitle": "images/50/50c3a17dc30c1f5a2b2a5363c7729d3b1a2a36d6.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d62b3e415f309910c2b95c6a52b0b41f31875681",
+  "md5": "d2b401aefa66cdb1ccc3d508479c403f",
+  "crc32": "5845fd76",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "MikeMech.adf"
+  ],
+  "title": "Mike Mech",
+  "year": "2026",
+  "publisher": "LC-Games",
+  "developer": "LC-Games",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Plattformspiel im Retro-Stil, bei dem es gegen die Uhr durch eine Reihe von Räumen geht. Es ist die Amiga-Umsetzung eines Homebrew-Spiels für den C64 mit neu gezeichneter Grafik. In einem Übungsmodus lassen sich einzelne Räume vor einem vollständigen Durchlauf trainieren.\n\nEine Diskette.",
+  "texts": {
+    "de": "Plattformspiel im Retro-Stil, bei dem es gegen die Uhr durch eine Reihe von Räumen geht. Es ist die Amiga-Umsetzung eines Homebrew-Spiels für den C64 mit neu gezeichneter Grafik. In einem Übungsmodus lassen sich einzelne Räume vor einem vollständigen Durchlauf trainieren.\n\nEine Diskette.",
+    "en": "A retro-style platform game in which the player races the clock through a series of rooms. It is the Amiga conversion of a C64 homebrew game with newly drawn graphics. A practice mode lets individual rooms be trained before attempting a full run.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/71/719bd255f23bc980ab385338fa4e4811eb04ec2c.png",
+    "sstitle": "images/7f/7f514a6181dae7c0a87850a17737889992f932ab.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

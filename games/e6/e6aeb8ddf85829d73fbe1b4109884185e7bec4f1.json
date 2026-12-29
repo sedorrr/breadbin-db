@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e6aeb8ddf85829d73fbe1b4109884185e7bec4f1",
+  "md5": "0d11ae0ae4ea524788844cb425553859",
+  "crc32": "0fc80d1b",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "SWIV.adf"
+  ],
+  "title": "SWIV",
+  "year": "1991",
+  "publisher": "Storm",
+  "developer": "The Sales Curve",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1-2",
+  "synopsis": "Der geistige Nachfolger von Silkworm: Wieder treten Hubschrauber und Jeep an, diesmal in einer senkrecht scrollenden Landschaft. Zu zweit spielt man gleichzeitig, jeder mit einem eigenen Fahrzeug.\n\nEine Diskette. Crack von The Company mit Trainer (+6).",
+  "texts": {
+    "de": "Der geistige Nachfolger von Silkworm: Wieder treten Hubschrauber und Jeep an, diesmal in einer senkrecht scrollenden Landschaft. Zu zweit spielt man gleichzeitig, jeder mit einem eigenen Fahrzeug.\n\nEine Diskette. Crack von The Company mit Trainer (+6).",
+    "en": "The spiritual successor to Silkworm: helicopter and jeep return, this time in a vertically scrolling landscape. Two players play at the same time, each with their own vehicle.\n\nOne disk. Crack by The Company with trainer (+6)."
+  },
+  "images": {
+    "ss": "images/40/4077a40d3536583ee52d8675ca9c1a32c99b10a1.png",
+    "sstitle": "images/35/351d6dd5f2d7cc1cb09e0bde551c4990972a6bbb.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

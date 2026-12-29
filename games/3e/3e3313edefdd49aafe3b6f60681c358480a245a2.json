@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3e3313edefdd49aafe3b6f60681c358480a245a2",
+  "md5": "4e9be31ba85d1ee771f831b6ec311f38",
+  "crc32": "6eab98c7",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Arcade Pool (OCS & AGA).adf"
+  ],
+  "title": "Arcade Pool",
+  "year": "1994",
+  "publisher": "Team17",
+  "developer": "Antitesi",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-8",
+  "synopsis": "Billard in der Draufsicht mit einfacher Bedienung und genauer Ballphysik. Zur Wahl stehen britisches und amerikanisches 8-Ball sowie 9-Ball mit einstellbaren Regeln, Computergegner verschiedener Stärke, ein Survivor-Modus, in dem man nur begrenzt danebenstoßen darf, und Speed Pool gegen die Uhr.\n\nEine Diskette. Crack von Delirium.",
+  "texts": {
+    "de": "Billard in der Draufsicht mit einfacher Bedienung und genauer Ballphysik. Zur Wahl stehen britisches und amerikanisches 8-Ball sowie 9-Ball mit einstellbaren Regeln, Computergegner verschiedener Stärke, ein Survivor-Modus, in dem man nur begrenzt danebenstoßen darf, und Speed Pool gegen die Uhr.\n\nEine Diskette. Crack von Delirium.",
+    "en": "Pool seen from above with simple controls and accurate ball physics. It offers British and American 8-ball and 9-ball with adjustable rules, computer opponents of varying strength, a Survivor mode that allows only a limited number of misses, and Speed Pool against the clock.\n\nOne disk. Crack by Delirium."
+  },
+  "images": {
+    "sstitle": "images/47/4707aba8a873b7ae862b04a61cd18edde726b965.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

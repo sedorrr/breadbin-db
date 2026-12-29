@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "dd6ef24e8be6a21be4a540b6599e6adf9e16f2e8",
+  "md5": "d64d65342ec61f8875538be63601e05e",
+  "crc32": "0982c785",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Tanglewood.adf"
+  ],
+  "title": "Tanglewood",
+  "year": "1988",
+  "publisher": "Microdeal",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Onkel Arthur hat die Schürfrechte auf dem Planeten Tanglewood und steht kurz vor einem Prozess mit der Bergbaufirma. In zehn Tagen müssen seine versteckten Unterlagen gefunden werden. Dazu werden fünf ferngesteuerte Fahrzeuge durch eine weitläufige, von oben gesehene Welt gelenkt und Rätsel gelöst.\n\nEine Diskette.\n\nDesign und Code: Ian Murray-Watson · Grafik: Pete Lyon",
+  "texts": {
+    "de": "Onkel Arthur hat die Schürfrechte auf dem Planeten Tanglewood und steht kurz vor einem Prozess mit der Bergbaufirma. In zehn Tagen müssen seine versteckten Unterlagen gefunden werden. Dazu werden fünf ferngesteuerte Fahrzeuge durch eine weitläufige, von oben gesehene Welt gelenkt und Rätsel gelöst.\n\nEine Diskette.\n\nDesign und Code: Ian Murray-Watson · Grafik: Pete Lyon",
+    "en": "Uncle Arthur holds the mining rights on the planet Tanglewood and faces a court case against the mining company. His hidden documents have to be found within ten days. To do so, five remote-controlled vehicles are guided through a large world seen from above, and puzzles are solved.\n\nOne disk.\n\nDesign and code: Ian Murray-Watson · Graphics: Pete Lyon"
+  },
+  "images": {
+    "ss": "images/41/41de1b2bdbaec79d786351836671f8460fb5d692.png",
+    "sstitle": "images/7c/7cdafc562969a50d867cb8c64742ea94b2e37907.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

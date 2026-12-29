@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c6bec6506015cd8c40e643cb15ec71921b05b697",
+  "md5": "4a4856e1b6f679f3960cd8dc14688cb6",
+  "crc32": "36617aa2",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Action Fighter.adf"
+  ],
+  "title": "Action Fighter",
+  "year": "1989",
+  "publisher": "Firebird",
+  "developer": "Core Design",
+  "genres": [
+    "Action",
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Sega-Spiels: In der Ansicht von oben rast man zunächst mit einem Motorrad über die Straßen und schießt Gegner ab. Durch eingesammelte Teile verwandelt sich die Maschine in ein bewaffnetes Auto, das später auch fliegen kann. Jeder Auftrag endet mit einem Angriff auf ein größeres Ziel.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Zeit, keine Kollision und Tasten im Spiel.",
+  "texts": {
+    "de": "Umsetzung des Sega-Spiels: In der Ansicht von oben rast man zunächst mit einem Motorrad über die Straßen und schießt Gegner ab. Durch eingesammelte Teile verwandelt sich die Maschine in ein bewaffnetes Auto, das später auch fliegen kann. Jeder Auftrag endet mit einem Angriff auf ein größeres Ziel.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Zeit, keine Kollision und Tasten im Spiel.",
+    "en": "A conversion of the Sega game: seen from above, the player first races along the roads on a motorbike and shoots enemies. Collected parts turn the bike into an armed car that can later take to the air. Each mission ends with an attack on a larger target.\n\nOne disk. Flashtro version with trainer: lives, time, no collision and in-game keys."
+  },
+  "images": {
+    "ss": "images/c2/c2212003488987a1bd6b1beb7932f12cb44167cf.png",
+    "sstitle": "images/0d/0d33123407ecdd2956b05e614eab7a3015bc23f2.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "6bef1723c1a4681bb851dbccc0e98bde06731c84",
+  "md5": "15a0064578779fd2d49953a6093d8a16",
+  "crc32": "33831787",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "ThunderCats.adf"
+  ],
+  "title": "ThunderCats",
+  "year": "1988",
+  "publisher": "Elite",
+  "genres": [
+    "Action",
+    "Plattform"
+  ],
+  "synopsis": "Lion-O, der Anführer der ThunderCats aus der Zeichentrickserie, sucht das Auge von Thundera, das sich Mumm-Ra angeeignet hat. In seitlich scrollenden Leveln kämpft er sich zunächst mit dem Schwert durch Gegner vom Zwerg bis zur Fledermaus. Aus Behältern lassen sich andere Waffen holen, auch solche für den Fernkampf. Am Ende eines Levels gibt es Bonuspunkte für Zeit und besiegte Feinde.\n\nEine Diskette. Fassung mit Trainer von Bamiga Sector One und Quoram.",
+  "texts": {
+    "de": "Lion-O, der Anführer der ThunderCats aus der Zeichentrickserie, sucht das Auge von Thundera, das sich Mumm-Ra angeeignet hat. In seitlich scrollenden Leveln kämpft er sich zunächst mit dem Schwert durch Gegner vom Zwerg bis zur Fledermaus. Aus Behältern lassen sich andere Waffen holen, auch solche für den Fernkampf. Am Ende eines Levels gibt es Bonuspunkte für Zeit und besiegte Feinde.\n\nEine Diskette. Fassung mit Trainer von Bamiga Sector One und Quoram.",
+    "en": "Lion-O, leader of the ThunderCats from the animated series, is after the Eye of Thundera, which Mumm-Ra has taken. In side-scrolling levels he first fights with his sword against foes ranging from dwarves to bats. Containers yield other weapons, including ones that strike from a distance. Bonus points for time and kills are awarded at the end of each level.\n\nOne disk. Version with trainer by Bamiga Sector One and Quoram."
+  },
+  "images": {
+    "ss": "images/23/230aa8ce674e7dff86ffea87668f45f18a9c9d0e.png",
+    "sstitle": "images/20/20e29c13ede62edbf3d989d016649bb351ec027a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

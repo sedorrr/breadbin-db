@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9352fa378f97e59202a92ecd53b24372c1b71c3a",
+  "md5": "e865aadedc983edef02cc5107b15817a",
+  "crc32": "29a2c306",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Menace.adf"
+  ],
+  "title": "Menace",
+  "year": "1988",
+  "publisher": "Psygnosis",
+  "developer": "DMA Design",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Horizontal scrollender Shooter auf dem Planeten Draconia, dessen Abwehranlagen zerstört werden müssen, um die schädlichen Kreaturen zu vernichten. Unterwegs sammelt man Verbesserungen für das Raumschiff. Es war das erste Spiel von David Jones' Studio DMA Design.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Energie, Waffen und Tasten im Spiel.\n\nCode: David Jones",
+  "texts": {
+    "de": "Horizontal scrollender Shooter auf dem Planeten Draconia, dessen Abwehranlagen zerstört werden müssen, um die schädlichen Kreaturen zu vernichten. Unterwegs sammelt man Verbesserungen für das Raumschiff. Es war das erste Spiel von David Jones' Studio DMA Design.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Energie, Waffen und Tasten im Spiel.\n\nCode: David Jones",
+    "en": "A horizontally scrolling shooter on the planet Draconia, whose defence systems have to be destroyed in order to wipe out the harmful creatures. Upgrades for the ship can be collected along the way. It was the first game from David Jones' studio DMA Design.\n\nOne disk. Flashtro version with trainer: energy, weapons and in-game keys.\n\nCode: David Jones"
+  },
+  "images": {
+    "ss": "images/2f/2fdcadb386c9ed1cdacc50d3a18c01cb972f2c94.png",
+    "sstitle": "images/9a/9ad4e983b8b5440dbb809f8b8cf09b56cf6cc958.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

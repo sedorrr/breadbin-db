@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "0636b7d964ef125f288dee239a5d9f58f3b9affa",
+  "md5": "97b840ba2f00bb529291a97aead28fec",
+  "crc32": "a6e83650",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Strike Force Harrier.adf"
+  ],
+  "title": "Strike Force Harrier",
+  "year": "1988",
+  "publisher": "Mirrorsoft",
+  "developer": "Eigen Software",
+  "genres": [
+    "Simulation"
+  ],
+  "synopsis": "Flugsimulation des senkrecht startenden Kampfflugzeugs Harrier mit Blick aus dem Cockpit. Im Einsatz werden Ziele am Boden und in der Luft bekämpft, während man sich Sektor für Sektor zur feindlichen Basis vorarbeitet. Zur Wahl stehen Vorführung, Übungsflug, Kampfübung und Einsatz in drei Schwierigkeitsstufen.\n\nEine Diskette. Das Programm ist multitaskingfähig; mit beiden Amiga-Tasten wird zwischen den Aufgaben gewechselt. Crack von Bamiga Sector One und Kent Team.\n\nDesign: H&H Software · Code: Eigen Software",
+  "texts": {
+    "de": "Flugsimulation des senkrecht startenden Kampfflugzeugs Harrier mit Blick aus dem Cockpit. Im Einsatz werden Ziele am Boden und in der Luft bekämpft, während man sich Sektor für Sektor zur feindlichen Basis vorarbeitet. Zur Wahl stehen Vorführung, Übungsflug, Kampfübung und Einsatz in drei Schwierigkeitsstufen.\n\nEine Diskette. Das Programm ist multitaskingfähig; mit beiden Amiga-Tasten wird zwischen den Aufgaben gewechselt. Crack von Bamiga Sector One und Kent Team.\n\nDesign: H&H Software · Code: Eigen Software",
+    "en": "A flight simulation of the Harrier jump jet seen from the cockpit. Ground and air targets are engaged while the pilot works sector by sector towards the enemy base. There is a choice of demo, practice flight, combat practice and full combat, at three skill levels.\n\nOne disk. The program supports multitasking; holding both Amiga keys switches between tasks. Crack by Bamiga Sector One and Kent Team.\n\nDesign: H&H Software · Code: Eigen Software"
+  },
+  "images": {
+    "ss": "images/94/9445d9e4bc715119e114b1b2eb0e85ddc3c97351.png",
+    "sstitle": "images/0d/0d9d5aa5778b75a2671025c42de1990576b84427.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

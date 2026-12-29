@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "63c23a9111cbed5847eea34211b7076faa09a467",
+  "md5": "f36827041aea9b0f7435a40a33218cc4",
+  "crc32": "5da6f756",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "KABOOM_Amiga500.adf"
+  ],
+  "title": "Kaboom!",
+  "year": "2026",
+  "publisher": "Galamoon",
+  "developer": "GalaMoon Retrogaming",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Inoffizielle Umsetzung von Larry Kaplans Kaboom! (Activision, Atari 2600, 1981). Ein Bandit lässt Bomben fallen, die mit Wassereimern aufgefangen werden müssen. Jede verpasste Bombe kostet einen Eimer, das Tempo steigt über acht Stufen, und alle 1000 Punkte kommt ein Eimer zurück, höchstens bis drei.\n\nEine Diskette.\n\nOriginalspiel: Larry Kaplan",
+  "texts": {
+    "de": "Inoffizielle Umsetzung von Larry Kaplans Kaboom! (Activision, Atari 2600, 1981). Ein Bandit lässt Bomben fallen, die mit Wassereimern aufgefangen werden müssen. Jede verpasste Bombe kostet einen Eimer, das Tempo steigt über acht Stufen, und alle 1000 Punkte kommt ein Eimer zurück, höchstens bis drei.\n\nEine Diskette.\n\nOriginalspiel: Larry Kaplan",
+    "en": "An unofficial conversion of Larry Kaplan's Kaboom! (Activision, Atari 2600, 1981). A bandit drops bombs that have to be caught with buckets. Each missed bomb costs a bucket, the pace rises over eight levels, and a bucket is restored every 1,000 points, up to three.\n\nOne disk.\n\nOriginalspiel: Larry Kaplan"
+  },
+  "images": {
+    "ss": "images/14/14ddd3381ff07e6c4fb57acc6029b869daa33873.png",
+    "sstitle": "images/61/618f3eb423d10ded0fbc753350a31218b96f8716.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

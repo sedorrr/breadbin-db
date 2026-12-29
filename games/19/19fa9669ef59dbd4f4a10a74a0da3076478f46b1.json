@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "19fa9669ef59dbd4f4a10a74a0da3076478f46b1",
+  "md5": "b148bea000912898277924159567fe9c",
+  "crc32": "d6be9111",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "orion_1_v1.0b.adf"
+  ],
+  "title": "Orion",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Shooter nach dem Vorbild des Automaten Pleiads: Man schießt die anfliegenden Außerirdischen ab und greift das Mutterschiff mit seiner Eskorte an, die nach dem Abschuss immer wieder neu startet. Die Highscore-Tabelle wird auf der Diskette gespeichert.\n\nEine Diskette. A500 mit 512 KB oder A1000 mit Erweiterung.",
+  "texts": {
+    "de": "Shooter nach dem Vorbild des Automaten Pleiads: Man schießt die anfliegenden Außerirdischen ab und greift das Mutterschiff mit seiner Eskorte an, die nach dem Abschuss immer wieder neu startet. Die Highscore-Tabelle wird auf der Diskette gespeichert.\n\nEine Diskette. A500 mit 512 KB oder A1000 mit Erweiterung.",
+    "en": "A shooter modelled on the arcade game Pleiads: the player shoots down incoming aliens and attacks the mothership, whose escort keeps launching anew after being destroyed. The high score table is saved to disk.\n\nOne disk. A500 with 512 KB or A1000 with expansion."
+  },
+  "images": {
+    "ss": "images/d6/d608113fd9925462a2da63f2548d1428c1c7e6cb.png",
+    "sstitle": "images/d9/d937790d5ede76f6f9e108c436a257a8033aaa77.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

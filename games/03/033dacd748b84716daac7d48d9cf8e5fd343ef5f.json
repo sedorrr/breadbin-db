@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "033dacd748b84716daac7d48d9cf8e5fd343ef5f",
+  "md5": "79c5c1ebc4b4c30715817ba207524994",
+  "crc32": "22b60288",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Barbarian.adf"
+  ],
+  "title": "Barbarian",
+  "year": "1987",
+  "publisher": "Psygnosis",
+  "developer": "Psygnosis",
+  "genres": [
+    "Action / Abenteuer",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Der Krieger Hegor dringt in ein Höhlenreich vor, um einen Kristall des Bösen zu zerstören. Die Bildschirme voller Gegner und Fallen werden einzeln umgeschaltet, gelenkt wird vor allem über eine Symbolleiste mit der Maus: Laufen, Springen, Angreifen oder Fliehen. Unterwegs findet man bessere Waffen.\n\nEine Diskette. Steuerung vor allem mit der Maus. Crack von Major Rom Crew.",
+  "texts": {
+    "de": "Der Krieger Hegor dringt in ein Höhlenreich vor, um einen Kristall des Bösen zu zerstören. Die Bildschirme voller Gegner und Fallen werden einzeln umgeschaltet, gelenkt wird vor allem über eine Symbolleiste mit der Maus: Laufen, Springen, Angreifen oder Fliehen. Unterwegs findet man bessere Waffen.\n\nEine Diskette. Steuerung vor allem mit der Maus. Crack von Major Rom Crew.",
+    "en": "The warrior Hegor ventures into an underground realm to destroy a crystal of evil. The flip screens are full of enemies and traps, and control is mainly through a bar of icons clicked with the mouse: walking, jumping, attacking or fleeing. Better weapons can be found along the way.\n\nOne disk. Controlled mainly with the mouse. Crack by Major Rom Crew."
+  },
+  "images": {
+    "ss": "images/d7/d7fb339b900384f5e83365c4716e8de0a72748d9.png",
+    "sstitle": "images/8b/8b65b0c00e47abc1124e451122b0f6fcf8c71d51.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

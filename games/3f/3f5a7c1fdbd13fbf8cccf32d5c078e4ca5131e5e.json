@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3f5a7c1fdbd13fbf8cccf32d5c078e4ca5131e5e",
+  "md5": "81ed4dc99bf323f164d1b7e125fbdb9a",
+  "crc32": "2898b754",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "TombLadyPartII.adf"
+  ],
+  "title": "Tomb Lady – Part II",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Labyrinthspiel frei nach dem C64-Klassiker Lady Tut. In 144 Leveln in vier Welten führt eine von zwei Spielfiguren durch Ruinen, Gräber und Höhlen voller Stacheln, Gegner und verborgener Schätze. Geschossen wird mit Ringen aus einem begrenzten Vorrat; nach jedem Endgegner gibt es ein Passwort.\n\nEine Diskette. Läuft auf einem Amiga 500 mit 512 KB.",
+  "texts": {
+    "de": "Labyrinthspiel frei nach dem C64-Klassiker Lady Tut. In 144 Leveln in vier Welten führt eine von zwei Spielfiguren durch Ruinen, Gräber und Höhlen voller Stacheln, Gegner und verborgener Schätze. Geschossen wird mit Ringen aus einem begrenzten Vorrat; nach jedem Endgegner gibt es ein Passwort.\n\nEine Diskette. Läuft auf einem Amiga 500 mit 512 KB.",
+    "en": "A maze game loosely inspired by the C64 classic Lady Tut. Across 144 levels in four worlds, one of two playable characters makes their way through ruins, tombs and caverns full of spikes, enemies and hidden treasure. Rings from a limited supply serve as ammunition, and each boss yields a password.\n\nOne disk. Runs on an Amiga 500 with 512 KB."
+  },
+  "images": {
+    "ss": "images/52/524d7439a177671b6e31eff7eaa5d28048cd8b14.png",
+    "sstitle": "images/00/00573aae18f6577520a181a0f456fa238aa50584.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

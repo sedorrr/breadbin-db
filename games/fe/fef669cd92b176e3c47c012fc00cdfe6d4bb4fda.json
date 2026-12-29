@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "fef669cd92b176e3c47c012fc00cdfe6d4bb4fda",
+  "md5": "d9b5670c3dabf0863241cac8a409e5f5",
+  "crc32": "59c572b7",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Blade Warrior.adf"
+  ],
+  "title": "Blade Warrior",
+  "year": "1991",
+  "publisher": "Image Works",
+  "genres": [
+    "Beat'em Up",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Die Welt wurde von Murk versklavt, und der Held muss sie befreien, indem er sieben Bruchstücke einer Tafel von sieben Zauberern in sieben Türmen holt. Figuren und Landschaft erscheinen vollständig als Schattenrisse vor einem Nachthimmel. Unterwegs kämpft man gegen Feinde und sucht magische Gegenstände.\n\nEine Diskette. Fassung mit Trainer von Goonies: Leben.\n\nDesign: Jason Kingsley",
+  "texts": {
+    "de": "Die Welt wurde von Murk versklavt, und der Held muss sie befreien, indem er sieben Bruchstücke einer Tafel von sieben Zauberern in sieben Türmen holt. Figuren und Landschaft erscheinen vollständig als Schattenrisse vor einem Nachthimmel. Unterwegs kämpft man gegen Feinde und sucht magische Gegenstände.\n\nEine Diskette. Fassung mit Trainer von Goonies: Leben.\n\nDesign: Jason Kingsley",
+    "en": "The world has been enslaved by Murk, and the hero must free it by retrieving seven fragments of a tablet held by seven wizards in seven towers. Figures and scenery appear entirely as silhouettes against a night sky. Along the way the player fights enemies and searches for magical items.\n\nOne disk. Version with trainer by Goonies: lives.\n\nDesign: Jason Kingsley"
+  },
+  "images": {
+    "ss": "images/bc/bc98bb2087c6c7eb1cfa97fc6fdba547853b3bde.png",
+    "sstitle": "images/a8/a8910d2dfea51accdc08bc36a92ac34f83f40fcf.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

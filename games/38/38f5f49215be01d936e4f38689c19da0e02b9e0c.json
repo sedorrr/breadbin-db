@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "38f5f49215be01d936e4f38689c19da0e02b9e0c",
+  "md5": "f91e7d4c978583069b6b90508b5c3bb2",
+  "crc32": "2e6008cf",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "RandomPac.adf"
+  ],
+  "title": "RandomPac",
+  "year": "2026",
+  "publisher": "LC-Games",
+  "developer": "LC-Games",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Eine Hommage an Namcos Pac-Man mit zufällig erzeugten Labyrinthen. Pac-Man frisst alle Punkte und weicht vier Geistern aus, die sich nach dem Verzehr einer Kraftpille vorübergehend jagen lassen. In regelmäßigen Bonusrunden sind Gegenstände auf Zeit einzusammeln. Vier Schwierigkeitsgrade und fünf Wandstile sind wählbar.\n\nEine Diskette.",
+  "texts": {
+    "de": "Eine Hommage an Namcos Pac-Man mit zufällig erzeugten Labyrinthen. Pac-Man frisst alle Punkte und weicht vier Geistern aus, die sich nach dem Verzehr einer Kraftpille vorübergehend jagen lassen. In regelmäßigen Bonusrunden sind Gegenstände auf Zeit einzusammeln. Vier Schwierigkeitsgrade und fünf Wandstile sind wählbar.\n\nEine Diskette.",
+    "en": "A tribute to Namco’s Pac-Man with procedurally generated mazes. Pac-Man eats all the dots and avoids four ghosts, which can be hunted for a while after eating a power pellet. Regular bonus rounds require collecting items against the clock. Four difficulty levels and five wall styles can be chosen.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/ec/ec64d5cf88c381be3ecdfe0f3b9139344e6835f3.png",
+    "sstitle": "images/5f/5f3be596e4c5ebf9f0ee0804eeedb66f512511b6.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

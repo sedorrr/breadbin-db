@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "55340f91d46892fda62f1bd2f9f76bfac8bd0b3f",
+  "md5": "2033f2beb241faa1baf7731a50f59431",
+  "crc32": "1db90beb",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "WBMLAmiga.adf"
+  ],
+  "title": "Wonder Boy in Monster Land",
+  "year": "2026",
+  "publisher": "BrumbiLambi",
+  "developer": "BrumbiLambi",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten von Sega aus dem Jahr 1987. Ein junger Held zieht durch eine seitlich scrollende Fantasiewelt, besiegt Monster und Endgegner und sammelt Gold, mit dem er Waffen, Rüstungen, Schilde und Zauber kauft. Lebensenergie, Zeit und Geld müssen dabei eingeteilt werden. Es stehen zwei Schwierigkeitsgrade zur Wahl.\n\nEine Diskette. Benötigt 512 KB Chip-RAM und 512 KB Slow-RAM; CD32-Pad und zweiter Feuerknopf werden unterstützt.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Sega aus dem Jahr 1987. Ein junger Held zieht durch eine seitlich scrollende Fantasiewelt, besiegt Monster und Endgegner und sammelt Gold, mit dem er Waffen, Rüstungen, Schilde und Zauber kauft. Lebensenergie, Zeit und Geld müssen dabei eingeteilt werden. Es stehen zwei Schwierigkeitsgrade zur Wahl.\n\nEine Diskette. Benötigt 512 KB Chip-RAM und 512 KB Slow-RAM; CD32-Pad und zweiter Feuerknopf werden unterstützt.",
+    "en": "A conversion of Sega’s 1987 arcade game. A young hero travels through a side-scrolling fantasy world, defeats monsters and bosses and collects gold to buy weapons, armour, shields and magic. Health, time and money all have to be managed. There are two difficulty levels.\n\nOne disk. Requires 512 KB chip RAM and 512 KB slow RAM; CD32 pad and a second fire button are supported."
+  },
+  "images": {
+    "sstitle": "images/ba/ba82a4c590857d8f07ea1f9bd72b5cffc3666cea.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

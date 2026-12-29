@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f29501983e95dcfe4a33b29bc4e710d630319011",
+  "md5": "fb32b90b6250e85e577c396b5f353bc8",
+  "crc32": "7731481e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Feud.adf"
+  ],
+  "title": "Feud",
+  "year": "1987",
+  "publisher": "Mastertronic",
+  "developer": "Binary Design",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Die Zauberer Learic und Leanoric liegen seit langem im Streit. Als Learic sammelt man in Wald und Dorf Kräuter, braut daraus am Kessel Zaubersprüche wie Feuerball, Teleport oder Unsichtbarkeit und versucht, den Rivalen zu besiegen. Ein Kompass zeigt, in welcher Richtung er sich befindet.\n\nEine Diskette.",
+  "texts": {
+    "de": "Die Zauberer Learic und Leanoric liegen seit langem im Streit. Als Learic sammelt man in Wald und Dorf Kräuter, braut daraus am Kessel Zaubersprüche wie Feuerball, Teleport oder Unsichtbarkeit und versucht, den Rivalen zu besiegen. Ein Kompass zeigt, in welcher Richtung er sich befindet.\n\nEine Diskette.",
+    "en": "The wizards Learic and Leanoric have been feuding for a long time. As Learic, the player gathers herbs in woods and village, turns them into spells such as fireball, teleport or invisibility at the cauldron and tries to defeat the rival. A compass shows where he is.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/01/01c50a97a06dbb549aba625d85916cd0e95de37a.png",
+    "sstitle": "images/91/91607331635b345387deef5a81bd64d13bf3232e.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

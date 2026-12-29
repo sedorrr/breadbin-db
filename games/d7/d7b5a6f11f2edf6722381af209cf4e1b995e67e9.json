@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "d7b5a6f11f2edf6722381af209cf4e1b995e67e9",
+  "md5": "dffe866d7df01a136a04c095d1357358",
+  "crc32": "e4fffd3c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Giganoid.adf"
+  ],
+  "title": "Giganoid",
+  "year": "1988",
+  "publisher": "Swiss Computer Arts",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Breakout-Variante nach dem Muster von „Arkanoid“: Mit einem Schläger am unteren Bildrand hält man den Ball im Spiel und räumt Runde für Runde die Mauern aus bunten Steinen ab. Extras verändern das Spiel. Zwei Spieler kommen abwechselnd an die Reihe.\n\nEine Diskette. Crack von Defjam mit Trainer von Ackerlight.\n\nCode: Lars Bendrup · Grafik: Torben Larsen · Musik: Pascal De Sapio",
+  "texts": {
+    "de": "Breakout-Variante nach dem Muster von „Arkanoid“: Mit einem Schläger am unteren Bildrand hält man den Ball im Spiel und räumt Runde für Runde die Mauern aus bunten Steinen ab. Extras verändern das Spiel. Zwei Spieler kommen abwechselnd an die Reihe.\n\nEine Diskette. Crack von Defjam mit Trainer von Ackerlight.\n\nCode: Lars Bendrup · Grafik: Torben Larsen · Musik: Pascal De Sapio",
+    "en": "A breakout variant modelled on “Arkanoid”: a bat at the bottom of the screen keeps the ball in play and clears walls of coloured bricks round after round. Power-ups change the play. Two players take turns.\n\nOne disk. Crack by Defjam with trainer by Ackerlight.\n\nCode: Lars Bendrup · Graphics: Torben Larsen · Music: Pascal De Sapio"
+  },
+  "images": {
+    "ss": "images/eb/ebd35bf00acf408450061e4e4c6ed9561b2cecd7.png",
+    "sstitle": "images/ca/caec0944bc5a99863c47c89a80d924eea28f5960.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

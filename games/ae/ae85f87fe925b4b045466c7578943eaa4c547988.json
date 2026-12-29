@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ae85f87fe925b4b045466c7578943eaa4c547988",
+  "md5": "308d830ca167b647ecda41aaa04eb549",
+  "crc32": "9f0c24c3",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Starglider 2.adf"
+  ],
+  "title": "Starglider 2",
+  "year": "1988",
+  "publisher": "Rainbird",
+  "developer": "Argonaut Software",
+  "genres": [
+    "Shooter",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Die Egronen bauen eine Raumstation, die den Heimatplaneten des Spielers vernichten soll. Im 3D-Raumjäger mit gefüllten Flächen fliegt man ohne Unterbrechung zwischen Weltraum, Planeten und Tunneln hin und her und beschafft die Teile für eine Neutronenbombe. Dieselbe Diskette läuft auf Amiga und Atari ST.\n\nEine Diskette.\n\nEntwurf: Jez San, Rick Clucas",
+  "texts": {
+    "de": "Die Egronen bauen eine Raumstation, die den Heimatplaneten des Spielers vernichten soll. Im 3D-Raumjäger mit gefüllten Flächen fliegt man ohne Unterbrechung zwischen Weltraum, Planeten und Tunneln hin und her und beschafft die Teile für eine Neutronenbombe. Dieselbe Diskette läuft auf Amiga und Atari ST.\n\nEine Diskette.\n\nEntwurf: Jez San, Rick Clucas",
+    "en": "The Egrons are building a space station that is meant to destroy the player’s home planet. In a 3D space fighter with filled polygons you fly seamlessly between space, planets and tunnels and gather the parts for a neutron bomb. The same disk runs on both Amiga and Atari ST.\n\nOne disk.\n\nDesign: Jez San, Rick Clucas"
+  },
+  "images": {
+    "sstitle": "images/2e/2eb6033829799836cc1d35619548965eb0eb6b96.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

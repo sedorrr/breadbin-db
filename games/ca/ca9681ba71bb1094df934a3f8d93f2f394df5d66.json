@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ca9681ba71bb1094df934a3f8d93f2f394df5d66",
+  "md5": "879dd5cf8309d66c96654071f8b01232",
+  "crc32": "daef9a84",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Super Block Buster.adf"
+  ],
+  "title": "Super Block Buster",
+  "year": "2026",
+  "publisher": "IcarusLab",
+  "developer": "IcarusLab",
+  "genres": [
+    "Puzzle / Fallen",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Arcade-Puzzlespiel mit Plattformelementen: In einen engen Schacht regnen Blöcke, und die Spielfigur steckt mittendrin. Schüsse lassen zusammenhängende Gruppen gleicher Farbe zerspringen; die dabei frei werdenden Edelsteine verstärken die Waffe. Später kommen Totenkopfblöcke, Bohrer und Kanonen hinzu.\n\nEine Diskette.",
+  "texts": {
+    "de": "Arcade-Puzzlespiel mit Plattformelementen: In einen engen Schacht regnen Blöcke, und die Spielfigur steckt mittendrin. Schüsse lassen zusammenhängende Gruppen gleicher Farbe zerspringen; die dabei frei werdenden Edelsteine verstärken die Waffe. Später kommen Totenkopfblöcke, Bohrer und Kanonen hinzu.\n\nEine Diskette.",
+    "en": "An arcade puzzle game with platform elements: blocks rain into a narrow well with the player character stuck inside. Shots crack and break connected groups of the same colour, and the gems released power up the gun. Later on, skull blocks, drills and cannons join in.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/71/712abf8281c76361528cf31ae491b8e092e21438.png",
+    "sstitle": "images/91/91393dbe9e0d3047c12a42ba93d688465c6d57ef.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

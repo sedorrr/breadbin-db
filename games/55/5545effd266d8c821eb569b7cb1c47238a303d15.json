@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5545effd266d8c821eb569b7cb1c47238a303d15",
+  "md5": "9f2fafb5600e700d708599b7ebd27a45",
+  "crc32": "45d0ce08",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Hard Drivin' II (1991)(Domark)[cr HZ].adf"
+  ],
+  "title": "Hard Drivin' II: Drive Harder",
+  "year": "1991",
+  "publisher": "Domark",
+  "developer": "Jürgen Friedrich",
+  "genres": [
+    "Rennen",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Nachfolger von Hard Drivin': Aus dem Cockpit eines Sportwagens fährt man in ausgefüllter 3D-Grafik über Strecken mit Loopings, Sprüngen und Steilkurven gegen die Uhr. Neu sind weitere Kurse und ein Editor, mit dem eigene Strecken gebaut werden können.\n\nEine Diskette. Nach dem Start tippt man „hd2“ für das Spiel oder „edit“ für den Streckeneditor.\n\nCode: Jürgen Friedrich · Grafik: Lloyd Baker · Musik: Jolyon Myers",
+  "texts": {
+    "de": "Nachfolger von Hard Drivin': Aus dem Cockpit eines Sportwagens fährt man in ausgefüllter 3D-Grafik über Strecken mit Loopings, Sprüngen und Steilkurven gegen die Uhr. Neu sind weitere Kurse und ein Editor, mit dem eigene Strecken gebaut werden können.\n\nEine Diskette. Nach dem Start tippt man „hd2“ für das Spiel oder „edit“ für den Streckeneditor.\n\nCode: Jürgen Friedrich · Grafik: Lloyd Baker · Musik: Jolyon Myers",
+    "en": "The sequel to Hard Drivin': from the cockpit of a sports car, the player races against the clock in solid 3D graphics over tracks with loops, jumps and banked turns. New additions are further courses and an editor for building tracks of one's own.\n\nOne disk. After booting, type “hd2” for the game or “edit” for the track editor.\n\nCode: Jürgen Friedrich · Graphics: Lloyd Baker · Music: Jolyon Myers"
+  },
+  "images": {
+    "ss": "images/5e/5e96a974733b0c9398e1052f82250db3ad146140.png",
+    "sstitle": "images/69/69ceb237bea1f612edcbb5a17a6f93cc523b57c3.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

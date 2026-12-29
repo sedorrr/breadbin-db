@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "33a86997279e0fdc2a929139e7060de2cd747d05",
+  "md5": "23044b4653aa1181bb65e89cd7f47928",
+  "crc32": "5c2a1ff8",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Ishido - The Way of Stones.adf"
+  ],
+  "title": "Ishido: The Way of Stones",
+  "year": "1990",
+  "publisher": "Accolade",
+  "developer": "Publishing International",
+  "genres": [
+    "Puzzle",
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Legespiel von Michael Feinberg: Steine mit Farben und Symbolen werden nacheinander auf ein Brett gesetzt, wobei Nachbarn in Farbe oder Symbol übereinstimmen müssen. Das gleichzeitige Anlegen an vier Seiten bringt besonders viele Punkte. Ziel ist, möglichst alle Steine unterzubringen.\n\nEine Diskette.\n\nCode: Ian Gilman, Michael Sandige · Grafik: Brodie Lockard",
+  "texts": {
+    "de": "Legespiel von Michael Feinberg: Steine mit Farben und Symbolen werden nacheinander auf ein Brett gesetzt, wobei Nachbarn in Farbe oder Symbol übereinstimmen müssen. Das gleichzeitige Anlegen an vier Seiten bringt besonders viele Punkte. Ziel ist, möglichst alle Steine unterzubringen.\n\nEine Diskette.\n\nCode: Ian Gilman, Michael Sandige · Grafik: Brodie Lockard",
+    "en": "A tile-laying game designed by Michael Feinberg: stones bearing colours and symbols are placed one by one on a board, and neighbours have to match in colour or symbol. Fitting a stone against four sides at once scores especially well. The goal is to place as many stones as possible.\n\nOne disk.\n\nCode: Ian Gilman, Michael Sandige · Graphics: Brodie Lockard"
+  },
+  "images": {
+    "ss": "images/99/9959916aa3431ab764c9c25e3403e7c9957ec433.png",
+    "sstitle": "images/ab/ab23989dfe9bf0eefa5a4d5ef3c7e7ed9aaf1743.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

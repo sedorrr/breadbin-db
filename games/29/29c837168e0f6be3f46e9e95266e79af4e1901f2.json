@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "29c837168e0f6be3f46e9e95266e79af4e1901f2",
+  "md5": "8b50adb7f5f53373881edcf9794f66ff",
+  "crc32": "89f9835e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "TombLady.adf"
+  ],
+  "title": "Tomb Lady",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Action / Labyrinth",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Lose von Lady Tut inspiriertes Spiel: In 36 Levels sammelt die Heldin Schlüssel, um durch die Tür zu entkommen, und verschießt gesammelte Ringe als Munition. Bossgegner lassen sich besiegen oder umgehen; wer sie besiegt, erhält stärkere Ringe.\n\nEine Diskette. A500 mit 512 KB oder A1000 mit Erweiterung; PAL und NTSC.",
+  "texts": {
+    "de": "Lose von Lady Tut inspiriertes Spiel: In 36 Levels sammelt die Heldin Schlüssel, um durch die Tür zu entkommen, und verschießt gesammelte Ringe als Munition. Bossgegner lassen sich besiegen oder umgehen; wer sie besiegt, erhält stärkere Ringe.\n\nEine Diskette. A500 mit 512 KB oder A1000 mit Erweiterung; PAL und NTSC.",
+    "en": "A game loosely inspired by Lady Tut: across 36 levels the heroine collects keys to escape through the door and fires collected rings as ammunition. Bosses can be fought or bypassed, and defeating one makes the rings stronger.\n\nOne disk. A500 with 512 KB or A1000 with expansion; PAL and NTSC."
+  },
+  "images": {
+    "ss": "images/ee/eea29f25b1ed04f274140463a87edb17ef5d696f.png",
+    "sstitle": "images/5c/5c4a9ff07e3e344bde62c274f963a82a688e8f18.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

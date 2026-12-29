@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "53e3100678052c10cc4a81b3ea6a93c53bf0d125",
+  "md5": "357195edf05197f2c024e5923f80d283",
+  "crc32": "3815289a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "HardBall!.adf"
+  ],
+  "title": "HardBall!",
+  "year": "1987",
+  "publisher": "Accolade",
+  "developer": "Distinctive Software",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Baseballsimulation, deren Spielfeld vor allem aus der Perspektive hinter dem Werfer gezeigt wird. Man wählt Würfe und Schläge, stellt die Mannschaft auf, wechselt Spieler aus und legt die Aufstellung der Verteidigung fest. Gespielt wird gegen den Computer oder zu zweit; die Vorlage erschien 1985 auf dem C64.\n\nEine Diskette.\n\nDesign: Bob Whitehead · Code: Eric Pauker, Mike Benna, Brad Gour · Grafik: John Boechler · Musik: Ed Bogas",
+  "texts": {
+    "de": "Baseballsimulation, deren Spielfeld vor allem aus der Perspektive hinter dem Werfer gezeigt wird. Man wählt Würfe und Schläge, stellt die Mannschaft auf, wechselt Spieler aus und legt die Aufstellung der Verteidigung fest. Gespielt wird gegen den Computer oder zu zweit; die Vorlage erschien 1985 auf dem C64.\n\nEine Diskette.\n\nDesign: Bob Whitehead · Code: Eric Pauker, Mike Benna, Brad Gour · Grafik: John Boechler · Musik: Ed Bogas",
+    "en": "A baseball simulation shown mainly from behind the pitcher. Players choose pitches and swings, arrange the team, substitute players and set the fielding positions. It can be played against the computer or by two people; the original appeared on the C64 in 1985.\n\nOne disk.\n\nDesign: Bob Whitehead · Code: Eric Pauker, Mike Benna, Brad Gour · Graphics: John Boechler · Music: Ed Bogas"
+  },
+  "images": {
+    "ss": "images/6c/6c2cee090fb9e7d82dc0111e4b87da4b3e0b7b28.png",
+    "sstitle": "images/96/96cdf5e9062ba4d8ec6590dfa161a80f4dd1faee.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

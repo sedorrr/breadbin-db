@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2c8ae92de8e72f90b6f90ca753c39e149513da80",
+  "md5": "79bd5223689d5cb128284eec462db9f0",
+  "crc32": "56853b62",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "CORDON-3.adf"
+  ],
+  "title": "Cordon",
+  "year": "2026",
+  "publisher": "Mjnurney",
+  "developer": "Mjnurney",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Strategiespiel für den Amiga 1200, in dem eine außerirdische Spore Großbritannien befällt. Aufgabe ist es, die Ausbreitung der Invasion aufzuhalten, bevor sie das ganze Land erfasst. Näheres zu Ablauf und Steuerung ist auf der Seite des Autors nicht beschrieben.\n\nEine Diskette. Benötigt einen AGA-Rechner (Amiga 1200).",
+  "texts": {
+    "de": "Strategiespiel für den Amiga 1200, in dem eine außerirdische Spore Großbritannien befällt. Aufgabe ist es, die Ausbreitung der Invasion aufzuhalten, bevor sie das ganze Land erfasst. Näheres zu Ablauf und Steuerung ist auf der Seite des Autors nicht beschrieben.\n\nEine Diskette. Benötigt einen AGA-Rechner (Amiga 1200).",
+    "en": "A strategy game for the Amiga 1200 in which an alien spore invades the United Kingdom. The task is to stop the invasion from spreading before it takes over the whole country. The author's page gives no further details about gameplay or controls.\n\nOne disk. Requires an AGA machine (Amiga 1200)."
+  },
+  "images": {
+    "ss": "images/32/3210dd98cda18aca5b79e501ac6da1edfd01577e.png",
+    "sstitle": "images/da/daa2a8a6ed562c46ccf0d3ab06b33b4ea64162ce.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

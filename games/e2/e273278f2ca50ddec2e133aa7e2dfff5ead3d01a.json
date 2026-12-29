@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e273278f2ca50ddec2e133aa7e2dfff5ead3d01a",
+  "md5": "d212292c7c96751ee6b6f296ed2ea89c",
+  "crc32": "5bd0f055",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Oh No! More Lemmings.adf"
+  ],
+  "title": "Oh No! More Lemmings",
+  "year": "1991",
+  "publisher": "Psygnosis",
+  "developer": "DMA Design",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "Erweiterung zu „Lemmings“ mit 100 neuen Leveln in fünf Schwierigkeitsstufen. Wieder weist man den kleinen Figuren Fähigkeiten wie Graben, Bauen oder Blockieren zu, damit genügend von ihnen den Ausgang erreichen. Auf dem Amiga kommen zehn Level für zwei Spieler hinzu.\n\nEine Diskette. Wird mit der Maus gespielt. Fassung mit Trainer von Legend: Zeit und Bomben.",
+  "texts": {
+    "de": "Erweiterung zu „Lemmings“ mit 100 neuen Leveln in fünf Schwierigkeitsstufen. Wieder weist man den kleinen Figuren Fähigkeiten wie Graben, Bauen oder Blockieren zu, damit genügend von ihnen den Ausgang erreichen. Auf dem Amiga kommen zehn Level für zwei Spieler hinzu.\n\nEine Diskette. Wird mit der Maus gespielt. Fassung mit Trainer von Legend: Zeit und Bomben.",
+    "en": "An expansion for “Lemmings” with 100 new levels in five difficulty categories. Again the little creatures are given skills such as digging, building or blocking so that enough of them reach the exit. The Amiga version adds ten two-player levels.\n\nOne disk. Played with the mouse. Version with trainer by Legend: time and bombs."
+  },
+  "images": {
+    "ss": "images/0c/0c110abf2b85889485651f53ad71f038eeceec7f.png",
+    "sstitle": "images/62/6294715b48da415628df548b51ff07cbc3d45a06.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

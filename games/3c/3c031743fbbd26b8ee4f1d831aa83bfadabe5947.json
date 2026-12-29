@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3c031743fbbd26b8ee4f1d831aa83bfadabe5947",
+  "md5": "79648c71a3b94f3fa6464032a8432e58",
+  "crc32": "ae440007",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Snoball in Hell.adf"
+  ],
+  "title": "Snoball in Hell",
+  "year": "1991",
+  "publisher": "Atlantis",
+  "developer": "Mind's Eye",
+  "genres": [
+    "Action / Breakout Spiele",
+    "Shoot'em Up"
+  ],
+  "synopsis": "Mischung aus Breakout und Ballerspiel: Ein panzerartiges Fahrzeug bewegt sich am linken Rand auf und ab, hält den Ball im Spiel und räumt damit die Steine ab. Gleichzeitig müssen von rechts anfliegende Gegner abgeschossen oder umfahren werden. Extras helfen oder schaden, insgesamt gibt es 16 Level.\n\nEine Diskette.\n\nCode: Jim Gardner",
+  "texts": {
+    "de": "Mischung aus Breakout und Ballerspiel: Ein panzerartiges Fahrzeug bewegt sich am linken Rand auf und ab, hält den Ball im Spiel und räumt damit die Steine ab. Gleichzeitig müssen von rechts anfliegende Gegner abgeschossen oder umfahren werden. Extras helfen oder schaden, insgesamt gibt es 16 Level.\n\nEine Diskette.\n\nCode: Jim Gardner",
+    "en": "A mix of Breakout and shoot ’em up: a tank-like vehicle moves up and down along the left edge, keeps the ball in play and clears the bricks with it. At the same time, enemies flying in from the right have to be shot or avoided. Bonuses help or hinder, and there are 16 levels.\n\nOne disk.\n\nCode: Jim Gardner"
+  },
+  "images": {
+    "ss": "images/43/4339030dff4a99b5743482e4805dfe6d189f7f3c.png",
+    "sstitle": "images/a1/a13324543bae73751d6571cde51e7af098fc9731.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

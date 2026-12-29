@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2ab69edecfbc838ff66bd1b9a447c7863fd05526",
+  "md5": "fb98b86ae7d0ed23aceaca208f8308d4",
+  "crc32": "d7bf0bcb",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Werner Flaschbier.adf"
+  ],
+  "title": "Werner Flaschbier",
+  "year": "1989",
+  "developer": "Level Four",
+  "genres": [
+    "Action / Labyrinth",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Amiga-Fassung eines Spiels für den C64, das an Boulder Dash erinnert. Werner aus den Comics von Brösel muss durch Gänge zwischen Mauern zur Bierflasche gelangen und dabei Gegnern und fallenden Steinen ausweichen. Jeder Level passt auf einen Bildschirm und ist gegen die Uhr zu lösen.\n\nEine Diskette.\n\nCode: JPN · Grafik: Memorex, GRM und Hero · Musik: Frog",
+  "texts": {
+    "de": "Amiga-Fassung eines Spiels für den C64, das an Boulder Dash erinnert. Werner aus den Comics von Brösel muss durch Gänge zwischen Mauern zur Bierflasche gelangen und dabei Gegnern und fallenden Steinen ausweichen. Jeder Level passt auf einen Bildschirm und ist gegen die Uhr zu lösen.\n\nEine Diskette.\n\nCode: JPN · Grafik: Memorex, GRM und Hero · Musik: Frog",
+    "en": "An Amiga version of a C64 game reminiscent of Boulder Dash. Werner, from the comics by Brösel, has to make his way through passages between walls to the beer bottle while avoiding enemies and falling stones. Each level fits on a single screen and has to be solved against the clock.\n\nOne disk.\n\nCode: JPN · Graphics: Memorex, GRM and Hero · Music: Frog"
+  },
+  "images": {
+    "ss": "images/7a/7a3d9308ab6074c34f1ba8eea8b079f814f95bb5.png",
+    "sstitle": "images/92/924ffd0117ab5f9e1660d85496c67030d4f11009.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

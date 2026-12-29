@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "13740d7283f97a446366d012ffabdf610728b059",
+  "md5": "a2ddd30f83a69b7faaf677541f4da4af",
+  "crc32": "6f8e3f3e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Track Suit Manager.adf"
+  ],
+  "title": "Track Suit Manager",
+  "year": "1989",
+  "publisher": "Again Again",
+  "developer": "Goliath Games",
+  "genres": [
+    "Sport",
+    "Strategie"
+  ],
+  "synopsis": "Fußballmanager für Nationalmannschaften. Der Spieler übernimmt eine europäische Auswahl und führt sie durch Freundschaftsspiele, die Europameisterschaft und die Weltmeisterschaft. Für England ist eine Spielerliste enthalten; bei anderen Ländern werden 30 bis 100 Namen samt Position selbst eingegeben, auf Wunsch auch mit Verein.\n\nEine Diskette.",
+  "texts": {
+    "de": "Fußballmanager für Nationalmannschaften. Der Spieler übernimmt eine europäische Auswahl und führt sie durch Freundschaftsspiele, die Europameisterschaft und die Weltmeisterschaft. Für England ist eine Spielerliste enthalten; bei anderen Ländern werden 30 bis 100 Namen samt Position selbst eingegeben, auf Wunsch auch mit Verein.\n\nEine Diskette.",
+    "en": "A football management game about national teams. The player takes charge of a European squad and leads it through friendlies, the European Nations Cup and the World Cup. A list of players is included for England; for other countries 30 to 100 names and positions are entered by hand, optionally with their clubs.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/40/4070164437c9f9370753f7ecc07e0a3489b87730.png",
+    "sstitle": "images/c7/c7a0bb1002ef0570bcf217432801cf9d981f38df.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "cc4b5933c6b85893834d292fc6fe10875f301e06",
+  "md5": "e92277cdbe5f964452706f91f1d48b6d",
+  "crc32": "fe1cc858",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Bionic Commando.adf"
+  ],
+  "title": "Bionic Commando",
+  "year": "1988",
+  "publisher": "U.S. Gold (GO!)",
+  "developer": "Software Creations",
+  "genres": [
+    "Plattform",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Capcom-Automaten: Der Soldat kann nicht springen, dafür besitzt er einen bionischen Greifarm, mit dem er sich an Plattformen hochzieht und über Abgründe schwingt. In Leveln, die überwiegend nach oben führen, schießt er feindliche Soldaten ab und sammelt Extras ein.\n\nEine Diskette. Fassung mit Trainer von Defjam: Leben, Zeit und keine Kollision.",
+  "texts": {
+    "de": "Umsetzung des Capcom-Automaten: Der Soldat kann nicht springen, dafür besitzt er einen bionischen Greifarm, mit dem er sich an Plattformen hochzieht und über Abgründe schwingt. In Leveln, die überwiegend nach oben führen, schießt er feindliche Soldaten ab und sammelt Extras ein.\n\nEine Diskette. Fassung mit Trainer von Defjam: Leben, Zeit und keine Kollision.",
+    "en": "A conversion of the Capcom arcade game: the soldier cannot jump, but has a bionic arm with which he hauls himself up onto platforms and swings across gaps. In levels that mostly lead upwards he shoots enemy soldiers and picks up bonuses.\n\nOne disk. Version with trainer by Defjam: lives, time and no collision."
+  },
+  "images": {
+    "ss": "images/9c/9c3fbd3a9ffe6b231f9afb006b09fb6ca98070c1.png",
+    "sstitle": "images/71/717c3c5fe225baa638a6260041e0f49deed4fd54.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

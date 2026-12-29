@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5bdcf9203af3e895c6ffde35db0fc07184f2ef24",
+  "md5": "55aa6751283fc51add84dbe7b408c77c",
+  "crc32": "9439c9dd",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Pinball Dreams (1992)(21st Century)(Disk 1 of 2).adf"
+  ],
+  "title": "Pinball Dreams",
+  "year": "1992",
+  "publisher": "21st Century Entertainment",
+  "developer": "Digital Illusions",
+  "genres": [
+    "Flipper"
+  ],
+  "players": "1-8",
+  "synopsis": "Vier Flippertische mit eigenen Themen, Aufgaben und Musikstücken: Ignition, Steel Wheel, Beat Box und Nightmare. Das Bild scrollt mit der Kugel, und eine Anzeige am oberen Rand meldet Punkte und Boni. Mehrere Spieler treten nacheinander an.\n\nZwei Disketten.\n\nCode: Andreas Axelsson · Grafik: Markus Nyström · Musik: Olof Gustafsson",
+  "texts": {
+    "de": "Vier Flippertische mit eigenen Themen, Aufgaben und Musikstücken: Ignition, Steel Wheel, Beat Box und Nightmare. Das Bild scrollt mit der Kugel, und eine Anzeige am oberen Rand meldet Punkte und Boni. Mehrere Spieler treten nacheinander an.\n\nZwei Disketten.\n\nCode: Andreas Axelsson · Grafik: Markus Nyström · Musik: Olof Gustafsson",
+    "en": "Four pinball tables with their own themes, tasks and music: Ignition, Steel Wheel, Beat Box and Nightmare. The screen scrolls with the ball, and a display at the top reports scores and bonuses. Several players take turns.\n\nTwo disks.\n\nCode: Andreas Axelsson · Graphics: Markus Nyström · Music: Olof Gustafsson"
+  },
+  "images": {
+    "ss": "images/e8/e8434bc828387815658308c3c11f8ae47968f043.png",
+    "sstitle": "images/70/70684c88e50b9074a1ecf19343c6068b6fcfcdec.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

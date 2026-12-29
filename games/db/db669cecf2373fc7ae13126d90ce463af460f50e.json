@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "db669cecf2373fc7ae13126d90ce463af460f50e",
+  "md5": "79471faec41604493dc9aa17803cf342",
+  "crc32": "eea8be21",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "cake_rush_xmas.adf"
+  ],
+  "title": "Cake Rush Xmas",
+  "year": "2026",
+  "publisher": "hambo3",
+  "developer": "Hambo",
+  "genres": [
+    "Action",
+    "Gelegenheitsspiel"
+  ],
+  "players": "1-4",
+  "synopsis": "Die Belegschaft von Cake Rush hat an Weihnachten frei: Die Chefin schließt den Laden, und draußen beginnt eine Schneeballschlacht. Die Figuren sammeln Schneebälle und Weihnachtspuddings ein und bewerfen einander, auch der Chef macht mit. Bis zu vier Spieler treten über eine Netzwerkverbindung an.\n\nEine Diskette. Benötigt 2 MB (AGA oder ECS); Mehrspieler über Netzwerk (z. B. AmigaLive).\n\nMusik: Skyrunner Works",
+  "texts": {
+    "de": "Die Belegschaft von Cake Rush hat an Weihnachten frei: Die Chefin schließt den Laden, und draußen beginnt eine Schneeballschlacht. Die Figuren sammeln Schneebälle und Weihnachtspuddings ein und bewerfen einander, auch der Chef macht mit. Bis zu vier Spieler treten über eine Netzwerkverbindung an.\n\nEine Diskette. Benötigt 2 MB (AGA oder ECS); Mehrspieler über Netzwerk (z. B. AmigaLive).\n\nMusik: Skyrunner Works",
+    "en": "The staff of Cake Rush get Christmas off: Mom closes the store and a snowball fight breaks out outside. The characters collect snowballs and Christmas puddings and throw them at each other, and even the boss joins in. Up to four players can compete over a network connection.\n\nOne disk. Requires 2 MB (AGA or ECS); multiplayer over a network (e.g. AmigaLive).\n\nMusic: Skyrunner Works"
+  },
+  "images": {
+    "ss": "images/05/05b140d186edb62da6b4f70a3d67d4bce34b1f71.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

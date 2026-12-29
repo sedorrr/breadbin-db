@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2eebcf82514809e245a57b3f441c125622824521",
+  "md5": "669774e2af1811a8f0453dc70d17f603",
+  "crc32": "3fc06cef",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Impossible Mission II.adf"
+  ],
+  "title": "Impossible Mission II",
+  "year": "1988",
+  "publisher": "Epyx",
+  "developer": "Novotrade",
+  "genres": [
+    "Action",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Der Schurke Elvin Atombender ist zurück und muss erneut gestoppt werden. Ein Geheimagent durchsucht in Türmen Raum für Raum die Einrichtung nach Codes, fährt mit Aufzügen und weicht Robotern aus, die er nur überspringen oder mit Hilfsmitteln lahmlegen kann.\n\nEine Diskette.\n\nCode: István Cseri, Zoltán Kanizsai, József Szentesi · Grafik: Sultan",
+  "texts": {
+    "de": "Der Schurke Elvin Atombender ist zurück und muss erneut gestoppt werden. Ein Geheimagent durchsucht in Türmen Raum für Raum die Einrichtung nach Codes, fährt mit Aufzügen und weicht Robotern aus, die er nur überspringen oder mit Hilfsmitteln lahmlegen kann.\n\nEine Diskette.\n\nCode: István Cseri, Zoltán Kanizsai, József Szentesi · Grafik: Sultan",
+    "en": "The villain Elvin Atombender is back and has to be stopped again. A secret agent searches the furniture room by room in a set of towers for codes, rides lifts and evades robots that can only be jumped over or disabled with the right devices.\n\nOne disk.\n\nCode: István Cseri, Zoltán Kanizsai, József Szentesi · Graphics: Sultan"
+  },
+  "images": {
+    "ss": "images/87/87a5a30da90f9239d005d6b70bb9ac2491007a96.png",
+    "sstitle": "images/90/9082be293128129d4d870657bb4f624f6750cac9.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "69f0c559c45df185f4bf4f2e3a6b1c8e3847e323",
+  "md5": "887ee10506efe7896032e9f0cbae4613",
+  "crc32": "34915dc6",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Skyfox II - The Cygnus Conflict.adf"
+  ],
+  "title": "Skyfox II: The Cygnus Conflict",
+  "year": "1988",
+  "publisher": "Electronic Arts",
+  "developer": "Dynamix",
+  "genres": [
+    "Shooter",
+    "Simulation"
+  ],
+  "synopsis": "Nachfolger von Skyfox: Aus dem Cockpit eines Raumjägers bekämpft man im All feindliche Schiffe zwischen Asteroiden. Instrumente zeigen Energie, Schilde und Schäden, ein Radar die Umgebung. Vor dem Start stehen verschiedene Schwierigkeitsstufen zur Wahl.\n\nEine Diskette.",
+  "texts": {
+    "de": "Nachfolger von Skyfox: Aus dem Cockpit eines Raumjägers bekämpft man im All feindliche Schiffe zwischen Asteroiden. Instrumente zeigen Energie, Schilde und Schäden, ein Radar die Umgebung. Vor dem Start stehen verschiedene Schwierigkeitsstufen zur Wahl.\n\nEine Diskette.",
+    "en": "The sequel to Skyfox: from the cockpit of a space fighter, enemy ships are engaged among the asteroids. Instruments show energy, shields and damage, and a radar shows the surroundings. Several difficulty levels can be chosen.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/55/553acc57ce654362558a068956b7eb03adcd39dc.png",
+    "sstitle": "images/c7/c7ca7f6a3eb6f687446ea3fde1f1c7784dd9436b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

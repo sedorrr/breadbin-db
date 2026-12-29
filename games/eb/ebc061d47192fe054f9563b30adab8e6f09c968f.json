@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ebc061d47192fe054f9563b30adab8e6f09c968f",
+  "md5": "758891b476b4f6444a11befc0df1e367",
+  "crc32": "e58edd84",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Bumpy's Arcade Fantasy.adf"
+  ],
+  "title": "Bumpy's Arcade Fantasy",
+  "year": "1992",
+  "publisher": "Loriciel",
+  "developer": "Loriciel",
+  "genres": [
+    "Geschicklichkeit",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Der fröhliche Ball Bumpy hüpft durch mehr als 120 Level, die sich auf neun Attraktionen verteilen. Jedes Level besteht aus vielen verschiedenen Plattformen und Stangen mit eigenen Eigenschaften. Man muss den Weg so wählen, dass alle Gegenstände eingesammelt werden und der Ausgang erreichbar wird.\n\nEine Diskette.",
+  "texts": {
+    "de": "Der fröhliche Ball Bumpy hüpft durch mehr als 120 Level, die sich auf neun Attraktionen verteilen. Jedes Level besteht aus vielen verschiedenen Plattformen und Stangen mit eigenen Eigenschaften. Man muss den Weg so wählen, dass alle Gegenstände eingesammelt werden und der Ausgang erreichbar wird.\n\nEine Diskette.",
+    "en": "The cheerful ball Bumpy bounces through more than 120 levels spread across nine attractions. Each level consists of many different platforms and poles with their own properties. The route has to be chosen so that all items are collected and the exit can be reached.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/22/22210735271c5fe4a91ff442da6730fe93f347bd.png",
+    "sstitle": "images/e5/e50f073e9bfda7a6881ad357ca8172c786a7d20c.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

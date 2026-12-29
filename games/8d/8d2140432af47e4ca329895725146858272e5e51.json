@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "8d2140432af47e4ca329895725146858272e5e51",
+  "md5": "5ca84f11ed33f255c35d1a3ec42797e9",
+  "crc32": "f3fd59b5",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Atomino.adf"
+  ],
+  "title": "Atomino",
+  "year": "1991",
+  "publisher": "Psygnosis",
+  "developer": "Play Byte (Blue Byte)",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Puzzlespiel, in dem man Atome auf einem Spielfeld so platziert, dass sich ihre Bindungen zu vollständigen Molekülen ohne freie Enden verbinden. Jedes Atom hat eine bestimmte Zahl von Bindungen. Fertige Moleküle verschwinden und schaffen Platz; füllt sich das Feld, ist die Runde verloren.\n\nEine Diskette. Crack von Qube.",
+  "texts": {
+    "de": "Puzzlespiel, in dem man Atome auf einem Spielfeld so platziert, dass sich ihre Bindungen zu vollständigen Molekülen ohne freie Enden verbinden. Jedes Atom hat eine bestimmte Zahl von Bindungen. Fertige Moleküle verschwinden und schaffen Platz; füllt sich das Feld, ist die Runde verloren.\n\nEine Diskette. Crack von Qube.",
+    "en": "A puzzle game in which atoms are placed on a board so that their bonds join into complete molecules with no loose ends. Each atom has a set number of bonds. Finished molecules disappear and make room; if the board fills up, the round is lost.\n\nOne disk. Crack by Qube."
+  },
+  "images": {
+    "ss": "images/f1/f1862c650d1c36ac0b52c557bd21ca4ba2178f85.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

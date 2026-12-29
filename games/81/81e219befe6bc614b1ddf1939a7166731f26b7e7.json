@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "81e219befe6bc614b1ddf1939a7166731f26b7e7",
+  "md5": "bf59b4d5b5871d50ce29262292ea875e",
+  "crc32": "bb9dd80b",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Rock Star Ate My Hamster.adf"
+  ],
+  "title": "Rock Star Ate My Hamster",
+  "year": "1989",
+  "publisher": "Codemasters",
+  "developer": "Codemasters",
+  "genres": [
+    "Simulation",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Als Manager stellt man eine Band zusammen, organisiert Proben, Auftritte und Werbeaktionen und lässt ein Album aufnehmen. Ziel sind vier goldene Schallplatten innerhalb eines Jahres. Wer das verfehlt, pleitegeht oder alle Musiker verliert, hat verloren.\n\nEine Diskette. Sprache: Englisch.\n\nCode: Colin Jones",
+  "texts": {
+    "de": "Als Manager stellt man eine Band zusammen, organisiert Proben, Auftritte und Werbeaktionen und lässt ein Album aufnehmen. Ziel sind vier goldene Schallplatten innerhalb eines Jahres. Wer das verfehlt, pleitegeht oder alle Musiker verliert, hat verloren.\n\nEine Diskette. Sprache: Englisch.\n\nCode: Colin Jones",
+    "en": "As a manager the player puts a band together, arranges rehearsals, gigs and publicity stunts and records an album. The goal is four gold discs within a year. Failing that, going bankrupt or losing all the musicians ends the game.\n\nOne disk. Language: English.\n\nCode: Colin Jones"
+  },
+  "images": {
+    "ss": "images/32/328aae15bbf3eda941a834ee0597185b7fc6d8f0.png",
+    "sstitle": "images/f2/f23c7511445ebf5d0297ccd1690b3678c52fb599.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

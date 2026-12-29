@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "214d7991c9cfc937cf63699d6cd66f0426c8b0e5",
+  "md5": "091ccb66370953f83614fe15eb2d0a8f",
+  "crc32": "765f02b8",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Wizball.adf"
+  ],
+  "title": "Wizball",
+  "year": "1988",
+  "publisher": "Ocean Software",
+  "developer": "Sensible Software; Amiga: Peter Johnson",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Action"
+  ],
+  "players": "1-4",
+  "synopsis": "Ein Zauberer in einer hüpfenden Kugel gibt einer grau gewordenen Welt die Farbe zurück. Erst Extras machen die Kugel richtig steuerbar, danach sammelt der kugelförmige Kater Catelite Farbtropfen ein, aus denen im Labor neue Farben entstehen.\n\nEine Diskette. Crack von The Lightforce mit Trainer (+2): Leben und Ausrüstung.\n\nEntwurf: Jon Hare, Chris Yates · Amiga-Fassung: Peter Johnson",
+  "texts": {
+    "de": "Ein Zauberer in einer hüpfenden Kugel gibt einer grau gewordenen Welt die Farbe zurück. Erst Extras machen die Kugel richtig steuerbar, danach sammelt der kugelförmige Kater Catelite Farbtropfen ein, aus denen im Labor neue Farben entstehen.\n\nEine Diskette. Crack von The Lightforce mit Trainer (+2): Leben und Ausrüstung.\n\nEntwurf: Jon Hare, Chris Yates · Amiga-Fassung: Peter Johnson",
+    "en": "A wizard in a bouncing ball gives colour back to a world turned grey. Extras are needed before the ball can be steered properly; then the ball-shaped cat Catelite collects drops of paint, from which new colours are mixed in the laboratory.\n\nOne disk. Crack by The Lightforce with trainer (+2): lives and equipment.\n\nDesign: Jon Hare, Chris Yates · Amiga version: Peter Johnson"
+  },
+  "images": {
+    "ss": "images/0c/0cf4d7b12b1022bbedfa438aa635c388b48743d0.png",
+    "sstitle": "images/d3/d3a5702b3504d89340f476391962132224d2cc29.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

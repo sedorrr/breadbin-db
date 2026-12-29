@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b31701b9e1c1e6b0f8232be6b54538cb1c779de5",
+  "md5": "e81209efd2f09d9fbf5c35daee75b207",
+  "crc32": "85d9f8a7",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Krypton Egg.adf"
+  ],
+  "title": "Krypton Egg",
+  "year": "1990",
+  "publisher": "HitSoft",
+  "developer": "Alexandre Kral",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Schläger am unteren Bildrand hält man einen Ball im Spiel, der die Steine jedes Levels abräumen muss. Extras verändern das Geschehen, etwa indem sie viele Bälle gleichzeitig ins Spiel bringen. Über das Spielfeld bewegen sich außerdem Figuren, die dem Ball in die Quere kommen. Die Fassung umfasst 60 Level.\n\nEine Diskette. Crack von Quartex mit Trainer von M.A.D.: Leben und Startlevel.\n\nCode: Alexandre Kral",
+  "texts": {
+    "de": "Mit einem Schläger am unteren Bildrand hält man einen Ball im Spiel, der die Steine jedes Levels abräumen muss. Extras verändern das Geschehen, etwa indem sie viele Bälle gleichzeitig ins Spiel bringen. Über das Spielfeld bewegen sich außerdem Figuren, die dem Ball in die Quere kommen. Die Fassung umfasst 60 Level.\n\nEine Diskette. Crack von Quartex mit Trainer von M.A.D.: Leben und Startlevel.\n\nCode: Alexandre Kral",
+    "en": "A bat at the bottom of the screen keeps a ball in play that has to clear the bricks of each level. Power-ups change the action, for instance by putting many balls into play at once. Creatures also move around the playfield and get in the way of the ball. This version contains 60 levels.\n\nOne disk. Crack by Quartex with trainer by M.A.D.: lives and starting level.\n\nCode: Alexandre Kral"
+  },
+  "images": {
+    "ss": "images/c9/c9c0af70b96358da624125542de0a33d93c9a111.png",
+    "sstitle": "images/8b/8b9ee251f8061d96df7addf31587607fcbf3df44.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

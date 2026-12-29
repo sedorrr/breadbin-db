@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "53637cdb434d9ce06943cfa9bec8a52d0bddb223",
+  "md5": "a2c546353bdc46c0497c0c29e78b85f4",
+  "crc32": "51d7b96e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "yiearv1.adf"
+  ],
+  "title": "Yie Ar Kung-Fu",
+  "year": "2026",
+  "publisher": "Amigos Retro Gaming",
+  "developer": "Boatofcar",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Amiga-Umsetzung von Konamis Yie Ar Kung-Fu, einem der ersten Kampfspiele. Der Held tritt nacheinander gegen verschiedene Gegner mit eigenen Waffen und Kampfstilen an und setzt dabei Schläge, Tritte und Sprünge ein, um den jeweiligen Kampf für sich zu entscheiden.\n\nEine Diskette. Benötigt einen Amiga 1200 mit 2 MB Fast-RAM.",
+  "texts": {
+    "de": "Amiga-Umsetzung von Konamis Yie Ar Kung-Fu, einem der ersten Kampfspiele. Der Held tritt nacheinander gegen verschiedene Gegner mit eigenen Waffen und Kampfstilen an und setzt dabei Schläge, Tritte und Sprünge ein, um den jeweiligen Kampf für sich zu entscheiden.\n\nEine Diskette. Benötigt einen Amiga 1200 mit 2 MB Fast-RAM.",
+    "en": "An Amiga version of Konami's Yie Ar Kung-Fu, one of the first fighting games. The hero faces a series of opponents with their own weapons and fighting styles, using punches, kicks and jumps to win each bout.\n\nOne disk. Requires an Amiga 1200 with 2 MB of fast RAM."
+  },
+  "images": {
+    "ss": "images/dc/dc5e7ca031f093d90bc04d99b4f460827a0d8745.png",
+    "sstitle": "images/1a/1a576241e5371abe81f66d38f81de2e21fa88854.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

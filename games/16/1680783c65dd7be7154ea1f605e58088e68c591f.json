@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1680783c65dd7be7154ea1f605e58088e68c591f",
+  "md5": "1a32377d6a483f9489dcd3c2041507fb",
+  "crc32": "a0ef737f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Magic Pockets.adf"
+  ],
+  "title": "Magic Pockets",
+  "year": "1991",
+  "publisher": "Renegade",
+  "developer": "Bitmap Brothers",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Der Bitmap Kid zieht in diesem Plattformspiel der Bitmap Brothers durch bunte Welten, um sein gestohlenes Spielzeug zurückzuholen. Aus seinen Zaubertaschen verschießt er allerlei Dinge, schließt Gegner damit ein und sammelt Boni. Die Titelmusik ist eine Instrumentalfassung von Betty Boos „Doin' the Do“.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Credits, keine Kollision und Tasten im Spiel.",
+  "texts": {
+    "de": "Der Bitmap Kid zieht in diesem Plattformspiel der Bitmap Brothers durch bunte Welten, um sein gestohlenes Spielzeug zurückzuholen. Aus seinen Zaubertaschen verschießt er allerlei Dinge, schließt Gegner damit ein und sammelt Boni. Die Titelmusik ist eine Instrumentalfassung von Betty Boos „Doin' the Do“.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Credits, keine Kollision und Tasten im Spiel.",
+    "en": "In this platform game by the Bitmap Brothers, the Bitmap Kid travels through colourful worlds to get his stolen toys back. He fires all sorts of things from his magic pockets, traps enemies with them and collects bonuses. The title tune is an instrumental version of Betty Boo's “Doin' the Do”.\n\nOne disk. Flashtro version with trainer: lives, credits, no collision and in-game keys."
+  },
+  "images": {
+    "ss": "images/ce/ceda1dd29f0516e502fe672ea3209bc249285fbb.png",
+    "sstitle": "images/69/698162e8ae323a3721c79f41071f5539c92e8e10.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

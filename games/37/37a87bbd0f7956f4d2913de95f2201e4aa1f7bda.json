@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "37a87bbd0f7956f4d2913de95f2201e4aa1f7bda",
+  "md5": "d484b15fafc7d487907693a2bb522c4e",
+  "crc32": "5e374a0c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Quartz.adf"
+  ],
+  "title": "Quartz",
+  "year": "1989",
+  "publisher": "Firebird",
+  "developer": "Paul Shirley",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Shoot'em Up, in dem man ein Raumschiff durch Wellen von Gegnern steuert und in acht Richtungen feuert. Manches erinnert an Asteroids. Es gibt mehrere Spielabschnitte, die jeweils in eine andere Richtung scrollen, dazu Parallax-Scrolling, Skalierungseffekte und einsammelbare Extras.\n\nEine Diskette. Fassung mit Trainer von Subway: Leben, Energie und Waffen.\n\nCode: Paul Shirley · Grafik: Bob Stevenson, Paul Shirley · Musik: Wally Beben",
+  "texts": {
+    "de": "Shoot'em Up, in dem man ein Raumschiff durch Wellen von Gegnern steuert und in acht Richtungen feuert. Manches erinnert an Asteroids. Es gibt mehrere Spielabschnitte, die jeweils in eine andere Richtung scrollen, dazu Parallax-Scrolling, Skalierungseffekte und einsammelbare Extras.\n\nEine Diskette. Fassung mit Trainer von Subway: Leben, Energie und Waffen.\n\nCode: Paul Shirley · Grafik: Bob Stevenson, Paul Shirley · Musik: Wally Beben",
+    "en": "A shoot 'em up in which a spaceship is steered through waves of enemies and fires in eight directions. It borrows noticeably from Asteroids. There are several types of section, each scrolling in a different direction, along with parallax scrolling, scaling effects and collectable power-ups.\n\nOne disk. Version with trainer by Subway: lives, energy and weapons.\n\nCode: Paul Shirley · Graphics: Bob Stevenson, Paul Shirley · Music: Wally Beben"
+  },
+  "images": {
+    "ss": "images/4c/4c3aac9afb0d692c4b368cec356d2a83ceb715a4.png",
+    "sstitle": "images/52/52576425dbc677557551119a05e47aa7f268541d.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

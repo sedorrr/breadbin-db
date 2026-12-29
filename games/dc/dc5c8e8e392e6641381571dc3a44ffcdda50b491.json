@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "sha1": "dc5c8e8e392e6641381571dc3a44ffcdda50b491",
+  "md5": "c55c7d86c71992519882beb7eb1d7553",
+  "crc32": "52f198fd",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Century.adf"
+  ],
+  "title": "Century",
+  "developer": "Claudio Pitrella, Andreas Fuchs",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1-4",
+  "synopsis": "In diesem deutschen Geschicklichkeitsspiel werden Kugeln mit der Maus über verschiedene Spielfelder gelenkt, deren Ziele Löcher sind. Das Spiel umfasst mehrere Level mit begrenzter Zahl an Leben und eine Bestenliste. Bis zu vier Personen können teilnehmen.\n\nEine Diskette. Spielsprache Deutsch, Steuerung mit der Maus.\n\nCode: Claudio Pitrella, Andreas Fuchs · Grafik: Christoph Foelding-Hornschuh",
+  "texts": {
+    "de": "In diesem deutschen Geschicklichkeitsspiel werden Kugeln mit der Maus über verschiedene Spielfelder gelenkt, deren Ziele Löcher sind. Das Spiel umfasst mehrere Level mit begrenzter Zahl an Leben und eine Bestenliste. Bis zu vier Personen können teilnehmen.\n\nEine Diskette. Spielsprache Deutsch, Steuerung mit der Maus.\n\nCode: Claudio Pitrella, Andreas Fuchs · Grafik: Christoph Foelding-Hornschuh",
+    "en": "In this German game of skill, balls are guided with the mouse across a series of playfields where holes are the goals. It offers several levels, a limited number of lives and a high score table. Up to four people can take part.\n\nOne disk. In German; controlled with the mouse.\n\nCode: Claudio Pitrella, Andreas Fuchs · Graphics: Christoph Foelding-Hornschuh"
+  },
+  "images": {
+    "sstitle": "images/7b/7becb742e2f335e686a3d3232f5ea36bdefea068.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

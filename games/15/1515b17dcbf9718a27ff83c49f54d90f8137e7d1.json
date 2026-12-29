@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1515b17dcbf9718a27ff83c49f54d90f8137e7d1",
+  "md5": "72c043d0195af211410421777443bfc9",
+  "crc32": "37da61d9",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Red Lightning.adf"
+  ],
+  "title": "Red Lightning",
+  "year": "1989",
+  "publisher": "SSI",
+  "developer": "Norm Koger",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Das Kriegsspiel auf operativer Ebene behandelt einen erdachten Konflikt zwischen NATO und Warschauer Pakt in Mitteleuropa zu Beginn der 1990er-Jahre. Die sowjetische Seite soll die NATO-Truppen zurückdrängen und das Ruhrgebiet einnehmen, die andere Seite den Vormarsch aufhalten. Die Verbände werden rundenweise auf einer Karte mit Sechseckfeldern gezogen.\n\nEine Diskette.",
+  "texts": {
+    "de": "Das Kriegsspiel auf operativer Ebene behandelt einen erdachten Konflikt zwischen NATO und Warschauer Pakt in Mitteleuropa zu Beginn der 1990er-Jahre. Die sowjetische Seite soll die NATO-Truppen zurückdrängen und das Ruhrgebiet einnehmen, die andere Seite den Vormarsch aufhalten. Die Verbände werden rundenweise auf einer Karte mit Sechseckfeldern gezogen.\n\nEine Diskette.",
+    "en": "This operational-level wargame deals with a hypothetical conflict between NATO and the Warsaw Pact in central Europe in the early 1990s. The Soviet side has to push back the NATO forces and capture the Ruhr, while the other side tries to halt the advance. Formations are moved turn by turn on a hex map.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/00/006c7ba4bd2bc8b2918311c20246616b5380702f.png",
+    "sstitle": "images/76/76c8f1123dc0f569c4519890009f80305c35f5fe.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

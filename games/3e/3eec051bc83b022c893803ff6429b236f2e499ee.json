@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3eec051bc83b022c893803ff6429b236f2e499ee",
+  "md5": "e0781bf29511a505b8a0d9afc20b766f",
+  "crc32": "f9a27b6d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "orion2_v2.01.adf"
+  ],
+  "title": "Orion II",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Fortsetzung von Orion, frei nach dem Automaten Pleiads. Auf Planeten und im All wehrt das Raumschiff Orion Wellen von Außerirdischen ab und verteidigt eine Basis, um Sternsystem für Sternsystem in Richtung der Plejaden vorzustoßen. Neben Schüssen und Warp gibt es eine fächerförmige Laserbombe, deren Vorrat sich durch abgeschossene Untertassen auffüllen lässt.\n\nEine Diskette. Läuft auf einem Amiga 500 mit 512 KB.",
+  "texts": {
+    "de": "Fortsetzung von Orion, frei nach dem Automaten Pleiads. Auf Planeten und im All wehrt das Raumschiff Orion Wellen von Außerirdischen ab und verteidigt eine Basis, um Sternsystem für Sternsystem in Richtung der Plejaden vorzustoßen. Neben Schüssen und Warp gibt es eine fächerförmige Laserbombe, deren Vorrat sich durch abgeschossene Untertassen auffüllen lässt.\n\nEine Diskette. Läuft auf einem Amiga 500 mit 512 KB.",
+    "en": "The sequel to Orion, loosely modelled on the arcade game Pleiads. On planets and in space the Orion starship fends off alien waves and defends a base, advancing star system by star system towards the Pleiades. Besides shots and warp there is a fan-shaped laser bomb, restocked by shooting down flying saucers.\n\nOne disk. Runs on an Amiga 500 with 512 KB."
+  },
+  "images": {
+    "ss": "images/a9/a97e5929adb70dcbea44f6750a761f6dd0cdb8d3.png",
+    "sstitle": "images/1c/1cba322f6342b552336cd08f87b25b2b4335d995.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

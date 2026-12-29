@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "03bc36794f914b8b4f789be5ea836dada97b20a7",
+  "md5": "daaa1b0eb9638616cfec70e14a301a99",
+  "crc32": "c17eb8b7",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "TwinWorld - Land of Vision.adf"
+  ],
+  "title": "TwinWorld: Land of Vision",
+  "year": "1989",
+  "publisher": "Ubi Soft",
+  "developer": "Blue Byte",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-2",
+  "synopsis": "Jump ’n’ Run in einer Fantasywelt. Der Held läuft und springt durch seitlich scrollende Landschaften und unterirdische Gänge, schießt mit magischen Geschossen auf Gegner und sucht die Teile eines zerbrochenen Amuletts, um das Land zu befreien.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Zeit, Munition, keine Kollision und Tasten im Spiel.",
+  "texts": {
+    "de": "Jump ’n’ Run in einer Fantasywelt. Der Held läuft und springt durch seitlich scrollende Landschaften und unterirdische Gänge, schießt mit magischen Geschossen auf Gegner und sucht die Teile eines zerbrochenen Amuletts, um das Land zu befreien.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Zeit, Munition, keine Kollision und Tasten im Spiel.",
+    "en": "A platform game in a fantasy world. The hero runs and jumps through side-scrolling landscapes and underground passages, fires magic missiles at enemies and searches for the pieces of a broken amulet in order to free the land.\n\nOne disk. Flashtro version with trainer: lives, time, ammo, no collision and in-game keys."
+  },
+  "images": {
+    "ss": "images/56/563794dddbcded728f20806bc79d41da665f52ff.png",
+    "sstitle": "images/37/37bcdeb0214d9bc7bfcd28d996c2f72b390ddc79.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

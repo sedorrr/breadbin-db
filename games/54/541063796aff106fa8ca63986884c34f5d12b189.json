@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "541063796aff106fa8ca63986884c34f5d12b189",
+  "md5": "ab410ea44bbf0d3b06c4f17bba857851",
+  "crc32": "57f3dc75",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Bubble Ghost.adf"
+  ],
+  "title": "Bubble Ghost",
+  "year": "1988",
+  "publisher": "Infogrames",
+  "developer": "ERE Informatique",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Geist pustet eine Seifenblase durch die Räume eines Spukschlosses. Die Blase darf weder Wände noch Gegenstände berühren, sonst zerplatzt sie. Man lenkt den Geist, dreht seine Blasrichtung und lässt ihn im richtigen Moment pusten; in jedem Raum warten neue Hindernisse wie Ventilatoren oder Kerzen.\n\nEine Diskette.\n\nDesign: Christophe Andréani",
+  "texts": {
+    "de": "Ein Geist pustet eine Seifenblase durch die Räume eines Spukschlosses. Die Blase darf weder Wände noch Gegenstände berühren, sonst zerplatzt sie. Man lenkt den Geist, dreht seine Blasrichtung und lässt ihn im richtigen Moment pusten; in jedem Raum warten neue Hindernisse wie Ventilatoren oder Kerzen.\n\nEine Diskette.\n\nDesign: Christophe Andréani",
+    "en": "A ghost blows a soap bubble through the rooms of a haunted castle. The bubble must not touch walls or objects, or it bursts. The player controls the ghost's position and the direction it blows, and each room holds new obstacles such as fans or candles.\n\nOne disk.\n\nDesign: Christophe Andréani"
+  },
+  "images": {
+    "sstitle": "images/d7/d7d866051d12d1f76e33be49fc5dd7e54df710bb.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

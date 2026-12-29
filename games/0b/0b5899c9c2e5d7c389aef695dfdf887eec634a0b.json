@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "0b5899c9c2e5d7c389aef695dfdf887eec634a0b",
+  "md5": "28d8d530ab8a4beb515461bf03f25cca",
+  "crc32": "b023b0fb",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Arkanoid - Revenge of Doh.adf"
+  ],
+  "title": "Arkanoid: Revenge of Doh",
+  "year": "1988",
+  "publisher": "Imagine",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Nachfolger von Arkanoid nach dem Automaten von Taito. Mit dem Schläger Vaus hält man den Ball im Spiel und räumt Steinwände ab; Kapseln verleihen Extras. Neu sind zwei Ausgänge, über die man den Weg durch die Runden wählt, bis am Ende Doh wartet.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben und Tasten im Spiel.\n\nMusik: Peter Johnson",
+  "texts": {
+    "de": "Nachfolger von Arkanoid nach dem Automaten von Taito. Mit dem Schläger Vaus hält man den Ball im Spiel und räumt Steinwände ab; Kapseln verleihen Extras. Neu sind zwei Ausgänge, über die man den Weg durch die Runden wählt, bis am Ende Doh wartet.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben und Tasten im Spiel.\n\nMusik: Peter Johnson",
+    "en": "The sequel to Arkanoid, based on Taito's arcade game. The player keeps the ball in play with the Vaus paddle and clears walls of bricks, with capsules granting power-ups. New are two exit gates that let the player choose a route through the rounds until Doh waits at the end.\n\nOne disk. Flashtro version with trainer: lives and in-game keys.\n\nMusic: Peter Johnson"
+  },
+  "images": {
+    "ss": "images/6f/6fb275087f2b8ea234c0d41e8a046c07c26a9f06.png",
+    "sstitle": "images/af/afc0d6b255e2411b2f2bb0ff5f64634d96f8ffb0.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

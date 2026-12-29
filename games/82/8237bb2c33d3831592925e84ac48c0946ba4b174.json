@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "8237bb2c33d3831592925e84ac48c0946ba4b174",
+  "md5": "256ba87517e59c0a0d5dd32e8a3110ab",
+  "crc32": "5af665da",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "SpaceTaxiFast.adf"
+  ],
+  "title": "Space Taxi",
+  "year": "2026",
+  "publisher": "Korb3n70",
+  "developer": "Massimo Bonomo",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des C64-Spiels von John F. Kutcher (Muse Software, 1984). Ein fliegendes Taxi holt rufende Fahrgäste ab und setzt sie auf Landeplattformen ab, wobei Schwerkraft und Treibstoff zu beachten sind. Jeder der 25 Bildschirme hat eigene Tücken wie Magnete oder Teleporter. Ab Version 1.1 fliegen zwei Taxis mit- oder gegeneinander.\n\nZwei Disketten. Benötigt mindestens einen 68020 und Fast-RAM (in der Regel 2 MB).",
+  "texts": {
+    "de": "Umsetzung des C64-Spiels von John F. Kutcher (Muse Software, 1984). Ein fliegendes Taxi holt rufende Fahrgäste ab und setzt sie auf Landeplattformen ab, wobei Schwerkraft und Treibstoff zu beachten sind. Jeder der 25 Bildschirme hat eigene Tücken wie Magnete oder Teleporter. Ab Version 1.1 fliegen zwei Taxis mit- oder gegeneinander.\n\nZwei Disketten. Benötigt mindestens einen 68020 und Fast-RAM (in der Regel 2 MB).",
+    "en": "A conversion of the C64 game by John F. Kutcher (Muse Software, 1984). A flying taxi picks up hailing passengers and drops them off at landing pads while minding gravity and fuel. Each of the 25 screens has its own hazards, such as magnets or teleporters. From version 1.1 two taxis can fly, competing or cooperating.\n\nTwo disks. Requires at least a 68020 and fast RAM (usually 2 MB)."
+  },
+  "images": {
+    "ss": "images/e1/e153b8391e5819164acdfa54627e97787d52e72e.png",
+    "sstitle": "images/6b/6bf77adf2d859bfdd580818c877aa0ca0bbea02d.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

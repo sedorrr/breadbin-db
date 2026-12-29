@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0c7100eb87a0ae7700c1b86e287d134d38ae95ec",
+  "md5": "99b39fe43a7c367d98990269eeff5c5d",
+  "crc32": "f9e21657",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Rainbow Islands.adf"
+  ],
+  "title": "Rainbow Islands: The Story of Bubble Bobble 2",
+  "year": "1989",
+  "publisher": "Ocean Software",
+  "developer": "Graftgold",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-2",
+  "synopsis": "Im Nachfolger von Bubble Bobble klettern Bubby und Bobby über Inseln nach oben. Wer zu lange braucht, den holt das steigende Wasser ein. Mit Regenbögen, die sie werfen, fangen sie Gegner und bauen sich zugleich begehbare Brücken. Umsetzung des Automaten von Taito.\n\nEine Diskette. Fassung von Flashtro mit Trainer (+5): Leben, Credits, keine Kollision, Tasten im Spiel, Startlevel.\n\nAutomat: Fukio Mitsuji · Amiga-Fassung: Andrew Braybrook · Grafik: John Cumming · Musik: Steve Turner, Jason Page",
+  "texts": {
+    "de": "Im Nachfolger von Bubble Bobble klettern Bubby und Bobby über Inseln nach oben. Wer zu lange braucht, den holt das steigende Wasser ein. Mit Regenbögen, die sie werfen, fangen sie Gegner und bauen sich zugleich begehbare Brücken. Umsetzung des Automaten von Taito.\n\nEine Diskette. Fassung von Flashtro mit Trainer (+5): Leben, Credits, keine Kollision, Tasten im Spiel, Startlevel.\n\nAutomat: Fukio Mitsuji · Amiga-Fassung: Andrew Braybrook · Grafik: John Cumming · Musik: Steve Turner, Jason Page",
+    "en": "In the sequel to Bubble Bobble, Bubby and Bobby climb upwards across islands. Anyone who takes too long is caught by the rising water. The rainbows they cast catch enemies and also serve as bridges to walk on. Conversion of the Taito arcade game.\n\nOne disk. Flashtro version with trainer (+5): lives, credits, no collision, in-game keys, start level.\n\nArcade game: Fukio Mitsuji · Amiga version: Andrew Braybrook · Graphics: John Cumming · Music: Steve Turner, Jason Page"
+  },
+  "images": {
+    "ss": "images/e5/e5e08c781bff012f33860aedf5806ee5de5a121e.png",
+    "sstitle": "images/45/45eb765d4f7cc8c8b5e358d3f117cc0a5ce3f659.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

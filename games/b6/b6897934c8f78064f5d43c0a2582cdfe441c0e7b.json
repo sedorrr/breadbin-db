@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "b6897934c8f78064f5d43c0a2582cdfe441c0e7b",
+  "md5": "539a7d79067f15f76190db6eeaa25a98",
+  "crc32": "289c0c18",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Fighting Soccer.adf"
+  ],
+  "title": "Fighting Soccer",
+  "year": "1989",
+  "publisher": "Activision",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Fußballautomaten von SNK mit Sicht von oben, großen Figuren und kleinem Spielfeld. Das Passspiel ist weniger wichtig als die Eroberung des Balls und der Lauf mit ihm, wobei die Verteidiger schneller sind als der Ballführende. Ausgetragen wird ein Turnier von Nationalmannschaften.\n\nEine Diskette.",
+  "texts": {
+    "de": "Umsetzung des Fußballautomaten von SNK mit Sicht von oben, großen Figuren und kleinem Spielfeld. Das Passspiel ist weniger wichtig als die Eroberung des Balls und der Lauf mit ihm, wobei die Verteidiger schneller sind als der Ballführende. Ausgetragen wird ein Turnier von Nationalmannschaften.\n\nEine Diskette.",
+    "en": "A conversion of SNK's football arcade game, seen from above with large figures and a small pitch. Passing matters less than winning the ball and running with it, and defenders are faster than the player in possession. National teams compete in a tournament.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/d5/d539e1fa049c6c5fdaa0bd7bceea36a03236c355.png",
+    "sstitle": "images/22/22003b693e1f120cf19eaebe7925adda9acdb1e9.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

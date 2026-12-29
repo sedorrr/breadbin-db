@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5d1a8b50032d9398469a5da6334be90d6bb4f438",
+  "md5": "3f822f66f0918b2cba165dc7267296a8",
+  "crc32": "030be1d2",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Speedball.adf"
+  ],
+  "title": "Speedball",
+  "year": "1988",
+  "publisher": "Image Works",
+  "developer": "The Bitmap Brothers",
+  "genres": [
+    "Sport",
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Zwei Mannschaften kämpfen in einer geschlossenen Halle um eine Metallkugel. Erlaubt ist fast alles; gezählt werden die Tore. Kuppeln am Boden lenken die Kugel ab, eingesammelte Münzen lassen sich zwischen den Spielhälften in Vorteile umsetzen. Gespielt wird gegen den Rechner oder zu zweit.\n\nEine Diskette. Crack von Quartex.\n\nGrafik: Mark Coleman · Musik: David Whittaker",
+  "texts": {
+    "de": "Zwei Mannschaften kämpfen in einer geschlossenen Halle um eine Metallkugel. Erlaubt ist fast alles; gezählt werden die Tore. Kuppeln am Boden lenken die Kugel ab, eingesammelte Münzen lassen sich zwischen den Spielhälften in Vorteile umsetzen. Gespielt wird gegen den Rechner oder zu zweit.\n\nEine Diskette. Crack von Quartex.\n\nGrafik: Mark Coleman · Musik: David Whittaker",
+    "en": "Two teams fight for a metal ball in an enclosed arena. Almost everything is allowed, and only goals count. Domes on the floor deflect the ball, and collected coins can be turned into advantages between periods. You play against the computer or another person.\n\nOne disk. Crack by Quartex.\n\nGraphics: Mark Coleman · Music: David Whittaker"
+  },
+  "images": {
+    "ss": "images/33/33320c440876c715a9aecc3546ee07fd21de10c8.png",
+    "sstitle": "images/95/95fabe0a407e97b14107964229134d863189e348.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

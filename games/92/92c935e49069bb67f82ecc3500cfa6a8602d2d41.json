@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "92c935e49069bb67f82ecc3500cfa6a8602d2d41",
+  "md5": "c030bc6bd0b4e828d3c1a5f470e9548a",
+  "crc32": "abfa179a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Hammerfist.adf"
+  ],
+  "title": "Hammerfist",
+  "year": "1990",
+  "publisher": "Activision",
+  "developer": "Vivid Image",
+  "genres": [
+    "Action",
+    "Beat'em Up"
+  ],
+  "synopsis": "In einer düsteren Zukunft lässt der Konzern Centro-Holographis die Bevölkerung von künstlichen Menschen kontrollieren. Zwei von ihnen, Hammerfist und Metalisis, wenden sich gegen ihre Erbauer. Man wechselt jederzeit zwischen beiden, denn ihre Fähigkeiten unterscheiden sich stark. In jedem Raum müssen alle Gegner und die Roboter ausgeschaltet werden, die die Türen verriegelt halten.\n\nEine Diskette.",
+  "texts": {
+    "de": "In einer düsteren Zukunft lässt der Konzern Centro-Holographis die Bevölkerung von künstlichen Menschen kontrollieren. Zwei von ihnen, Hammerfist und Metalisis, wenden sich gegen ihre Erbauer. Man wechselt jederzeit zwischen beiden, denn ihre Fähigkeiten unterscheiden sich stark. In jedem Raum müssen alle Gegner und die Roboter ausgeschaltet werden, die die Türen verriegelt halten.\n\nEine Diskette.",
+    "en": "In a grim future the corporation Centro-Holographis keeps the population under control with artificial humans. Two of them, Hammerfist and Metalisis, turn against their makers. The player can switch between the two at any time, as their abilities differ greatly. In every room all enemies must be eliminated, along with the robots that keep the doors locked.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/03/0385f5e454c72d8e46991c56584a97b6be81f8d7.png",
+    "sstitle": "images/da/da18a50ebf4731c8b1998ee38616fcd5fbbe8b66.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

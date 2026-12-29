@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a5bf604290005538b3c16d1c3b8a3def83dadfca",
+  "md5": "e31954cb371dc51c5eef28771db864ba",
+  "crc32": "08901959",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Navy Seals.adf"
+  ],
+  "title": "Navy Seals",
+  "year": "1991",
+  "publisher": "Ocean",
+  "developer": "Ocean",
+  "genres": [
+    "Plattform",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Spiel zum gleichnamigen Film: Eine Elitetruppe soll Stinger-Raketen zerstören, die Terroristen in ihre Gewalt gebracht haben. In fünf seitlich scrollenden Leveln klettert und schießt man sich durch hohe Gebäude, legt Sprengladungen an die Raketen und bringt sich rechtzeitig in Sicherheit.\n\nEine Diskette.",
+  "texts": {
+    "de": "Spiel zum gleichnamigen Film: Eine Elitetruppe soll Stinger-Raketen zerstören, die Terroristen in ihre Gewalt gebracht haben. In fünf seitlich scrollenden Leveln klettert und schießt man sich durch hohe Gebäude, legt Sprengladungen an die Raketen und bringt sich rechtzeitig in Sicherheit.\n\nEine Diskette.",
+    "en": "Based on the film of the same name, an elite unit has to destroy Stinger missiles held by terrorists. Across five side-scrolling levels the player climbs and shoots through tall structures, plants explosives on the missiles and gets clear in time.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/0a/0a668fafe827c8995ddbc1c0a69c5540ff7b1934.png",
+    "sstitle": "images/d2/d2f45da501d2987efaaf7939c94386f0b09f873d.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

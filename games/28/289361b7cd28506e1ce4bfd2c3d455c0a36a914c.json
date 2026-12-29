@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "289361b7cd28506e1ce4bfd2c3d455c0a36a914c",
+  "md5": "7692dec85488de55040059345c9c6ba0",
+  "crc32": "729ba813",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "PunchyCollection-1.4.adf"
+  ],
+  "title": "Punchy Collection",
+  "year": "2026",
+  "publisher": "MrDig Productions",
+  "developer": "MrDig",
+  "genres": [
+    "Plattform",
+    "Sammlung"
+  ],
+  "players": "1",
+  "synopsis": "Sammlung von sieben Fassungen des Spiels Punchy von Mr. Micro (ab 1983): C16/Plus4, C64, VC-20, ZX Spectrum, MSX, Amstrad CPC und Tatung Einstein. Vorbild ist das Puppentheater um Punch und Judy: Als Polizist Bobby weicht man Wurfgeschossen aus, überspringt Lücken und befreit Judy. Der Originalcode läuft in 68000-Code übersetzt.\n\nEine Diskette.\n\nCode: MrDig (Umsetzung); Originale u. a. Evan Parton, David Whittaker, ISSI, Mr. Micro",
+  "texts": {
+    "de": "Sammlung von sieben Fassungen des Spiels Punchy von Mr. Micro (ab 1983): C16/Plus4, C64, VC-20, ZX Spectrum, MSX, Amstrad CPC und Tatung Einstein. Vorbild ist das Puppentheater um Punch und Judy: Als Polizist Bobby weicht man Wurfgeschossen aus, überspringt Lücken und befreit Judy. Der Originalcode läuft in 68000-Code übersetzt.\n\nEine Diskette.\n\nCode: MrDig (Umsetzung); Originale u. a. Evan Parton, David Whittaker, ISSI, Mr. Micro",
+    "en": "A collection of seven versions of Mr. Micro's game Punchy (from 1983): C16/Plus4, C64, VIC-20, ZX Spectrum, MSX, Amstrad CPC and Tatung Einstein. It is based on the Punch and Judy puppet show: as PC Bobby the player dodges missiles, jumps gaps and rescues Judy. The original code has been translated to 68000.\n\nOne disk.\n\nCode: MrDig (Umsetzung); Originale u. a. Evan Parton, David Whittaker, ISSI, Mr. Micro"
+  },
+  "images": {
+    "ss": "images/f5/f561aa3897f1b130f02cac2afd3e938a841f661c.png",
+    "sstitle": "images/2e/2ed614bb6b11b660c47ef5cbc2b81a5cc2b5a1a8.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

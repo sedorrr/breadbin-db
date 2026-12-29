@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6878b6e9f5943bae15c9a2d7efafd5446e554a43",
+  "md5": "73f9f1b39b86d62109360777e98964c4",
+  "crc32": "b4bccbc8",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Mean 18 - Ultimate Golf.adf"
+  ],
+  "title": "Mean 18: Ultimate Golf",
+  "year": "1986",
+  "publisher": "Accolade",
+  "developer": "Microsmiths",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-4",
+  "synopsis": "Golfspiel für bis zu vier Personen mit Blick von hinten auf den Spieler und nachgebildeten Plätzen wie St Andrews und Pebble Beach. Der Schlag wird über eine Kraftanzeige mit drei Klicks gesteuert: Ausholen, Schlagstärke und Drall. Mit dem beiliegenden Editor lassen sich eigene Plätze entwerfen.\n\nEine Diskette.\n\nCode: Rex Bradford · Grafik: George Karalias",
+  "texts": {
+    "de": "Golfspiel für bis zu vier Personen mit Blick von hinten auf den Spieler und nachgebildeten Plätzen wie St Andrews und Pebble Beach. Der Schlag wird über eine Kraftanzeige mit drei Klicks gesteuert: Ausholen, Schlagstärke und Drall. Mit dem beiliegenden Editor lassen sich eigene Plätze entwerfen.\n\nEine Diskette.\n\nCode: Rex Bradford · Grafik: George Karalias",
+    "en": "Golf game for up to four people, seen from behind the golfer, with recreated courses such as St Andrews and Pebble Beach. The swing is controlled with three clicks on a power gauge: backswing, strength and draw or fade. An included editor makes it possible to design new courses.\n\nOne disk.\n\nCode: Rex Bradford · Graphics: George Karalias"
+  },
+  "images": {
+    "ss": "images/4d/4d347c41b970f129bbbf57909ce922d91a884785.png",
+    "sstitle": "images/90/90a7fcf81f83ccf796fbe9bd3fbeb2acde060576.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

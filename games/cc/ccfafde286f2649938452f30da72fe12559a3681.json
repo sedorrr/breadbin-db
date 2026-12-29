@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ccfafde286f2649938452f30da72fe12559a3681",
+  "md5": "27af3d00ba48c53e72ba5e3d5ec9779f",
+  "crc32": "bb220d4b",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "KickstartHell.adf"
+  ],
+  "title": "Kickstart Hell",
+  "year": "2026",
+  "publisher": "phipslk",
+  "developer": "Philipp Lonke",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Gemeines Plattformspiel mit fünfzig Räumen voller unerwarteter Fallen: Böden brechen weg, Stacheln schießen beim Sprung heraus, die Tür läuft davon. Außerdem täuscht das Spiel mit falschen Guru-Meditations, Requestern und Ladebalken. Vorbild ist Level Devil (2023). Wer alle Räume schafft, trägt sich mit der Zahl seiner Tode in die Bestenliste ein.\n\nEine Diskette. Benötigt Kickstart 1.3; Musik nur mit 512 KB Speichererweiterung.\n\nCode: Philipp Lonke · Grafik: Philipp Lonke (Titelbild: Kay Pirinha) · Musik: nuke of anarchy, 4-mat, curt cool",
+  "texts": {
+    "de": "Gemeines Plattformspiel mit fünfzig Räumen voller unerwarteter Fallen: Böden brechen weg, Stacheln schießen beim Sprung heraus, die Tür läuft davon. Außerdem täuscht das Spiel mit falschen Guru-Meditations, Requestern und Ladebalken. Vorbild ist Level Devil (2023). Wer alle Räume schafft, trägt sich mit der Zahl seiner Tode in die Bestenliste ein.\n\nEine Diskette. Benötigt Kickstart 1.3; Musik nur mit 512 KB Speichererweiterung.\n\nCode: Philipp Lonke · Grafik: Philipp Lonke (Titelbild: Kay Pirinha) · Musik: nuke of anarchy, 4-mat, curt cool",
+    "en": "A prank platformer with fifty rooms full of unexpected traps: floors drop away, spikes pop out on the jump and the door runs off. The game also fakes Guru Meditations, requesters and loading bars. It is inspired by Level Devil (2023). Players who finish all rooms enter the high score list with their number of deaths.\n\nOne disk. Requires Kickstart 1.3; music only with a 512 KB memory expansion.\n\nCode: Philipp Lonke · Graphics: Philipp Lonke (Titelbild: Kay Pirinha) · Music: nuke of anarchy, 4-mat, curt cool"
+  },
+  "images": {
+    "ss": "images/f0/f0415e5180379dd71347dc708c6d0bd0e4701818.png",
+    "sstitle": "images/44/44d9047f759596c660a2f8d143225b320208eed6.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

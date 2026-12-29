@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "98e6a8545120111a51ae2a4f926b45c26e8d326f",
+  "md5": "c12b9bbfc35a6296f1567f61bc6d6fe0",
+  "crc32": "96126272",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Pang.adf"
+  ],
+  "title": "Pang",
+  "year": "1990",
+  "publisher": "Ocean Software",
+  "developer": "Ocean France",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Hüpfende Ballons müssen mit senkrecht geschossenen Harpunen getroffen werden; große zerfallen in immer kleinere, bis sie ganz verschwinden. Berührt ein Ballon die Figur, ist ein Leben verloren. Zu zweit wird gleichzeitig gespielt. Umsetzung des Automaten von Mitchell.\n\nEine Diskette. Crack von Proj Inc. mit Trainer (+3): Leben, Zeit und Level.",
+  "texts": {
+    "de": "Hüpfende Ballons müssen mit senkrecht geschossenen Harpunen getroffen werden; große zerfallen in immer kleinere, bis sie ganz verschwinden. Berührt ein Ballon die Figur, ist ein Leben verloren. Zu zweit wird gleichzeitig gespielt. Umsetzung des Automaten von Mitchell.\n\nEine Diskette. Crack von Proj Inc. mit Trainer (+3): Leben, Zeit und Level.",
+    "en": "Bouncing balloons have to be hit with harpoons fired straight up; large ones split into ever smaller ones until they vanish. A balloon touching the character costs a life. Two players play at the same time. Conversion of the Mitchell arcade game.\n\nOne disk. Crack by Proj Inc. with trainer (+3): lives, time and stage."
+  },
+  "images": {
+    "ss": "images/13/13e0cc1f11e7a3bbbfa97d584f8670de85a6ef43.png",
+    "sstitle": "images/a1/a19362058a3b336f943db55532adf045927d97e5.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8c6013f1da1634cbf32be7b9ad29c14a795924d9",
+  "md5": "3042c0897f3a1e370b5269824726415a",
+  "crc32": "8ef4d85c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Llamatron - 2112.adf"
+  ],
+  "title": "Llamatron: 2112",
+  "year": "1991",
+  "publisher": "Llamasoft",
+  "developer": "Llamasoft (Jeff Minter)",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Lama verteidigt sich auf einem Bildschirm voller Angreifer in alle Richtungen und sammelt dabei umherlaufende Tiere ein. Vorbild war der Automat Robotron: 2084. Das Spiel wurde als Shareware mit vollem Umfang verbreitet, für die Registrierung bat Jeff Minter um 5 Pfund.\n\nEine Diskette. Original der Shareware (Fassung vom 12. Juni 1991). Nach dem Anleitungstext startet „LLAMA“ das Spiel mit 1 MB Speicher, „LLAMA512“ mit 512 KB.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Ein Lama verteidigt sich auf einem Bildschirm voller Angreifer in alle Richtungen und sammelt dabei umherlaufende Tiere ein. Vorbild war der Automat Robotron: 2084. Das Spiel wurde als Shareware mit vollem Umfang verbreitet, für die Registrierung bat Jeff Minter um 5 Pfund.\n\nEine Diskette. Original der Shareware (Fassung vom 12. Juni 1991). Nach dem Anleitungstext startet „LLAMA“ das Spiel mit 1 MB Speicher, „LLAMA512“ mit 512 KB.\n\nCode: Jeff Minter",
+    "en": "A llama defends itself in all directions on a screen full of attackers while collecting wandering animals. The model was the arcade game Robotron: 2084. The game was distributed as shareware in its complete form, with Jeff Minter asking for 5 pounds to register.\n\nOne disk. Original shareware release (version of 12 June 1991). After the instructions, “LLAMA” starts the game with 1 MB of memory, “LLAMA512” with 512 KB.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/69/69b66b06fb76353229e4bad77bba34e48104449b.png",
+    "sstitle": "images/ef/ef2f8c355d413af2dd87fe768168ccfc31b49ca3.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

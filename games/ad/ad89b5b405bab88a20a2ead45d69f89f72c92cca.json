@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ad89b5b405bab88a20a2ead45d69f89f72c92cca",
+  "md5": "4c96127d5651191b59e3e4f8a569fe9d",
+  "crc32": "f6c89f7c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "rush-hour-below.adf"
+  ],
+  "title": "Rush Hour Below",
+  "year": "2026",
+  "publisher": "zhoorta",
+  "developer": "zhoorta",
+  "genres": [
+    "Simulation",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Man bedient den einzigen Aufzug eines Bahnhofs mit drei Ebenen während der Stunde von 17 bis 18 Uhr. Fahrgäste zeigen über dem Kopf ihr Ziel und müssen befördert werden, bevor ihre Geduld endet; zu viele Beschwerden schließen den Bahnhof. Jeder überstandene Tag wird schwerer, Störungen kommen hinzu, und dazwischen wählt man Ausbauten.\n\nEine Diskette. Von Diskette reichen 512 KB.",
+  "texts": {
+    "de": "Man bedient den einzigen Aufzug eines Bahnhofs mit drei Ebenen während der Stunde von 17 bis 18 Uhr. Fahrgäste zeigen über dem Kopf ihr Ziel und müssen befördert werden, bevor ihre Geduld endet; zu viele Beschwerden schließen den Bahnhof. Jeder überstandene Tag wird schwerer, Störungen kommen hinzu, und dazwischen wählt man Ausbauten.\n\nEine Diskette. Von Diskette reichen 512 KB.",
+    "en": "The player runs the only lift in a three-level railway station during the hour from 5 to 6 pm. Passengers show their destination above their heads and must be carried there before their patience runs out; too many complaints close the station. Each day survived gets harder, with disruptions, and upgrades are picked in between.\n\nOne disk. 512 KB is enough when booting from floppy."
+  },
+  "images": {
+    "ss": "images/a1/a1a6f772ebc113f61405ef8b01c8fcb4b71b3ba5.png",
+    "sstitle": "images/ac/ac7af1c41b34850e0119dae1ef5a910c6a127d44.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

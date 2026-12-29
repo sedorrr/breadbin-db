@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f3657bcb462bf5fa665007add2496477d7694fba",
+  "md5": "438a27ea0c4c4d8bfe35527b2e839679",
+  "crc32": "afdb71cc",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Mikie512_V1.0.adf"
+  ],
+  "title": "Mikie 512",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten Mikie von 1984 mit allen drei Fassungen: Mikie, High School Graffiti und das japanische Shinnyuushain Tooru-kun. Man läuft durch die Gänge, weicht wütenden Lehrern aus, wehrt sich mit Kopfstößen oder Wurfgegenständen und sammelt Herzen, um die Freundin zu gewinnen. Die Fassung wird im Einstellungsmenü gewählt.\n\nEine Diskette. Läuft mit 512 KB; Two-Button-Joystick oder CD32-Pad, sonst zusätzlich Tastatur.\n\nCode: Peppe74",
+  "texts": {
+    "de": "Umsetzung des Automaten Mikie von 1984 mit allen drei Fassungen: Mikie, High School Graffiti und das japanische Shinnyuushain Tooru-kun. Man läuft durch die Gänge, weicht wütenden Lehrern aus, wehrt sich mit Kopfstößen oder Wurfgegenständen und sammelt Herzen, um die Freundin zu gewinnen. Die Fassung wird im Einstellungsmenü gewählt.\n\nEine Diskette. Läuft mit 512 KB; Two-Button-Joystick oder CD32-Pad, sonst zusätzlich Tastatur.\n\nCode: Peppe74",
+    "en": "A conversion of the 1984 arcade game Mikie with all three versions: Mikie, High School Graffiti and the Japanese Shinnyuushain Tooru-kun. The player runs through the halls, dodges angry teachers, fights back with headbutts or thrown items and collects hearts to win the sweetheart. The version is chosen in the settings menu.\n\nOne disk. Runs with 512 KB; two-button joystick or CD32 pad, otherwise the keyboard is also needed.\n\nCode: Peppe74"
+  },
+  "images": {
+    "ss": "images/3f/3f35d368ef3e5b3e4a7b69eb5b42cbf19d06d36a.png",
+    "sstitle": "images/41/41215009a25cbdaef061936829471b0401da4bf7.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "7e2ff86ee26ce686fd2c44e828bbf79ebacff0bb",
+  "md5": "f6f811decac7685660651b2f4d7cee59",
+  "crc32": "fcc48b9c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "World Cup 90.adf"
+  ],
+  "title": "World Cup 90",
+  "year": "1990",
+  "publisher": "Genias",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Fußballspiel zur Weltmeisterschaft 1990 in Italien mit allen teilnehmenden Nationen, allerdings mit erfundenen Spielernamen. Eigene Mannschaften mit Aufstellung, Taktik und Trikotfarbe lassen sich anlegen; zwei Spieler treten gegeneinander oder gemeinsam gegen den Computer an.\n\nEine Diskette.",
+  "texts": {
+    "de": "Fußballspiel zur Weltmeisterschaft 1990 in Italien mit allen teilnehmenden Nationen, allerdings mit erfundenen Spielernamen. Eigene Mannschaften mit Aufstellung, Taktik und Trikotfarbe lassen sich anlegen; zwei Spieler treten gegeneinander oder gemeinsam gegen den Computer an.\n\nEine Diskette.",
+    "en": "A football game tied to the 1990 World Cup in Italy, featuring all participating nations but with fictitious player names. Custom teams with their own line-up, tactics and shirt colour can be created; two players compete against each other or team up against the computer.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/df/df116e0eea68cb1b704da270b89ed66da6d2ea7a.png",
+    "sstitle": "images/02/0249fdf51ea5fb31ce31f513e41b32d5a5c6185e.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

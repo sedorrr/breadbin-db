@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "071c63a19fe5ff7f2683deab1fe009634d733c03",
+  "md5": "f1bdff2e820381e2f5fa3f620e3dbb2f",
+  "crc32": "e0cebe80",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Beach Volley.adf"
+  ],
+  "title": "Beach Volley",
+  "year": "1989",
+  "publisher": "Ocean",
+  "developer": "Ocean France",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Volleyball am Strand in seitlicher Ansicht: Ein Fremder unterbricht eine Partie und lädt zum weltweiten Turnier ein, bei dem man gegen Mannschaften aus acht weiteren Ländern antritt. Aufschlag, Zuspiel und Schmetterball werden mit dem Joystick ausgeführt. Zu zweit spielt man gegeneinander.\n\nEine Diskette. Fassung mit Trainer von Subway: Zeit und Startlevel.",
+  "texts": {
+    "de": "Volleyball am Strand in seitlicher Ansicht: Ein Fremder unterbricht eine Partie und lädt zum weltweiten Turnier ein, bei dem man gegen Mannschaften aus acht weiteren Ländern antritt. Aufschlag, Zuspiel und Schmetterball werden mit dem Joystick ausgeführt. Zu zweit spielt man gegeneinander.\n\nEine Diskette. Fassung mit Trainer von Subway: Zeit und Startlevel.",
+    "en": "Volleyball on the beach in side view: a stranger interrupts a game and issues an invitation to a worldwide tournament against teams from eight other countries. Serving, passing and smashing are done with the joystick. Two players can play against each other.\n\nOne disk. Version with trainer by Subway: time and starting level."
+  },
+  "images": {
+    "ss": "images/50/502e5191e67831730c4c1fe252dbaa0769ac5636.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

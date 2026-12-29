@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "42d83ebcbcb520ff60f1ccdd618f624768d50e3d",
+  "md5": "003364effddee6ae4c24c8733195aca8",
+  "crc32": "b3dede73",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Space Quest - The Sarien Encounter.adf"
+  ],
+  "title": "Space Quest: The Sarien Encounter",
+  "year": "1987",
+  "publisher": "Sierra",
+  "developer": "Sierra",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Grafikadventure um Roger Wilco, Hausmeister auf dem Forschungsschiff Arcada. Die Sariens überfallen das Schiff, töten die Besatzung und stehlen den Sternengenerator. Wilco muss rechtzeitig fliehen und den Angreifern mit Einfallsreichtum das Handwerk legen; die Geschichte ist humorvoll erzählt.\n\nEine Diskette. Die Befehle werden als englischer Text eingegeben.\n\nDesign: Mark Crowe, Scott Murphy",
+  "texts": {
+    "de": "Grafikadventure um Roger Wilco, Hausmeister auf dem Forschungsschiff Arcada. Die Sariens überfallen das Schiff, töten die Besatzung und stehlen den Sternengenerator. Wilco muss rechtzeitig fliehen und den Angreifern mit Einfallsreichtum das Handwerk legen; die Geschichte ist humorvoll erzählt.\n\nEine Diskette. Die Befehle werden als englischer Text eingegeben.\n\nDesign: Mark Crowe, Scott Murphy",
+    "en": "A graphic adventure about Roger Wilco, janitor aboard the research vessel Arcada. The Sariens attack the ship, kill the crew and steal the Star Generator. Wilco has to escape in time and use his wits to stop the raiders in a comedic science fiction story.\n\nOne disk. Commands are typed in English.\n\nDesign: Mark Crowe, Scott Murphy"
+  },
+  "images": {
+    "ss": "images/df/df12ee84ce56a71a4f97b55f9e72b6040f7eff80.png",
+    "sstitle": "images/87/8726ba15cab5177b9f6677345c1cd2c2a1cac731.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

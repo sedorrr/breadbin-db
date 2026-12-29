@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8cdebb884709fddfa697ead80b43477c29cb2022",
+  "md5": "e386852b9a2325ac57704915167563ff",
+  "crc32": "8c5509c6",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Qix.adf"
+  ],
+  "title": "Qix",
+  "year": "1989",
+  "publisher": "Taito",
+  "developer": "Alien Technology Group",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten von Taito. Man zieht Linien in ein leeres Rechteck und trennt so Flächen ab, bis ein vorgegebener Anteil gefüllt ist. Währenddessen darf das unberechenbar umherwirbelnde Qix die unfertige Linie nicht berühren. Zwei Spieler wechseln sich ab.\n\nEine Diskette. Crack von Paranoimia.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Taito. Man zieht Linien in ein leeres Rechteck und trennt so Flächen ab, bis ein vorgegebener Anteil gefüllt ist. Währenddessen darf das unberechenbar umherwirbelnde Qix die unfertige Linie nicht berühren. Zwei Spieler wechseln sich ab.\n\nEine Diskette. Crack von Paranoimia.",
+    "en": "A conversion of Taito's arcade game. Lines are drawn into an empty rectangle to close off areas until a set share of the field is filled. Meanwhile the erratically swirling Qix must not touch the unfinished line. Two players take turns.\n\nOne disk. Crack by Paranoimia."
+  },
+  "images": {
+    "ss": "images/27/27f4012c0b12b2103d3ba7e96b587ca5051f2c2d.png",
+    "sstitle": "images/34/34b0011916329776410481241607d2a26847de56.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

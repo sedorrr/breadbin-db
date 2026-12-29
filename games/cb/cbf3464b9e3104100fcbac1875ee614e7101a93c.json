@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "cbf3464b9e3104100fcbac1875ee614e7101a93c",
+  "md5": "4fad146f2b1cc6fa1e9ac6cbe263c90d",
+  "crc32": "7029627f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "pole-position-remastered-amiga-ocs-ecs-aga-v1.0.ADF"
+  ],
+  "title": "Pole Position Remastered",
+  "year": "2026",
+  "publisher": "Jonathan Thomas",
+  "developer": "Jonathan Thomas",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Neu geschriebene Umsetzung des Rennautomaten Pole Position, dessen Spiellogik, Grafik und Ton direkt aus dem Original übernommen wurden. Mit stufenlos skalierten Sprites und breiter Overscan-Darstellung fährt man zuerst um die Startposition und dann das Rennen.\n\nEine Diskette. 1 MB RAM; mit 2 oder 4 MB bessere Leistung. OCS/ECS/AGA.\n\nCode: Jonathan Thomas",
+  "texts": {
+    "de": "Neu geschriebene Umsetzung des Rennautomaten Pole Position, dessen Spiellogik, Grafik und Ton direkt aus dem Original übernommen wurden. Mit stufenlos skalierten Sprites und breiter Overscan-Darstellung fährt man zuerst um die Startposition und dann das Rennen.\n\nEine Diskette. 1 MB RAM; mit 2 oder 4 MB bessere Leistung. OCS/ECS/AGA.\n\nCode: Jonathan Thomas",
+    "en": "A rewritten conversion of the arcade racing game Pole Position, with game logic, graphics and sound taken directly from the original. With real-time sprite scaling and a wide overscan display the player first qualifies for a grid position and then races.\n\nOne disk. 1 MB of RAM; better performance with 2 or 4 MB. OCS/ECS/AGA.\n\nCode: Jonathan Thomas"
+  },
+  "images": {
+    "ss": "images/4b/4b1490a6d0c0984592fa443441237fab632ab54e.png",
+    "sstitle": "images/e8/e875a313a04a6b0dfb2eeb8705cdbcae9de3fa74.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

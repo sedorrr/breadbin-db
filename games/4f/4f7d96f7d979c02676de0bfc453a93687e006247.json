@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "4f7d96f7d979c02676de0bfc453a93687e006247",
+  "md5": "98f08611aa7d89ba8a54cc545d68b75a",
+  "crc32": "c053ccbc",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "StarBashers.adf"
+  ],
+  "title": "Star Bashers",
+  "year": "2026",
+  "publisher": "BlitterForge",
+  "developer": "BlitterForge",
+  "genres": [
+    "Puzzle",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Der Alien-Herrscher Lord Grumbletron hat die neun Schwerkraftkristalle der Bashers geraubt. Die kleinen runden Wesen werden mit einem Katapult gegen seine Festungen geschossen und bringen Türme und Plattformen zum Einsturz. Das Spiel umfasst neun Stufen in neun Sektoren.\n\nEine Diskette. Für den Amiga 1200 (Kickstart 3.0), ohne Speichererweiterung.",
+  "texts": {
+    "de": "Der Alien-Herrscher Lord Grumbletron hat die neun Schwerkraftkristalle der Bashers geraubt. Die kleinen runden Wesen werden mit einem Katapult gegen seine Festungen geschossen und bringen Türme und Plattformen zum Einsturz. Das Spiel umfasst neun Stufen in neun Sektoren.\n\nEine Diskette. Für den Amiga 1200 (Kickstart 3.0), ohne Speichererweiterung.",
+    "en": "The alien ruler Lord Grumbletron has stolen the Bashers’ nine gravity crystals. The small round creatures are fired from a launcher at his fortresses, bringing down towers and platforms. The game has nine levels spread over nine sectors.\n\nOne disk. For the Amiga 1200 (Kickstart 3.0), no memory expansion needed."
+  },
+  "images": {
+    "ss": "images/04/04705dcc28f3bffa6c751a30d6c046776da01f0d.png",
+    "sstitle": "images/c0/c0fddc514e0c13e922d304676773fe74689cbb98.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

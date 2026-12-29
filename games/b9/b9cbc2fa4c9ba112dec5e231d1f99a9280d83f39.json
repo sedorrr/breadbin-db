@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b9cbc2fa4c9ba112dec5e231d1f99a9280d83f39",
+  "md5": "fde2d5ea4aab893c494280db40b410aa",
+  "crc32": "12e37f2f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Beyond the Ice Palace.adf"
+  ],
+  "title": "Beyond the Ice Palace",
+  "year": "1988",
+  "publisher": "Elite",
+  "developer": "Elite",
+  "genres": [
+    "Plattform",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Fantasy-Actionspiel, in dem ein Held gegen böse Mächte auszieht. In alle Richtungen scrollende Level führen über Plattformen und Leitern, unterwegs bekämpft man Ungeheuer mit verschiedenen Wurfwaffen. Ein herbeigerufener Geist kann in brenzligen Lagen helfen.\n\nEine Diskette.",
+  "texts": {
+    "de": "Fantasy-Actionspiel, in dem ein Held gegen böse Mächte auszieht. In alle Richtungen scrollende Level führen über Plattformen und Leitern, unterwegs bekämpft man Ungeheuer mit verschiedenen Wurfwaffen. Ein herbeigerufener Geist kann in brenzligen Lagen helfen.\n\nEine Diskette.",
+    "en": "A fantasy action game in which a hero sets out against the forces of evil. Levels scrolling in all directions lead across platforms and ladders, and monsters are fought with various thrown weapons. A spirit summoned by the hero can help in tight spots.\n\nOne disk."
+  },
+  "images": {
+    "sstitle": "images/c8/c8ce2eefaa14c5fe1d54b30a3e1aa165f1b1cd22.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

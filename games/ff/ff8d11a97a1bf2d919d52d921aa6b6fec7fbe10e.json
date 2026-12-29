@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ff8d11a97a1bf2d919d52d921aa6b6fec7fbe10e",
+  "md5": "7afba5fb25b7be54b9e8c8f8fb14ad17",
+  "crc32": "1c7e8058",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Grand Prix Circuit.adf"
+  ],
+  "title": "Grand Prix Circuit",
+  "year": "1989",
+  "publisher": "Accolade",
+  "developer": "Distinctive Software",
+  "genres": [
+    "Rennen",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Formel-1-Simulation aus der Cockpitperspektive: Zur Wahl stehen Rennwagen von McLaren, Williams und Ferrari sowie Strecken der Weltmeisterschaft. Man kann üben, ein einzelnes Rennen bestreiten oder eine ganze Saison fahren und wählt dabei die Schwierigkeitsstufe.\n\nEine Diskette.",
+  "texts": {
+    "de": "Formel-1-Simulation aus der Cockpitperspektive: Zur Wahl stehen Rennwagen von McLaren, Williams und Ferrari sowie Strecken der Weltmeisterschaft. Man kann üben, ein einzelnes Rennen bestreiten oder eine ganze Saison fahren und wählt dabei die Schwierigkeitsstufe.\n\nEine Diskette.",
+    "en": "A Formula One simulation seen from the cockpit: McLaren, Williams and Ferrari cars are on offer along with world championship tracks. The player can practise, enter a single race or drive a whole season, choosing the difficulty level.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/e1/e1067c63cf836d6832d27f3a7e9cc9d3f1148501.png",
+    "sstitle": "images/23/23918136d85ae763fec8a40074b39658b9a3fafd.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

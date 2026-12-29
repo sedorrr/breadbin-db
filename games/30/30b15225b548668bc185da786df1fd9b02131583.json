@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "30b15225b548668bc185da786df1fd9b02131583",
+  "md5": "c9c9641b28bc6811b55c0b4eb74c001d",
+  "crc32": "78d08fb5",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Dr. Mario.adf"
+  ],
+  "title": "Dr. Mario",
+  "year": "1992",
+  "developer": "Trash",
+  "genres": [
+    "Puzzle",
+    "Puzzle / Fallen"
+  ],
+  "players": "1-2",
+  "synopsis": "Nicht lizenzierte Amiga-Umsetzung von Nintendos Dr. Mario. Zweifarbige Kapseln fallen in ein Glas und werden so gedreht, dass Reihen gleicher Farbe entstehen und die Viren am Boden verschwinden. Zu zweit wird nebeneinander in zwei Gläsern gespielt. Statt Mario treten Figuren im Stil der „Werner“-Comics auf, die Gläser tragen die Namen Werner und Röhrich.\n\nEine Diskette.\n\nCode und Grafik: Coma · Musik: Betrayer",
+  "texts": {
+    "de": "Nicht lizenzierte Amiga-Umsetzung von Nintendos Dr. Mario. Zweifarbige Kapseln fallen in ein Glas und werden so gedreht, dass Reihen gleicher Farbe entstehen und die Viren am Boden verschwinden. Zu zweit wird nebeneinander in zwei Gläsern gespielt. Statt Mario treten Figuren im Stil der „Werner“-Comics auf, die Gläser tragen die Namen Werner und Röhrich.\n\nEine Diskette.\n\nCode und Grafik: Coma · Musik: Betrayer",
+    "en": "An unlicensed Amiga conversion of Nintendo's Dr. Mario. Two-coloured capsules fall into a bottle and are turned so that lines of one colour form and the viruses at the bottom disappear. Two people play side by side in two bottles. Instead of Mario, characters in the style of the German “Werner” comics appear, and the bottles bear the names Werner and Röhrich.\n\nOne disk.\n\nCode and graphics: Coma · Music: Betrayer"
+  },
+  "images": {
+    "ss": "images/df/df4600b97707a9ddaf16f56c4d1ca38c29a0b9e0.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

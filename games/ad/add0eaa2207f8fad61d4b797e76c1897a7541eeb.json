@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "add0eaa2207f8fad61d4b797e76c1897a7541eeb",
+  "md5": "1a3ea31201a12d7acb9c827c2000082f",
+  "crc32": "89882c31",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "ChristmasCapers_1.2.adf"
+  ],
+  "title": "Christmas Capers",
+  "year": "2026",
+  "publisher": "Nelix",
+  "developer": "Nelix",
+  "genres": [
+    "Gelegenheitsspiel",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Weihnachtliches Spiel für kleine Kinder in sieben unterschiedlichen Abschnitten: Briefe sortieren, Säcke in der Werkstatt füllen, Rentiere einfangen, Geschenke in Schornsteine werfen und leise durchs Wohnzimmer schleichen, bevor es Mitternacht schlägt. Nach jeder Runde folgt eine Bonusrunde, danach geht es schneller weiter. Lesen ist nicht nötig.\n\nEine Diskette. Benötigt einen Amiga 1200 (AGA) mit 2 MB Chip-RAM.",
+  "texts": {
+    "de": "Weihnachtliches Spiel für kleine Kinder in sieben unterschiedlichen Abschnitten: Briefe sortieren, Säcke in der Werkstatt füllen, Rentiere einfangen, Geschenke in Schornsteine werfen und leise durchs Wohnzimmer schleichen, bevor es Mitternacht schlägt. Nach jeder Runde folgt eine Bonusrunde, danach geht es schneller weiter. Lesen ist nicht nötig.\n\nEine Diskette. Benötigt einen Amiga 1200 (AGA) mit 2 MB Chip-RAM.",
+    "en": "A Christmas game for young children in seven different stages: sorting letters, filling sacks in the workshop, rounding up reindeer, dropping presents down chimneys and creeping through the lounge before midnight strikes. A bonus round follows each round, then the pace picks up. No reading is required.\n\nOne disk. Requires an Amiga 1200 (AGA) with 2 MB chip RAM."
+  },
+  "images": {
+    "ss": "images/00/003be6a30855e80403f203eb6b55e4e1c81a81f3.png",
+    "sstitle": "images/10/103d4a74226487141abb0c024ce69179f7f54b95.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

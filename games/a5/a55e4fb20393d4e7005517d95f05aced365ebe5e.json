@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a55e4fb20393d4e7005517d95f05aced365ebe5e",
+  "md5": "50c5e750539878eb5a08e0ec0bfd9fb9",
+  "crc32": "a103b56f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "X-Vaders-v1.31.adf"
+  ],
+  "title": "X-Vaders",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Nachbildung des Klassikers Space Invaders im Arcade-Stil der 1980er-Jahre. Eine Kanone am unteren Bildrand bewegt sich seitlich und schießt auf die herabrückenden Reihen der Außerirdischen, bevor diese den Boden erreichen. Ab Version 1.31 lassen sich die Bestwerte auf Diskette sichern, PAL und NTSC werden automatisch erkannt.\n\nEine Diskette. Läuft mit 512 KB.",
+  "texts": {
+    "de": "Nachbildung des Klassikers Space Invaders im Arcade-Stil der 1980er-Jahre. Eine Kanone am unteren Bildrand bewegt sich seitlich und schießt auf die herabrückenden Reihen der Außerirdischen, bevor diese den Boden erreichen. Ab Version 1.31 lassen sich die Bestwerte auf Diskette sichern, PAL und NTSC werden automatisch erkannt.\n\nEine Diskette. Läuft mit 512 KB.",
+    "en": "A recreation of the classic Space Invaders in 1980s arcade style. A cannon at the bottom of the screen moves sideways and shoots at the descending ranks of aliens before they reach the ground. From version 1.31 high scores can be saved to disk, and PAL or NTSC is detected automatically.\n\nOne disk. Runs with 512 KB."
+  },
+  "images": {
+    "ss": "images/5d/5d9e92fd491c377c6e6f348499ef036833a45d39.png",
+    "sstitle": "images/38/386de08ee2e00aa0fa3209d4317f120b093b19ef.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

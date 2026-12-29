@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "10bc41e69c05555eaa8f4a23bf92734ce50cced0",
+  "md5": "c2a5df267f90a123fdd39e65fe344c02",
+  "crc32": "e9f87e3a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Zork I - The Great Underground Empire.adf"
+  ],
+  "title": "Zork I: The Great Underground Empire",
+  "year": "1986",
+  "publisher": "Infocom",
+  "developer": "Infocom",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure, das bei einem weißen Haus am Wald beginnt und in ein verlassenes unterirdisches Reich führt. Man tippt Befehle in englischen Sätzen, erkundet Höhlen, löst Rätsel, hütet sich vor dem Grue in der Dunkelheit und sammelt 19 Schätze.\n\nEine Diskette. Nur Englisch.\n\nAutoren: Tim Anderson, Marc Blank, Bruce Daniels, Dave Lebling",
+  "texts": {
+    "de": "Textadventure, das bei einem weißen Haus am Wald beginnt und in ein verlassenes unterirdisches Reich führt. Man tippt Befehle in englischen Sätzen, erkundet Höhlen, löst Rätsel, hütet sich vor dem Grue in der Dunkelheit und sammelt 19 Schätze.\n\nEine Diskette. Nur Englisch.\n\nAutoren: Tim Anderson, Marc Blank, Bruce Daniels, Dave Lebling",
+    "en": "A text adventure that begins by a white house near a forest and leads into an abandoned underground empire. The player types commands in English sentences, explores caverns, solves puzzles, avoids the grue lurking in the dark and collects 19 treasures.\n\nOne disk. English only.\n\nAutoren: Tim Anderson, Marc Blank, Bruce Daniels, Dave Lebling"
+  },
+  "images": {
+    "ss": "images/ac/acbca7a6c798fb3a81ccbfdb1729a13213349cff.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ee143724c9cc7f7527387bb532dcf125ad1aaa07",
+  "md5": "415139170669b3ca112cdad3768391ab",
+  "crc32": "3fc3983f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Bubble Bobble.adf"
+  ],
+  "title": "Bubble Bobble",
+  "year": "1987",
+  "publisher": "Firebird Software",
+  "developer": "Software Creations",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-2",
+  "synopsis": "Die Drachen Bub und Bob schließen Gegner in Blasen ein und lassen sie dann zerplatzen, wobei Früchte und Extras übrig bleiben. Jeder Level passt auf einen Bildschirm; zu zweit wird gleichzeitig gespielt. Umsetzung des Automaten von Taito.\n\nEine Diskette. Fassung von Flashtro mit Trainer (+4): Leben für beide Spieler, keine Kollision, Tasten im Spiel.\n\nAutomat: Fukio Mitsuji",
+  "texts": {
+    "de": "Die Drachen Bub und Bob schließen Gegner in Blasen ein und lassen sie dann zerplatzen, wobei Früchte und Extras übrig bleiben. Jeder Level passt auf einen Bildschirm; zu zweit wird gleichzeitig gespielt. Umsetzung des Automaten von Taito.\n\nEine Diskette. Fassung von Flashtro mit Trainer (+4): Leben für beide Spieler, keine Kollision, Tasten im Spiel.\n\nAutomat: Fukio Mitsuji",
+    "en": "The dragons Bub and Bob trap enemies in bubbles and then burst them, leaving fruit and extras behind. Each level fits on one screen, and two players play at the same time. Conversion of the Taito arcade game.\n\nOne disk. Flashtro version with trainer (+4): lives for both players, no collision, in-game keys.\n\nArcade game: Fukio Mitsuji"
+  },
+  "images": {
+    "ss": "images/df/dfc3bc8d1ae8579eaeb03a2622de051e4ea3d202.png",
+    "sstitle": "images/9b/9b09270be9ec4ae3eccb7e2a7a69228b14f7aeef.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

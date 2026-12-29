@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "dcfe0f78e4b3fe9debc7953cc22a153ad47af7b4",
+  "md5": "85095006f4bf7e9f802fc13cb83272b7",
+  "crc32": "6c315982",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "DezeniLand_Amiga.adf"
+  ],
+  "title": "Dezeni Land",
+  "year": "2026",
+  "publisher": "Newsbeat",
+  "developer": "Ryo Ichiyama",
+  "genres": [
+    "Abenteuer / Text",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Abenteuerspiels von Hudson Soft aus dem Jahr 1983 nach der Fassung für den NEC PC-9801. Es geht darum, einen Vergnügungspark mit Bildern und Texten zu erkunden und wieder hinauszufinden. Befehle werden als kurze englische Wörter eingetippt. Die Texte gibt es auf Japanisch, Englisch und Spanisch, der Spielstand lässt sich speichern.\n\nEine Diskette. Texte Japanisch, Englisch oder Spanisch; Eingaben auf Englisch.\n\nCode: Ryo Ichiyama",
+  "texts": {
+    "de": "Umsetzung des Abenteuerspiels von Hudson Soft aus dem Jahr 1983 nach der Fassung für den NEC PC-9801. Es geht darum, einen Vergnügungspark mit Bildern und Texten zu erkunden und wieder hinauszufinden. Befehle werden als kurze englische Wörter eingetippt. Die Texte gibt es auf Japanisch, Englisch und Spanisch, der Spielstand lässt sich speichern.\n\nEine Diskette. Texte Japanisch, Englisch oder Spanisch; Eingaben auf Englisch.\n\nCode: Ryo Ichiyama",
+    "en": "A conversion of Hudson Soft’s 1983 adventure based on the NEC PC-9801 release. The aim is to explore an illustrated amusement park and find a way out. Commands are typed as short English words. The in-game text is available in Japanese, English and Spanish, and progress can be saved.\n\nOne disk. Text in Japanese, English or Spanish; commands in English.\n\nCode: Ryo Ichiyama"
+  },
+  "images": {
+    "sstitle": "images/59/596416663507950ce3924e227b3ca2c890b403ee.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

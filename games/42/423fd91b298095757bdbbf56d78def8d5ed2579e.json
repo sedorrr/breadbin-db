@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "423fd91b298095757bdbbf56d78def8d5ed2579e",
+  "md5": "d35788bf9cc61a2388947aa5ef5bd5ba",
+  "crc32": "62de4173",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Space Harrier.adf"
+  ],
+  "title": "Space Harrier",
+  "year": "1989",
+  "publisher": "Elite",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten von Sega. Der Held fliegt mit umgehängter Kanone über eine endlos wirkende Ebene ins Bild hinein, weicht Bäumen und Säulen aus und schießt auf außerirdische Wesen und Drachen. Die Ansicht liegt hinter der Figur.\n\nEine Diskette.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Sega. Der Held fliegt mit umgehängter Kanone über eine endlos wirkende Ebene ins Bild hinein, weicht Bäumen und Säulen aus und schießt auf außerirdische Wesen und Drachen. Die Ansicht liegt hinter der Figur.\n\nEine Diskette.",
+    "en": "A conversion of Sega's arcade game. Carrying a cannon under his arm, the hero flies into the screen across a seemingly endless plain, dodging trees and pillars and shooting alien creatures and dragons. The view is from behind the character.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/66/66375a80d2d061f05f5c46d377601381cbc05548.png",
+    "sstitle": "images/64/6407416f7b7f44158c0bec560188d4989b3c3b52.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "2bb23fb522de3ff7773e40a10c9a66cfc62a92cc",
+  "md5": "be14ca7a8d20539f7e0cd6fdc2281943",
+  "crc32": "45c0fd35",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "SopwithAGA.adf"
+  ],
+  "title": "Sopwith AGA",
+  "year": "2026",
+  "publisher": "BlitterForge",
+  "developer": "BlitterForge",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des MS-DOS-Klassikers Sopwith (1984) von David L. Clark. Mit einem Doppeldecker im Stil des Ersten Weltkriegs fliegt man über ein seitlich scrollendes Schlachtfeld, bombardiert gegnerische Gebäude und wehrt feindliche Flugzeuge ab. Dabei sind der Treibstoff im Blick zu behalten und Abstürze zu vermeiden.\n\nEine Diskette. Für Amiga 1200 (AGA).\n\nOriginalspiel: David L. Clark",
+  "texts": {
+    "de": "Umsetzung des MS-DOS-Klassikers Sopwith (1984) von David L. Clark. Mit einem Doppeldecker im Stil des Ersten Weltkriegs fliegt man über ein seitlich scrollendes Schlachtfeld, bombardiert gegnerische Gebäude und wehrt feindliche Flugzeuge ab. Dabei sind der Treibstoff im Blick zu behalten und Abstürze zu vermeiden.\n\nEine Diskette. Für Amiga 1200 (AGA).\n\nOriginalspiel: David L. Clark",
+    "en": "A conversion of the MS-DOS classic Sopwith (1984) by David L. Clark. The player flies a First World War style biplane across a side-scrolling battlefield, bombing enemy buildings and fending off enemy aircraft, while watching the fuel supply and avoiding crashes.\n\nOne disk. For Amiga 1200 (AGA).\n\nOriginalspiel: David L. Clark"
+  },
+  "images": {
+    "ss": "images/19/19a9b4a3cd8f604f8f7df00d5fbfa0750d1dbe32.png",
+    "sstitle": "images/a8/a84607f63201d25e9733f820f139364563988a76.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

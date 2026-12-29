@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "1dbe8a2c8a65c3b9c48d868fc4d988447dd2c611",
+  "md5": "ab6d6361c5b00556d3a18809fae5bbed",
+  "crc32": "13009a95",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "WitchJam.adf"
+  ],
+  "title": "Witch Jam",
+  "year": "2026",
+  "publisher": "ELECTRIC BLACK SHEEP",
+  "developer": "ELECTRIC BLACK SHEEP, Sövény Imre",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Ein Halloween-Spiel nach dem Prinzip der Verschmelzungs-Puzzles: Augäpfel fallen in ein Glas, und berühren sich zwei gleiche, werden sie zu einem größeren. Ziel sind möglichst viele Punkte, bevor das Glas voll ist. Ein über Punkte verdientes Hilfsmittel räumt Augen weg und wird mit der rechten Maustaste ausgelöst.\n\nEine Diskette.",
+  "texts": {
+    "de": "Ein Halloween-Spiel nach dem Prinzip der Verschmelzungs-Puzzles: Augäpfel fallen in ein Glas, und berühren sich zwei gleiche, werden sie zu einem größeren. Ziel sind möglichst viele Punkte, bevor das Glas voll ist. Ein über Punkte verdientes Hilfsmittel räumt Augen weg und wird mit der rechten Maustaste ausgelöst.\n\nEine Diskette.",
+    "en": "A Halloween game in the style of merge puzzles: eyeballs drop into a jar, and when two identical ones touch they merge into a larger one. The aim is to score as many points as possible before the jar is full. A tool earned through points clears eyeballs away and is triggered with the right mouse button.\n\nOne disk."
+  },
+  "images": {
+    "sstitle": "images/c6/c660d831cb5bbcb03e24e23a2f2ba348cb4a7011.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "edc4635c345984b14f86a7dcb9e432914e7417fa",
+  "md5": "1a2ed5fb11116c7104691f05aca0a1d7",
+  "crc32": "4c4e535f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Choplifter_Classic_ECS_sky.adf"
+  ],
+  "title": "Choplifter",
+  "year": "2026",
+  "publisher": "TjLaZer",
+  "developer": "TjLaZer",
+  "genres": [
+    "Shooter",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Fassung des Klassikers von Dan Gorlin aus dem Jahr 1982: Der Code der Atari-8-Bit-Version wurde auf den 68000 übertragen, die Grafik stammt aus Segas Automatenfassung. Ein Hubschrauber holt Geiseln aus der Wüste zurück zur Basis und wehrt Panzer und Düsenjäger ab. Geschossen wird seitlich, Bomben fallen in der Frontalstellung.\n\nEine Diskette. Benötigt 1 MB (512 KB Chip-RAM plus 512 KB).",
+  "texts": {
+    "de": "Fassung des Klassikers von Dan Gorlin aus dem Jahr 1982: Der Code der Atari-8-Bit-Version wurde auf den 68000 übertragen, die Grafik stammt aus Segas Automatenfassung. Ein Hubschrauber holt Geiseln aus der Wüste zurück zur Basis und wehrt Panzer und Düsenjäger ab. Geschossen wird seitlich, Bomben fallen in der Frontalstellung.\n\nEine Diskette. Benötigt 1 MB (512 KB Chip-RAM plus 512 KB).",
+    "en": "A version of Dan Gorlin’s 1982 classic: the Atari 8-bit code has been translated to the 68000, while the graphics come from Sega’s arcade version. A helicopter brings hostages from the desert back to base while fending off tanks and jets. It shoots sideways and drops bombs when facing the screen.\n\nOne disk. Requires 1 MB (512 KB chip RAM plus 512 KB)."
+  },
+  "images": {
+    "ss": "images/e7/e7d23b1f9696327be527949be3f2b77a666b01d9.png",
+    "sstitle": "images/c0/c0176069d1010edf5f7b9757c1c8ef81762af0a9.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

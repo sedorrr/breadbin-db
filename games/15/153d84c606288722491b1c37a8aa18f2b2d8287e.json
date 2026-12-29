@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "153d84c606288722491b1c37a8aa18f2b2d8287e",
+  "md5": "76553e33bff2d3c379a52eb3ef2e6b65",
+  "crc32": "5fbf421d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Star Wars - The Empire Strikes Back.adf"
+  ],
+  "title": "Star Wars: The Empire Strikes Back",
+  "year": "1988",
+  "publisher": "Domark",
+  "developer": "Vector Grafix",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Vektorgrafik-Automaten von Atari zum zweiten Film, aus der Cockpitsicht. Man schießt imperiale Suchdroiden ab, bekämpft die Kampfläufer auf Hoth mit Lasern oder Schleppkabel, wehrt TIE-Jäger ab und steuert zuletzt durch ein Asteroidenfeld.\n\nEine Diskette. Crack von ACU.",
+  "texts": {
+    "de": "Umsetzung des Vektorgrafik-Automaten von Atari zum zweiten Film, aus der Cockpitsicht. Man schießt imperiale Suchdroiden ab, bekämpft die Kampfläufer auf Hoth mit Lasern oder Schleppkabel, wehrt TIE-Jäger ab und steuert zuletzt durch ein Asteroidenfeld.\n\nEine Diskette. Crack von ACU.",
+    "en": "A conversion of Atari's vector graphics arcade game based on the second film, seen from the cockpit. The player shoots Imperial probe droids, takes on the walkers on Hoth with lasers or tow cable, fights off TIE fighters and finally steers through an asteroid field.\n\nOne disk. Crack by ACU."
+  },
+  "images": {
+    "ss": "images/21/2117576259762fea224f43d474567c060cfccbb0.png",
+    "sstitle": "images/03/037ffe792c043bdd6486e0033c888197410f1782.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "dc3ad4fe622e99572420cbc40ffa25e25c40b479",
+  "md5": "7d4a12041addba0253ea3f310ecda52a",
+  "crc32": "4bc3c42d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Luminal.adf"
+  ],
+  "title": "Luminal: Afterglow",
+  "year": "2026",
+  "publisher": "Alexandra Interactive",
+  "developer": "Alexandra Interactive",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Duell im Stil von Snake: Zwei Lichtköpfe rasen durch eine Höhle und ziehen Wände hinter sich her. Wer in eine Spur, in Felsen oder an den Bildrand stößt, verliert; die Kamera folgt beiden. Edelsteine bringen Waffen wie Bomben, Sprünge oder Positionstausch. Gespielt wird zu zweit, gegen den Computer oder allein zur Übung in acht Arenen.\n\nEine Diskette. Läuft ab 1 MB Speicher (Amiga 500); auf dem Amiga 1200 gibt es eine AGA-Fassung. Steuerung per Joystick oder Tastatur, CD32-Pad möglich.",
+  "texts": {
+    "de": "Duell im Stil von Snake: Zwei Lichtköpfe rasen durch eine Höhle und ziehen Wände hinter sich her. Wer in eine Spur, in Felsen oder an den Bildrand stößt, verliert; die Kamera folgt beiden. Edelsteine bringen Waffen wie Bomben, Sprünge oder Positionstausch. Gespielt wird zu zweit, gegen den Computer oder allein zur Übung in acht Arenen.\n\nEine Diskette. Läuft ab 1 MB Speicher (Amiga 500); auf dem Amiga 1200 gibt es eine AGA-Fassung. Steuerung per Joystick oder Tastatur, CD32-Pad möglich.",
+    "en": "A trail duel in the style of Snake: two heads of light race through a cavern, each leaving a wall behind. Running into a trail, rock or the edge of the screen loses the round, and the camera follows both players. Gems grant weapons such as bombs, jumps or position swaps. It can be played against a friend, the computer or alone as practice, in eight arenas.\n\nOne disk. Runs with 1 MB (Amiga 500); there is an AGA version for the Amiga 1200. Joystick or keyboard, CD32 pad supported."
+  },
+  "images": {
+    "ss": "images/a6/a6dcf4805ea7da090ef9f6148cebe48f007de08c.png",
+    "sstitle": "images/5a/5a5bf442e6878b24eccdfc0ff15817b77ffb6432.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

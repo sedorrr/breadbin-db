@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "159c8c7b07586f7d86614e8fa0605027f806c58d",
+  "md5": "17d7fefe5bf82376baef3913f7595489",
+  "crc32": "93145e9c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "double_drive_by_BCO.adf"
+  ],
+  "title": "Double Drive",
+  "year": "2026",
+  "publisher": "Fourseasons",
+  "developer": "Alberto (BCO) Sgaggero",
+  "genres": [
+    "Rennen",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Man steuert zwei Autos gleichzeitig: Die linke Maustaste wechselt die Spur des roten, die rechte die des blauen Wagens. Es gilt, anderen Fahrzeugen und Lastwagen auszuweichen und möglichst viele Punkte zu sammeln; violette Fahrzeuge wechseln zusätzlich die Spur. Sieben Strecken mit eigenen Besonderheiten und eigener Musik stehen zur Auswahl.\n\nEine Diskette. Steuerung mit den beiden Maustasten.\n\nCode: Alberto (BCO) Sgaggero",
+  "texts": {
+    "de": "Man steuert zwei Autos gleichzeitig: Die linke Maustaste wechselt die Spur des roten, die rechte die des blauen Wagens. Es gilt, anderen Fahrzeugen und Lastwagen auszuweichen und möglichst viele Punkte zu sammeln; violette Fahrzeuge wechseln zusätzlich die Spur. Sieben Strecken mit eigenen Besonderheiten und eigener Musik stehen zur Auswahl.\n\nEine Diskette. Steuerung mit den beiden Maustasten.\n\nCode: Alberto (BCO) Sgaggero",
+    "en": "The player drives two cars at once: the left mouse button switches lanes for the red car, the right one for the blue car. The aim is to avoid other cars and trucks and score as high as possible; purple vehicles also change lanes. There are seven tracks, each with its own quirks and music.\n\nOne disk. Controlled with the two mouse buttons.\n\nCode: Alberto (BCO) Sgaggero"
+  },
+  "images": {
+    "sstitle": "images/f8/f83b4fed68e6052fc9e7f49e25e2360d8d32db9e.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

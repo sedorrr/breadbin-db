@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "b27b31dc2cbfa98673e4c741447e1f0794c9947b",
+  "md5": "e588ce93b7b838376278d8c66e39ce02",
+  "crc32": "c07675e1",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Vanguard_Amiga_1.3.adf"
+  ],
+  "title": "Vanguard",
+  "year": "2026",
+  "publisher": "TjLaZer",
+  "developer": "TjLaZer",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten Vanguard von SNK (1981). Das Raumschiff fliegt durch Höhlenabschnitte und kann in vier Richtungen feuern, mit Tastatur oder CD32-Pad oder nach vorn per Joystick. Das um 90 Grad gedrehte Hochformatbild des Automaten wird auf den Amiga-Bildschirm angepasst, die Musik nutzt die Originaldaten; Sprachausgabe fehlt.\n\nEine Diskette. Läuft mit 512 KB Chip-RAM auf OCS/ECS-Rechnern, PAL und NTSC.\n\nCode: TjLaZer",
+  "texts": {
+    "de": "Umsetzung des Automaten Vanguard von SNK (1981). Das Raumschiff fliegt durch Höhlenabschnitte und kann in vier Richtungen feuern, mit Tastatur oder CD32-Pad oder nach vorn per Joystick. Das um 90 Grad gedrehte Hochformatbild des Automaten wird auf den Amiga-Bildschirm angepasst, die Musik nutzt die Originaldaten; Sprachausgabe fehlt.\n\nEine Diskette. Läuft mit 512 KB Chip-RAM auf OCS/ECS-Rechnern, PAL und NTSC.\n\nCode: TjLaZer",
+    "en": "A conversion of SNK's arcade shooter Vanguard (1981). The ship flies through tunnel sections and can fire in four directions via keyboard or CD32 pad, or forwards with the joystick. The arcade's vertical picture is rotated to fit the Amiga screen, the music uses the original data, and speech is omitted.\n\nOne disk. Runs with 512 KB chip RAM on OCS/ECS machines, PAL and NTSC.\n\nCode: TjLaZer"
+  },
+  "images": {
+    "ss": "images/bb/bb9fa2c8d196ef55954f504422b437886771f18f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

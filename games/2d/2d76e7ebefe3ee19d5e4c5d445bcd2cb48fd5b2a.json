@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "2d76e7ebefe3ee19d5e4c5d445bcd2cb48fd5b2a",
+  "md5": "5cce300f4a6aab46f2c20da6e3990188",
+  "crc32": "a0119a29",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "couch_potatoes_1.1.adf"
+  ],
+  "title": "Couch Potatoes",
+  "year": "2026",
+  "publisher": "hambo3",
+  "developer": "hambo3",
+  "genres": [
+    "Sport",
+    "Action"
+  ],
+  "players": "1-4",
+  "synopsis": "Vier Teilnehmer fahren auf motorisierten Sofas umher, sammeln Fast Food ein und werfen es den Gegnern ins Gesicht. Die Gegenstände richten unterschiedlich viel Schaden an, bringen verschieden viele Punkte und haben teils Zweitfunktionen. Wer zuerst drei Runden gewinnt, ist Meister; Bonusrunden bringen Sonderfähigkeiten.\n\nEine Diskette. Joystick oder Gamepad und Tastatur; bis zu vier Spieler mit Vierspieler-Adapter.\n\nCode: hambo3",
+  "texts": {
+    "de": "Vier Teilnehmer fahren auf motorisierten Sofas umher, sammeln Fast Food ein und werfen es den Gegnern ins Gesicht. Die Gegenstände richten unterschiedlich viel Schaden an, bringen verschieden viele Punkte und haben teils Zweitfunktionen. Wer zuerst drei Runden gewinnt, ist Meister; Bonusrunden bringen Sonderfähigkeiten.\n\nEine Diskette. Joystick oder Gamepad und Tastatur; bis zu vier Spieler mit Vierspieler-Adapter.\n\nCode: hambo3",
+    "en": "Four contestants drive motorised couches around, collect fast food and throw it in their opponents' faces. Items differ in damage and points, and some have a secondary action. The first to win three rounds is champion, and bonus rounds award special abilities.\n\nOne disk. Joystick, gamepad or keyboard; up to four players with a four-player adapter.\n\nCode: hambo3"
+  },
+  "images": {
+    "ss": "images/26/2681caee7b52de1588f5d6fb33ba5bc9c497475b.png",
+    "sstitle": "images/d2/d2e11a8c6e8c0df42c9d0c696dd2bd13b149219d.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "301793dd9e41ee79772a28ff2893783fb204469d",
+  "md5": "5db2efc32f858a1705ef966d22afc1af",
+  "crc32": "c7954aa7",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Renegade.adf"
+  ],
+  "title": "Renegade",
+  "year": "1989",
+  "publisher": "Imagine",
+  "developer": "Software Creations",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Prügelautomaten von Technōs, im Original „Nekketsu Kōha Kunio-kun“. Um seine entführte Freundin zu befreien, schlägt sich die Hauptfigur durch fünf Level, von der U-Bahn über die Docks bis zu finsteren Straßen, mit Schlägen, Tritten und Kopfstößen gegen ganze Banden.\n\nEine Diskette. Fassung mit Trainer von Double Density Crew: Zeit und Leben.",
+  "texts": {
+    "de": "Umsetzung des Prügelautomaten von Technōs, im Original „Nekketsu Kōha Kunio-kun“. Um seine entführte Freundin zu befreien, schlägt sich die Hauptfigur durch fünf Level, von der U-Bahn über die Docks bis zu finsteren Straßen, mit Schlägen, Tritten und Kopfstößen gegen ganze Banden.\n\nEine Diskette. Fassung mit Trainer von Double Density Crew: Zeit und Leben.",
+    "en": "A conversion of Technōs' arcade brawler, originally “Nekketsu Kōha Kunio-kun”. To free his kidnapped girlfriend the hero fights through five levels, from the subway and the docks to mean streets, using punches, kicks and headbutts against whole gangs.\n\nOne disk. Version with trainer by Double Density Crew: time and lives."
+  },
+  "images": {
+    "ss": "images/eb/eb7bee8e71cdc079101cb3e1e42891af0a66a7ca.png",
+    "sstitle": "images/86/86deb28142105c4d70db07c108e1b154e7746134.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

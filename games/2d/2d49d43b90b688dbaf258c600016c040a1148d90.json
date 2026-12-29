@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2d49d43b90b688dbaf258c600016c040a1148d90",
+  "md5": "0299450bc013bfbe024b14a52155cc04",
+  "crc32": "4d258066",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Robocop.adf"
+  ],
+  "title": "RoboCop",
+  "year": "1989",
+  "publisher": "Ocean",
+  "developer": "Ocean",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Spiel zum Kinofilm, angelehnt auch an den Automaten: Der Cyborg-Polizist RoboCop schreitet durch seitlich scrollende Level und schießt Verbrecher ab. Zwischendurch gibt es andere Aufgaben, etwa eine Geiselszene mit Zielvisier und das Erkennen eines Täters anhand eines Phantombilds.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Energie, Munition, Zeit und Tasten im Spiel.",
+  "texts": {
+    "de": "Spiel zum Kinofilm, angelehnt auch an den Automaten: Der Cyborg-Polizist RoboCop schreitet durch seitlich scrollende Level und schießt Verbrecher ab. Zwischendurch gibt es andere Aufgaben, etwa eine Geiselszene mit Zielvisier und das Erkennen eines Täters anhand eines Phantombilds.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Energie, Munition, Zeit und Tasten im Spiel.",
+    "en": "Based on the film and also drawing on the arcade game, the cyborg officer RoboCop marches through side-scrolling levels shooting criminals. In between come other tasks, such as a hostage scene with crosshairs and identifying a suspect with a photofit.\n\nOne disk. Flashtro version with trainer: energy, ammo, time and in-game keys."
+  },
+  "images": {
+    "sstitle": "images/61/61b60281a75ca43838a470fb006af4901cdaff94.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

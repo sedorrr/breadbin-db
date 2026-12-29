@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c7b1966d8a3edff51ae9e895ac234a8441204d9c",
+  "md5": "dde46a9ea4184ead618c0c7db82ffd4d",
+  "crc32": "532eafe0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Chubby Gristle.adf"
+  ],
+  "title": "Chubby Gristle",
+  "year": "1988",
+  "publisher": "Grandslam",
+  "developer": "Teque",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Plattformspiel um den beleibten Parkwächter Chubby Gristle, der möglichst viel Essen in sich hineinstopfen und Kurheim und Fitnessstudio meiden will. Er klettert und springt über schmale Ebenen, die durch Seile, Leitern, Aufzüge und Förderbänder verbunden sind, und muss Gefahren ausweichen.\n\nEine Diskette.",
+  "texts": {
+    "de": "Plattformspiel um den beleibten Parkwächter Chubby Gristle, der möglichst viel Essen in sich hineinstopfen und Kurheim und Fitnessstudio meiden will. Er klettert und springt über schmale Ebenen, die durch Seile, Leitern, Aufzüge und Förderbänder verbunden sind, und muss Gefahren ausweichen.\n\nEine Diskette.",
+    "en": "A platform game about the portly car park attendant Chubby Gristle, who wants to stuff himself with as much food as possible and stay away from health farms and gyms. He climbs and jumps across narrow platforms linked by ropes, ladders, lifts and conveyor belts while avoiding hazards.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/86/86a601a4852dc5724f080f078d448bd2dd49f9e2.png",
+    "sstitle": "images/e4/e4ee20c78e8025507ec45884a6aa46db069dfcb1.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "af89d9c42bf21555b2c9171cf7b9a57385a9ee21",
+  "md5": "89e711574c4c4c3cff8204e4d0e1cf79",
+  "crc32": "26e14749",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "gloomshaft(2).adf"
+  ],
+  "title": "GloomShaft",
+  "year": "2026",
+  "publisher": "8 Bit Games",
+  "developer": "8 Bit Games",
+  "genres": [
+    "Action / Abenteuer",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Höhlenrettung im Geist von H.E.R.O.: Mit Jetpack, Flammenwerfer, Bomben und Fackel steigt man in vier Bergwerke mit 22 Höhlen hinab, um Verschüttete zu finden. Fledermäuse, Ratten und Geister lauern im Dunkeln, Felsstürze lassen sich nur sprengen, und die Energie für Antrieb und Licht ist begrenzt.\n\nEine Diskette. Benötigt 1 MB RAM; Joystick in Port 2, die Fackel lässt sich auch mit der Maus in Port 1 drehen.",
+  "texts": {
+    "de": "Höhlenrettung im Geist von H.E.R.O.: Mit Jetpack, Flammenwerfer, Bomben und Fackel steigt man in vier Bergwerke mit 22 Höhlen hinab, um Verschüttete zu finden. Fledermäuse, Ratten und Geister lauern im Dunkeln, Felsstürze lassen sich nur sprengen, und die Energie für Antrieb und Licht ist begrenzt.\n\nEine Diskette. Benötigt 1 MB RAM; Joystick in Port 2, die Fackel lässt sich auch mit der Maus in Port 1 drehen.",
+    "en": "A cave rescue in the spirit of H.E.R.O.: with jetpack, flamethrower, bombs and torch the player descends into four mines with 22 caves to find trapped people. Bats, rats and ghosts lurk in the dark, rockfalls can only be blasted, and the power for thrust and light is limited.\n\nOne disk. Requires 1 MB of RAM; joystick in port 2, the torch can also be turned with a mouse in port 1."
+  },
+  "images": {
+    "ss": "images/b0/b08d6272c564eb5694e694f2a0ba086e10221375.png",
+    "sstitle": "images/46/46775fbdc6c65b9850658c984bc213275ebb66d3.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

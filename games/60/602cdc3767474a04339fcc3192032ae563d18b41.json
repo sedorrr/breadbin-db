@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "602cdc3767474a04339fcc3192032ae563d18b41",
+  "md5": "3760523b8c879a8aa5950b6edc07cff7",
+  "crc32": "3d08b426",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Eddy&Co_AGA.adf"
+  ],
+  "title": "Eddy & Co",
+  "year": "2026",
+  "publisher": "mc68060",
+  "developer": "mc68060",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Portierung des DOS-Werbespiels von Eismann aus dem Jahr 1995: Eddy und drei Freunde laufen und springen durch vier große Winterlevel, sammeln Süßigkeiten, werfen Schneebälle und besiegen am Ende jeder Welt einen Boss. In Iglus lässt sich die Figur mit ihren jeweiligen Stärken wechseln.\n\nEine Diskette. AGA-Rechner (A1200/A4000) mit Kickstart 3.0; Menüs und Anleitung auf Deutsch.\n\nMusik: Chris Huelsbeck",
+  "texts": {
+    "de": "Portierung des DOS-Werbespiels von Eismann aus dem Jahr 1995: Eddy und drei Freunde laufen und springen durch vier große Winterlevel, sammeln Süßigkeiten, werfen Schneebälle und besiegen am Ende jeder Welt einen Boss. In Iglus lässt sich die Figur mit ihren jeweiligen Stärken wechseln.\n\nEine Diskette. AGA-Rechner (A1200/A4000) mit Kickstart 3.0; Menüs und Anleitung auf Deutsch.\n\nMusik: Chris Huelsbeck",
+    "en": "A port of Eismann's 1995 DOS promotional game: Eddy and three friends run and jump through four large winter levels, collect sweets, throw snowballs and beat a boss at the end of each one. Inside igloos the player can switch between characters with different strengths.\n\nOne disk. AGA machine (A1200/A4000) with Kickstart 3.0; menus and manual are in German.\n\nMusic: Chris Huelsbeck"
+  },
+  "images": {
+    "ss": "images/61/61ec9485597d6efb15fc00337d423e112d017036.png",
+    "sstitle": "images/d5/d5b218133cdc4f66ea9b96622b0e211eab0d9f4d.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

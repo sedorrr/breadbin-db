@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "874892182494ba5953b00998da09f6a5a2dc7ace",
+  "md5": "fdfd7050b1d8dddd9f88da1922d3ae89",
+  "crc32": "2b503fdd",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "U.N. Squadron.adf"
+  ],
+  "title": "U.N. Squadron",
+  "year": "1989",
+  "publisher": "U.S. Gold",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten von Capcom nach dem Manga Area 88. Mit einem Kampfjet fliegt man durch seitlich scrollende Einsätze gegen die Terrorgruppe Project 4, schießt Flugzeuge und Bodenziele ab und kauft zwischen den Missionen zusätzliche Waffen.\n\nEine Diskette. Crack von Skid Row und Valhalla mit Trainer von Skid Row: Energie, Waffen, Geld, keine Kollision und Startlevel.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Capcom nach dem Manga Area 88. Mit einem Kampfjet fliegt man durch seitlich scrollende Einsätze gegen die Terrorgruppe Project 4, schießt Flugzeuge und Bodenziele ab und kauft zwischen den Missionen zusätzliche Waffen.\n\nEine Diskette. Crack von Skid Row und Valhalla mit Trainer von Skid Row: Energie, Waffen, Geld, keine Kollision und Startlevel.",
+    "en": "A conversion of Capcom's arcade game based on the manga Area 88. The player flies a fighter jet through side-scrolling sorties against the terrorist group Project 4, shoots down aircraft and ground targets and buys extra weapons between missions.\n\nOne disk. Crack by Skid Row and Valhalla with trainer by Skid Row: energy, weapons, money, no collision and starting level."
+  },
+  "images": {
+    "ss": "images/2e/2e83b13d50d2893fa6e1bb2d89d8f14620bded6c.png",
+    "sstitle": "images/a2/a2d596dfcc19b09cd9d985d94430f52987571fcf.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

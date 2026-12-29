@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b314f19e8613094834a21ba01e77497f69e2187b",
+  "md5": "55be37d397f45f4de9dada2b66ddc630",
+  "crc32": "ebe433a7",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "7 Colors.adf"
+  ],
+  "title": "7 Colors",
+  "year": "1991",
+  "publisher": "Infogrames",
+  "developer": "Gamos",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1-2",
+  "synopsis": "Zwei Spieler beginnen an gegenüberliegenden Ecken eines Feldes aus Rauten in sieben Farben und wählen abwechselnd eine Farbe. Alle angrenzenden Felder dieser Farbe gehen an das eigene Gebiet. Wer zuerst mehr als die Hälfte der Fläche besitzt, gewinnt. Das Konzept stammt aus Russland.\n\nEine Diskette. Crack von ICS.\n\nCode: Dmitry Pashkov",
+  "texts": {
+    "de": "Zwei Spieler beginnen an gegenüberliegenden Ecken eines Feldes aus Rauten in sieben Farben und wählen abwechselnd eine Farbe. Alle angrenzenden Felder dieser Farbe gehen an das eigene Gebiet. Wer zuerst mehr als die Hälfte der Fläche besitzt, gewinnt. Das Konzept stammt aus Russland.\n\nEine Diskette. Crack von ICS.\n\nCode: Dmitry Pashkov",
+    "en": "Two players start at opposite ends of a board filled with diamonds in seven colours and take turns picking a colour. All bordering fields of that colour are added to the player's territory. Whoever first owns more than half of the board wins. The concept comes from Russia.\n\nOne disk. Crack by ICS.\n\nCode: Dmitry Pashkov"
+  },
+  "images": {
+    "sstitle": "images/f4/f441f3ce1a173d2ba5f772eebcff2615a69e78a8.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

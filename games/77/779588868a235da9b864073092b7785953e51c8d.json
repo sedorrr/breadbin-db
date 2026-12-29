@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "779588868a235da9b864073092b7785953e51c8d",
+  "md5": "d2eebd8d5e60ad73a6537eabf1a60c88",
+  "crc32": "814bcfa3",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "MataHari.adf"
+  ],
+  "title": "Mata Hari",
+  "year": "2026",
+  "publisher": "GreekRetroMan",
+  "developer": "GreekRetroMan, VincentGR",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Portierung des Spiels von Loriciel aus dem Jahr 1988 vom Atari ST auf den Amiga, in dem die Spionin Mata Hari im Mittelpunkt steht. Die Amiga-Fassung stellt die Figur mit Hardware-Sprites und die Gegner als Blitter-Objekte dar, läuft meist mit 50 Bildern pro Sekunde ohne Verlangsamungen und hat digitalisierte Klänge.\n\nEine Diskette. Amiga 500 mit 512 KB plus 512 KB Erweiterung (mit kleinen Grafikfehlern möglich) oder Amiga 1200; WHDLoad-Fassung für die Festplatte.\n\nCode: GreekRetroMan, VincentGR",
+  "texts": {
+    "de": "Portierung des Spiels von Loriciel aus dem Jahr 1988 vom Atari ST auf den Amiga, in dem die Spionin Mata Hari im Mittelpunkt steht. Die Amiga-Fassung stellt die Figur mit Hardware-Sprites und die Gegner als Blitter-Objekte dar, läuft meist mit 50 Bildern pro Sekunde ohne Verlangsamungen und hat digitalisierte Klänge.\n\nEine Diskette. Amiga 500 mit 512 KB plus 512 KB Erweiterung (mit kleinen Grafikfehlern möglich) oder Amiga 1200; WHDLoad-Fassung für die Festplatte.\n\nCode: GreekRetroMan, VincentGR",
+    "en": "A port of Loriciel's 1988 game from the Atari ST to the Amiga, centred on the spy Mata Hari. The Amiga version draws the character with hardware sprites and the enemies as blitter objects, mostly runs at 50 frames per second without slowdowns and has sampled sound.\n\nOne disk. Amiga 500 with 512 KB plus 512 KB expansion (some graphical glitches possible) or Amiga 1200; WHDLoad version for hard disks.\n\nCode: GreekRetroMan, VincentGR"
+  },
+  "images": {
+    "ss": "images/bf/bfb03047aa72c4550f193146ebc17b14c56cf04d.png",
+    "sstitle": "images/f9/f993f7a4f490abc323cf847ad94dc324a351eddf.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

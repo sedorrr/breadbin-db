@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7069789f6475d342e86f6b210174db17b8a8e2ed",
+  "md5": "5f3e79f1bac3fb950828f52e2c8b36d5",
+  "crc32": "234ddb62",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "star_sling.adf"
+  ],
+  "title": "Star Sling",
+  "year": "2026",
+  "publisher": "Konstantinos Patronas",
+  "developer": "Konstantinos Patronas",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Mond umkreist einen Planeten; ein Tastendruck schleudert ihn geradeaus davon, ein zweiter lässt ihn um den nächsten Planeten einschwenken. Wer genau auf dem Ring landet, erhöht den Multiplikator. Kometen jagen den Mond, und wer zu lange fliegt, verliert ihn im All.\n\nEine Diskette. Single-Button-Steuerung; Fassungen für A500 (OCS, 512 KB) und A1200 (AGA).\n\nCode: Konstantinos Patronas · Musik: mit nobu komponiert",
+  "texts": {
+    "de": "Ein Mond umkreist einen Planeten; ein Tastendruck schleudert ihn geradeaus davon, ein zweiter lässt ihn um den nächsten Planeten einschwenken. Wer genau auf dem Ring landet, erhöht den Multiplikator. Kometen jagen den Mond, und wer zu lange fliegt, verliert ihn im All.\n\nEine Diskette. Single-Button-Steuerung; Fassungen für A500 (OCS, 512 KB) und A1200 (AGA).\n\nCode: Konstantinos Patronas · Musik: mit nobu komponiert",
+    "en": "A moon circles a planet; one button press slings it off in a straight line and another snaps it into orbit around the nearest planet. Landing exactly on the ring raises the multiplier. Comets hunt the moon, and flying too long loses it in space.\n\nOne disk. Single-button control; versions for A500 (OCS, 512 KB) and A1200 (AGA).\n\nCode: Konstantinos Patronas · Music: mit nobu komponiert"
+  },
+  "images": {
+    "ss": "images/ce/ce7e7dc35592d85d69c508daf96ec71435c2b259.png",
+    "sstitle": "images/03/0328c70ca9efd4f61724ede87e464e261b347df8.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

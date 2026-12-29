@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2b81c29c6d64ea4d550ffb6c57ad1dcfd509814c",
+  "md5": "c9f90394bb0ac6ed703ad456c7c1a252",
+  "crc32": "89a9f7af",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Tanx.adf"
+  ],
+  "title": "Tanx",
+  "year": "1991",
+  "publisher": "Amiga Computing",
+  "developer": "Gary Roberts",
+  "genres": [
+    "Strategie",
+    "Geschicklichkeit"
+  ],
+  "players": "2",
+  "synopsis": "Artillerieduell für zwei Personen. Zwei Panzer stehen in einer zufällig erzeugten Hügellandschaft und schießen abwechselnd aufeinander, bis ein direkter Treffer gelingt. Winkel und Stärke des Schusses werden mit der Maus eingestellt. Wind, Schwerkraft und Landschaft sind wählbar, dazu kommen auf Wunsch Hindernisse wie Ventilatoren, die den Schuss ablenken.\n\nEine Diskette.\n\nCode: Gary Roberts",
+  "texts": {
+    "de": "Artillerieduell für zwei Personen. Zwei Panzer stehen in einer zufällig erzeugten Hügellandschaft und schießen abwechselnd aufeinander, bis ein direkter Treffer gelingt. Winkel und Stärke des Schusses werden mit der Maus eingestellt. Wind, Schwerkraft und Landschaft sind wählbar, dazu kommen auf Wunsch Hindernisse wie Ventilatoren, die den Schuss ablenken.\n\nEine Diskette.\n\nCode: Gary Roberts",
+    "en": "An artillery duel for two people. Two tanks stand in a randomly generated hilly landscape and take turns firing at each other until one scores a direct hit. Angle and power of the shot are set with the mouse. Wind, gravity and landscape can be chosen, along with optional obstacles such as fans that divert the shot.\n\nOne disk.\n\nCode: Gary Roberts"
+  },
+  "images": {
+    "ss": "images/cb/cbe83cb80f65a442c5fd16ec1d6515cc876bca7e.png",
+    "sstitle": "images/c9/c91587c1fc192c39a03f1487cee9d20b2106a35c.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

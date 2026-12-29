@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7ec65818f733744396cd70bda38693ed04c399fb",
+  "md5": "debab6ebe5065982611ab50147867f56",
+  "crc32": "f52379b3",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "H.A.T.E. - Hostile All Terrain Encounter.adf"
+  ],
+  "title": "H.A.T.E.: Hostile All Terrain Encounter",
+  "year": "1989",
+  "publisher": "Gremlin Graphics",
+  "developer": "Vortex Software",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Scrollendes Shoot'em-up in isometrischer Ansicht ähnlich Segas Zaxxon. Abwechselnd mit einem Fluggerät und einem Bodenfahrzeug geht es durch feindliches Gelände, wobei Gegner abzuschießen und Hindernissen auszuweichen ist.\n\nEine Diskette.",
+  "texts": {
+    "de": "Scrollendes Shoot'em-up in isometrischer Ansicht ähnlich Segas Zaxxon. Abwechselnd mit einem Fluggerät und einem Bodenfahrzeug geht es durch feindliches Gelände, wobei Gegner abzuschießen und Hindernissen auszuweichen ist.\n\nEine Diskette.",
+    "en": "A scrolling shoot 'em up in an isometric view, similar to Sega's Zaxxon. Alternating between a flying craft and a ground vehicle, the player crosses hostile terrain, shooting enemies and dodging obstacles.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/c2/c2e55c7bd2860e88e1e65546c48f39762f7754a2.png",
+    "sstitle": "images/54/548976d61b73e807bf99a7746a498ad2b79463d4.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "af7fd8fbb37307e69af75f3abdb7d6acc04a77af",
+  "md5": "6993e831ff6702ce5cffdd5bff7dd389",
+  "crc32": "4d9694cf",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Qwak.adf"
+  ],
+  "title": "Qwak",
+  "year": "1993",
+  "publisher": "Team17",
+  "developer": "Jamie Woodhouse",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Ente sammelt auf Bildschirmen voller Plattformen Früchte und Schlüssel und öffnet damit Tore zum Ausgang. Gegen Gegner wirft sie Eier. Die Amiga-Fassung ist eine erweiterte Neubearbeitung des Spiels von 1989 für BBC Micro und Acorn Electron, mit 80 Leveln und gleichzeitigem Spiel zu zweit.\n\nEine Diskette. Fassung von Flashtro mit Trainer (+4): Leben, Credits, keine Kollision mit Gegnern, Tasten im Spiel.\n\nCode: Jamie Woodhouse",
+  "texts": {
+    "de": "Eine Ente sammelt auf Bildschirmen voller Plattformen Früchte und Schlüssel und öffnet damit Tore zum Ausgang. Gegen Gegner wirft sie Eier. Die Amiga-Fassung ist eine erweiterte Neubearbeitung des Spiels von 1989 für BBC Micro und Acorn Electron, mit 80 Leveln und gleichzeitigem Spiel zu zweit.\n\nEine Diskette. Fassung von Flashtro mit Trainer (+4): Leben, Credits, keine Kollision mit Gegnern, Tasten im Spiel.\n\nCode: Jamie Woodhouse",
+    "en": "A duck collects fruit and keys on screens full of platforms and uses them to open the way to the exit. It throws eggs at enemies. The Amiga version is an extended rework of the 1989 game for the BBC Micro and Acorn Electron, with 80 levels and simultaneous play for two.\n\nOne disk. Flashtro version with trainer (+4): lives, credits, no collision with monsters, in-game keys.\n\nCode: Jamie Woodhouse"
+  },
+  "images": {
+    "ss": "images/68/680aa5b1ffc2ba966b36ea86df06a2dd57802337.png",
+    "sstitle": "images/5e/5e522e846ba843128b7f1cbf2b57766c9e0ed3c4.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

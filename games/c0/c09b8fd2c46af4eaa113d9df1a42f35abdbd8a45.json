@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c09b8fd2c46af4eaa113d9df1a42f35abdbd8a45",
+  "md5": "9066ba5e8e1198e4eec3d59f8b669ad8",
+  "crc32": "766133ab",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Skyfox.adf"
+  ],
+  "title": "Skyfox",
+  "year": "1986",
+  "publisher": "Electronic Arts",
+  "developer": "Dynamix",
+  "genres": [
+    "Shooter",
+    "Simulation"
+  ],
+  "synopsis": "Außerirdische sind in die Heimat eingefallen, und mit dem Jagdflugzeug Skyfox soll man sie abwehren. Aus dem Cockpit bekämpft man Panzer, Flugzeuge und Mutterschiffe mit Laser und Lenkraketen. Eine Karte zeigt die Vorstöße auf die Basis, an der nachgetankt werden kann. Es gibt 15 Szenarien in fünf Schwierigkeitsstufen.\n\nEine Diskette.\n\nIdee: Ray Tobey",
+  "texts": {
+    "de": "Außerirdische sind in die Heimat eingefallen, und mit dem Jagdflugzeug Skyfox soll man sie abwehren. Aus dem Cockpit bekämpft man Panzer, Flugzeuge und Mutterschiffe mit Laser und Lenkraketen. Eine Karte zeigt die Vorstöße auf die Basis, an der nachgetankt werden kann. Es gibt 15 Szenarien in fünf Schwierigkeitsstufen.\n\nEine Diskette.\n\nIdee: Ray Tobey",
+    "en": "Aliens have invaded the homeland, and the Skyfox fighter plane is sent to drive them back. From the cockpit, tanks, aircraft and motherships are fought with lasers and guided missiles. A map shows the advances on the base, where the plane can refuel. There are 15 scenarios at five skill levels.\n\nOne disk.\n\nConcept: Ray Tobey"
+  },
+  "images": {
+    "ss": "images/0f/0f30b5058181b487777120be17d6925eaa1d8ca7.png",
+    "sstitle": "images/cf/cf18e03be5ea28bb70cff1fdcf380d9ced8f46be.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

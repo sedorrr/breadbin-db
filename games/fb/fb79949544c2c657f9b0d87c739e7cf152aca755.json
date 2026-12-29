@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "fb79949544c2c657f9b0d87c739e7cf152aca755",
+  "md5": "20e2742fa48064b4dae27ffafade0426",
+  "crc32": "1787f9fd",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Xybots.adf"
+  ],
+  "title": "Xybots",
+  "year": "1989",
+  "publisher": "Domark",
+  "developer": "Teque",
+  "genres": [
+    "Shooter",
+    "Action / Labyrinth"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten von Atari Games. Durch unterirdische Labyrinthe, die hinter der Spielfigur gezeigt werden, kämpft man gegen die Roboter namens Xybots und sammelt Energie und Boni. Zwei Spieler ziehen auf geteiltem Bildschirm gemeinsam los, können sich aber auch gegenseitig treffen.\n\nEine Diskette. Crack von Quartex mit Trainer von Italian Bad Boys: Leben.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Atari Games. Durch unterirdische Labyrinthe, die hinter der Spielfigur gezeigt werden, kämpft man gegen die Roboter namens Xybots und sammelt Energie und Boni. Zwei Spieler ziehen auf geteiltem Bildschirm gemeinsam los, können sich aber auch gegenseitig treffen.\n\nEine Diskette. Crack von Quartex mit Trainer von Italian Bad Boys: Leben.",
+    "en": "A conversion of Atari Games' arcade machine. In underground mazes viewed from behind the character, the player fights the robots called Xybots and collects energy and bonuses. Two players can cooperate on a split screen, although their shots can also hit each other.\n\nOne disk. Crack by Quartex with trainer by Italian Bad Boys: lives."
+  },
+  "images": {
+    "ss": "images/db/db3525b7a79588017f377d33af95abc4a9c9d2d1.png",
+    "sstitle": "images/d1/d174ea85d1698c391f26da38da3368048a5e5975.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

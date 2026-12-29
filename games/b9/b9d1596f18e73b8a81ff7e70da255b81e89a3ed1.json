@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b9d1596f18e73b8a81ff7e70da255b81e89a3ed1",
+  "md5": "eca57618ac9ac18f18fb870259efb59c",
+  "crc32": "5960ab92",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Super Hang-On.adf"
+  ],
+  "title": "Super Hang-On",
+  "year": "1988",
+  "publisher": "Electric Dreams",
+  "developer": "Software Studios",
+  "genres": [
+    "Rennen",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Motorradrennen gegen die Uhr: Auf vier Strecken, benannt nach Kontinenten und unterschiedlich lang, muss jeder Abschnitt vor Ablauf der Zeit erreicht werden. Bei Höchstgeschwindigkeit lässt sich ein Turbo zuschalten. Umsetzung des Automaten von Sega.\n\nEine Diskette. Crack von Subway und Dream Team mit Trainer: Zeit, Turbo und keine Kollision.\n\nCode: ZZKJ · Grafik: Focus",
+  "texts": {
+    "de": "Motorradrennen gegen die Uhr: Auf vier Strecken, benannt nach Kontinenten und unterschiedlich lang, muss jeder Abschnitt vor Ablauf der Zeit erreicht werden. Bei Höchstgeschwindigkeit lässt sich ein Turbo zuschalten. Umsetzung des Automaten von Sega.\n\nEine Diskette. Crack von Subway und Dream Team mit Trainer: Zeit, Turbo und keine Kollision.\n\nCode: ZZKJ · Grafik: Focus",
+    "en": "Motorcycle racing against the clock: on four courses of different lengths, named after continents, each section has to be reached before time runs out. At top speed a turbo can be switched on. Conversion of the Sega arcade game.\n\nOne disk. Crack by Subway and Dream Team with trainer: time, turbo and no collision.\n\nCode: ZZKJ · Graphics: Focus"
+  },
+  "images": {
+    "ss": "images/bc/bcbaba0873fba231371d67870499991b9fd40df0.png",
+    "sstitle": "images/49/49149f1e847d3c57753d0b041e22997aaf80f7ed.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

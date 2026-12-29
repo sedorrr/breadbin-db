@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "bf7926b1ca198f5ef7f62bcc93544468fc603059",
+  "md5": "befe03e1ae2954a976411c17b1e41903",
+  "crc32": "70410ee3",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "HopperRobo_512_v1.0.adf"
+  ],
+  "title": "Hopper Robo 512",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten Hopper Robo von Sega (1983). Ein kleiner Roboter springt über Plattformen, Rampen, Federn und Zahnräder, weicht gegnerischen Robotern aus und muss auf seine Energie achten. Die Gegner unterscheiden sich nach Farbe und Verhalten. Logik und Zeitverhalten sollen dem Automaten entsprechen; zwei Spieler wechseln sich ab.\n\nEine Diskette. Läuft mit 512 KB unter PAL und NTSC; Joystick in Port 2.\n\nCode: Peppe74",
+  "texts": {
+    "de": "Umsetzung des Automaten Hopper Robo von Sega (1983). Ein kleiner Roboter springt über Plattformen, Rampen, Federn und Zahnräder, weicht gegnerischen Robotern aus und muss auf seine Energie achten. Die Gegner unterscheiden sich nach Farbe und Verhalten. Logik und Zeitverhalten sollen dem Automaten entsprechen; zwei Spieler wechseln sich ab.\n\nEine Diskette. Läuft mit 512 KB unter PAL und NTSC; Joystick in Port 2.\n\nCode: Peppe74",
+    "en": "A conversion of Sega's 1983 arcade game Hopper Robo. A little robot jumps across platforms, ramps, springs and gears, dodges enemy robots and has to watch its energy. The enemies differ by colour and behaviour. Logic and timing are meant to match the arcade machine; two players take turns.\n\nOne disk. Runs with 512 KB on PAL and NTSC; joystick in port 2.\n\nCode: Peppe74"
+  },
+  "images": {
+    "ss": "images/ba/ba1b34019c16103d3a17fd31b0c1be7195edf5fa.png",
+    "sstitle": "images/a6/a654bbc1cb35da2b68b1e19dfe6b11bdbf77f6d9.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6ce09d89c36e70e7599e1dc61ae3aa468ffc0033",
+  "md5": "f366a6dffc4930b3318169f9adc88eae",
+  "crc32": "e93f9076",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Tenebra.adf"
+  ],
+  "title": "Tenebra",
+  "year": "2023",
+  "publisher": "Haplo",
+  "developer": "Haplo",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Atmosphärisches Puzzlespiel von Haplo mit einer an Rogue-likes erinnernden Aufmachung. Es erschien zuerst für den C64 und andere 8-Bit-Rechner und 2023 auch für den Amiga. Dort lässt es sich wahlweise in der schlichten 8-Bit-Optik oder mit verfeinerter Grafik im Interlace-Modus spielen.\n\nEine Diskette.",
+  "texts": {
+    "de": "Atmosphärisches Puzzlespiel von Haplo mit einer an Rogue-likes erinnernden Aufmachung. Es erschien zuerst für den C64 und andere 8-Bit-Rechner und 2023 auch für den Amiga. Dort lässt es sich wahlweise in der schlichten 8-Bit-Optik oder mit verfeinerter Grafik im Interlace-Modus spielen.\n\nEine Diskette.",
+    "en": "An atmospheric puzzle game by Haplo with a look reminiscent of roguelikes. It first appeared on the C64 and other 8-bit computers and came to the Amiga in 2023. There it can be played either with the plain 8-bit look or with enhanced graphics in interlace mode.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/7b/7b157f4248c564ba6f8d17a483d878e16b71b373.png",
+    "sstitle": "images/af/aff20ded81290c3ec5fd010462f16bb91d92b7ca.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

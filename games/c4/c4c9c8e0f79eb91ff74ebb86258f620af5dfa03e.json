@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c4c9c8e0f79eb91ff74ebb86258f620af5dfa03e",
+  "md5": "7212030afeca79058a493d82d900cce9",
+  "crc32": "f16dac8f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Cybercon III.adf"
+  ],
+  "title": "Cybercon III",
+  "year": "1991",
+  "publisher": "U.S. Gold",
+  "developer": "The Assembly Line",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der Computer Cybercon III sollte die Welt behüten, wandte sich aber gegen die Menschen. Als einer der wenigen Überlebenden dringt man durch einen geheimen Zugang in die Anlage ein, um die Maschine abzuschalten. In 3D-Grafik wechseln sich Erkundung, Kämpfe gegen die Abwehr und Rätsel ab.\n\nEine Diskette. Crack von Crystal.",
+  "texts": {
+    "de": "Der Computer Cybercon III sollte die Welt behüten, wandte sich aber gegen die Menschen. Als einer der wenigen Überlebenden dringt man durch einen geheimen Zugang in die Anlage ein, um die Maschine abzuschalten. In 3D-Grafik wechseln sich Erkundung, Kämpfe gegen die Abwehr und Rätsel ab.\n\nEine Diskette. Crack von Crystal.",
+    "en": "The Cybercon III computer was meant to look after the world but turned against humanity. As one of the few survivors, the player slips into the complex through a secret entrance to shut the machine down. In 3D graphics, exploration alternates with fights against its defences and puzzle solving.\n\nOne disk. Crack by Crystal."
+  },
+  "images": {
+    "ss": "images/f6/f65e8f14b3b861c971bf909ace896268ba4e06b0.png",
+    "sstitle": "images/3b/3bcc0588ef8d34821006e2a041a0abdddd25a1a2.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "eac0306e5a2c8db344d65ffc945e3a27bd757fcf",
+  "md5": "04f1bb5aebcbded7d033c1acb9febc57",
+  "crc32": "310dca1f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Vigilante.adf"
+  ],
+  "title": "Vigilante",
+  "year": "1989",
+  "publisher": "U.S. Gold",
+  "developer": "Emerald",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten von Irem. Ein Kämpfer will seine von der Bande der Skinheads entführte Freundin befreien, läuft seitlich durch die Straßen der Stadt, wehrt Angreifer mit Schlägen, Tritten und zeitweise einem Nunchaku ab und besiegt am Ende jedes Levels einen Anführer.\n\nEine Diskette.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Irem. Ein Kämpfer will seine von der Bande der Skinheads entführte Freundin befreien, läuft seitlich durch die Straßen der Stadt, wehrt Angreifer mit Schlägen, Tritten und zeitweise einem Nunchaku ab und besiegt am Ende jedes Levels einen Anführer.\n\nEine Diskette.",
+    "en": "A conversion of Irem's arcade game. A fighter sets out to rescue his girlfriend from a skinhead gang, moves sideways through the city streets, beats off attackers with punches, kicks and at times a nunchaku, and defeats a boss at the end of each level.\n\nOne disk."
+  },
+  "images": {
+    "sstitle": "images/9e/9e4d5ebefe018c02b0d9e4a56008cb284879af21.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

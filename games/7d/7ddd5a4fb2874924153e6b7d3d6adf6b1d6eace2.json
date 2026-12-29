@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7ddd5a4fb2874924153e6b7d3d6adf6b1d6eace2",
+  "md5": "49b557f441b5a181a9c9912c98ed998e",
+  "crc32": "7e2f05f4",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Platoon.adf"
+  ],
+  "title": "Platoon",
+  "year": "1988",
+  "publisher": "Ocean",
+  "developer": "Choice",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Spiel zum Vietnamfilm „Platoon“. Man führt nacheinander fünf Soldaten, zwischen denen gewechselt werden kann, durch mehrere Abschnitte: Zunächst geht es durch den Dschungel, dann muss eine Brücke gesprengt und ein Dorf mit versteckter Falltür durchsucht werden. Jeder Soldat verträgt drei Treffer.\n\nEine Diskette. Fassung mit Trainer von The Lightforce.",
+  "texts": {
+    "de": "Spiel zum Vietnamfilm „Platoon“. Man führt nacheinander fünf Soldaten, zwischen denen gewechselt werden kann, durch mehrere Abschnitte: Zunächst geht es durch den Dschungel, dann muss eine Brücke gesprengt und ein Dorf mit versteckter Falltür durchsucht werden. Jeder Soldat verträgt drei Treffer.\n\nEine Diskette. Fassung mit Trainer von The Lightforce.",
+    "en": "Based on the Vietnam film “Platoon”. Five soldiers, who can be switched between, are led through several sections: first through the jungle, then a bridge must be blown up and a village with a hidden trapdoor searched. Each soldier can take three hits.\n\nOne disk. Version with trainer by The Lightforce."
+  },
+  "images": {
+    "ss": "images/84/8412867a22754f192c1d42500176d109b2a5f35e.png",
+    "sstitle": "images/13/13b246a9f8b390d8b5a538a11077d3e7e751a294.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

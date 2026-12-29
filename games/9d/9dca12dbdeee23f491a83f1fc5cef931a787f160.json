@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "9dca12dbdeee23f491a83f1fc5cef931a787f160",
+  "md5": "ae236ed2b471b4784bdcff63d18c7ece",
+  "crc32": "a3262d14",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Arthur - The Quest for Excalibur.adf"
+  ],
+  "title": "Arthur: The Quest for Excalibur",
+  "year": "1989",
+  "publisher": "Infocom",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Bebildertes Textadventure von Infocom: Der junge Arthur muss das Schwert Excalibur zurückholen, das der böse König Lot gestohlen hat, und sich so als rechtmäßiger König erweisen. Merlin verleiht ihm die Fähigkeit, sich in verschiedene Tiere zu verwandeln. Gesteuert wird durch getippte Befehle.\n\nEine Diskette. Englische Texteingabe.\n\nAutor: Bob Bates",
+  "texts": {
+    "de": "Bebildertes Textadventure von Infocom: Der junge Arthur muss das Schwert Excalibur zurückholen, das der böse König Lot gestohlen hat, und sich so als rechtmäßiger König erweisen. Merlin verleiht ihm die Fähigkeit, sich in verschiedene Tiere zu verwandeln. Gesteuert wird durch getippte Befehle.\n\nEine Diskette. Englische Texteingabe.\n\nAutor: Bob Bates",
+    "en": "An illustrated interactive fiction by Infocom: young Arthur has to recover the sword Excalibur, stolen by the evil King Lot, and thereby prove himself the rightful king. Merlin gives him the power to turn into various animals. The game is controlled by typed commands.\n\nOne disk. English text input.\n\nAutor: Bob Bates"
+  },
+  "images": {
+    "sstitle": "images/d7/d7a524649afb1633a533dcd5a9f693fdaf567953.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

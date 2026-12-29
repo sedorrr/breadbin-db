@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9f12be02ef7f92e8c6399ffe82d7bb3b5db9cbc7",
+  "md5": "95cdf4813db11812fd66658ced52b28e",
+  "crc32": "5203f773",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Pucman CE Christmas Mix.adf"
+  ],
+  "title": "Pucman Champion Edition",
+  "year": "2026",
+  "publisher": "IcarusLab",
+  "developer": "IcarusLab",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Pac-Man-Variante auf Punktejagd: In Läufen von drei, fünf oder zehn Minuten sammelt man sich durch neonfarbene Labyrinthe, schnappt sich Früchte und Schlüssel und weicht vier Geistern aus, um vor Ablauf der Zeit möglichst viele Punkte zu erreichen.\n\nEine Diskette. Mindestens 1 MB RAM.",
+  "texts": {
+    "de": "Pac-Man-Variante auf Punktejagd: In Läufen von drei, fünf oder zehn Minuten sammelt man sich durch neonfarbene Labyrinthe, schnappt sich Früchte und Schlüssel und weicht vier Geistern aus, um vor Ablauf der Zeit möglichst viele Punkte zu erreichen.\n\nEine Diskette. Mindestens 1 MB RAM.",
+    "en": "A Pac-Man variant built around score attacks: in runs of three, five or ten minutes the player eats through neon-coloured mazes, grabs fruit and keys and evades four ghosts to reach the highest score before time runs out.\n\nOne disk. At least 1 MB of RAM."
+  },
+  "images": {
+    "ss": "images/80/8046069defab6b8c2bed42c49b9f43e1f82f2df0.png",
+    "sstitle": "images/32/3257a12677fcf8c9e9702fd1f88baa60759c208f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

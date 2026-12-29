@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "2e22bbe19ff03d47ef566ba1d8328cd44905eff8",
+  "md5": "2719d6965d12527fc96dbfdbd1754c8d",
+  "crc32": "d0a0b1c8",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Apprentice.adf"
+  ],
+  "title": "Apprentice",
+  "year": "1990",
+  "publisher": "Rainbow Arts",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Ein Zauberlehrling will sich als Magier beweisen, indem er den Drachen Fumo besiegt. In niedlich gezeichneten, seitwärts scrollenden Leveln mit Themen von der Hölle bis zum Himmel springt man umher und kickt Kisten auf die Gegner. Jeder der 17 Level birgt einen versteckten Abschnitt; dazu gibt es einen Laden.\n\nEine Diskette. Fassung mit Trainer von Supplex: Leben und Startlevel.",
+  "texts": {
+    "de": "Ein Zauberlehrling will sich als Magier beweisen, indem er den Drachen Fumo besiegt. In niedlich gezeichneten, seitwärts scrollenden Leveln mit Themen von der Hölle bis zum Himmel springt man umher und kickt Kisten auf die Gegner. Jeder der 17 Level birgt einen versteckten Abschnitt; dazu gibt es einen Laden.\n\nEine Diskette. Fassung mit Trainer von Supplex: Leben und Startlevel.",
+    "en": "An apprentice wants to prove himself as a magician by defeating the dragon Fumo. In cutely drawn, sideways-scrolling levels with themes ranging from hell to heaven, he jumps about and kicks boxes at enemies. Each of the 17 levels hides an extra section, and there is a shop.\n\nOne disk. Version with trainer by Supplex: lives and starting level."
+  },
+  "images": {
+    "ss": "images/3e/3e5b9cec49975a0225ebff7d576cf864aaca5463.png",
+    "sstitle": "images/d6/d608dade21872007f97ffb1276df3937f72ea04c.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

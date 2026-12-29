@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "4ecb67f9c012475d39627ac45135e14e6dfebd8f",
+  "md5": "0dc281bb1891c4db02856ae2e7aade7d",
+  "crc32": "be1289f9",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Super Wonderboy in Monsterland.adf"
+  ],
+  "title": "Super Wonderboy in Monsterland",
+  "year": "1989",
+  "publisher": "Activision",
+  "genres": [
+    "Plattform",
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten Wonder Boy in Monster Land von Sega/Westone. Der junge Held läuft und springt durch Fantasylevels, besiegt Monster mit dem Schwert, sammelt Gold und kauft in Läden bessere Ausrüstung und Zauber, um am Ende den Drachen zu stellen.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Credits, Zeit, Waffen, keine Kollision und Tasten im Spiel.",
+  "texts": {
+    "de": "Umsetzung des Automaten Wonder Boy in Monster Land von Sega/Westone. Der junge Held läuft und springt durch Fantasylevels, besiegt Monster mit dem Schwert, sammelt Gold und kauft in Läden bessere Ausrüstung und Zauber, um am Ende den Drachen zu stellen.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Credits, Zeit, Waffen, keine Kollision und Tasten im Spiel.",
+    "en": "A conversion of the Sega/Westone arcade game Wonder Boy in Monster Land. The young hero runs and jumps through fantasy levels, defeats monsters with his sword, collects gold and buys better gear and spells in shops before facing the dragon at the end.\n\nOne disk. Flashtro version with trainer: lives, credits, time, weapons, no collision and in-game keys."
+  },
+  "images": {
+    "sstitle": "images/da/daf3be1e2cca03b78f486031445c5323a500bf8e.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

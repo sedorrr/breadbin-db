@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c4c5298eeee194715507ed36fa8c2e47421a3332",
+  "md5": "995cc40d1304ffc8e34056aa2bd2289f",
+  "crc32": "7f7057e0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "SantaClausHero_Amiga_V.B_29.adf"
+  ],
+  "title": "Santa Claus Hero",
+  "year": "2026",
+  "publisher": "Luca Moretti",
+  "developer": "Luca Moretti",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-2",
+  "synopsis": "Weihnachtliches Jump 'n' Run, vom C64 auf den Amiga neu geschrieben: Santa Claus rennt, klettert und schwingt an Lianen durch zwölf Abschnitte mit Verliesen, Friedhöfen und Spukwäldern, sammelt Münzen und Geschenke, rüstet seine Waffe auf und stellt sich am Ende der Riesenspinne.\n\nEine Diskette. 512 KB Chip-RAM genügen; 1–2 Spieler abwechselnd, PAL und NTSC.\n\nCode: Luca Moretti",
+  "texts": {
+    "de": "Weihnachtliches Jump 'n' Run, vom C64 auf den Amiga neu geschrieben: Santa Claus rennt, klettert und schwingt an Lianen durch zwölf Abschnitte mit Verliesen, Friedhöfen und Spukwäldern, sammelt Münzen und Geschenke, rüstet seine Waffe auf und stellt sich am Ende der Riesenspinne.\n\nEine Diskette. 512 KB Chip-RAM genügen; 1–2 Spieler abwechselnd, PAL und NTSC.\n\nCode: Luca Moretti",
+    "en": "A Christmas platform game rewritten from the C64 for the Amiga: Santa Claus runs, climbs and swings on vines through twelve stages of dungeons, graveyards and haunted forests, collects coins and presents, upgrades his weapon and finally faces the Giant Spider.\n\nOne disk. 512 KB of chip RAM is enough; 1–2 players taking turns, PAL and NTSC.\n\nCode: Luca Moretti"
+  },
+  "images": {
+    "ss": "images/66/66cb0978a46bb98271ff641f35c16619637ef02e.png",
+    "sstitle": "images/e2/e2e7bf91ae2497a4167db6472165b67fd4a36903.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "483fd40b992262967f527104a1435d470b3b4fc0",
+  "md5": "4dbd87d5d261a998cb41a8fffe8d66cc",
+  "crc32": "c006c31a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "AntarcticAdventure.adf"
+  ],
+  "title": "Antarctic Adventure",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Rennen",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Portierung von Konamis MSX-Spiel: Pinguin Penta läuft in Pseudo-3D gegen die Uhr von Forschungsstation zu Forschungsstation durch die Antarktis, springt über Eislöcher, weicht Seelöwen aus und schnappt sich Fähnchen und Fische für Zusatzpunkte.\n\nEine Diskette. Läuft auf einem A500 mit 512 KB; Joystick in Port 2, PAL.",
+  "texts": {
+    "de": "Portierung von Konamis MSX-Spiel: Pinguin Penta läuft in Pseudo-3D gegen die Uhr von Forschungsstation zu Forschungsstation durch die Antarktis, springt über Eislöcher, weicht Seelöwen aus und schnappt sich Fähnchen und Fische für Zusatzpunkte.\n\nEine Diskette. Läuft auf einem A500 mit 512 KB; Joystick in Port 2, PAL.",
+    "en": "A port of Konami's MSX game: Penta the penguin races the clock in pseudo-3D from one Antarctic research station to the next, leaping over ice holes, dodging sea lions and grabbing flags and fish for bonus points.\n\nOne disk. Runs on a 512 KB A500; joystick in port 2, PAL."
+  },
+  "images": {
+    "ss": "images/6e/6e3cd65ea4a7ab1583c30f302d53c5430ccffdf9.png",
+    "sstitle": "images/ed/ed1b4b0bb6c92c77eb74d9eb6bead1b90b18ef74.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0b4d4f1106d5555750b84ae4547895bf510fb47b",
+  "md5": "d30b413e31b3fc587b0358d47a00cb19",
+  "crc32": "a5455de2",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Spidertronic.adf"
+  ],
+  "title": "Spidertronic",
+  "year": "1988",
+  "publisher": "ERE Informatique",
+  "genres": [
+    "Puzzle",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Eine mechanische Spinne läuft über isometrisch dargestellte Felder, die frei im Raum schweben. Markierte Kacheln müssen aufgenommen und an die vorgesehenen Stellen gebracht werden, um den Weg zum Ausgang zu schaffen. Rollende Kugeln und Fallen gefährden die Spinne, und die Zeit ist begrenzt.\n\nEine Diskette. Crack von Ackerlight.\n\nCode: Garofalo, Decroix · Musik: Pick",
+  "texts": {
+    "de": "Eine mechanische Spinne läuft über isometrisch dargestellte Felder, die frei im Raum schweben. Markierte Kacheln müssen aufgenommen und an die vorgesehenen Stellen gebracht werden, um den Weg zum Ausgang zu schaffen. Rollende Kugeln und Fallen gefährden die Spinne, und die Zeit ist begrenzt.\n\nEine Diskette. Crack von Ackerlight.\n\nCode: Garofalo, Decroix · Musik: Pick",
+    "en": "A mechanical spider walks across isometric tiles floating in space. Marked tiles have to be picked up and carried to their intended places in order to open the way to the exit. Rolling balls and traps threaten the spider, and time is limited.\n\nOne disk. Crack by Ackerlight.\n\nCode: Garofalo, Decroix · Music: Pick"
+  },
+  "images": {
+    "ss": "images/14/149ad541ae1260d693d37aea5a8e9b5eadf97f25.png",
+    "sstitle": "images/00/00fb4c4c3b2eab56023541e3370275eb20ebe289.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

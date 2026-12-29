@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "ced1ed537fcaff3a0fb14f5d21ab7453ffdc7560",
+  "md5": "a8418c3b3ec7097145f59a34ce9edca3",
+  "crc32": "f1506138",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Indiana Jones and the Fate of Atlantis - The Action Game.adf"
+  ],
+  "title": "Indiana Jones and the Fate of Atlantis: The Action Game",
+  "year": "1992",
+  "publisher": "U.S. Gold",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Indiana Jones und Sophia Hapgood suchen die versunkene Stadt Atlantis, bevor die Nazis dort eine verheerende Waffe erlangen. In isometrischer Ansicht geht es durch sechs Level, vom Casino bis zum U-Boot-Stützpunkt. Das Actionspiel ist ein Ableger des gleichnamigen Grafikadventures.\n\nEine Diskette.",
+  "texts": {
+    "de": "Indiana Jones und Sophia Hapgood suchen die versunkene Stadt Atlantis, bevor die Nazis dort eine verheerende Waffe erlangen. In isometrischer Ansicht geht es durch sechs Level, vom Casino bis zum U-Boot-Stützpunkt. Das Actionspiel ist ein Ableger des gleichnamigen Grafikadventures.\n\nEine Diskette.",
+    "en": "Indiana Jones and Sophia Hapgood search for the sunken city of Atlantis before the Nazis can obtain a devastating weapon there. Six levels, seen from an isometric viewpoint, lead from a casino to a submarine base. This action game is a companion to the graphic adventure of the same name.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/cb/cb3185500502ae30b2001aa1686e4c213b8400e8.png",
+    "sstitle": "images/21/21d2341763083b9947fc3a4e381a90542c7ca50a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

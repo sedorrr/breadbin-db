@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "21218375d6bfbe9bea7fb12baad7ed1771c2271c",
+  "md5": "4c7ca158aa42385528333960807a9c85",
+  "crc32": "b12e38c6",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Solar_Rescue_rev1.2.ADF"
+  ],
+  "title": "Solar Rescue 2026",
+  "year": "2026",
+  "publisher": "Kalsolar",
+  "developer": "Kalsolar",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1-2",
+  "synopsis": "Überarbeitung des Spiels Solar Rescue von 1997, erstellt mit Palace Softwares SEUCK. In acht Abschnitten kämpft man sich durch Gegnerwellen, Felsformationen und enge Gänge, besiegt Bosse, sprengt am Ende eine Basis und befreit die Kameraden in ihren gestohlenen Schiffen. Zu zweit fliegen zwei Schiffe mit unterschiedlicher Feuerreichweite und Geschwindigkeit.\n\nEine Diskette. Für Amiga 500; auf dem Amiga 1200 den CPU-Cache ausschalten.",
+  "texts": {
+    "de": "Überarbeitung des Spiels Solar Rescue von 1997, erstellt mit Palace Softwares SEUCK. In acht Abschnitten kämpft man sich durch Gegnerwellen, Felsformationen und enge Gänge, besiegt Bosse, sprengt am Ende eine Basis und befreit die Kameraden in ihren gestohlenen Schiffen. Zu zweit fliegen zwei Schiffe mit unterschiedlicher Feuerreichweite und Geschwindigkeit.\n\nEine Diskette. Für Amiga 500; auf dem Amiga 1200 den CPU-Cache ausschalten.",
+    "en": "A revised version of the 1997 game Solar Rescue, built with Palace Software's SEUCK. Across eight stages the player fights through enemy waves, rock formations and narrow passages, beats bosses, destroys a base and frees the buddies in their stolen ships. With two players the ships differ in fire range and speed.\n\nOne disk. Made for the Amiga 500; on an Amiga 1200 switch off the CPU cache."
+  },
+  "images": {
+    "ss": "images/d2/d274b244553f40920e07130b5afafe605b1b90f0.png",
+    "sstitle": "images/25/25dab9021aae5b724c3a0d85f333901fcccf432f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

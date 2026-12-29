@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0c5a1962e9ed0d9af8bef49e678dc62c6bc86d9e",
+  "md5": "f8853691882ca573b02c9df2ca511e7a",
+  "crc32": "1d3f0242",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Light Corridor, The.adf"
+  ],
+  "title": "The Light Corridor",
+  "year": "1990",
+  "publisher": "Infogrames",
+  "genres": [
+    "Geschicklichkeit",
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Aus der Ich-Perspektive blickt man in einen langen Gang und schlägt mit einem durchsichtigen Schläger einen Ball vor sich her. Er muss an Wänden und Hindernissen vorbei, die sich später auch bewegen; fliegt er am Schläger vorbei, kostet das ein Leben. Unterwegs lassen sich Extras wie ein zusätzlicher Ball einsammeln. Zu den 50 Leveln kommt ein Editor für eigene Gänge.\n\nEine Diskette. Fassung mit Trainer von Shapiro/Paradox.",
+  "texts": {
+    "de": "Aus der Ich-Perspektive blickt man in einen langen Gang und schlägt mit einem durchsichtigen Schläger einen Ball vor sich her. Er muss an Wänden und Hindernissen vorbei, die sich später auch bewegen; fliegt er am Schläger vorbei, kostet das ein Leben. Unterwegs lassen sich Extras wie ein zusätzlicher Ball einsammeln. Zu den 50 Leveln kommt ein Editor für eigene Gänge.\n\nEine Diskette. Fassung mit Trainer von Shapiro/Paradox.",
+    "en": "Looking down a long corridor in first person, the player uses a transparent bat to knock a ball ahead. It has to get past walls and obstacles, which later start to move; if it flies past the bat, a life is lost. Extras such as an additional ball can be collected on the way. Besides the 50 levels there is an editor for creating new corridors.\n\nOne disk. Version with trainer by Shapiro/Paradox."
+  },
+  "images": {
+    "ss": "images/ee/ee942c5545b6e06ec32fcd2424f6ad50c3a4e9cc.png",
+    "sstitle": "images/68/68e6c4cd38829da0a4f979c3cec192ad60282982.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

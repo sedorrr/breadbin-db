@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e792a7b6ef08e0cfbdd7486849f9679741210cd0",
+  "md5": "c62be23b9b329f67eee90beaa77ceb5b",
+  "crc32": "839674d0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Interphase.adf"
+  ],
+  "title": "Interphase",
+  "year": "1989",
+  "publisher": "Image Works",
+  "developer": "The Assembly Line",
+  "genres": [
+    "Action",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Cyberpunk-Spiel: Der Träumeproduzent Chad dringt in ein Computersystem ein, weil ein Konzern mit seinen Traumaufzeichnungen Menschen schadet. Während er in einer abstrakten 3D-Welt Abwehrsysteme ausschaltet, bahnt sich Kaf-E auf einem Gebäudeplan ihren Weg durch das Hauptquartier.\n\nEine Diskette.",
+  "texts": {
+    "de": "Cyberpunk-Spiel: Der Träumeproduzent Chad dringt in ein Computersystem ein, weil ein Konzern mit seinen Traumaufzeichnungen Menschen schadet. Während er in einer abstrakten 3D-Welt Abwehrsysteme ausschaltet, bahnt sich Kaf-E auf einem Gebäudeplan ihren Weg durch das Hauptquartier.\n\nEine Diskette.",
+    "en": "A cyberpunk game: dream track creator Chad hacks into a computer system because a corporation is harming people with its recorded dreams. While he disables defences in an abstract 3D world, Kaf-E makes her way through the headquarters, shown on a floor plan.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/6e/6e132fd18affa9bb1bbb910d20bcaeef75b48712.png",
+    "sstitle": "images/d3/d3c265eec7be68864a0a9f8cb6754ac62bd48a80.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

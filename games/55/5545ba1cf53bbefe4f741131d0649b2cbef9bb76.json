@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5545ba1cf53bbefe4f741131d0649b2cbef9bb76",
+  "md5": "9498493c4fe8732350246e3873294093",
+  "crc32": "a4c7597d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "libflight (8).adf"
+  ],
+  "title": "Lib Flight",
+  "year": "2026",
+  "publisher": "lionagony",
+  "developer": "lionagony",
+  "genres": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Vertikal scrollendes Ballerspiel, das aus dem Ausprobieren einer vom Automaten Pang abgeschauten Grafiktechnik entstanden ist. Es gibt zwei Stufen, die sich danach mit leicht erhöhtem Schwierigkeitsgrad wiederholen, sodass es um die höchste Punktzahl geht. Stellenweise sind mehr als 100 Farben gleichzeitig zu sehen, bei 50 Bildern pro Sekunde.\n\nEine Diskette. Läuft auf einem OCS-Amiga mit 512 KB.",
+  "texts": {
+    "de": "Vertikal scrollendes Ballerspiel, das aus dem Ausprobieren einer vom Automaten Pang abgeschauten Grafiktechnik entstanden ist. Es gibt zwei Stufen, die sich danach mit leicht erhöhtem Schwierigkeitsgrad wiederholen, sodass es um die höchste Punktzahl geht. Stellenweise sind mehr als 100 Farben gleichzeitig zu sehen, bei 50 Bildern pro Sekunde.\n\nEine Diskette. Läuft auf einem OCS-Amiga mit 512 KB.",
+    "en": "A vertically scrolling shoot 'em up that grew out of experiments with a graphics technique learned from Pang. There are two levels, which then loop at a slightly higher difficulty, so the goal is a high score. In places more than 100 colours are on screen at once, running at 50 frames per second.\n\nOne disk. Runs on an OCS Amiga with 512 KB."
+  },
+  "images": {
+    "ss": "images/a9/a905fc30a401eaca9aa1a4b9133483b5ecfb3d26.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

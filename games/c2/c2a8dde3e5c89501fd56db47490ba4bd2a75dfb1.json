@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "c2a8dde3e5c89501fd56db47490ba4bd2a75dfb1",
+  "md5": "11c408d279738cc3410dd420dcf70c54",
+  "crc32": "de12c6fa",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Projectyle.adf"
+  ],
+  "title": "Projectyle",
+  "year": "1990",
+  "publisher": "Electronic Arts",
+  "developer": "Eldritch the Cat",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-3",
+  "synopsis": "Futuristisches Ballsportspiel in der Draufsicht, das an Airhockey erinnert, allerdings mit drei statt zwei Parteien. In der Arena treibt man die Kugel mit Schlägern in die gegnerischen Tore, um Punkte zu erzielen, und verteidigt zugleich das eigene Tor.\n\nEine Diskette. Crack von Slipstream.",
+  "texts": {
+    "de": "Futuristisches Ballsportspiel in der Draufsicht, das an Airhockey erinnert, allerdings mit drei statt zwei Parteien. In der Arena treibt man die Kugel mit Schlägern in die gegnerischen Tore, um Punkte zu erzielen, und verteidigt zugleich das eigene Tor.\n\nEine Diskette. Crack von Slipstream.",
+    "en": "A futuristic ball game seen from above that resembles air hockey, but with three sides instead of two. In the arena the players use bats to drive the ball into their opponents' goals to score points while defending their own.\n\nOne disk. Crack by Slipstream."
+  },
+  "images": {
+    "sstitle": "images/8f/8f5d644ba779720f854097311b4db520ea5a5464.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

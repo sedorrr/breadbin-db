@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "1402bf08b772a866f1294d5794222f045c8a1381",
+  "md5": "9628c4d1a92fb559ce66a61d936ea2dd",
+  "crc32": "9d1e8e63",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Commando_AGA_Legacy_v1.2.adf"
+  ],
+  "title": "Commando AGA",
+  "year": "2026",
+  "publisher": "bigjim.fr",
+  "developer": "bigjim.fr",
+  "genres": [
+    "Shooter",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Amiga-Umsetzung der C64-Fassung von Commando, dem Militär-Actionspiel nach dem Automaten von Capcom. Ein einzelner Soldat kämpft sich in senkrecht scrollendem Gelände durch die feindlichen Linien und wehrt sich mit Gewehr und Granaten. Es gibt Ausgaben für AGA-Rechner und für ECS.\n\nEine Diskette. AGA; die erweiterte Ausgabe benötigt 4 MB Fast-RAM, die ECS-Ausgabe 512 KB Fast-RAM.",
+  "texts": {
+    "de": "Amiga-Umsetzung der C64-Fassung von Commando, dem Militär-Actionspiel nach dem Automaten von Capcom. Ein einzelner Soldat kämpft sich in senkrecht scrollendem Gelände durch die feindlichen Linien und wehrt sich mit Gewehr und Granaten. Es gibt Ausgaben für AGA-Rechner und für ECS.\n\nEine Diskette. AGA; die erweiterte Ausgabe benötigt 4 MB Fast-RAM, die ECS-Ausgabe 512 KB Fast-RAM.",
+    "en": "An Amiga adaptation of the C64 version of Commando, the military action game based on Capcom’s arcade machine. A lone soldier fights through enemy lines across vertically scrolling terrain, armed with a gun and grenades. Editions exist for AGA machines and for ECS.\n\nOne disk. AGA; the extended edition needs 4 MB fast RAM, the ECS edition 512 KB fast RAM."
+  },
+  "images": {
+    "ss": "images/3c/3c2a370557ae32e178dd11ede73983e3f3a844e7.png",
+    "sstitle": "images/07/07b9c4cf0dfb9c01e252ce5b388f77f6f8a1fa30.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

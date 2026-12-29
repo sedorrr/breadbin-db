@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "63fc2db3091dae6802ad6358d1f97adf2469ab15",
+  "md5": "66623e2d258a09bf4357689ae8d0b3c2",
+  "crc32": "f6d8ea89",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Never Mind.adf"
+  ],
+  "title": "Never Mind",
+  "year": "1989",
+  "publisher": "Psyclapse",
+  "developer": "MC Lothlorien",
+  "genres": [
+    "Puzzle"
+  ],
+  "synopsis": "Auf isometrisch dargestellten, schachbrettartigen Bauten liegen die Teile eines Bildes verstreut. Sie müssen eingesammelt und an der richtigen Stelle der Bildfläche wieder eingesetzt werden. Schachfiguren stehlen dabei Kacheln, manche Felder und Wege lösen sich auf, andere befördern die Figur an einen anderen Ort. Für jedes Bild gilt ein enges Zeitlimit.\n\nEine Diskette. Crack von Vision Factory.",
+  "texts": {
+    "de": "Auf isometrisch dargestellten, schachbrettartigen Bauten liegen die Teile eines Bildes verstreut. Sie müssen eingesammelt und an der richtigen Stelle der Bildfläche wieder eingesetzt werden. Schachfiguren stehlen dabei Kacheln, manche Felder und Wege lösen sich auf, andere befördern die Figur an einen anderen Ort. Für jedes Bild gilt ein enges Zeitlimit.\n\nEine Diskette. Crack von Vision Factory.",
+    "en": "The pieces of a picture lie scattered across chequered structures shown in isometric view. They have to be collected and put back in the right place on the picture surface. Chess pieces steal tiles along the way, some squares and causeways dissolve, and others transport the character elsewhere. Every picture has a tight time limit.\n\nOne disk. Crack by Vision Factory."
+  },
+  "images": {
+    "ss": "images/dd/dde788b340fd376ffe850e86463b7566aba0f021.png",
+    "sstitle": "images/f6/f67d2163420b77ff28197c5b2abb6c448f490610.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

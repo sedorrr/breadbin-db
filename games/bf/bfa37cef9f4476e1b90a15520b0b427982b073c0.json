@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "bfa37cef9f4476e1b90a15520b0b427982b073c0",
+  "md5": "a572f5eb8593934f0cfc3b25cc882bc0",
+  "crc32": "b540c8e3",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "King's Quest III - To Heir is Human.adf"
+  ],
+  "title": "King's Quest III: To Heir is Human",
+  "year": "1989",
+  "publisher": "Sierra",
+  "developer": "Sierra",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Der junge Gwydion dient dem Zauberer Manannan als Sklave und sucht in der Märchenwelt Llewdor nach einem Weg in die Freiheit und zu seiner Familie. Das Adventure wird über eingetippte Befehle gesteuert; unterwegs lauern zahlreiche Gefahren, die man umgehen muss.\n\nEine Diskette. Sprache: Englisch.",
+  "texts": {
+    "de": "Der junge Gwydion dient dem Zauberer Manannan als Sklave und sucht in der Märchenwelt Llewdor nach einem Weg in die Freiheit und zu seiner Familie. Das Adventure wird über eingetippte Befehle gesteuert; unterwegs lauern zahlreiche Gefahren, die man umgehen muss.\n\nEine Diskette. Sprache: Englisch.",
+    "en": "Young Gwydion is the slave of the wizard Manannan and searches the fairy-tale realm of Llewdor for a way to freedom and to his family. The adventure is controlled with typed commands, and numerous dangers along the way have to be avoided.\n\nOne disk. Language: English."
+  },
+  "images": {
+    "ss": "images/46/46f933188e8c4e7ef14dd6f71c6736e109235a3c.png",
+    "sstitle": "images/64/64e9eef321e9852b9c055ef337d729b2fbba5b6f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ec56b86250500099014e3048f27c5010851cfcfd",
+  "md5": "a04b4c943a1d64f37cb80d63e4a398ca",
+  "crc32": "9a5c57ae",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Phalanx.adf"
+  ],
+  "title": "Phalanx",
+  "year": "1987",
+  "publisher": "Anco",
+  "developer": "Amiga Artists",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Vertikal scrollendes Schießspiel aus der Draufsicht. Mit einem Raumschiff fliegt man über die Landschaft, schießt anfliegende Formationen und Bodenziele ab und weicht deren Geschossen aus. Die frühe Amiga-Produktion erschien bei Kingsoft bzw. Anco.\n\nEine Diskette.",
+  "texts": {
+    "de": "Vertikal scrollendes Schießspiel aus der Draufsicht. Mit einem Raumschiff fliegt man über die Landschaft, schießt anfliegende Formationen und Bodenziele ab und weicht deren Geschossen aus. Die frühe Amiga-Produktion erschien bei Kingsoft bzw. Anco.\n\nEine Diskette.",
+    "en": "A vertically scrolling shooter seen from above. A spaceship flies over the landscape, shooting down incoming formations and ground targets while dodging their fire. This early Amiga production was released by Kingsoft and Anco.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/f9/f9d818f95525353bd1a69db08b61f36bea3ce1d7.png",
+    "sstitle": "images/79/79528b61cc017917c29853d051204477e634955d.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

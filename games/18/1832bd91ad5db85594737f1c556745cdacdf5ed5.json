@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1832bd91ad5db85594737f1c556745cdacdf5ed5",
+  "md5": "5394d12acacd55e745c8f5c0d2d09700",
+  "crc32": "488d0a7a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Tetris (1987)(Spectrum HoloByte).adf",
+    "Tetris (Mirrorsoft).adf"
+  ],
+  "title": "Tetris",
+  "year": "1988",
+  "publisher": "Mirrorsoft",
+  "developer": "Mirrorsoft",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Aus vier Quadraten zusammengesetzte Steine fallen in einen Schacht und werden gedreht und verschoben, bis sie lückenlose Reihen bilden, die dann verschwinden. Reicht der Stapel bis zum oberen Rand, ist die Runde vorbei. Europäische Heimcomputerfassung des Spiels von Alexei Paschitnow.\n\nEine Diskette.\n\nEntwurf: Alexei Paschitnow",
+  "texts": {
+    "de": "Aus vier Quadraten zusammengesetzte Steine fallen in einen Schacht und werden gedreht und verschoben, bis sie lückenlose Reihen bilden, die dann verschwinden. Reicht der Stapel bis zum oberen Rand, ist die Runde vorbei. Europäische Heimcomputerfassung des Spiels von Alexei Paschitnow.\n\nEine Diskette.\n\nEntwurf: Alexei Paschitnow",
+    "en": "Pieces made of four squares fall into a well and are rotated and moved until they form complete rows, which then disappear. When the stack reaches the top the game is over. European home computer version of the game by Alexey Pajitnov.\n\nOne disk.\n\nDesign: Alexey Pajitnov"
+  },
+  "images": {
+    "ss": "images/f9/f9a6da5335b7e45103dc120902e7a0beced3c750.png",
+    "sstitle": "images/e3/e3e88784362807cf5a1f8fd296ee5996c5058b60.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

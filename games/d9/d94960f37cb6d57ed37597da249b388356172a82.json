@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d94960f37cb6d57ed37597da249b388356172a82",
+  "md5": "426b1873a3010d09aeb0eb8446a49dec",
+  "crc32": "e1c9454d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Felix.adf"
+  ],
+  "title": "Fix-It Felix Jr.",
+  "year": "2026",
+  "publisher": "Broken Bytes",
+  "developer": "Antonio Savona",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Amiga-Fassung des Automatenspiels aus „Ralph reichts“: Ralph schleudert Ziegel vom Dach, und Handwerker Felix klettert am Haus herum, um mit seinem goldenen Hammer alle Fenster zu reparieren. Dabei weicht er Trümmern und Vögeln aus; Apfelkuchen machen kurzzeitig unverwundbar.\n\nEine Diskette. 1 MB RAM (512 KB Chip plus 512 KB weiteres); Joystick oder Tastatur.\n\nCode: Antonio Savona · Grafik: Steven Day · Musik: Aldo Chiummo (Original: Saul Cross)",
+  "texts": {
+    "de": "Amiga-Fassung des Automatenspiels aus „Ralph reichts“: Ralph schleudert Ziegel vom Dach, und Handwerker Felix klettert am Haus herum, um mit seinem goldenen Hammer alle Fenster zu reparieren. Dabei weicht er Trümmern und Vögeln aus; Apfelkuchen machen kurzzeitig unverwundbar.\n\nEine Diskette. 1 MB RAM (512 KB Chip plus 512 KB weiteres); Joystick oder Tastatur.\n\nCode: Antonio Savona · Grafik: Steven Day · Musik: Aldo Chiummo (Original: Saul Cross)",
+    "en": "The Amiga version of the arcade game from “Wreck-It Ralph”: Ralph hurls bricks from the roof while handyman Felix climbs the building and repairs every window with his golden hammer. He has to dodge debris and birds, and apple pies grant brief invincibility.\n\nOne disk. 1 MB of RAM (512 KB chip plus 512 KB other); joystick or keyboard.\n\nCode: Antonio Savona · Graphics: Steven Day · Music: Aldo Chiummo (Original: Saul Cross)"
+  },
+  "images": {
+    "ss": "images/b8/b83df6ed942686b0bdc4a885e49192e9e240ad68.png",
+    "sstitle": "images/e3/e334de091ac95c4b382f0f97520f0f18d7bfd9ba.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

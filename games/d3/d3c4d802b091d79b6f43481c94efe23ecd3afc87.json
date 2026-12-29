@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d3c4d802b091d79b6f43481c94efe23ecd3afc87",
+  "md5": "12059221d57f4cc64eda2a323ecffb38",
+  "crc32": "a8c0f0b0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Airborne Ranger.adf"
+  ],
+  "title": "Airborne Ranger",
+  "year": "1989",
+  "publisher": "MicroProse",
+  "developer": "Imagitec",
+  "genres": [
+    "Action",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Als Elitesoldat springt man mit dem Fallschirm hinter feindlichen Linien ab, bewaffnet mit Maschinengewehr und Handgranaten. In einem frei scrollenden Gelände läuft, geht oder robbt man, nutzt Bäume, Büsche und Senken als Deckung und erfüllt Aufträge wie das Befreien von Geiseln.\n\nEine Diskette. Fassung mit Trainer von Tristar: Leben und Waffen.",
+  "texts": {
+    "de": "Als Elitesoldat springt man mit dem Fallschirm hinter feindlichen Linien ab, bewaffnet mit Maschinengewehr und Handgranaten. In einem frei scrollenden Gelände läuft, geht oder robbt man, nutzt Bäume, Büsche und Senken als Deckung und erfüllt Aufträge wie das Befreien von Geiseln.\n\nEine Diskette. Fassung mit Trainer von Tristar: Leben und Waffen.",
+    "en": "As an elite soldier, the player parachutes behind enemy lines armed with a machine gun and hand grenades. In scrolling terrain one can run, walk or crawl, use trees, bushes and ravines as cover and carry out missions such as rescuing hostages.\n\nOne disk. Version with trainer by Tristar: lives and weapons."
+  },
+  "images": {
+    "sstitle": "images/b6/b64132708b92750358735401a8420b1db86eca12.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

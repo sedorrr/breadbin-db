@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "87cf9f1da4c2ce7c29b557bec6eee4884efde663",
+  "md5": "4a61c1160d9c89945cdedbc80859c4cc",
+  "crc32": "5c7e5455",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "ladybugA1200.adf"
+  ],
+  "title": "Lady Bug",
+  "year": "2026",
+  "publisher": "Amigos Retro Gaming",
+  "developer": "Boatofcar",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten Lady Bug von Universal aus dem Jahr 1981. Ein Marienkäfer sammelt in einem Labyrinth Punkte und Boni ein und weicht Insekten und Totenköpfen aus. Drehbare Tore verändern die Wege und lenken Verfolger um. Wer rechtzeitig die Buchstaben für EXTRA oder SPECIAL sammelt, erhält ein Extraleben oder eine Belohnung.\n\nEine Diskette. Für den Amiga 1200.",
+  "texts": {
+    "de": "Umsetzung des Automaten Lady Bug von Universal aus dem Jahr 1981. Ein Marienkäfer sammelt in einem Labyrinth Punkte und Boni ein und weicht Insekten und Totenköpfen aus. Drehbare Tore verändern die Wege und lenken Verfolger um. Wer rechtzeitig die Buchstaben für EXTRA oder SPECIAL sammelt, erhält ein Extraleben oder eine Belohnung.\n\nEine Diskette. Für den Amiga 1200.",
+    "en": "A conversion of Universal’s 1981 arcade game Lady Bug. A ladybird collects dots and bonuses in a maze while avoiding enemy insects and skulls. Rotating gates change the paths and redirect pursuers. Collecting the letters of EXTRA or SPECIAL at the right time earns an extra life or an extra credit.\n\nOne disk. For the Amiga 1200."
+  },
+  "images": {
+    "ss": "images/25/252e753189328c1d22b8d0c8e3da1cab5039f21d.png",
+    "sstitle": "images/71/718c7a128b2d4340b785b6e3cda64eed2798d7c2.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

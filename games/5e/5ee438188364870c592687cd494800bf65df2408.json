@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5ee438188364870c592687cd494800bf65df2408",
+  "md5": "544ce2e4fbf3f8bc383b75afbd8d3ce5",
+  "crc32": "00270c70",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Wings of Fury.adf"
+  ],
+  "title": "Wings of Fury",
+  "year": "1990",
+  "publisher": "Broderbund",
+  "developer": "Broderbund",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Vom Flugzeugträger USS Wasp aus startet man im Zweiten Weltkrieg mit einer F6F Hellcat zu Einsätzen im Pazifik. In der Seitenansicht bekämpft man Inselstellungen, Schiffe und Flugzeuge mit Bordwaffen, Bomben, Raketen und Torpedos und muss danach wieder auf dem Deck landen.\n\nEine Diskette. Crack von Adept mit Trainer (+2): Leben und Bomben.\n\nEntwurf: Steve Waldo (Apple II)",
+  "texts": {
+    "de": "Vom Flugzeugträger USS Wasp aus startet man im Zweiten Weltkrieg mit einer F6F Hellcat zu Einsätzen im Pazifik. In der Seitenansicht bekämpft man Inselstellungen, Schiffe und Flugzeuge mit Bordwaffen, Bomben, Raketen und Torpedos und muss danach wieder auf dem Deck landen.\n\nEine Diskette. Crack von Adept mit Trainer (+2): Leben und Bomben.\n\nEntwurf: Steve Waldo (Apple II)",
+    "en": "In the Second World War you take off from the aircraft carrier USS Wasp in an F6F Hellcat for missions in the Pacific. Seen from the side, you attack island positions, ships and aircraft with guns, bombs, rockets and torpedoes and then have to land on the deck again.\n\nOne disk. Crack by Adept with trainer (+2): lives and bombs.\n\nDesign: Steve Waldo (Apple II)"
+  },
+  "images": {
+    "ss": "images/f5/f5b5e73a38d147a01e3fbcf32ef0d7b3698a08c2.png",
+    "sstitle": "images/36/367ca00c59cba5fff719d1a6345b7b178d3ddc80.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

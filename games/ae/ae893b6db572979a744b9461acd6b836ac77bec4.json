@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ae893b6db572979a744b9461acd6b836ac77bec4",
+  "md5": "44cfd3dc3fa096f6a3240b24151a50a3",
+  "crc32": "34372deb",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "xahball.adf"
+  ],
+  "title": "Xahball",
+  "year": "2026",
+  "publisher": "Mirq",
+  "developer": "mirq",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-6",
+  "synopsis": "Fußball im Stil von HaxBall: Auf einem einzigen Bildschirm schieben runde Spielerscheiben den Ball über einen Platz mit abgerundeten Ecken und treffen auch den Pfosten. Gespielt wird 1 gegen 1 bis 3 gegen 3 mit bis zu sechs Personen an einem Amiga, freie Plätze übernimmt der Computer. Zwölf Nationalmannschaften stehen zur Wahl.\n\nEine Diskette. Benötigt 1 MB RAM; mehr als vier Joystick-Spieler über Parallelport-Adapter und Tastatur.",
+  "texts": {
+    "de": "Fußball im Stil von HaxBall: Auf einem einzigen Bildschirm schieben runde Spielerscheiben den Ball über einen Platz mit abgerundeten Ecken und treffen auch den Pfosten. Gespielt wird 1 gegen 1 bis 3 gegen 3 mit bis zu sechs Personen an einem Amiga, freie Plätze übernimmt der Computer. Zwölf Nationalmannschaften stehen zur Wahl.\n\nEine Diskette. Benötigt 1 MB RAM; mehr als vier Joystick-Spieler über Parallelport-Adapter und Tastatur.",
+    "en": "Football in the style of HaxBall: on a single screen, disc-shaped players push the ball around a pitch with rounded corners, with shots pinging off the posts. Matches range from 1 v 1 to 3 v 3 with up to six people on one Amiga, and the computer fills empty slots. Twelve national teams are available.\n\nOne disk. Requires 1 MB RAM; extra joysticks via parallel-port adapter, plus keyboard players."
+  },
+  "images": {
+    "ss": "images/52/525022c77fb8f424a3f03c352a4c523a12c6b894.png",
+    "sstitle": "images/4b/4b883ca780f1c6e82b9147c1efaf391b78396d07.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2131e3231715ae1ea9a30b38ff2caa04b3c2dee0",
+  "md5": "a512217d879fee9539b262254776c6bf",
+  "crc32": "8823cee6",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Corruption.adf"
+  ],
+  "title": "Corruption",
+  "year": "1988",
+  "publisher": "Rainbird",
+  "developer": "Magnetic Scrolls",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure mit Standbildern im Londoner Finanzviertel: Kaum zum Teilhaber eines Börsenhauses befördert, gerät die Hauptfigur in ein Netz aus Intrigen und soll für krumme Geschäfte büßen. Gespräche, genaue Beobachtung und das richtige Timing führen zur Aufklärung.\n\nEine Diskette. Englischsprachig.",
+  "texts": {
+    "de": "Textadventure mit Standbildern im Londoner Finanzviertel: Kaum zum Teilhaber eines Börsenhauses befördert, gerät die Hauptfigur in ein Netz aus Intrigen und soll für krumme Geschäfte büßen. Gespräche, genaue Beobachtung und das richtige Timing führen zur Aufklärung.\n\nEine Diskette. Englischsprachig.",
+    "en": "A text adventure with still pictures set in London's financial district: barely promoted to partner at a stockbroking firm, the protagonist is caught in a web of intrigue and is meant to take the blame for crooked deals. Conversations, close observation and good timing lead to the truth.\n\nOne disk. In English."
+  },
+  "images": {
+    "ss": "images/fc/fcf7b133d2d326b51ea67e8a7f7f2b01f69408dc.png",
+    "sstitle": "images/5e/5e8ac8f0d6c886b74d6a5570030b5df432e5fc0f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

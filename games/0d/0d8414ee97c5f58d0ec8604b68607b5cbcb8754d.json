@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0d8414ee97c5f58d0ec8604b68607b5cbcb8754d",
+  "md5": "d7b241848d9235845d3c62215448c896",
+  "crc32": "15248a5f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "VoidStrike_Disk2.adf"
+  ],
+  "title": "Voidstrike",
+  "year": "2026",
+  "publisher": "Nelix",
+  "developer": "Nelix",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Vertikal scrollendes Shoot 'em Up, Portierung der Android-Fassung. Durch vier Welten mit je fünf Leveln geht es einen gewundenen Kanal hinauf, am Ende jeder Welt wartet ein Mutterschiff. Abschussketten bringen Punkte, Missionen Münzen für Verbesserungen an Kanone, Panzerung und Schilden, die beim Verlust eines Schiffs verfallen. Danach beginnt es schwerer von vorn.\n\nVier Disketten. Amiga 1200 (AGA) mit Kickstart 3.x und 2 MB Chip-RAM; Fast-RAM optional, für WHDLoad mindestens 4 MB.",
+  "texts": {
+    "de": "Vertikal scrollendes Shoot 'em Up, Portierung der Android-Fassung. Durch vier Welten mit je fünf Leveln geht es einen gewundenen Kanal hinauf, am Ende jeder Welt wartet ein Mutterschiff. Abschussketten bringen Punkte, Missionen Münzen für Verbesserungen an Kanone, Panzerung und Schilden, die beim Verlust eines Schiffs verfallen. Danach beginnt es schwerer von vorn.\n\nVier Disketten. Amiga 1200 (AGA) mit Kickstart 3.x und 2 MB Chip-RAM; Fast-RAM optional, für WHDLoad mindestens 4 MB.",
+    "en": "A vertically scrolling shoot 'em up, a port of the Android version. It leads up a winding channel through four worlds of five levels, each ending with a mothership. Kill chains add points, missions earn coins for upgrades to cannon, armour and shields, which are lost with a ship. After the last world the game loops, tougher each time.\n\nFour disks. Amiga 1200 (AGA) with Kickstart 3.x and 2 MB chip RAM; fast RAM optional, WHDLoad needs at least 4 MB."
+  },
+  "images": {
+    "ss": "images/3c/3c14c34b703d8a6bc3c51b8092ab59f445a3b4cd.png",
+    "sstitle": "images/b8/b82b51ce0cfaff46e1a6f3a921b6f92d90cb4ff6.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

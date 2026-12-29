@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "df1d39fa6e1ecc8d0ff68ed1dab5cbf7bdfa87f6",
+  "md5": "07abac58ef2cd5636997c4edc24e3a88",
+  "crc32": "88b173fb",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Starwinder Disk 10 of 15.adf"
+  ],
+  "title": "Starwinder",
+  "year": "2026",
+  "publisher": "Neil Ericson",
+  "developer": "Neil Ericson",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1-2",
+  "synopsis": "Vertikal scrollender Shooter: Eine Kampagne führt durch 7 von 14 Welten, die bei jedem Spiel neu ausgelost werden, mit Zwischengegnern und einem mehrteiligen Endboss. Kettenabschüsse erhöhen den Multiplikator; zwei Spieler fliegen abwechselnd oder gemeinsam, dazu gibt es Boss Rush und Training.\n\n15 Disketten. Fassungen für OCS/ECS (1 MB RAM) und AGA (2 MB Chip-RAM, auch CD32); festplatteninstallierbar.\n\nCode: Neil Ericson",
+  "texts": {
+    "de": "Vertikal scrollender Shooter: Eine Kampagne führt durch 7 von 14 Welten, die bei jedem Spiel neu ausgelost werden, mit Zwischengegnern und einem mehrteiligen Endboss. Kettenabschüsse erhöhen den Multiplikator; zwei Spieler fliegen abwechselnd oder gemeinsam, dazu gibt es Boss Rush und Training.\n\n15 Disketten. Fassungen für OCS/ECS (1 MB RAM) und AGA (2 MB Chip-RAM, auch CD32); festplatteninstallierbar.\n\nCode: Neil Ericson",
+    "en": "A vertically scrolling shoot 'em up: a campaign leads through 7 of 14 worlds, drawn anew each game, with mini bosses and a multi-part final boss. Kill chains raise the multiplier; two players take turns or fly together, and there are Boss Rush and Practice modes.\n\n15 disks. Versions for OCS/ECS (1 MB RAM) and AGA (2 MB chip RAM, also CD32); hard disk installable.\n\nCode: Neil Ericson"
+  },
+  "images": {
+    "sstitle": "images/14/149bf99207b222889ee726e75e92725db8b62843.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

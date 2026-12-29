@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "dfa3f56b62e52f5415fc190a9091a3d332b2e3aa",
+  "md5": "cb2e761c37e5e63ba5d2642f7090afd9",
+  "crc32": "d39e6969",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Fates Hand Amiga v1.1.adf"
+  ],
+  "title": "Fate's Hand",
+  "year": "2026",
+  "publisher": "vcastro99",
+  "developer": "vcastro99",
+  "genres": [
+    "Kartenspiele",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Fantasy-Deckbau mit rundenbasierten Kämpfen: Über 40 Stufen stellt man sich ein Kartendeck zusammen, wählt Belohnungen, besucht Händler und Lagerplätze und erlebt zufällige Begegnungen, bis im Dunklen Tempel der Erzlich Malakor wartet. Amiga-Fassung des C64-Spiels Fate's Hand 64.\n\nEine Diskette.",
+  "texts": {
+    "de": "Fantasy-Deckbau mit rundenbasierten Kämpfen: Über 40 Stufen stellt man sich ein Kartendeck zusammen, wählt Belohnungen, besucht Händler und Lagerplätze und erlebt zufällige Begegnungen, bis im Dunklen Tempel der Erzlich Malakor wartet. Amiga-Fassung des C64-Spiels Fate's Hand 64.\n\nEine Diskette.",
+    "en": "A fantasy deck-building game with turn-based combat: over 40 stages the player assembles a deck, picks rewards, visits merchants and campsites and meets random encounters until facing the Arch-Lich Malakor in the Dark Temple. It is the Amiga version of the C64 game Fate's Hand 64.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/a0/a070ce48845930e5fa30769dcb67ef4e87fd6a3b.png",
+    "sstitle": "images/2f/2fe82f915f998fe9dbbcf58a817a5dfe1e4699df.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

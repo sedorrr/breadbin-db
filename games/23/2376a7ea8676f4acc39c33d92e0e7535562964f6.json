@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2376a7ea8676f4acc39c33d92e0e7535562964f6",
+  "md5": "644a2e87601359706bc33b58f72ad212",
+  "crc32": "03231297",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Switchblade.adf"
+  ],
+  "title": "Switchblade",
+  "year": "1989",
+  "publisher": "Gremlin Graphics",
+  "developer": "Core Design",
+  "genres": [
+    "Plattform",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Hiro, der Letzte im Kampf gegen Havok, sucht in einer unterirdischen Welt die Bruchstücke der zersplitterten Klinge Fireblade. Er läuft, springt, schlägt und schießt sich durch verzweigte Gänge, deren Räume erst beim Betreten sichtbar werden.\n\nEine Diskette. Fassung mit Trainer von Phantasie.\n\nCode: Simon Phipps · Musik: Ben Daglish",
+  "texts": {
+    "de": "Hiro, der Letzte im Kampf gegen Havok, sucht in einer unterirdischen Welt die Bruchstücke der zersplitterten Klinge Fireblade. Er läuft, springt, schlägt und schießt sich durch verzweigte Gänge, deren Räume erst beim Betreten sichtbar werden.\n\nEine Diskette. Fassung mit Trainer von Phantasie.\n\nCode: Simon Phipps · Musik: Ben Daglish",
+    "en": "Hiro sets out against Havok and searches an underground world for the pieces of the shattered Fireblade. He runs, jumps, punches and shoots his way through branching passages whose chambers only become visible once he enters them.\n\nOne disk. Version with trainer by Phantasie.\n\nCode: Simon Phipps · Music: Ben Daglish"
+  },
+  "images": {
+    "ss": "images/16/16343db3b59f9698e9245c445774025658e379cd.png",
+    "sstitle": "images/3c/3c2e4e152842b4b9e2fc581e05f5fbbd96ace2c1.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

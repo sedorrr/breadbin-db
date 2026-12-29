@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "90f6e5244f4cd932f7a1385a2a3abc5ac4cfe654",
+  "md5": "f747614a47af530fe536e5f187b14d1e",
+  "crc32": "4d5e4890",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "DigDug 1.5.adf"
+  ],
+  "title": "Dig Dug",
+  "year": "2026",
+  "publisher": "TjLaZer",
+  "developer": "TjLaZer",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung von Namcos Automaten Dig Dug (1982). Man gräbt Gänge durch die Erde und schaltet Pookas und feuerspeiende Fygars mit der Harpune aus, indem man sie aufpumpt, oder lässt Felsen auf sie fallen. Grafik, Rundenaufbau, Musik und Bonusgemüse entsprechen dem Automaten; die fünf besten Ergebnisse werden in einer Tabelle geführt.\n\nEine Diskette. Läuft mit 512 KB Chip-RAM ab Kickstart 1.2, PAL und NTSC.\n\nCode: TjLaZer",
+  "texts": {
+    "de": "Umsetzung von Namcos Automaten Dig Dug (1982). Man gräbt Gänge durch die Erde und schaltet Pookas und feuerspeiende Fygars mit der Harpune aus, indem man sie aufpumpt, oder lässt Felsen auf sie fallen. Grafik, Rundenaufbau, Musik und Bonusgemüse entsprechen dem Automaten; die fünf besten Ergebnisse werden in einer Tabelle geführt.\n\nEine Diskette. Läuft mit 512 KB Chip-RAM ab Kickstart 1.2, PAL und NTSC.\n\nCode: TjLaZer",
+    "en": "A conversion of Namco's arcade game Dig Dug (1982). The player digs tunnels and takes out Pookas and fire-breathing Fygars by harpooning and inflating them, or drops rocks on them. Graphics, round layouts, music and bonus vegetables follow the arcade; the five best scores are kept in a table.\n\nOne disk. Runs with 512 KB chip RAM from Kickstart 1.2, PAL and NTSC.\n\nCode: TjLaZer"
+  },
+  "images": {
+    "ss": "images/6a/6a4d90136a38ff6c740d408c61909633d5d69dbf.png",
+    "sstitle": "images/fe/fe1a42f679012b4e78284f1041e1cab0d54daf0b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

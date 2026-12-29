@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "898229641b07af5a94e5da2768333e22248c5c73",
+  "md5": "7f3ae9235869be53b23e7a6df19b576d",
+  "crc32": "efd5c685",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Toobin'.adf"
+  ],
+  "title": "Toobin'",
+  "year": "1990",
+  "publisher": "Domark",
+  "developer": "Teque",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten von Atari Games. Biff und Jet treiben auf Gummireifen Flüsse hinab, drehen den Reifen und paddeln um Hindernisse, fahren für Punkte durch Tore und wehren Krokodile und Angler mit einem begrenzten Vorrat an Dosen ab.\n\nEine Diskette. Fassung mit Trainer von Supreme: Leben und Munition.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Atari Games. Biff und Jet treiben auf Gummireifen Flüsse hinab, drehen den Reifen und paddeln um Hindernisse, fahren für Punkte durch Tore und wehren Krokodile und Angler mit einem begrenzten Vorrat an Dosen ab.\n\nEine Diskette. Fassung mit Trainer von Supreme: Leben und Munition.",
+    "en": "A conversion of Atari Games' arcade machine. Biff and Jet float down rivers on inner tubes, turning and paddling around obstacles, passing through gates for points and fending off crocodiles and fishermen with a limited supply of cans.\n\nOne disk. Version with trainer by Supreme: lives and ammo."
+  },
+  "images": {
+    "ss": "images/25/25a735570c5954256ae5466dc30123aaad1d25a0.png",
+    "sstitle": "images/c6/c6a1013203fca46fd2666801890a9040a08d16e7.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

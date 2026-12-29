@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ff7a3be837b7632c0475cde0516e46eadecab680",
+  "md5": "5ed89b8cfa74dd9b6515b564add77ccf",
+  "crc32": "21004a81",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Star Trash.adf"
+  ],
+  "title": "StarTrash",
+  "year": "1990",
+  "publisher": "Rainbow Arts",
+  "developer": "Tommy Software",
+  "genres": [
+    "Geschicklichkeit",
+    "Plattform"
+  ],
+  "players": "1-4",
+  "synopsis": "Eine Kugel klettert auf Berge aus Treppen und Schrägen, die in isometrischer Ansicht vor einem Sternenhimmel stehen. In den Levels sind verlorene Gegenstände einzusammeln, Geld und andere Fundstücke bringen Punkte. Ein Loch oder die Berührung mit einem Gegner kostet ein Leben. Bis zu vier Personen spielen abwechselnd.\n\nEine Diskette.",
+  "texts": {
+    "de": "Eine Kugel klettert auf Berge aus Treppen und Schrägen, die in isometrischer Ansicht vor einem Sternenhimmel stehen. In den Levels sind verlorene Gegenstände einzusammeln, Geld und andere Fundstücke bringen Punkte. Ein Loch oder die Berührung mit einem Gegner kostet ein Leben. Bis zu vier Personen spielen abwechselnd.\n\nEine Diskette.",
+    "en": "A ball climbs mountains made of steps and slopes, shown in an isometric view against a starry sky. Lost objects have to be collected in the levels, while money and other finds earn points. Falling into a hole or touching an enemy costs a life. Up to four people take turns.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/d0/d0c4e0d6ea7087fea29b08934a5fbf1da3ee4196.png",
+    "sstitle": "images/03/03dc50716c37dcb5f7988d1f53cf060c3a90bcd9.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "cfb876251c69e22d10a31e47eef84bab867332fd",
+  "md5": "7452d4d7387150d2e4be6f9586306405",
+  "crc32": "423a5872",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Pioneer Plague, The.adf"
+  ],
+  "title": "The Pioneer Plague",
+  "year": "1988",
+  "publisher": "Mandarin Software",
+  "developer": "Bill Williams",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Eine außer Kontrolle geratene Seuche, die eigentlich Planeten für Siedler begrünen sollte, vernichtet nun alles Leben im Sternhaufen Starion. Man fliegt Planet für Planet an und zerstört die Kapseln, aus denen sie schlüpft, während Schutzroboter schießen. Die Angriffsbahnen zweier Sonden lassen sich selbst festlegen. Die Grafik nutzt den HAM-Modus des Amiga mit sehr vielen Farben.\n\nEine Diskette.\n\nDesign und Code: Bill Williams",
+  "texts": {
+    "de": "Eine außer Kontrolle geratene Seuche, die eigentlich Planeten für Siedler begrünen sollte, vernichtet nun alles Leben im Sternhaufen Starion. Man fliegt Planet für Planet an und zerstört die Kapseln, aus denen sie schlüpft, während Schutzroboter schießen. Die Angriffsbahnen zweier Sonden lassen sich selbst festlegen. Die Grafik nutzt den HAM-Modus des Amiga mit sehr vielen Farben.\n\nEine Diskette.\n\nDesign und Code: Bill Williams",
+    "en": "A runaway plague, originally meant to turn planets green for settlers, is now destroying all life in the Starion Cluster. The player flies from planet to planet, destroying the pods it hatches from while protection robots fire back. The attack paths of two probes can be programmed. The graphics use the Amiga's HAM mode with its very large number of colours.\n\nOne disk.\n\nDesign and code: Bill Williams"
+  },
+  "images": {
+    "ss": "images/5b/5b1b7022cdea8088bf2b78c3425b69710c66367d.png",
+    "sstitle": "images/b0/b0860e60f03c931d38840ab680aa2418f057807d.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

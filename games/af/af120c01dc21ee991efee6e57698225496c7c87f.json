@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "af120c01dc21ee991efee6e57698225496c7c87f",
+  "md5": "7c1a86d233240a181c4bd2d84d4fb785",
+  "crc32": "9799e8a4",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Vindicators.adf"
+  ],
+  "title": "Vindicators",
+  "year": "1989",
+  "publisher": "Domark",
+  "developer": "Consult Computers",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten von Tengen. Mit einem Panzer dringt man in 14 Raumstationen ein, schießt auf feindliche Panzer und Geschütze und sucht den Ausgang. Der Treibstoff ist knapp und muss unterwegs aufgefüllt werden. Gesammelte Sterne lassen sich zwischen den Abschnitten gegen mehr Tempo, Reichweite, Schilde oder Bomben tauschen.\n\nEine Diskette. Crack von Oracle.\n\nCode: Neil Harding · Grafik: Tengen, David Price und Dave Howcroft · Musik: Dave Kelly",
+  "texts": {
+    "de": "Umsetzung des Automaten von Tengen. Mit einem Panzer dringt man in 14 Raumstationen ein, schießt auf feindliche Panzer und Geschütze und sucht den Ausgang. Der Treibstoff ist knapp und muss unterwegs aufgefüllt werden. Gesammelte Sterne lassen sich zwischen den Abschnitten gegen mehr Tempo, Reichweite, Schilde oder Bomben tauschen.\n\nEine Diskette. Crack von Oracle.\n\nCode: Neil Harding · Grafik: Tengen, David Price und Dave Howcroft · Musik: Dave Kelly",
+    "en": "A conversion of the Tengen arcade game. Driving a tank, the player enters 14 space stations, shoots at enemy tanks and gun turrets and looks for the exit. Fuel is scarce and has to be topped up along the way. Stars collected can be exchanged between sections for more speed, range, shields or bombs.\n\nOne disk. Crack by Oracle.\n\nCode: Neil Harding · Graphics: Tengen, David Price and Dave Howcroft · Music: Dave Kelly"
+  },
+  "images": {
+    "ss": "images/6f/6fb4f456c49371b453887ee9c096fe3a41df1b9a.png",
+    "sstitle": "images/89/892e003f5ce8122a0abab27bef82089188329fcb.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

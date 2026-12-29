@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "e11cba90bbf5f4b9fe1674a93f7faa39bba06ffd",
+  "md5": "336a1159bdb581cf584b462487723e34",
+  "crc32": "7d4bda81",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "TheHobbit_AGA_v1.1_disk5.adf"
+  ],
+  "title": "The Hobbit – AGA Enhanced Edition",
+  "year": "2026",
+  "publisher": "thall72",
+  "developer": "thall72",
+  "genres": [
+    "Abenteuer / Text",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Textabenteuers The Hobbit von Melbourne House (1982) für den Amiga, aus der MSX-Fassung in 68000-Code übertragen. Parser, Rätsel und die eigenständig handelnden Figuren bleiben erhalten; neu sind über 60 Bilder. Wahlweise lassen sich die C64-Bilder von 1985 anzeigen, dazu erklingt die Musik jener Fassung. Spielstände werden auf Diskette gesichert.\n\n7 Disketten. Benötigt einen AGA-Rechner (Amiga 1200); Texte auf Englisch, WHDLoad-Fassung für die Festplatte.\n\nCode: thall72 (Umsetzung) · Musik: Neil Brennan",
+  "texts": {
+    "de": "Umsetzung des Textabenteuers The Hobbit von Melbourne House (1982) für den Amiga, aus der MSX-Fassung in 68000-Code übertragen. Parser, Rätsel und die eigenständig handelnden Figuren bleiben erhalten; neu sind über 60 Bilder. Wahlweise lassen sich die C64-Bilder von 1985 anzeigen, dazu erklingt die Musik jener Fassung. Spielstände werden auf Diskette gesichert.\n\n7 Disketten. Benötigt einen AGA-Rechner (Amiga 1200); Texte auf Englisch, WHDLoad-Fassung für die Festplatte.\n\nCode: thall72 (Umsetzung) · Musik: Neil Brennan",
+    "en": "A conversion of Melbourne House's text adventure The Hobbit (1982) to the Amiga, ported from the MSX version to 68000 code. Parser, puzzles and the independently acting characters remain; over 60 pictures are new. The 1985 C64 pictures can be selected instead, accompanied by that version's music. Games are saved to disk.\n\n7 disks. Requires an AGA machine (Amiga 1200); English text, WHDLoad version for hard disks.\n\nCode: thall72 (Umsetzung) · Music: Neil Brennan"
+  },
+  "images": {
+    "ss": "images/1a/1a0115f3d88ec804e6cd3fd9cc79fe5103ea7351.png",
+    "sstitle": "images/96/96518bebfa89b9faa654cad3bd8b86a799a3ab60.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

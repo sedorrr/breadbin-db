@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "47b7ea03c090e4a23f6f510943bdd986b8c6c000",
+  "md5": "82454c25b12d0d8d4e767cf57634791f",
+  "crc32": "c9be5876",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Deuce.adf"
+  ],
+  "title": "Deuce Ex Machina",
+  "year": "2026",
+  "publisher": "Alexandra Interactive",
+  "developer": "Alexandra Interactive",
+  "genres": [
+    "Sport",
+    "Action / Breakout Spiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Arcade-Tennis, gemischt mit einem Mauerbrecher: Im Jahr 2091 ersetzt eine Ziegelwand das Netz, und der letzte menschliche Spieler tritt gegen Roboter an. Schläge müssen durch Lücken in der Wand; in den Steinen stecken zehn Extras. Auf der Tour warten acht Roboter und der Chrome Champion an drei Spielorten. Auch zu zweit spielbar.\n\nEine Diskette. Benötigt 1 MB RAM; zusätzlich gibt es eine AGA-Fassung für den Amiga 1200.",
+  "texts": {
+    "de": "Arcade-Tennis, gemischt mit einem Mauerbrecher: Im Jahr 2091 ersetzt eine Ziegelwand das Netz, und der letzte menschliche Spieler tritt gegen Roboter an. Schläge müssen durch Lücken in der Wand; in den Steinen stecken zehn Extras. Auf der Tour warten acht Roboter und der Chrome Champion an drei Spielorten. Auch zu zweit spielbar.\n\nEine Diskette. Benötigt 1 MB RAM; zusätzlich gibt es eine AGA-Fassung für den Amiga 1200.",
+    "en": "Arcade tennis crossed with a brick-breaker: in 2091 a wall of bricks has replaced the net, and the last human player takes on the robots. Shots have to pass through gaps in the wall, and ten power-ups hide in the bricks. The tour pits the player against eight robots and the Chrome Champion across three venues. Two can also play.\n\nOne disk. Requires 1 MB RAM; there is also an AGA version for the Amiga 1200."
+  },
+  "images": {
+    "ss": "images/88/88209bd3bdd5bfb78a8ad60dc854f4407f10394a.png",
+    "sstitle": "images/04/049d1cbcd448ca8a18c062dd2928e74d98fb6001.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

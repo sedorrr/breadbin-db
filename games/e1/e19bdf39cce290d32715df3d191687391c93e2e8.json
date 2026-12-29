@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e19bdf39cce290d32715df3d191687391c93e2e8",
+  "md5": "0738c71f66448f20d67fac883833fc91",
+  "crc32": "89ef56a7",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Test Drive.adf"
+  ],
+  "title": "Test Drive",
+  "year": "1987",
+  "publisher": "Accolade",
+  "developer": "Distinctive Software",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Fahrspiel mit Blick aus dem Cockpit. Man wählt einen Sportwagen wie Porsche 911, Lamborghini Countach, Lotus Esprit oder Corvette und rast eine kurvige Bergstraße entlang, weicht dem Verkehr aus und versucht, der Polizei zu entkommen.\n\nEine Diskette.",
+  "texts": {
+    "de": "Fahrspiel mit Blick aus dem Cockpit. Man wählt einen Sportwagen wie Porsche 911, Lamborghini Countach, Lotus Esprit oder Corvette und rast eine kurvige Bergstraße entlang, weicht dem Verkehr aus und versucht, der Polizei zu entkommen.\n\nEine Diskette.",
+    "en": "A driving game seen from the cockpit. The player picks a sports car such as a Porsche 911, Lamborghini Countach, Lotus Esprit or Corvette and speeds along a winding mountain road, dodging traffic and trying to get away from the police.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/8c/8cd7b31af40cbe64475cf8913dd5c70722f2b55f.png",
+    "sstitle": "images/cc/cc8ed5430d4cf576737cdff7fc30e857ebfbb25f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

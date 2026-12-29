@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6fff2fe67b6d53b9d92c6324533afa34c4b49ea0",
+  "md5": "1e5c2da44f4ee0d118eb50f35dd1fa06",
+  "crc32": "65574915",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Jumping Jack'Son.adf"
+  ],
+  "title": "Jumping Jack'Son",
+  "year": "1990",
+  "publisher": "Infogrames",
+  "genres": [
+    "Puzzle",
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Jackson hüpft in der Draufsicht über ein Feld aus Platten, sammelt Schallplatten ein und legt sie auf Plattenspieler. Jede Scheibe enthält die Spur eines Instruments, sodass das Musikstück nach und nach entsteht. Drehen sich alle Platten, ist der Level geschafft. Zwei Personen spielen abwechselnd.\n\nEine Diskette. Crack von M.A.D. mit Trainer von Accumulators: Leben.\n\nCode: C. Laboureau · Amiga-Fassung: D. Petit, P. Sciro · Musik: S. Picq",
+  "texts": {
+    "de": "Jackson hüpft in der Draufsicht über ein Feld aus Platten, sammelt Schallplatten ein und legt sie auf Plattenspieler. Jede Scheibe enthält die Spur eines Instruments, sodass das Musikstück nach und nach entsteht. Drehen sich alle Platten, ist der Level geschafft. Zwei Personen spielen abwechselnd.\n\nEine Diskette. Crack von M.A.D. mit Trainer von Accumulators: Leben.\n\nCode: C. Laboureau · Amiga-Fassung: D. Petit, P. Sciro · Musik: S. Picq",
+    "en": "Seen from above, Jackson hops across a board of tiles, picks up records and places them on record players. Each disc holds the track of one instrument, so the tune builds up piece by piece. A level is complete once all records are spinning. Two players take turns.\n\nOne disk. Crack by M.A.D. with trainer by Accumulators: lives.\n\nCode: C. Laboureau · Amiga version: D. Petit, P. Sciro · Music: S. Picq"
+  },
+  "images": {
+    "ss": "images/8b/8b4fdad464e0e15b8735723af90e02b452622605.png",
+    "sstitle": "images/df/df99efe66bdec743f5393a0f1428fb7975718bcc.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

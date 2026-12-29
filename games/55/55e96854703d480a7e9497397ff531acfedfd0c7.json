@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "55e96854703d480a7e9497397ff531acfedfd0c7",
+  "md5": "4a7793ad117188f046c1e9cc00b32427",
+  "crc32": "3f10216e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "UFS_game_[no9].adf"
+  ],
+  "title": "Unidentified Flying Sprites",
+  "year": "2026",
+  "publisher": "no9",
+  "developer": "no9",
+  "genres": [
+    "Geschicklichkeit",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Man steuert ein Fluggerät durch zufällig erzeugte Hindernisfelder, sammelt alle gelben Kästen ein und weicht allem anderen aus. Sind alle eingesammelt, öffnet sich rechts das Tor zum nächsten Level. Die Schwierigkeit steigt mit jedem Level, gelegentlich gibt es ein Extraleben. Mit Shift fliegt man schneller.\n\nEine Diskette. Benötigt einen Amiga 1200; Joystick oder Pfeiltasten.\n\nCode: no9 · Grafik: no9, swt · Musik: no9",
+  "texts": {
+    "de": "Man steuert ein Fluggerät durch zufällig erzeugte Hindernisfelder, sammelt alle gelben Kästen ein und weicht allem anderen aus. Sind alle eingesammelt, öffnet sich rechts das Tor zum nächsten Level. Die Schwierigkeit steigt mit jedem Level, gelegentlich gibt es ein Extraleben. Mit Shift fliegt man schneller.\n\nEine Diskette. Benötigt einen Amiga 1200; Joystick oder Pfeiltasten.\n\nCode: no9 · Grafik: no9, swt · Musik: no9",
+    "en": "The player steers a craft through randomly generated obstacles, collects all yellow boxes and avoids everything else. Once all are collected, the gate on the right opens to the next level. Difficulty rises from level to level, with an occasional extra life. Holding Shift speeds up.\n\nOne disk. Requires an Amiga 1200; joystick or cursor keys.\n\nCode: no9 · Graphics: no9, swt · Music: no9"
+  },
+  "images": {
+    "ss": "images/e0/e061e8e06ee32215699761b420edbf554e30b879.png",
+    "sstitle": "images/e0/e08d02f69ddbabb8f4afd90be5b6f92ec410d232.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "282a9be4710cfd3a697f7b436616fc0f2d5916a0",
+  "md5": "40a8bad09065f8787794dc8816f4f10f",
+  "crc32": "13b69e37",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Gnome Ranger.adf"
+  ],
+  "title": "Gnome Ranger",
+  "year": "1987",
+  "publisher": "Rainbird",
+  "developer": "Level 9",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Die studierte Gnomin Ingrid Bottomlow wird von ihrer Familie mit einem Teleportzauber fortgeschickt und muss sich in der Wildnis zurechtfinden. Das Textadventure mit Standbildern besteht aus drei Teilen rund um Tiere, Pflanzen und Mineralien. Andere Figuren verfolgen eigene Ziele und nehmen Anweisungen entgegen, ohne ihre Hilfe sind viele Rätsel nicht lösbar. Wörter mit n beginnen im Text mit „gn“.\n\nEine Diskette. Eingabe englischer Befehle über die Tastatur.\n\nCode: Mike Austin, Nick Austin, John Jones-Steele · Grafik: Godfrey Dowson",
+  "texts": {
+    "de": "Die studierte Gnomin Ingrid Bottomlow wird von ihrer Familie mit einem Teleportzauber fortgeschickt und muss sich in der Wildnis zurechtfinden. Das Textadventure mit Standbildern besteht aus drei Teilen rund um Tiere, Pflanzen und Mineralien. Andere Figuren verfolgen eigene Ziele und nehmen Anweisungen entgegen, ohne ihre Hilfe sind viele Rätsel nicht lösbar. Wörter mit n beginnen im Text mit „gn“.\n\nEine Diskette. Eingabe englischer Befehle über die Tastatur.\n\nCode: Mike Austin, Nick Austin, John Jones-Steele · Grafik: Godfrey Dowson",
+    "en": "Ingrid Bottomlow, a gnome with a degree, is sent away by her family with a teleport spell and has to find her way in the wilderness. The text adventure with still pictures has three parts themed around animals, plants and minerals. Other characters pursue aims of their own and accept instructions, and many puzzles cannot be solved without their help. Words beginning with n are spelled with “gn” in the text.\n\nOne disk. Commands are typed in English on the keyboard.\n\nCode: Mike Austin, Nick Austin, John Jones-Steele · Graphics: Godfrey Dowson"
+  },
+  "images": {
+    "ss": "images/3e/3ecc864ec76c354820b8ab59b666833d38adae99.png",
+    "sstitle": "images/11/113ad419a14231f0c779a084453d25bc61fa731a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

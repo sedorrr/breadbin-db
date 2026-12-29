@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "f95ef733a4c90bda8437acc5507723bb1a729da7",
+  "md5": "cf22a8066bc2bfb497f7aa56030c5261",
+  "crc32": "512f75e5",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "AstralTiger.adf"
+  ],
+  "title": "Astral Tiger",
+  "year": "2026",
+  "publisher": "selectedpixels",
+  "developer": "Selected Pixels",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Horizontal scrollender Weltraum-Shooter: Gegen eine außerirdische Armada führen zehn Stufen vom Sunset Sea bis zum Flaggschiff, jede mit einem Endgegner. Eingesammelte Kristalle werden im Hangar gegen drei Schiffe, drei Waffen mit je fünf Stufen und vier Verbesserungen getauscht. Der Fortschritt lässt sich per Code wiederherstellen.\n\nEine Diskette. Benötigt 1 MB (Festplattenfassung zusätzlich Fast-RAM); CD32-Pad wird unterstützt.\n\nMusik: Teo, Chlumpie",
+  "texts": {
+    "de": "Horizontal scrollender Weltraum-Shooter: Gegen eine außerirdische Armada führen zehn Stufen vom Sunset Sea bis zum Flaggschiff, jede mit einem Endgegner. Eingesammelte Kristalle werden im Hangar gegen drei Schiffe, drei Waffen mit je fünf Stufen und vier Verbesserungen getauscht. Der Fortschritt lässt sich per Code wiederherstellen.\n\nEine Diskette. Benötigt 1 MB (Festplattenfassung zusätzlich Fast-RAM); CD32-Pad wird unterstützt.\n\nMusik: Teo, Chlumpie",
+    "en": "A horizontally scrolling space shooter: ten levels lead against an alien Armada from the Sunset Sea to its flagship, each ending with a boss. Collected crystals are spent in the hangar on three ships, three weapons with five levels each and four upgrades. Progress can be restored with a code.\n\nOne disk. Requires 1 MB (the hard disk version also fast RAM); CD32 pad supported.\n\nMusic: Teo, Chlumpie"
+  },
+  "images": {
+    "sstitle": "images/59/591e5b8b39c5e5cfa214cae6cb6c62cf6b5f39c7.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

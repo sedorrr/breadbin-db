@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "fcf4a2860744d4e181d9448332184d1e4103b424",
+  "md5": "b31bd1d72576dbd5a23ce901901c3cf6",
+  "crc32": "78946ef6",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Cabal.adf"
+  ],
+  "title": "Cabal",
+  "year": "1989",
+  "publisher": "Ocean",
+  "developer": "Ocean France",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten von TAD (Vertrieb Taito): Von hinten gesehen läuft ein Soldat am unteren Bildrand hin und her, zielt mit einem Fadenkreuz in die Tiefe und zerstört feindliche Stützpunkte. Kugeln und Granaten weicht man durch Ducken und Hechtrollen aus. Zwei Spieler kämpfen gleichzeitig.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Energie, Granaten, keine Kollision, Tasten im Spiel und Startlevel.",
+  "texts": {
+    "de": "Umsetzung des Automaten von TAD (Vertrieb Taito): Von hinten gesehen läuft ein Soldat am unteren Bildrand hin und her, zielt mit einem Fadenkreuz in die Tiefe und zerstört feindliche Stützpunkte. Kugeln und Granaten weicht man durch Ducken und Hechtrollen aus. Zwei Spieler kämpfen gleichzeitig.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Energie, Granaten, keine Kollision, Tasten im Spiel und Startlevel.",
+    "en": "A conversion of the TAD arcade game (distributed by Taito): seen from behind, a soldier runs back and forth at the bottom of the screen, aims a crosshair into the distance and destroys enemy bases. Bullets and grenades are avoided by ducking and rolling. Two players can fight at once.\n\nOne disk. Flashtro version with trainer: lives, energy, grenades, no collision, in-game keys and starting level."
+  },
+  "images": {
+    "ss": "images/43/43fe6d7c17168a595161758295e6a09526d5eff2.png",
+    "sstitle": "images/3e/3e9da27a3a248c2bac5c67800b6dd6b48bd11bfb.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

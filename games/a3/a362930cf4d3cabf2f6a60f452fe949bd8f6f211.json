@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a362930cf4d3cabf2f6a60f452fe949bd8f6f211",
+  "md5": "e272bde71ac82c569a45d62c1ce81fc9",
+  "crc32": "6c4616b6",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "MVT_Chess_OCS_ECS_1MB.adf"
+  ],
+  "title": "MVT Chess",
+  "year": "2026",
+  "publisher": "Mjnurney",
+  "developer": "Mjnurney",
+  "genres": [
+    "Brettspiele",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Schachspiel für Amigas mit OCS- und ECS-Chipsatz. Es handelt sich um eine Portierung eines zuvor für den AGA-Chipsatz erschienenen Schachprogramms, angepasst an Rechner mit 512 KB oder 1 MB Speicher. Gespielt wird nach den bekannten Schachregeln auf dem Brett mit 64 Feldern.\n\nEine Diskette.",
+  "texts": {
+    "de": "Schachspiel für Amigas mit OCS- und ECS-Chipsatz. Es handelt sich um eine Portierung eines zuvor für den AGA-Chipsatz erschienenen Schachprogramms, angepasst an Rechner mit 512 KB oder 1 MB Speicher. Gespielt wird nach den bekannten Schachregeln auf dem Brett mit 64 Feldern.\n\nEine Diskette.",
+    "en": "A chess game for Amigas with the OCS or ECS chipset. It is a port of a chess program previously released for the AGA chipset, adapted to machines with 512 KB or 1 MB of memory. It is played by the familiar rules of chess on a board of 64 squares.\n\nOne disk."
+  },
+  "images": {
+    "sstitle": "images/9a/9ace508644e4d919b84ccb1038290f62f520ac14.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

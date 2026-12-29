@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b365255fa041a1902ff58d5fed9d777e8ad6d184",
+  "md5": "469f5032cd56cc1376f2f9ce2cf7f448",
+  "crc32": "6f1c5011",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Black Cauldron, The.adf"
+  ],
+  "title": "The Black Cauldron",
+  "year": "1987",
+  "publisher": "Sierra",
+  "developer": "Sierra",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Grafikabenteuer nach dem Disney-Film: Der Schweinehirtgehilfe Taran muss das hellseherische Schwein Hen Wen vor dem Gehörnten König schützen, der mit dessen Hilfe den Schwarzen Kessel finden und die Welt beherrschen will. Die Figur wird durch seitlich gezeigte Bilder gelenkt; Befehle erfolgen über Funktionstasten.\n\nEine Diskette. Englische Texte.\n\nDesign: Al Lowe",
+  "texts": {
+    "de": "Grafikabenteuer nach dem Disney-Film: Der Schweinehirtgehilfe Taran muss das hellseherische Schwein Hen Wen vor dem Gehörnten König schützen, der mit dessen Hilfe den Schwarzen Kessel finden und die Welt beherrschen will. Die Figur wird durch seitlich gezeigte Bilder gelenkt; Befehle erfolgen über Funktionstasten.\n\nEine Diskette. Englische Texte.\n\nDesign: Al Lowe",
+    "en": "A graphic adventure based on the Disney film: Taran, an assistant pig-keeper, has to protect the clairvoyant pig Hen Wen from the Horned King, who wants to use it to find the Black Cauldron and rule the world. The character walks through side-view scenes, and actions are triggered with function keys.\n\nOne disk. English text.\n\nDesign: Al Lowe"
+  },
+  "images": {
+    "ss": "images/65/6521199b431d98acde342a1ddcbf0f4717a8c4d1.png",
+    "sstitle": "images/36/36ea3053f159563b44f0dac87e08edcea2f1c9a6.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

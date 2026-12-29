@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "81bc0a96a8700569dd2a07da989568a9a2be0cab",
+  "md5": "2745680a9e609baee33625060143c823",
+  "crc32": "6f313b46",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Trinity.adf"
+  ],
+  "title": "Trinity",
+  "year": "1986",
+  "publisher": "Infocom",
+  "developer": "Infocom",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure von Brian Moriarty über die Atombombe. Kurz vor einem Raketenangriff auf London gelangt die Hauptfigur durch eine Tür an einen Ort jenseits von Raum und Zeit, von dem aus Schauplätze historischer Explosionen erreichbar sind, bis hin zum Trinity-Test in New Mexico.\n\nEine Diskette. Die Befehle werden als englischer Text eingegeben.\n\nAutor: Brian Moriarty",
+  "texts": {
+    "de": "Textadventure von Brian Moriarty über die Atombombe. Kurz vor einem Raketenangriff auf London gelangt die Hauptfigur durch eine Tür an einen Ort jenseits von Raum und Zeit, von dem aus Schauplätze historischer Explosionen erreichbar sind, bis hin zum Trinity-Test in New Mexico.\n\nEine Diskette. Die Befehle werden als englischer Text eingegeben.\n\nAutor: Brian Moriarty",
+    "en": "A text adventure by Brian Moriarty about the atomic bomb. Just before a missile strikes London, the protagonist steps through a door into a place beyond space and time, from which the sites of historical explosions can be reached, up to the Trinity test in New Mexico.\n\nOne disk. Commands are typed in English.\n\nAutor: Brian Moriarty"
+  },
+  "images": {
+    "ss": "images/72/7277d2ce22f8a86bce1aae8984c2b21d45418f81.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5119c1c94b16bf58f07a29159c3918c00a7a34bc",
+  "md5": "c80b565dd8ac52b4878a813bfd010cec",
+  "crc32": "49fd7278",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Hard Drivin'.adf"
+  ],
+  "title": "Hard Drivin'",
+  "year": "1989",
+  "publisher": "Domark",
+  "genres": [
+    "Rennen",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Fahrsimulation in ausgefüllter 3D-Grafik aus dem Cockpit: Man wählt zwischen der schnellen Rennstrecke und dem Stuntkurs mit Sprung und Looping. Durchfahrene Kontrollpunkte bringen Zusatzzeit, auf der Straße herrscht Gegenverkehr. Umsetzung des Automaten von Atari Games.\n\nEine Diskette.",
+  "texts": {
+    "de": "Fahrsimulation in ausgefüllter 3D-Grafik aus dem Cockpit: Man wählt zwischen der schnellen Rennstrecke und dem Stuntkurs mit Sprung und Looping. Durchfahrene Kontrollpunkte bringen Zusatzzeit, auf der Straße herrscht Gegenverkehr. Umsetzung des Automaten von Atari Games.\n\nEine Diskette.",
+    "en": "A driving simulation in solid 3D graphics seen from the cockpit: the choice is between the fast speed track and the stunt track with jump and loop. Passing checkpoints earns extra time, and there is oncoming traffic on the road. A conversion of the Atari Games arcade game.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/12/12c8bb5c0d88e7c1392697645f1b56dc300bfc45.png",
+    "sstitle": "images/46/468e1c5a516821406ef9b3a124a263694669c0b1.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

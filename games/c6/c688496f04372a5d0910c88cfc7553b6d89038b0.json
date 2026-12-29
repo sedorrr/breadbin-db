@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c688496f04372a5d0910c88cfc7553b6d89038b0",
+  "md5": "55494ff257bfcff0da6cf1f52b6f2562",
+  "crc32": "2ab20ea8",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "After the War.adf"
+  ],
+  "title": "After the War",
+  "year": "1989",
+  "publisher": "Dinamic Software",
+  "developer": "Dinamic Software",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Nach einem Krieg kämpft man sich in diesem seitlich scrollenden Prügelspiel durch eine verwüstete Großstadt voller feindlicher Banden. Die Gestaltung deutet auf ein New York nach dem Atomschlag hin. Mit Schlägen und Tritten räumt man die Angreifer aus dem Weg; später kommen Schusswaffen ins Spiel.\n\nEine Diskette. Fassung mit Trainer von M.A.D: Energie.",
+  "texts": {
+    "de": "Nach einem Krieg kämpft man sich in diesem seitlich scrollenden Prügelspiel durch eine verwüstete Großstadt voller feindlicher Banden. Die Gestaltung deutet auf ein New York nach dem Atomschlag hin. Mit Schlägen und Tritten räumt man die Angreifer aus dem Weg; später kommen Schusswaffen ins Spiel.\n\nEine Diskette. Fassung mit Trainer von M.A.D: Energie.",
+    "en": "After a war, the player fights through a ruined city full of hostile gangs in this side-scrolling beat 'em up. The artwork suggests a post-nuclear New York. Punches and kicks clear the attackers out of the way, and firearms come into play later.\n\nOne disk. Version with trainer by M.A.D: energy."
+  },
+  "images": {
+    "ss": "images/2f/2f51dc49a513296290331725adbefa55d7b5f767.png",
+    "sstitle": "images/0a/0a43bc0a4570381e2a720514cdb6275b4808ed37.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

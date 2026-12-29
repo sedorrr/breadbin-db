@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "190863495ffbd218a0cd638cc9698b8621728571",
+  "md5": "614aada9ebf3114cd7d7e3d4c48a0b24",
+  "crc32": "0b9a625a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Voodoo Nightmare.adf"
+  ],
+  "title": "Voodoo Nightmare",
+  "year": "1990",
+  "publisher": "Palace Software",
+  "developer": "Zippo Games",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Boots Barker trägt eine Voodoo-Maske, die ihn im afrikanischen Dschungel festhält, und sucht den Medizinmann, der ihn davon befreien kann. In isometrischer Ansicht erkundet er den Dschungel und fünf Tempel, sammelt Diamanten und löst Schiebe- und Sprungrätsel. In Läden gibt es Waffen, Dynamit und Karten zu kaufen. Tag und Nacht wechseln sich ab.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Energie, keine Kollision und Tasten im Spiel.",
+  "texts": {
+    "de": "Boots Barker trägt eine Voodoo-Maske, die ihn im afrikanischen Dschungel festhält, und sucht den Medizinmann, der ihn davon befreien kann. In isometrischer Ansicht erkundet er den Dschungel und fünf Tempel, sammelt Diamanten und löst Schiebe- und Sprungrätsel. In Läden gibt es Waffen, Dynamit und Karten zu kaufen. Tag und Nacht wechseln sich ab.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Energie, keine Kollision und Tasten im Spiel.",
+    "en": "Boots Barker wears a voodoo mask that keeps him trapped in the African jungle and looks for the medicine man who can free him from it. In an isometric view he explores the jungle and five temples, collects diamonds and solves sliding and jumping puzzles. Shops sell weapons, dynamite and maps. Day and night alternate.\n\nOne disk. Flashtro version with trainer: lives, energy, no collision and in-game keys."
+  },
+  "images": {
+    "ss": "images/c5/c57e020b76ec00612f512b1b5d14734ced953b8d.png",
+    "sstitle": "images/d1/d1a519e2b963b07cecb9d49462b46d1904b5f602.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

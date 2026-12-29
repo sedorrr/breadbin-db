@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b3cd3a916cb4371f332e0e3089f3501143e5e4e7",
+  "md5": "137b418379714bcad9d18c9a920360ac",
+  "crc32": "26d7f6ad",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Puzznic.adf"
+  ],
+  "title": "Puzznic",
+  "year": "1990",
+  "publisher": "Ocean",
+  "developer": "Software Creations",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Spielhallenautomaten von Taito. Gleichartige Blöcke werden mit einem Cursor seitlich verschoben, bis sie sich berühren und verschwinden; dabei sind Schwerkraft, bewegliche Plattformen und ein Zeitlimit zu beachten. Ein Level gilt als gelöst, wenn alle Blöcke abgeräumt sind.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Zeit, Credits und Tasten im Spiel.",
+  "texts": {
+    "de": "Umsetzung des Spielhallenautomaten von Taito. Gleichartige Blöcke werden mit einem Cursor seitlich verschoben, bis sie sich berühren und verschwinden; dabei sind Schwerkraft, bewegliche Plattformen und ein Zeitlimit zu beachten. Ein Level gilt als gelöst, wenn alle Blöcke abgeräumt sind.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Zeit, Credits und Tasten im Spiel.",
+    "en": "A conversion of Taito's arcade game. Using a cursor, the player slides matching blocks sideways until they touch and vanish, while minding gravity, moving platforms and a time limit. A level is solved once every block has been cleared.\n\nOne disk. Flashtro version with trainer: time, credits and in-game keys."
+  },
+  "images": {
+    "ss": "images/52/5237a4490f30fa8745649ae3240e23c5898beb42.png",
+    "sstitle": "images/5b/5bbaf7f084c427997d93e119e14a35e90ac852ae.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "7237d1caac1b3b550e06163042f2bfeff913e643",
+  "md5": "bdf8dffb94e452f0433b0f37e876409d",
+  "crc32": "6535de72",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Tie-Break.adf"
+  ],
+  "title": "Tie-Break",
+  "year": "1989",
+  "publisher": "Starbyte",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-16",
+  "synopsis": "Tennissimulation mit Blick von oben auf den scrollenden Platz. Die Laufwege übernimmt das Programm, beim Erreichen des Balls wird mit dem Joystick Richtung und Schlagart bestimmt, etwa Topspin, Lob oder Stoppvolley. Gespielt werden Training und Turniere, darunter die vier Grand-Slam-Veranstaltungen, der Davis Cup und das Masters, auf unterschiedlichen Belägen.\n\nEine Diskette. Crack von Scoopex.",
+  "texts": {
+    "de": "Tennissimulation mit Blick von oben auf den scrollenden Platz. Die Laufwege übernimmt das Programm, beim Erreichen des Balls wird mit dem Joystick Richtung und Schlagart bestimmt, etwa Topspin, Lob oder Stoppvolley. Gespielt werden Training und Turniere, darunter die vier Grand-Slam-Veranstaltungen, der Davis Cup und das Masters, auf unterschiedlichen Belägen.\n\nEine Diskette. Crack von Scoopex.",
+    "en": "A tennis simulation with an overhead view of the scrolling court. The program handles the running; once the player reaches the ball, the joystick decides direction and type of shot, such as topspin, lob or stop volley. There is training as well as tournament play, including the four Grand Slam events, the Davis Cup and the Masters, on various surfaces.\n\nOne disk. Crack by Scoopex."
+  },
+  "images": {
+    "ss": "images/c0/c07fcd23073a472136e58087cdaef51b929f82b0.png",
+    "sstitle": "images/7a/7adbccd3445d1a8706172aad3f0e8be9471f5df3.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

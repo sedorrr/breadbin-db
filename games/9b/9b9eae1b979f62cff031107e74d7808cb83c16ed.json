@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9b9eae1b979f62cff031107e74d7808cb83c16ed",
+  "md5": "dfab62dc3c1c0e958571fd3186ab50d9",
+  "crc32": "689c43b3",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Shadowgate.adf"
+  ],
+  "title": "Shadowgate",
+  "year": "1987",
+  "publisher": "Mindscape",
+  "developer": "ICOM Simulations",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Fantasy-Adventure mit Maussteuerung nach dem Vorbild von „Déjà Vu“. In der Burg Shadowgate sucht man den Stab der Zeitalter, um den Hexenmeister daran zu hindern, den Dämon Behemoth zu beschwören. Die Burg steckt voller Fallen, und ein falscher Schritt führt oft zum Tod.\n\nEine Diskette. Sprache: Englisch.",
+  "texts": {
+    "de": "Fantasy-Adventure mit Maussteuerung nach dem Vorbild von „Déjà Vu“. In der Burg Shadowgate sucht man den Stab der Zeitalter, um den Hexenmeister daran zu hindern, den Dämon Behemoth zu beschwören. Die Burg steckt voller Fallen, und ein falscher Schritt führt oft zum Tod.\n\nEine Diskette. Sprache: Englisch.",
+    "en": "A mouse-driven fantasy adventure in the style of “Déjà Vu”. Inside the castle of Shadowgate the hero searches for the Staff of Ages to stop the Warlock Lord from summoning the demon Behemoth. The castle is full of traps, and a single wrong step often means death.\n\nOne disk. Language: English."
+  },
+  "images": {
+    "ss": "images/de/dee958ea0b36a5fb0234a467655884fb259a3ce9.png",
+    "sstitle": "images/11/11a34da0b6c6b7526736b5510474e5fe8d329354.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

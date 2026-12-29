@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "21420cf4e576769fb87382f701da0a19e241159f",
+  "md5": "5d1f1c0ca591056e1747e4b789e60c1c",
+  "crc32": "f5912952",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Super Seymour Saves the Planet.adf"
+  ],
+  "title": "Super Seymour Saves the Planet",
+  "year": "1992",
+  "publisher": "Codemasters",
+  "developer": "Optimus Software",
+  "genres": [
+    "Plattform"
+  ],
+  "synopsis": "Die Figur Seymour fliegt als Superheld durch bildschirmgroße Level und sammelt Behälter mit Giftmüll ein, um den Planeten zu retten. Gegner verfolgen ihn dabei, und die Zeit läuft. Das Spielprinzip erinnert an den Automaten „Bomb Jack“.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Zeit und Tasten im Spiel.",
+  "texts": {
+    "de": "Die Figur Seymour fliegt als Superheld durch bildschirmgroße Level und sammelt Behälter mit Giftmüll ein, um den Planeten zu retten. Gegner verfolgen ihn dabei, und die Zeit läuft. Das Spielprinzip erinnert an den Automaten „Bomb Jack“.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Zeit und Tasten im Spiel.",
+    "en": "Seymour, now a superhero, flies around single-screen levels and collects containers of toxic waste to save the planet. Enemies chase him while the clock is running. The concept is reminiscent of the arcade game “Bomb Jack”.\n\nOne disk. Flashtro version with trainer: lives, time and in-game keys."
+  },
+  "images": {
+    "ss": "images/f6/f6b88dbc0580caebee2e3709d3bef89a5e114e5a.png",
+    "sstitle": "images/3c/3cf032abd1f8bb270365bcc41e6679f0cb9e62af.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

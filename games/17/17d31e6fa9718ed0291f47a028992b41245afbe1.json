@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "17d31e6fa9718ed0291f47a028992b41245afbe1",
+  "md5": "41d1a7a8279c6103adcd08d80eb27378",
+  "crc32": "aa1c799a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Saint Dragon.adf"
+  ],
+  "title": "Saint Dragon",
+  "year": "1990",
+  "publisher": "Storm",
+  "developer": "Random Access",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten von Jaleco. Als Cyborg-Drache kämpft man in fünf horizontal scrollenden Leveln gegen Maschinenwesen, die die Galaxis unterjocht haben. Der lange Schwanz schützt vor Geschossen, und die gesammelten Waffen bleiben auch nach einem verlorenen Leben erhalten.\n\nEine Diskette. Crack von Skid Row und Valhalla.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Jaleco. Als Cyborg-Drache kämpft man in fünf horizontal scrollenden Leveln gegen Maschinenwesen, die die Galaxis unterjocht haben. Der lange Schwanz schützt vor Geschossen, und die gesammelten Waffen bleiben auch nach einem verlorenen Leben erhalten.\n\nEine Diskette. Crack von Skid Row und Valhalla.",
+    "en": "A conversion of Jaleco's arcade game. As a cyborg dragon the player fights machine monsters that have enslaved the galaxy across five horizontally scrolling levels. The long tail shields against fire, and collected weapons are kept even after losing a life.\n\nOne disk. Crack by Skid Row and Valhalla."
+  },
+  "images": {
+    "ss": "images/45/4553c55a68094bd64f5474c5f3a3c41ef0ff6539.png",
+    "sstitle": "images/00/00a9d986b15bcf01ad008ed51afa11cc24c0436d.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

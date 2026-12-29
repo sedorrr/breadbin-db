@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "ea0d4e5489b27e974626f682b8964412a773b470",
+  "md5": "1cb3110495aaa718cacd45538a01dcdf",
+  "crc32": "87d0acfc",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "3D Galax.adf"
+  ],
+  "title": "3D Galax",
+  "year": "1989",
+  "publisher": "Gremlin",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "3D Galax überträgt das Prinzip von Space Invaders und Galaxian in die dritte Dimension. Aus dem Cockpit schießt man mit einer Laserkanone auf Wellen von Außerirdischen in Vektorgrafik mit ausgefüllten Flächen. Die Angreifer feuern nicht zurück, gefährlich sind nur Zusammenstöße mit ihnen.\n\nEine Diskette. Crack von Motion.",
+  "texts": {
+    "de": "3D Galax überträgt das Prinzip von Space Invaders und Galaxian in die dritte Dimension. Aus dem Cockpit schießt man mit einer Laserkanone auf Wellen von Außerirdischen in Vektorgrafik mit ausgefüllten Flächen. Die Angreifer feuern nicht zurück, gefährlich sind nur Zusammenstöße mit ihnen.\n\nEine Diskette. Crack von Motion.",
+    "en": "3D Galax takes the idea of Space Invaders and Galaxian into the third dimension. From a cockpit view, the player fires a laser cannon at waves of aliens drawn in flat-shaded polygons. The attackers never shoot back; the only danger is being rammed by them.\n\nOne disk. Crack by Motion."
+  },
+  "images": {
+    "ss": "images/8f/8fac1b4bfe840618c2844c97d2d7389b0e956626.png",
+    "sstitle": "images/03/03dd54069b33bcdaf1a16b69ce46abbb58095509.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

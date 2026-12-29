@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3ae26e73da8b9b26ffaff1e63cd3622f0c0d295f",
+  "md5": "b2ff13335e5a69ef154649859c7eb3e5",
+  "crc32": "f744bd8e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Hostages.adf"
+  ],
+  "title": "Hostages",
+  "year": "1988",
+  "publisher": "Infogrames",
+  "developer": "New Frontier",
+  "genres": [
+    "Action",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Terroristen halten Geiseln in einer Botschaft fest. Mit einem Spezialkommando werden zuerst Scharfschützen im Schutz der Dunkelheit in Stellung gebracht, dann seilen sich Einsatzkräfte vom Dach ab, stürmen das Gebäude und befreien die Gefangenen. Planung und Reaktion sind gefragt.\n\nEine Diskette.",
+  "texts": {
+    "de": "Terroristen halten Geiseln in einer Botschaft fest. Mit einem Spezialkommando werden zuerst Scharfschützen im Schutz der Dunkelheit in Stellung gebracht, dann seilen sich Einsatzkräfte vom Dach ab, stürmen das Gebäude und befreien die Gefangenen. Planung und Reaktion sind gefragt.\n\nEine Diskette.",
+    "en": "Terrorists are holding hostages in an embassy. Leading a special unit, the player first gets snipers into position under cover of darkness, then officers abseil from the roof, storm the building and free the captives. Planning and quick reactions are needed.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/91/91307a7ca524ae2de8e9b7389f21d3b00a975be4.png",
+    "sstitle": "images/e9/e93dd150e0e735c71b98a9166512039753b57ca9.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

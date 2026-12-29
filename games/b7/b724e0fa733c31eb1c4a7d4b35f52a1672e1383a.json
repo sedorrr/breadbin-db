@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b724e0fa733c31eb1c4a7d4b35f52a1672e1383a",
+  "md5": "8068c3433bc1c069e08f2a921bc2c7ae",
+  "crc32": "b21cef3a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Flying Shark.adf"
+  ],
+  "title": "Flying Shark",
+  "year": "1988",
+  "publisher": "Firebird",
+  "developer": "Images",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Vertikal scrollendes Shoot'em-up mit einem Doppeldecker: Man kämpft gegen Wellen von Flugzeugen, Panzern und Schiffen. Aufsammelbare Extras verstärken die Bordwaffen, und eine begrenzte Zahl Bomben räumt Teile des Bildschirms frei. Umsetzung des Automaten von Toaplan.\n\nEine Diskette. Crack von Red Sector.",
+  "texts": {
+    "de": "Vertikal scrollendes Shoot'em-up mit einem Doppeldecker: Man kämpft gegen Wellen von Flugzeugen, Panzern und Schiffen. Aufsammelbare Extras verstärken die Bordwaffen, und eine begrenzte Zahl Bomben räumt Teile des Bildschirms frei. Umsetzung des Automaten von Toaplan.\n\nEine Diskette. Crack von Red Sector.",
+    "en": "A vertically scrolling shoot 'em up with a biplane: the player battles waves of aircraft, tanks and ships. Pick-ups strengthen the guns, and a limited number of bombs clears parts of the screen. A conversion of Toaplan's arcade game.\n\nOne disk. Crack by Red Sector."
+  },
+  "images": {
+    "ss": "images/a6/a68673969e792fcac383f69a663ec113a2d56ece.png",
+    "sstitle": "images/af/af36316ad2941cf07711fb7c2a4050d44dd20075.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

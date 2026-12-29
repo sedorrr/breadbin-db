@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3166be2fc312634118ba24bbb95a719950351a34",
+  "md5": "323d996a98cec0a6df44580514cf0557",
+  "crc32": "caf93c23",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "LUMA_1.0.adf"
+  ],
+  "title": "LUMA",
+  "year": "2022",
+  "publisher": "zooperdan",
+  "developer": "zooperdan",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Puzzlespiel mit Lasern und Spiegeln: Durch Verschieben der Spiegel lenkt man die Strahlen auf Ziele derselben Farbe. Die Laser brauchen Batterien, und jedes der 128 Level erlaubt nur eine begrenzte Zahl an Zügen. Die Amiga-Fassung von zooperdan beruht auf „Luma“ von Shallan für den C64.\n\nEine Diskette.\n\nCode: zooperdan · Grafik: Simon Jameson, John Blythe · Musik: ma2e/dSr",
+  "texts": {
+    "de": "Puzzlespiel mit Lasern und Spiegeln: Durch Verschieben der Spiegel lenkt man die Strahlen auf Ziele derselben Farbe. Die Laser brauchen Batterien, und jedes der 128 Level erlaubt nur eine begrenzte Zahl an Zügen. Die Amiga-Fassung von zooperdan beruht auf „Luma“ von Shallan für den C64.\n\nEine Diskette.\n\nCode: zooperdan · Grafik: Simon Jameson, John Blythe · Musik: ma2e/dSr",
+    "en": "A puzzle game with lasers and mirrors: by moving the mirrors the player directs the beams onto targets of the same colour. The lasers need batteries, and each of the 128 levels allows only a limited number of moves. This Amiga version by zooperdan is based on Shallan's “Luma” for the C64.\n\nOne disk.\n\nCode: zooperdan · Graphics: Simon Jameson, John Blythe · Music: ma2e/dSr"
+  },
+  "images": {
+    "ss": "images/07/074d548d54fae0bf1029e63a65a12c0bed948ec9.png",
+    "sstitle": "images/20/20adbec9ac235844d7e39f4b68dc64bb7d0448ac.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

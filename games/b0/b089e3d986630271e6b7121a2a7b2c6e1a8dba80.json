@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b089e3d986630271e6b7121a2a7b2c6e1a8dba80",
+  "md5": "3489ba213ea2b14d06ede6202dc08c67",
+  "crc32": "87c9858d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Beam-Storm-v1.61.adf"
+  ],
+  "title": "Beam Storm",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Röhren-Shooter nach dem Vorbild des Automaten Tempest. Das „Claw“-Raumschiff kämpft sich in einer Art Story-Modus von Pluto aus Planet für Planet durch das Sonnensystem bis zur Sonne, mit einem Endgegner bei jedem Planeten. Die Sprüche zu Beginn der Abschnitte ergeben am Ende ein Gedicht über das Sonnensystem.\n\nEine Diskette. Läuft auf einem Amiga 500 mit 512 KB.",
+  "texts": {
+    "de": "Röhren-Shooter nach dem Vorbild des Automaten Tempest. Das „Claw“-Raumschiff kämpft sich in einer Art Story-Modus von Pluto aus Planet für Planet durch das Sonnensystem bis zur Sonne, mit einem Endgegner bei jedem Planeten. Die Sprüche zu Beginn der Abschnitte ergeben am Ende ein Gedicht über das Sonnensystem.\n\nEine Diskette. Läuft auf einem Amiga 500 mit 512 KB.",
+    "en": "A tube shooter inspired by the arcade game Tempest. In a kind of story mode the Claw ship fights its way from Pluto through the solar system, planet by planet, to the Sun, with a boss battle at every planet. The phrases shown along the way come together at the end as a poem about the solar system.\n\nOne disk. Runs on an Amiga 500 with 512 KB."
+  },
+  "images": {
+    "ss": "images/59/59bf27cd2059c9652b878f7de48669239a283550.png",
+    "sstitle": "images/05/05ca2f0e6a3df5d11c7d56c61003f62a9ea379b1.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

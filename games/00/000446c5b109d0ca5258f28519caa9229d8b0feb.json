@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "000446c5b109d0ca5258f28519caa9229d8b0feb",
+  "md5": "1df77f76602d2f3a592a8843b73ecfec",
+  "crc32": "4e84e5d3",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "millipede.adf"
+  ],
+  "title": "Millipede500",
+  "year": "2026",
+  "publisher": "RMJ & JoeJoe",
+  "developer": "RMJ",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung von Ataris Automaten Millipede von 1982, dessen 6502-Code in 68000-Code übersetzt wurde. Ein Tausendfüßler windet sich durch ein Pilzfeld, getroffene Glieder werden zu Pilzen. Spinnen, Bienen, Ohrwürmer, Käfer und Libellen greifen an, DDT-Bomben räumen die Umgebung frei. Die Automaten-Schalter sind einstellbar.\n\nEine Diskette. Steuerung mit Maus, Joystick, Tasten oder CD32-Pad; 512 KB genügen.\n\nCode: RMJ",
+  "texts": {
+    "de": "Umsetzung von Ataris Automaten Millipede von 1982, dessen 6502-Code in 68000-Code übersetzt wurde. Ein Tausendfüßler windet sich durch ein Pilzfeld, getroffene Glieder werden zu Pilzen. Spinnen, Bienen, Ohrwürmer, Käfer und Libellen greifen an, DDT-Bomben räumen die Umgebung frei. Die Automaten-Schalter sind einstellbar.\n\nEine Diskette. Steuerung mit Maus, Joystick, Tasten oder CD32-Pad; 512 KB genügen.\n\nCode: RMJ",
+    "en": "A conversion of Atari’s 1982 arcade game Millipede, with the 6502 code translated to 68000. A millipede winds down through a mushroom field, and segments that are hit turn into mushrooms. Spiders, bees, earwigs, beetles and dragonflies attack, while DDT bombs clear the surroundings. The arcade DIP switches can be set.\n\nOne disk. Controls via mouse, joystick, keys or CD32 pad; 512 KB is enough.\n\nCode: RMJ"
+  },
+  "images": {
+    "ss": "images/7d/7de43347caf1583ece867c19877f1dae04f94edc.png",
+    "sstitle": "images/17/17b4bba292083199e20ba8b623e8114871123e5c.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

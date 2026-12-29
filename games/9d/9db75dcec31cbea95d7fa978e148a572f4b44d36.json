@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9db75dcec31cbea95d7fa978e148a572f4b44d36",
+  "md5": "2a3fed4968eb18a1fffa04f54d3e3c74",
+  "crc32": "fb3f2218",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "SillyCricket.adf"
+  ],
+  "title": "Silly Cricket",
+  "year": "2026",
+  "publisher": "Frogotten Software",
+  "developer": "Frogotten Software",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Schnelles Cricket in Draufsicht, in dem man schlägt, wirft und im Feld spielt. Beim Schlagen kommt es auf das Timing an, beim Werfen auf Kraft, Länge und Richtung samt Nachdrehen des Balls. Zur Wahl stehen acht Nationalmannschaften mit erfundenen Spielern, Partien über 2 bis 20 Overs und drei Spielstärken gegen den Computer.\n\nEine Diskette. Läuft mit 512 KB Chip-RAM unter PAL; Joystick in Port 2 oder Pfeiltasten.",
+  "texts": {
+    "de": "Schnelles Cricket in Draufsicht, in dem man schlägt, wirft und im Feld spielt. Beim Schlagen kommt es auf das Timing an, beim Werfen auf Kraft, Länge und Richtung samt Nachdrehen des Balls. Zur Wahl stehen acht Nationalmannschaften mit erfundenen Spielern, Partien über 2 bis 20 Overs und drei Spielstärken gegen den Computer.\n\nEine Diskette. Läuft mit 512 KB Chip-RAM unter PAL; Joystick in Port 2 oder Pfeiltasten.",
+    "en": "Fast top-down arcade cricket with batting, bowling and fielding. Batting depends on timing, bowling on power, length and line, with aftertouch to swing the ball after release. There are eight national sides with invented squads, matches of 2 to 20 overs and three skill levels against the computer.\n\nOne disk. Runs with 512 KB chip RAM on PAL; joystick in port 2 or cursor keys."
+  },
+  "images": {
+    "ss": "images/a7/a70f28a5035af9ef40012aad35145aea3ee6b31a.png",
+    "sstitle": "images/f5/f5d01e4d0bbf9f83e52a8edb61a760fcdcb75839.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

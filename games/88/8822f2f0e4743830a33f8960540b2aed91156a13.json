@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8822f2f0e4743830a33f8960540b2aed91156a13",
+  "md5": "f3bbb38e555a0e9c930fec5f99800031",
+  "crc32": "87f7d799",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "MarioBros_OCS.adf"
+  ],
+  "title": "Mario Bros.",
+  "year": "2026",
+  "publisher": "TjLaZer",
+  "developer": "TjLaZer",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Portierung von Nintendos Automatenspiel Mario Bros. von 1983: In den Rohrkanälen stößt man Schädlinge von unten an und tritt sie dann weg, der POW-Block schüttelt den ganzen Bildschirm durch. Zwei Spieler können gleichzeitig mit zwei Joysticks antreten.\n\nEine Diskette. 512 KB Chip-RAM; PAL und NTSC.\n\nCode: TjLaZer",
+  "texts": {
+    "de": "Portierung von Nintendos Automatenspiel Mario Bros. von 1983: In den Rohrkanälen stößt man Schädlinge von unten an und tritt sie dann weg, der POW-Block schüttelt den ganzen Bildschirm durch. Zwei Spieler können gleichzeitig mit zwei Joysticks antreten.\n\nEine Diskette. 512 KB Chip-RAM; PAL und NTSC.\n\nCode: TjLaZer",
+    "en": "A port of Nintendo's 1983 arcade game Mario Bros.: in the sewers, pests are bumped from below and then kicked away, and the POW block shakes the whole screen. Two players can play at once with two joysticks.\n\nOne disk. 512 KB of chip RAM; PAL and NTSC.\n\nCode: TjLaZer"
+  },
+  "images": {
+    "ss": "images/3d/3d7cd8e37f4cdb80e8d49fb55a6325773ff77480.png",
+    "sstitle": "images/97/978434ca80f6f456b854e189dbcc353d6f054b57.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

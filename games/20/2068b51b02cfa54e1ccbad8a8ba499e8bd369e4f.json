@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "2068b51b02cfa54e1ccbad8a8ba499e8bd369e4f",
+  "md5": "60b6d33dbec2081e5d64d3d5c6233378",
+  "crc32": "0a3dcdfd",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Mindroll.adf"
+  ],
+  "title": "Mindroll",
+  "year": "1989",
+  "publisher": "Epyx",
+  "developer": "Silent",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "synopsis": "Labyrinthspiel, in dem ein rollendes Auge durch eine Reihe von Irrgärten gesteuert wird. Jeder stellt eigene Aufgaben, etwa das Einsammeln von Schlüsseln, um das Ziel zu erreichen, und die Zeit ist begrenzt. Zehn Level stehen direkt zur Auswahl. Das Spiel ist in Europa auch als Quedex bekannt.\n\nEine Diskette.",
+  "texts": {
+    "de": "Labyrinthspiel, in dem ein rollendes Auge durch eine Reihe von Irrgärten gesteuert wird. Jeder stellt eigene Aufgaben, etwa das Einsammeln von Schlüsseln, um das Ziel zu erreichen, und die Zeit ist begrenzt. Zehn Level stehen direkt zur Auswahl. Das Spiel ist in Europa auch als Quedex bekannt.\n\nEine Diskette.",
+    "en": "A maze game in which a rolling eyeball is steered through a series of labyrinths. Each one poses its own tasks, such as collecting keys to reach the destination, and time is limited. Ten levels can be selected directly. In Europe the game is also known as Quedex.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/ed/ed74109c968652e0ea0f3909e0bff67e07be9009.png",
+    "sstitle": "images/c0/c04a50980c3cba99e7eab21d0077792c4a259db0.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

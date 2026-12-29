@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "ab8bdad63eebe3ab87edddee3f45959c45833f65",
+  "md5": "9fd0165c3fa03240b456de57569d6044",
+  "crc32": "b608fc90",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Leader Board.adf"
+  ],
+  "title": "Leader Board",
+  "year": "1986",
+  "publisher": "U.S. Gold",
+  "developer": "Sculptured",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-4",
+  "synopsis": "Golfsimulation aus der Perspektive hinter dem Spieler, entworfen von Bruce und Roger Carver bei Access Software. Man wählt Schläger und Richtung und bestimmt Kraft und Drall des Schlags über eine Anzeige. Die Bahnen liegen mit ihren Inseln inmitten von Wasser, bis zu vier Spieler treten nacheinander an.\n\nEine Diskette. Crack von The Bitstoppers.",
+  "texts": {
+    "de": "Golfsimulation aus der Perspektive hinter dem Spieler, entworfen von Bruce und Roger Carver bei Access Software. Man wählt Schläger und Richtung und bestimmt Kraft und Drall des Schlags über eine Anzeige. Die Bahnen liegen mit ihren Inseln inmitten von Wasser, bis zu vier Spieler treten nacheinander an.\n\nEine Diskette. Crack von The Bitstoppers.",
+    "en": "A golf simulation viewed from behind the player, created by Bruce and Roger Carver at Access Software. Club and direction are chosen, and the strength and spin of each shot are set with a meter. The holes consist of islands surrounded by water, and up to four players take turns.\n\nOne disk. Crack by The Bitstoppers."
+  },
+  "images": {
+    "sstitle": "images/f9/f913b4d64806e53b8e173b8bc077a7c818557f17.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

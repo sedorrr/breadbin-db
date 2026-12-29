@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "875dbc938b9b4590c48caf39922f70f824e603af",
+  "md5": "8410fd58b3e5fac0c4d52831186dcad9",
+  "crc32": "d6b22132",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Amegas.adf"
+  ],
+  "title": "Amegas",
+  "year": "1987",
+  "publisher": "reLINE",
+  "developer": "Pandora Software",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Breakout-Variante nach dem Vorbild von Arkanoid: Mit einem Schläger am unteren Bildrand hält man den Ball im Spiel und räumt damit Mauern aus Steinen ab. Manche Steine geben Extras frei, die man auffangen kann. Zwei Spieler kommen abwechselnd an die Reihe.\n\nEine Diskette.\n\nCode: Guido Bartels",
+  "texts": {
+    "de": "Breakout-Variante nach dem Vorbild von Arkanoid: Mit einem Schläger am unteren Bildrand hält man den Ball im Spiel und räumt damit Mauern aus Steinen ab. Manche Steine geben Extras frei, die man auffangen kann. Zwei Spieler kommen abwechselnd an die Reihe.\n\nEine Diskette.\n\nCode: Guido Bartels",
+    "en": "A Breakout variant modelled on Arkanoid: a paddle at the bottom of the screen keeps the ball in play while it clears walls of bricks. Some bricks release power-ups that can be caught. Two players take turns.\n\nOne disk.\n\nCode: Guido Bartels"
+  },
+  "images": {
+    "ss": "images/ba/baf9d065e807601a61f27fba7aafa8159a3fdaad.png",
+    "sstitle": "images/2e/2ed38e0305c5266d5b2afc0eccec5ae8ce54f912.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

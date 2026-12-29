@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3d72dbca55eab741fd9110ba50aad7106a0c0f49",
+  "md5": "9d89ca5473bc7ab8c53c94b8d1f429af",
+  "crc32": "c19fceed",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Defender II.adf"
+  ],
+  "title": "Defender II",
+  "year": "1990",
+  "publisher": "ARC",
+  "developer": "Llamasoft",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Jeff Minters Umsetzung des Spielhallenklassikers: Mit dem Raumschiff fliegt man über eine horizontal scrollende Landschaft, schießt Angreifer ab und rettet Humanoiden vor der Entführung. Ein Scanner zeigt das Geschehen auf der ganzen Welt. Zwei Personen spielen abwechselnd.\n\nEine Diskette. Crack von Mayhem.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Jeff Minters Umsetzung des Spielhallenklassikers: Mit dem Raumschiff fliegt man über eine horizontal scrollende Landschaft, schießt Angreifer ab und rettet Humanoiden vor der Entführung. Ein Scanner zeigt das Geschehen auf der ganzen Welt. Zwei Personen spielen abwechselnd.\n\nEine Diskette. Crack von Mayhem.\n\nCode: Jeff Minter",
+    "en": "Jeff Minter's version of the arcade classic: flying over a horizontally scrolling landscape, the player's ship shoots down attackers and saves humanoids from being abducted. A scanner shows what is happening across the whole world. Two players take turns.\n\nOne disk. Crack by Mayhem.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "sstitle": "images/50/50136f8070baa044247f0dc8e29a8329c18011c4.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "1638f1fe00efbb0f69b4cdde9b07bbeb9881c84b",
+  "md5": "e9c425081d9b8faa99c57b5c0b8c5917",
+  "crc32": "7f8e82f1",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Harricana - Raid International Motoneige - Quebec-Canada 90.adf"
+  ],
+  "title": "Harricana: Raid International Motoneige",
+  "year": "1990",
+  "publisher": "Loriciel",
+  "developer": "Loriciel",
+  "genres": [
+    "Rennen"
+  ],
+  "synopsis": "Vorlage ist das erste Harricana-Rennen, das 1990 mit Motorschlitten durch Québec führte. Man steuert den Schlitten in der Ansicht von hinten durch die verschneite Landschaft, weicht Bäumen aus und behält Tacho und Kompass im Blick. Ziel ist es, auf den Etappen gute Zeiten zu fahren und als Erster anzukommen.\n\nEine Diskette. Die Texte sind auf Französisch.",
+  "texts": {
+    "de": "Vorlage ist das erste Harricana-Rennen, das 1990 mit Motorschlitten durch Québec führte. Man steuert den Schlitten in der Ansicht von hinten durch die verschneite Landschaft, weicht Bäumen aus und behält Tacho und Kompass im Blick. Ziel ist es, auf den Etappen gute Zeiten zu fahren und als Erster anzukommen.\n\nEine Diskette. Die Texte sind auf Französisch.",
+    "en": "The game is based on the first Harricana race, which took snowmobiles across Québec in 1990. Seen from behind, the snowmobile is steered through the snowy landscape, avoiding trees while speedometer and compass help with orientation. The aim is to set good times on the stages and be the first to arrive.\n\nOne disk. The in-game text is in French."
+  },
+  "images": {
+    "ss": "images/3f/3fc2a440165086e778c47094a7bea6d6ff238f75.png",
+    "sstitle": "images/70/70e35891672737750dfab5d27119edf6d85d02cd.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

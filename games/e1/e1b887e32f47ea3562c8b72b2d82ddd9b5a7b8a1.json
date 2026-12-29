@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e1b887e32f47ea3562c8b72b2d82ddd9b5a7b8a1",
+  "md5": "c49e78a21bb300ff0011efe8f390a100",
+  "crc32": "95d779fd",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "IcicleJoe_1.2.adf"
+  ],
+  "title": "Icicle Joe",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Puzzle",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Remake von Icicle Works (1985) von Doug Turner. Joe, als Weihnachtsmann verkleidet, gräbt sich durch Eishöhlen, sammelt Geschenke, weicht fallenden Eisblöcken und Gegnern wie Yeti und Pinguin aus und sucht vor Ablauf der Zeit den Ausgang. Zu den 16 Höhlen des C64-Originals kommen 20 neue, dazu eine Bestenliste.\n\nEine Diskette. Läuft auf einem Amiga 500 mit 512 KB.\n\nOriginalspiel: Doug Turner",
+  "texts": {
+    "de": "Remake von Icicle Works (1985) von Doug Turner. Joe, als Weihnachtsmann verkleidet, gräbt sich durch Eishöhlen, sammelt Geschenke, weicht fallenden Eisblöcken und Gegnern wie Yeti und Pinguin aus und sucht vor Ablauf der Zeit den Ausgang. Zu den 16 Höhlen des C64-Originals kommen 20 neue, dazu eine Bestenliste.\n\nEine Diskette. Läuft auf einem Amiga 500 mit 512 KB.\n\nOriginalspiel: Doug Turner",
+    "en": "A remake of Doug Turner's Icicle Works (1985). Joe, dressed up as Santa, digs through ice caves, collects presents, dodges falling ice blocks and enemies such as the Yeti and the Penguin, and looks for the exit before time runs out. The 16 caves of the C64 original are joined by 20 new ones, plus a high score table.\n\nOne disk. Runs on an Amiga 500 with 512 KB.\n\nOriginalspiel: Doug Turner"
+  },
+  "images": {
+    "ss": "images/ad/ad740a4479e7ece7549cddacba93f849698e9a62.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "6657a554a9404aa1e9b2c24607b5c5c75f63b7b4",
+  "md5": "0e1afefdef6b3124ea34915b65347780",
+  "crc32": "e60a220f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "9 Lives.adf"
+  ],
+  "title": "9 Lives",
+  "year": "1990",
+  "publisher": "ARC (Atari UK)",
+  "developer": "Frames",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Jump 'n' Run in vier Leveln um den Kater Bob Cat, der Claudette aus den Händen eines verrückten Wissenschaftlers befreien muss. Die Sprungweite hängt davon ab, wie lange der Joystick gedrückt wird. Unterwegs sammelt man Bonusgegenstände, etwa Rotorblätter, mit denen die Figur fliegen kann.\n\nEine Diskette. Crack von N.O.M.A.D. mit Trainer von Angels und Defjam: Leben, Energie und Startlevel.",
+  "texts": {
+    "de": "Jump 'n' Run in vier Leveln um den Kater Bob Cat, der Claudette aus den Händen eines verrückten Wissenschaftlers befreien muss. Die Sprungweite hängt davon ab, wie lange der Joystick gedrückt wird. Unterwegs sammelt man Bonusgegenstände, etwa Rotorblätter, mit denen die Figur fliegen kann.\n\nEine Diskette. Crack von N.O.M.A.D. mit Trainer von Angels und Defjam: Leben, Energie und Startlevel.",
+    "en": "A platform game over four levels starring Bob Cat, who has to rescue Claudette from a mad scientist. The length of a jump depends on how long the joystick is pushed. Along the way bonus items are collected, such as rotor blades that let the character fly.\n\nOne disk. Crack by N.O.M.A.D. with trainer by Angels and Defjam: lives, energy and starting level."
+  },
+  "images": {
+    "sstitle": "images/df/df4e8d877bee95d0b78a494f305e6d596070f826.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

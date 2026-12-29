@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "367432fbd539dcb1856fe896d2689dfb0488cd37",
+  "md5": "ac8fce685f28d1ca955861098286e31d",
+  "crc32": "d11d509b",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Back to the Future Part II.adf"
+  ],
+  "title": "Back to the Future Part II",
+  "year": "1990",
+  "publisher": "Image Works",
+  "developer": "Images",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Spiel zum Film: Doc Brown berichtet nach der Rückkehr aus dem Jahr 2015, dass die Zukunft von Marty McFly in Gefahr ist. In fünf Abschnitten mit unterschiedlichen Spielarten, angelehnt an Szenen des Films, muss man die Dinge geraderücken und Biffs Machenschaften durchkreuzen.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Energie, Zeit und Tasten im Spiel.",
+  "texts": {
+    "de": "Spiel zum Film: Doc Brown berichtet nach der Rückkehr aus dem Jahr 2015, dass die Zukunft von Marty McFly in Gefahr ist. In fünf Abschnitten mit unterschiedlichen Spielarten, angelehnt an Szenen des Films, muss man die Dinge geraderücken und Biffs Machenschaften durchkreuzen.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Energie, Zeit und Tasten im Spiel.",
+    "en": "The game of the film: back from the year 2015, Doc Brown reports that Marty McFly's future is in danger. Across five levels with different styles of play, based on scenes from the movie, the player has to set things right and thwart Biff's schemes.\n\nOne disk. Flashtro version with trainer: lives, energy, time and in-game keys."
+  },
+  "images": {
+    "ss": "images/25/25bf651aaeaf21b4d172ce1605f2f5af5e85ab72.png",
+    "sstitle": "images/29/299d4b204b84d7d588502eba7f703330d443122a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

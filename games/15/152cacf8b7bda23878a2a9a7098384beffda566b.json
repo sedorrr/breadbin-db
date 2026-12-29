@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "152cacf8b7bda23878a2a9a7098384beffda566b",
+  "md5": "ac2b244f26738ae0efe5c9cd79defe24",
+  "crc32": "2065dddb",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Tony & Friends in Kellogg's Land.adf"
+  ],
+  "title": "Tony & Friends in Kellogg's Land",
+  "year": "1994",
+  "publisher": "Rauser",
+  "developer": "Factor 5",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Werbe-Jump-’n’-Run für die Frühstücksflocken von Kellogg’s. Der Tiger Tony und seine Freunde laufen und springen durch bunte, seitlich scrollende Welten von Kellogg’s Land, sammeln dabei Gegenstände ein und weichen den Gegnern unterwegs aus.\n\nEine Diskette. Crack von Prodigy.",
+  "texts": {
+    "de": "Werbe-Jump-’n’-Run für die Frühstücksflocken von Kellogg’s. Der Tiger Tony und seine Freunde laufen und springen durch bunte, seitlich scrollende Welten von Kellogg’s Land, sammeln dabei Gegenstände ein und weichen den Gegnern unterwegs aus.\n\nEine Diskette. Crack von Prodigy.",
+    "en": "A promotional platform game for Kellogg's breakfast cereals. Tony the Tiger and his friends run and jump through the colourful side-scrolling worlds of Kellogg's Land, collecting items and avoiding the enemies along the way.\n\nOne disk. Crack by Prodigy."
+  },
+  "images": {
+    "ss": "images/52/52f74369c0c1bef91918038889771c85bf07d2e8.png",
+    "sstitle": "images/51/5147bccf17e28eea8ace5481496fdb61f00458d6.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "8aa8a86ef1c402dfdbb5abd2139cf4d7a8b20d99",
+  "md5": "42c9c905417f2566f79355ae94aaeff2",
+  "crc32": "e3c3916d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Twintris.adf"
+  ],
+  "title": "Twintris",
+  "year": "1990",
+  "publisher": "Digital Marketing",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1-2",
+  "synopsis": "Variante von Tetris, in der fallende Steine so gedreht und verschoben werden, dass lückenlose Reihen entstehen und verschwinden. Das Spiel endet, wenn sich die Steine bis zum oberen Rand türmen. Zwei Spieler können gleichzeitig gegeneinander antreten.\n\nEine Diskette. Crack von Razor 1911.",
+  "texts": {
+    "de": "Variante von Tetris, in der fallende Steine so gedreht und verschoben werden, dass lückenlose Reihen entstehen und verschwinden. Das Spiel endet, wenn sich die Steine bis zum oberen Rand türmen. Zwei Spieler können gleichzeitig gegeneinander antreten.\n\nEine Diskette. Crack von Razor 1911.",
+    "en": "A Tetris variant in which falling pieces are rotated and moved so that complete rows form and disappear. The game ends when the pieces pile up to the top. Two players can compete against each other at the same time.\n\nOne disk. Crack by Razor 1911."
+  },
+  "images": {
+    "sstitle": "images/fe/fee40bfff0bd2c3fea42b8ef02512af778c1bbcc.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

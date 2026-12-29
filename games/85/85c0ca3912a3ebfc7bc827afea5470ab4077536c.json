@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "85c0ca3912a3ebfc7bc827afea5470ab4077536c",
+  "md5": "eeada96ec0a89efc8f9a6a02174fda2a",
+  "crc32": "ab9437bf",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Space Quest II - Vohaul's Revenge.adf"
+  ],
+  "title": "Space Quest II: Vohaul's Revenge",
+  "year": "1988",
+  "publisher": "Sierra",
+  "developer": "Sierra",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Zweiter Teil der Reihe um den Hausmeister Roger Wilco. Der Schurke Sludge Vohaul lässt ihn auf den Planeten Labion verschleppen, um seinen Plan mit genetisch gezüchteten Versicherungsvertretern ungestört auszuführen. Nach einer Bruchlandung muss Wilco fliehen und Vohaul aufhalten.\n\nEine Diskette. Die Befehle werden als englischer Text eingegeben.\n\nDesign: Mark Crowe, Scott Murphy",
+  "texts": {
+    "de": "Zweiter Teil der Reihe um den Hausmeister Roger Wilco. Der Schurke Sludge Vohaul lässt ihn auf den Planeten Labion verschleppen, um seinen Plan mit genetisch gezüchteten Versicherungsvertretern ungestört auszuführen. Nach einer Bruchlandung muss Wilco fliehen und Vohaul aufhalten.\n\nEine Diskette. Die Befehle werden als englischer Text eingegeben.\n\nDesign: Mark Crowe, Scott Murphy",
+    "en": "The second part of the series about janitor Roger Wilco. The villain Sludge Vohaul has him abducted to the planet Labion so that he can carry out his plan involving genetically bred insurance salesmen. After a crash landing, Wilco has to escape and stop Vohaul.\n\nOne disk. Commands are typed in English.\n\nDesign: Mark Crowe, Scott Murphy"
+  },
+  "images": {
+    "ss": "images/f1/f1658b4c8bfb7a045d5364ec06274373124d20d8.png",
+    "sstitle": "images/2a/2a51f5b4ecdd7d4fb07424a199c8b6f6b106077d.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

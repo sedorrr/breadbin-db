@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "71022a35b3c719285a64a3579bc0bbe8f2154110",
+  "md5": "4d17b51ed346d831a12783a0477841de",
+  "crc32": "8f4f2c07",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Rockford - The Arcade Game.adf"
+  ],
+  "title": "Rockford: The Arcade Game",
+  "year": "1988",
+  "publisher": "Melbourne House",
+  "developer": "Icon Design",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Ableger von „Boulder Dash“, der auf einem Spielautomaten von Arcadia beruht. In sechs Welten mit wechselnden Verkleidungen, etwa als Forscher, Koch oder Arzt, gräbt man sich durchs Erdreich, sammelt Münzen, Äpfel oder Herzen und weicht fallenden Felsen und Gegnern aus.\n\nEine Diskette. Fassung mit Trainer von Bet Soft Bologna.",
+  "texts": {
+    "de": "Ableger von „Boulder Dash“, der auf einem Spielautomaten von Arcadia beruht. In sechs Welten mit wechselnden Verkleidungen, etwa als Forscher, Koch oder Arzt, gräbt man sich durchs Erdreich, sammelt Münzen, Äpfel oder Herzen und weicht fallenden Felsen und Gegnern aus.\n\nEine Diskette. Fassung mit Trainer von Bet Soft Bologna.",
+    "en": "A spin-off of “Boulder Dash” based on an Arcadia arcade machine. In six worlds with changing outfits, such as explorer, cook or doctor, the player digs through the ground, collects coins, apples or hearts and avoids falling rocks and enemies.\n\nOne disk. Version with trainer by Bet Soft Bologna."
+  },
+  "images": {
+    "ss": "images/d9/d9d73b37eee40bfbd1b808213eafdfb28815b98b.png",
+    "sstitle": "images/9c/9c00d71b3baa4e4ceee34b7436ceb906e9dde8e9.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

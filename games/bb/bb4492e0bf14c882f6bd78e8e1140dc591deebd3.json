@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "bb4492e0bf14c882f6bd78e8e1140dc591deebd3",
+  "md5": "0b396fcccb461885dd288897fc0c49a9",
+  "crc32": "3587dce4",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "swapshot.adf"
+  ],
+  "title": "Swapshot",
+  "year": "2026",
+  "publisher": "roommush",
+  "developer": "Mushroom",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Puzzle-Shooter, bei dem von allen vier Seiten Gesichter zur Mitte drängen. Von dort schießt man in eine Bahn: Alle Gesichter der eigenen Farbe verschwinden, und mit dem ersten andersfarbigen wird die Farbe getauscht. Sondergesichter räumen Reihen oder Flächen ab. Neben dem Levelmodus gibt es einen Endlosmodus.\n\nEine Diskette. 1 MB RAM, PAL.\n\nCode: Mushroom · Musik: Virgill",
+  "texts": {
+    "de": "Puzzle-Shooter, bei dem von allen vier Seiten Gesichter zur Mitte drängen. Von dort schießt man in eine Bahn: Alle Gesichter der eigenen Farbe verschwinden, und mit dem ersten andersfarbigen wird die Farbe getauscht. Sondergesichter räumen Reihen oder Flächen ab. Neben dem Levelmodus gibt es einen Endlosmodus.\n\nEine Diskette. 1 MB RAM, PAL.\n\nCode: Mushroom · Musik: Virgill",
+    "en": "A puzzle shooter in which faces push towards the centre from all four sides. From there a shot is fired down a lane: all faces of the player's colour are removed, and colours are swapped with the first different one. Special faces clear lines or blocks. There is a level mode and an endless mode.\n\nOne disk. 1 MB RAM, PAL.\n\nCode: Mushroom · Music: Virgill"
+  },
+  "images": {
+    "ss": "images/56/5637dfddbde9eab9f6e17f564717cfdd33a31ece.png",
+    "sstitle": "images/7e/7e65c2f9256ce1de3647c0ad438c79da64b8c08b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

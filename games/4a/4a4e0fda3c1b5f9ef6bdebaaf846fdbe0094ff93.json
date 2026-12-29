@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4a4e0fda3c1b5f9ef6bdebaaf846fdbe0094ff93",
+  "md5": "98a210a5f5eecd3386f76c48b1551021",
+  "crc32": "298c55b4",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "AmigaRecall.adf"
+  ],
+  "title": "Amiga Re:Call",
+  "year": "2026",
+  "publisher": "88retro",
+  "developer": "Steve Higgins",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Gedächtnisspiel auf einer Platine mit bekannten Amiga-Chips: Die CPU schickt Signale an Agnus, Denise, Gary und Paula, deren Reihenfolge man mit der Maus nachklickt. Jede Runde kommt ein Schritt hinzu, ein Fehler lässt den Amiga abstürzen. Im leichten Modus helfen gesprochene Chipnamen, im schweren steigt das Tempo stetig.\n\nEine Diskette. Steuerung mit der Maus.\n\nCode: Steve Higgins",
+  "texts": {
+    "de": "Gedächtnisspiel auf einer Platine mit bekannten Amiga-Chips: Die CPU schickt Signale an Agnus, Denise, Gary und Paula, deren Reihenfolge man mit der Maus nachklickt. Jede Runde kommt ein Schritt hinzu, ein Fehler lässt den Amiga abstürzen. Im leichten Modus helfen gesprochene Chipnamen, im schweren steigt das Tempo stetig.\n\nEine Diskette. Steuerung mit der Maus.\n\nCode: Steve Higgins",
+    "en": "A memory game on a circuit board with familiar Amiga chips: the CPU sends signals to Agnus, Denise, Gary and Paula, and the sequence has to be repeated with the mouse. Each round adds a step, and a mistake crashes the Amiga. Easy mode offers spoken chip names, while hard mode keeps getting faster.\n\nOne disk. Mouse controlled.\n\nCode: Steve Higgins"
+  },
+  "images": {
+    "sstitle": "images/b2/b2dca76f335d073ffbd186f03bc24b87cb7dfc4c.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "12d159310ca5b71e5cf15bd5f0492e640ca714ee",
+  "md5": "01d24386f40283339301459ecb7f662c",
+  "crc32": "7bc4d593",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Tintin on the Moon.adf"
+  ],
+  "title": "Tintin on the Moon",
+  "year": "1989",
+  "publisher": "Infogrames",
+  "developer": "Infogrames",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Actionspiel nach den Tim-und-Struppi-Bänden „Reiseziel Mond“ und „Schritte auf dem Mond“ von Hergé. Flugabschnitte wechseln sich mit Szenen im Innern der Rakete ab: Im All weicht man Asteroiden aus und sammelt Energiekugeln, an Bord löscht Tim Brände, entschärft Bomben und befreit die Besatzung, während sein Gegner Jürgen Sabotage betreibt. Am Ende steht die Landung auf dem Mond.\n\nEine Diskette.\n\nCode: Daniel Charpy, Philippe Nottoli",
+  "texts": {
+    "de": "Actionspiel nach den Tim-und-Struppi-Bänden „Reiseziel Mond“ und „Schritte auf dem Mond“ von Hergé. Flugabschnitte wechseln sich mit Szenen im Innern der Rakete ab: Im All weicht man Asteroiden aus und sammelt Energiekugeln, an Bord löscht Tim Brände, entschärft Bomben und befreit die Besatzung, während sein Gegner Jürgen Sabotage betreibt. Am Ende steht die Landung auf dem Mond.\n\nEine Diskette.\n\nCode: Daniel Charpy, Philippe Nottoli",
+    "en": "An action game based on Hergé's Tintin albums “Destination Moon” and “Explorers on the Moon”. Flight sections alternate with scenes inside the rocket: in space the player dodges asteroids and collects energy orbs, while on board Tintin puts out fires, defuses bombs and frees the crew as his opponent Jorgen carries out sabotage. The journey ends with the landing on the Moon.\n\nOne disk.\n\nCode: Daniel Charpy, Philippe Nottoli"
+  },
+  "images": {
+    "ss": "images/30/300aca7f26341cfbbd41bba21cafc294aa581a6c.png",
+    "sstitle": "images/05/05316ba3b422ec3d52d29197070363bbcbbd4b48.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

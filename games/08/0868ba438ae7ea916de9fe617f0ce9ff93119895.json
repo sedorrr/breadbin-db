@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0868ba438ae7ea916de9fe617f0ce9ff93119895",
+  "md5": "f2ba9adf9427b2d45c282dca8d5ebeac",
+  "crc32": "de73b655",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Bubble Dizzy.adf"
+  ],
+  "title": "Bubble Dizzy",
+  "year": "1992",
+  "publisher": "Codemasters",
+  "developer": "Optimus",
+  "genres": [
+    "Plattform",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ableger der Dizzy-Reihe: Das Ei Dizzy wurde ins Meer geworfen und muss zurück an die Oberfläche. Dazu springt es von einer aufsteigenden Blase zur nächsten, weicht Fischen und anderen Meerestieren aus und sammelt unterwegs Gegenstände ein. Der Bildschirm scrollt senkrecht nach oben.\n\nEine Diskette. Crack von Skid Row.\n\nDesign: Oliver Twins",
+  "texts": {
+    "de": "Ableger der Dizzy-Reihe: Das Ei Dizzy wurde ins Meer geworfen und muss zurück an die Oberfläche. Dazu springt es von einer aufsteigenden Blase zur nächsten, weicht Fischen und anderen Meerestieren aus und sammelt unterwegs Gegenstände ein. Der Bildschirm scrollt senkrecht nach oben.\n\nEine Diskette. Crack von Skid Row.\n\nDesign: Oliver Twins",
+    "en": "A spin-off of the Dizzy series: Dizzy the egg has been thrown into the sea and has to get back to the surface. He jumps from one rising bubble to the next, avoids fish and other sea creatures and collects items on the way. The screen scrolls vertically.\n\nOne disk. Crack by Skid Row.\n\nDesign: Oliver Twins"
+  },
+  "images": {
+    "ss": "images/1c/1c22981286406b51c5ae5c4f7344b6cec5279f2c.png",
+    "sstitle": "images/a4/a458abcbd8a0df9ec9ffc5f69e8f5d2e1de63455.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

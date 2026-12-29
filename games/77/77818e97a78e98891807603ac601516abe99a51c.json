@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "77818e97a78e98891807603ac601516abe99a51c",
+  "md5": "77a599c90d7d4982da89d04fcb0583d1",
+  "crc32": "09fb4e8f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Roadwars.adf"
+  ],
+  "title": "Road Wars",
+  "year": "1988",
+  "publisher": "Melbourne House",
+  "developer": "Walker & Hodgson",
+  "genres": [
+    "Action",
+    "Shoot'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung eines Automaten von Arcadia: Zwei gepanzerte Kugeln rollen über Bahnen im Weltraum, die von Leitplanken gesäumt sind. Mit geöffnetem Schild lässt sich die Kanone drehen und feuern, geschlossen weicht man aus. Die blauen Generatorfelder müssen zerstört werden, um die nächste Ebene zu erreichen. Zu zweit spielt man als Team.\n\nEine Diskette.",
+  "texts": {
+    "de": "Umsetzung eines Automaten von Arcadia: Zwei gepanzerte Kugeln rollen über Bahnen im Weltraum, die von Leitplanken gesäumt sind. Mit geöffnetem Schild lässt sich die Kanone drehen und feuern, geschlossen weicht man aus. Die blauen Generatorfelder müssen zerstört werden, um die nächste Ebene zu erreichen. Zu zweit spielt man als Team.\n\nEine Diskette.",
+    "en": "A conversion of an Arcadia arcade game: two armoured spheres roll along tracks in space that are lined with barriers. With the shield open the gun can be rotated and fired, with it closed the sphere dodges. The blue generator panels have to be shot out to reach the next level. Two players work as a team.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/0c/0c1957a9ce65f5f0548253ec8b2658ec534a626c.png",
+    "sstitle": "images/e4/e43c57c74fb2b27ba621a8f2ef68bdcc5e9e8258.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

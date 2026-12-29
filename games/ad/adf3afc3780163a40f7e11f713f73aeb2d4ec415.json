@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "adf3afc3780163a40f7e11f713f73aeb2d4ec415",
+  "md5": "f8d27184e8be07d1c9581de33d0b8b1a",
+  "crc32": "97c7e528",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Exile.adf"
+  ],
+  "title": "Exile",
+  "year": "1991",
+  "publisher": "Audiogenic",
+  "developer": "Peter Irvin, Jeremy Smith",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Mike Finn soll auf dem Planeten Phoebus die Überlebenden eines Raumschiffs vor dem abtrünnigen Gentechniker Triax retten. Mit einem Düsenrucksack erkundet er ein weit verzweigtes Höhlensystem voller Lebewesen und Roboter. Schwerkraft, Trägheit und das Gewicht von Gegenständen spielen bei vielen Aufgaben eine Rolle; an gemerkte Orte kann er sich zurückteleportieren.\n\nEine Diskette.\n\nEntwurf: Peter Irvin, Jeremy Smith",
+  "texts": {
+    "de": "Mike Finn soll auf dem Planeten Phoebus die Überlebenden eines Raumschiffs vor dem abtrünnigen Gentechniker Triax retten. Mit einem Düsenrucksack erkundet er ein weit verzweigtes Höhlensystem voller Lebewesen und Roboter. Schwerkraft, Trägheit und das Gewicht von Gegenständen spielen bei vielen Aufgaben eine Rolle; an gemerkte Orte kann er sich zurückteleportieren.\n\nEine Diskette.\n\nEntwurf: Peter Irvin, Jeremy Smith",
+    "en": "On the planet Phoebus, Mike Finn has to save the survivors of a spaceship from the renegade genetic engineer Triax. With a jetpack he explores a sprawling cave system full of creatures and robots. Gravity, inertia and the weight of objects matter in many of the tasks, and he can teleport back to places he has memorised.\n\nOne disk.\n\nDesign: Peter Irvin, Jeremy Smith"
+  },
+  "images": {
+    "ss": "images/ed/ed5d1ab307fd8b9290045da911fd8ee31e5516f0.png",
+    "sstitle": "images/35/353904d22e0e4730a77fc2dcb92b74e34012f67e.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

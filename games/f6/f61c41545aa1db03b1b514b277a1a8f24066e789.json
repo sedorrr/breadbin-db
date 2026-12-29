@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f61c41545aa1db03b1b514b277a1a8f24066e789",
+  "md5": "926c6d10adf828994b22f449ac7e7d95",
+  "crc32": "e7f29c3e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Rambo_FirstBloodPartII_AGA_v2.adf"
+  ],
+  "title": "Rambo: First Blood Part II",
+  "year": "2026",
+  "publisher": "bigjim.fr",
+  "developer": "bigjim.fr",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des C64-Spiels zum gleichnamigen Film auf den Amiga, die Spielgefühl und Schwierigkeitsgrad der Vorlage bewahren soll. Rambo bewegt sich in Draufsicht durch feindliches Dschungelgebiet, kämpft gegen Soldaten, befreit Gefangene und entkommt schließlich mit einem Hubschrauber.\n\nEine Diskette. Laut Seite für OCS und AGA angepasst.",
+  "texts": {
+    "de": "Umsetzung des C64-Spiels zum gleichnamigen Film auf den Amiga, die Spielgefühl und Schwierigkeitsgrad der Vorlage bewahren soll. Rambo bewegt sich in Draufsicht durch feindliches Dschungelgebiet, kämpft gegen Soldaten, befreit Gefangene und entkommt schließlich mit einem Hubschrauber.\n\nEine Diskette. Laut Seite für OCS und AGA angepasst.",
+    "en": "A conversion of the C64 game based on the film to the Amiga, intended to keep the feel and difficulty of the original. Seen from above, Rambo moves through hostile jungle territory, fights soldiers, frees prisoners and finally escapes by helicopter.\n\nOne disk. Adapted for OCS and AGA according to the page."
+  },
+  "images": {
+    "ss": "images/c2/c2831c0a4c88620ccb6c1b6c1562c0a55cae94f4.png",
+    "sstitle": "images/14/14dde03b41f1c7a54148818498dd7c7c2ed62079.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

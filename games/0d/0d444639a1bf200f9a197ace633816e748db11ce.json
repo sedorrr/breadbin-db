@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0d444639a1bf200f9a197ace633816e748db11ce",
+  "md5": "fd240acfe738b4b8a9ec4b3840af6c14",
+  "crc32": "435ead3d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "King's Quest - Quest for the Crown.adf"
+  ],
+  "title": "King's Quest: Quest for the Crown",
+  "year": "1987",
+  "publisher": "Sierra",
+  "developer": "Sierra",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Ritter Sir Graham soll im Auftrag des Königs drei gestohlene Schätze zurückholen: einen schützenden Schild, einen Zauberspiegel und eine nie leere Schatztruhe. Die Figur wird durch gezeichnete Bilder bewegt, Aktionen gibt man als Text ein.\n\nEine Diskette. Englischsprachig.",
+  "texts": {
+    "de": "Ritter Sir Graham soll im Auftrag des Königs drei gestohlene Schätze zurückholen: einen schützenden Schild, einen Zauberspiegel und eine nie leere Schatztruhe. Die Figur wird durch gezeichnete Bilder bewegt, Aktionen gibt man als Text ein.\n\nEine Diskette. Englischsprachig.",
+    "en": "On the king's orders, the knight Sir Graham has to recover three stolen treasures: a protective shield, a magic mirror and a chest that never runs empty. The character is moved through illustrated screens, while actions are typed in as text.\n\nOne disk. In English."
+  },
+  "images": {
+    "ss": "images/c6/c6aea48542c66ad79b69debd3850471e13ffc135.png",
+    "sstitle": "images/1a/1a274aa40a9690a4b7bafc6d1dcc542369330ec8.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

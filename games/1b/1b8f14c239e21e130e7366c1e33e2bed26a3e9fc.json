@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1b8f14c239e21e130e7366c1e33e2bed26a3e9fc",
+  "md5": "e3a3ecd488498df5675165a16dff124b",
+  "crc32": "0156b314",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Brides of Dracula.adf"
+  ],
+  "title": "Brides of Dracula",
+  "year": "1992",
+  "publisher": "Gonzo Games",
+  "developer": "The Toast Factory (Gonzo Games)",
+  "genres": [
+    "Plattform",
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Actionplattformspiel mit geteiltem Bildschirm: Man spielt Dracula oder Van Helsing und liefert sich ein Wettrennen mit der anderen Figur. Dracula will dreizehn Bräute gewinnen, Van Helsing die Gegenstände sammeln, um ihn zu besiegen. Wer zuerst fertig ist, gewinnt. Vorbild waren Horrorfilm-Lizenzen.\n\nEine Diskette. Crack von Skid Row.",
+  "texts": {
+    "de": "Actionplattformspiel mit geteiltem Bildschirm: Man spielt Dracula oder Van Helsing und liefert sich ein Wettrennen mit der anderen Figur. Dracula will dreizehn Bräute gewinnen, Van Helsing die Gegenstände sammeln, um ihn zu besiegen. Wer zuerst fertig ist, gewinnt. Vorbild waren Horrorfilm-Lizenzen.\n\nEine Diskette. Crack von Skid Row.",
+    "en": "An action platformer with a split screen: playing Dracula or Van Helsing, the player races against the other character. Dracula seeks thirteen brides, while Van Helsing gathers the items needed to defeat him. Whoever finishes first wins. The design was inspired by licensed horror titles.\n\nOne disk. Crack by Skid Row."
+  },
+  "images": {
+    "ss": "images/09/098dcc17ee23b3a3aa03d20eb812881cfd6e3187.png",
+    "sstitle": "images/84/845286e89a62484858364e2e9565999b13e235bb.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

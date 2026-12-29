@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2fd4f2fbba86fa79c2e995d4ff0defbdd8648e9f",
+  "md5": "1ca4c0b7b5a44395f07c2d3e98246464",
+  "crc32": "573774d2",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Populous.adf"
+  ],
+  "title": "Populous",
+  "year": "1989",
+  "publisher": "Electronic Arts",
+  "developer": "Bullfrog Productions",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "1-2",
+  "synopsis": "Als Gottheit lenkt man ein Volk nur mittelbar: Man hebt und senkt das Land, damit die Anhänger siedeln können, und schickt dem gegnerischen Volk Sümpfe, Erdbeben oder Fluten. Das Spiel gilt als Begründer der Göttersimulationen.\n\nEine Diskette. Gestartet wird von der Workbench aus mit einem Doppelklick auf das Symbol.\n\nEntwurf: Peter Molyneux, Glenn Corpes und andere · Musik: David Hanlon, Rob Hubbard",
+  "texts": {
+    "de": "Als Gottheit lenkt man ein Volk nur mittelbar: Man hebt und senkt das Land, damit die Anhänger siedeln können, und schickt dem gegnerischen Volk Sümpfe, Erdbeben oder Fluten. Das Spiel gilt als Begründer der Göttersimulationen.\n\nEine Diskette. Gestartet wird von der Workbench aus mit einem Doppelklick auf das Symbol.\n\nEntwurf: Peter Molyneux, Glenn Corpes und andere · Musik: David Hanlon, Rob Hubbard",
+    "en": "As a deity you guide a people only indirectly: you raise and lower the land so that your followers can settle, and send swamps, earthquakes or floods to the opposing people. The game is considered the founder of the god game genre.\n\nOne disk. The game is started from the Workbench by double-clicking the icon.\n\nDesign: Peter Molyneux, Glenn Corpes and others · Music: David Hanlon, Rob Hubbard"
+  },
+  "images": {
+    "ss": "images/fc/fc45e86ecef242e65ddffedf780b2dbcf833ea51.png",
+    "sstitle": "images/84/845b0cb0c9fd523eeb5afbf6d30e615a418dd019.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

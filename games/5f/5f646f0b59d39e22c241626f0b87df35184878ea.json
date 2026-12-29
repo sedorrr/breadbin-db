@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5f646f0b59d39e22c241626f0b87df35184878ea",
+  "md5": "3b521c875c07c6a5228860caa4393260",
+  "crc32": "56219aa6",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Carrier Command.adf"
+  ],
+  "title": "Carrier Command",
+  "year": "1988",
+  "publisher": "Rainbird",
+  "developer": "Realtime Games",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Zwei ferngesteuerte Flugzeugträger ringen um eine Gruppe von 64 Inseln. Man steuert den älteren der beiden, schickt Amphibienfahrzeuge und Flugzeuge los und baut auf den Inseln Stützpunkte für den Nachschub auf, bis man dem feindlichen Träger gewachsen ist. Die Welt wird in 3D mit gefüllten Flächen dargestellt.\n\nEine Diskette. Crack von Defjam und CCS.",
+  "texts": {
+    "de": "Zwei ferngesteuerte Flugzeugträger ringen um eine Gruppe von 64 Inseln. Man steuert den älteren der beiden, schickt Amphibienfahrzeuge und Flugzeuge los und baut auf den Inseln Stützpunkte für den Nachschub auf, bis man dem feindlichen Träger gewachsen ist. Die Welt wird in 3D mit gefüllten Flächen dargestellt.\n\nEine Diskette. Crack von Defjam und CCS.",
+    "en": "Two remote-controlled aircraft carriers fight over a group of 64 islands. You command the older of the two, send out amphibious vehicles and aircraft and build bases on the islands to secure supplies until you are a match for the enemy carrier. The world is shown in 3D with filled polygons.\n\nOne disk. Crack by Defjam and CCS."
+  },
+  "images": {
+    "ss": "images/40/40fba01490eaca4a94a7c9d8de6a97304749dae3.png",
+    "sstitle": "images/45/4534b0ac1d6f0f4bd51a4f325717d54d222e5e09.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b15e6093de8695c77cd3eebf7fda99174ef56966",
+  "md5": "c1b5b0058f0e1c8b44ff068319a31245",
+  "crc32": "163b5435",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Fire Power.adf"
+  ],
+  "title": "Fire Power",
+  "year": "1988",
+  "publisher": "MicroIllusions",
+  "developer": "Silent Software",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "Mit einem Panzer fährt man durch eine weitläufige, von oben gezeigte Landschaft, um in die gegnerische Basis einzudringen und die Flagge zu erobern. Geschütztürme, Befestigungen und Hubschrauber stellen sich in den Weg, viele Gebäude lassen sich zerstören. Zu zweit treten die Parteien gegeneinander an.\n\nEine Diskette.",
+  "texts": {
+    "de": "Mit einem Panzer fährt man durch eine weitläufige, von oben gezeigte Landschaft, um in die gegnerische Basis einzudringen und die Flagge zu erobern. Geschütztürme, Befestigungen und Hubschrauber stellen sich in den Weg, viele Gebäude lassen sich zerstören. Zu zweit treten die Parteien gegeneinander an.\n\nEine Diskette.",
+    "en": "A tank is driven through a large landscape seen from above in order to break into the enemy base and capture its flag. Gun turrets, fortifications and helicopters stand in the way, and many buildings can be destroyed. With two players, the sides fight each other.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/b6/b602bddb86cf483fe7708d66756abf60e3512a59.png",
+    "sstitle": "images/3a/3a36e3707bfb7130d81deec37e1033bc4a91730a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

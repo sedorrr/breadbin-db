@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8baada13f93028ecc27c24596209fe6eff8f77ce",
+  "md5": "9fbac5b2273823d6dd73f504ec4722ec",
+  "crc32": "b89dd1c5",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Plotting.adf"
+  ],
+  "title": "Plotting",
+  "year": "1990",
+  "publisher": "Ocean",
+  "developer": "Ocean France",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten von Taito. Mit einer kleinen Figur wirft man Blöcke gegen einen Stapel, um gleiche Symbole abzuräumen; über Wände und Kanten prallt der Stein ab. Das Ganze läuft gegen die Zeit, Sonderblöcke helfen weiter. Zwei Spieler können gleichzeitig antreten.\n\nEine Diskette. Crack von Angels.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Taito. Mit einer kleinen Figur wirft man Blöcke gegen einen Stapel, um gleiche Symbole abzuräumen; über Wände und Kanten prallt der Stein ab. Das Ganze läuft gegen die Zeit, Sonderblöcke helfen weiter. Zwei Spieler können gleichzeitig antreten.\n\nEine Diskette. Crack von Angels.",
+    "en": "A conversion of Taito's arcade game. A little character throws blocks at a stack in order to clear matching symbols, with the block bouncing off walls and edges. It is played against the clock, and special blocks offer help. Two players can compete at the same time.\n\nOne disk. Crack by Angels."
+  },
+  "images": {
+    "ss": "images/26/26e64202bf329c2f654b868a01d59cc8160d328a.png",
+    "sstitle": "images/c6/c60422b663e49e7f0796100b202159ef0ef5e7a6.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

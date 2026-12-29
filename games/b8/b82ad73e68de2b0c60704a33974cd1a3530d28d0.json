@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "b82ad73e68de2b0c60704a33974cd1a3530d28d0",
+  "md5": "6c62fc7020ef472ef1702b8bdf9b40d7",
+  "crc32": "294ab66b",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Mission Andromeda (Demonware).adf"
+  ],
+  "title": "Mission Andromeda",
+  "year": "1988",
+  "publisher": "Demonware",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "synopsis": "Weltraum-Shooter in der Art von „Space Harrier“: Das eigene Raumschiff ist von hinten zu sehen und fliegt über scrollende Planetenoberflächen in den Bildschirm hinein. Angreifende Gegner werden abgeschossen, Kapseln bringen bessere Waffen. Am Ende einer Welt wartet ein Mutterschiff, danach führt der Weg kämpfend durchs All zum nächsten von sechzehn Planeten.\n\nEine Diskette.",
+  "texts": {
+    "de": "Weltraum-Shooter in der Art von „Space Harrier“: Das eigene Raumschiff ist von hinten zu sehen und fliegt über scrollende Planetenoberflächen in den Bildschirm hinein. Angreifende Gegner werden abgeschossen, Kapseln bringen bessere Waffen. Am Ende einer Welt wartet ein Mutterschiff, danach führt der Weg kämpfend durchs All zum nächsten von sechzehn Planeten.\n\nEine Diskette.",
+    "en": "A space shooter in the style of “Space Harrier”: the player's ship is seen from behind and flies into the screen across scrolling planet surfaces. Attacking enemies are shot down, and pods provide better weapons. A mother ship waits at the end of each world, after which the route leads through a fight in space to the next of sixteen planets.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/d3/d36b1bb3a5cd71efdd3f8b3d64a06fb916bb8ab3.png",
+    "sstitle": "images/01/01bbc478f784f2b6300779a15535b97d93d047b8.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

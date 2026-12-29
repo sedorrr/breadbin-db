@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "728aaba339e26bbdb880f40308db7226b0ea5aab",
+  "md5": "6e558be61d0292e31ce5ab6ec2d26a96",
+  "crc32": "3a20648f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Hyperdome.adf"
+  ],
+  "title": "Hyperdome",
+  "year": "1989",
+  "publisher": "Exocet",
+  "developer": "Microwish",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "synopsis": "Als Abschlussprüfung nach fünf Jahren Ausbildung muss ein Kampfpilot der Föderation das Hyperdome überleben. Im horizontal scrollenden Shooter schießt man auf alles und weicht Hindernissen aus, deren Berührung das Schiff zerstört. Eingesammelte Marken wählen eines von neun Extras, etwa Zielsuchraketen, Satellit oder Schild.\n\nEine Diskette. Fassung mit Trainer von Skid Row: Leben, keine Kollision, Waffen und Startlevel.",
+  "texts": {
+    "de": "Als Abschlussprüfung nach fünf Jahren Ausbildung muss ein Kampfpilot der Föderation das Hyperdome überleben. Im horizontal scrollenden Shooter schießt man auf alles und weicht Hindernissen aus, deren Berührung das Schiff zerstört. Eingesammelte Marken wählen eines von neun Extras, etwa Zielsuchraketen, Satellit oder Schild.\n\nEine Diskette. Fassung mit Trainer von Skid Row: Leben, keine Kollision, Waffen und Startlevel.",
+    "en": "As a final test after five years of training, a fighter pilot of the Federation has to survive the Hyperdome. In this horizontally scrolling shooter everything is fired at, and touching the landscape destroys the ship. Collected markers select one of nine extras, such as homing missiles, a satellite or a shield.\n\nOne disk. Version with trainer by Skid Row: lives, no collision, weapons and starting level."
+  },
+  "images": {
+    "ss": "images/7f/7f48450d0bb87485ea07c0839579c04d33113dc1.png",
+    "sstitle": "images/c2/c2eea4170f5745da34890f9ce5eee104f27a1da6.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

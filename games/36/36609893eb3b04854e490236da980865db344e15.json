@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "36609893eb3b04854e490236da980865db344e15",
+  "md5": "5d9db720d3faf2402bf9c5d05f7424e2",
+  "crc32": "7a0079a5",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Bill & Ted's Excellent Adventure.adf"
+  ],
+  "title": "Bill & Ted's Excellent Adventure",
+  "year": "1991",
+  "publisher": "Capstone",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Spiel zum Film: Mit der Zeitreise-Telefonzelle, die ihnen Rufus überlässt, reisen Bill und Ted in verschiedene Epochen, sammeln Gegenstände und überreden historische Persönlichkeiten mitzukommen, manche nur gegen das passende Geschenk. So sollen sie ihr Geschichtsreferat bestehen und die Band Wyld Stallyns retten.\n\nEine Diskette. Englische Texte. Crack von Skid Row.",
+  "texts": {
+    "de": "Spiel zum Film: Mit der Zeitreise-Telefonzelle, die ihnen Rufus überlässt, reisen Bill und Ted in verschiedene Epochen, sammeln Gegenstände und überreden historische Persönlichkeiten mitzukommen, manche nur gegen das passende Geschenk. So sollen sie ihr Geschichtsreferat bestehen und die Band Wyld Stallyns retten.\n\nEine Diskette. Englische Texte. Crack von Skid Row.",
+    "en": "The game of the film: using the time-travelling phone booth lent by Rufus, Bill and Ted visit various eras, collect items and persuade historical figures to follow them, some only for the right gift. That way they are to pass their history report and keep the band Wyld Stallyns together.\n\nOne disk. English text. Crack by Skid Row."
+  },
+  "images": {
+    "ss": "images/3b/3bd3440977b5b9c74c343c82eac06001d8503da5.png",
+    "sstitle": "images/2d/2d3e43e004dd5e251b584a9f9f9233a2f0069877.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

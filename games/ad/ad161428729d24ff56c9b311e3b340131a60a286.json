@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ad161428729d24ff56c9b311e3b340131a60a286",
+  "md5": "8b5fb3b3d1ea583dc02e0890bd279c54",
+  "crc32": "43d76489",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Arnie.adf"
+  ],
+  "title": "Arnie",
+  "year": "1992",
+  "publisher": "Zeppelin Games",
+  "developer": "Realms of Fantasy",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Actionspiel um den Soldaten Arnie, der sich als Ein-Mann-Armee allein durch feindliches Gebiet kämpft. Zu Beginn jeder Mission nennt eine Einsatzbesprechung das Ziel, zum Beispiel ein unterirdisches Raketensilo zu finden. In einer von der Seite gezeigten, mitscrollenden Landschaft rückt man vor, schießt auf gegnerische Soldaten und weicht ihrem Feuer aus. Ein Nachfolger erschien 1993 unter dem Titel „Arnie 2“.\n\nEine Diskette.",
+  "texts": {
+    "de": "Actionspiel um den Soldaten Arnie, der sich als Ein-Mann-Armee allein durch feindliches Gebiet kämpft. Zu Beginn jeder Mission nennt eine Einsatzbesprechung das Ziel, zum Beispiel ein unterirdisches Raketensilo zu finden. In einer von der Seite gezeigten, mitscrollenden Landschaft rückt man vor, schießt auf gegnerische Soldaten und weicht ihrem Feuer aus. Ein Nachfolger erschien 1993 unter dem Titel „Arnie 2“.\n\nEine Diskette.",
+    "en": "An action game about the soldier Arnie, a one-man army fighting his way through enemy territory. A briefing names the objective at the start of each mission, for example finding an underground missile silo. The player advances through a scrolling landscape seen from the side, shoots at enemy soldiers and dodges their fire. A sequel called “Arnie 2” followed in 1993.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/55/55a79ac07cbe1f06b346683949b2c18898d4d961.png",
+    "sstitle": "images/30/30782afd6d11025c7a668c3eb57fb1f369e7164f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

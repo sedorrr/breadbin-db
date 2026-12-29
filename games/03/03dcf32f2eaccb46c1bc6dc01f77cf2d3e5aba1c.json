@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "03dcf32f2eaccb46c1bc6dc01f77cf2d3e5aba1c",
+  "md5": "caf68bf25158ca17e9f201da049da56b",
+  "crc32": "0c589ded",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Shufflepuck Cafe.adf"
+  ],
+  "title": "Shufflepuck Café",
+  "year": "1989",
+  "publisher": "Domark",
+  "developer": "Brøderbund",
+  "genres": [
+    "Sport",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Airhockey in einer Weltraumkneipe: Mit der Maus führt man den Schläger und versucht, den Puck ins Tor des Gegenübers zu befördern. Die außerirdischen Gegner haben eigene Spielweisen, manche schummeln. Man kann einzelne Partien spielen oder ein Turnier bestreiten.\n\nEine Diskette. Wird mit der Maus gespielt. Crack von Paranoimia.",
+  "texts": {
+    "de": "Airhockey in einer Weltraumkneipe: Mit der Maus führt man den Schläger und versucht, den Puck ins Tor des Gegenübers zu befördern. Die außerirdischen Gegner haben eigene Spielweisen, manche schummeln. Man kann einzelne Partien spielen oder ein Turnier bestreiten.\n\nEine Diskette. Wird mit der Maus gespielt. Crack von Paranoimia.",
+    "en": "Air hockey in a space bar: the bat is moved with the mouse, the aim being to put the puck into the opponent's goal. The alien opponents each have their own style, and some of them cheat. Single matches or a tournament can be played.\n\nOne disk. Played with the mouse. Crack by Paranoimia."
+  },
+  "images": {
+    "sstitle": "images/c7/c778004d2319a5f306c45ce5538c29e8f675e5b4.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

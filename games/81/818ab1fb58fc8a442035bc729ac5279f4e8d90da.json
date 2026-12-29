@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "818ab1fb58fc8a442035bc729ac5279f4e8d90da",
+  "md5": "c1624d6c8dc1bd979a63a7e30fcfa5dc",
+  "crc32": "7a5267a8",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Roadwar 2000.adf"
+  ],
+  "title": "Roadwar 2000",
+  "year": "1987",
+  "publisher": "SSI",
+  "developer": "Westwood",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Nach einer Epidemie ist in den USA die Ordnung zusammengebrochen, Banden beherrschen die Straßen. Als Anführer einer solchen Bande zieht man über die Landkarte von Stadt zu Stadt, sucht Nahrung, Treibstoff und weitere Fahrzeuge und kämpft rundenweise gegen Rivalen. Mit wachsender Stärke lassen sich ganze Städte kontrollieren. Ziel ist es, acht Wissenschaftler zu finden und zusammenzubringen.\n\nEine Diskette.",
+  "texts": {
+    "de": "Nach einer Epidemie ist in den USA die Ordnung zusammengebrochen, Banden beherrschen die Straßen. Als Anführer einer solchen Bande zieht man über die Landkarte von Stadt zu Stadt, sucht Nahrung, Treibstoff und weitere Fahrzeuge und kämpft rundenweise gegen Rivalen. Mit wachsender Stärke lassen sich ganze Städte kontrollieren. Ziel ist es, acht Wissenschaftler zu finden und zusammenzubringen.\n\nEine Diskette.",
+    "en": "After an epidemic, order has collapsed in the USA and gangs rule the roads. As the leader of one of them, the player travels from city to city across the map, searches for food, fuel and more vehicles, and fights rivals in turn-based combat. As the gang grows stronger, whole cities can be brought under control. The goal is to find eight scientists and bring them together.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/ad/ad57655931bc3b5a472f2d86c9caf2d52911fee8.png",
+    "sstitle": "images/7f/7fdd55418e1bb806bb3d4294cc9f61d786f149d6.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

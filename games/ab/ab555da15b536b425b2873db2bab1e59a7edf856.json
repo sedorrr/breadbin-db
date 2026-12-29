@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ab555da15b536b425b2873db2bab1e59a7edf856",
+  "md5": "854a54081a71b0990d4890bee9d6d72b",
+  "crc32": "fc840ad7",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Space Rogue.adf"
+  ],
+  "title": "Space Rogue",
+  "year": "1990",
+  "publisher": "Origin",
+  "developer": "Technology Works",
+  "genres": [
+    "Rollenspiele",
+    "Simulation"
+  ],
+  "synopsis": "Mischung aus Weltraumflug, Handel und Rollenspiel. Im Cockpit fliegt man in 3D zwischen Raumstationen und Außenposten, kämpft gegen andere Schiffe und reist durch Malir-Tore in andere Sternsysteme. An Bord der Stationen wechselt die Ansicht zur Draufsicht, dort lassen sich Gespräche führen und Aufträge annehmen. Mit Handelsgewinnen wird das Schiff ausgebaut; der Ruf bei Imperium, Piraten und anderen Gruppen hängt vom eigenen Verhalten ab.\n\nEine Diskette. Crack von Quartex.",
+  "texts": {
+    "de": "Mischung aus Weltraumflug, Handel und Rollenspiel. Im Cockpit fliegt man in 3D zwischen Raumstationen und Außenposten, kämpft gegen andere Schiffe und reist durch Malir-Tore in andere Sternsysteme. An Bord der Stationen wechselt die Ansicht zur Draufsicht, dort lassen sich Gespräche führen und Aufträge annehmen. Mit Handelsgewinnen wird das Schiff ausgebaut; der Ruf bei Imperium, Piraten und anderen Gruppen hängt vom eigenen Verhalten ab.\n\nEine Diskette. Crack von Quartex.",
+    "en": "A mix of space flight, trading and role-playing. From the cockpit the player flies in 3D between space stations and outposts, fights other ships and travels to other star systems through Malir Gates. Aboard the stations the view changes to top-down, where conversations are held and tasks accepted. Trading profits pay for ship upgrades; the player's standing with the Imperium, the pirates and other groups depends on their actions.\n\nOne disk. Crack by Quartex."
+  },
+  "images": {
+    "ss": "images/86/863b771eb183ab9485fff63d35ff77b7c7059a7f.png",
+    "sstitle": "images/8c/8c15df637dd2574cbe1e4daec9ea3cc13fde6d06.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

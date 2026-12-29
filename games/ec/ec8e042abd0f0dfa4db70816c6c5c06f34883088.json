@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ec8e042abd0f0dfa4db70816c6c5c06f34883088",
+  "md5": "92a4486b635252e3ee4024aa2fa2c7d3",
+  "crc32": "22ad6b31",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Baby Jo in 'Going Home'.adf"
+  ],
+  "title": "Baby Jo in 'Going Home'",
+  "year": "1991",
+  "publisher": "Loriciel",
+  "developer": "Loriciel",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Jump 'n' Run um das Baby Jo, das allein den Weg nach Hause finden muss. Unterwegs ist auf Durst und Windel zu achten: Wird das Kind zu durstig oder die Windel zu nass, geht ein Leben verloren. Aufgesammelte Rasseln kann Jo auf Gegner werfen.\n\nEine Diskette. Fassung mit Trainer von Legend: Leben, Energie und Startlevel.",
+  "texts": {
+    "de": "Jump 'n' Run um das Baby Jo, das allein den Weg nach Hause finden muss. Unterwegs ist auf Durst und Windel zu achten: Wird das Kind zu durstig oder die Windel zu nass, geht ein Leben verloren. Aufgesammelte Rasseln kann Jo auf Gegner werfen.\n\nEine Diskette. Fassung mit Trainer von Legend: Leben, Energie und Startlevel.",
+    "en": "A platform game about baby Jo, who has to find the way home alone. Along the way thirst and the nappy need watching: if the child gets too thirsty or the nappy too wet, a life is lost. Rattles picked up on the way can be thrown at enemies.\n\nOne disk. Version with trainer by Legend: lives, energy and starting level."
+  },
+  "images": {
+    "ss": "images/3d/3d5d3f3a8ea31d2448b1bf277aaee0a14fde2024.png",
+    "sstitle": "images/f8/f85b6307b4f239e52b04028f6b549f3e8359d44a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

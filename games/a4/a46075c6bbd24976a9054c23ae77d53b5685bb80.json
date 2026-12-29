@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "a46075c6bbd24976a9054c23ae77d53b5685bb80",
+  "md5": "e1965c7516a4354ea10ccff8e7559fb8",
+  "crc32": "ff868037",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Bombuzal.adf"
+  ],
+  "title": "Bombuzal",
+  "year": "1988",
+  "publisher": "Image Works",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "Denkspiel, in dem die kleine Figur Bombuzal auf schwebenden Inseln sämtliche Bomben zur Explosion bringen muss. Große Bomben haben eine solche Reichweite, dass man sie nur über Kettenreaktionen mit kleineren zünden kann. Später kommen Eisflächen, verschiebbare Bomben und weitere Tücken hinzu.\n\nEine Diskette.\n\nDesign: Antony Crowther, David Bishop",
+  "texts": {
+    "de": "Denkspiel, in dem die kleine Figur Bombuzal auf schwebenden Inseln sämtliche Bomben zur Explosion bringen muss. Große Bomben haben eine solche Reichweite, dass man sie nur über Kettenreaktionen mit kleineren zünden kann. Später kommen Eisflächen, verschiebbare Bomben und weitere Tücken hinzu.\n\nEine Diskette.\n\nDesign: Antony Crowther, David Bishop",
+    "en": "A puzzle game in which little Bombuzal has to detonate every bomb on floating islands. Large bombs have such a big blast radius that they can only be set off through chain reactions started with smaller ones. Later levels add ice, movable bombs and other hazards.\n\nOne disk.\n\nDesign: Antony Crowther, David Bishop"
+  },
+  "images": {
+    "sstitle": "images/45/451d4f3dbf604411ce0ca726942f258817967c93.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

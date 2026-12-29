@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "fa40e27f0fc1f80e13b4e40bae79e721fb49eafc",
+  "md5": "d08a0ff77a7f63ed7758d280be70b328",
+  "crc32": "0bd257c3",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "ORB_BLAST_1.7.2.adf"
+  ],
+  "title": "OrbBlast",
+  "year": "2026",
+  "publisher": "TigerPawSoft",
+  "developer": "TigerPawSoft",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Bubble-Shooter auf einer Raumstation: Ein Astronaut schießt mit der Bazooka farbige Kugeln auf eine herabsinkende Wand, auch über die Seitenwände. Drei oder mehr gleiche Kugeln platzen, lose fallen herab. Überschreitet die Wand die rote Laserlinie, geht eines von drei Leben verloren. Kapseln bringen Extras, und später greift ein Mutterschiff ein.\n\nEine Diskette. Läuft auf einem Amiga 500 mit 512 KB.",
+  "texts": {
+    "de": "Bubble-Shooter auf einer Raumstation: Ein Astronaut schießt mit der Bazooka farbige Kugeln auf eine herabsinkende Wand, auch über die Seitenwände. Drei oder mehr gleiche Kugeln platzen, lose fallen herab. Überschreitet die Wand die rote Laserlinie, geht eines von drei Leben verloren. Kapseln bringen Extras, und später greift ein Mutterschiff ein.\n\nEine Diskette. Läuft auf einem Amiga 500 mit 512 KB.",
+    "en": "A bubble shooter on a space station: an astronaut fires coloured orbs from a bazooka at a descending wall, also bouncing them off the sides. Three or more matching orbs pop and loose ones fall. If the wall crosses the red laser line, one of three lives is lost. Capsules give power-ups, and a mothership joins in later.\n\nOne disk. Runs on an Amiga 500 with 512 KB."
+  },
+  "images": {
+    "ss": "images/4f/4fbf95317d1fb9bbe5ef6e54c1cc91e111475b3f.png",
+    "sstitle": "images/76/768d2c3e7ea23a14ba7e275394cf58568410381c.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

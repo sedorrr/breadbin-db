@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f190c6f7814f83ba4bd022051fd9d1e37ae9d836",
+  "md5": "696341775cf2403250a80499029e53d3",
+  "crc32": "412fc171",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Axel's Magic Hammer.adf"
+  ],
+  "title": "Axel's Magic Hammer",
+  "year": "1989",
+  "publisher": "Gremlin",
+  "developer": "Core Design",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Jump 'n' Run um einen Jungen mit einem Zauberhammer, mit dem er allerlei Gegner aus dem Weg räumt. Der Hammer zerschlägt auch Blöcke, hinter denen Extras versteckt sind. So erlaubt etwa ein Fahrradhelm, Blöcke beim Springen mit dem Kopf von unten aufzubrechen.\n\nEine Diskette. Fassung mit Trainer von Avenger: Leben, Energie, Zeit, keine Kollision und Schlüssel.",
+  "texts": {
+    "de": "Jump 'n' Run um einen Jungen mit einem Zauberhammer, mit dem er allerlei Gegner aus dem Weg räumt. Der Hammer zerschlägt auch Blöcke, hinter denen Extras versteckt sind. So erlaubt etwa ein Fahrradhelm, Blöcke beim Springen mit dem Kopf von unten aufzubrechen.\n\nEine Diskette. Fassung mit Trainer von Avenger: Leben, Energie, Zeit, keine Kollision und Schlüssel.",
+    "en": "A platform game about a boy with a magic hammer, which he uses to batter the various nasties in his way. The hammer also smashes blocks that hide power-ups. A bicycle helmet, for instance, lets him break blocks from below by jumping into them head first.\n\nOne disk. Version with trainer by Avenger: lives, energy, time, no collision and keys."
+  },
+  "images": {
+    "ss": "images/5e/5eafc29ff851c34e5e44f45319974c62ea734056.png",
+    "sstitle": "images/5a/5aade695bbea65faca71c3c29ad7a84d18491572.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

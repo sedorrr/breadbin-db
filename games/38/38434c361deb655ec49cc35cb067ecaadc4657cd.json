@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "38434c361deb655ec49cc35cb067ecaadc4657cd",
+  "md5": "548cb7620f70211a85f1a3f80c5006ed",
+  "crc32": "6b96038e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "FortunaCore.adf"
+  ],
+  "title": "Fortuna Core",
+  "year": "2026",
+  "publisher": "BlitterForge",
+  "developer": "BlitterForge",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Im Jahr 2055 einer Parallelwelt ist das Römische Reich nie untergegangen, doch eine vom Kaiser entfesselte künstliche Intelligenz hat die Kontrolle übernommen. Als Elitekämpfer Roms schlägt man sich durch feindliche Gebiete, schaltet abtrünnige Kommandanten aus und sucht den Kern der Master-KI.\n\nEine Diskette. Für den Amiga 1200 (AGA), ohne Erweiterung.",
+  "texts": {
+    "de": "Im Jahr 2055 einer Parallelwelt ist das Römische Reich nie untergegangen, doch eine vom Kaiser entfesselte künstliche Intelligenz hat die Kontrolle übernommen. Als Elitekämpfer Roms schlägt man sich durch feindliche Gebiete, schaltet abtrünnige Kommandanten aus und sucht den Kern der Master-KI.\n\nEine Diskette. Für den Amiga 1200 (AGA), ohne Erweiterung.",
+    "en": "In the year 2055 of an alternate world the Roman Empire never fell, but an artificial intelligence unleashed by the Emperor has seized control. As an elite operative of Rome the player fights through hostile territory, eliminates rogue commanders and searches for the core of the Master AI.\n\nOne disk. For the Amiga 1200 (AGA), no expansion needed."
+  },
+  "images": {
+    "ss": "images/e2/e209f5d243b9c4fbe8982e803c632ab4b924aa4d.png",
+    "sstitle": "images/88/881e42cc61bada1528fae6d4825bc5c34bf0679a.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "96402605bae2cc779a787417eed8f4dfdd76564d",
+  "md5": "248f6f098b2a4a92392f9459765b86ca",
+  "crc32": "4bbbe83e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Galaxy Force II.adf"
+  ],
+  "title": "Galaxy Force II",
+  "year": "1990",
+  "publisher": "Activision",
+  "developer": "Software Studios",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Spielautomaten von Sega: In Pseudo-3D mit Sicht von hinten fliegt ein Raumschiff durch fünf unterschiedliche Welten, erst frei, dann durch Tunnel und Schluchten, und zerstört am Ende eine feindliche Basis. Treffer und Zusammenstöße kosten Energie. Neben der Bordkanone stehen Lenkraketen bereit.\n\nEine Diskette. Fassung mit Trainer von Tristar: Energie.\n\nCode: Bill Allen · Grafik: Kevin Bulmer",
+  "texts": {
+    "de": "Umsetzung des Spielautomaten von Sega: In Pseudo-3D mit Sicht von hinten fliegt ein Raumschiff durch fünf unterschiedliche Welten, erst frei, dann durch Tunnel und Schluchten, und zerstört am Ende eine feindliche Basis. Treffer und Zusammenstöße kosten Energie. Neben der Bordkanone stehen Lenkraketen bereit.\n\nEine Diskette. Fassung mit Trainer von Tristar: Energie.\n\nCode: Bill Allen · Grafik: Kevin Bulmer",
+    "en": "A conversion of Sega's arcade game: shown in pseudo-3D from behind, a spaceship flies through five different worlds, first in the open and then through tunnels and canyons, before destroying an enemy base. Hits and collisions drain energy. Guided missiles are available in addition to the cannon.\n\nOne disk. Version with trainer by Tristar: energy.\n\nCode: Bill Allen · Graphics: Kevin Bulmer"
+  },
+  "images": {
+    "ss": "images/5a/5a3f81fdc153230d4cb499d51aa8fa8133cbcf54.png",
+    "sstitle": "images/06/068786123fdb889ba18cbee9cdc659df1f413054.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

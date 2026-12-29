@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "08a2e667e3f73502cac9f7cd94b11e55c44142a1",
+  "md5": "77896f5283c1927a7feb7ef970712cc6",
+  "crc32": "4db6c8b0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Where in Time is Carmen Sandiego (1990)(Broderbund)(Disk 1 of 2).adf"
+  ],
+  "title": "Where in Time Is Carmen Sandiego?",
+  "year": "1990",
+  "publisher": "Brøderbund",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Lernspiel",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Lernspiel im Detektivgewand. Als Ermittler der Agentur ACME reist man durch die Geschichte, befragt Zeugen, wertet mit Nachschlagewissen Hinweise zu Zeit und Ort aus, besorgt einen Haftbefehl und fasst Carmen Sandiego und ihre Bande.\n\nZwei Disketten.",
+  "texts": {
+    "de": "Lernspiel im Detektivgewand. Als Ermittler der Agentur ACME reist man durch die Geschichte, befragt Zeugen, wertet mit Nachschlagewissen Hinweise zu Zeit und Ort aus, besorgt einen Haftbefehl und fasst Carmen Sandiego und ihre Bande.\n\nZwei Disketten.",
+    "en": "An educational detective game. As an agent of ACME, the player travels through history, questions witnesses, uses reference knowledge to interpret clues about time and place, obtains a warrant and arrests Carmen Sandiego and her gang.\n\nTwo disks."
+  },
+  "images": {
+    "ss": "images/d0/d0e363fed60286b3107ca0054f8d86259e3bd4b4.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

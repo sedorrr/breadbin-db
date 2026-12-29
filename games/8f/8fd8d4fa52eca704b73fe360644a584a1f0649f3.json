@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8fd8d4fa52eca704b73fe360644a584a1f0649f3",
+  "md5": "a9cf7c72a0d14556b22e80dbe39888ac",
+  "crc32": "2ccbeecb",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "E-Motion.adf"
+  ],
+  "title": "E-Motion",
+  "year": "1990",
+  "publisher": "U.S. Gold",
+  "developer": "The Assembly Line",
+  "genres": [
+    "Puzzle",
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Mit einer runden Kapsel schubst man Kugeln an, bis gleichfarbige zusammenstoßen und verschwinden. Treffen verschiedene Farben aufeinander, entstehen neue. Manche Kugeln hängen an Gummibändern, und wer zu lange braucht, dem platzen sie. 50 Level.\n\nEine Diskette. Crack von Defjam, CCS und ACC.",
+  "texts": {
+    "de": "Mit einer runden Kapsel schubst man Kugeln an, bis gleichfarbige zusammenstoßen und verschwinden. Treffen verschiedene Farben aufeinander, entstehen neue. Manche Kugeln hängen an Gummibändern, und wer zu lange braucht, dem platzen sie. 50 Level.\n\nEine Diskette. Crack von Defjam, CCS und ACC.",
+    "en": "Using a round craft you nudge spheres until those of the same colour collide and vanish. When different colours meet, new ones appear. Some spheres are tied together with elastic bands, and if you take too long they explode. 50 levels.\n\nOne disk. Crack by Defjam, CCS and ACC."
+  },
+  "images": {
+    "ss": "images/be/be184c08de6c1963edd91dd5f0edfff0abe4a9c6.png",
+    "sstitle": "images/12/12b389212ee6e8330fcf8d604557a5444e99b36f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a428443f7386cfdfee71c39308e226a08cb74904",
+  "md5": "d4a80884f3cc713f22bce3cafceb921b",
+  "crc32": "3af6be9f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Night Shift.adf"
+  ],
+  "title": "Night Shift",
+  "year": "1990",
+  "publisher": "Lucasfilm Games",
+  "developer": "Attention to Detail",
+  "genres": [
+    "Plattform",
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "In der Fabrik von „Industrial Might and Logic“ hält man während der Schicht eine verschachtelte Maschine am Laufen, die Star-Wars-Spielfiguren herstellt. Man klettert durch die Anlage, legt Schalter um, behebt Störungen und vertreibt Saboteure, um das Produktionssoll zu erfüllen. Zwei Spieler wechseln sich ab.\n\nEine Diskette.",
+  "texts": {
+    "de": "In der Fabrik von „Industrial Might and Logic“ hält man während der Schicht eine verschachtelte Maschine am Laufen, die Star-Wars-Spielfiguren herstellt. Man klettert durch die Anlage, legt Schalter um, behebt Störungen und vertreibt Saboteure, um das Produktionssoll zu erfüllen. Zwei Spieler wechseln sich ab.\n\nEine Diskette.",
+    "en": "In the factory of “Industrial Might and Logic” a convoluted machine producing Star Wars action figures has to be kept running through the shift. The player climbs around the contraption, flips switches, fixes faults and chases off saboteurs to meet the quota. Two players take turns.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/fb/fbbb47a4f910b11629c9869931022cf0542cddde.png",
+    "sstitle": "images/c0/c070360fda3c6c0e72b2b836492e485b0a9d4670.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

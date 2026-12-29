@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6ef3e6a2bc4a6f6f126a2be9a240eaa3a50f2b46",
+  "md5": "8f274bdad275cc45c49977499d30af7c",
+  "crc32": "514f85bd",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Extase.adf"
+  ],
+  "title": "Extase",
+  "year": "1990",
+  "publisher": "Virgin",
+  "developer": "Cryo",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "Action-Puzzle als Duell: Auf einem symmetrischen Netz aus Leitungen, Schaltern und Sicherungen wird gegen den Computer oder eine zweite Person gespielt. Ziel ist es, einer Androidin in jedem Level eine ihrer Sinnesfunktionen zurückzugeben. Die Idee führt ein Minispiel aus Purple Saturn Day fort.\n\nEine Diskette.",
+  "texts": {
+    "de": "Action-Puzzle als Duell: Auf einem symmetrischen Netz aus Leitungen, Schaltern und Sicherungen wird gegen den Computer oder eine zweite Person gespielt. Ziel ist es, einer Androidin in jedem Level eine ihrer Sinnesfunktionen zurückzugeben. Die Idee führt ein Minispiel aus Purple Saturn Day fort.\n\nEine Diskette.",
+    "en": "An action puzzle played as a duel: on a symmetrical network of wires, switches and fuses, the player competes against the computer or a second person. The aim is to restore one of an android woman's senses in each level. The idea carries on a mini game from Purple Saturn Day.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/49/492c3707dc4a8e83ea55c2327dc52563608eb9c9.png",
+    "sstitle": "images/62/625c1b9234915a492a1cfc0b13e9a45555e34bde.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

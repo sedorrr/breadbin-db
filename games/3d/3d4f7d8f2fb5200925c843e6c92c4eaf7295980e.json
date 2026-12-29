@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3d4f7d8f2fb5200925c843e6c92c4eaf7295980e",
+  "md5": "a0caf279b5daa5f2d4b324c4e50b5df1",
+  "crc32": "c250487f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Street Fighter.adf"
+  ],
+  "title": "Street Fighter",
+  "year": "1988",
+  "publisher": "GO!",
+  "developer": "Tiertex",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten von Capcom. Der Kämpfer Ryu tritt in mehreren Ländern in Zweikämpfen gegen Gegner an, setzt Schläge und Tritte ein und muss genügend Runden gewinnen, um weiterzukommen. Ein zweiter Spieler kann als Ken mitmachen.\n\nEine Diskette.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Capcom. Der Kämpfer Ryu tritt in mehreren Ländern in Zweikämpfen gegen Gegner an, setzt Schläge und Tritte ein und muss genügend Runden gewinnen, um weiterzukommen. Ein zweiter Spieler kann als Ken mitmachen.\n\nEine Diskette.",
+    "en": "A conversion of Capcom's arcade game. The fighter Ryu takes on opponents in one-on-one bouts in several countries, using punches and kicks, and has to win enough rounds to advance. A second player can join as Ken.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/b2/b29801dbed4facc598b0f28b08c765177c4a0a6c.png",
+    "sstitle": "images/05/057c71e5855e8ef9da6d06e082452af1c3a4d2f2.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

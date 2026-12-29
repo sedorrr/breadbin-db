@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "dbd468c8e73c32a5da65d566fb00f10e05113f1f",
+  "md5": "98b188f5b398630c340097075c42ccc1",
+  "crc32": "6f61dfb2",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "hydra castle labyrinth.adf"
+  ],
+  "title": "Hydra Castle Labyrinth",
+  "year": "2026",
+  "publisher": "IcarusLab",
+  "developer": "IcarusLab",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des kleinen Metroidvania von E. Hashimoto (Buster). Ein Ritter erkundet Burghallen, Höhlen und Lavagruben und kämpft gegen Schleime, Fledermäuse, Ritter und große Endgegner. Nebenwaffen, Schlüssel und Gegenstände wie Doppelsprungstiefel oder Spitzhacke öffnen neue Wege. Der Spielstand lässt sich auf Diskette sichern.\n\nEine Diskette. Benötigt 1 MB RAM; unterstützt CD32-Pad und zweiten Feuerknopf.",
+  "texts": {
+    "de": "Umsetzung des kleinen Metroidvania von E. Hashimoto (Buster). Ein Ritter erkundet Burghallen, Höhlen und Lavagruben und kämpft gegen Schleime, Fledermäuse, Ritter und große Endgegner. Nebenwaffen, Schlüssel und Gegenstände wie Doppelsprungstiefel oder Spitzhacke öffnen neue Wege. Der Spielstand lässt sich auf Diskette sichern.\n\nEine Diskette. Benötigt 1 MB RAM; unterstützt CD32-Pad und zweiten Feuerknopf.",
+    "en": "A port of the small Metroidvania by E. Hashimoto (Buster). A knight explores castle halls, caves and lava pits, fighting slimes, bats, knights and large bosses. Sub weapons, keys and items such as double-jump boots or a pickaxe open up new paths. Progress can be saved to disk.\n\nOne disk. Requires 1 MB RAM; supports CD32 pad and a second fire button."
+  },
+  "images": {
+    "sstitle": "images/a2/a2df2c9624d95ef3ddb1b88f88e53906c640ff0f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

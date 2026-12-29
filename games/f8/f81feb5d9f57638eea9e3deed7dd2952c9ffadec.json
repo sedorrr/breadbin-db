@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f81feb5d9f57638eea9e3deed7dd2952c9ffadec",
+  "md5": "1b74f207e57cb7588bff58304ad08ba1",
+  "crc32": "d4d374f7",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Victory Road.adf"
+  ],
+  "title": "Victory Road",
+  "year": "1989",
+  "publisher": "Imagine",
+  "developer": "Micro Wish",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten von SNK, Fortsetzung von Ikari Warriors. Zwei Krieger kämpfen sich in der Ansicht von oben durch eine fremde Welt mit Lavagruben, Steinbrücken und Monstern. Neben Schusswaffen stehen Granaten und unterwegs gefundene Extras bereit. Gespielt wird allein oder zu zweit gleichzeitig.\n\nEine Diskette. Crack von Quartex.\n\nCode: Mark Bullock und Howie · Grafik: Pete Petriv · Musik: Fred Gray",
+  "texts": {
+    "de": "Umsetzung des Automaten von SNK, Fortsetzung von Ikari Warriors. Zwei Krieger kämpfen sich in der Ansicht von oben durch eine fremde Welt mit Lavagruben, Steinbrücken und Monstern. Neben Schusswaffen stehen Granaten und unterwegs gefundene Extras bereit. Gespielt wird allein oder zu zweit gleichzeitig.\n\nEine Diskette. Crack von Quartex.\n\nCode: Mark Bullock und Howie · Grafik: Pete Petriv · Musik: Fred Gray",
+    "en": "A conversion of the SNK arcade game and the sequel to Ikari Warriors. Two warriors fight their way through an alien world of lava pits, stone bridges and monsters, seen from above. Besides guns there are grenades and extras found along the way. It is played alone or by two people at the same time.\n\nOne disk. Crack by Quartex.\n\nCode: Mark Bullock and Howie · Graphics: Pete Petriv · Music: Fred Gray"
+  },
+  "images": {
+    "ss": "images/eb/eb28c2454bc6c16f446fe938fb5a961861003b6a.png",
+    "sstitle": "images/8a/8ac41c6344b8986951c63607dae048d58cf9d3ae.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

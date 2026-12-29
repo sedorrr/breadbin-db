@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5eb93d89292cc4d052e52a2e44f21c4445945d23",
+  "md5": "6cd2d1be5323ccd6bb92cd6e11f9631f",
+  "crc32": "7af3aa49",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Alfred Chicken.adf"
+  ],
+  "title": "Alfred Chicken",
+  "year": "1993",
+  "publisher": "Mindscape",
+  "developer": "Twilight",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Jump 'n' Run um das Küken Alfred, das sich durch seltsame, in alle Richtungen scrollende Welten schlägt. Gegner werden durch Draufspringen beziehungsweise Picken ausgeschaltet, und unterwegs sind Schalter, Ballons und Extras zu finden. Die Grafik ist bunt und im Zeichentrickstil gehalten.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Zeit, keine Kollision, Tasten im Spiel und Startlevel.",
+  "texts": {
+    "de": "Jump 'n' Run um das Küken Alfred, das sich durch seltsame, in alle Richtungen scrollende Welten schlägt. Gegner werden durch Draufspringen beziehungsweise Picken ausgeschaltet, und unterwegs sind Schalter, Ballons und Extras zu finden. Die Grafik ist bunt und im Zeichentrickstil gehalten.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Zeit, keine Kollision, Tasten im Spiel und Startlevel.",
+    "en": "A platform game about Alfred the chicken, who makes his way through bizarre worlds that scroll in all directions. Enemies are dealt with by jumping and pecking, and there are switches, balloons and bonuses to discover along the way. The graphics are colourful and cartoon-like.\n\nOne disk. Flashtro version with trainer: lives, time, no collision, in-game keys and starting level."
+  },
+  "images": {
+    "ss": "images/d5/d532f9f8999319b3629a66cd2dec093842a9b94f.png",
+    "sstitle": "images/f8/f821c68de8dccc9c3b8681dae8f3558739639f8a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

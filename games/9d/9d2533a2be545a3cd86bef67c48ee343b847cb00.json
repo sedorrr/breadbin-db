@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9d2533a2be545a3cd86bef67c48ee343b847cb00",
+  "md5": "b223fdc97264164641adb8829a134d35",
+  "crc32": "b61068f2",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Bio Challenge.adf"
+  ],
+  "title": "Bio Challenge",
+  "year": "1989",
+  "publisher": "Delphine Software",
+  "developer": "Delphine Software",
+  "genres": [
+    "Plattform",
+    "Shoot'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Actionplattformer in seitlicher Ansicht: Wissenschaftlern ist es gelungen, ein menschliches Gehirn in einen Roboterkörper zu verpflanzen, und von dessen Überleben hängt die Zukunft der Menschheit ab. Der Roboter läuft und springt über Plattformen und wehrt Angreifer unter anderem mit einem wirbelnden Sprung ab.\n\nEine Diskette. Fassung mit Trainer von Subway und Dream Team: Leben, Zeit, Energie und Startlevel.\n\nCode: Paul Cuisset · Grafik: Denis Mercier · Musik: Jean Baudlot",
+  "texts": {
+    "de": "Actionplattformer in seitlicher Ansicht: Wissenschaftlern ist es gelungen, ein menschliches Gehirn in einen Roboterkörper zu verpflanzen, und von dessen Überleben hängt die Zukunft der Menschheit ab. Der Roboter läuft und springt über Plattformen und wehrt Angreifer unter anderem mit einem wirbelnden Sprung ab.\n\nEine Diskette. Fassung mit Trainer von Subway und Dream Team: Leben, Zeit, Energie und Startlevel.\n\nCode: Paul Cuisset · Grafik: Denis Mercier · Musik: Jean Baudlot",
+    "en": "A side-view action platformer: scientists have managed to graft a human brain into a robot body, and the future of humankind depends on its survival. The robot runs and jumps across platforms and fends off attackers, among other things with a whirling leap.\n\nOne disk. Version with trainer by Subway and Dream Team: lives, time, energy and starting level.\n\nCode: Paul Cuisset · Graphics: Denis Mercier · Music: Jean Baudlot"
+  },
+  "images": {
+    "ss": "images/64/64dcb7021147564968de195ff555d691e497578e.png",
+    "sstitle": "images/de/dee18addcd921b2eecf42ef05dd9da36322cebc0.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

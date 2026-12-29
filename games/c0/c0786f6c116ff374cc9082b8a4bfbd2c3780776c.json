@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c0786f6c116ff374cc9082b8a4bfbd2c3780776c",
+  "md5": "c5c81a35576ddd6827f62bcbaf7328df",
+  "crc32": "de03a02b",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Zany Golf.adf"
+  ],
+  "title": "Zany Golf",
+  "year": "1988",
+  "publisher": "Electronic Arts",
+  "developer": "Sandcastle",
+  "genres": [
+    "Sport",
+    "Geschicklichkeit"
+  ],
+  "players": "1-4",
+  "synopsis": "Fantasievolles Minigolf in isometrischer Ansicht. Richtung und Stärke des Schlags werden mit der Maus bestimmt; die neun Bahnen samt Bonusloch bieten hüpfende Hamburger, Windmühlen, ein Flipperfeld oder ein Labor mit verrückten Apparaten.\n\nEine Diskette.\n\nEntwicklung: Will Harvey, Ian Gooding, Jim Nitchals, Douglas Fulton",
+  "texts": {
+    "de": "Fantasievolles Minigolf in isometrischer Ansicht. Richtung und Stärke des Schlags werden mit der Maus bestimmt; die neun Bahnen samt Bonusloch bieten hüpfende Hamburger, Windmühlen, ein Flipperfeld oder ein Labor mit verrückten Apparaten.\n\nEine Diskette.\n\nEntwicklung: Will Harvey, Ian Gooding, Jim Nitchals, Douglas Fulton",
+    "en": "A fanciful miniature golf game in isometric view. Direction and strength of each putt are set with the mouse; the nine holes plus a bonus hole feature a bouncing hamburger, windmills, a pinball table and a lab full of crazy contraptions.\n\nOne disk.\n\nEntwicklung: Will Harvey, Ian Gooding, Jim Nitchals, Douglas Fulton"
+  },
+  "images": {
+    "ss": "images/83/8341b2168fc042ec10a0258c6eb556c1e9691907.png",
+    "sstitle": "images/17/1765131c7955ee79f53ff9cfd4a89b2ae9641f6b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

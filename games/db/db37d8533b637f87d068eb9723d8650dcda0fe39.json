@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "db37d8533b637f87d068eb9723d8650dcda0fe39",
+  "md5": "b14c62ab0be36ef30345b65f64f22f7c",
+  "crc32": "a17d2394",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Chip's Challenge.adf"
+  ],
+  "title": "Chip's Challenge",
+  "year": "1990",
+  "publisher": "Epyx",
+  "developer": "Images Ltd",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Chip möchte in Melindas Computerclub aufgenommen werden und muss dafür eine Reihe von Prüfungen bestehen. In von oben gezeigten Kachelwelten sammelt er Computerchips, findet Schlüssel und weicht Fallen und Gegnern aus, um den Ausgang zu erreichen. Passwörter führen zurück in erreichte Level. Ursprünglich für den Atari Lynx erschienen.\n\nEine Diskette. Crack von Crystal.",
+  "texts": {
+    "de": "Chip möchte in Melindas Computerclub aufgenommen werden und muss dafür eine Reihe von Prüfungen bestehen. In von oben gezeigten Kachelwelten sammelt er Computerchips, findet Schlüssel und weicht Fallen und Gegnern aus, um den Ausgang zu erreichen. Passwörter führen zurück in erreichte Level. Ursprünglich für den Atari Lynx erschienen.\n\nEine Diskette. Crack von Crystal.",
+    "en": "Chip wants to join Melinda's computer club and has to pass a series of tests to get in. In tile-based levels seen from above he collects computer chips, finds keys and avoids traps and enemies to reach the exit. Level codes allow returning to stages already reached. It first appeared on the Atari Lynx.\n\nOne disk. Crack by Crystal."
+  },
+  "images": {
+    "sstitle": "images/ca/caf4bcbbb76cd47946e75d55f7f48162be86603d.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

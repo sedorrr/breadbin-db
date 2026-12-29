@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "bdd22e4d3c0ae39086de87fbd4549abd7530403e",
+  "md5": "04413ff3c01499968e6d89227474b785",
+  "crc32": "472b9de9",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "StarForce_v1.1.adf"
+  ],
+  "title": "Star Force",
+  "year": "2026",
+  "publisher": "acidbottle",
+  "developer": "acidbottle",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten Star Force von Tehkan. Das Raumschiff Final Star fliegt über im All treibende Inselketten und beschießt Gegner in der Luft und am Boden. Bonussymbole lassen sich abschießen oder einsammeln, eine Zusatzwaffe sorgt für Schnellfeuer. Die 25 Stufen tragen griechische Buchstaben, danach wiederholt sich die letzte.\n\nEine Diskette. Benötigt einen AGA-Amiga mit 68020, 2 MB Chip-RAM und Fast-RAM.\n\nMusik: IM76",
+  "texts": {
+    "de": "Umsetzung des Automaten Star Force von Tehkan. Das Raumschiff Final Star fliegt über im All treibende Inselketten und beschießt Gegner in der Luft und am Boden. Bonussymbole lassen sich abschießen oder einsammeln, eine Zusatzwaffe sorgt für Schnellfeuer. Die 25 Stufen tragen griechische Buchstaben, danach wiederholt sich die letzte.\n\nEine Diskette. Benötigt einen AGA-Amiga mit 68020, 2 MB Chip-RAM und Fast-RAM.\n\nMusik: IM76",
+    "en": "A conversion of Tehkan’s arcade game Star Force. The spaceship Final Star flies over chains of islands drifting in space, firing at enemies in the air and on the ground. Bonus symbols can be shot or collected, and a power-up grants rapid fire. The 25 stages are marked with Greek letters, after which the last one repeats.\n\nOne disk. Requires an AGA Amiga with 68020, 2 MB chip RAM and fast RAM.\n\nMusic: IM76"
+  },
+  "images": {
+    "ss": "images/bc/bc5f7d07ff1c2a2da107b919839e4377b6d6e17b.png",
+    "sstitle": "images/c3/c3d7539dbe440cee91d507227f4e8eaeb96b56ce.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

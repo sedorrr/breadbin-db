@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "8fab6f808b3de229c9460f2249bc81e73366f997",
+  "md5": "6f5e4651412882f297b1a6805d28d274",
+  "crc32": "30054ba6",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "nuts_v0.24_disk1.adf"
+  ],
+  "title": "Tough Nuts",
+  "year": "2026",
+  "publisher": "nerosky",
+  "developer": "nerosky",
+  "genres": [
+    "Puzzle",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Physikspiel mit Schleuder in der Art von Angry Birds: Nüsse werden in die Festungen von Borkenkäfern geschossen und bringen sie zum Einsturz. Neun Welten mit 90 Levels und Bossen, neun Helden mit eigenen Fähigkeiten und Materialien mit unterschiedlichem Gewicht und Halt.\n\nZwei Disketten. AGA-Amiga mit 68020, 2 MB Chip-RAM und Kickstart 3.0; Maussteuerung, Englisch und Russisch.",
+  "texts": {
+    "de": "Physikspiel mit Schleuder in der Art von Angry Birds: Nüsse werden in die Festungen von Borkenkäfern geschossen und bringen sie zum Einsturz. Neun Welten mit 90 Levels und Bossen, neun Helden mit eigenen Fähigkeiten und Materialien mit unterschiedlichem Gewicht und Halt.\n\nZwei Disketten. AGA-Amiga mit 68020, 2 MB Chip-RAM und Kickstart 3.0; Maussteuerung, Englisch und Russisch.",
+    "en": "A slingshot physics game in the vein of Angry Birds: nuts are fired into the forts of bark beetles to bring them down. There are nine worlds with 90 levels and bosses, nine heroes with their own abilities and materials differing in weight and strength.\n\nTwo disks. AGA Amiga with 68020, 2 MB chip RAM and Kickstart 3.0; mouse control, English and Russian."
+  },
+  "images": {
+    "ss": "images/d7/d7f5dfa268827e3eaa58e775d70c0751dc47d644.png",
+    "sstitle": "images/12/124ec7d190c17b0b7156da97620c20c34c1d16ad.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

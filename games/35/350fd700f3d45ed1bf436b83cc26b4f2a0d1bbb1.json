@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "350fd700f3d45ed1bf436b83cc26b4f2a0d1bbb1",
+  "md5": "d5d60afa905bbe5143301f8461c0f723",
+  "crc32": "8d38324f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "DeadMansDraw_Final.adf"
+  ],
+  "title": "Dead Man's Draw",
+  "year": "2026",
+  "publisher": "Frogotten Software",
+  "developer": "Frogotten Software",
+  "genres": [
+    "Shooter",
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Duell zweier Revolverhelden in einer Westernstadt, als Arena-Shooter. Die Gegner laufen, weichen aus und umgehen einander zwischen Saloons, Banken, Kakteen und Gräbern. Es gibt sechs Arenen mit eigener Deckung und eigenen Gefahren. Gespielt wird zu zweit oder gegen den Computer in zwei Stärken.\n\nEine Diskette. Steuerung über die Tastatur; 512 KB genügen.",
+  "texts": {
+    "de": "Duell zweier Revolverhelden in einer Westernstadt, als Arena-Shooter. Die Gegner laufen, weichen aus und umgehen einander zwischen Saloons, Banken, Kakteen und Gräbern. Es gibt sechs Arenen mit eigener Deckung und eigenen Gefahren. Gespielt wird zu zweit oder gegen den Computer in zwei Stärken.\n\nEine Diskette. Steuerung über die Tastatur; 512 KB genügen.",
+    "en": "A duel between two gunslingers in a Western town, played as an arena shooter. The rivals run, dodge and flank each other around saloons, banks, cactus patches and graveyards. There are six arenas, each with its own cover and hazards. It can be played by two or against the computer at two skill levels.\n\nOne disk. Keyboard controls; 512 KB is enough."
+  },
+  "images": {
+    "ss": "images/f1/f107eadb4c364d8d99e063bcf92a9459ca60d249.png",
+    "sstitle": "images/3f/3f18b3a45f82a6cef9c1b62a378ba4fb3ea10710.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

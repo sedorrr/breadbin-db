@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "043ca8a898dc52053363afdd8c4518e00b729d5e",
+  "md5": "5f7cf1538a0446c707efeb07d1f3e7f4",
+  "crc32": "a7339f70",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Pink Panther.adf"
+  ],
+  "title": "Pink Panther",
+  "year": "1988",
+  "publisher": "Gremlin Graphics",
+  "developer": "reLINE",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der rosarote Panther arbeitet als Diener und muss seinen schlafwandelnden Arbeitgeber durch das Haus geleiten, ohne dass dieser aufwacht. Man räumt Hindernisse wie Teppiche und Tische aus dem Weg oder lenkt den Schläfer um, etwa mit einer Glocke. Vor jedem Level können Hilfsmittel gekauft werden.\n\nEine Diskette.",
+  "texts": {
+    "de": "Der rosarote Panther arbeitet als Diener und muss seinen schlafwandelnden Arbeitgeber durch das Haus geleiten, ohne dass dieser aufwacht. Man räumt Hindernisse wie Teppiche und Tische aus dem Weg oder lenkt den Schläfer um, etwa mit einer Glocke. Vor jedem Level können Hilfsmittel gekauft werden.\n\nEine Diskette.",
+    "en": "The Pink Panther works as a servant and has to guide his sleepwalking employer through the house without waking him. Obstacles such as rugs and tables are dealt with, and the sleeper is redirected, for instance with a little bell. Helpful items can be bought before each level.\n\nOne disk."
+  },
+  "images": {
+    "sstitle": "images/98/98db070e6afdfd5a78539f7d0cb3464b5164d277.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

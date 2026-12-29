@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "359b40b19508c03835372ddaa9c4ce64312e4b2a",
+  "md5": "846ef973121e2892a6fb034022541111",
+  "crc32": "b77b2d94",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Rick Dangerous.adf"
+  ],
+  "title": "Rick Dangerous",
+  "year": "1989",
+  "publisher": "Firebird Software",
+  "developer": "Core Design",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Der Abenteurer Rick Dangerous stürzt 1945 über dem Amazonas ab und muss sich durch Höhlen, eine Pyramide und Festungen schlagen. Pistole und Dynamit sind knapp, dazu hat er einen Stock zum Betäuben. Viele Fallen sieht man erst, wenn sie zuschnappen, daher führt vor allem Einprägen zum Ziel.\n\nEine Diskette. Fassung von Flashtro mit Trainer (+5): Leben, Munition, Bomben, keine Kollision, Tasten im Spiel.\n\nEntwurf: Simon Phipps",
+  "texts": {
+    "de": "Der Abenteurer Rick Dangerous stürzt 1945 über dem Amazonas ab und muss sich durch Höhlen, eine Pyramide und Festungen schlagen. Pistole und Dynamit sind knapp, dazu hat er einen Stock zum Betäuben. Viele Fallen sieht man erst, wenn sie zuschnappen, daher führt vor allem Einprägen zum Ziel.\n\nEine Diskette. Fassung von Flashtro mit Trainer (+5): Leben, Munition, Bomben, keine Kollision, Tasten im Spiel.\n\nEntwurf: Simon Phipps",
+    "en": "In 1945 the adventurer Rick Dangerous crashes over the Amazon and has to fight his way through caves, a pyramid and fortresses. Pistol and dynamite are limited, and he also carries a stick for stunning enemies. Many traps only show themselves when they snap shut, so memorising them is the key.\n\nOne disk. Flashtro version with trainer (+5): lives, ammo, bombs, no collision, in-game keys.\n\nDesign: Simon Phipps"
+  },
+  "images": {
+    "ss": "images/fd/fde5370e2047d5ef75f276a163e635bda22bc386.png",
+    "sstitle": "images/72/72def03aa2f11f763892e1f353eab2805e5996f5.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

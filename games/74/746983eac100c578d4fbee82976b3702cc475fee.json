@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "746983eac100c578d4fbee82976b3702cc475fee",
+  "md5": "d4bf14fb39262104d3fe0045337cb985",
+  "crc32": "98bb5ff9",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "NeonDroid1200.adf"
+  ],
+  "title": "Neon Droid",
+  "year": "2026",
+  "publisher": "DR-Soft retro game development",
+  "developer": "DR-Soft",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Im Jahr 2089 entführt die Konzern-KI KRONOS die Forscherin Dr. Iris Kael. Der Roboter Volt-7 sucht vier Zugangsschlüssel, die von Mech-Wächtern gehütet werden. Das seitlich scrollende Plattformspiel führt durch acht Welten mit zusammen 32 Abschnitten, darunter Dächer, Unterführungen und ein Neonmarkt.\n\nEine Diskette. Für den Amiga 1200.",
+  "texts": {
+    "de": "Im Jahr 2089 entführt die Konzern-KI KRONOS die Forscherin Dr. Iris Kael. Der Roboter Volt-7 sucht vier Zugangsschlüssel, die von Mech-Wächtern gehütet werden. Das seitlich scrollende Plattformspiel führt durch acht Welten mit zusammen 32 Abschnitten, darunter Dächer, Unterführungen und ein Neonmarkt.\n\nEine Diskette. Für den Amiga 1200.",
+    "en": "In 2089 the corporate AI KRONOS abducts the scientist Dr. Iris Kael. The robot Volt-7 sets out to find four access keys guarded by Mech Guardians. The side-scrolling platformer spans eight worlds with 32 sectors in total, including rooftops, underpasses and a neon market.\n\nOne disk. For the Amiga 1200."
+  },
+  "images": {
+    "ss": "images/53/53aa360d3968b6a1d70c779f9ceae340632e80cc.png",
+    "sstitle": "images/76/7676eb6b1c1342522415cc743927c914bd4e029e.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

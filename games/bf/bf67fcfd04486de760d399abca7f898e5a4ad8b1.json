@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "bf67fcfd04486de760d399abca7f898e5a4ad8b1",
+  "md5": "3972546a4b788c159d93a7fb3b83e47d",
+  "crc32": "c0075e5f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Welltris.adf"
+  ],
+  "title": "Welltris",
+  "year": "1990",
+  "publisher": "Infogrames",
+  "developer": "Sphere",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Offizielle Tetris-Variante mit Blick von oben in einen Schacht. Steine gleiten an den vier Wänden hinab auf den Boden; vollständige Reihen in beiden Richtungen verschwinden. Bleibt ein Stein an einer Wand hängen, wird diese Seite zeitweise gesperrt.\n\nEine Diskette. Crack von Tristar und Red Sector.\n\nIdee: Doka",
+  "texts": {
+    "de": "Offizielle Tetris-Variante mit Blick von oben in einen Schacht. Steine gleiten an den vier Wänden hinab auf den Boden; vollständige Reihen in beiden Richtungen verschwinden. Bleibt ein Stein an einer Wand hängen, wird diese Seite zeitweise gesperrt.\n\nEine Diskette. Crack von Tristar und Red Sector.\n\nIdee: Doka",
+    "en": "An official Tetris variant looking down into a three-dimensional well. Pieces slide down the four walls onto the floor, and complete lines in either direction disappear. A piece left stuck on a wall blocks that side for a while.\n\nOne disk. Crack by Tristar and Red Sector.\n\nIdee: Doka"
+  },
+  "images": {
+    "sstitle": "images/43/43015163d68e90ec9c6ecbf417ddbe0c4f914831.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

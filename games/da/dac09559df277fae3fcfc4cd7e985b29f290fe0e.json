@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "dac09559df277fae3fcfc4cd7e985b29f290fe0e",
+  "md5": "caa41ed927efaca77a858249e090fdcc",
+  "crc32": "7c756589",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Netherworld.adf"
+  ],
+  "title": "Netherworld",
+  "year": "1989",
+  "publisher": "Hewson",
+  "developer": "Imagitec",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Gefangen in der Unterwelt steuert man ein kleines Schiff durch labyrinthartige Level. Man sammelt Kristalle, um das Tor zum nächsten Abschnitt zu öffnen, und wehrt sich gegen allerlei Kreaturen, während die Zeit läuft. Das Spiel stammt ursprünglich von Jukka Tapanimäki für den C64.\n\nEine Diskette.",
+  "texts": {
+    "de": "Gefangen in der Unterwelt steuert man ein kleines Schiff durch labyrinthartige Level. Man sammelt Kristalle, um das Tor zum nächsten Abschnitt zu öffnen, und wehrt sich gegen allerlei Kreaturen, während die Zeit läuft. Das Spiel stammt ursprünglich von Jukka Tapanimäki für den C64.\n\nEine Diskette.",
+    "en": "Trapped in the Netherworld, the player steers a small ship through maze-like levels. Crystals have to be collected to open the way to the next section while various creatures are fought off against the clock. The game was originally written by Jukka Tapanimäki for the C64.\n\nOne disk."
+  },
+  "images": {
+    "sstitle": "images/36/3653970d5e34e3e9cc7eade04a1161d24ba031b1.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

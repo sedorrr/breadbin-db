@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f22dcaa0a2e839e7f08d09eefb85e06c6f164355",
+  "md5": "92648455c34fc075fd63c3c320faffe7",
+  "crc32": "f95e8b76",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Popeye 2.adf"
+  ],
+  "title": "Popeye 2",
+  "year": "1992",
+  "publisher": "Alternative Software",
+  "developer": "Quex",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Popeye muss erneut Olive Oyl vor Bluto retten. Vier Level führen über eine Baustelle, an einem Hochhaus hinauf, durch den Dschungel und in die Masten eines Schiffs. Dabei sammelt er Hamburger ein, um an Wimpy vorbeizukommen, springt, boxt und entschärft Bomben. Herabfallende Träger, rollende Fässer und Tiere machen ihm zu schaffen; Spinat verhilft zu Kraftproben.\n\nEine Diskette. Fassung mit Trainer von LSD: Energie, keine Kollision, Tasten im Spiel und Startlevel.",
+  "texts": {
+    "de": "Popeye muss erneut Olive Oyl vor Bluto retten. Vier Level führen über eine Baustelle, an einem Hochhaus hinauf, durch den Dschungel und in die Masten eines Schiffs. Dabei sammelt er Hamburger ein, um an Wimpy vorbeizukommen, springt, boxt und entschärft Bomben. Herabfallende Träger, rollende Fässer und Tiere machen ihm zu schaffen; Spinat verhilft zu Kraftproben.\n\nEine Diskette. Fassung mit Trainer von LSD: Energie, keine Kollision, Tasten im Spiel und Startlevel.",
+    "en": "Popeye has to rescue Olive Oyl from Bluto once more. Four levels lead across a construction site, up a high-rise, through the jungle and into the masts of a ship. He collects hamburgers to get past Wimpy, jumps, punches and defuses bombs. Falling girders, rolling barrels and animals get in his way, while spinach helps with feats of strength.\n\nOne disk. Version with trainer by LSD: energy, no collision, in-game keys and starting level."
+  },
+  "images": {
+    "ss": "images/b1/b15973827f350ef79a57d64a8a20d4c149dcf288.png",
+    "sstitle": "images/ca/ca04fa9abefe6ab06e69ea4d8d28627ffa30a516.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

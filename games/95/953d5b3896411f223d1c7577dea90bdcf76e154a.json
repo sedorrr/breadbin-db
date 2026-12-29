@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "953d5b3896411f223d1c7577dea90bdcf76e154a",
+  "md5": "0262ea8afab831c858b180e872cbef0c",
+  "crc32": "2d5d0f62",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Zombi.adf"
+  ],
+  "title": "Zombi",
+  "year": "1990",
+  "publisher": "Ubi Soft",
+  "genres": [
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Von George Romeros Film Dawn of the Dead angeregtes Action-Adventure. Vier Überlebende landen mit dem Hubschrauber auf einem Einkaufszentrum voller Untoter. Über Symbole steuert man die Personen, sammelt Ausrüstung, sucht Treibstoff und versucht zu entkommen.\n\nEine Diskette.",
+  "texts": {
+    "de": "Von George Romeros Film Dawn of the Dead angeregtes Action-Adventure. Vier Überlebende landen mit dem Hubschrauber auf einem Einkaufszentrum voller Untoter. Über Symbole steuert man die Personen, sammelt Ausrüstung, sucht Treibstoff und versucht zu entkommen.\n\nEine Diskette.",
+    "en": "An action adventure inspired by George Romero's film Dawn of the Dead. Four survivors land by helicopter on a shopping centre full of the undead. Using icons, the player directs them, gathers equipment, looks for fuel and tries to escape.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/b4/b47b3ac177f55ce98fb7b93b92ad1e109407dd51.png",
+    "sstitle": "images/ca/ca349b1cd7d0068394b7fe1df80aea94a40be5a9.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

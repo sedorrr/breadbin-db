@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "97a3706ab3fc1d84c0dff84ddf5cb69fc6c4cbf9",
+  "md5": "18b9bd5ea02d73c94d59d719c9ac903a",
+  "crc32": "8ef593b2",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Faery Tale Adventure, The.adf"
+  ],
+  "title": "The Faery Tale Adventure",
+  "year": "1987",
+  "publisher": "MicroIllusions",
+  "developer": "David Joiner",
+  "genres": [
+    "Rollenspiele",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Drei Brüder suchen den Talisman, der ihr Dorf retten soll. Man beginnt mit dem tapferen Julian; stirbt er endgültig, übernimmt der vom Glück begünstigte Phillip, danach der gütige Kevin. Die frei begehbare Welt in Schrägansicht umfasst über 17.000 Bildschirme. Tapferkeit, Glück und Güte ändern sich durch das eigene Handeln.\n\nEine Diskette.\n\nEntwurf, Code, Grafik und Musik: David Joiner",
+  "texts": {
+    "de": "Drei Brüder suchen den Talisman, der ihr Dorf retten soll. Man beginnt mit dem tapferen Julian; stirbt er endgültig, übernimmt der vom Glück begünstigte Phillip, danach der gütige Kevin. Die frei begehbare Welt in Schrägansicht umfasst über 17.000 Bildschirme. Tapferkeit, Glück und Güte ändern sich durch das eigene Handeln.\n\nEine Diskette.\n\nEntwurf, Code, Grafik und Musik: David Joiner",
+    "en": "Three brothers search for the talisman that is to save their village. You begin with the brave Julian; if he dies for good, the lucky Phillip takes over, followed by the kind Kevin. The freely explorable world, seen at an angle, covers more than 17,000 screens. Bravery, luck and kindness change with your own actions.\n\nOne disk.\n\nDesign, code, graphics and music: David Joiner"
+  },
+  "images": {
+    "ss": "images/3a/3a81716b5a8fc73e9a9d758e12a58c4242e2a2d6.png",
+    "sstitle": "images/3e/3ead5bc5420f4e8b63509510424b8341431154bb.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

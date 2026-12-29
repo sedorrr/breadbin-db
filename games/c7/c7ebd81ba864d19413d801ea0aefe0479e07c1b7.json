@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c7ebd81ba864d19413d801ea0aefe0479e07c1b7",
+  "md5": "92ef4b5903a9930ccf79933453de58cd",
+  "crc32": "42705a35",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Atomix.adf"
+  ],
+  "title": "Atomix",
+  "year": "1990",
+  "publisher": "Thalion",
+  "developer": "SoftTouch",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "Denkspiel, in dem man aus einzelnen Atomen auf einem zweidimensionalen Spielfeld vorgegebene Moleküle zusammensetzt. Ein angeschobenes Atom gleitet so weit, bis es gegen eine Wand oder ein anderes Atom stößt, weshalb die Reihenfolge der Züge genau geplant werden muss. Zwei Spieler wechseln sich ab.\n\nEine Diskette. Crack von Vision Factory mit Trainer von Subway: Zeit und Startlevel.\n\nCode: Günter Krämer",
+  "texts": {
+    "de": "Denkspiel, in dem man aus einzelnen Atomen auf einem zweidimensionalen Spielfeld vorgegebene Moleküle zusammensetzt. Ein angeschobenes Atom gleitet so weit, bis es gegen eine Wand oder ein anderes Atom stößt, weshalb die Reihenfolge der Züge genau geplant werden muss. Zwei Spieler wechseln sich ab.\n\nEine Diskette. Crack von Vision Factory mit Trainer von Subway: Zeit und Startlevel.\n\nCode: Günter Krämer",
+    "en": "A puzzle game in which given molecules are assembled from single atoms on a two-dimensional playfield. A pushed atom slides until it hits a wall or another atom, so the order of moves has to be planned carefully. Two players take turns.\n\nOne disk. Crack by Vision Factory with trainer by Subway: time and starting level.\n\nCode: Günter Krämer"
+  },
+  "images": {
+    "ss": "images/cf/cfcda92b722bb975533f848a63cba63c07f7f1f4.png",
+    "sstitle": "images/d4/d446e649a1bf3e0615308bb7fff6822645236614.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

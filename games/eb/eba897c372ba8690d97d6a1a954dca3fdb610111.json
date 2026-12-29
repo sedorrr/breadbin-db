@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "eba897c372ba8690d97d6a1a954dca3fdb610111",
+  "md5": "edaadb9de6f499b393fd30268e6b5f89",
+  "crc32": "b8680b9c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Castle Master.adf"
+  ],
+  "title": "Castle Master",
+  "year": "1990",
+  "publisher": "Domark",
+  "developer": "Major Developments (Incentive)",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Ein Prinz oder eine Prinzessin, je nach Wahl, dringt in eine verfluchte Burg ein, um das entführte Geschwisterkind zu befreien. Die Räume werden aus der Ich-Perspektive in ausgefüllter 3D-Grafik (Freescape) erkundet. Man sucht Schlüssel, löst Rätsel und vertreibt Geister.\n\nEine Diskette. Crack von Paranoimia.",
+  "texts": {
+    "de": "Ein Prinz oder eine Prinzessin, je nach Wahl, dringt in eine verfluchte Burg ein, um das entführte Geschwisterkind zu befreien. Die Räume werden aus der Ich-Perspektive in ausgefüllter 3D-Grafik (Freescape) erkundet. Man sucht Schlüssel, löst Rätsel und vertreibt Geister.\n\nEine Diskette. Crack von Paranoimia.",
+    "en": "A prince or a princess, depending on the player's choice, enters a cursed castle to free the kidnapped sibling. The rooms are explored from a first-person view in solid 3D graphics (Freescape). Along the way keys have to be found, puzzles solved and ghosts driven out.\n\nOne disk. Crack by Paranoimia."
+  },
+  "images": {
+    "sstitle": "images/74/74d6ad81ceb02087cd0a91d0d56d833ddd7fc169.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

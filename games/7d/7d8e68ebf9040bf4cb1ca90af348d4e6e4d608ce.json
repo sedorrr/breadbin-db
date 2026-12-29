@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7d8e68ebf9040bf4cb1ca90af348d4e6e4d608ce",
+  "md5": "202d77be5774ca90e07ff193ebf9e56c",
+  "crc32": "224b233f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "CLICK_BY_CLICK_V1.0.adf"
+  ],
+  "title": "Click by Click",
+  "year": "2026",
+  "publisher": "deaddisk",
+  "developer": "KayPirinha",
+  "genres": [
+    "Gelegenheitsspiel",
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Humorvolles Klick-Abenteuer, das mit einem winzigen Pixelwürfel und einem Mauszeiger beginnt. Was zunächst nach bloßem Anklicken aussieht, entwickelt sich über rund 1000 Klicks zu einer absurden Folge von Überraschungen. Besondere Fertigkeiten oder eine Anleitung sind nicht nötig, gesteuert wird allein mit der Maus.\n\nEine Diskette. Maus erforderlich; 1 MB RAM, PAL.\n\nCode: KayPirinha · Grafik: KayPirinha · Musik: Curt Cool",
+  "texts": {
+    "de": "Humorvolles Klick-Abenteuer, das mit einem winzigen Pixelwürfel und einem Mauszeiger beginnt. Was zunächst nach bloßem Anklicken aussieht, entwickelt sich über rund 1000 Klicks zu einer absurden Folge von Überraschungen. Besondere Fertigkeiten oder eine Anleitung sind nicht nötig, gesteuert wird allein mit der Maus.\n\nEine Diskette. Maus erforderlich; 1 MB RAM, PAL.\n\nCode: KayPirinha · Grafik: KayPirinha · Musik: Curt Cool",
+    "en": "A humorous clicking adventure that starts with a tiny pixel square and a mouse cursor. What looks like simple clicking turns, over roughly 1000 clicks, into an absurd string of surprises. No special skills or manual are needed, and the mouse is the only control.\n\nOne disk. Mouse required; 1 MB RAM, PAL.\n\nCode: KayPirinha · Graphics: KayPirinha · Music: Curt Cool"
+  },
+  "images": {
+    "ss": "images/eb/ebd1310161a51d97bbe1f5aae77593e963d7b0a6.png",
+    "sstitle": "images/69/6930d23522c43e911d2e7b88d29b42b2e263dd9b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

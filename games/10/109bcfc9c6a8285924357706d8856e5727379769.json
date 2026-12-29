@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "109bcfc9c6a8285924357706d8856e5727379769",
+  "md5": "8c8c63f181d64e5c519fbe8c17567495",
+  "crc32": "b8a43169",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "HeroQuest.adf"
+  ],
+  "title": "HeroQuest",
+  "year": "1991",
+  "publisher": "Gremlin Graphics",
+  "developer": "Gremlin Graphics",
+  "genres": [
+    "Strategie",
+    "Rollenspiele"
+  ],
+  "players": "1-4",
+  "synopsis": "Umsetzung des gleichnamigen Fantasy-Brettspiels. Barbar, Zwerg, Elb und Zauberer ziehen rundenweise durch Verliese, kämpfen gegen Orks, Skelette und andere Gegner, durchsuchen Räume nach Schätzen und erfüllen den Auftrag der jeweiligen Quest.\n\nEine Diskette. Crack von Crystal.",
+  "texts": {
+    "de": "Umsetzung des gleichnamigen Fantasy-Brettspiels. Barbar, Zwerg, Elb und Zauberer ziehen rundenweise durch Verliese, kämpfen gegen Orks, Skelette und andere Gegner, durchsuchen Räume nach Schätzen und erfüllen den Auftrag der jeweiligen Quest.\n\nEine Diskette. Crack von Crystal.",
+    "en": "A conversion of the fantasy board game of the same name. Barbarian, dwarf, elf and wizard take turns moving through dungeons, fighting orcs, skeletons and other foes, searching rooms for treasure and completing the objective of each quest.\n\nOne disk. Crack by Crystal."
+  },
+  "images": {
+    "sstitle": "images/dd/dd87da6b32144da8dd43da7868b991af5d0dd352.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

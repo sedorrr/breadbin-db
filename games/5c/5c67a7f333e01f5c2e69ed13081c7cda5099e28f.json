@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5c67a7f333e01f5c2e69ed13081c7cda5099e28f",
+  "md5": "eebd320c3779573533c8d6d2a1a77165",
+  "crc32": "0d0c9a13",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "WizardOfWor_A500_1MB.adf"
+  ],
+  "title": "Wizard of Wor 2026",
+  "year": "2026",
+  "publisher": "Korb3n70",
+  "developer": "Korb3n70",
+  "genres": [
+    "Action / Labyrinth",
+    "Shoot'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung der C64-Modulfassung von Midways Automaten (1981). Ein gelber und ein blauer Krieger jagen in Labyrinthen Burwors, Garwors und Thorwors, die teils erst aus der Nähe sichtbar werden, dazu den Worluk und den Zauberer selbst. Der Programmcode des Moduls wurde auf den Amiga übertragen, samt Klängen und Sprachausgabe des Magic-Voice-Moduls.\n\nEine Diskette. Ausgabe für Amiga 500 mit 1 MB; die neueren Fassungen brauchen 68020 oder besser und Fast-RAM.",
+  "texts": {
+    "de": "Umsetzung der C64-Modulfassung von Midways Automaten (1981). Ein gelber und ein blauer Krieger jagen in Labyrinthen Burwors, Garwors und Thorwors, die teils erst aus der Nähe sichtbar werden, dazu den Worluk und den Zauberer selbst. Der Programmcode des Moduls wurde auf den Amiga übertragen, samt Klängen und Sprachausgabe des Magic-Voice-Moduls.\n\nEine Diskette. Ausgabe für Amiga 500 mit 1 MB; die neueren Fassungen brauchen 68020 oder besser und Fast-RAM.",
+    "en": "A conversion of the C64 cartridge version of Midway's 1981 arcade game. A yellow and a blue warrior hunt Burwors, Garwors and Thorwors through mazes, some visible only up close, as well as the Worluk and the Wizard himself. The cartridge's program was translated to the Amiga, including its sound and the Magic Voice speech.\n\nOne disk. One edition runs on an Amiga 500 with 1 MB; the newer editions need a 68020 or better and fast RAM."
+  },
+  "images": {
+    "ss": "images/08/0813fe5c405155a3c28fd0664564fc659cf29fc4.png",
+    "sstitle": "images/24/244a351dae0d5a4c44303debdf2935e97fce9eaf.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7ca3fff60952720c279191b6f9bf69b394774928",
+  "md5": "ad37763d7525ca4d89b0a68141f3d823",
+  "crc32": "8defc799",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Spy vs Spy.adf"
+  ],
+  "title": "Spy vs Spy",
+  "year": "1989",
+  "publisher": "Wicked",
+  "developer": "First Star Software",
+  "genres": [
+    "Action",
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Comics aus dem Magazin Mad. Zwei Spione durchsuchen eine Botschaft nach Geheimunterlagen, Geld, Pass und Schlüssel, um mit dem Flugzeug zu entkommen. Dabei stellen sie sich gegenseitig Fallen oder schlagen aufeinander ein; der Bildschirm ist für beide geteilt.\n\nEine Diskette.",
+  "texts": {
+    "de": "Umsetzung des Comics aus dem Magazin Mad. Zwei Spione durchsuchen eine Botschaft nach Geheimunterlagen, Geld, Pass und Schlüssel, um mit dem Flugzeug zu entkommen. Dabei stellen sie sich gegenseitig Fallen oder schlagen aufeinander ein; der Bildschirm ist für beide geteilt.\n\nEine Diskette.",
+    "en": "A game based on the comic strip from Mad magazine. Two spies search an embassy for secret plans, money, a passport and a key in order to escape by plane. Along the way they booby-trap rooms or club each other, each following the action in their own half of a split screen.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/90/904387378d78111f377f02cfb69687fb67dd1b9c.png",
+    "sstitle": "images/68/68c5a5ae9b9d26fd679aa546a1e73f8cb16212ca.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

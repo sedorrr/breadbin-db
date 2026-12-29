@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "af4407bcd8f2e18e1c35f8d95c9d23af3447a443",
+  "md5": "dce746dbc685ed8e6da0cd905b279aa6",
+  "crc32": "a24e8911",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "LifeForce_A500_v1.0.1_Disk1.adf"
+  ],
+  "title": "Life Force",
+  "year": "2026",
+  "publisher": "asapreta",
+  "developer": "asapreta",
+  "genres": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Inoffizielle Umsetzung der NES-Fassung von Konamis Life Force (1988). Alle sechs Stufen mit abwechselnd horizontalem und vertikalem Scrolling, sämtlichen Endgegnern und der Wiederholungsrunde sind enthalten. Über die Extraleiste wählt man Tempo, Raketen, Ripple, Laser, Optionen oder Schutzschild. Zwei Spieler wechseln sich ab.\n\nZwei Disketten. 1 MB RAM, PAL; 2-Button-Joystick wird unterstützt.\n\nCode: Asapreta",
+  "texts": {
+    "de": "Inoffizielle Umsetzung der NES-Fassung von Konamis Life Force (1988). Alle sechs Stufen mit abwechselnd horizontalem und vertikalem Scrolling, sämtlichen Endgegnern und der Wiederholungsrunde sind enthalten. Über die Extraleiste wählt man Tempo, Raketen, Ripple, Laser, Optionen oder Schutzschild. Zwei Spieler wechseln sich ab.\n\nZwei Disketten. 1 MB RAM, PAL; 2-Button-Joystick wird unterstützt.\n\nCode: Asapreta",
+    "en": "An unofficial conversion of the NES version of Konami's Life Force (1988). It includes all six stages, alternating between horizontal and vertical scrolling, every boss and the loop after the ending. The power-up meter offers speed, missiles, ripple, laser, options and a force field. Two players take turns.\n\nTwo disks. 1 MB RAM, PAL; two-button joysticks are supported.\n\nCode: Asapreta"
+  },
+  "images": {
+    "ss": "images/ee/ee278d978d684b36e03496c3cfaeec217da9bfca.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

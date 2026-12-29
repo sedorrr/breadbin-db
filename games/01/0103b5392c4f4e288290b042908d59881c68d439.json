@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0103b5392c4f4e288290b042908d59881c68d439",
+  "md5": "316fd722c8e81d7aa64da0b57d9d528d",
+  "crc32": "6bbbb757",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Ninja Spirit.adf"
+  ],
+  "title": "Ninja Spirit",
+  "year": "1990",
+  "publisher": "Activision",
+  "developer": "Images Design",
+  "genres": [
+    "Action",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Spielautomaten von Irem. Ein Ninja kämpft sich durch seitlich scrollende Landschaften, wechselt zwischen mehreren Waffen wie Schwert, Wurfsternen und Bomben und erhält durch Extras Schattendoppelgänger, die mitkämpfen.\n\nEine Diskette. Crack von Vision Factory mit Trainer von Prism und Illusion: Leben, Zeit und Startlevel.",
+  "texts": {
+    "de": "Umsetzung des Spielautomaten von Irem. Ein Ninja kämpft sich durch seitlich scrollende Landschaften, wechselt zwischen mehreren Waffen wie Schwert, Wurfsternen und Bomben und erhält durch Extras Schattendoppelgänger, die mitkämpfen.\n\nEine Diskette. Crack von Vision Factory mit Trainer von Prism und Illusion: Leben, Zeit und Startlevel.",
+    "en": "A conversion of Irem's arcade game. A ninja fights through side-scrolling landscapes, switches between several weapons such as sword, throwing stars and bombs, and gains power-ups that add shadow doubles fighting alongside him.\n\nOne disk. Crack by Vision Factory with trainer by Prism and Illusion: lives, time and starting level."
+  },
+  "images": {
+    "ss": "images/8f/8fdbdb761513da3f419bb46161f8a4d5854c250e.png",
+    "sstitle": "images/cd/cd6013f4fcf31637858922ca9fd9b0d9a9cd3a5c.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

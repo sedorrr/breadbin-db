@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "55bc03d92e613dddac5e3e444e51c90023390793",
+  "md5": "08f5528b83158454b2903cec9fb6b381",
+  "crc32": "16e539ad",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "SkyChase.adf"
+  ],
+  "title": "SkyChase",
+  "year": "1988",
+  "publisher": "Image Works",
+  "developer": "Maxis",
+  "genres": [
+    "Simulation",
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "Luftkampfsimulation mit Vektorgrafik: Zwei Düsenjäger treten mit Bordkanone und Raketen gegeneinander an, gesteuert von zwei Personen oder gegen den Computer. Der Bildschirm ist dafür in zwei Cockpitansichten mit eigenen Instrumenten geteilt. Flugzeugtypen und Spielvarianten werden im Menü gewählt.\n\nEine Diskette.\n\nCode: Ralph Russell",
+  "texts": {
+    "de": "Luftkampfsimulation mit Vektorgrafik: Zwei Düsenjäger treten mit Bordkanone und Raketen gegeneinander an, gesteuert von zwei Personen oder gegen den Computer. Der Bildschirm ist dafür in zwei Cockpitansichten mit eigenen Instrumenten geteilt. Flugzeugtypen und Spielvarianten werden im Menü gewählt.\n\nEine Diskette.\n\nCode: Ralph Russell",
+    "en": "An air combat simulation with vector graphics: two jet fighters duel with guns and missiles, flown by two players or against the computer. The screen is split into two cockpit views, each with its own instruments. Aircraft and game options are chosen from a menu.\n\nOne disk.\n\nCode: Ralph Russell"
+  },
+  "images": {
+    "ss": "images/79/79317e31b89f9aa5e80454ac4d67b06962620c3f.png",
+    "sstitle": "images/a9/a9c530485c1b2932127dafd0cf1bdb5eff1df217.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

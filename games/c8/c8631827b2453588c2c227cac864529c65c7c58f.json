@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c8631827b2453588c2c227cac864529c65c7c58f",
+  "md5": "863744c253ffc18499fae3f263691513",
+  "crc32": "c56da54d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "popcannon.adf"
+  ],
+  "title": "Pop Cannon",
+  "year": "2026",
+  "publisher": "IcarusLab",
+  "developer": "IcarusLab",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Bubble-Shooter: Aus einer Kanone werden bunte Blasen geschossen, drei oder mehr gleiche platzen, und abgetrennte Gruppen stürzen für viele Punkte ab. In Abständen senkt sich die Decke; erreichen die Blasen die Linie, ist die Partie vorbei. Es gibt 100 Level im Puzzlemodus und einen Endlosmodus, jeweils mit eigener Bestenliste.\n\nEine Diskette. Benötigt 1 MB Speicher.\n\nMusikroutine: ptplayer von Frank Wille",
+  "texts": {
+    "de": "Bubble-Shooter: Aus einer Kanone werden bunte Blasen geschossen, drei oder mehr gleiche platzen, und abgetrennte Gruppen stürzen für viele Punkte ab. In Abständen senkt sich die Decke; erreichen die Blasen die Linie, ist die Partie vorbei. Es gibt 100 Level im Puzzlemodus und einen Endlosmodus, jeweils mit eigener Bestenliste.\n\nEine Diskette. Benötigt 1 MB Speicher.\n\nMusikroutine: ptplayer von Frank Wille",
+    "en": "A bubble shooter: a cannon fires coloured bubbles, three or more of a kind pop, and clusters cut loose fall for big points. Every few shots the ceiling drops, and the game ends when the bubbles reach the line. There are 100 puzzle levels and an endless mode, each with its own high scores.\n\nOne disk. Requires 1 MB of memory.\n\nMusicroutine: ptplayer von Frank Wille"
+  },
+  "images": {
+    "ss": "images/cc/ccb06b1c98f2d5291f57d6d50147a8200fb1e2a0.png",
+    "sstitle": "images/46/46f332f890381eccdeb5aa833a2534be46f464cc.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

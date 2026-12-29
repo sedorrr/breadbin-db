@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e98d37688081d1a8d23309b84da05451a87bc95f",
+  "md5": "32d4ece251b86846e364eec807af3038",
+  "crc32": "4da62825",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Ugh!.adf"
+  ],
+  "title": "Ugh!",
+  "year": "1992",
+  "publisher": "Play Byte",
+  "developer": "Ego Software",
+  "genres": [
+    "Geschicklichkeit",
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Steinzeitmensch betreibt ein Lufttaxi mit Pedalantrieb. In 69 Levels landet man neben den Fahrgästen, die aus Höhlen kommen, und bringt sie an ihr Ziel, ohne hart aufzusetzen oder sie ins Wasser zu stoßen. Vorbild ist das C64-Spiel Space Taxi.\n\nEine Diskette. Fassung mit Trainer von Backlash: Leben, Energie und Tasten im Spiel.",
+  "texts": {
+    "de": "Ein Steinzeitmensch betreibt ein Lufttaxi mit Pedalantrieb. In 69 Levels landet man neben den Fahrgästen, die aus Höhlen kommen, und bringt sie an ihr Ziel, ohne hart aufzusetzen oder sie ins Wasser zu stoßen. Vorbild ist das C64-Spiel Space Taxi.\n\nEine Diskette. Fassung mit Trainer von Backlash: Leben, Energie und Tasten im Spiel.",
+    "en": "A caveman runs a pedal-powered flying taxi. Across 69 levels, the player lands next to passengers who emerge from caves and carries them to their destinations without touching down too hard or knocking them into the water. The game is modelled on Space Taxi for the C64.\n\nOne disk. Version with trainer by Backlash: lives, energy and in-game keys."
+  },
+  "images": {
+    "ss": "images/88/88f8afa8e489f5208623527c35d8870f59320f38.png",
+    "sstitle": "images/14/147d27714025abbf94d65e4c880c08e3f555a6dd.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

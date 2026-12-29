@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "55729ee94e1f773d353a74f7fd87d8bde3aa95c5",
+  "md5": "b771d190454b27b3ad1ffc7273478886",
+  "crc32": "16044bb6",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "vikings_amiga_a1200.adf"
+  ],
+  "title": "Vikings Amiga",
+  "year": "2026",
+  "publisher": "READY64 GAMES 3",
+  "developer": "READY64 GAMES 3",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Wikinger-Abenteuer auf stürmischen Meeren, in Fjorden und feindlichen Ländern. Das Langschiff wird durch Unwetter gesteuert, Dörfer werden erkundet, Gegner bekämpft und Schätze entdeckt. Dabei trifft man auf Sagengestalten aus der nordischen Mythologie.\n\nEine Diskette. Für den Amiga 1200.",
+  "texts": {
+    "de": "Wikinger-Abenteuer auf stürmischen Meeren, in Fjorden und feindlichen Ländern. Das Langschiff wird durch Unwetter gesteuert, Dörfer werden erkundet, Gegner bekämpft und Schätze entdeckt. Dabei trifft man auf Sagengestalten aus der nordischen Mythologie.\n\nEine Diskette. Für den Amiga 1200.",
+    "en": "A Viking adventure across stormy seas, fjords and hostile lands. The player commands a longship through storms, explores villages, fights enemies and uncovers treasure, encountering legendary creatures from Norse mythology along the way.\n\nOne disk. For the Amiga 1200."
+  },
+  "images": {
+    "ss": "images/4e/4ead8f275720b76c8943a60264725a1bd1af2fe1.png",
+    "sstitle": "images/e4/e48a7dce7e8e65346fc1501a8b9976aa809dccc9.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7af0490c0423e0d2f9d8866f5f1af12065655b10",
+  "md5": "8618d71e3765923ff79f8e43cc2f109a",
+  "crc32": "08d4be54",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Fire & Forget.adf"
+  ],
+  "title": "Fire & Forget",
+  "year": "1988",
+  "publisher": "Titus",
+  "genres": [
+    "Rennen",
+    "Shoot'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Mit einem bewaffneten Fahrzeug rast man in Sicht von hinten über Strecken in aller Welt, um den Frieden auf der Erde wiederherzustellen. Gegner werden abgeschossen und Hindernissen ausgewichen. Leben sind unbegrenzt, doch wenn der Treibstoff ausgeht, ist das Spiel vorbei, weshalb Extras eingesammelt werden müssen.\n\nEine Diskette.",
+  "texts": {
+    "de": "Mit einem bewaffneten Fahrzeug rast man in Sicht von hinten über Strecken in aller Welt, um den Frieden auf der Erde wiederherzustellen. Gegner werden abgeschossen und Hindernissen ausgewichen. Leben sind unbegrenzt, doch wenn der Treibstoff ausgeht, ist das Spiel vorbei, weshalb Extras eingesammelt werden müssen.\n\nEine Diskette.",
+    "en": "In an armed vehicle seen from behind, players race along tracks around the world to restore peace on Earth. Enemies are blasted and obstacles avoided. Lives are unlimited, but the game is over when the fuel runs out, so power-ups have to be collected.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/8c/8ca42fc0fa1fd62fdc95c96b6b88db99662abd23.png",
+    "sstitle": "images/b7/b73a4fb817bbabd0cfcdaa54e7eb4c6ccc0f5a7a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

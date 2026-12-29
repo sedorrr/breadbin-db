@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "111466d4fe558a90c4a66bbb34849fb6b3f93f0f",
+  "md5": "57a42d879991ff487e4f97945696a834",
+  "crc32": "6f89ce04",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Hudson Hawk.adf"
+  ],
+  "title": "Hudson Hawk",
+  "year": "1991",
+  "publisher": "Ocean",
+  "developer": "Special FX",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "synopsis": "Jump-’n’-Run zum gleichnamigen Film: Der Meisterdieb Hudson Hawk wird gezwungen, Kunstwerke mit den Teilen einer Erfindung Leonardo da Vincis zu stehlen. Vom Auktionshaus über den Vatikan bis zum Schloss Da Vinci weicht er Wachen und Hunden aus, wirft Bälle auf Gegner und Schalter, kriecht, hangelt und stapelt Kisten.\n\nEine Diskette. Crack von Crystal.\n\nCode: Ian Moran",
+  "texts": {
+    "de": "Jump-’n’-Run zum gleichnamigen Film: Der Meisterdieb Hudson Hawk wird gezwungen, Kunstwerke mit den Teilen einer Erfindung Leonardo da Vincis zu stehlen. Vom Auktionshaus über den Vatikan bis zum Schloss Da Vinci weicht er Wachen und Hunden aus, wirft Bälle auf Gegner und Schalter, kriecht, hangelt und stapelt Kisten.\n\nEine Diskette. Crack von Crystal.\n\nCode: Ian Moran",
+    "en": "A platform game based on the film of the same name: master thief Hudson Hawk is forced to steal artworks hiding parts of an invention by Leonardo da Vinci. From an auction house to the Vatican and Da Vinci's castle, he dodges guards and dogs, throws balls at enemies and switches, crawls, climbs along ropes and stacks crates.\n\nOne disk. Crack by Crystal.\n\nCode: Ian Moran"
+  },
+  "images": {
+    "ss": "images/9c/9c0b35cccd466c4def143845d1fba114f3993df9.png",
+    "sstitle": "images/5d/5d393bdc883fbe4db77189ab205611d67e95106d.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

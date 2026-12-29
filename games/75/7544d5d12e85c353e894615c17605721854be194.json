@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7544d5d12e85c353e894615c17605721854be194",
+  "md5": "c0cc3e241c1c99dfd02b01f78a918572",
+  "crc32": "a14bc514",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Virus.adf"
+  ],
+  "title": "Virus",
+  "year": "1988",
+  "publisher": "Firebird / Rainbird",
+  "developer": "David Braben",
+  "genres": [
+    "Shooter",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Außerirdische versprühen ein Virus über einer hügeligen 3D-Landschaft und färben sie rot. Mit einem Gleiter, der seinen Schub nur nach unten abgibt und deshalb zum Fliegen gekippt werden muss, schießt man die Angreifer ab. Umsetzung des Archimedes-Spiels Zarch.\n\nEine Diskette. Crack mit Trainer von Axxess.\n\nEntwurf und Code: David Braben",
+  "texts": {
+    "de": "Außerirdische versprühen ein Virus über einer hügeligen 3D-Landschaft und färben sie rot. Mit einem Gleiter, der seinen Schub nur nach unten abgibt und deshalb zum Fliegen gekippt werden muss, schießt man die Angreifer ab. Umsetzung des Archimedes-Spiels Zarch.\n\nEine Diskette. Crack mit Trainer von Axxess.\n\nEntwurf und Code: David Braben",
+    "en": "Aliens spread a virus over a hilly 3D landscape and turn it red. You shoot down the attackers in a hovercraft whose thrust only points downwards, so it has to be tilted in order to move. Conversion of the Archimedes game Zarch.\n\nOne disk. Crack with trainer by Axxess.\n\nDesign and code: David Braben"
+  },
+  "images": {
+    "ss": "images/f8/f8236f6805ac04a42f5f5628cf7a7019b67962ef.png",
+    "sstitle": "images/f5/f58f0413cb6764123fc0e72322634e57389dda8f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

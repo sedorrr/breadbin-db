@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "eecb7bbd84ddf0e681275cbc934be018022ab8cc",
+  "md5": "614eccc744c987fa91935fa929e8cda3",
+  "crc32": "3738c8ae",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Hunt for Red October, The.adf"
+  ],
+  "title": "The Hunt for Red October",
+  "year": "1987",
+  "publisher": "Argus Press Software",
+  "developer": "Oxford Digital Enterprises",
+  "genres": [
+    "Simulation",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "U-Boot-Simulation nach dem Roman von Tom Clancy: Als Kapitän der „Roter Oktober“ steuert man das sowjetische U-Boot in Richtung der USA und entgeht dabei der sowjetischen Marine. Über Karte, Sonar, Periskop, Antrieb und Waffen werden Kurs, Tiefe und Geschwindigkeit geregelt und Gefechte geführt.\n\nEine Diskette.",
+  "texts": {
+    "de": "U-Boot-Simulation nach dem Roman von Tom Clancy: Als Kapitän der „Roter Oktober“ steuert man das sowjetische U-Boot in Richtung der USA und entgeht dabei der sowjetischen Marine. Über Karte, Sonar, Periskop, Antrieb und Waffen werden Kurs, Tiefe und Geschwindigkeit geregelt und Gefechte geführt.\n\nEine Diskette.",
+    "en": "A submarine simulation based on Tom Clancy's novel: as captain of the Red October, the player takes the Soviet submarine towards the United States while evading the Soviet navy. Map, sonar, periscope, engine and weapon stations are used to set course, depth and speed and to fight engagements.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/31/31010785bdf3d57167e8ef31828fa2b7591391d7.png",
+    "sstitle": "images/f0/f00b29da67801812bf3b56dc9997834d1027ae7e.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

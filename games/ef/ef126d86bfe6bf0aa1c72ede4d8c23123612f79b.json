@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ef126d86bfe6bf0aa1c72ede4d8c23123612f79b",
+  "md5": "93eb33bedfeef436b0c3f13cfa64e0df",
+  "crc32": "edf8d172",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Cabaret Asteroids.adf"
+  ],
+  "title": "Cabaret Asteroids",
+  "year": "1991",
+  "publisher": "Vertical Developments",
+  "developer": "Vertical Developments",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Fassung des Automaten Asteroids: Ein kleines Raumschiff dreht sich, gibt Schub und zerschießt Felsbrocken, die dabei in immer kleinere Teile zerfallen. Wer den Bildschirmrand überquert, taucht gegenüber wieder auf. Das Spiel erschien als Shareware und lag einer Ausgabe der Zeitschrift Amiga Power bei.\n\nEine Diskette.\n\nCode, Grafik und Musik: Kris Schulte",
+  "texts": {
+    "de": "Fassung des Automaten Asteroids: Ein kleines Raumschiff dreht sich, gibt Schub und zerschießt Felsbrocken, die dabei in immer kleinere Teile zerfallen. Wer den Bildschirmrand überquert, taucht gegenüber wieder auf. Das Spiel erschien als Shareware und lag einer Ausgabe der Zeitschrift Amiga Power bei.\n\nEine Diskette.\n\nCode, Grafik und Musik: Kris Schulte",
+    "en": "A version of the arcade game Asteroids: a small spaceship turns, thrusts and shoots rocks, which break into smaller and smaller pieces. Anything crossing the edge of the screen reappears on the opposite side. The game was released as shareware and included with an issue of the magazine Amiga Power.\n\nOne disk.\n\nCode, Graphics und Music: Kris Schulte"
+  },
+  "images": {
+    "ss": "images/a5/a5260baaff9e359c3d0f55bdafa359cade956691.png",
+    "sstitle": "images/21/211f7ed77361998770acffb76e3ba09a8b15b229.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

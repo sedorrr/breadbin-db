@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f8ed449439f06cb1447ec065eabb4e1cdfeb9f73",
+  "md5": "032a6f8bcf28d7fa5f4d68a5ffa908bc",
+  "crc32": "1408cbf3",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Plutos.adf"
+  ],
+  "title": "Plutos",
+  "year": "1987",
+  "publisher": "MicroValue",
+  "developer": "Tynesoft",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1-2",
+  "synopsis": "Vertikal scrollendes Shoot'em Up, stark an den Automaten Star Force angelehnt. Das Raumschiff fliegt über Oberflächenstrukturen hinweg und schießt auf anfliegende Gegner, wobei der Treibstoffvorrat angezeigt wird. Zwei Personen können gleichzeitig antreten.\n\nEine Diskette.\n\nCode: Derek Johnston",
+  "texts": {
+    "de": "Vertikal scrollendes Shoot'em Up, stark an den Automaten Star Force angelehnt. Das Raumschiff fliegt über Oberflächenstrukturen hinweg und schießt auf anfliegende Gegner, wobei der Treibstoffvorrat angezeigt wird. Zwei Personen können gleichzeitig antreten.\n\nEine Diskette.\n\nCode: Derek Johnston",
+    "en": "A vertically scrolling shoot 'em up heavily inspired by the arcade game Star Force. The spaceship flies over surface structures and shoots at incoming enemies, with its fuel supply shown on screen. Two players can take part at the same time.\n\nOne disk.\n\nCode: Derek Johnston"
+  },
+  "images": {
+    "ss": "images/fa/fa0e30357c0b8a850c2dc9574abb7a8584189245.png",
+    "sstitle": "images/d4/d46ad4f78df7720b90749252f6e3969d6120b201.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

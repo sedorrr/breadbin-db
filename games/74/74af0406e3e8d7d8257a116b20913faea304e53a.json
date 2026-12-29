@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "74af0406e3e8d7d8257a116b20913faea304e53a",
+  "md5": "85a65aad1dadcdb79f66994b2ae1c518",
+  "crc32": "c7c673db",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Neuromancer.adf"
+  ],
+  "title": "Neuromancer",
+  "year": "1989",
+  "publisher": "Electronic Arts",
+  "developer": "Interplay",
+  "genres": [
+    "Abenteuer / Grafik",
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Adventure nach Motiven des Cyberpunk-Romans von William Gibson. Als Hacker erkundet man die düstere Stadt, beschafft sich Geld, Ausrüstung und Informationen und dringt schließlich in den Cyberspace ein, wo Datenbanken geknackt und Abwehrprogramme bekämpft werden.\n\nEine Diskette. Sprache: Englisch.",
+  "texts": {
+    "de": "Adventure nach Motiven des Cyberpunk-Romans von William Gibson. Als Hacker erkundet man die düstere Stadt, beschafft sich Geld, Ausrüstung und Informationen und dringt schließlich in den Cyberspace ein, wo Datenbanken geknackt und Abwehrprogramme bekämpft werden.\n\nEine Diskette. Sprache: Englisch.",
+    "en": "An adventure loosely based on William Gibson's cyberpunk novel. Playing a hacker, one explores the gloomy city, obtains money, equipment and information and finally enters cyberspace, where databases are cracked and defence programs have to be fought.\n\nOne disk. Language: English."
+  },
+  "images": {
+    "sstitle": "images/79/79964bd4beafd52f7e15e615e9b4624e780a95c1.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

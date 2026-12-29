@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c90b77396275cf4a96791285247ea5c13e8ec67f",
+  "md5": "baa733a89dd56d1a92d9d42dd1aaa755",
+  "crc32": "087ec2f9",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Castlevania.adf"
+  ],
+  "title": "Castlevania",
+  "year": "1990",
+  "publisher": "Konami",
+  "developer": "Novotrade",
+  "genres": [
+    "Action",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Der Vampirjäger Simon Belmont zieht mit seiner Peitsche durch das Schloss des Grafen Dracula. Auf dem seitlich scrollenden Weg warten Skelette, Fledermäuse und andere Ungeheuer, in Kerzen stecken Extras und Zusatzwaffen. Am Ende jedes Abschnitts steht ein Endgegner. Vorlage ist Konamis Konsolenspiel.\n\nEine Diskette.",
+  "texts": {
+    "de": "Der Vampirjäger Simon Belmont zieht mit seiner Peitsche durch das Schloss des Grafen Dracula. Auf dem seitlich scrollenden Weg warten Skelette, Fledermäuse und andere Ungeheuer, in Kerzen stecken Extras und Zusatzwaffen. Am Ende jedes Abschnitts steht ein Endgegner. Vorlage ist Konamis Konsolenspiel.\n\nEine Diskette.",
+    "en": "Vampire hunter Simon Belmont makes his way through Count Dracula's castle armed with a whip. The side-scrolling route is full of skeletons, bats and other monsters, while candles hide power-ups and extra weapons. A boss waits at the end of each section. It is based on Konami's console game.\n\nOne disk."
+  },
+  "images": {
+    "sstitle": "images/81/814f0642410455f29ea5784c47cad773bb59517c.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

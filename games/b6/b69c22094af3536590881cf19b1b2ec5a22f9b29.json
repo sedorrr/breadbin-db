@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b69c22094af3536590881cf19b1b2ec5a22f9b29",
+  "md5": "8f275108979deac399b69c34db615260",
+  "crc32": "695036a8",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Ports of Call.adf"
+  ],
+  "title": "Ports of Call",
+  "year": "1987",
+  "publisher": "Aegis",
+  "developer": "Rolf-Dieter Klein, Martin Ulrich",
+  "genres": [
+    "Simulation",
+    "Strategie"
+  ],
+  "players": "1-4",
+  "synopsis": "Wirtschaftssimulation, in der man eine Reederei aufbaut. Man kauft Schiffe, übernimmt Frachtaufträge, plant Routen und Treibstoff und achtet auf Zustand und Kasse. Einige Manöver wie das Einlaufen in den Hafen steuert man selbst. Bis zu vier Spieler wechseln sich ab.\n\nEine Diskette. Sprache: Deutsch, Englisch, Spanisch oder Französisch.\n\nCode: Rolf-Dieter Klein, Martin Ulrich",
+  "texts": {
+    "de": "Wirtschaftssimulation, in der man eine Reederei aufbaut. Man kauft Schiffe, übernimmt Frachtaufträge, plant Routen und Treibstoff und achtet auf Zustand und Kasse. Einige Manöver wie das Einlaufen in den Hafen steuert man selbst. Bis zu vier Spieler wechseln sich ab.\n\nEine Diskette. Sprache: Deutsch, Englisch, Spanisch oder Französisch.\n\nCode: Rolf-Dieter Klein, Martin Ulrich",
+    "en": "A business simulation about building up a shipping company. Ships are bought, freight contracts accepted, routes and fuel planned and condition and finances watched. Some manoeuvres, such as entering a harbour, are steered by hand. Up to four players take turns.\n\nOne disk. Language: German, English, Spanish or French.\n\nCode: Rolf-Dieter Klein, Martin Ulrich"
+  },
+  "images": {
+    "ss": "images/48/48ab52c174d98ddb68fe9c1420ac59bc2ee82bf2.png",
+    "sstitle": "images/dc/dcf6ee79f214157f32cba8ada15385f70f179af4.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

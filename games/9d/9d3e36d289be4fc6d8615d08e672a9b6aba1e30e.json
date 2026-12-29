@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9d3e36d289be4fc6d8615d08e672a9b6aba1e30e",
+  "md5": "6f011ed026d1e666838412110726be90",
+  "crc32": "c5d69772",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "royal_continental_express.adf"
+  ],
+  "title": "Royal Continental Express",
+  "year": "2026",
+  "publisher": "READY64 GAMES 3",
+  "developer": "READY 64",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Gemächliche Zugfahrt am Steuer eines blau-goldenen Luxuszugs mit Diesellok von London nach Istanbul in acht Etappen durch acht Länder. Aus dem Führerstand mit Tacho und Tankanzeige sieht man Landschaften vorbeiziehen. Man hält an 19 Bahnhöfen und tankt an Depots; Zeitlimit, Zusammenstöße und Game Over gibt es nicht.\n\nEine Diskette. Für Amiga 1200 (AGA).",
+  "texts": {
+    "de": "Gemächliche Zugfahrt am Steuer eines blau-goldenen Luxuszugs mit Diesellok von London nach Istanbul in acht Etappen durch acht Länder. Aus dem Führerstand mit Tacho und Tankanzeige sieht man Landschaften vorbeiziehen. Man hält an 19 Bahnhöfen und tankt an Depots; Zeitlimit, Zusammenstöße und Game Over gibt es nicht.\n\nEine Diskette. Für Amiga 1200 (AGA).",
+    "en": "A leisurely journey at the controls of a blue and gold luxury diesel train from London to Istanbul in eight stages through eight countries. Landscapes roll past the cab with its speedometer and fuel gauge. The driver stops at 19 stations and refuels at depots; there is no time limit, no collision and no game over.\n\nOne disk. For Amiga 1200 (AGA)."
+  },
+  "images": {
+    "ss": "images/cc/cc670b56e95e623a7fb0b507553af7cc8899f0ec.png",
+    "sstitle": "images/e3/e3950b212197ed9aa939ed6e0d82ca7883770550.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

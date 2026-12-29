@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a0a5f5a5a715dccb0366ca93c537970cbf6dfaeb",
+  "md5": "6d6a339270cbbbb8a2a1ccc644242230",
+  "crc32": "79ade78c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "robot-alert-OCS-0.9.adf"
+  ],
+  "title": "Robot Alert!",
+  "year": "2026",
+  "publisher": "Amiga_johan",
+  "developer": "Amiga_johan, Kobus du Toit",
+  "genres": [
+    "Shooter",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Labyrinth-Shooter nach dem Vorbild des Automaten Berzerk von Stern Electronics: Man kämpft sich durch Irrgärten voller feindlicher Roboter, um ein Versorgungsschiff zurückzuerobern. Wer zu lange trödelt, bekommt es mit dem Gyro Warden zu tun; am Ende warten Bossgegner.\n\nEine Diskette. Joystick (zweiter Knopf nutzbar) und Tastatur; 512 KB Chip-RAM, PAL.",
+  "texts": {
+    "de": "Labyrinth-Shooter nach dem Vorbild des Automaten Berzerk von Stern Electronics: Man kämpft sich durch Irrgärten voller feindlicher Roboter, um ein Versorgungsschiff zurückzuerobern. Wer zu lange trödelt, bekommt es mit dem Gyro Warden zu tun; am Ende warten Bossgegner.\n\nEine Diskette. Joystick (zweiter Knopf nutzbar) und Tastatur; 512 KB Chip-RAM, PAL.",
+    "en": "A maze shooter modelled on Stern Electronics' arcade game Berzerk: the player fights through mazes full of hostile robots to reclaim a supply ship. Lingering too long brings on the Gyro Warden, and end bosses are waiting.\n\nOne disk. Joystick (second button supported) and keyboard; 512 KB chip RAM, PAL."
+  },
+  "images": {
+    "ss": "images/f3/f328f387e0c71ef4048de881ca783d6bbf922223.png",
+    "sstitle": "images/0b/0ba858965d9969570da15ecf71b1dc20408b7a18.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

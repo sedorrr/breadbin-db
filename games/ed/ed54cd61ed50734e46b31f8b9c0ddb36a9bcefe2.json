@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "ed54cd61ed50734e46b31f8b9c0ddb36a9bcefe2",
+  "md5": "3afc7a0f19e35f4d056efbbe7bb9a94e",
+  "crc32": "2eecb81c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "ShuffleDeal_v1.0_AGA.adf"
+  ],
+  "title": "Shuffle & Deal – Volume 1: Solitaire",
+  "year": "2026",
+  "publisher": "CopperByte Games",
+  "developer": "CopperByte Games",
+  "genres": [
+    "Kartenspiele",
+    "Sammlung"
+  ],
+  "players": "1",
+  "synopsis": "Sammlung von 100 Patiencen aus 63 Familien, darunter Klondike, FreeCell, Spider, Yukon, Pyramid und viele fast vergessene Varianten aus alten Kartenspielbüchern. Zu jedem Spiel gibt es Regeln und Tipps, dazu Zurücknehmen, automatisches Ablegen, Statistiken und das Fortsetzen begonnener Partien. Gesteuert wird mit Maus oder Joystick.\n\nEine Diskette. Ausgabe für OCS/ECS mit 1 MB und Kickstart 1.3 sowie AGA-Ausgabe für Amiga 1200/4000.",
+  "texts": {
+    "de": "Sammlung von 100 Patiencen aus 63 Familien, darunter Klondike, FreeCell, Spider, Yukon, Pyramid und viele fast vergessene Varianten aus alten Kartenspielbüchern. Zu jedem Spiel gibt es Regeln und Tipps, dazu Zurücknehmen, automatisches Ablegen, Statistiken und das Fortsetzen begonnener Partien. Gesteuert wird mit Maus oder Joystick.\n\nEine Diskette. Ausgabe für OCS/ECS mit 1 MB und Kickstart 1.3 sowie AGA-Ausgabe für Amiga 1200/4000.",
+    "en": "A collection of 100 solitaire games in 63 families, including Klondike, FreeCell, Spider, Yukon, Pyramid and many nearly forgotten variants from old card-game books. Every game comes with rules and hints, plus undo, auto-play, statistics and resuming unfinished games. Controlled by mouse or joystick.\n\nOne disk. OCS/ECS edition needs 1 MB and Kickstart 1.3; a separate AGA edition is for the Amiga 1200/4000."
+  },
+  "images": {
+    "ss": "images/d1/d12907b0c325318dc37c5de7492d89ef94f5e1be.png",
+    "sstitle": "images/4d/4d181e92ef6dd732cda46755d24a296b33214f1e.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

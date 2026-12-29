@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "08416602022887a30d755ca6e804aaff4b14c0e3",
+  "md5": "0c33cf51525518153d2c4490236e0d77",
+  "crc32": "1e038098",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Planetfall.adf"
+  ],
+  "title": "Planetfall",
+  "year": "1985",
+  "publisher": "Infocom",
+  "developer": "Infocom",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Science-Fiction-Textadventure: Ein einfacher Fähnrich schrubbt an Bord des Patrouillenschiffs Feinstein das Deck, als sein eintöniger Alltag ein jähes Ende nimmt. Gestrandet auf einer fremden, verlassenen Welt muss er deren Geheimnis lösen. Dabei begleitet ihn der kindliche Roboter Floyd.\n\nEine Diskette. Nur Englisch, reine Texteingabe.\n\nAutor: Steve Meretzky",
+  "texts": {
+    "de": "Science-Fiction-Textadventure: Ein einfacher Fähnrich schrubbt an Bord des Patrouillenschiffs Feinstein das Deck, als sein eintöniger Alltag ein jähes Ende nimmt. Gestrandet auf einer fremden, verlassenen Welt muss er deren Geheimnis lösen. Dabei begleitet ihn der kindliche Roboter Floyd.\n\nEine Diskette. Nur Englisch, reine Texteingabe.\n\nAutor: Steve Meretzky",
+    "en": "A science fiction text adventure: a lowly ensign is scrubbing decks aboard the patrol ship Feinstein when his dull routine comes to an abrupt end. Stranded on a strange, deserted world, he has to unravel its mystery. He is accompanied by the childlike robot Floyd.\n\nOne disk. English only, text input.\n\nAuthor: Steve Meretzky"
+  },
+  "images": {
+    "ss": "images/f2/f20d805de107e7f4242726237056788c05601b06.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "dfbc3aace3159062c77f775eccab05a848cb9f2e",
+  "md5": "eb05d2cc5fed2bbaf9bfb324e05b918f",
+  "crc32": "aa1d4edd",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "ShuffleDeal2_v1.0_OCS-ECS.adf"
+  ],
+  "title": "Shuffle & Deal – Volume 2: Tricks Pack",
+  "year": "2026",
+  "publisher": "CopperByte Games",
+  "developer": "CopperByte Games",
+  "genres": [
+    "Kartenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Sammlung mit den Stichspielen Spades (mit Partner) und Hearts (jeder für sich) an einem runden Tisch in einem Western-Saloon gegen Computergegner in drei Spielstärken. Dazu kommen geführte Lektionen, eine Tipp-Taste mit Begründung, die vollständigen Regeln und einstellbare Hausregeln.\n\nEine Diskette. Maus, Joystick oder Tastatur; auf Festplatte installierbar.",
+  "texts": {
+    "de": "Sammlung mit den Stichspielen Spades (mit Partner) und Hearts (jeder für sich) an einem runden Tisch in einem Western-Saloon gegen Computergegner in drei Spielstärken. Dazu kommen geführte Lektionen, eine Tipp-Taste mit Begründung, die vollständigen Regeln und einstellbare Hausregeln.\n\nEine Diskette. Maus, Joystick oder Tastatur; auf Festplatte installierbar.",
+    "en": "A collection of the trick-taking games Spades (with a partner) and Hearts (every player for themselves), played at a round table in an Old West saloon against computer opponents at three skill levels. It adds guided lessons, a hint key with explanations, the full rules and selectable house rules.\n\nOne disk. Mouse, joystick or keyboard; can be installed on hard disk."
+  },
+  "images": {
+    "ss": "images/0c/0c593b44f8fc3c19200f9a03654f56006aebc77d.png",
+    "sstitle": "images/c2/c239d749be5213ebab89e639fbd0b0aef1c09d10.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

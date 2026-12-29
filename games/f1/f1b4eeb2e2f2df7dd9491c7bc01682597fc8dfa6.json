@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f1b4eeb2e2f2df7dd9491c7bc01682597fc8dfa6",
+  "md5": "b2ba6e7178325e6f230af21ac9bf253b",
+  "crc32": "c9278b0e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "RoboCop_ArcadePlus_A500_v1.5.adf"
+  ],
+  "title": "RoboCop Arcade+",
+  "year": "2026",
+  "publisher": "Ranx",
+  "developer": "Ranx",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Beat'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Neue Umsetzung des RoboCop-Automaten von Data East, als Gegenentwurf zur damaligen Ocean-Fassung: RoboCop läuft, schlägt und schießt sich durch alle neun Stufen einschließlich der beiden Schießstände. Grafik, Musik und Sprachausgabe stammen aus dem Automaten.\n\nEine Diskette. Läuft auf einem A500 mit 512 KB; Single- oder Two-Button-Steuerung, PAL.",
+  "texts": {
+    "de": "Neue Umsetzung des RoboCop-Automaten von Data East, als Gegenentwurf zur damaligen Ocean-Fassung: RoboCop läuft, schlägt und schießt sich durch alle neun Stufen einschließlich der beiden Schießstände. Grafik, Musik und Sprachausgabe stammen aus dem Automaten.\n\nEine Diskette. Läuft auf einem A500 mit 512 KB; Single- oder Two-Button-Steuerung, PAL.",
+    "en": "A new conversion of Data East's RoboCop arcade game, meant as an answer to Ocean's version of the time: RoboCop walks, punches and shoots through all nine stages including the two shooting galleries. Graphics, music and speech are taken from the arcade.\n\nOne disk. Runs on a 512 KB A500; single-button or two-button control, PAL."
+  },
+  "images": {
+    "ss": "images/ac/ac43e550415b0088ee5c03311496edf77ff2d70c.png",
+    "sstitle": "images/5f/5fd5a0bf0fa4d8d0c73be00e7ecae680ceb35d3f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

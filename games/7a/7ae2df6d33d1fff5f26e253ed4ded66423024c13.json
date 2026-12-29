@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7ae2df6d33d1fff5f26e253ed4ded66423024c13",
+  "md5": "c9149ddd2ac2db4897ae0d25e6c82382",
+  "crc32": "17ddcd52",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "1942_release_v1.0.4.adf"
+  ],
+  "title": "Amiga 1942",
+  "year": "2026",
+  "publisher": "retrodnagames",
+  "developer": "retrodnagames",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Fan-Umsetzung des Automaten 1942, in 68000-Assembler geschrieben, mit Karten und Angriffsmustern nach Videoaufnahmen nachgebaut. Enthalten sind alle 32 Abschnitte des Originals mit sämtlichen Gegnertypen und Extrawaffen; mit dem zweiten Feuerknopf oder der Leertaste fliegt man einen Looping. Die Bestenliste wird gespeichert.\n\nEine Diskette. 512 KB Chip-RAM plus 512 KB weiterer Speicher, PAL; Two-Button-Joystick oder CD32-Pad.",
+  "texts": {
+    "de": "Fan-Umsetzung des Automaten 1942, in 68000-Assembler geschrieben, mit Karten und Angriffsmustern nach Videoaufnahmen nachgebaut. Enthalten sind alle 32 Abschnitte des Originals mit sämtlichen Gegnertypen und Extrawaffen; mit dem zweiten Feuerknopf oder der Leertaste fliegt man einen Looping. Die Bestenliste wird gespeichert.\n\nEine Diskette. 512 KB Chip-RAM plus 512 KB weiterer Speicher, PAL; Two-Button-Joystick oder CD32-Pad.",
+    "en": "A fan conversion of the arcade game 1942, written in 68000 assembler, with maps and attack patterns rebuilt from gameplay videos. It contains all 32 stages of the original with every enemy type and power-up; the second button or space bar performs a loop. High scores are saved.\n\nOne disk. 512 KB chip RAM plus 512 KB of other memory, PAL; two-button joystick or CD32 pad."
+  },
+  "images": {
+    "ss": "images/99/99a60202263d20bf1997ee72723eacb331508da1.png",
+    "sstitle": "images/f1/f12d715e013f8fe3e66095c27c7a32e3f3d341ec.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

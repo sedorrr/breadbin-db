@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f81a2ca5a4639c4f911f52183be5d8d4234e697b",
+  "md5": "14650fd8e27ad33c49da50f3be222bcf",
+  "crc32": "ed9a1cbe",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "BlueMax.adf"
+  ],
+  "title": "Blue Max",
+  "year": "2026",
+  "publisher": "LutzGrosshennig",
+  "developer": "Lutz Grosshennig",
+  "genres": [
+    "Shooter",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Spiels von Bob Polin für die 8-Bit-Rechner von Atari. Ein Doppeldecker startet von der Rollbahn, beschießt Gegner und wirft Bomben auf Brücken, Schiffe und Gebäude. Flak, Seitenwind und feindliches Feuer nehmen mit dem Punktestand zu, auch das Landen gehört zum Einsatz. Drei Schwierigkeitsgrade stehen zur Wahl.\n\nEine Diskette. Für NTSC ausgelegt (60 Bilder/s), läuft auf PAL mit 50.",
+  "texts": {
+    "de": "Umsetzung des Spiels von Bob Polin für die 8-Bit-Rechner von Atari. Ein Doppeldecker startet von der Rollbahn, beschießt Gegner und wirft Bomben auf Brücken, Schiffe und Gebäude. Flak, Seitenwind und feindliches Feuer nehmen mit dem Punktestand zu, auch das Landen gehört zum Einsatz. Drei Schwierigkeitsgrade stehen zur Wahl.\n\nEine Diskette. Für NTSC ausgelegt (60 Bilder/s), läuft auf PAL mit 50.",
+    "en": "A conversion of Bob Polin’s game for Atari’s 8-bit computers. A biplane takes off from the runway, shoots at enemies and drops bombs on bridges, ships and buildings. Flak, wind and enemy fire increase with the score, and landing is part of the mission too. There are three difficulty levels.\n\nOne disk. Designed for NTSC (60 fps), runs at 50 on PAL."
+  },
+  "images": {
+    "ss": "images/27/27284623a1c51cb11c5be822e58ce0874d55bf4a.png",
+    "sstitle": "images/ca/ca5d4525adb99a5308aa47d0b101008a7741fcbb.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

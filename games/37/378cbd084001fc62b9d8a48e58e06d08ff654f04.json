@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "378cbd084001fc62b9d8a48e58e06d08ff654f04",
+  "md5": "2c50ef0aafc4eb3bd6b02006beb8c6d3",
+  "crc32": "27b3def2",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Battle Isle (1991)(Blue Byte)(De)[a](Disk 1 of 3).adf"
+  ],
+  "title": "Battle Isle",
+  "year": "1991",
+  "publisher": "Blue Byte",
+  "developer": "Blue Byte",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Rundenbasiertes Strategiespiel auf Sechseckfeldern um einen Krieg auf dem Planeten Chromos. Man befehligt Infanterie, Panzer, Flugzeuge und Schiffe, achtet auf Gelände und Erfahrung der Einheiten und erobert Depots und Fabriken. Zwei Spieler oder einer gegen den Computer nutzen einen geteilten Bildschirm.\n\nDrei Disketten. Deutschsprachige Fassung.",
+  "texts": {
+    "de": "Rundenbasiertes Strategiespiel auf Sechseckfeldern um einen Krieg auf dem Planeten Chromos. Man befehligt Infanterie, Panzer, Flugzeuge und Schiffe, achtet auf Gelände und Erfahrung der Einheiten und erobert Depots und Fabriken. Zwei Spieler oder einer gegen den Computer nutzen einen geteilten Bildschirm.\n\nDrei Disketten. Deutschsprachige Fassung.",
+    "en": "A turn-based strategy game on a hexagonal grid about a war on the planet Chromos. The player commands infantry, tanks, aircraft and ships, takes terrain and unit experience into account and captures depots and factories. Two players, or one against the computer, share a split screen.\n\nThree disks. German-language version."
+  },
+  "images": {
+    "ss": "images/f2/f2777535d23da2a57b1d9e835eba3e78a769bce5.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

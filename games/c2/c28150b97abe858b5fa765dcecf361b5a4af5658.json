@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c28150b97abe858b5fa765dcecf361b5a4af5658",
+  "md5": "baa165dea2ba38cf3b6dbfe01c0e0ea0",
+  "crc32": "8433e0ce",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Zaxxon (1995)(Bignonia)[h Berman][t +3 DLT][C64 conversion].adf",
+    "Zaxxon.adf"
+  ],
+  "title": "Zaxxon",
+  "year": "1995",
+  "developer": "Bignonia",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Nicht lizenzierte Umsetzung nach der C64-Fassung des Sega-Automaten. In schräger Ansicht fliegt ein Raumschiff durch eine Festung, wechselt die Höhe, um durch Lücken in den Mauern zu kommen, und schießt auf Geschütze, Raketen und Treibstofftanks. Es folgen ein Gefecht im Weltraum und der Kampf gegen den Roboter Zaxxon.\n\nEine Diskette. Fassung mit Trainer von Delight: Treibstoff, Leben und Tasten im Spiel.",
+  "texts": {
+    "de": "Nicht lizenzierte Umsetzung nach der C64-Fassung des Sega-Automaten. In schräger Ansicht fliegt ein Raumschiff durch eine Festung, wechselt die Höhe, um durch Lücken in den Mauern zu kommen, und schießt auf Geschütze, Raketen und Treibstofftanks. Es folgen ein Gefecht im Weltraum und der Kampf gegen den Roboter Zaxxon.\n\nEine Diskette. Fassung mit Trainer von Delight: Treibstoff, Leben und Tasten im Spiel.",
+    "en": "An unlicensed conversion based on the C64 version of the Sega arcade game. Seen at an angle, a spaceship flies through a fortress, changes altitude to pass through gaps in the walls and shoots at guns, missiles and fuel tanks. A battle in space and the fight against the robot Zaxxon follow.\n\nOne disk. Version with trainer by Delight: fuel, lives and in-game keys."
+  },
+  "images": {
+    "ss": "images/23/233d713212cd0bf739642846c87a9b1557d732b9.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

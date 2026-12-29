@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2b63df3972b474916287d190262b05d422384aeb",
+  "md5": "93e5a95dd7b30b242b5b3d71504b8918",
+  "crc32": "567ff565",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Naughty Ones.adf"
+  ],
+  "title": "Naughty Ones",
+  "year": "1994",
+  "publisher": "Interactivision",
+  "developer": "Melon Dezign",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1-2",
+  "synopsis": "Plattformspiel im klassischen Stil mit einzelnen Bildschirmen: Man muss einen Schlüssel holen und dann den Ausgang erreichen. Gegner werden mit Fernwaffen ausgeschaltet und hinterlassen Münzen, stärkere Waffen gibt es zum Aufsammeln. Zwei Spieler können gleichzeitig antreten.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, keine Kollision und Tasten im Spiel.",
+  "texts": {
+    "de": "Plattformspiel im klassischen Stil mit einzelnen Bildschirmen: Man muss einen Schlüssel holen und dann den Ausgang erreichen. Gegner werden mit Fernwaffen ausgeschaltet und hinterlassen Münzen, stärkere Waffen gibt es zum Aufsammeln. Zwei Spieler können gleichzeitig antreten.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, keine Kollision und Tasten im Spiel.",
+    "en": "An old-style platform game made up of separate screens: a key has to be collected before heading for the exit. Enemies are taken out with ranged weapons and drop coins, and stronger weapons can be picked up. Two players can play at once.\n\nOne disk. Flashtro version with trainer: lives, no collision and in-game keys."
+  },
+  "images": {
+    "ss": "images/67/671b871b35cf5b4d9b9cd515800e50f6dea81b95.png",
+    "sstitle": "images/f8/f8cd8818e39c59ac72c1cc1aafd4fc7752235f74.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

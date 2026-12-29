@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ebaf32c7e83a6f723a0ec532a7e2cef16694fe18",
+  "md5": "fb9ee773b0d8ef0257ecee76ab0b25e8",
+  "crc32": "f6bde35f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Time Scanner.adf"
+  ],
+  "title": "Time Scanner",
+  "year": "1989",
+  "publisher": "Activision",
+  "developer": "FoursField",
+  "genres": [
+    "Flipper"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Flipperautomaten von Sega. Die Tische „Volcano“, „Ruins“ und „Saqqarah“ sind frei wählbar und bestehen jeweils aus zwei Abschnitten mit eigenen Flipperfingern. Jeder Tisch stellt eine Aufgabe, etwa das Buchstabieren eines Namens durch das Treffen von Zielen. Wer alle drei bewältigt, erreicht einen vierten Tisch, auf dem wie in „Breakout“ Blöcke abzuräumen sind.\n\nEine Diskette. Crack von The Band mit Trainer.",
+  "texts": {
+    "de": "Umsetzung des Flipperautomaten von Sega. Die Tische „Volcano“, „Ruins“ und „Saqqarah“ sind frei wählbar und bestehen jeweils aus zwei Abschnitten mit eigenen Flipperfingern. Jeder Tisch stellt eine Aufgabe, etwa das Buchstabieren eines Namens durch das Treffen von Zielen. Wer alle drei bewältigt, erreicht einen vierten Tisch, auf dem wie in „Breakout“ Blöcke abzuräumen sind.\n\nEine Diskette. Crack von The Band mit Trainer.",
+    "en": "Conversion of Sega's pinball arcade game. The tables “Volcano”, “Ruins” and “Saqqarah” can be chosen freely, and each consists of two sections with their own flippers. Every table sets a task, such as spelling out a name by hitting targets. Completing all three opens a fourth table on which blocks have to be cleared as in “Breakout”.\n\nOne disk. Crack by The Band with trainer."
+  },
+  "images": {
+    "ss": "images/e1/e188e76f27762c82ddd0067c3ad1a6b152ad511b.png",
+    "sstitle": "images/bd/bdf6502eedba3e931338b6e50d5658062b972581.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f50d3ff1b1c7d53dc662bee3453edf622b0c30f1",
+  "md5": "95be77d3d48dbe628d41e80546a3b0ad",
+  "crc32": "d12f4deb",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Vixen.adf"
+  ],
+  "title": "Vixen",
+  "year": "1988",
+  "publisher": "Martech",
+  "developer": "Intelligent Design",
+  "genres": [
+    "Action",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Auf dem Planeten Granath herrschen Dinosaurier, Vixen ist der letzte Mensch dort. Sie läuft von links nach rechts durch den Dschungel, springt über Abgründe und wehrt Saurier und andere Tiere mit der Peitsche ab. Unterwegs sammelt sie Edelsteine und andere Gegenstände und kann sich zeitweise in einen Fuchs verwandeln.\n\nEine Diskette. Crack von CCS.",
+  "texts": {
+    "de": "Auf dem Planeten Granath herrschen Dinosaurier, Vixen ist der letzte Mensch dort. Sie läuft von links nach rechts durch den Dschungel, springt über Abgründe und wehrt Saurier und andere Tiere mit der Peitsche ab. Unterwegs sammelt sie Edelsteine und andere Gegenstände und kann sich zeitweise in einen Fuchs verwandeln.\n\nEine Diskette. Crack von CCS.",
+    "en": "Dinosaurs rule the planet Granath, and Vixen is the last human there. She runs from left to right through the jungle, leaps over chasms and fends off dinosaurs and other animals with her whip. Along the way she collects gems and other objects and can turn into a fox for a limited time.\n\nOne disk. Crack by CCS."
+  },
+  "images": {
+    "ss": "images/72/72f8e33ce6e9bf4a6bca16528672f8f5fc4848e4.png",
+    "sstitle": "images/76/76e2aa2aff58d8d1dd369f8c2c74af180ee7581c.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

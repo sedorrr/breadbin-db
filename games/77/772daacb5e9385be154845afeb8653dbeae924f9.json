@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "772daacb5e9385be154845afeb8653dbeae924f9",
+  "md5": "ca007b629ecd0c151bdef58fea8ab66e",
+  "crc32": "0b383cf6",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "AmigaRescueChristmas.adf"
+  ],
+  "title": "Amiga Rescue: Christmas",
+  "year": "2026",
+  "publisher": "88retro",
+  "developer": "Steve Higgins",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Weihnachtlicher Nachfolger zu Amiga Rescue, in AMOS Professional geschrieben. In 20 neuen Stufen werden defekte Amigas repariert, indem man Leiterbahnstücke mit der Maus dreht und Bausteine wie Paula, Denise, CPU oder ROM wieder verbindet. Feste Bauteile, Dioden und ausgelaufene Kondensatoren erschweren dies, jeder Zug zählt.\n\nEine Diskette. Steuerung mit der Maus.\n\nCode: Steve Higgins",
+  "texts": {
+    "de": "Weihnachtlicher Nachfolger zu Amiga Rescue, in AMOS Professional geschrieben. In 20 neuen Stufen werden defekte Amigas repariert, indem man Leiterbahnstücke mit der Maus dreht und Bausteine wie Paula, Denise, CPU oder ROM wieder verbindet. Feste Bauteile, Dioden und ausgelaufene Kondensatoren erschweren dies, jeder Zug zählt.\n\nEine Diskette. Steuerung mit der Maus.\n\nCode: Steve Higgins",
+    "en": "A festive sequel to Amiga Rescue, written in AMOS Professional. Across 20 new levels, broken Amigas are repaired by rotating circuit traces with the mouse and reconnecting parts such as Paula, Denise, the CPU or ROM. Fixed components, diodes and leaky capacitors get in the way, and every move counts.\n\nOne disk. Mouse controlled.\n\nCode: Steve Higgins"
+  },
+  "images": {
+    "sstitle": "images/00/00b66c133cf07872e112c7dd4cdf9a294565ae5a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

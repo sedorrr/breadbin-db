@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b39696754929ab05cff0797e099ba4e5acc86440",
+  "md5": "a5bf695cc6115873e775b68b09382f70",
+  "crc32": "7144da87",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Shanghai.adf"
+  ],
+  "title": "Shanghai",
+  "year": "1986",
+  "publisher": "Activision",
+  "developer": "Activision",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1-2",
+  "synopsis": "Solitärspiel mit Mahjong-Steinen von Brodie Lockard. Aus einem Stapel von 144 Steinen entfernt man paarweise gleiche Steine, die an mindestens einer Seite frei liegen. Die Partie endet, wenn das Feld abgeräumt ist oder kein Zug mehr möglich ist.\n\nEine Diskette. Crack von Headbangers.\n\nCode: Brodie Lockard",
+  "texts": {
+    "de": "Solitärspiel mit Mahjong-Steinen von Brodie Lockard. Aus einem Stapel von 144 Steinen entfernt man paarweise gleiche Steine, die an mindestens einer Seite frei liegen. Die Partie endet, wenn das Feld abgeräumt ist oder kein Zug mehr möglich ist.\n\nEine Diskette. Crack von Headbangers.\n\nCode: Brodie Lockard",
+    "en": "A mahjong tile solitaire game by Brodie Lockard. From a stack of 144 tiles, the player removes matching pairs that have at least one free side. The game ends when the board has been cleared or no legal move remains.\n\nOne disk. Crack by Headbangers.\n\nCode: Brodie Lockard"
+  },
+  "images": {
+    "ss": "images/25/252b3da9a24e78ed269ca725950f4b2a12c05c26.png",
+    "sstitle": "images/68/689a55d81bd6905dfa5ee1b9eb09775ad665d348.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2d2945eab3ac6a04e9a5a3a8580e786477e02a98",
+  "md5": "abc91e8262802ee6403d2b18f3f409bf",
+  "crc32": "c74b3632",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Gravity.adf"
+  ],
+  "title": "Gravity",
+  "year": "1990",
+  "publisher": "Image Works",
+  "developer": "Ross Goodley",
+  "genres": [
+    "Strategie",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Science-Fiction-Spiel aus Action und Strategie, entworfen von Ross Goodley. Die Gegner, „Outies“ genannt, verwandeln Kolonien in Schwarze Löcher, um Energie zu gewinnen. Mit Aufklärungsschiffen hält man sie auf, reist durch Schwarze Löcher zwischen den Systemen und muss in manchen Missionen Löcher des Gegners in Sonnen verwandeln.\n\nEine Diskette. Crack von Miracle.",
+  "texts": {
+    "de": "Science-Fiction-Spiel aus Action und Strategie, entworfen von Ross Goodley. Die Gegner, „Outies“ genannt, verwandeln Kolonien in Schwarze Löcher, um Energie zu gewinnen. Mit Aufklärungsschiffen hält man sie auf, reist durch Schwarze Löcher zwischen den Systemen und muss in manchen Missionen Löcher des Gegners in Sonnen verwandeln.\n\nEine Diskette. Crack von Miracle.",
+    "en": "A science fiction game mixing action and strategy, designed by Ross Goodley. The enemy, called the Outies, turns colonies into black holes to gain energy. The player stops them with scout ships, travels between systems through black holes and in some missions has to turn the enemy's black holes into suns.\n\nOne disk. Crack by Miracle."
+  },
+  "images": {
+    "ss": "images/6b/6b31b6835a4fc23214c36b0d5d98aa394a604f23.png",
+    "sstitle": "images/e0/e00ddd60820546ab4f8a853156436eea96e2c871.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

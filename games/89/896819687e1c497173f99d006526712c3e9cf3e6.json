@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "896819687e1c497173f99d006526712c3e9cf3e6",
+  "md5": "62f1c046976ec633c3645d262c2be56c",
+  "crc32": "5dc43f82",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Uninvited.adf"
+  ],
+  "title": "Uninvited",
+  "year": "1987",
+  "publisher": "Mindscape",
+  "developer": "ICOM Simulations",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Gruseladventure mit Maussteuerung. Nach einem Autounfall ist der Bruder verschwunden, und die Suche führt in ein verlassenes Herrenhaus voller Geister und Dämonen. Man untersucht Räume, sammelt Gegenstände und löst Rätsel über Symbole und Befehlsleisten.\n\nEine Diskette. Crack von E.C.A..",
+  "texts": {
+    "de": "Gruseladventure mit Maussteuerung. Nach einem Autounfall ist der Bruder verschwunden, und die Suche führt in ein verlassenes Herrenhaus voller Geister und Dämonen. Man untersucht Räume, sammelt Gegenstände und löst Rätsel über Symbole und Befehlsleisten.\n\nEine Diskette. Crack von E.C.A..",
+    "en": "A mouse-driven horror adventure. After a car accident, the protagonist’s sibling has vanished, and the search leads into a deserted mansion full of ghosts and demons. The player examines rooms, collects objects and solves puzzles using icons and command buttons.\n\nOne disk. Crack by E.C.A.."
+  },
+  "images": {
+    "ss": "images/c7/c7f124975bff4b0c64f57c58f560546bd6a99080.png",
+    "sstitle": "images/da/daa44fa1dd9f8e54e5eb59f9223cf73e1ee4de95.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

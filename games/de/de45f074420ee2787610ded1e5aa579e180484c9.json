@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "de45f074420ee2787610ded1e5aa579e180484c9",
+  "md5": "2d9a5340cb5ba64a2d4197d169f44035",
+  "crc32": "b8bc32d0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Turbo Out Run.adf"
+  ],
+  "title": "Turbo Out Run",
+  "year": "1990",
+  "publisher": "U.S. Gold",
+  "developer": "ICE Software",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten von Sega. In 16 Etappen fährt man mit einem Ferrari F40 von New York nach Los Angeles, gegen die Zeit und einen Konkurrenten im Porsche. Wetter und Tageszeit wechseln, die Polizei greift ein, und der Turbo überhitzt bei zu häufigem Einsatz.\n\nEine Diskette. Fassung mit Trainer von Supreme: Zeit und Startlevel.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Sega. In 16 Etappen fährt man mit einem Ferrari F40 von New York nach Los Angeles, gegen die Zeit und einen Konkurrenten im Porsche. Wetter und Tageszeit wechseln, die Polizei greift ein, und der Turbo überhitzt bei zu häufigem Einsatz.\n\nEine Diskette. Fassung mit Trainer von Supreme: Zeit und Startlevel.",
+    "en": "A conversion of Sega's arcade game. Over 16 stages the player drives a Ferrari F40 from New York to Los Angeles, racing the clock and a rival in a Porsche. Weather and time of day change, police intervene, and the turbo overheats if used too much.\n\nOne disk. Version with trainer by Supreme: time and starting level."
+  },
+  "images": {
+    "ss": "images/ff/ff5c99cba0436721bfb9b10d0d9065757602ede7.png",
+    "sstitle": "images/26/2651e8f81a36915c9fbf276c59748ee8f92a2075.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "95f1c9c7b3e6e66d64a1ee5589dcb912d6dc4ee0",
+  "md5": "3c61dc3fb65f56713c084e3225441541",
+  "crc32": "2dd0b85e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Krakout_AGA_v1.0.adf"
+  ],
+  "title": "Krakout AGA Enhanced Edition",
+  "year": "2026",
+  "publisher": "thall72",
+  "developer": "thall72",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung von Gremlins Krakout (C64, 1987), einem seitlich gespielten Breakout: Der Schläger steht wahlweise links oder rechts, während störende Gegner umherschweben. Alle 100 Level und die Spiellogik entsprechen dem Original; Grafik in 256 Farben, Musik nach Ben Daglish mit Samples und Soundeffekte sind neu.\n\nEine Diskette. Benötigt AGA-Amiga (z. B. Amiga 1200); PAL oder NTSC.\n\nOriginalspiel: Andy Green (Code), Rob Toone (Design), Terry Lloyd (Grafik) · Musik: Ben Daglish",
+  "texts": {
+    "de": "Umsetzung von Gremlins Krakout (C64, 1987), einem seitlich gespielten Breakout: Der Schläger steht wahlweise links oder rechts, während störende Gegner umherschweben. Alle 100 Level und die Spiellogik entsprechen dem Original; Grafik in 256 Farben, Musik nach Ben Daglish mit Samples und Soundeffekte sind neu.\n\nEine Diskette. Benötigt AGA-Amiga (z. B. Amiga 1200); PAL oder NTSC.\n\nOriginalspiel: Andy Green (Code), Rob Toone (Design), Terry Lloyd (Grafik) · Musik: Ben Daglish",
+    "en": "A conversion of Gremlin's Krakout (C64, 1987), a sideways take on Breakout: the bat sits on the left or right while troublesome creatures float around. All 100 levels and the game logic match the original; the 256-colour graphics, the sampled arrangement of Ben Daglish's music and the sound effects are new.\n\nOne disk. Requires an AGA Amiga (e.g. Amiga 1200); PAL or NTSC.\n\nOriginalspiel: Andy Green (Code), Rob Toone (Design), Terry Lloyd (Graphics) · Music: Ben Daglish"
+  },
+  "images": {
+    "sstitle": "images/2c/2cd8491089ae8839a01fb6f9e7218615c063c183.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

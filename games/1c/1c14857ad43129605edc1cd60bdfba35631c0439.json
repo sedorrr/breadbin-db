@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1c14857ad43129605edc1cd60bdfba35631c0439",
+  "md5": "731d32a4bf6244e02ad4717aba6a0bf2",
+  "crc32": "355eef0d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "InfiniteHunger.adf"
+  ],
+  "title": "Infinite Hunger",
+  "year": "2026",
+  "publisher": "MAZ",
+  "developer": "MAZ",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Endloses Arcade-Plattformspiel, in dem eine hungrige schwarze Katze ständig fressen muss, um zu überleben. Gegner lassen sich durch Draufspringen erledigen oder mit der Zunge verschlingen, was den Hungerbalken füllt; Münzen erhöhen den Punktemultiplikator. Ein Ziel gibt es nicht, es zählt nur der Highscore. Umsetzung eines Spiels von Jani Nykänen.\n\nEine Diskette. Benötigt einen AGA-Rechner (Amiga 1200), PAL.\n\nCode: MAZ (Amiga-Fassung), Jani Nykänen (Original)",
+  "texts": {
+    "de": "Endloses Arcade-Plattformspiel, in dem eine hungrige schwarze Katze ständig fressen muss, um zu überleben. Gegner lassen sich durch Draufspringen erledigen oder mit der Zunge verschlingen, was den Hungerbalken füllt; Münzen erhöhen den Punktemultiplikator. Ein Ziel gibt es nicht, es zählt nur der Highscore. Umsetzung eines Spiels von Jani Nykänen.\n\nEine Diskette. Benötigt einen AGA-Rechner (Amiga 1200), PAL.\n\nCode: MAZ (Amiga-Fassung), Jani Nykänen (Original)",
+    "en": "An endless arcade platformer in which a hungry black cat has to keep eating to survive. Enemies can be stomped or caught with the tongue and eaten, which refills the hunger bar; coins raise the score multiplier. There is no final level, only the high score counts. A conversion of a game by Jani Nykänen.\n\nOne disk. Requires an AGA machine (Amiga 1200), PAL.\n\nCode: MAZ (Amiga version), Jani Nykänen (Original)"
+  },
+  "images": {
+    "ss": "images/2e/2ee2437252d3385a8a7e25897cddcd10822d1659.png",
+    "sstitle": "images/10/10556edc2ecebb206cc04c92618be952e5fedb72.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

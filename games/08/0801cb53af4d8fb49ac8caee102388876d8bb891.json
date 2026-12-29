@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "0801cb53af4d8fb49ac8caee102388876d8bb891",
+  "md5": "5d143aac5534083348e3eb7fe520906f",
+  "crc32": "818e7d66",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Power, The.adf"
+  ],
+  "title": "The Power",
+  "year": "1991",
+  "publisher": "Demonware",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "Der runde Max muss in jedem Level alle Herzen einsammeln und danach seine Freundin Mimi erreichen, bevor die Zeit abläuft. Einmal in Bewegung, rutscht er weiter, bis ihn ein Block aufhält; das Prinzip ähnelt „Atomix“. Verschiebbare Blöcke in drei Farben folgen derselben Regel und lösen sich bei bestimmten Farbpaarungen auf. Im Modus „Arcade“ scrollen die Level, im Taktikmodus passt jedes auf einen Bildschirm.\n\nEine Diskette. Crack von Quartex mit Trainer von Cortez/Setrox: Credits, Zeit und Startlevel.\n\nCode: Johannes Lipp · Musik: Peter Thierolf",
+  "texts": {
+    "de": "Der runde Max muss in jedem Level alle Herzen einsammeln und danach seine Freundin Mimi erreichen, bevor die Zeit abläuft. Einmal in Bewegung, rutscht er weiter, bis ihn ein Block aufhält; das Prinzip ähnelt „Atomix“. Verschiebbare Blöcke in drei Farben folgen derselben Regel und lösen sich bei bestimmten Farbpaarungen auf. Im Modus „Arcade“ scrollen die Level, im Taktikmodus passt jedes auf einen Bildschirm.\n\nEine Diskette. Crack von Quartex mit Trainer von Cortez/Setrox: Credits, Zeit und Startlevel.\n\nCode: Johannes Lipp · Musik: Peter Thierolf",
+    "en": "Round-faced Max has to collect every heart in a level and then reach his girlfriend Mimi before time runs out. Once he starts moving he keeps sliding until a block stops him, a principle similar to “Atomix”. Movable blocks in three colours obey the same rule and vanish when certain colours collide. Levels scroll in arcade mode, while each one fits on a single screen in tactics mode.\n\nOne disk. Crack by Quartex with trainer by Cortez/Setrox: credits, time and starting level.\n\nCode: Johannes Lipp · Music: Peter Thierolf"
+  },
+  "images": {
+    "ss": "images/b3/b38db29c320c4ac1ff617a66b635d3f81db21dc6.png",
+    "sstitle": "images/52/52f3be24209971808cdd7e42e9337ad461b69caa.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

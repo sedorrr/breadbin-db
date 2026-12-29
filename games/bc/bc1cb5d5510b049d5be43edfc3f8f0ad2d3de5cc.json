@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "bc1cb5d5510b049d5be43edfc3f8f0ad2d3de5cc",
+  "md5": "587028cdbf251f9153253f0af1d62645",
+  "crc32": "e4d0e8d4",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Time and Magik - The Trilogy.adf"
+  ],
+  "title": "Time and Magik: The Trilogy",
+  "year": "1988",
+  "publisher": "Mandarin",
+  "developer": "Level 9",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Sammlung der drei Textadventures Lords of Time, Red Moon und The Price of Magik von Level 9, ergänzt um Standbilder. In Lords of Time reist man durch verschiedene Epochen, um die Herren der Zeit aufzuhalten; die beiden anderen Teile drehen sich um Zauberei und Rätsel mit Sprüchen. Die Geschichten sind nur lose verbunden und werden im Menü einzeln gewählt.\n\nEine Diskette. Texte und Befehle sind englisch.\n\nCode: Pete Austin, Mike Austin, Nick Austin, John Jones-Steele · Grafik: Godfrey Dowson, Neil Strudwick · Design: Sue Gazzard, Pete Austin, Dave Williamson",
+  "texts": {
+    "de": "Sammlung der drei Textadventures Lords of Time, Red Moon und The Price of Magik von Level 9, ergänzt um Standbilder. In Lords of Time reist man durch verschiedene Epochen, um die Herren der Zeit aufzuhalten; die beiden anderen Teile drehen sich um Zauberei und Rätsel mit Sprüchen. Die Geschichten sind nur lose verbunden und werden im Menü einzeln gewählt.\n\nEine Diskette. Texte und Befehle sind englisch.\n\nCode: Pete Austin, Mike Austin, Nick Austin, John Jones-Steele · Grafik: Godfrey Dowson, Neil Strudwick · Design: Sue Gazzard, Pete Austin, Dave Williamson",
+    "en": "A collection of the three Level 9 text adventures Lords of Time, Red Moon and The Price of Magik, with still pictures added. Lords of Time leads through various eras to stop the Timelords, while the other two revolve around wizardry and spell puzzles. The stories are only loosely connected and are chosen separately from a menu.\n\nOne disk. Text and commands are in English.\n\nCode: Pete Austin, Mike Austin, Nick Austin, John Jones-Steele · Graphics: Godfrey Dowson, Neil Strudwick · Design: Sue Gazzard, Pete Austin, Dave Williamson"
+  },
+  "images": {
+    "ss": "images/f4/f451d346171f775ed1ceeb329efd18aa780aaf45.png",
+    "sstitle": "images/7c/7c12d2b00ef256fb65f26db7c3c830f592abce01.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

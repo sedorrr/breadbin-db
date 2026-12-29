@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8bee025c9811938f881d06b1429b341a477cd15b",
+  "md5": "0cc2276bac5bc2770bb71109ab4bd50f",
+  "crc32": "ce0199bc",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Teenage Mutant Hero Turtles.adf"
+  ],
+  "title": "Teenage Mutant Hero Turtles",
+  "year": "1990",
+  "publisher": "Image Works",
+  "developer": "Daisysoft",
+  "genres": [
+    "Action",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Actionspiel zur Zeichentrickserie. Die vier Schildkröten suchen die von Shredder gefangene April O’Neil; man wechselt zwischen ihnen und zieht durch Straßen, Kanalisation und einen verschmutzten Fluss. Die Ansicht wechselt zwischen Draufsicht auf die Stadt und seitlichen Kampfabschnitten.\n\nEine Diskette. Fassung mit Trainer von Energy: Energie, Zeit, Waffen und keine Kollision.",
+  "texts": {
+    "de": "Actionspiel zur Zeichentrickserie. Die vier Schildkröten suchen die von Shredder gefangene April O’Neil; man wechselt zwischen ihnen und zieht durch Straßen, Kanalisation und einen verschmutzten Fluss. Die Ansicht wechselt zwischen Draufsicht auf die Stadt und seitlichen Kampfabschnitten.\n\nEine Diskette. Fassung mit Trainer von Energy: Energie, Zeit, Waffen und keine Kollision.",
+    "en": "An action game based on the cartoon series. The four turtles search for April O'Neil, who has been captured by Shredder; the player switches between them while crossing streets, sewers and a polluted river. The view alternates between a top-down city map and side-on combat sections.\n\nOne disk. Version with trainer by Energy: energy, time, weapons and no collision."
+  },
+  "images": {
+    "ss": "images/91/9183ecd17a846e78d027b3a942dc2b397ea21331.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

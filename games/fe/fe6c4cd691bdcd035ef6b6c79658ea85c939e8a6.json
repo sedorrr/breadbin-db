@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "fe6c4cd691bdcd035ef6b6c79658ea85c939e8a6",
+  "md5": "735dc697d64b3eeaa000778eb0b1153a",
+  "crc32": "9cc55732",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Marble Madness.adf"
+  ],
+  "title": "Marble Madness",
+  "year": "1986",
+  "publisher": "Electronic Arts",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Murmel muss innerhalb der Zeit durch sechs schräg von oben gezeigte Bahnen mit Rampen, Abgründen und Gegnern rollen. Zu zweit treten zwei Kugeln gleichzeitig gegeneinander an. Umsetzung des Automaten von Atari Games.\n\nEine Diskette. Gestartet wird von der Workbench aus mit einem Doppelklick auf das Symbol.\n\nAutomat: Mark Cerny · Amiga-Fassung: Larry Reed",
+  "texts": {
+    "de": "Eine Murmel muss innerhalb der Zeit durch sechs schräg von oben gezeigte Bahnen mit Rampen, Abgründen und Gegnern rollen. Zu zweit treten zwei Kugeln gleichzeitig gegeneinander an. Umsetzung des Automaten von Atari Games.\n\nEine Diskette. Gestartet wird von der Workbench aus mit einem Doppelklick auf das Symbol.\n\nAutomat: Mark Cerny · Amiga-Fassung: Larry Reed",
+    "en": "A marble has to roll through six isometric courses with ramps, drops and enemies before time runs out. Two players race two marbles at the same time. Conversion of the Atari Games arcade machine.\n\nOne disk. The game is started from the Workbench by double-clicking the icon.\n\nArcade game: Mark Cerny · Amiga version: Larry Reed"
+  },
+  "images": {
+    "ss": "images/56/5696ea367d806400a4771bc340705c6d8d5cd10b.png",
+    "sstitle": "images/d7/d79f31f164bcf111310d903c32fffa903f187a9d.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

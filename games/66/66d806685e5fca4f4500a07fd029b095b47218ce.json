@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "66d806685e5fca4f4500a07fd029b095b47218ce",
+  "md5": "bf8b62ff9b7fa245c59587e0d7292901",
+  "crc32": "2c67171f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Quartet_A1200_v1.0.adf"
+  ],
+  "title": "Quartet",
+  "year": "2026",
+  "publisher": "Geezer Games",
+  "developer": "Geezer Games",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "Amiga-Umsetzung des Spielhallenspiels Quartet von Sega. Die Figuren kämpfen sich schießend und springend durch die Stufen; ein zweiter Spieler kann jederzeit per Feuerknopf einsteigen oder nach dem Ausscheiden zurückkehren. In den Optionen lässt sich festlegen, ob auch mit Joystick nach oben gesprungen wird.\n\nEine Diskette. Benötigt Amiga 1200 (AGA, 2 MB Chip-RAM).",
+  "texts": {
+    "de": "Amiga-Umsetzung des Spielhallenspiels Quartet von Sega. Die Figuren kämpfen sich schießend und springend durch die Stufen; ein zweiter Spieler kann jederzeit per Feuerknopf einsteigen oder nach dem Ausscheiden zurückkehren. In den Optionen lässt sich festlegen, ob auch mit Joystick nach oben gesprungen wird.\n\nEine Diskette. Benötigt Amiga 1200 (AGA, 2 MB Chip-RAM).",
+    "en": "An Amiga conversion of Sega's arcade game Quartet. The characters shoot and jump their way through the stages; a second player can join at any time with the fire button, or rejoin after being knocked out. An option sets whether pushing the joystick up also makes them jump.\n\nOne disk. Requires an Amiga 1200 (AGA, 2 MB chip RAM)."
+  },
+  "images": {
+    "ss": "images/b7/b780a9bd8a89e11a7da1afe038d7db7a57da660b.png",
+    "sstitle": "images/4c/4cd4c0780097b4aded0b8a1eff56ce295784f4de.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

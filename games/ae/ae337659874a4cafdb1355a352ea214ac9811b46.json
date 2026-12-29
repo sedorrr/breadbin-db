@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ae337659874a4cafdb1355a352ea214ac9811b46",
+  "md5": "a29140da13814fd04e49e13f1bd8ad50",
+  "crc32": "5e6ebdeb",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Indianapolis 500 - The Simulation.adf"
+  ],
+  "title": "Indianapolis 500: The Simulation",
+  "year": "1990",
+  "publisher": "Electronic Arts",
+  "developer": "Papyrus Design Group",
+  "genres": [
+    "Rennen",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Nachbildung des Rennens auf dem Oval von Indianapolis mit 33 Wagen, gezeigt aus dem Cockpit in 3D. Man fährt über 10, 30, 60 oder 200 Runden. Im Training lassen sich Reifen, Flügel, Fahrwerk und Getriebe abstimmen, und Szenen des Rennens kann man in der Wiederholung aus verschiedenen Kameras betrachten.\n\nEine Diskette.\n\nEntwurf: David Kaemmer · Code: David Kaemmer, Scott Cronce, Richard Garcia · Grafik: Nancy L. Fong, Wilfredo J. Aguilar · Musik: Rob Hubbard",
+  "texts": {
+    "de": "Nachbildung des Rennens auf dem Oval von Indianapolis mit 33 Wagen, gezeigt aus dem Cockpit in 3D. Man fährt über 10, 30, 60 oder 200 Runden. Im Training lassen sich Reifen, Flügel, Fahrwerk und Getriebe abstimmen, und Szenen des Rennens kann man in der Wiederholung aus verschiedenen Kameras betrachten.\n\nEine Diskette.\n\nEntwurf: David Kaemmer · Code: David Kaemmer, Scott Cronce, Richard Garcia · Grafik: Nancy L. Fong, Wilfredo J. Aguilar · Musik: Rob Hubbard",
+    "en": "A recreation of the race on the Indianapolis oval with 33 cars, shown from the cockpit in 3D. Races run over 10, 30, 60 or 200 laps. In practice you can adjust tyres, wings, suspension and gears, and scenes from the race can be watched in a replay from various cameras.\n\nOne disk.\n\nDesign: David Kaemmer · Code: David Kaemmer, Scott Cronce, Richard Garcia · Graphics: Nancy L. Fong, Wilfredo J. Aguilar · Music: Rob Hubbard"
+  },
+  "images": {
+    "ss": "images/2a/2aabbc9ab5a09149c0d62137137e8afffce2847e.png",
+    "sstitle": "images/0d/0d2baadc90444e97c92670b3c121af68e1d6fdf4.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b92c98bbbe44f587f9c588c86d923c3ae7a1a9aa",
+  "md5": "b6d4a3d4c18a82cec645c24fab29a816",
+  "crc32": "49d0fdb7",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "MazeOfSpaceGoblins-v1.0.adf"
+  ],
+  "title": "The Maze of Space Goblins",
+  "year": "2026",
+  "publisher": "MAZ",
+  "developer": "MAZ",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "In einer fliegenden Untertasse räumt man ein Labyrinth Raum für Raum: Drei oder mehr gleichfarbige Weltraumkobolde müssen zusammengeschoben werden, damit sie verschwinden und den Weg freigeben, und alle Sterne sind einzusammeln. Die Mischung aus Sokoban und Match-3 erlaubt das Zurücknehmen von Zügen. Vorlage ist das gleichnamige js13k-Spiel von Jani Nykänen.\n\nEine Diskette. Benötigt einen AGA-Amiga (z. B. Amiga 1200), PAL; Sprachen Englisch und Französisch.\n\nCode: MAZ · Grafik: MAZ (Umsetzung) · Originalspiel: Jani Nykänen",
+  "texts": {
+    "de": "In einer fliegenden Untertasse räumt man ein Labyrinth Raum für Raum: Drei oder mehr gleichfarbige Weltraumkobolde müssen zusammengeschoben werden, damit sie verschwinden und den Weg freigeben, und alle Sterne sind einzusammeln. Die Mischung aus Sokoban und Match-3 erlaubt das Zurücknehmen von Zügen. Vorlage ist das gleichnamige js13k-Spiel von Jani Nykänen.\n\nEine Diskette. Benötigt einen AGA-Amiga (z. B. Amiga 1200), PAL; Sprachen Englisch und Französisch.\n\nCode: MAZ · Grafik: MAZ (Umsetzung) · Originalspiel: Jani Nykänen",
+    "en": "Flying a saucer, the player clears a maze room by room: three or more space goblins of the same colour have to be pushed together so that they vanish and open the way, and every star must be collected. The mix of Sokoban and match-3 lets moves be undone. It is based on the js13k game of the same name by Jani Nykänen.\n\nOne disk. Requires an AGA Amiga (e.g. Amiga 1200), PAL; English and French.\n\nCode: MAZ · Graphics: MAZ (Umsetzung) · Originalspiel: Jani Nykänen"
+  },
+  "images": {
+    "ss": "images/d4/d41f80e8594f25ec595cd09da410372b1721ebdf.png",
+    "sstitle": "images/22/2217c24f4da33f24573631fc0ba5ed8eef2aaf81.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

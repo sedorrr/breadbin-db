@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "941fb4a2d5ff6fab79d11e84bb23a8edfe16f458",
+  "md5": "2d335ea357f816fbf76aa0b622dba509",
+  "crc32": "e7dd7b3c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Ivanhoe.adf"
+  ],
+  "title": "Ivanhoe",
+  "year": "1990",
+  "publisher": "Ocean",
+  "developer": "Ocean France",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Der Ritter Ivanhoe zieht in seitlich scrollenden Abschnitten durch eine mittelalterliche Welt und kämpft mit dem Schwert gegen Wegelagerer, Ritter und Ungeheuer. Große, farbenfroh gezeichnete Figuren prägen die Darstellung.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Energie, Zeit und Tasten im Spiel.",
+  "texts": {
+    "de": "Der Ritter Ivanhoe zieht in seitlich scrollenden Abschnitten durch eine mittelalterliche Welt und kämpft mit dem Schwert gegen Wegelagerer, Ritter und Ungeheuer. Große, farbenfroh gezeichnete Figuren prägen die Darstellung.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Energie, Zeit und Tasten im Spiel.",
+    "en": "The knight Ivanhoe travels through a medieval world in side-scrolling stages and fights highwaymen, knights and monsters with his sword. Large, colourfully drawn characters shape the look of the game.\n\nOne disk. Flashtro version with trainer: lives, energy, time and in-game keys."
+  },
+  "images": {
+    "ss": "images/67/67ccc2f05f92a6754f7638cebc6d7acdfb13464b.png",
+    "sstitle": "images/81/812f35bcad820376c47da29db32da6f8cdd8ee28.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

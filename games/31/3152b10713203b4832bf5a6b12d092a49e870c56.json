@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3152b10713203b4832bf5a6b12d092a49e870c56",
+  "md5": "d01b0205ff9b58bd39e8df3354b17998",
+  "crc32": "75af70c5",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Rolling Thunder.adf"
+  ],
+  "title": "Rolling Thunder",
+  "year": "1987",
+  "publisher": "U.S. Gold",
+  "developer": "Tiertex",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten von Namco. Ein Geheimagent muss seine Partnerin aus den Händen einer Terrororganisation befreien. In seitlich scrollenden Gängen schießt man auf vermummte Gegner, springt zwischen zwei Ebenen, sucht Deckung hinter Türen und füllt dort die Munition auf.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Energie, Zeit, Munition, keine Kollision und Tasten im Spiel.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Namco. Ein Geheimagent muss seine Partnerin aus den Händen einer Terrororganisation befreien. In seitlich scrollenden Gängen schießt man auf vermummte Gegner, springt zwischen zwei Ebenen, sucht Deckung hinter Türen und füllt dort die Munition auf.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Energie, Zeit, Munition, keine Kollision und Tasten im Spiel.",
+    "en": "A conversion of Namco's arcade game. A secret agent has to rescue his female partner from a terrorist organisation. In side-scrolling corridors he shoots hooded enemies, jumps between two levels, takes cover in doorways and replenishes ammunition there.\n\nOne disk. Flashtro version with trainer: lives, energy, time, ammo, no collision and in-game keys."
+  },
+  "images": {
+    "ss": "images/17/174e29bd9eb7b89eacb771410494dacf61e9b439.png",
+    "sstitle": "images/b9/b9bba1f95ade655e5bf8f5427144f85576b4482b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3a2e91aa7d84bc18bd699ad599ae10787aa27e12",
+  "md5": "a01d9940926bbea524b9fd78d29a75ce",
+  "crc32": "fc48cb1b",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Mr. Heli.adf"
+  ],
+  "title": "Mr. Heli",
+  "year": "1989",
+  "publisher": "Firebird",
+  "developer": "Probe",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Im Jahr 2999 bedroht Mr. Muddy den Planeten. Mit einem bewaffneten Helikopter fliegt man durch vier Level mit Endgegnern, schießt sich durch Blöcke und sammelt Kristalle ein, mit denen neue Waffen gekauft werden. Das Spiel ist eine Umsetzung des Spielautomaten von Irem.\n\nEine Diskette. Crack von Quartex.",
+  "texts": {
+    "de": "Im Jahr 2999 bedroht Mr. Muddy den Planeten. Mit einem bewaffneten Helikopter fliegt man durch vier Level mit Endgegnern, schießt sich durch Blöcke und sammelt Kristalle ein, mit denen neue Waffen gekauft werden. Das Spiel ist eine Umsetzung des Spielautomaten von Irem.\n\nEine Diskette. Crack von Quartex.",
+    "en": "In the year 2999 Mr. Muddy threatens the planet. An armed helicopter is flown through four levels with bosses, shooting through blocks and collecting crystals that pay for new weapons. The game is a conversion of Irem's arcade machine.\n\nOne disk. Crack by Quartex."
+  },
+  "images": {
+    "ss": "images/a9/a9afaffbbe30bc41b4eb0e6dc41772b67fc35721.png",
+    "sstitle": "images/e3/e339a7d049265dc102a102413d6bdc5a0403fa34.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

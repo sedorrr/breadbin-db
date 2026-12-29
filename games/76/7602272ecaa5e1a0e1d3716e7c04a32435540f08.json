@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7602272ecaa5e1a0e1d3716e7c04a32435540f08",
+  "md5": "7e94eaaa0c5ebd58a70fe1f0fae16a04",
+  "crc32": "8e8bfd00",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Oriental Games.adf"
+  ],
+  "title": "Oriental Games",
+  "year": "1990",
+  "publisher": "MicroStyle",
+  "developer": "Source",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "In einem Kampfsportturnier treten Kämpfer in den Disziplinen Kung-Fu, Kendo und Kyokushinkai jeweils zu zweit gegeneinander an. Die Kämpfe werden von der Seite gezeigt; der Energiebalken sinkt bei Treffern und erholt sich, wenn man eine Weile nicht getroffen wird. Es gibt drei Schwierigkeitsstufen und einen Editor, mit dem sich die Joystickbewegungen festlegen lassen.\n\nEine Diskette. Crack von Scoopex.",
+  "texts": {
+    "de": "In einem Kampfsportturnier treten Kämpfer in den Disziplinen Kung-Fu, Kendo und Kyokushinkai jeweils zu zweit gegeneinander an. Die Kämpfe werden von der Seite gezeigt; der Energiebalken sinkt bei Treffern und erholt sich, wenn man eine Weile nicht getroffen wird. Es gibt drei Schwierigkeitsstufen und einen Editor, mit dem sich die Joystickbewegungen festlegen lassen.\n\nEine Diskette. Crack von Scoopex.",
+    "en": "In a martial arts tournament, fighters face each other one on one in the disciplines of kung fu, kendo and kyokushinkai. Bouts are shown from the side; the energy bar drops with each hit and recovers when a fighter avoids being hit for a while. There are three skill levels and an editor for assigning the joystick moves.\n\nOne disk. Crack by Scoopex."
+  },
+  "images": {
+    "ss": "images/de/de08188b9c5e3f7565591afe4e846b1d17b3430c.png",
+    "sstitle": "images/71/714b149904d562fcd2eb574cae2f101791ca7313.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

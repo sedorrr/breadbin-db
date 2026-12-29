@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "727be3cdf715adc84fb4055ff58403a9b6508bec",
+  "md5": "561b90962db42087eac9cdd839e7fa66",
+  "crc32": "486c3c66",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Crazy Cars.adf"
+  ],
+  "title": "Crazy Cars",
+  "year": "1987",
+  "publisher": "Titus",
+  "developer": "EH Productions",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Rennspiel in Pseudo-3D aus der Verfolgerperspektive: Mit teuren Sportwagen wird auf hügeligen Strecken gegen die Uhr gefahren. Andere Fahrzeuge müssen überholt werden, und wer bei hohem Tempo über Kuppen rast, kann den Bodenkontakt verlieren.\n\nEine Diskette.",
+  "texts": {
+    "de": "Rennspiel in Pseudo-3D aus der Verfolgerperspektive: Mit teuren Sportwagen wird auf hügeligen Strecken gegen die Uhr gefahren. Andere Fahrzeuge müssen überholt werden, und wer bei hohem Tempo über Kuppen rast, kann den Bodenkontakt verlieren.\n\nEine Diskette.",
+    "en": "A pseudo-3D racing game viewed from behind the car: expensive sports cars are driven against the clock on hilly roads. Other vehicles have to be overtaken, and racing over crests at high speed can send the car into the air.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/94/9479e3662f2a9b81dedea389328cc6553a7da45a.png",
+    "sstitle": "images/1f/1f604cb165133d55c7f3b7c50d530fda0d24045a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

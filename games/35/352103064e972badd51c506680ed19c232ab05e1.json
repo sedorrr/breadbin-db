@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "352103064e972badd51c506680ed19c232ab05e1",
+  "md5": "39ec7b5742a0e5506483271193c12210",
+  "crc32": "cc2e2387",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "timepilot.adf"
+  ],
+  "title": "Time Pilot",
+  "year": "2026",
+  "publisher": "RMJ & JoeJoe",
+  "developer": "RMJ",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung von Konamis Automaten Time Pilot (1982), bei der das Z80-Programm Befehl für Befehl in 68000-Code übersetzt wurde. Das eigene Flugzeug bleibt in der Bildmitte, Himmel und Gegner drehen sich darum. Durch fünf Epochen von 1910 bis 2001 geht es jeweils bis zum Mutterschiff; Fallschirmspringer bringen Zusatzpunkte.\n\nEine Diskette. Amiga 500 (30 Bilder pro Sekunde) oder Amiga 1200 (50); WHDLoad braucht 1 MB.\n\nCode: RMJ (Umsetzung), Konami (Original)",
+  "texts": {
+    "de": "Umsetzung von Konamis Automaten Time Pilot (1982), bei der das Z80-Programm Befehl für Befehl in 68000-Code übersetzt wurde. Das eigene Flugzeug bleibt in der Bildmitte, Himmel und Gegner drehen sich darum. Durch fünf Epochen von 1910 bis 2001 geht es jeweils bis zum Mutterschiff; Fallschirmspringer bringen Zusatzpunkte.\n\nEine Diskette. Amiga 500 (30 Bilder pro Sekunde) oder Amiga 1200 (50); WHDLoad braucht 1 MB.\n\nCode: RMJ (Umsetzung), Konami (Original)",
+    "en": "A conversion of Konami's arcade game Time Pilot (1982) in which the Z80 program was translated instruction by instruction into 68000 code. The plane stays in the centre while sky and enemies rotate around it. Five eras from 1910 to 2001 each end with a mothership, and parachutists give bonus points.\n\nOne disk. Amiga 500 (30 fps) or Amiga 1200 (50 fps); WHDLoad needs 1 MB.\n\nCode: RMJ (Umsetzung), Konami (Original)"
+  },
+  "images": {
+    "ss": "images/9e/9e6f6f4c2ea40fb5cb427a10dc6f244597234d7c.png",
+    "sstitle": "images/df/df569c2819dae540cc9fee7cacc3c1bbcf3a40ed.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

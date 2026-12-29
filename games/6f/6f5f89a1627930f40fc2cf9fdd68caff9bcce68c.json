@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6f5f89a1627930f40fc2cf9fdd68caff9bcce68c",
+  "md5": "d52634ea55eab672afa24ebf43b99ee8",
+  "crc32": "99531722",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "PunchOutv2.adf"
+  ],
+  "title": "Mike Tyson's Punch-Out!!",
+  "year": "2026",
+  "publisher": "Amigos Retro Gaming",
+  "developer": "Boatofcar",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Boxspiels vom NES. Als „Little Mitchy“ kämpft man sich durch eine Reihe bekannter Gegner nach oben, bis am Ende Iron Mike selbst im Ring steht. Wie in der Vorlage kommt es darauf an, die Angriffe der Gegner zu erkennen, ihnen auszuweichen und im richtigen Moment zurückzuschlagen.\n\nEine Diskette. Benötigt einen Amiga 1200 mit 2 MB Fast-RAM.\n\nCode: Boatofcar",
+  "texts": {
+    "de": "Umsetzung des Boxspiels vom NES. Als „Little Mitchy“ kämpft man sich durch eine Reihe bekannter Gegner nach oben, bis am Ende Iron Mike selbst im Ring steht. Wie in der Vorlage kommt es darauf an, die Angriffe der Gegner zu erkennen, ihnen auszuweichen und im richtigen Moment zurückzuschlagen.\n\nEine Diskette. Benötigt einen Amiga 1200 mit 2 MB Fast-RAM.\n\nCode: Boatofcar",
+    "en": "A conversion of the NES boxing game. As “Little Mitchy” the player fights through a cast of familiar opponents until Iron Mike himself steps into the ring. As in the original, the point is to read the opponents' attacks, dodge them and strike back at the right moment.\n\nOne disk. Requires an Amiga 1200 with 2 MB of fast RAM.\n\nCode: Boatofcar"
+  },
+  "images": {
+    "ss": "images/97/9710eca6fa2e80dd2b262c8db56ad1af85f5cbbc.png",
+    "sstitle": "images/92/92ed0eaa29c2a8e2d577c5e1648fd03b91280d56.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

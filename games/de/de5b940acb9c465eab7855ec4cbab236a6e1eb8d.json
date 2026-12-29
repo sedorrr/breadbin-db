@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "de5b940acb9c465eab7855ec4cbab236a6e1eb8d",
+  "md5": "5c2277fc3dd420e33be673e10f554208",
+  "crc32": "473ddf5a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Minky_Full_v1_3.adf"
+  ],
+  "title": "Minky",
+  "year": "2022",
+  "publisher": "Matze1887",
+  "developer": "Matze1887",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Jump 'n' Run von Matze1887 in der Art von „Super Mario“ oder „Giana Sisters“. Die Level scrollen in alle Richtungen, zu jedem gibt es ein Passwort, mit dem man dort wieder einsteigen kann. Die Vollversion erschien 2022 und umfasst 28 Level.\n\nEine Diskette. Läuft auf einem Amiga 500 mit 1 MB (512 KB Chip- und 512 KB Slow-RAM).",
+  "texts": {
+    "de": "Jump 'n' Run von Matze1887 in der Art von „Super Mario“ oder „Giana Sisters“. Die Level scrollen in alle Richtungen, zu jedem gibt es ein Passwort, mit dem man dort wieder einsteigen kann. Die Vollversion erschien 2022 und umfasst 28 Level.\n\nEine Diskette. Läuft auf einem Amiga 500 mit 1 MB (512 KB Chip- und 512 KB Slow-RAM).",
+    "en": "A platform game by Matze1887 in the style of “Super Mario” or “Giana Sisters”. The levels scroll in all directions, and each has a password for starting there again. The full version was released in 2022 and has 28 levels.\n\nOne disk. Runs on an Amiga 500 with 1 MB (512 KB chip and 512 KB slow RAM)."
+  },
+  "images": {
+    "ss": "images/11/11deac4eeea671d4ef64fdf221840b1975b92dd0.png",
+    "sstitle": "images/3a/3a63df79de2932c12d7fdde103c97b17eb0d5a77.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

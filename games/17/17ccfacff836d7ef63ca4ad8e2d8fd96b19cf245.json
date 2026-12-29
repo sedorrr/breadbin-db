@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "17ccfacff836d7ef63ca4ad8e2d8fd96b19cf245",
+  "md5": "a1105ea12b3cdc6b1725f9dfc11a531b",
+  "crc32": "a2a03cca",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Snow Strike.adf"
+  ],
+  "title": "Snow Strike",
+  "year": "1990",
+  "publisher": "U.S. Gold / Epyx",
+  "developer": "Walking Circles",
+  "genres": [
+    "Simulation",
+    "Action"
+  ],
+  "synopsis": "Eine F-14 fliegt Einsätze gegen den Drogenhandel in Kolumbien. Vom Land aus geht es gegen Labore, Raffinerien, Lager und Konvois, vom Flugzeugträger aus gegen Schiffe und Ölvorräte; dazu kommen Luftkämpfe mit feindlichen MiGs und Suchois. Das Wetter beeinflusst den Einsatz, denn in den Wolken bleibt das Flugzeug leichter unentdeckt. Zwei Schwierigkeitsgrade und freier Flug stehen zur Wahl.\n\nEine Diskette. Fassung mit Trainer von Shapiro/Paradox: Waffen.",
+  "texts": {
+    "de": "Eine F-14 fliegt Einsätze gegen den Drogenhandel in Kolumbien. Vom Land aus geht es gegen Labore, Raffinerien, Lager und Konvois, vom Flugzeugträger aus gegen Schiffe und Ölvorräte; dazu kommen Luftkämpfe mit feindlichen MiGs und Suchois. Das Wetter beeinflusst den Einsatz, denn in den Wolken bleibt das Flugzeug leichter unentdeckt. Zwei Schwierigkeitsgrade und freier Flug stehen zur Wahl.\n\nEine Diskette. Fassung mit Trainer von Shapiro/Paradox: Waffen.",
+    "en": "An F-14 flies missions against the drug trade in Colombia. Land-based sorties target labs, refineries, stores and convoys, while missions from the aircraft carrier go after ships and oil supplies; there are also dogfights with hostile MiGs and Sukhois. The weather affects each mission, since clouds make it easier to stay unnoticed. Two difficulty levels and free flight are available.\n\nOne disk. Version with trainer by Shapiro/Paradox: weapons."
+  },
+  "images": {
+    "ss": "images/6c/6c6d70e8f3c0a7417d42e724e2c2f70698a17c28.png",
+    "sstitle": "images/7e/7eb962fa163e5f15925d38165362ffa741341c8f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

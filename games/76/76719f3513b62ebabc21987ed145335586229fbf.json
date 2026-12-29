@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "76719f3513b62ebabc21987ed145335586229fbf",
+  "md5": "b83c8d74b795c36aaa5bace566d3ba8d",
+  "crc32": "b938bd65",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "LodeRunner.adf"
+  ],
+  "title": "Lode Runner",
+  "year": "1989",
+  "publisher": "Courbois Software",
+  "developer": "Hans Courbois",
+  "genres": [
+    "Plattform",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Plattform-Puzzle von Courbois Software nach dem gleichnamigen Spiel von Doug Smith, das 1983 bei Broderbund erschien. Man sammelt in jedem Level alle Goldstücke ein und entkommt, während Wachen die Figur verfolgen. Löcher, die man in den Boden gräbt, halten die Verfolger für kurze Zeit auf.\n\nEine Diskette.\n\nMusik: Marcel Theunissen",
+  "texts": {
+    "de": "Plattform-Puzzle von Courbois Software nach dem gleichnamigen Spiel von Doug Smith, das 1983 bei Broderbund erschien. Man sammelt in jedem Level alle Goldstücke ein und entkommt, während Wachen die Figur verfolgen. Löcher, die man in den Boden gräbt, halten die Verfolger für kurze Zeit auf.\n\nEine Diskette.\n\nMusik: Marcel Theunissen",
+    "en": "A platform puzzler by Courbois Software based on Doug Smith's game of the same name, published by Broderbund in 1983. In each level all the gold has to be collected before escaping while guards give chase. Holes dug into the floor stop the pursuers for a short while.\n\nOne disk.\n\nMusic: Marcel Theunissen"
+  },
+  "images": {
+    "sstitle": "images/8b/8b9104b4a80c7bc9f4875c49402b68084fe94ed1.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "63ef8fea8045c25785b2a9afafbccfbd535a4118",
+  "md5": "b400813ff62e890fcc8e16b2aadc1963",
+  "crc32": "2ce4f4c4",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Pandora.adf"
+  ],
+  "title": "Pandora",
+  "year": "1988",
+  "publisher": "Firebird",
+  "developer": "P.S.I.",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Science-Fiction-Abenteuer aus der Draufsicht: Ein Generationenschiff nähert sich der Erde, um dort eine tödliche Spore zu verbreiten. Als Einsatzoffizier erkundet man das Schiff, spricht mit den Überlebenden an Bord, sammelt Gegenstände ein und versucht, die Gefahr rechtzeitig aufzuhalten.\n\nEine Diskette.",
+  "texts": {
+    "de": "Science-Fiction-Abenteuer aus der Draufsicht: Ein Generationenschiff nähert sich der Erde, um dort eine tödliche Spore zu verbreiten. Als Einsatzoffizier erkundet man das Schiff, spricht mit den Überlebenden an Bord, sammelt Gegenstände ein und versucht, die Gefahr rechtzeitig aufzuhalten.\n\nEine Diskette.",
+    "en": "A top-down science fiction adventure: a generation ship is approaching Earth to spread a deadly spore there. As the officer sent aboard, the player explores the ship, talks to the survivors, collects objects and tries to stop the threat in time.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/b2/b22908442c7d200652b7c34c5c8bdfadcee33baf.png",
+    "sstitle": "images/83/83b795ca5396b02a9078660cb7ae3595275a12a4.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

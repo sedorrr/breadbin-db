@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "57af8e0f65577be94c85288928efa3ee6188d49c",
+  "md5": "74af6a48ffc30d155c7f4e7543940db1",
+  "crc32": "42b0d62e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Santa_Copter_II.adf"
+  ],
+  "title": "Santa Copter II",
+  "year": "2026",
+  "publisher": "Fourseasons",
+  "developer": "Alberto „BCO“ Sgaggero",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Santa Claus muss als „Santa Copter“ einen sehr langen Kamin hinabsteigen und die verlorenen Geschenke einsammeln. Jeder Druck auf die Maustaste wechselt die Richtung und gibt einen kleinen Hüpfer, an den Wänden kann man sich festhalten; Sicherheitsvorrichtungen und der untere Bildrand beenden das Spiel.\n\nEine Diskette. Steuerung nur mit den Maustasten; Highscore wird auf die Diskette gespeichert.\n\nCode: Alberto „BCO“ Sgaggero",
+  "texts": {
+    "de": "Santa Claus muss als „Santa Copter“ einen sehr langen Kamin hinabsteigen und die verlorenen Geschenke einsammeln. Jeder Druck auf die Maustaste wechselt die Richtung und gibt einen kleinen Hüpfer, an den Wänden kann man sich festhalten; Sicherheitsvorrichtungen und der untere Bildrand beenden das Spiel.\n\nEine Diskette. Steuerung nur mit den Maustasten; Highscore wird auf die Diskette gespeichert.\n\nCode: Alberto „BCO“ Sgaggero",
+    "en": "As “Santa Copter”, Santa Claus has to descend a very long chimney and collect the lost presents. Each mouse button press reverses direction with a little hop and the walls can be clung to; security devices and the bottom edge of the screen end the game.\n\nOne disk. Controlled with the mouse buttons only; the high score is saved to disk.\n\nCode: Alberto „BCO“ Sgaggero"
+  },
+  "images": {
+    "sstitle": "images/39/39bc7a9e4c9f783e172fd0a64403af800f87fb36.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

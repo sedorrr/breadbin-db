@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "d22734c02c0408c10c05b6a9a0df166c23a4886b",
+  "md5": "25346a601b486a172f4cea2da17c8eff",
+  "crc32": "2a5a520a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Crazy Sue.adf"
+  ],
+  "title": "Crazy Sue",
+  "year": "1990",
+  "publisher": "Amiga Fun",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-2",
+  "synopsis": "Das kleine Mädchen Sue zieht aus, um den bösen Zauberer des Verderbens zu besiegen. Im seitlich scrollenden Jump 'n' Run werden Plattformen erklommen und Gegner gemeistert; zwei Personen spielen abwechselnd. Das Spiel erschien 1990 im ersten Heft des Magazins Amiga Fun.\n\nEine Diskette. Fassung mit Trainer von Energy: Leben und Zeit.",
+  "texts": {
+    "de": "Das kleine Mädchen Sue zieht aus, um den bösen Zauberer des Verderbens zu besiegen. Im seitlich scrollenden Jump 'n' Run werden Plattformen erklommen und Gegner gemeistert; zwei Personen spielen abwechselnd. Das Spiel erschien 1990 im ersten Heft des Magazins Amiga Fun.\n\nEine Diskette. Fassung mit Trainer von Energy: Leben und Zeit.",
+    "en": "A little girl named Sue sets out to defeat the evil Wizard of Doom. The side-scrolling jump 'n' run is about climbing platforms and getting past enemies, with two players taking turns. The game was released in 1990 in the first issue of the magazine Amiga Fun.\n\nOne disk. Version with trainer by Energy: lives and time."
+  },
+  "images": {
+    "ss": "images/d8/d800a30aff98ddaff2b115ac3d9c41ad87ecf4ec.png",
+    "sstitle": "images/1e/1e9742c767a71dda5a64944f00ade591232857fc.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

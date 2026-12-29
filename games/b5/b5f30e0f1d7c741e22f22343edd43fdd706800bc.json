@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b5f30e0f1d7c741e22f22343edd43fdd706800bc",
+  "md5": "4f10ee214e478481cb725b6608fb439d",
+  "crc32": "2bfdf4bf",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Revenge of the Mutant Camels.adf"
+  ],
+  "title": "Revenge of the Mutant Camels",
+  "year": "1992",
+  "publisher": "Llamasoft",
+  "developer": "Llamasoft",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Überarbeitete Fassung von Jeff Minters C64-Spiel: Ein mutiertes Kamel stapft durch horizontal scrollende Landschaften und beschießt absurde Gegner wie fallende Regenschirme und Getränkeautomaten. Abgeschossene Feinde hinterlassen Boni, Energie oder auch Nachteile. Ein zweites Kamel kann mitmischen.\n\nEine Diskette. Als Shareware veröffentlicht.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Überarbeitete Fassung von Jeff Minters C64-Spiel: Ein mutiertes Kamel stapft durch horizontal scrollende Landschaften und beschießt absurde Gegner wie fallende Regenschirme und Getränkeautomaten. Abgeschossene Feinde hinterlassen Boni, Energie oder auch Nachteile. Ein zweites Kamel kann mitmischen.\n\nEine Diskette. Als Shareware veröffentlicht.\n\nCode: Jeff Minter",
+    "en": "An updated version of Jeff Minter's C64 game: a mutant camel trudges through horizontally scrolling landscapes, firing at absurd enemies such as falling umbrellas and drinks machines. Defeated foes leave bonuses, energy or also drawbacks. A second camel can join in.\n\nOne disk. Released as shareware.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/43/4325a13ae593e0ab1c38b7c8de66d4e981bef6f5.png",
+    "sstitle": "images/e9/e9fb844664e9faf2e07acc8cde93616ce55bd855.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

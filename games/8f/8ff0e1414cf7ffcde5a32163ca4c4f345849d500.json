@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "8ff0e1414cf7ffcde5a32163ca4c4f345849d500",
+  "md5": "8fe55df67c4903edbb9afe3eb594d22f",
+  "crc32": "a2aaf812",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Silent Service - The Submarine Simulation.adf"
+  ],
+  "title": "Silent Service",
+  "year": "1986",
+  "publisher": "MicroProse",
+  "developer": "MicroProse",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "U-Boot-Simulation von Sid Meier. Als Kommandant eines amerikanischen Bootes fährt man im Zweiten Weltkrieg Patrouillen im Pazifik, greift japanische Konvois an und entgeht den Zerstörern. Übungsschießen, historische Angriffe, Kriegsfahrten sowie Schwierigkeit und Realismus sind wählbar.\n\nEine Diskette. Sprache: Englisch.",
+  "texts": {
+    "de": "U-Boot-Simulation von Sid Meier. Als Kommandant eines amerikanischen Bootes fährt man im Zweiten Weltkrieg Patrouillen im Pazifik, greift japanische Konvois an und entgeht den Zerstörern. Übungsschießen, historische Angriffe, Kriegsfahrten sowie Schwierigkeit und Realismus sind wählbar.\n\nEine Diskette. Sprache: Englisch.",
+    "en": "Sid Meier's submarine simulation. Commanding an American boat in the Second World War, the player patrols the Pacific, attacks Japanese convoys and evades destroyers. Target practice, historical attacks and war patrols are available, as are difficulty and realism settings.\n\nOne disk. Language: English."
+  },
+  "images": {
+    "sstitle": "images/ca/ca809555c3a9afa061c8f8be3a63834f4f835381.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

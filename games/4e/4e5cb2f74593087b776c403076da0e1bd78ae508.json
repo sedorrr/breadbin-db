@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "4e5cb2f74593087b776c403076da0e1bd78ae508",
+  "md5": "536f104cdd82109ed7efe1e339b88f97",
+  "crc32": "04cf5bbc",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Xenex.adf"
+  ],
+  "title": "Xenex",
+  "year": "1994",
+  "publisher": "Scorpius Software",
+  "developer": "Mark Sheeky",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Weltraumspiel nach dem Prinzip von Asteroids. Ein Raumschiff dreht sich auf einem Bildschirm voller Sterne und schießt auf Objekte, die aus allen Richtungen heranfliegen. Zwei Personen können gleichzeitig zusammen spielen. Gesteuert wird mit Joystick oder Maus, vor dem Start wählt man ein Schiff.\n\nEine Diskette. Diese Diskette startet nur auf einem Amiga 1200. Crack von Scoopex mit Trainer von Coolorado/Insane: Leben.\n\nCode: Mark Sheeky",
+  "texts": {
+    "de": "Weltraumspiel nach dem Prinzip von Asteroids. Ein Raumschiff dreht sich auf einem Bildschirm voller Sterne und schießt auf Objekte, die aus allen Richtungen heranfliegen. Zwei Personen können gleichzeitig zusammen spielen. Gesteuert wird mit Joystick oder Maus, vor dem Start wählt man ein Schiff.\n\nEine Diskette. Diese Diskette startet nur auf einem Amiga 1200. Crack von Scoopex mit Trainer von Coolorado/Insane: Leben.\n\nCode: Mark Sheeky",
+    "en": "A space game based on the principle of Asteroids. A spaceship turns on a screen full of stars and shoots at objects that come flying in from all directions. Two people can play together at the same time. It is controlled with joystick or mouse, and a ship is chosen before the start.\n\nOne disk. This disk only starts on an Amiga 1200. Crack by Scoopex with trainer by Coolorado/Insane: lives.\n\nCode: Mark Sheeky"
+  },
+  "images": {
+    "ss": "images/86/862142fc12d299e26631c75ac766dbfd82117e00.png",
+    "sstitle": "images/1a/1a9800b02cf9000871115f28647cc3bcf2bf5045.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

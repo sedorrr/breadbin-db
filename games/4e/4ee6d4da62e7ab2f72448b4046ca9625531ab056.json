@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4ee6d4da62e7ab2f72448b4046ca9625531ab056",
+  "md5": "3ac8c1b33135f99e6ad121d49a141954",
+  "crc32": "ec432937",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Nord and Bert Couldn't Make Head or Tail of It.adf"
+  ],
+  "title": "Nord and Bert Couldn't Make Head or Tail of It",
+  "year": "1987",
+  "publisher": "Infocom",
+  "developer": "Infocom",
+  "genres": [
+    "Abenteuer / Text",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure, in dem die Stadt Punster von Wortverwirrungen heimgesucht wird. Statt üblicher Gegenstandsrätsel löst man Aufgaben durch Wortspiele, Redewendungen und vertauschte Laute. Die einzelnen Kapitel lassen sich unabhängig voneinander angehen.\n\nEine Diskette. Nur Englisch, reine Texteingabe.\n\nAutor: Jeff O'Neill",
+  "texts": {
+    "de": "Textadventure, in dem die Stadt Punster von Wortverwirrungen heimgesucht wird. Statt üblicher Gegenstandsrätsel löst man Aufgaben durch Wortspiele, Redewendungen und vertauschte Laute. Die einzelnen Kapitel lassen sich unabhängig voneinander angehen.\n\nEine Diskette. Nur Englisch, reine Texteingabe.\n\nAutor: Jeff O'Neill",
+    "en": "A text adventure in which the town of Punster is plagued by verbal mayhem. Instead of the usual object puzzles, problems are solved through wordplay, idioms and swapped sounds. The individual chapters can be tackled independently of one another.\n\nOne disk. English only, text input.\n\nAuthor: Jeff O'Neill"
+  },
+  "images": {
+    "ss": "images/f8/f877796935c4fd4cc12923bfd084b85058b19892.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

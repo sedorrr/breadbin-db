@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "df293bc02877736f7e47c100bbdacb9888b77685",
+  "md5": "07283f3e3b761d5527eef8022e2d11dc",
+  "crc32": "0560396e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Salamander_AGA_Disk1.adf"
+  ],
+  "title": "Salamander AGA",
+  "year": "2026",
+  "publisher": "TjLaZer",
+  "developer": "TjLaZer",
+  "genres": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung von Konamis Automaten Salamander (1986) für AGA-Amigas, mit Soundeffekten, Sprachausgabe und Spielhallenmusik. Leben, Schwierigkeitsgrad, Freispiel, Trainer und Bildfrequenz lassen sich im Optionsmenü einstellen. Von Festplatte gibt es zusätzlich Fassungen für Grafikkarten.\n\nZwei Disketten. Benötigt AGA, 68020 oder besser, 2 MB Chip-RAM und Fast-RAM; Beschleuniger empfohlen.\n\nCode: TjLaZer (Portierung)",
+  "texts": {
+    "de": "Umsetzung von Konamis Automaten Salamander (1986) für AGA-Amigas, mit Soundeffekten, Sprachausgabe und Spielhallenmusik. Leben, Schwierigkeitsgrad, Freispiel, Trainer und Bildfrequenz lassen sich im Optionsmenü einstellen. Von Festplatte gibt es zusätzlich Fassungen für Grafikkarten.\n\nZwei Disketten. Benötigt AGA, 68020 oder besser, 2 MB Chip-RAM und Fast-RAM; Beschleuniger empfohlen.\n\nCode: TjLaZer (Portierung)",
+    "en": "A conversion of Konami's 1986 arcade game Salamander for AGA Amigas, with sound effects, speech and the arcade soundtrack. Lives, difficulty, free play, trainer and refresh rate can be set on the options screen. Versions for graphics cards are also available for hard disk use.\n\nTwo disks. Requires AGA, 68020 or better, 2 MB chip RAM and Fast RAM; an accelerator is recommended.\n\nCode: TjLaZer (Portierung)"
+  },
+  "images": {
+    "ss": "images/11/1125052a6007295565c28fa299fe843e17ee5ef2.png",
+    "sstitle": "images/ae/ae430ac5d62a6759125724043fe1a7faea648fc3.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

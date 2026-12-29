@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "186ca5356d0a7b9ce908183165374944d491fb63",
+  "md5": "bfc9514edec82a46eb9d413240282ba7",
+  "crc32": "4a6719e9",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Klax.adf"
+  ],
+  "title": "Klax",
+  "year": "1990",
+  "publisher": "Domark",
+  "developer": "Teque Software",
+  "genres": [
+    "Puzzle",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Farbige Kacheln rollen über ein Förderband heran und müssen mit einem Schieber aufgefangen und in fünf Schächte gestapelt werden. Drei gleiche in einer Reihe, senkrecht, waagerecht oder schräg, ergeben einen „Klax“ und verschwinden. Jede Runde stellt eine eigene Aufgabe. Umsetzung des Automaten von Atari Games.\n\nEine Diskette. Crack von Skid Row.\n\nAutomat: Dave Akers, Mark Stephen Pierce · Musik: Matt Furniss",
+  "texts": {
+    "de": "Farbige Kacheln rollen über ein Förderband heran und müssen mit einem Schieber aufgefangen und in fünf Schächte gestapelt werden. Drei gleiche in einer Reihe, senkrecht, waagerecht oder schräg, ergeben einen „Klax“ und verschwinden. Jede Runde stellt eine eigene Aufgabe. Umsetzung des Automaten von Atari Games.\n\nEine Diskette. Crack von Skid Row.\n\nAutomat: Dave Akers, Mark Stephen Pierce · Musik: Matt Furniss",
+    "en": "Coloured tiles roll in on a conveyor belt and have to be caught with a paddle and stacked in five bins. Three of a kind in a row, vertically, horizontally or diagonally, make a “Klax” and disappear. Each wave sets its own task. Conversion of the Atari Games arcade machine.\n\nOne disk. Crack by Skid Row.\n\nArcade game: Dave Akers, Mark Stephen Pierce · Music: Matt Furniss"
+  },
+  "images": {
+    "ss": "images/70/70a00ba6c29eeb69673704375e16769ba286e7ae.png",
+    "sstitle": "images/ff/ff74f7b2cfe9bcac15a8eb9a46d4b5606d9566f0.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

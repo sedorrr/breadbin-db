@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d4fe345be4b146c476a767453c2d31b36a14a74b",
+  "md5": "cbee5fc13e8b324289537e83134571d5",
+  "crc32": "ff9aeb2e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Exciting.adf"
+  ],
+  "title": "Exciting Hour",
+  "year": "2026",
+  "publisher": "BrumbiLambi",
+  "developer": "BrumbiLambi",
+  "genres": [
+    "Beat'em Up",
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Wrestling-Automaten Exciting Hour von Technōs Japan (1985). Im Ring besiegt man die Gegner mit Schlägen, Tritten, Griffen und Würfen und kämpft sich zum Meistertitel. Neben dem Arcade-Modus gibt es, anders als beim Original, Kämpfe zweier Spieler gegeneinander sowie zwei Schwierigkeitsgrade.\n\nEine Diskette. Benötigt 512 KB Speichererweiterung und einen 2-Button-Joystick; schnellere Prozessoren erlauben eine höhere Bildrate.",
+  "texts": {
+    "de": "Umsetzung des Wrestling-Automaten Exciting Hour von Technōs Japan (1985). Im Ring besiegt man die Gegner mit Schlägen, Tritten, Griffen und Würfen und kämpft sich zum Meistertitel. Neben dem Arcade-Modus gibt es, anders als beim Original, Kämpfe zweier Spieler gegeneinander sowie zwei Schwierigkeitsgrade.\n\nEine Diskette. Benötigt 512 KB Speichererweiterung und einen 2-Button-Joystick; schnellere Prozessoren erlauben eine höhere Bildrate.",
+    "en": "A conversion of the 1985 Technōs Japan wrestling arcade game Exciting Hour. In the ring, opponents are beaten with punches, kicks, grapples and throws on the way to the championship. Besides the arcade mode there is a two-player versus mode not found in the original, plus two difficulty settings.\n\nOne disk. Requires a 512 KB RAM expansion and a two-button joystick; faster CPUs allow a higher frame rate."
+  },
+  "images": {
+    "sstitle": "images/03/03f8150982b76169677651d2e6e52d7bc1c432db.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8e918ce43f5269d6c7bcf7f161272878ee6a6ce0",
+  "md5": "acfb866fd42db0d2079014604ec804fe",
+  "crc32": "966ef153",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Peter Beardsley's International Football.adf"
+  ],
+  "title": "Peter Beardsley's International Football",
+  "year": "1988",
+  "publisher": "Grandslam",
+  "developer": "Teque",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Fußballspiel in Seitenansicht, benannt nach dem englischen Nationalspieler Peter Beardsley. Gespielt wird die Europameisterschaft, wobei sich die teilnehmenden Mannschaften aus den europäischen Nationen der damaligen Zeit wählen lassen. Die Schussstärke hängt davon ab, wie lange der Feuerknopf gedrückt wird.\n\nEine Diskette.",
+  "texts": {
+    "de": "Fußballspiel in Seitenansicht, benannt nach dem englischen Nationalspieler Peter Beardsley. Gespielt wird die Europameisterschaft, wobei sich die teilnehmenden Mannschaften aus den europäischen Nationen der damaligen Zeit wählen lassen. Die Schussstärke hängt davon ab, wie lange der Feuerknopf gedrückt wird.\n\nEine Diskette.",
+    "en": "A side-view football game named after England international Peter Beardsley. It covers the European Championship, with the competing teams picked from the European nations of the time. The strength of a kick depends on how long the fire button is held.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/59/59c3095319b05f25d857939f8b899216cc10da28.png",
+    "sstitle": "images/5b/5b24485ce19b6dd0e1493eaa607e729330cb25c0.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

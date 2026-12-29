@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "630d546ebaddb348fabc914d9089284f84a0fe88",
+  "md5": "3e77ad61b64080384e98fbe69b997a45",
+  "crc32": "57094520",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Side Arms.adf"
+  ],
+  "title": "Side Arms",
+  "year": "1989",
+  "publisher": "GO!",
+  "developer": "Probe",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "synopsis": "Umsetzung des Capcom-Automaten: Ein fliegender Kampfanzug feuert sich durch waagerecht scrollende Szenerien mit Ruinenstädten und kann dabei nach links und rechts schießen. Eingesammelte Extras verändern Tempo und Bewaffnung, etwa mit Dreiwegeschuss.\n\nEine Diskette. Steuerung wahlweise mit Joystick oder Maus.",
+  "texts": {
+    "de": "Umsetzung des Capcom-Automaten: Ein fliegender Kampfanzug feuert sich durch waagerecht scrollende Szenerien mit Ruinenstädten und kann dabei nach links und rechts schießen. Eingesammelte Extras verändern Tempo und Bewaffnung, etwa mit Dreiwegeschuss.\n\nEine Diskette. Steuerung wahlweise mit Joystick oder Maus.",
+    "en": "A conversion of Capcom’s arcade game: a flying battle suit blasts its way through horizontally scrolling scenery with ruined cities and can fire both left and right. Collected power-ups change speed and weapons, for example adding a three-way shot.\n\nOne disk. Can be controlled with joystick or mouse."
+  },
+  "images": {
+    "ss": "images/e4/e497b5b55b4eeab1884e96dfb2bd67056b51f929.png",
+    "sstitle": "images/79/7925d3e331436bed6d517cf371ab0f8fd594cd04.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

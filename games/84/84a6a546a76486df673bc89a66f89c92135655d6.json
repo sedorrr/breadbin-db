@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "84a6a546a76486df673bc89a66f89c92135655d6",
+  "md5": "dff8ab4470c162eec489fef7de8b0107",
+  "crc32": "74557044",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Pictionary.adf"
+  ],
+  "title": "Pictionary",
+  "year": "1989",
+  "publisher": "Domark",
+  "developer": "Oxford Mobius",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1-4",
+  "synopsis": "Umsetzung des gleichnamigen Brettspiels, bei dem Begriffe anhand von Zeichnungen erraten werden. Gezeichnet wird mit einem einfachen Malprogramm, das Linien, Rechtecke, Kreise, Kurven und mehrere Farben bietet. Die Ratezeit ist einstellbar, gespielt werden kann gegen den Computer oder mit mehreren Personen.\n\nEine Diskette.",
+  "texts": {
+    "de": "Umsetzung des gleichnamigen Brettspiels, bei dem Begriffe anhand von Zeichnungen erraten werden. Gezeichnet wird mit einem einfachen Malprogramm, das Linien, Rechtecke, Kreise, Kurven und mehrere Farben bietet. Die Ratezeit ist einstellbar, gespielt werden kann gegen den Computer oder mit mehreren Personen.\n\nEine Diskette.",
+    "en": "A conversion of the board game in which words and phrases are guessed from drawings. Pictures are drawn with a simple paint program offering lines, boxes, circles, curves and several colours. The time limit can be adjusted, and the game can be played against the computer or with several people.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/1a/1a6df399f88be12bb7fb8f76b17a19e080d0753d.png",
+    "sstitle": "images/3b/3b16a39ceaa1ec89d4d3c9fb1335309f60702895.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8c53c9302d2dedd151380f0e7af35dce264472ec",
+  "md5": "40dbc5a53edf3b9c66446dbc42e38f5a",
+  "crc32": "872ad704",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Dungeon Master.adf"
+  ],
+  "title": "Dungeon Master",
+  "year": "1988",
+  "publisher": "FTL Games",
+  "developer": "FTL Games",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Bis zu vier Helden, ausgewählt aus einer Halle mit 24 Spiegeln, steigen in ein Verlies hinab, um den Feuerstab zu bergen und Lord Chaos zu besiegen. Alles läuft in Echtzeit aus der Ich-Perspektive ab: Man greift Gegenstände mit der Maus, setzt Zauber aus Runen zusammen und löst Schalter- und Fallenrätsel. Fähigkeiten verbessern sich durch Benutzen.\n\nEine Diskette.\n\nEntwurf: Doug Bell · Code: Doug Bell, Dennis Walker, Mike Newton · Grafik: Andrew Jaros",
+  "texts": {
+    "de": "Bis zu vier Helden, ausgewählt aus einer Halle mit 24 Spiegeln, steigen in ein Verlies hinab, um den Feuerstab zu bergen und Lord Chaos zu besiegen. Alles läuft in Echtzeit aus der Ich-Perspektive ab: Man greift Gegenstände mit der Maus, setzt Zauber aus Runen zusammen und löst Schalter- und Fallenrätsel. Fähigkeiten verbessern sich durch Benutzen.\n\nEine Diskette.\n\nEntwurf: Doug Bell · Code: Doug Bell, Dennis Walker, Mike Newton · Grafik: Andrew Jaros",
+    "en": "Up to four heroes, chosen from a hall with 24 mirrors, descend into a dungeon to recover the Firestaff and defeat Lord Chaos. Everything happens in real time from the first-person view: you pick up objects with the mouse, compose spells from runes and solve puzzles with switches and traps. Skills improve through use.\n\nOne disk.\n\nDesign: Doug Bell · Code: Doug Bell, Dennis Walker, Mike Newton · Graphics: Andrew Jaros"
+  },
+  "images": {
+    "ss": "images/ff/ffdc640b7121bc98bd2c0e7aac2846d98bb03b3f.png",
+    "sstitle": "images/a8/a8ff843a888ac8b9b395d77a7a210d47f512653d.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

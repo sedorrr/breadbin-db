@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "441f81ebd57f7f6157874cb437508403b7fd9bc1",
+  "md5": "11b157b40debb480e5a46ac2aa6a0041",
+  "crc32": "058d665d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Flintstones, The.adf"
+  ],
+  "title": "The Flintstones",
+  "year": "1988",
+  "publisher": "Grandslam",
+  "developer": "Teque",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Spiel zur Zeichentrickserie um die Steinzeitfamilie Feuerstein: Fred muss erst das Wohnzimmer streichen, dann mit dem Steinzeitauto zur Bowlingbahn fahren, eine Partie spielen und schließlich die kleine Pebbles von einer Baustelle retten. Jeder Abschnitt spielt sich anders.\n\nEine Diskette.",
+  "texts": {
+    "de": "Spiel zur Zeichentrickserie um die Steinzeitfamilie Feuerstein: Fred muss erst das Wohnzimmer streichen, dann mit dem Steinzeitauto zur Bowlingbahn fahren, eine Partie spielen und schließlich die kleine Pebbles von einer Baustelle retten. Jeder Abschnitt spielt sich anders.\n\nEine Diskette.",
+    "en": "The game of the cartoon series about the Stone Age family: Fred first has to paint the living room, then drive his prehistoric car to the bowling alley, play a game and finally rescue little Pebbles from a building site. Each section plays differently.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/b6/b6bf07e32b249c7f1ba55c10a2c7421331f31d3f.png",
+    "sstitle": "images/2c/2c9b20ac516711590202323dc3d153e004b10385.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

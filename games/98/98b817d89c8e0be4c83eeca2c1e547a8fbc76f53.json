@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "98b817d89c8e0be4c83eeca2c1e547a8fbc76f53",
+  "md5": "afe287248323573dea04e021988e0d2e",
+  "crc32": "c21ac095",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Oxyd.adf"
+  ],
+  "title": "Oxyd",
+  "year": "1990",
+  "publisher": "Dongleware",
+  "developer": "Dongleware",
+  "genres": [
+    "Puzzle",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Mit der Maus lenkt man eine Kugel durch Landschaften voller Hindernisse und Rätsel. Ziel ist es, die Oxyd-Steine zu öffnen, und zwar paarweise mit passendem Muster bzw. passender Farbe, um die Sauerstoffgeneratoren des Heimatplaneten wieder in Gang zu setzen.\n\nEine Diskette. Wird mit der Maus gespielt. Crack von Skid Row.",
+  "texts": {
+    "de": "Mit der Maus lenkt man eine Kugel durch Landschaften voller Hindernisse und Rätsel. Ziel ist es, die Oxyd-Steine zu öffnen, und zwar paarweise mit passendem Muster bzw. passender Farbe, um die Sauerstoffgeneratoren des Heimatplaneten wieder in Gang zu setzen.\n\nEine Diskette. Wird mit der Maus gespielt. Crack von Skid Row.",
+    "en": "A marble is steered with the mouse through landscapes full of obstacles and puzzles. The aim is to open the Oxyd stones in matching pairs of pattern or colour in order to restart the oxygen generators of the home planet.\n\nOne disk. Played with the mouse. Crack by Skid Row."
+  },
+  "images": {
+    "sstitle": "images/d7/d77720585ec012640581cbf4293855511e40c6ea.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "1f315018e9a39389256b04c84de100d71d4a07cc",
+  "md5": "50bcfac1d52eaedf9cc3b263b931e97b",
+  "crc32": "0c9cedb2",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Swap.adf"
+  ],
+  "title": "Swap",
+  "year": "1991",
+  "publisher": "Palace",
+  "developer": "Microïds",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Puzzlespiel, in dem auf einem Feld aus farbigen Teilen Steine vertauscht werden, damit gleiche Farben aneinanderliegen. Passend zusammengebrachte Teile verschwinden. Ziel ist es, die Fläche möglichst vollständig abzuräumen.\n\nEine Diskette. Crack von Scoopex.",
+  "texts": {
+    "de": "Puzzlespiel, in dem auf einem Feld aus farbigen Teilen Steine vertauscht werden, damit gleiche Farben aneinanderliegen. Passend zusammengebrachte Teile verschwinden. Ziel ist es, die Fläche möglichst vollständig abzuräumen.\n\nEine Diskette. Crack von Scoopex.",
+    "en": "A puzzle game in which pieces on a field of coloured tiles are swapped so that matching colours end up next to each other. Pieces brought together correctly disappear. The aim is to clear the board as completely as possible.\n\nOne disk. Crack by Scoopex."
+  },
+  "images": {
+    "sstitle": "images/f6/f66cec4804f816a9455c168d6fb8754722cc3621.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

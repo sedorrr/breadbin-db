@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "f9439f26f4aceb6aabc724aa932643f7f7715299",
+  "md5": "dd31aefc8e3c80ca2db009747de1ea28",
+  "crc32": "4c313481",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Little Computer People.adf"
+  ],
+  "title": "Little Computer People",
+  "year": "1987",
+  "publisher": "Activision",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "In einem im Querschnitt gezeigten Haus zieht ein kleiner Bewohner mit seinem Hund ein und geht seinem Alltag nach. Man kann ihm Befehle eintippen, Dinge zukommen lassen und mit ihm spielen. Ein Spielziel gibt es nicht; die Lebenssimulation wurde auch als „House-on-a-Disk“ bekannt.\n\nEine Diskette. Sprache: Englisch.",
+  "texts": {
+    "de": "In einem im Querschnitt gezeigten Haus zieht ein kleiner Bewohner mit seinem Hund ein und geht seinem Alltag nach. Man kann ihm Befehle eintippen, Dinge zukommen lassen und mit ihm spielen. Ein Spielziel gibt es nicht; die Lebenssimulation wurde auch als „House-on-a-Disk“ bekannt.\n\nEine Diskette. Sprache: Englisch.",
+    "en": "A little resident and his dog move into a house shown in cross-section and go about their daily life. The player can type requests, send him things and play games with him. There is no set goal; this life simulation is also known as “House-on-a-Disk”.\n\nOne disk. Language: English."
+  },
+  "images": {
+    "sstitle": "images/0e/0e8d116ca50f9c321aa36f41edd3c840e57ac5d1.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

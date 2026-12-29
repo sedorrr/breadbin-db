@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d8eddf3f274993d93eb218e08ccdb6bc0fcd63e3",
+  "md5": "07ad1a02cec8a1528e5bab7645dc7cdb",
+  "crc32": "6f6700ce",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Driller.adf"
+  ],
+  "title": "Driller",
+  "year": "1988",
+  "publisher": "MicroStatus",
+  "developer": "Major Developments (Incentive)",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Auf dem Mond Mitral staut sich gefährliches Gas, das den Planeten Evath bedroht. In ausgefüllter Freescape-3D-Grafik erkundet man die Sektoren und stellt an den richtigen Stellen Bohrtürme auf, um den Druck abzulassen, bevor die Zeit abläuft. Schalter, Geschütze und versperrte Wege sorgen für Rätsel.\n\nEine Diskette.",
+  "texts": {
+    "de": "Auf dem Mond Mitral staut sich gefährliches Gas, das den Planeten Evath bedroht. In ausgefüllter Freescape-3D-Grafik erkundet man die Sektoren und stellt an den richtigen Stellen Bohrtürme auf, um den Druck abzulassen, bevor die Zeit abläuft. Schalter, Geschütze und versperrte Wege sorgen für Rätsel.\n\nEine Diskette.",
+    "en": "Dangerous gas is building up on the moon Mitral and threatens the planet Evath. Exploring the sectors in solid Freescape 3D graphics, the player places drilling rigs at the right spots to release the pressure before time runs out. Switches, guns and blocked paths provide the puzzles.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/55/553f16bdbe22ea47910d5cc1f3eeee8fdb7e03fe.png",
+    "sstitle": "images/5f/5f7c1961fc58d9a9db1d0cc4a1b33eb2f057cff5.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

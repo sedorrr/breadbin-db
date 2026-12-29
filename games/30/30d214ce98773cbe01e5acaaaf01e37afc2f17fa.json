@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "30d214ce98773cbe01e5acaaaf01e37afc2f17fa",
+  "md5": "8bb7dbf04537e61dde364162169f5ff3",
+  "crc32": "5f6c8ec9",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Ooze - Creepy Nites.adf"
+  ],
+  "title": "Ooze – Creepy Nites",
+  "year": "1989",
+  "publisher": "Dragonware",
+  "developer": "attic",
+  "genres": [
+    "Abenteuer / Text",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Illustriertes Textadventure im Gruselstil: Ham Burger erbt von seinem Onkel Chez Burger das verfallene Haus Carfax Abbey in einer Kleinstadt. Beim Erkunden gerät er in eine Welt voller Geister und Dämonen. Befehle werden als Text eingegeben, Standbilder zeigen die Schauplätze.\n\nEine Diskette. Nur Englisch, Texteingabe.",
+  "texts": {
+    "de": "Illustriertes Textadventure im Gruselstil: Ham Burger erbt von seinem Onkel Chez Burger das verfallene Haus Carfax Abbey in einer Kleinstadt. Beim Erkunden gerät er in eine Welt voller Geister und Dämonen. Befehle werden als Text eingegeben, Standbilder zeigen die Schauplätze.\n\nEine Diskette. Nur Englisch, Texteingabe.",
+    "en": "An illustrated horror text adventure: Ham Burger inherits the dilapidated house Carfax Abbey in a small town from his uncle Chez Burger. While exploring it he is drawn into a world of ghosts and demons. Commands are typed as text, and still pictures show the locations.\n\nOne disk. English only, text input."
+  },
+  "images": {
+    "ss": "images/e2/e22b64285a7f8dde008574a588d346b28efb3e0a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

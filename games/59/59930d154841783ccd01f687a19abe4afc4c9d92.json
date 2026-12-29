@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "59930d154841783ccd01f687a19abe4afc4c9d92",
+  "md5": "4330f88ba23dafea8193efc22a5f4de6",
+  "crc32": "ab49378a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "ladybug.adf"
+  ],
+  "title": "LadyBug500",
+  "year": "2026",
+  "publisher": "RMJ & JoeJoe",
+  "developer": "RMJ",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Originalgetreue Umsetzung von Universals Automaten Lady Bug (1981), dessen Programmcode in 68000-Code übersetzt wurde. Der Marienkäfer frisst im Labyrinth alle Punkte und verschiebt Drehkreuze, um die Insekten auszusperren. Herzen vervielfachen die Punktzahl, das Gemüse in der Mitte friert die Gegner ein, Totenköpfe sind für alle tödlich.\n\nEine Diskette.\n\nCode: RMJ (Umsetzung)",
+  "texts": {
+    "de": "Originalgetreue Umsetzung von Universals Automaten Lady Bug (1981), dessen Programmcode in 68000-Code übersetzt wurde. Der Marienkäfer frisst im Labyrinth alle Punkte und verschiebt Drehkreuze, um die Insekten auszusperren. Herzen vervielfachen die Punktzahl, das Gemüse in der Mitte friert die Gegner ein, Totenköpfe sind für alle tödlich.\n\nEine Diskette.\n\nCode: RMJ (Umsetzung)",
+    "en": "A faithful conversion of Universal's arcade game Lady Bug (1981), with the program code translated to 68000. The lady bug eats all the dots in the maze and pushes turnstiles to block the insects. Hearts multiply the score, the vegetable in the middle freezes the enemies, and skulls are deadly to everyone.\n\nOne disk.\n\nCode: RMJ (Umsetzung)"
+  },
+  "images": {
+    "ss": "images/04/04a3451f37b097dc9a073ae3ac35093fc9e5a05f.png",
+    "sstitle": "images/91/912e70f603a95144ed46d3952130c8d204583032.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

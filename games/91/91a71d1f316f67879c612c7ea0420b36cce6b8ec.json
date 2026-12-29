@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "91a71d1f316f67879c612c7ea0420b36cce6b8ec",
+  "md5": "f28f4cb581c4cee462fe790ae82f4775",
+  "crc32": "7f7de514",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "YieArKungFu-Amiga-v1.1.adf"
+  ],
+  "title": "Yie Ar Kung-Fu: A500 Edition",
+  "year": "2026",
+  "publisher": "MVG",
+  "developer": "Dimitris Giannakis",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung von Konamis Automaten Yie Ar Kung-Fu für OCS-Amigas. Im Zweikampf treten alle elf Gegner der Spielhallenfassung nacheinander an, bis hin zu Blues. Grafik, Musik, Effekte und Sprachausgabe stammen vom Automaten; Bestenliste und einstellbare Arcade-Optionen sind vorhanden.\n\nEine Diskette. 1 MB RAM; 1- oder 2-Button-Joystick oder Tastatur.",
+  "texts": {
+    "de": "Umsetzung von Konamis Automaten Yie Ar Kung-Fu für OCS-Amigas. Im Zweikampf treten alle elf Gegner der Spielhallenfassung nacheinander an, bis hin zu Blues. Grafik, Musik, Effekte und Sprachausgabe stammen vom Automaten; Bestenliste und einstellbare Arcade-Optionen sind vorhanden.\n\nEine Diskette. 1 MB RAM; 1- oder 2-Button-Joystick oder Tastatur.",
+    "en": "A conversion of Konami's arcade game Yie Ar Kung-Fu for OCS Amigas. All eleven opponents of the arcade version are fought one on one, ending with Blues. Graphics, music, effects and speech come from the arcade game, with saved high scores and configurable arcade options.\n\nOne disk. 1 MB RAM; one- or two-button joystick or keyboard."
+  },
+  "images": {
+    "ss": "images/e0/e0ab40b63d6a9d0730b69c0451459349c49d1dfc.png",
+    "sstitle": "images/2c/2cb37560d71d9d544f0540af7b7d7e900460c66c.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

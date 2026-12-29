@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0465ec873a3619f70f88c778e5b170cef4b06ef5",
+  "md5": "e6311c34a079de854200746188361ff2",
+  "crc32": "65d3b528",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Trivial Pursuit.adf"
+  ],
+  "title": "Trivial Pursuit",
+  "year": "1988",
+  "publisher": "Domark",
+  "developer": "Oxford Digital Enterprises",
+  "genres": [
+    "Quiz",
+    "Brettspiele"
+  ],
+  "players": "1-6",
+  "synopsis": "Computerfassung des Wissensspiels. Bis zu sechs Personen ziehen über das runde Spielbrett, beantworten Fragen aus sechs Wissensgebieten und sammeln auf den Hauptfeldern Ecken. Wer alle sechs besitzt und die Abschlussfrage löst, gewinnt.\n\nEine Diskette.",
+  "texts": {
+    "de": "Computerfassung des Wissensspiels. Bis zu sechs Personen ziehen über das runde Spielbrett, beantworten Fragen aus sechs Wissensgebieten und sammeln auf den Hauptfeldern Ecken. Wer alle sechs besitzt und die Abschlussfrage löst, gewinnt.\n\nEine Diskette.",
+    "en": "A computer version of the quiz board game. Up to six players move around the circular board, answer questions from six categories and earn wedges on the headquarters spaces. Whoever has all six and answers the final question wins.\n\nOne disk."
+  },
+  "images": {
+    "sstitle": "images/e2/e2f54e2d053ce00df05d1180a22db09a7fc68498.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

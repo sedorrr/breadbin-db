@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "e0b3bdac481c2dcf80aff379ed55ca48c3d525d5",
+  "md5": "7859346a456248ddd274a896f68cae82",
+  "crc32": "5b042d59",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Zork III - The Dungeon Master.adf"
+  ],
+  "title": "Zork III: The Dungeon Master",
+  "year": "1986",
+  "publisher": "Infocom",
+  "developer": "Infocom",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Dritter Teil der Zork-Reihe. Das Textabenteuer beginnt am Fuß einer endlosen Treppe und führt zum Kerkermeister, der prüft, ob man seiner würdig ist. Im Vordergrund stehen Rätsel und überlegtes Handeln statt Schatzsuche. Befehle werden auf Englisch eingetippt.\n\nEine Diskette. Startet auf der Workbench: Diskette, Ordner und Symbol „Zork III“ nacheinander doppelt anklicken.\n\nAutoren: Marc Blank und Dave Lebling",
+  "texts": {
+    "de": "Dritter Teil der Zork-Reihe. Das Textabenteuer beginnt am Fuß einer endlosen Treppe und führt zum Kerkermeister, der prüft, ob man seiner würdig ist. Im Vordergrund stehen Rätsel und überlegtes Handeln statt Schatzsuche. Befehle werden auf Englisch eingetippt.\n\nEine Diskette. Startet auf der Workbench: Diskette, Ordner und Symbol „Zork III“ nacheinander doppelt anklicken.\n\nAutoren: Marc Blank und Dave Lebling",
+    "en": "The third part of the Zork series. The text adventure begins at the foot of an endless stair and leads to the Dungeon Master, who tests whether the player is worthy. The focus is on puzzles and considered action rather than treasure hunting. Commands are typed in English.\n\nOne disk. Starts on the Workbench: double-click the disk, the drawer and the “Zork III” icon in turn.\n\nAuthors: Marc Blank and Dave Lebling"
+  },
+  "images": {
+    "ss": "images/42/4268193b03b472557aca6bbdbc8c2752b40ea610.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

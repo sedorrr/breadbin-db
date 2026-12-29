@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f46b86b337d9b4fa4c59f43919fbeada7feff6e9",
+  "md5": "2c913dc90811de96744888175477678e",
+  "crc32": "0f64122e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "King's Quest II - Romancing the Throne.adf"
+  ],
+  "title": "King's Quest II: Romancing the Throne",
+  "year": "1988",
+  "publisher": "Sierra",
+  "developer": "Sierra",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Graham ist inzwischen König und sucht eine Gemahlin. Der Zauberspiegel zeigt ihm ein Mädchen, das in einem Quarzturm im fernen Land Kolyma gefangen ist. Um die Türen zu öffnen, braucht er drei Schlüssel. Die Figur wird durch Bilder bewegt, Befehle werden als Text eingegeben.\n\nEine Diskette. Englischsprachig.",
+  "texts": {
+    "de": "Graham ist inzwischen König und sucht eine Gemahlin. Der Zauberspiegel zeigt ihm ein Mädchen, das in einem Quarzturm im fernen Land Kolyma gefangen ist. Um die Türen zu öffnen, braucht er drei Schlüssel. Die Figur wird durch Bilder bewegt, Befehle werden als Text eingegeben.\n\nEine Diskette. Englischsprachig.",
+    "en": "Graham has since become king and is looking for a queen. The magic mirror shows him a girl locked away in a quartz tower in the distant land of Kolyma. To open the doors he needs three keys. The character is moved through illustrated screens, and commands are typed in.\n\nOne disk. In English."
+  },
+  "images": {
+    "ss": "images/ec/ec4b8713d333d6b66a1e87fb7bfc75df3d7ebf2d.png",
+    "sstitle": "images/ab/ab3d1968d3f2032a9541452da9adf8d3031a8cee.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

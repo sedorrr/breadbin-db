@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a538518a3028d211d485987d81757135e16a2d08",
+  "md5": "b163569294fa4120011f80baf54eb55c",
+  "crc32": "6690c727",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "MissileCommand.adf"
+  ],
+  "title": "Missile Command",
+  "year": "2026",
+  "publisher": "MAZ",
+  "developer": "MAZ",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Freie Umsetzung des Atari-Automaten Missile Command: Feindliche Raketen regnen vom Himmel, und man verteidigt die eigenen Städte Welle um Welle mit Abwehrfeuer. Dabei sind die Flugbahnen vorauszuberechnen und die Schüsse sparsam einzusetzen, während die Angriffe immer dichter werden.\n\nEine Diskette. Steuerung mit der Maus; 512 KB Chip-RAM plus 512 KB Slow-RAM.",
+  "texts": {
+    "de": "Freie Umsetzung des Atari-Automaten Missile Command: Feindliche Raketen regnen vom Himmel, und man verteidigt die eigenen Städte Welle um Welle mit Abwehrfeuer. Dabei sind die Flugbahnen vorauszuberechnen und die Schüsse sparsam einzusetzen, während die Angriffe immer dichter werden.\n\nEine Diskette. Steuerung mit der Maus; 512 KB Chip-RAM plus 512 KB Slow-RAM.",
+    "en": "A free adaptation of Atari's arcade game Missile Command: enemy missiles rain from the sky and the player defends the cities with counter-fire wave after wave. Trajectories have to be anticipated and shots used sparingly as the attacks grow ever denser.\n\nOne disk. Mouse control; 512 KB chip RAM plus 512 KB slow RAM."
+  },
+  "images": {
+    "sstitle": "images/7f/7ff9531b217f2a551ccb0ea821f789466333248d.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

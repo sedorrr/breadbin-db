@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "10dd95b88ff2ed56f1cadd8615e7242787426c11",
+  "md5": "a9cb1e965dd413155217887df2476dd7",
+  "crc32": "a77443f5",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Spherical.adf"
+  ],
+  "title": "Spherical",
+  "year": "1989",
+  "publisher": "Rainbow Arts",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine magische Kugel muss durch bildschirmgroße Räume zum Ausgang geleitet werden. Eine Zauberergestalt erschafft und entfernt dazu Steinblöcke, um den Weg der Kugel zu lenken und Gegner abzuwehren. Das Prinzip erinnert an „Solomon's Key“; zwei Personen können gemeinsam spielen, Codewörter führen in höhere Level.\n\nEine Diskette. Fassung mit Trainer von Alpha Flight: Energie, Leben und Zeit.\n\nCode: Stefan Preuss, Nils Heidorn, Stefan Jeworowski · Grafik: Thorsten Mutschall",
+  "texts": {
+    "de": "Eine magische Kugel muss durch bildschirmgroße Räume zum Ausgang geleitet werden. Eine Zauberergestalt erschafft und entfernt dazu Steinblöcke, um den Weg der Kugel zu lenken und Gegner abzuwehren. Das Prinzip erinnert an „Solomon's Key“; zwei Personen können gemeinsam spielen, Codewörter führen in höhere Level.\n\nEine Diskette. Fassung mit Trainer von Alpha Flight: Energie, Leben und Zeit.\n\nCode: Stefan Preuss, Nils Heidorn, Stefan Jeworowski · Grafik: Thorsten Mutschall",
+    "en": "A magic sphere has to be guided to the exit through single-screen rooms. A wizard figure conjures and removes stone blocks to steer the sphere's path and to fend off enemies. The concept is reminiscent of “Solomon's Key”; two players can play together, and code words lead to higher levels.\n\nOne disk. Version with trainer by Alpha Flight: energy, lives and time.\n\nCode: Stefan Preuss, Nils Heidorn, Stefan Jeworowski · Graphics: Thorsten Mutschall"
+  },
+  "images": {
+    "ss": "images/e5/e5be65464247a5a3bcd1f588474d1649be11587d.png",
+    "sstitle": "images/bb/bbc1754f0ed55f6abe612f79811f3c0956ce6bb0.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

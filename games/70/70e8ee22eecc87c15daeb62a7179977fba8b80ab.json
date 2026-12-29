@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "70e8ee22eecc87c15daeb62a7179977fba8b80ab",
+  "md5": "eeaaefff7b993d57a8607a21be10fc34",
+  "crc32": "ada6ea2e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "ManicCrossings.adf"
+  ],
+  "title": "Manic Crossing: Free Xmas Edition",
+  "year": "2026",
+  "publisher": "Mjnurney",
+  "developer": "MJ Nurney",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Weihnachtsausgabe von Manic Crossing: In zehn Bildschirmen sind stark befahrene Straßen und Bahngleise zu überqueren, danach geht es auf die Skipiste.\n\nEine Diskette. Benötigt einen AGA-Amiga.",
+  "texts": {
+    "de": "Weihnachtsausgabe von Manic Crossing: In zehn Bildschirmen sind stark befahrene Straßen und Bahngleise zu überqueren, danach geht es auf die Skipiste.\n\nEine Diskette. Benötigt einen AGA-Amiga.",
+    "en": "Christmas edition of Manic Crossing: ten screens of busy road and railway crossings have to be got across, followed by a ski slope.\n\nOne disk. Requires an AGA Amiga."
+  },
+  "images": {
+    "ss": "images/b8/b8594b4a1c532baf1c47e72425f5b8c5d97564ed.png",
+    "sstitle": "images/fb/fb771e2cae686fa54aa86403c654534c6665bba5.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

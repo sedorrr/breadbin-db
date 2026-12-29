@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0a1b62d6d31a03f207b00735392862785595d7d8",
+  "md5": "5fa71d7c16baf8b550a1278f06b8f56a",
+  "crc32": "3d16a122",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Base Jumpers.adf"
+  ],
+  "title": "Base Jumpers",
+  "year": "1994",
+  "publisher": "Rasputin Software",
+  "developer": "Shadow Software",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-4",
+  "synopsis": "Plattformspiel rund um das Fallschirmspringen von Bauwerken: Jedes Level ist ein Turm, den man zunächst von unten nach oben erklimmt, um anschließend mit dem Schirm hinabzuspringen. Unterwegs sammelt man Boni und sucht den richtigen Weg über die Plattformen. Bis zu vier Spieler treten gleichzeitig an.\n\nEine Diskette. Crack von Rasputin.",
+  "texts": {
+    "de": "Plattformspiel rund um das Fallschirmspringen von Bauwerken: Jedes Level ist ein Turm, den man zunächst von unten nach oben erklimmt, um anschließend mit dem Schirm hinabzuspringen. Unterwegs sammelt man Boni und sucht den richtigen Weg über die Plattformen. Bis zu vier Spieler treten gleichzeitig an.\n\nEine Diskette. Crack von Rasputin.",
+    "en": "A platform game about BASE jumping from tall structures: each level is a tower that first has to be climbed from bottom to top before leaping off with a parachute. Along the way bonuses are collected and the right route across the platforms has to be found. Up to four players compete at once.\n\nOne disk. Crack by Rasputin."
+  },
+  "images": {
+    "ss": "images/37/372e694e535b486e6b4e8bae131d72c1b675c3be.png",
+    "sstitle": "images/d3/d313bf43fe78771a161bd18531c3a82e6f9f229a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f6af3190f9ab3d95044922864370015ae0fa7988",
+  "md5": "7afed6c92fe2d08b3a493bdfec57f716",
+  "crc32": "9fc4ad1c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "GalacticInvaders_v1.30.adf"
+  ],
+  "title": "Galactic Invaders: Sigma Seven",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Von Galaga angeregter Weltraum-Shooter im Arcade-Stil. Gegnerformationen fliegen in wechselnden Choreografien ein, dazu kommen Bosskämpfe, neun verschiedene Bonusrunden und das Kapern des eigenen Schiffs wie beim Vorbild. Bei Bosskämpfen verschmilzt ein Doppelschiff zu einem stärkeren Einzelschiff. Die Hintergründe wechseln mit den Stufen.\n\nEine Diskette. Läuft bereits mit 512 KB.",
+  "texts": {
+    "de": "Von Galaga angeregter Weltraum-Shooter im Arcade-Stil. Gegnerformationen fliegen in wechselnden Choreografien ein, dazu kommen Bosskämpfe, neun verschiedene Bonusrunden und das Kapern des eigenen Schiffs wie beim Vorbild. Bei Bosskämpfen verschmilzt ein Doppelschiff zu einem stärkeren Einzelschiff. Die Hintergründe wechseln mit den Stufen.\n\nEine Diskette. Läuft bereits mit 512 KB.",
+    "en": "An arcade-style space shooter inspired by Galaga. Enemy formations fly in with varying choreographies, joined by boss fights, nine different challenging stages and the ship-capturing mechanic of the original. In boss fights a dual ship fuses into one stronger craft. The backgrounds change as the stages progress.\n\nOne disk. Runs with as little as 512 KB."
+  },
+  "images": {
+    "ss": "images/58/58f9990c62a86fd82cf54e40d04572b125403145.png",
+    "sstitle": "images/47/478e16cd0ef33fb34e4152f20def213681261dc8.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

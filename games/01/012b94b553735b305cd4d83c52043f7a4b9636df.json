@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "012b94b553735b305cd4d83c52043f7a4b9636df",
+  "md5": "98bab8a661ff6d449a60a8313548c9da",
+  "crc32": "b7c13c96",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Gravity-Force.adf"
+  ],
+  "title": "Gravity-Force",
+  "year": "1989",
+  "publisher": "Kingsoft",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Spiel in der Art von Thrust: Ein Raumschiff wird durch enge Höhlen gesteuert, wobei Schwerkraft und Trägheit ständig mit Schub und Drehung ausgeglichen werden müssen. Gegnerisches Feuer und jede Berührung mit den Felswänden werden gefährlich.\n\nEine Diskette. Crack von Elite mit Trainer von Ikari: Leben und Waffen.",
+  "texts": {
+    "de": "Spiel in der Art von Thrust: Ein Raumschiff wird durch enge Höhlen gesteuert, wobei Schwerkraft und Trägheit ständig mit Schub und Drehung ausgeglichen werden müssen. Gegnerisches Feuer und jede Berührung mit den Felswänden werden gefährlich.\n\nEine Diskette. Crack von Elite mit Trainer von Ikari: Leben und Waffen.",
+    "en": "A game in the style of Thrust: a spacecraft is steered through narrow caverns, with gravity and inertia constantly having to be countered by thrust and rotation. Enemy fire and any contact with the rock walls spell danger.\n\nOne disk. Crack by Elite with trainer by Ikari: lives and weapons."
+  },
+  "images": {
+    "ss": "images/48/487555e9970976efff628a88c88c1ae5c9331554.png",
+    "sstitle": "images/49/4984c03508c74fe12c6921962a96492c2fd9dc7f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

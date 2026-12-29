@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d33f936ace4fc27f3a9c5ba4ef7b35ea61fb58b0",
+  "md5": "0748244377ab035b31cae9e8c7bf0d44",
+  "crc32": "378edbe9",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Stone Age.adf"
+  ],
+  "title": "Stone Age",
+  "year": "1992",
+  "publisher": "Eclipse",
+  "developer": "Stonehenge Soft Art",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Puzzlespiel, in dem ein kleiner Dinosaurier in jeder Höhle den Ausgang erreichen muss. Er läuft nur über bestimmte Blöcke: Manche lassen sich in Pfeilrichtung verschieben, andere zerbröckeln, farbige Schlüssel öffnen passende Schlösser. Die Zeit ist begrenzt, Levelcodes sichern den Fortschritt.\n\nEine Diskette. Fassung mit Trainer von Scoopex: Tasten im Spiel.",
+  "texts": {
+    "de": "Puzzlespiel, in dem ein kleiner Dinosaurier in jeder Höhle den Ausgang erreichen muss. Er läuft nur über bestimmte Blöcke: Manche lassen sich in Pfeilrichtung verschieben, andere zerbröckeln, farbige Schlüssel öffnen passende Schlösser. Die Zeit ist begrenzt, Levelcodes sichern den Fortschritt.\n\nEine Diskette. Fassung mit Trainer von Scoopex: Tasten im Spiel.",
+    "en": "A puzzle game in which a little dinosaur has to reach the exit of each cave. It can only walk on certain blocks: some move in the direction of an arrow, others crumble, and coloured keys open matching locks. Time is limited, and level codes keep the progress.\n\nOne disk. Version with trainer by Scoopex: in-game keys."
+  },
+  "images": {
+    "ss": "images/61/619051589e0331b8800c3491d3887cf428648522.png",
+    "sstitle": "images/0f/0f952a9c30d9d3860ca2e628f1da689cc923a8f6.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

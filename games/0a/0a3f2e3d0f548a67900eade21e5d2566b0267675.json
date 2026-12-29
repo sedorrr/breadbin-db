@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0a3f2e3d0f548a67900eade21e5d2566b0267675",
+  "md5": "1296f7b06cc55f7344d7a249a586634e",
+  "crc32": "90d62828",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Warlock's Quest.adf"
+  ],
+  "title": "Warlock's Quest",
+  "year": "1988",
+  "publisher": "ERE Informatique",
+  "developer": "ERE Informatique",
+  "genres": [
+    "Plattform",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein Zauberer läuft durch eine seitlich gezeigte Landschaft aus Friedhöfen und unterirdischen Gängen und wehrt Gegner mit Magie ab. Besiegte Gegner hinterlassen manchmal Gegenstände, die Lebenskraft, Zauberkraft, Rüstung oder Punkte auffüllen. Die Anzeige am oberen Rand führt diese Werte getrennt auf.\n\nEine Diskette.\n\nOriginal: Olivier Zimmer · Amiga-Umsetzung: Pascal Degenne · Musik: Stéphane Picq",
+  "texts": {
+    "de": "Ein Zauberer läuft durch eine seitlich gezeigte Landschaft aus Friedhöfen und unterirdischen Gängen und wehrt Gegner mit Magie ab. Besiegte Gegner hinterlassen manchmal Gegenstände, die Lebenskraft, Zauberkraft, Rüstung oder Punkte auffüllen. Die Anzeige am oberen Rand führt diese Werte getrennt auf.\n\nEine Diskette.\n\nOriginal: Olivier Zimmer · Amiga-Umsetzung: Pascal Degenne · Musik: Stéphane Picq",
+    "en": "A wizard walks through a landscape of graveyards and underground passages, shown from the side, and fends off enemies with magic. Defeated enemies sometimes leave behind objects that restore vitality, power, armour or add points. The display at the top lists these values separately.\n\nOne disk.\n\nOriginal: Olivier Zimmer · Amiga conversion: Pascal Degenne · Music: Stéphane Picq"
+  },
+  "images": {
+    "ss": "images/85/851b276a99172425ed6da47f42d24bc457f972e0.png",
+    "sstitle": "images/4c/4c3f4469b340babdc007cfd57e34425421dc0ddb.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

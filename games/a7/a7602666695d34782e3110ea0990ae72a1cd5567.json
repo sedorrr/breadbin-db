@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a7602666695d34782e3110ea0990ae72a1cd5567",
+  "md5": "575f8fe992f66487e1bd5c6e4a43bb6b",
+  "crc32": "21d4c7b0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Bomb Jack.adf"
+  ],
+  "title": "Bomb Jack",
+  "year": "1988",
+  "publisher": "Elite",
+  "developer": "Paradox",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten von Tehkan: Jack springt und gleitet durch Bildschirme mit Plattformen und sammelt alle Bomben ein, am besten die mit brennender Lunte in der richtigen Reihenfolge, was Bonuspunkte bringt. Dabei weicht er den umherziehenden Gegnern aus. Zwei Spieler wechseln sich ab.\n\nEine Diskette. Crack von Delta Force mit Trainer von CCS: Leben, keine Kollision und Startlevel.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Tehkan: Jack springt und gleitet durch Bildschirme mit Plattformen und sammelt alle Bomben ein, am besten die mit brennender Lunte in der richtigen Reihenfolge, was Bonuspunkte bringt. Dabei weicht er den umherziehenden Gegnern aus. Zwei Spieler wechseln sich ab.\n\nEine Diskette. Crack von Delta Force mit Trainer von CCS: Leben, keine Kollision und Startlevel.",
+    "en": "A conversion of the Tehkan arcade game: Jack leaps and glides around single screens with platforms, collecting all the bombs, ideally those with lit fuses in the right order for bonus points. Meanwhile he dodges the roaming enemies. Two players take turns.\n\nOne disk. Crack by Delta Force with trainer by CCS: lives, no collision and starting level."
+  },
+  "images": {
+    "ss": "images/51/515fbe2e2f9277a4d09235b2d525e5ba9940e083.png",
+    "sstitle": "images/02/028d4c09e010dadf574fb669ac0759e8b66881ea.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

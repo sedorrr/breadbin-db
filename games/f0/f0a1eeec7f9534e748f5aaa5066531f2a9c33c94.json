@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "f0a1eeec7f9534e748f5aaa5066531f2a9c33c94",
+  "md5": "86350c20f2b1a5a555c0c7a48d39aca6",
+  "crc32": "afff3fad",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Road Blasters.adf"
+  ],
+  "title": "RoadBlasters",
+  "year": "1988",
+  "publisher": "U.S. Gold",
+  "genres": [
+    "Rennen",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten von Atari Games. Mit einem bewaffneten Sportwagen jagt man durch 50 Rennetappen, schießt feindliche Fahrzeuge und Geschütze ab, nimmt Zusatzwaffen auf und muss das Ziel erreichen, bevor der Treibstoff ausgeht.\n\nEine Diskette. Crack von Trilogy.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Atari Games. Mit einem bewaffneten Sportwagen jagt man durch 50 Rennetappen, schießt feindliche Fahrzeuge und Geschütze ab, nimmt Zusatzwaffen auf und muss das Ziel erreichen, bevor der Treibstoff ausgeht.\n\nEine Diskette. Crack von Trilogy.",
+    "en": "A conversion of the Atari Games arcade title. An armed sports car races through 50 stages, shooting down enemy vehicles and turrets and picking up extra weapons, and has to reach the finish line before the fuel runs out.\n\nOne disk. Crack by Trilogy."
+  },
+  "images": {
+    "ss": "images/db/db9bdf1bbc9f48da174e21ee0338cccb755c6a80.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

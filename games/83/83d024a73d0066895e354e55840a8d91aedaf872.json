@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "83d024a73d0066895e354e55840a8d91aedaf872",
+  "md5": "bc309d94dfbad50074e2ee05840901f3",
+  "crc32": "641251d1",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Anarchy.adf"
+  ],
+  "title": "Anarchy",
+  "year": "1990",
+  "publisher": "Psyclapse (Psygnosis)",
+  "developer": "W.J.S.",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Horizontal scrollendes Shoot'em Up in der Art von Defender: Auf einem endlos umlaufenden Level fliegt man nach links und rechts, bekämpft die Anarchisten und schließlich deren große Anführer. Es gibt nur ein Leben, dessen Energie nach und nach schwindet. Der Hintergrund scrollt in mehreren Ebenen.\n\nEine Diskette. Crack von Defjam und CCS mit Trainer: Leben, Zeit und Startlevel.\n\nCode: Wayne Smithson",
+  "texts": {
+    "de": "Horizontal scrollendes Shoot'em Up in der Art von Defender: Auf einem endlos umlaufenden Level fliegt man nach links und rechts, bekämpft die Anarchisten und schließlich deren große Anführer. Es gibt nur ein Leben, dessen Energie nach und nach schwindet. Der Hintergrund scrollt in mehreren Ebenen.\n\nEine Diskette. Crack von Defjam und CCS mit Trainer: Leben, Zeit und Startlevel.\n\nCode: Wayne Smithson",
+    "en": "A horizontally scrolling shoot 'em up in the style of Defender: in a looping level the ship flies left and right, fighting the Anarchists and finally their bosses. There is only a single life with energy that gradually drains away. The background scrolls in several parallax layers.\n\nOne disk. Crack by Defjam and CCS with trainer: lives, time and starting level.\n\nCode: Wayne Smithson"
+  },
+  "images": {
+    "ss": "images/87/87a2d100f6bea1adb11e2aaf9c519acb4ed5c3c3.png",
+    "sstitle": "images/96/968d7f25df90de393f940939b06ff4d71ced05b9.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

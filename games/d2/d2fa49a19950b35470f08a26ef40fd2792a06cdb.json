@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d2fa49a19950b35470f08a26ef40fd2792a06cdb",
+  "md5": "752a208f1121c01347e5c9a4a855b14e",
+  "crc32": "693eb28f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "abadia-amiga-v1.11.adf"
+  ],
+  "title": "La Abadía del Crimen",
+  "year": "2026",
+  "publisher": "vnomis",
+  "developer": "VnomiS",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des isometrischen Adventures von Paco Menéndez und Juan Delcán (Opera Soft, 1987). Bruder Guillermo und sein Novize Adso haben sieben Tage, um die Todesfälle in einer Abtei aufzuklären, ohne Gebetszeiten und Mahlzeiten zu versäumen oder den Abt zu verärgern. Dazu kommen wählbare Neuerungen wie Grafikmodi, Karte, Spielstände und eine Hilfefunktion.\n\nEine Diskette. Läuft ab 512 KB, einige Funktionen nur mit mehr Speicher; Spanisch und Englisch.\n\nCode: VnomiS (Portierung) · Originalspiel: Paco Menéndez, Juan Delcán · Englische Übersetzung: Nicholas Campbell",
+  "texts": {
+    "de": "Umsetzung des isometrischen Adventures von Paco Menéndez und Juan Delcán (Opera Soft, 1987). Bruder Guillermo und sein Novize Adso haben sieben Tage, um die Todesfälle in einer Abtei aufzuklären, ohne Gebetszeiten und Mahlzeiten zu versäumen oder den Abt zu verärgern. Dazu kommen wählbare Neuerungen wie Grafikmodi, Karte, Spielstände und eine Hilfefunktion.\n\nEine Diskette. Läuft ab 512 KB, einige Funktionen nur mit mehr Speicher; Spanisch und Englisch.\n\nCode: VnomiS (Portierung) · Originalspiel: Paco Menéndez, Juan Delcán · Englische Übersetzung: Nicholas Campbell",
+    "en": "A conversion of the isometric adventure by Paco Menéndez and Juan Delcán (Opera Soft, 1987). Brother William and his novice Adso have seven days to solve the deaths in an abbey without missing services or meals or angering the abbot. Optional additions include graphics modes, a map, saved games and a help function.\n\nOne disk. Runs with 512 KB, some features need more memory; Spanish and English.\n\nCode: VnomiS (Portierung) · Originalspiel: Paco Menéndez, Juan Delcán · Englische Übersetzung: Nicholas Campbell"
+  },
+  "images": {
+    "ss": "images/94/9467eae2edaf46b78e90140909274947288eac8f.png",
+    "sstitle": "images/84/84850218be63af7e94229759895fe5d27a4c8f6e.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

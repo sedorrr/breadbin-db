@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "a5fabfa88367f027ce63c7259ebf73b569a693e3",
+  "md5": "5b209ac966607efd597c8dc4ea2c8755",
+  "crc32": "4371730c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Pick'n Pile.adf"
+  ],
+  "title": "Pick'n Pile",
+  "year": "1990",
+  "publisher": "Ubi Soft",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "In jedem Level liegen verschiedene Symbole in Säulen. Man verschiebt sie so, dass Säulen aus lauter gleichen Symbolen entstehen und verschwinden, bis der Bildschirm leer ist. Bleibt ein Symbol ohne Gegenstück übrig, lässt sich ein zufälliges weiteres anfordern.\n\nEine Diskette. Crack von Skid Row.",
+  "texts": {
+    "de": "In jedem Level liegen verschiedene Symbole in Säulen. Man verschiebt sie so, dass Säulen aus lauter gleichen Symbolen entstehen und verschwinden, bis der Bildschirm leer ist. Bleibt ein Symbol ohne Gegenstück übrig, lässt sich ein zufälliges weiteres anfordern.\n\nEine Diskette. Crack von Skid Row.",
+    "en": "Each level holds various symbols stacked in columns. They are rearranged so that columns made of identical symbols are formed and vanish, until the screen is clear. If a symbol is left without a partner, an additional random one can be called for.\n\nOne disk. Crack by Skid Row."
+  },
+  "images": {
+    "ss": "images/8e/8e2dab3351709948e767dde134224b4d67c93ea4.png",
+    "sstitle": "images/5f/5f1ff9a1f8e52b323da74d21eb1f1f8adc45b893.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

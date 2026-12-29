@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5c8b68186e3383871dbc17ffe9d098e171ce781c",
+  "md5": "8e05b5c12f9a884b951d7c88b3e06893",
+  "crc32": "4fc5d7c6",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Trolls & Tribulations_v1.0.adf"
+  ],
+  "title": "Trolls and Tribulations",
+  "year": "2026",
+  "publisher": "thall72",
+  "developer": "thall72",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Originalgetreue Portierung des C64-Plattformspiels Trolls and Tribulations von Jimmy Huey (Creative Software, 1984). Die 32 scrollenden Level samt Gegnern, Musik und Geräuschen wurden unverändert aus dem Original auf den Amiga übertragen.\n\nEine Diskette. Läuft auf einem A500 mit 512 KB, PAL.\n\nCode: thall72 · Original: Jimmy Huey",
+  "texts": {
+    "de": "Originalgetreue Portierung des C64-Plattformspiels Trolls and Tribulations von Jimmy Huey (Creative Software, 1984). Die 32 scrollenden Level samt Gegnern, Musik und Geräuschen wurden unverändert aus dem Original auf den Amiga übertragen.\n\nEine Diskette. Läuft auf einem A500 mit 512 KB, PAL.\n\nCode: thall72 · Original: Jimmy Huey",
+    "en": "A faithful port of the Commodore 64 platform game Trolls and Tribulations by Jimmy Huey (Creative Software, 1984). Its 32 scrolling levels with enemies, music and sound effects have been carried over to the Amiga unchanged.\n\nOne disk. Runs on a 512 KB A500, PAL.\n\nCode: thall72 · Original: Jimmy Huey"
+  },
+  "images": {
+    "ss": "images/0c/0c2cf13ed95809d9aaef89f1afb76346b7dd83d8.png",
+    "sstitle": "images/a1/a1c06b5b95cf09a5b93be9126981a1ff369c8c99.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

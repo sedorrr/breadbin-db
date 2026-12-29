@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8ec6106079c65b9a3d0778db8dac5e8bd30b4168",
+  "md5": "74d6de8581e75d7b408c831de6777da3",
+  "crc32": "94c0f7a6",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Dandy.adf"
+  ],
+  "title": "Dandy Remake",
+  "year": "2026",
+  "publisher": "IcarusLab",
+  "developer": "IcarusLab",
+  "genres": [
+    "Action / Labyrinth",
+    "Action / Abenteuer"
+  ],
+  "players": "1-2",
+  "synopsis": "Inoffizielles Remake des ZX-Spectrum-Klassikers Dandy (1986). Thor, im Zweispielermodus zusammen mit Sheba, kämpft sich durch 18 Verliesebenen mit 192 Räumen, schießt auf Monsterhorden, zerstört ihre Brutstätten und sammelt Schätze. Die Energie schwindet stetig und wird durch Essen oder Gold aufgefüllt; Schriftrollen wirken als Zauber.\n\nEine Diskette. 1 MB RAM, PAL.",
+  "texts": {
+    "de": "Inoffizielles Remake des ZX-Spectrum-Klassikers Dandy (1986). Thor, im Zweispielermodus zusammen mit Sheba, kämpft sich durch 18 Verliesebenen mit 192 Räumen, schießt auf Monsterhorden, zerstört ihre Brutstätten und sammelt Schätze. Die Energie schwindet stetig und wird durch Essen oder Gold aufgefüllt; Schriftrollen wirken als Zauber.\n\nEine Diskette. 1 MB RAM, PAL.",
+    "en": "An unofficial remake of the 1986 ZX Spectrum classic Dandy. Thor, joined by Sheba in two-player mode, battles through 18 dungeon floors with 192 rooms, shooting monster hordes, destroying their lairs and collecting treasure. Energy drains steadily and is restored with food or gold; magic scrolls work as spells.\n\nOne disk. 1 MB RAM, PAL."
+  },
+  "images": {
+    "ss": "images/ce/ce1dfcc5ee0b1ec5aeef62789604eb19c62ed366.png",
+    "sstitle": "images/93/93fdbed0de055c49c9a0d1bb98ecb7a8916dae56.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

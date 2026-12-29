@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a1a6d67780a4bf89d38c94e21f04d3d0d1998728",
+  "md5": "ca0cc731311e136ddf944a284b861d16",
+  "crc32": "8fb02905",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "International Karate + (1988)(System 3).adf"
+  ],
+  "title": "International Karate +",
+  "year": "1988",
+  "publisher": "System 3",
+  "developer": "Archer Maclean",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Drei Karatekämpfer stehen gleichzeitig auf der Matte und versuchen, zuerst sechs Punkte zu erreichen. Nach je zwei Runden folgt ein Bonusspiel, in dem Bälle abgewehrt oder Bomben weggetreten werden. Im Hintergrund am Meer tauchen gelegentlich kleine Überraschungen auf.\n\nEine Diskette.\n\nCode: Archer Maclean · Musik: David Lowe nach Rob Hubbard",
+  "texts": {
+    "de": "Drei Karatekämpfer stehen gleichzeitig auf der Matte und versuchen, zuerst sechs Punkte zu erreichen. Nach je zwei Runden folgt ein Bonusspiel, in dem Bälle abgewehrt oder Bomben weggetreten werden. Im Hintergrund am Meer tauchen gelegentlich kleine Überraschungen auf.\n\nEine Diskette.\n\nCode: Archer Maclean · Musik: David Lowe nach Rob Hubbard",
+    "en": "Three karate fighters are on the mat at the same time and try to be the first to score six points. After every two rounds there is a bonus game of deflecting balls or kicking away bombs. Small surprises occasionally appear in the seaside background.\n\nOne disk.\n\nCode: Archer Maclean · Music: David Lowe after Rob Hubbard"
+  },
+  "images": {
+    "ss": "images/7c/7cee097f83ce75166d736a403d7693b197bfa696.png",
+    "sstitle": "images/16/16daaeaaa2f1fd9a117b41f8f49d61956115634a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

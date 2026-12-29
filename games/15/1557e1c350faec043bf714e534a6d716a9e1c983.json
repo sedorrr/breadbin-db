@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1557e1c350faec043bf714e534a6d716a9e1c983",
+  "md5": "c70f10277b2e22063feeed1e3e0906c7",
+  "crc32": "13b1bd4c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Tennis Cup.adf"
+  ],
+  "title": "Tennis Cup",
+  "year": "1989",
+  "publisher": "Loriciel",
+  "developer": "Loriciel",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Tennisspiel mit Einzel und Doppel, Training, Turnier, Davis Cup und Meisterschaft. Gespielt wird auf vier verschiedenen Belägen; der eigene Spieler hat Werte für Aufschlag, Vorhand, Rückhand, Volley und Schmetterball. Gegner lassen sich auswählen oder selbst anlegen.\n\nEine Diskette. Crack von Paranoimia.\n\nProjektleitung: Christophe Gomez · Code: Benoist Aron",
+  "texts": {
+    "de": "Tennisspiel mit Einzel und Doppel, Training, Turnier, Davis Cup und Meisterschaft. Gespielt wird auf vier verschiedenen Belägen; der eigene Spieler hat Werte für Aufschlag, Vorhand, Rückhand, Volley und Schmetterball. Gegner lassen sich auswählen oder selbst anlegen.\n\nEine Diskette. Crack von Paranoimia.\n\nProjektleitung: Christophe Gomez · Code: Benoist Aron",
+    "en": "A tennis game with singles and doubles, training, tournament, Davis Cup and championship. Matches are played on four different surfaces, and the player has ratings for serve, forehand, backhand, volley and smash. Opponents can be chosen or created.\n\nOne disk. Crack by Paranoimia.\n\nProject lead: Christophe Gomez · Code: Benoist Aron"
+  },
+  "images": {
+    "ss": "images/3b/3b2c7fa8098b823560dd455789dbdff31d4e7143.png",
+    "sstitle": "images/4b/4b9e6161acfba4acab3dd96922a69da1241ed793.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "64de2b4ae8c7ed54c300b07aa99098cb9b6a4743",
+  "md5": "0c27bf63c1bbdfe7113a7e505eb94f7a",
+  "crc32": "27c3e190",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Bundesliga Manager.adf"
+  ],
+  "title": "Bundesliga Manager",
+  "year": "1989",
+  "publisher": "Software 2000",
+  "developer": "KRON Simulation Software",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "1-4",
+  "synopsis": "Fußballmanager zur Bundesliga: Man leitet einen Verein, stellt die Mannschaft auf, kauft und verkauft Spieler, kümmert sich um Finanzen, Sponsoren und Stadion und verfolgt die Ergebnisse der Spieltage. Bis zu vier Spieler treten abwechselnd mit eigenen Vereinen gegeneinander an.\n\nEine Diskette. Deutsche Texte.",
+  "texts": {
+    "de": "Fußballmanager zur Bundesliga: Man leitet einen Verein, stellt die Mannschaft auf, kauft und verkauft Spieler, kümmert sich um Finanzen, Sponsoren und Stadion und verfolgt die Ergebnisse der Spieltage. Bis zu vier Spieler treten abwechselnd mit eigenen Vereinen gegeneinander an.\n\nEine Diskette. Deutsche Texte.",
+    "en": "A German football management game about the Bundesliga: the player runs a club, picks the team, buys and sells players, looks after finances, sponsors and the stadium and follows the matchday results. Up to four players take turns managing their own clubs.\n\nOne disk. German text only."
+  },
+  "images": {
+    "sstitle": "images/45/45186c4add03ea80934a7944bdc0e46984faf99b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

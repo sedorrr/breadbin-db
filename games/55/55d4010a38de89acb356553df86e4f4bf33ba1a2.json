@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "55d4010a38de89acb356553df86e4f4bf33ba1a2",
+  "md5": "81a7e3ef36d8559b0930e4192c17b049",
+  "crc32": "f4a5d5b2",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "STALKERS-3.adf"
+  ],
+  "title": "Stalkers",
+  "year": "2026",
+  "publisher": "Mjnurney",
+  "developer": "Mjnurney",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Horrorspiel in 3D: Drake ist allein auf dem Raumschiff Porto, das Taschenlampenlicht reicht nur wenige Meter. Ein blindes, unverwundbares Wesen ortet ihn allein am Geräusch von Schritten und Türen; Lärmköder lenken es ab. Zur Flucht muss man drei Energiezellen finden, die Schleuse öffnen und die Rettungskapsel erreichen.\n\nEine Diskette. Benötigt einen Amiga 1200 (AGA); Steuerung mit Pfeiltasten oder WASD und Joystick-Feuer.",
+  "texts": {
+    "de": "Horrorspiel in 3D: Drake ist allein auf dem Raumschiff Porto, das Taschenlampenlicht reicht nur wenige Meter. Ein blindes, unverwundbares Wesen ortet ihn allein am Geräusch von Schritten und Türen; Lärmköder lenken es ab. Zur Flucht muss man drei Energiezellen finden, die Schleuse öffnen und die Rettungskapsel erreichen.\n\nEine Diskette. Benötigt einen Amiga 1200 (AGA); Steuerung mit Pfeiltasten oder WASD und Joystick-Feuer.",
+    "en": "A 3D horror game: Drake is alone aboard the starship Porto, with light reaching only a few metres. A blind creature that cannot be killed tracks him purely by the sound of footsteps and doors; noise decoys lure it away. To escape, the player must find three power cells, open the hatch and reach the escape pod.\n\nOne disk. Requires an Amiga 1200 (AGA); cursor keys or WASD and joystick fire."
+  },
+  "images": {
+    "ss": "images/cb/cbf0cb5141c55dd20cb6c723dc582d984f3f1244.png",
+    "sstitle": "images/26/26db7235df4f84e086da23e64cc6019190f7ae5e.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

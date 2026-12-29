@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "010b8e5d878a274bf92804aea9e0dc9c992e8e62",
+  "md5": "6db02df792d4d55e5afbb7bd74e23449",
+  "crc32": "7db22ff2",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Blinky's Scary School.adf"
+  ],
+  "title": "Blinky's Scary School",
+  "year": "1990",
+  "publisher": "Zeppelin Games",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Plattformspiel um den kleinen Geist Blinky, Musterschüler der Gruselschule. Er soll ein Schloss von den Geisterabwehren befreien, die ein Geisterjäger dort aufgestellt hat. Dazu läuft und springt er durch die Räume und sucht die richtigen Gegenstände für die nötigen Zaubersprüche.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Energie, keine Kollision und Tasten im Spiel.",
+  "texts": {
+    "de": "Plattformspiel um den kleinen Geist Blinky, Musterschüler der Gruselschule. Er soll ein Schloss von den Geisterabwehren befreien, die ein Geisterjäger dort aufgestellt hat. Dazu läuft und springt er durch die Räume und sucht die richtigen Gegenstände für die nötigen Zaubersprüche.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Energie, keine Kollision und Tasten im Spiel.",
+    "en": "A platform game about the little ghost Blinky, star pupil of the Scary School. He has to rid a castle of the ghost-proof defences set up by a ghostbuster. To do so he runs and jumps through the rooms and looks for the right objects to cast the spells he needs.\n\nOne disk. Flashtro version with trainer: lives, energy, no collision and in-game keys."
+  },
+  "images": {
+    "ss": "images/7f/7ffa95579afaf80ba7ea9cf0466a4d0e8e514222.png",
+    "sstitle": "images/46/466d5a6f207ecc1d8524b89b4383cd900d92a0b4.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b946a0330d30785338a5a6bd79dae702bb9a8c63",
+  "md5": "cd7b7529988fc768729ce8dd623939ab",
+  "crc32": "34662070",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Tutankham.adf"
+  ],
+  "title": "Tutankham",
+  "year": "2026",
+  "publisher": "LC-Games",
+  "developer": "LC-Games",
+  "genres": [
+    "Action / Labyrinth",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten Tutankham. Ein Forscher plündert das Grab des Pharaos, sammelt Schlüssel und Schätze und wehrt Schlangen, Fledermäuse, Drachen und andere Wesen ab. Geschossen wird nur nach links und rechts, dazu gibt es je Leben eine Blitzbombe. Warpzonen führen quer durch die Labyrinthe; vier Schwierigkeitsstufen stehen zur Wahl.\n\nEine Diskette. Läuft mit 512 KB Chip-RAM.",
+  "texts": {
+    "de": "Umsetzung des Automaten Tutankham. Ein Forscher plündert das Grab des Pharaos, sammelt Schlüssel und Schätze und wehrt Schlangen, Fledermäuse, Drachen und andere Wesen ab. Geschossen wird nur nach links und rechts, dazu gibt es je Leben eine Blitzbombe. Warpzonen führen quer durch die Labyrinthe; vier Schwierigkeitsstufen stehen zur Wahl.\n\nEine Diskette. Läuft mit 512 KB Chip-RAM.",
+    "en": "A conversion of the arcade game Tutankham. An explorer robs the pharaoh's tomb, collects keys and treasures and fights off snakes, bats, dragons and other creatures. Shooting is possible only to the left and right, plus one flash bomb per life. Warp zones connect parts of the mazes, and there are four difficulty levels.\n\nOne disk. Runs with 512 KB chip RAM."
+  },
+  "images": {
+    "ss": "images/45/458eb214382b7eee8c84a70396608b1323a36c07.png",
+    "sstitle": "images/0f/0f1e010f37224872185f862aab7236648cf27752.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

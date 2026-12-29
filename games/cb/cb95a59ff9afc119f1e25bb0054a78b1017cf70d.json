@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "cb95a59ff9afc119f1e25bb0054a78b1017cf70d",
+  "md5": "a5a8cb19c3b6ad593c3b99adf6c24304",
+  "crc32": "76bf6cbc",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Rampart.adf"
+  ],
+  "title": "Rampart",
+  "year": "1992",
+  "publisher": "Domark",
+  "developer": "The Kremlin",
+  "genres": [
+    "Strategie",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten von Atari Games. Abwechselnd stellt man Kanonen auf, beschießt Schiffe oder die gegnerische Burg und flickt dann die zerschossenen Mauern mit puzzleartigen Bausteinen unter Zeitdruck. Wer keine Burg mehr geschlossen bekommt, verliert. Zwei Spieler können gegeneinander antreten.\n\nEine Diskette.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Atari Games. Abwechselnd stellt man Kanonen auf, beschießt Schiffe oder die gegnerische Burg und flickt dann die zerschossenen Mauern mit puzzleartigen Bausteinen unter Zeitdruck. Wer keine Burg mehr geschlossen bekommt, verliert. Zwei Spieler können gegeneinander antreten.\n\nEine Diskette.",
+    "en": "A conversion of the Atari Games arcade title. The player places cannons, bombards ships or the rival castle and then patches up the damaged walls with puzzle-like pieces against the clock. Whoever cannot enclose a castle any more loses. Two players can fight each other.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/a2/a2fa2107a702015008831cbc50bd9c9c4fdbc98c.png",
+    "sstitle": "images/7f/7fcd59c4343dcb89871a128851b367aa8aa63051.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "cc00a7a8b5559f805a1a1838f354f42d8a0a5aed",
+  "md5": "ca53750546b3bd46ab90c5e4bfcb50ea",
+  "crc32": "00e3a14f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Kengi.adf"
+  ],
+  "title": "Kengi",
+  "year": "1991",
+  "publisher": "Software 2000",
+  "developer": "Logik Design",
+  "genres": [
+    "Brettspiele",
+    "Denkspiel"
+  ],
+  "players": "1-2",
+  "synopsis": "Variante von Othello, in der kleine Außerirdische die Spielsteine ersetzen. Abwechselnd werden sie gesetzt, und eingeschlossene gegnerische Figuren wechseln die Seite. Statt eines Bretts gibt es fünf, zwischen denen umgeschaltet wird. Gespielt wird in drei Schwierigkeitsstufen gegen den Computer oder zu zweit, auf Wunsch mit Zeitbegrenzung.\n\nEine Diskette. Crack von Skid Row.",
+  "texts": {
+    "de": "Variante von Othello, in der kleine Außerirdische die Spielsteine ersetzen. Abwechselnd werden sie gesetzt, und eingeschlossene gegnerische Figuren wechseln die Seite. Statt eines Bretts gibt es fünf, zwischen denen umgeschaltet wird. Gespielt wird in drei Schwierigkeitsstufen gegen den Computer oder zu zweit, auf Wunsch mit Zeitbegrenzung.\n\nEine Diskette. Crack von Skid Row.",
+    "en": "A variant of Othello with little aliens in place of the discs. Players place them in turn, and enclosed opposing figures change sides. Instead of one board there are five, which can be switched between. It is played against the computer at three difficulty levels or by two people, optionally with a time limit.\n\nOne disk. Crack by Skid Row."
+  },
+  "images": {
+    "ss": "images/59/593fc92b6181d5a5718393f187605094285af5be.png",
+    "sstitle": "images/9d/9d9357f56d25c7179bd6cb7ae7ceead6fde136b9.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

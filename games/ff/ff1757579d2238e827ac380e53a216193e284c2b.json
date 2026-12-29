@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ff1757579d2238e827ac380e53a216193e284c2b",
+  "md5": "2d4db9080858ef8e60fdc5cb9b08de94",
+  "crc32": "1465646f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Buggy Boy.adf"
+  ],
+  "title": "Buggy Boy",
+  "year": "1988",
+  "publisher": "Elite Systems",
+  "developer": "Elite Systems",
+  "genres": [
+    "Rennen",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Mit dem Strandbuggy fährt man fünf Strecken gegen die Uhr: den Rundkurs Offroad sowie Nord, Süd, Ost und West. Tore und Fahnen bringen Punkte, über Baumstämme springt der Wagen, und an anderen Hindernissen kippt er auf zwei Räder. Umsetzung des Automaten von Tatsumi.\n\nEine Diskette.",
+  "texts": {
+    "de": "Mit dem Strandbuggy fährt man fünf Strecken gegen die Uhr: den Rundkurs Offroad sowie Nord, Süd, Ost und West. Tore und Fahnen bringen Punkte, über Baumstämme springt der Wagen, und an anderen Hindernissen kippt er auf zwei Räder. Umsetzung des Automaten von Tatsumi.\n\nEine Diskette.",
+    "en": "In a beach buggy you drive five courses against the clock: the Offroad circuit plus North, South, East and West. Gates and flags score points, logs make the car jump, and other obstacles tip it onto two wheels. Conversion of the Tatsumi arcade game.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/0a/0ac94faa420dea868121a902a4c38e77158d4fb0.png",
+    "sstitle": "images/e4/e4e1c74bb225db09f6de1c2918152239c7018150.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

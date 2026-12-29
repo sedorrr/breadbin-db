@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "5e38c34f9186f121e6afceabd58909d49589dc57",
+  "md5": "af6ee321a1aac8861011124f6715ab2b",
+  "crc32": "ea650804",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Block Out (1989)(Rainbow Arts)[cr Doctor].adf"
+  ],
+  "title": "Block Out",
+  "year": "1990",
+  "publisher": "Rainbow Arts",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Dreidimensionale Variante von Tetris. Man blickt von oben in einen Schacht, dreht die fallenden Körper um alle drei Achsen und setzt sie so ab, dass eine ganze Schicht gefüllt wird und verschwindet. Größe des Schachts und Art der Steine sind einstellbar.\n\nEine Diskette.",
+  "texts": {
+    "de": "Dreidimensionale Variante von Tetris. Man blickt von oben in einen Schacht, dreht die fallenden Körper um alle drei Achsen und setzt sie so ab, dass eine ganze Schicht gefüllt wird und verschwindet. Größe des Schachts und Art der Steine sind einstellbar.\n\nEine Diskette.",
+    "en": "A three-dimensional take on Tetris. Looking down into a pit, the player rotates the falling shapes around all three axes and places them so that a complete layer is filled and vanishes. The size of the pit and the set of pieces can be adjusted.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/28/281fe6c2c6a8cde0ba1f01b9f487d578344eb0c6.png",
+    "sstitle": "images/37/373eba1f335bd674b866eb96cdb25f93972f9a77.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "bfcc71923af9039099f34fe83ccd410618f33d27",
+  "md5": "6477c5da5df8c416d0292495ef3002a0",
+  "crc32": "aa9bb8cf",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Risk - The World Conquest Game.adf"
+  ],
+  "title": "Risk – The World Conquest Game",
+  "year": "1989",
+  "publisher": "Leisure Genius",
+  "genres": [
+    "Brettspiele",
+    "Strategie"
+  ],
+  "players": "1-6",
+  "synopsis": "Umsetzung des Brettspiels Risiko: Bis zu sechs Spieler verteilen Armeen auf einer Weltkarte, greifen Nachbargebiete an und versuchen, die Herrschaft über die Welt zu erringen. Kämpfe werden wie in der Vorlage ausgewürfelt. Die Mitspieler sind nacheinander am Zug und steuern das Geschehen über Menüs auf der Karte.\n\nEine Diskette.",
+  "texts": {
+    "de": "Umsetzung des Brettspiels Risiko: Bis zu sechs Spieler verteilen Armeen auf einer Weltkarte, greifen Nachbargebiete an und versuchen, die Herrschaft über die Welt zu erringen. Kämpfe werden wie in der Vorlage ausgewürfelt. Die Mitspieler sind nacheinander am Zug und steuern das Geschehen über Menüs auf der Karte.\n\nEine Diskette.",
+    "en": "A conversion of the board game Risk: up to six players place armies on a world map, attack neighbouring territories and try to gain control of the world. As in the original, battles are decided by dice. Players take their turns one after another and control the game through menus on the map.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/5d/5d271176a768113d08d22d9e439a8f2f31f04bdf.png",
+    "sstitle": "images/5a/5a2772af2d5126f0dbc58fa7f21351bf4e370fc8.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

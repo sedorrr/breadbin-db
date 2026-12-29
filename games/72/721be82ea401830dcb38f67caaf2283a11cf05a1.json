@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "721be82ea401830dcb38f67caaf2283a11cf05a1",
+  "md5": "52eb829e24ce3a24a1a75e95425e33bc",
+  "crc32": "8ccc38c9",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Warhead.adf"
+  ],
+  "title": "Warhead",
+  "year": "1989",
+  "publisher": "MPH",
+  "developer": "Glyn Williams",
+  "genres": [
+    "Simulation",
+    "Shoot'em Up"
+  ],
+  "synopsis": "Weltraumsimulation um den Krieg gegen insektenartige Außerirdische vom Sirius, die im Jahr 2045 ein Drittel der Menschheit ausgelöscht haben. Als Pilot des Raumschiffs FOE-57 startet man von der Basis SolBase zu aufeinander aufbauenden Einsätzen: Gegner zerstören, eigene Einheiten schützen oder Rettungsflüge. Zur Ausrüstung gehören Autopilot, Minen, Raketen und mehrere Ansichten.\n\nEine Diskette. Das Schiff wird mit der Maus gesteuert, weitere Funktionen liegen auf der Tastatur. Crack von Paranoimia.\n\nCode: Glyn Williams",
+  "texts": {
+    "de": "Weltraumsimulation um den Krieg gegen insektenartige Außerirdische vom Sirius, die im Jahr 2045 ein Drittel der Menschheit ausgelöscht haben. Als Pilot des Raumschiffs FOE-57 startet man von der Basis SolBase zu aufeinander aufbauenden Einsätzen: Gegner zerstören, eigene Einheiten schützen oder Rettungsflüge. Zur Ausrüstung gehören Autopilot, Minen, Raketen und mehrere Ansichten.\n\nEine Diskette. Das Schiff wird mit der Maus gesteuert, weitere Funktionen liegen auf der Tastatur. Crack von Paranoimia.\n\nCode: Glyn Williams",
+    "en": "A space simulation about the war against insect-like aliens from Sirius who wiped out a third of humanity in 2045. As pilot of the FOE-57 spacecraft, the player sets out from SolBase on successive missions: destroying enemies, protecting friendly forces or flying rescues. The equipment includes an autopilot, mines, missiles and several viewpoints.\n\nOne disk. The ship is steered with the mouse; further functions are on the keyboard. Crack by Paranoimia.\n\nCode: Glyn Williams"
+  },
+  "images": {
+    "ss": "images/71/71c93dd4209d3083ff95ac9361c336f1866f352b.png",
+    "sstitle": "images/5d/5dfd46f37d71e868cae7f3eeb2d556dae36f2f4f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

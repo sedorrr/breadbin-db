@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3a41fb9082761c627ce386186d4348f32cc13d8e",
+  "md5": "d2ab875790215b41560009614357539f",
+  "crc32": "afbd579d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Star Wars.adf"
+  ],
+  "title": "Star Wars",
+  "year": "1988",
+  "publisher": "Domark",
+  "developer": "Vector Grafix",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten von Atari in Vektorgrafik. Aus dem Cockpit eines X-Wing bekämpft man TIE-Jäger, fliegt über die Oberfläche des Todessterns und schließlich durch den Graben, um den Reaktorschacht zu treffen. Ein Schild fängt nur eine begrenzte Zahl von Treffern ab.\n\nEine Diskette. Crack von Ela Team.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Atari in Vektorgrafik. Aus dem Cockpit eines X-Wing bekämpft man TIE-Jäger, fliegt über die Oberfläche des Todessterns und schließlich durch den Graben, um den Reaktorschacht zu treffen. Ein Schild fängt nur eine begrenzte Zahl von Treffern ab.\n\nEine Diskette. Crack von Ela Team.",
+    "en": "A conversion of Atari's vector graphics arcade game. From the cockpit of an X-wing the player fights TIE fighters, flies across the surface of the Death Star and finally down the trench to hit the exhaust port. The shield only absorbs a limited number of hits.\n\nOne disk. Crack by Ela Team."
+  },
+  "images": {
+    "ss": "images/a9/a995a6382ec169421a1f452a2a06ea8bdba4ebb6.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

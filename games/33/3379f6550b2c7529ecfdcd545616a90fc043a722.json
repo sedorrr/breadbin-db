@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3379f6550b2c7529ecfdcd545616a90fc043a722",
+  "md5": "1a4cf39c3b9494a380d4b030677f1381",
+  "crc32": "51e4da13",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "stoned.adf"
+  ],
+  "title": "Stoned",
+  "year": "2026",
+  "publisher": "roommush",
+  "developer": "Mushroom",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1-2",
+  "synopsis": "Steinduell auf zwei Feldern, angeregt von „Dossun Ganseki Battle“: Drei oder mehr gleiche Symbole in einer Reihe zerspringen, Kettenreaktionen schicken Schutt zum Gegner. Die Symbole greifen an, heilen oder stärken. Es gibt einen Story-Modus und ein Duell zu zweit mit zehn Figuren.\n\nEine Diskette. 1 MB RAM (512 KB Chip plus 512 KB Slow).\n\nCode: Mushroom · Musik: Virgill",
+  "texts": {
+    "de": "Steinduell auf zwei Feldern, angeregt von „Dossun Ganseki Battle“: Drei oder mehr gleiche Symbole in einer Reihe zerspringen, Kettenreaktionen schicken Schutt zum Gegner. Die Symbole greifen an, heilen oder stärken. Es gibt einen Story-Modus und ein Duell zu zweit mit zehn Figuren.\n\nEine Diskette. 1 MB RAM (512 KB Chip plus 512 KB Slow).\n\nCode: Mushroom · Musik: Virgill",
+    "en": "A stone-stacking duel on two fields, inspired by “Dossun Ganseki Battle”: three or more matching symbols in a line shatter and chains drop rubble on the opponent. Symbols attack, heal or boost. There are a story mode and a two-player versus mode with ten characters.\n\nOne disk. 1 MB of RAM (512 KB chip plus 512 KB slow).\n\nCode: Mushroom · Music: Virgill"
+  },
+  "images": {
+    "ss": "images/53/53e07812ea05141647b642076cb89ae5a7f35136.png",
+    "sstitle": "images/a1/a1c5c5c2b0a969aad221866a6a6a836b8f797829.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

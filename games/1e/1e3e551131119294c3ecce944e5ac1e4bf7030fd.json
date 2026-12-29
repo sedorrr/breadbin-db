@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1e3e551131119294c3ecce944e5ac1e4bf7030fd",
+  "md5": "c2c9a6e8f657e85b7f8879a2d5c37c4c",
+  "crc32": "ab6c9ba0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Vaxine.adf"
+  ],
+  "title": "Vaxine",
+  "year": "1990",
+  "publisher": "U.S. Gold",
+  "developer": "The Assembly Line",
+  "genres": [
+    "Shooter",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Actionspiel aus der Ich-Sicht im Inneren eines Körpers. Auf einem in sich geschlossenen Spielfeld schützt man die eigenen Basiszellen, indem man farbige Antikörper auf die Eindringlinge schleudert, deren Farbe getroffen werden muss, bevor sie sich zu Gruppen verbinden.\n\nEine Diskette. Crack von Skid Row.",
+  "texts": {
+    "de": "Actionspiel aus der Ich-Sicht im Inneren eines Körpers. Auf einem in sich geschlossenen Spielfeld schützt man die eigenen Basiszellen, indem man farbige Antikörper auf die Eindringlinge schleudert, deren Farbe getroffen werden muss, bevor sie sich zu Gruppen verbinden.\n\nEine Diskette. Crack von Skid Row.",
+    "en": "A first-person action game set inside a body. On a wrap-around playfield, the player protects base cells by lobbing coloured antibodies at invaders, matching their colours before they can bond into groups.\n\nOne disk. Crack by Skid Row."
+  },
+  "images": {
+    "sstitle": "images/84/84d605d5d7b02a4c58b95f7d3642019969f8acf9.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a02b1580ece02f2f7832c463fe7d38939f80b89c",
+  "md5": "2d9199184aafd33364e772411beb52bc",
+  "crc32": "f90c2b80",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Gem'X.adf"
+  ],
+  "title": "Gem'X",
+  "year": "1991",
+  "publisher": "Demonware",
+  "developer": "Kaiko",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Links und rechts liegen Felder mit farbigen Edelsteinen; das linke soll am Ende aussehen wie das rechte. Ein Klick senkt die Farbstufe des gewählten Steins um zwei und die der Nachbarn um eine Stufe, und das unter Zeitdruck. Zwischen den Runden erscheinen Bilder im Stil japanischer Comics.\n\nEine Diskette. Fassung von G.I.N. mit Trainer: Zeit, Auswahlzeit und leichter Modus. Braucht 1 MB Fast-RAM oder 2 MB Chip-RAM.\n\nEntwurf: Torsten Lamparter, Peter Thierolf · Grafik: Frank Matzke · Musik: Chris Hülsbeck",
+  "texts": {
+    "de": "Links und rechts liegen Felder mit farbigen Edelsteinen; das linke soll am Ende aussehen wie das rechte. Ein Klick senkt die Farbstufe des gewählten Steins um zwei und die der Nachbarn um eine Stufe, und das unter Zeitdruck. Zwischen den Runden erscheinen Bilder im Stil japanischer Comics.\n\nEine Diskette. Fassung von G.I.N. mit Trainer: Zeit, Auswahlzeit und leichter Modus. Braucht 1 MB Fast-RAM oder 2 MB Chip-RAM.\n\nEntwurf: Torsten Lamparter, Peter Thierolf · Grafik: Frank Matzke · Musik: Chris Hülsbeck",
+    "en": "On the left and right are fields of coloured gems; in the end the left one has to look like the right one. A click lowers the colour value of the chosen gem by two levels and that of its neighbours by one, all against the clock. Pictures in the style of Japanese comics appear between rounds.\n\nOne disk. G.I.N. version with trainer: time, selection time and easy mode. Needs 1 MB of Fast RAM or 2 MB of Chip RAM.\n\nDesign: Torsten Lamparter, Peter Thierolf · Graphics: Frank Matzke · Music: Chris Hülsbeck"
+  },
+  "images": {
+    "ss": "images/25/259a8823181a29ac96b72081580a825c5ee9e871.png",
+    "sstitle": "images/56/56bd9a610df78abcbdb2152116594c4e2d0c3518.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

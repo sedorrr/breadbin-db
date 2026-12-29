@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "67307c45fd5c9b9100c843720bed09a67077b5fd",
+  "md5": "1b3d726d4bcef69c139869ceba21a369",
+  "crc32": "9fd2f626",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Mr Do! Run Run.adf"
+  ],
+  "title": "Mr. Do! Run Run",
+  "year": "1990",
+  "publisher": "Electrocoin",
+  "genres": [
+    "Arcade",
+    "Action / Labyrinth"
+  ],
+  "synopsis": "Umsetzung des Automaten Do! Run Run von Universal aus der Mr.-Do!-Reihe. Der Clown läuft über ein Feld voller Punkte und zieht dabei eine Linie; umschlossene Flächen bringen Punkte ein. Gegen die Verfolger helfen ein geworfener Ball und rollende Stämme, und wer alle Buchstaben von EXTRA sammelt, erhält ein Zusatzleben.\n\nEine Diskette. Crack von Fairlight.\n\nCode: Martin J. Bysh · Grafik: Gary P. Felix · Musik: Wally Beben",
+  "texts": {
+    "de": "Umsetzung des Automaten Do! Run Run von Universal aus der Mr.-Do!-Reihe. Der Clown läuft über ein Feld voller Punkte und zieht dabei eine Linie; umschlossene Flächen bringen Punkte ein. Gegen die Verfolger helfen ein geworfener Ball und rollende Stämme, und wer alle Buchstaben von EXTRA sammelt, erhält ein Zusatzleben.\n\nEine Diskette. Crack von Fairlight.\n\nCode: Martin J. Bysh · Grafik: Gary P. Felix · Musik: Wally Beben",
+    "en": "A conversion of Universal's arcade game Do! Run Run from the Mr. Do! series. The clown runs across a field of dots, drawing a line as he goes, and enclosed areas score points. A thrown ball and rolling logs help against the pursuers, and collecting all the letters of EXTRA earns an extra life.\n\nOne disk. Crack by Fairlight.\n\nCode: Martin J. Bysh · Graphics: Gary P. Felix · Music: Wally Beben"
+  },
+  "images": {
+    "ss": "images/f6/f6627b0adb552cb0a1c5c06cf51d37bebc3b7d07.png",
+    "sstitle": "images/c4/c42eaff3768c1ef9fd23a254f5ef1dff3891507e.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

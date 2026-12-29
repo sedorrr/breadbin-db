@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "595250f027275c6c902581a6ae7a64e14dc4f977",
+  "md5": "795e8cff66207e59832dcb37a0671237",
+  "crc32": "b867302a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Nebulus.adf"
+  ],
+  "title": "Nebulus",
+  "year": "1988",
+  "publisher": "Hewson Consultants",
+  "developer": "John M. Phillips",
+  "genres": [
+    "Plattform",
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine kleine grüne Figur klettert an runden Türmen im Meer nach oben. Beim Laufen dreht sich der ganze Turm mit, was einen räumlichen Eindruck erzeugt. Aufzüge, Türen und Gegner bestimmen den richtigen Weg. In den USA hieß das Spiel Tower Toppler.\n\nEine Diskette.\n\nCode und Musik: John M. Phillips",
+  "texts": {
+    "de": "Eine kleine grüne Figur klettert an runden Türmen im Meer nach oben. Beim Laufen dreht sich der ganze Turm mit, was einen räumlichen Eindruck erzeugt. Aufzüge, Türen und Gegner bestimmen den richtigen Weg. In den USA hieß das Spiel Tower Toppler.\n\nEine Diskette.\n\nCode und Musik: John M. Phillips",
+    "en": "A small green creature climbs round towers standing in the sea. The whole tower turns as it walks, giving an impression of depth. Lifts, doors and enemies determine the right way up. In the USA the game was called Tower Toppler.\n\nOne disk.\n\nCode and music: John M. Phillips"
+  },
+  "images": {
+    "ss": "images/f6/f6e0882277294622f21befe20ec330f859108c4f.png",
+    "sstitle": "images/aa/aa5356e241c8d04a4d573d17dc28d8360eeed04b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "487843c8da73751ac18ea2cb452e0194bae07a58",
+  "md5": "bf4f266ea2f2242873e4f233169fa14f",
+  "crc32": "307090d5",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Powerdrome.adf"
+  ],
+  "title": "Powerdrome",
+  "year": "1989",
+  "publisher": "Electronic Arts",
+  "developer": "Michael Powell",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1-2",
+  "synopsis": "Futuristisches Rennspiel aus dem Cockpit: In kleinen Düsenfliegern rast man durch röhrenartige Strecken mit Schikanen, Tunneln und Toren. Sechs Kurse stehen zur Wahl, gefahren wird gegen fünf Computergegner oder über Datenkabel zu zweit.\n\nEine Diskette. Zwei Spieler benötigen zwei verbundene Rechner. Crack von Quartex.\n\nCode: Michael Powell",
+  "texts": {
+    "de": "Futuristisches Rennspiel aus dem Cockpit: In kleinen Düsenfliegern rast man durch röhrenartige Strecken mit Schikanen, Tunneln und Toren. Sechs Kurse stehen zur Wahl, gefahren wird gegen fünf Computergegner oder über Datenkabel zu zweit.\n\nEine Diskette. Zwei Spieler benötigen zwei verbundene Rechner. Crack von Quartex.\n\nCode: Michael Powell",
+    "en": "A futuristic racing game seen from the cockpit: small jet craft speed along tube-like tracks with chicanes, tunnels and gates. There are six circuits, raced against five computer opponents or by two players linked with a data cable.\n\nOne disk. Two-player games need two linked computers. Crack by Quartex.\n\nCode: Michael Powell"
+  },
+  "images": {
+    "ss": "images/13/13fbc579d60efe4f692a5c755167a63783258612.png",
+    "sstitle": "images/75/75f643bc0801e228104de5bb7e5cb1da528e1399.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

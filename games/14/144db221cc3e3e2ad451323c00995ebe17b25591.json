@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "144db221cc3e3e2ad451323c00995ebe17b25591",
+  "md5": "c2a640b71b26b3889af805e1535caf51",
+  "crc32": "bb16452a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Skweek.adf"
+  ],
+  "title": "Skweek",
+  "year": "1989",
+  "publisher": "Loriciels",
+  "developer": "Loriciels",
+  "genres": [
+    "Geschicklichkeit",
+    "Action / Labyrinth"
+  ],
+  "players": "1-2",
+  "synopsis": "Das pelzige Wesen Skweek muss in jedem Level alle Bodenfelder einfärben, indem es darüberläuft. Monster und Sonderfelder wie Eis, Pfeile oder brüchiger Boden erschweren den Weg, während die Zeit abläuft. Zahlreiche Extras können eingesammelt werden; zwei Spieler wechseln sich ab.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Zeit, keine Kollision und Tasten im Spiel.",
+  "texts": {
+    "de": "Das pelzige Wesen Skweek muss in jedem Level alle Bodenfelder einfärben, indem es darüberläuft. Monster und Sonderfelder wie Eis, Pfeile oder brüchiger Boden erschweren den Weg, während die Zeit abläuft. Zahlreiche Extras können eingesammelt werden; zwei Spieler wechseln sich ab.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Zeit, keine Kollision und Tasten im Spiel.",
+    "en": "The furry creature Skweek has to recolour every floor tile in each level by walking over it. Monsters and special tiles such as ice, arrows or crumbling floor get in the way while time runs out. Numerous extras can be collected; two players take turns.\n\nOne disk. Flashtro version with trainer: lives, time, no collision and in-game keys."
+  },
+  "images": {
+    "ss": "images/ca/ca2bd16d633a2f5c6785dbe09680da84d3bbe0d3.png",
+    "sstitle": "images/6d/6dc32049ec248b432a4a531756af8a9e5a4fb1af.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

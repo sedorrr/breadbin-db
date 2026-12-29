@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "66b299e1d37ab5024b933d90afe053771daa726c",
+  "md5": "5b8c6c4cfc3a13d36bc04c2c70326562",
+  "crc32": "605c4d59",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "R-Type II.adf"
+  ],
+  "title": "R-Type II",
+  "year": "1991",
+  "publisher": "Activision",
+  "developer": "Arc Developments",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Mit dem verbesserten Raumschiff R-9C geht es erneut gegen das Bydo-Imperium. Die Kugel „Force“ lässt sich vorn oder hinten andocken, der Schuss des Schiffs aufladen. Umsetzung des Automaten von Irem; die Waffen, die dort neu hinzukamen, fehlen in der Amiga-Fassung.\n\nEine Diskette. Crack von Legend und Skid Row, Fehlerkorrektur von Ministry.\n\nGrafik: Jon Harrison",
+  "texts": {
+    "de": "Mit dem verbesserten Raumschiff R-9C geht es erneut gegen das Bydo-Imperium. Die Kugel „Force“ lässt sich vorn oder hinten andocken, der Schuss des Schiffs aufladen. Umsetzung des Automaten von Irem; die Waffen, die dort neu hinzukamen, fehlen in der Amiga-Fassung.\n\nEine Diskette. Crack von Legend und Skid Row, Fehlerkorrektur von Ministry.\n\nGrafik: Jon Harrison",
+    "en": "The improved R-9C spaceship once again takes on the Bydo Empire. The “Force” orb can be docked at the front or rear, and the shot of the ship can be charged. Conversion of the Irem arcade game; the weapons that were new there are missing from the Amiga version.\n\nOne disk. Crack by Legend and Skid Row, bug fix by Ministry.\n\nGraphics: Jon Harrison"
+  },
+  "images": {
+    "ss": "images/29/290eddf866ef5a6d258adcf5b524c32eda60e2b7.png",
+    "sstitle": "images/3a/3a0101cc796e6584b4fddd610a3b17e48847de65.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

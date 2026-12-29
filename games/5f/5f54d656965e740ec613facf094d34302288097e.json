@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5f54d656965e740ec613facf094d34302288097e",
+  "md5": "0c29373348f303ea45a585090779a8f4",
+  "crc32": "57ef7f96",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "3D_MAZE_AMIGA_v02.adf"
+  ],
+  "title": "3D Maze",
+  "year": "2026",
+  "publisher": "GalaMoon Retrogaming",
+  "developer": "GalaMoon Retrogaming",
+  "genres": [
+    "Puzzle",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "In Ich-Perspektive sucht man ein verstecktes Ziel in einem Labyrinth mit texturierten Steinwänden und gefliestem Boden. Das Spiel nach dem Vorbild von 3D Maze für den Oric (1983) erzeugt jedes Mal ein neues Labyrinth, erst 6 × 6, dann 8 × 8 Felder, und zählt die Züge.\n\nEine Diskette. Steuerung über die Tastatur (A/D oder Pfeiltasten, Leertaste).",
+  "texts": {
+    "de": "In Ich-Perspektive sucht man ein verstecktes Ziel in einem Labyrinth mit texturierten Steinwänden und gefliestem Boden. Das Spiel nach dem Vorbild von 3D Maze für den Oric (1983) erzeugt jedes Mal ein neues Labyrinth, erst 6 × 6, dann 8 × 8 Felder, und zählt die Züge.\n\nEine Diskette. Steuerung über die Tastatur (A/D oder Pfeiltasten, Leertaste).",
+    "en": "Seen in first person, the player searches for a hidden target in a maze with textured stone walls and tiled floors. Inspired by 3D Maze on the Oric (1983), it generates a new maze each time, first 6 × 6 and then 8 × 8 cells, and counts the moves.\n\nOne disk. Keyboard control (A/D or arrow keys, space)."
+  },
+  "images": {
+    "ss": "images/bb/bb37653ee9fa1cee2fd28ceff5746f7512021b29.png",
+    "sstitle": "images/5f/5fdfc4bcc8bbb9e4ea276e72333ade56c8cba485.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

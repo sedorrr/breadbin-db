@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "5068280427ecf655cb7725b62f35d1522b693e49",
+  "md5": "aa4ef5a7bbe4d6cc4b2d08480fdcacd1",
+  "crc32": "437a1054",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "trench_fire_2026.adf"
+  ],
+  "title": "Trench Fire 2026",
+  "year": "2026",
+  "publisher": "Wietje",
+  "developer": "Wietje",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Arcade-Shooter mit dem Ziel, durch einen Graben zu fliegen und einen feindlichen Reaktor zu sprengen. Drei Levelarten wechseln sich ab: Graben, Reaktorkern mit rotierenden Schilden und Trümmerfeld. Extras sind Schnellfeuer, schwerer Laser und Energieschild. Zu zweit fliegen beide in eigenen Fenstern durch denselben Graben.\n\nEine Diskette. Benötigt einen AGA-Amiga (A1200/A4000) mit 2 MB Chip-RAM; Englisch oder Niederländisch.",
+  "texts": {
+    "de": "Arcade-Shooter mit dem Ziel, durch einen Graben zu fliegen und einen feindlichen Reaktor zu sprengen. Drei Levelarten wechseln sich ab: Graben, Reaktorkern mit rotierenden Schilden und Trümmerfeld. Extras sind Schnellfeuer, schwerer Laser und Energieschild. Zu zweit fliegen beide in eigenen Fenstern durch denselben Graben.\n\nEine Diskette. Benötigt einen AGA-Amiga (A1200/A4000) mit 2 MB Chip-RAM; Englisch oder Niederländisch.",
+    "en": "An arcade shooter in which the goal is to fly down a trench and blow up an enemy reactor. Three kinds of level alternate: the trench, the reactor core with spinning shields and a debris field. Upgrades include rapid fire, a heavy laser and an energy shield. Two players fly the same trench, each in their own window.\n\nOne disk. Requires an AGA Amiga (A1200/A4000) with 2 MB chip RAM; English or Dutch."
+  },
+  "images": {
+    "ss": "images/8f/8f212f4b0bfb6beda12699d16918abe7438dbcc0.png",
+    "sstitle": "images/81/81b622d6e4344bfe4079afaa63b679e215a805e2.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

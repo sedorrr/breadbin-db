@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "12f46b5537e2a4e39933617bb3e1a675e20b5c07",
+  "md5": "08e300fb57a22fce74476a569ac63d13",
+  "crc32": "6efe9394",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Xenon.adf"
+  ],
+  "title": "Xenon",
+  "year": "1988",
+  "publisher": "Melbourne House",
+  "developer": "The Bitmap Brothers",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1-2",
+  "synopsis": "Im ersten Spiel der Bitmap Brothers steuert man den Raumpiloten Darrian durch senkrecht scrollende Abschnitte. Das Fahrzeug lässt sich jederzeit zwischen Bodenpanzer und Fluggerät umwandeln. Kapseln bringen Treibstoff, Schild und zusätzliche Waffen.\n\nEine Diskette. Crack von Kent Team und Bamiga Sector One, wahlweise mit Trainer.",
+  "texts": {
+    "de": "Im ersten Spiel der Bitmap Brothers steuert man den Raumpiloten Darrian durch senkrecht scrollende Abschnitte. Das Fahrzeug lässt sich jederzeit zwischen Bodenpanzer und Fluggerät umwandeln. Kapseln bringen Treibstoff, Schild und zusätzliche Waffen.\n\nEine Diskette. Crack von Kent Team und Bamiga Sector One, wahlweise mit Trainer.",
+    "en": "In the first game by the Bitmap Brothers you guide the space pilot Darrian through vertically scrolling sections. The craft can switch between ground tank and flying ship at any time. Canisters provide fuel, shields and additional weapons.\n\nOne disk. Crack by Kent Team and Bamiga Sector One, with optional trainer."
+  },
+  "images": {
+    "ss": "images/30/30e9fd6a61f7498a32d452854b4c52ddae7499b4.png",
+    "sstitle": "images/e3/e3068a74cbf850ac748f63970ddca837bffc6623.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

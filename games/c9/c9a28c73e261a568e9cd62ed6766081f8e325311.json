@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c9a28c73e261a568e9cd62ed6766081f8e325311",
+  "md5": "cfe49f997d5995fe831981b831e4ec5b",
+  "crc32": "191a0811",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Subbuteo - The Computer Game.adf"
+  ],
+  "title": "Subbuteo: The Computer Game",
+  "year": "1990",
+  "publisher": "Electronic Zoo",
+  "developer": "Goliath Games, Teque",
+  "genres": [
+    "Sport",
+    "Brettspiele"
+  ],
+  "players": "1-8",
+  "synopsis": "Computerfassung des Tischfußballspiels Subbuteo, bei dem kleine Spielfiguren mit dem Finger geschnippt werden. Man wählt eine Figur, bestimmt Richtung und Stärke des Stoßes und versucht, den Ball nach den Regeln der Vorlage ins gegnerische Tor zu bringen.\n\nEine Diskette. Crack von Skid Row und Valhalla.",
+  "texts": {
+    "de": "Computerfassung des Tischfußballspiels Subbuteo, bei dem kleine Spielfiguren mit dem Finger geschnippt werden. Man wählt eine Figur, bestimmt Richtung und Stärke des Stoßes und versucht, den Ball nach den Regeln der Vorlage ins gegnerische Tor zu bringen.\n\nEine Diskette. Crack von Skid Row und Valhalla.",
+    "en": "A computer version of the tabletop football game in which players flick miniature figures. The player picks a figure, sets the direction and strength of the flick and tries to get the ball into the opponent's goal following the rules of the original.\n\nOne disk. Crack by Skid Row and Valhalla."
+  },
+  "images": {
+    "ss": "images/55/55e3bf40ac46249991e4bc703044de5eab8e8c0f.png",
+    "sstitle": "images/79/79951dbec31481199665311ac7d6c16536f7497a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "79d617da8f1c439da92f2be93b4b502d1c26c4cb",
+  "md5": "030d26d3cfaa1bd43cd61ebd2e0fe059",
+  "crc32": "c917d081",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "HeadTheBalls_1.0.adf"
+  ],
+  "title": "Head the Balls",
+  "year": "2026",
+  "publisher": "hambo3",
+  "developer": "hambo3",
+  "genres": [
+    "Sport",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Der Maler Eddie wird für den kleinen Fußballverein Ironstone FC entdeckt und soll ihn ab dem Achtelfinale bis ins Pokalfinale führen. Gespielt wird mit nur einer Taste, wobei es auf Geschick und Timing ankommt und auch altmodisches Tackling dazugehört.\n\nEine Diskette. Für den Amiga 1200; Single-Button-Steuerung.",
+  "texts": {
+    "de": "Der Maler Eddie wird für den kleinen Fußballverein Ironstone FC entdeckt und soll ihn ab dem Achtelfinale bis ins Pokalfinale führen. Gespielt wird mit nur einer Taste, wobei es auf Geschick und Timing ankommt und auch altmodisches Tackling dazugehört.\n\nEine Diskette. Für den Amiga 1200; Single-Button-Steuerung.",
+    "en": "Eddie, a painter and decorator, is discovered for the small football club Ironstone FC and has to lead it from the last 16 to the cup final. It is played with a single button, relying on skill and timing plus some old-fashioned tackling.\n\nOne disk. For the Amiga 1200; single-button control."
+  },
+  "images": {
+    "ss": "images/39/398951eaf6c23caa6ce02d9ec7fd88cb9a7a1652.png",
+    "sstitle": "images/71/7164173296252f022726c0512dccf3569e763af0.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

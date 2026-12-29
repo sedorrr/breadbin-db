@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6ca0bf391a3f14fa15169d1e8f6afa61fcf00bf8",
+  "md5": "a1e91b88b6000af2405763533550999b",
+  "crc32": "dd15907f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Deflektor.adf"
+  ],
+  "title": "Deflektor",
+  "year": "1988",
+  "publisher": "Gremlin Graphics",
+  "developer": "Vortex Software",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Ein Laserstrahl muss durch Drehen von Spiegeln so umgelenkt werden, dass er alle Zellen eines Bildschirms zerstört und anschließend den Empfänger erreicht. Hindernisse, Minen und unberechenbare Elemente sorgen für Komplikationen, zudem drohen Überhitzung und zur Neige gehende Energie.\n\nEine Diskette. Crack von Quartex.",
+  "texts": {
+    "de": "Ein Laserstrahl muss durch Drehen von Spiegeln so umgelenkt werden, dass er alle Zellen eines Bildschirms zerstört und anschließend den Empfänger erreicht. Hindernisse, Minen und unberechenbare Elemente sorgen für Komplikationen, zudem drohen Überhitzung und zur Neige gehende Energie.\n\nEine Diskette. Crack von Quartex.",
+    "en": "A laser beam has to be redirected by turning mirrors so that it destroys all cells on a screen and then reaches the receiver. Obstacles, mines and unpredictable elements complicate matters, while overheating and dwindling energy pose further threats.\n\nOne disk. Crack by Quartex."
+  },
+  "images": {
+    "ss": "images/f6/f6e5c143de3ce4a52f5dcafce1ce5a48f925b931.png",
+    "sstitle": "images/3a/3abe1671ce083606bb1820182681c5d40f6d910f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "247d2af16c4fe4641d45e74bc01ab9ca8e1f0d6a",
+  "md5": "4dd8e1c4f52f05783969573e7cd93324",
+  "crc32": "f9929ace",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Laser Squad.adf"
+  ],
+  "title": "Laser Squad",
+  "year": "1989",
+  "publisher": "Blade Software",
+  "developer": "Teque Software",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Rundenweise Taktik in der Ansicht von oben: Man rüstet einen kleinen Trupp aus und führt ihn mit begrenzten Bewegungspunkten durch Einsätze wie Attentat, Überfall oder Befreiung. Gegner sind nur zu sehen, wenn einer der eigenen Leute sie im Blick hat. Gespielt wird gegen den Rechner oder zu zweit.\n\nEine Diskette.\n\nEntwurf: Julian Gollop",
+  "texts": {
+    "de": "Rundenweise Taktik in der Ansicht von oben: Man rüstet einen kleinen Trupp aus und führt ihn mit begrenzten Bewegungspunkten durch Einsätze wie Attentat, Überfall oder Befreiung. Gegner sind nur zu sehen, wenn einer der eigenen Leute sie im Blick hat. Gespielt wird gegen den Rechner oder zu zweit.\n\nEine Diskette.\n\nEntwurf: Julian Gollop",
+    "en": "Turn-based tactics seen from above: you equip a small squad and lead it with a limited number of action points through missions such as assassination, raid or rescue. Enemies are only visible when one of your own people can see them. You play against the computer or another person.\n\nOne disk.\n\nDesign: Julian Gollop"
+  },
+  "images": {
+    "ss": "images/48/48ee968d902f5824aedf536a8144ff6b5f58bdf8.png",
+    "sstitle": "images/62/623eda2ba3ddda1bf3eee3804455c1624c55149a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

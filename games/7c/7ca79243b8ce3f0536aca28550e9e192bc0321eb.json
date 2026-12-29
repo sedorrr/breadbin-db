@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7ca79243b8ce3f0536aca28550e9e192bc0321eb",
+  "md5": "4fcd07d0e72f0e57c3c1e59e8c63d5e8",
+  "crc32": "c75d1f49",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Space Harrier II.adf"
+  ],
+  "title": "Space Harrier II",
+  "year": "1990",
+  "publisher": "Grandslam",
+  "developer": "Teque",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Spiels von Sega, das zuerst auf dem Mega Drive erschien. Der fliegende Held wird von hinten gezeigt, während die Landschaft in räumlicher Tiefe auf ihn zurast. In 13 Stufen rettet er das „Fantasy Land“ und schießt Gegner und große Endgegner ab.\n\nEine Diskette. Crack von Alcatraz mit Trainer: Leben.",
+  "texts": {
+    "de": "Umsetzung des Spiels von Sega, das zuerst auf dem Mega Drive erschien. Der fliegende Held wird von hinten gezeigt, während die Landschaft in räumlicher Tiefe auf ihn zurast. In 13 Stufen rettet er das „Fantasy Land“ und schießt Gegner und große Endgegner ab.\n\nEine Diskette. Crack von Alcatraz mit Trainer: Leben.",
+    "en": "A conversion of Sega's game that first appeared on the Mega Drive. The flying hero is seen from behind as the landscape rushes towards him in pseudo-3D. Across 13 stages he saves “Fantasy Land”, shooting down enemies and large bosses.\n\nOne disk. Crack by Alcatraz with trainer: lives."
+  },
+  "images": {
+    "ss": "images/3b/3bd4765ccfc54380451d9299a15abc2c6b18858c.png",
+    "sstitle": "images/3d/3d1cff42a9087fe6b069edc0095cb5781392d545.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

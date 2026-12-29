@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "1577bfa82fe01afcae40260ec15c72ffc30a3369",
+  "md5": "5bf109d32a58a936c23cd1bf6ec4236c",
+  "crc32": "b9a518c8",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Star Wars - Return of the Jedi.adf"
+  ],
+  "title": "Star Wars: Return of the Jedi",
+  "year": "1988",
+  "publisher": "Domark",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten von Atari zum dritten Film, in schräger Draufsicht. Nacheinander rast Leia auf dem Speederbike durch den Wald von Endor, Chewbacca steuert einen Scout Walker und der Millennium Falcon dringt in den Todesstern ein.\n\nEine Diskette.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Atari zum dritten Film, in schräger Draufsicht. Nacheinander rast Leia auf dem Speederbike durch den Wald von Endor, Chewbacca steuert einen Scout Walker und der Millennium Falcon dringt in den Todesstern ein.\n\nEine Diskette.",
+    "en": "A conversion of Atari's arcade game based on the third film, shown in a diagonal view. Leia races through the forest of Endor on a speeder bike, Chewbacca steers a scout walker and the Millennium Falcon flies into the Death Star.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/73/730299e44eb4577422c7325d126d56bf4d2adb86.png",
+    "sstitle": "images/a4/a42056616f68aa6c5fa294a1480c4365a8f87ab3.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

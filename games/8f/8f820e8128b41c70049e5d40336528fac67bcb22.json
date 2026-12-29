@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8f820e8128b41c70049e5d40336528fac67bcb22",
+  "md5": "90272ec512b64b49c8bdf164045b3ade",
+  "crc32": "a49ab71d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Blues Brothers, The.adf"
+  ],
+  "title": "The Blues Brothers",
+  "year": "1991",
+  "publisher": "Titus",
+  "developer": "Titus",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-2",
+  "synopsis": "Jake und Elwood müssen rechtzeitig zu ihrem Konzert kommen und weichen dabei Polizei und anderen Verfolgern aus. Unterwegs werfen sie Kisten auf Gegner und sammeln Schallplatten ein. Zu zweit spielen beide gleichzeitig.\n\nEine Diskette. Crack von Energy mit Trainer (+17).",
+  "texts": {
+    "de": "Jake und Elwood müssen rechtzeitig zu ihrem Konzert kommen und weichen dabei Polizei und anderen Verfolgern aus. Unterwegs werfen sie Kisten auf Gegner und sammeln Schallplatten ein. Zu zweit spielen beide gleichzeitig.\n\nEine Diskette. Crack von Energy mit Trainer (+17).",
+    "en": "Jake and Elwood have to get to their concert in time while dodging the police and other pursuers. Along the way they throw crates at enemies and collect records. Two players play at the same time.\n\nOne disk. Crack by Energy with trainer (+17)."
+  },
+  "images": {
+    "ss": "images/6a/6a400254daa78c37c0649c28cd91494b2c6adcf2.png",
+    "sstitle": "images/78/782acbe73891c2a823de167e796f927dc8c99712.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

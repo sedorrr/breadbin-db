@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "870208d3bdc1761f7d6d450a386436839625dce1",
+  "md5": "3846633985a798dee46b8a0267045aef",
+  "crc32": "bb808c21",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Rambo III.adf"
+  ],
+  "title": "Rambo III",
+  "year": "1989",
+  "publisher": "Ocean",
+  "developer": "Ocean",
+  "genres": [
+    "Shooter",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Spiel zum Film: Rambo dringt in Afghanistan ein, um den gefangenen Colonel Trautman zu befreien. Die Aufgabe ist in drei Teile gegliedert; zuerst durchsucht man in der Draufsicht ein Gebäude voller Infrarotschranken, die erst mit einer Spezialbrille sichtbar werden.\n\nEine Diskette. Fassung mit Trainer von The Band: Munition, Leben und Startlevel.",
+  "texts": {
+    "de": "Spiel zum Film: Rambo dringt in Afghanistan ein, um den gefangenen Colonel Trautman zu befreien. Die Aufgabe ist in drei Teile gegliedert; zuerst durchsucht man in der Draufsicht ein Gebäude voller Infrarotschranken, die erst mit einer Spezialbrille sichtbar werden.\n\nEine Diskette. Fassung mit Trainer von The Band: Munition, Leben und Startlevel.",
+    "en": "Based on the film, Rambo enters Afghanistan to free the captured Colonel Trautman. The mission is split into three parts, the first being a top-down search of a building guarded by infrared beams that only become visible with special goggles.\n\nOne disk. Version with trainer by The Band: ammo, lives and starting level."
+  },
+  "images": {
+    "ss": "images/4f/4f27e1c187d85e099ae0bd679991e3835025161e.png",
+    "sstitle": "images/9d/9d32e072039cd3bd3e53a1a59928df443e5482f7.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

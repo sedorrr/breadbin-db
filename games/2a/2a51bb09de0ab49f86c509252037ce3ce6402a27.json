@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "2a51bb09de0ab49f86c509252037ce3ce6402a27",
+  "md5": "280dcb867ce8bae87a15fc43c4aa7af5",
+  "crc32": "0aae02dd",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Star Breaker.adf"
+  ],
+  "title": "Star Breaker",
+  "year": "1989",
+  "publisher": "ARC",
+  "developer": "Frames",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "synopsis": "Seitlich scrollendes Weltraumschießspiel, in dem ein Raumschiff über einer felsigen Oberfläche Angreifer bekämpft. Ein Radar zeigt die Umgebung, und Schutzschild, Antrieb und Munition müssen im Auge behalten werden. Die Anlage mit Radar erinnert an „Defender“.\n\nEine Diskette. Crack von Quartex.\n\nDesign: Steve Cain · Code: Colin Parrott · Grafik: Simon Butler",
+  "texts": {
+    "de": "Seitlich scrollendes Weltraumschießspiel, in dem ein Raumschiff über einer felsigen Oberfläche Angreifer bekämpft. Ein Radar zeigt die Umgebung, und Schutzschild, Antrieb und Munition müssen im Auge behalten werden. Die Anlage mit Radar erinnert an „Defender“.\n\nEine Diskette. Crack von Quartex.\n\nDesign: Steve Cain · Code: Colin Parrott · Grafik: Simon Butler",
+    "en": "A side-scrolling space shooter in which a spaceship fights off attackers above a rocky surface. A radar shows the surroundings, and shields, thrusters and ammunition have to be watched. The layout with its radar is reminiscent of “Defender”.\n\nOne disk. Crack by Quartex.\n\nDesign: Steve Cain · Code: Colin Parrott · Graphics: Simon Butler"
+  },
+  "images": {
+    "ss": "images/b8/b812607c40fe229d90b6348c36968427b14a2248.png",
+    "sstitle": "images/3a/3aa1ad2b52e086a9725e9d9d087c7d780993b7ec.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

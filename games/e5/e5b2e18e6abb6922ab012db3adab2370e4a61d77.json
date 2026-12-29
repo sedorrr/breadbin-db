@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "e5b2e18e6abb6922ab012db3adab2370e4a61d77",
+  "md5": "a9c2b15534f2644cdbded60b72d51e43",
+  "crc32": "e723c67f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Sherlock-StudyInScarlet-AGA-1.0.adf"
+  ],
+  "title": "Sherlock Holmes: A Study in Scarlet",
+  "year": "2026",
+  "publisher": "thall72",
+  "developer": "thall72",
+  "genres": [
+    "Abenteuer / Text",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Illustriertes Textabenteuer nach dem ersten Holmes-Roman von Arthur Conan Doyle, erzählt von Dr. Watson. In London ist ein Amerikaner ohne sichtbare Wunde gestorben; man steuert Holmes mit englischen Sätzen, untersucht Spuren, befragt Zeugen und zieht Schlüsse. 18 Bilder in HAM8, Hinweise, Speichern und Rücknahme von Zügen gehören dazu.\n\nEine Diskette. Benötigt AGA (Amiga 1200), Kickstart 3.1 und 2 MB Chip-RAM; Sprache Englisch.",
+  "texts": {
+    "de": "Illustriertes Textabenteuer nach dem ersten Holmes-Roman von Arthur Conan Doyle, erzählt von Dr. Watson. In London ist ein Amerikaner ohne sichtbare Wunde gestorben; man steuert Holmes mit englischen Sätzen, untersucht Spuren, befragt Zeugen und zieht Schlüsse. 18 Bilder in HAM8, Hinweise, Speichern und Rücknahme von Zügen gehören dazu.\n\nEine Diskette. Benötigt AGA (Amiga 1200), Kickstart 3.1 und 2 MB Chip-RAM; Sprache Englisch.",
+    "en": "An illustrated text adventure based on Arthur Conan Doyle’s first Holmes novel, narrated by Dr. Watson. An American has died in London without a visible wound; the player directs Holmes in plain English, examining clues, questioning witnesses and making deductions. It offers 18 HAM8 pictures, hints, saving and undo.\n\nOne disk. Requires AGA (Amiga 1200), Kickstart 3.1 and 2 MB chip RAM; in English."
+  },
+  "images": {
+    "ss": "images/da/daec4dbd685663e9093f75be7bcde8f6782c78c0.png",
+    "sstitle": "images/51/51a541588821512241cf1bc7d568d5799acc2c20.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

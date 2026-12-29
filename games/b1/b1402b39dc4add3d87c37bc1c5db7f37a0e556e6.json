@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b1402b39dc4add3d87c37bc1c5db7f37a0e556e6",
+  "md5": "903b8ee50d4f96e3e1cca49f82e9ee3e",
+  "crc32": "8c585136",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "FA-18 Interceptor.adf"
+  ],
+  "title": "F/A-18 Interceptor",
+  "year": "1988",
+  "publisher": "Electronic Arts",
+  "developer": "Intellisoft",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Flugsimulation über der Bucht von San Francisco mit Golden Gate Bridge und Alcatraz. Man fliegt eine F/A-18 Hornet, in einigen Spielarten auch eine F-16, startet von Flughäfen oder vom Flugzeugträger Enterprise und muss sich erst mit einer Trägerlandung für die sechs Einsätze qualifizieren. Das Spiel erschien nur für den Amiga.\n\nEine Diskette. Das Spiel startet von der Workbench per Doppelklick.\n\nEntwurf und Code: Bob Dinnerman · Grafik: Greg Johnson · Musik: David Warhol",
+  "texts": {
+    "de": "Flugsimulation über der Bucht von San Francisco mit Golden Gate Bridge und Alcatraz. Man fliegt eine F/A-18 Hornet, in einigen Spielarten auch eine F-16, startet von Flughäfen oder vom Flugzeugträger Enterprise und muss sich erst mit einer Trägerlandung für die sechs Einsätze qualifizieren. Das Spiel erschien nur für den Amiga.\n\nEine Diskette. Das Spiel startet von der Workbench per Doppelklick.\n\nEntwurf und Code: Bob Dinnerman · Grafik: Greg Johnson · Musik: David Warhol",
+    "en": "A flight simulator set over the San Francisco Bay, including the Golden Gate Bridge and Alcatraz. You fly an F/A-18 Hornet, in some modes also an F-16, take off from airports or the aircraft carrier Enterprise and first have to qualify for the six missions with a carrier landing. The game was released only for the Amiga.\n\nOne disk. The game starts from the Workbench with a double click.\n\nDesign and code: Bob Dinnerman · Graphics: Greg Johnson · Music: David Warhol"
+  },
+  "images": {
+    "ss": "images/90/90ea9814586c04d23cd2255bc71daf9cd0f19988.png",
+    "sstitle": "images/6d/6d791413b4fa437741590107894c1f0c0e3eed1a.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

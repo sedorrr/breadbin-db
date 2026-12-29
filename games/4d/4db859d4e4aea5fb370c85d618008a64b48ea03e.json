@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4db859d4e4aea5fb370c85d618008a64b48ea03e",
+  "md5": "583c0e5ae1494d9ed2db86820b6f3491",
+  "crc32": "454c7e0a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Quadrel.adf"
+  ],
+  "title": "Quadrel",
+  "year": "1990",
+  "publisher": "Loriciel",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1-2",
+  "synopsis": "Denkspiel nach dem Prinzip des Vierfarbenproblems: Alle Felder einer Vorlage müssen ausgemalt werden, ohne dass zwei benachbarte Felder dieselbe Farbe tragen. Von Rot, Grün, Blau und Gelb steht jeweils nur eine begrenzte Zahl an Pinselstrichen bereit, daher ist Vorausplanung nötig. Gespielt wird allein, gegen den Computer oder gegen eine zweite Person, wahlweise mit Zeitbegrenzung oder mit vorgegebener Reihenfolge der Felder.\n\nEine Diskette. Crack von Skid Row.\n\nCode: B. Aron · Grafik: E. Vasse · Musik: M. Winogradoff",
+  "texts": {
+    "de": "Denkspiel nach dem Prinzip des Vierfarbenproblems: Alle Felder einer Vorlage müssen ausgemalt werden, ohne dass zwei benachbarte Felder dieselbe Farbe tragen. Von Rot, Grün, Blau und Gelb steht jeweils nur eine begrenzte Zahl an Pinselstrichen bereit, daher ist Vorausplanung nötig. Gespielt wird allein, gegen den Computer oder gegen eine zweite Person, wahlweise mit Zeitbegrenzung oder mit vorgegebener Reihenfolge der Felder.\n\nEine Diskette. Crack von Skid Row.\n\nCode: B. Aron · Grafik: E. Vasse · Musik: M. Winogradoff",
+    "en": "A puzzle game based on the four-colour problem: every area of a layout has to be painted without two neighbouring areas sharing the same colour. Only a limited number of brush strokes is available in red, green, blue and yellow, so planning ahead is required. It can be played alone, against the computer or against a second person, optionally with a time limit or with the order of areas dictated by the game.\n\nOne disk. Crack by Skid Row.\n\nCode: B. Aron · Graphics: E. Vasse · Music: M. Winogradoff"
+  },
+  "images": {
+    "ss": "images/1c/1c01e9269e7c105246a5614c794319f4091d6eb7.png",
+    "sstitle": "images/b5/b5f8dd8ae757ac2f6e647279c546d198debe8a7b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

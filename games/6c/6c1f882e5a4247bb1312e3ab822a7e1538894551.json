@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6c1f882e5a4247bb1312e3ab822a7e1538894551",
+  "md5": "bdd56721267b7882d14608f730a16e14",
+  "crc32": "61fdeba0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Shinobi.adf"
+  ],
+  "title": "Shinobi",
+  "year": "1989",
+  "publisher": "Virgin Mastertronic",
+  "developer": "Binary Design",
+  "genres": [
+    "Action",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten von Sega. Der Ninja Joe Musashi will die entführten Schüler seines Clans aus der Gewalt der Organisation Zeed befreien. Er läuft durch seitlich scrollende Stufen, wirft Shuriken, springt zwischen Ebenen und kann mit Ninja-Magie alle Gegner auf einmal treffen.\n\nEine Diskette. Crack von Paranoimia.",
+  "texts": {
+    "de": "Umsetzung des Automaten von Sega. Der Ninja Joe Musashi will die entführten Schüler seines Clans aus der Gewalt der Organisation Zeed befreien. Er läuft durch seitlich scrollende Stufen, wirft Shuriken, springt zwischen Ebenen und kann mit Ninja-Magie alle Gegner auf einmal treffen.\n\nEine Diskette. Crack von Paranoimia.",
+    "en": "A conversion of Sega's arcade game. Ninja Joe Musashi sets out to free the kidnapped students of his clan from the Zeed organisation. He moves through side-scrolling stages, throws shuriken, leaps between levels and can strike all enemies at once with ninja magic.\n\nOne disk. Crack by Paranoimia."
+  },
+  "images": {
+    "ss": "images/93/9361ea0f330f6f1aeddd5b9e761395ac557fb213.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

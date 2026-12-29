@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b39b9786ea9b8f400f6938b9b92e69c7bf7d8adc",
+  "md5": "36803120dae853accab0af34987a3677",
+  "crc32": "9a6e838b",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Monty Python's Flying Circus.adf"
+  ],
+  "title": "Monty Python's Flying Circus",
+  "year": "1990",
+  "publisher": "Virgin Games",
+  "developer": "Core Design",
+  "genres": [
+    "Action",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Jump-and-Shoot-Spiel nach der britischen Comedyserie. D.P. Gumby, in Gestalt eines Fisches und anderer Figuren, sucht in seitlich scrollenden Welten die vier Teile seines verlorenen Gehirns. Die Grafik greift die Animationen von Terry Gilliam auf, dazu kommen Anspielungen auf bekannte Sketche.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Energie, keine Kollision und Tasten im Spiel.",
+  "texts": {
+    "de": "Jump-and-Shoot-Spiel nach der britischen Comedyserie. D.P. Gumby, in Gestalt eines Fisches und anderer Figuren, sucht in seitlich scrollenden Welten die vier Teile seines verlorenen Gehirns. Die Grafik greift die Animationen von Terry Gilliam auf, dazu kommen Anspielungen auf bekannte Sketche.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Energie, keine Kollision und Tasten im Spiel.",
+    "en": "An action platformer based on the British comedy series. D.P. Gumby, taking on the form of a fish and other shapes, searches side-scrolling worlds for the four pieces of his lost brain. The graphics borrow from Terry Gilliam's animations, with many nods to well-known sketches.\n\nOne disk. Flashtro version with trainer: lives, energy, no collision and in-game keys."
+  },
+  "images": {
+    "ss": "images/78/78cccdd6a08192bba7a91e35c5f2f3bdfe134ca2.png",
+    "sstitle": "images/fb/fb16f8c96bb8f282eb9aeeb2a2f505be48638e81.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

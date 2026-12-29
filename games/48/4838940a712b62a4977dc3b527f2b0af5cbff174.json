@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "4838940a712b62a4977dc3b527f2b0af5cbff174",
+  "md5": "fce42d74db8ede614f4c45416c1960c6",
+  "crc32": "5a7959f7",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Commando.adf"
+  ],
+  "title": "Commando",
+  "year": "1989",
+  "publisher": "Elite",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein einzelner Soldat schlägt sich durch feindliches Gebiet. Das von oben gezeigte Geschehen scrollt nach oben, Gegner werden mit dem Gewehr und mit begrenzt vorhandenen Handgranaten bekämpft. Umsetzung des Automaten von Capcom; zwei Personen spielen abwechselnd.\n\nEine Diskette. Crack von Quartex.",
+  "texts": {
+    "de": "Ein einzelner Soldat schlägt sich durch feindliches Gebiet. Das von oben gezeigte Geschehen scrollt nach oben, Gegner werden mit dem Gewehr und mit begrenzt vorhandenen Handgranaten bekämpft. Umsetzung des Automaten von Capcom; zwei Personen spielen abwechselnd.\n\nEine Diskette. Crack von Quartex.",
+    "en": "A lone soldier fights his way through enemy territory. The action is seen from above and scrolls upwards, with foes tackled by rifle and a limited supply of hand grenades. A conversion of Capcom's arcade game; two players take turns.\n\nOne disk. Crack by Quartex."
+  },
+  "images": {
+    "ss": "images/f1/f1321c45500378cfc044137a4e5c53db1ca970f8.png",
+    "sstitle": "images/ca/ca319938a06d0bf493e82c650b14c1b1149b0707.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "746fb762a9368bcc4c96f90b9049f528f7df9690",
+  "md5": "8acab9c4e116b9498307998c57b53c31",
+  "crc32": "24369d3e",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Double Dragon.adf"
+  ],
+  "title": "Double Dragon",
+  "year": "1989",
+  "publisher": "Melbourne House",
+  "developer": "Binary Design",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Straßenbande hat Billy Lees Freundin Marian entführt, und die Brüder Billy und Jimmy prügeln sich durch Stadt und Umland bis zum Versteck. Gegnern lassen sich die Waffen abnehmen, zu zweit wird gemeinsam gekämpft. Umsetzung des Automaten von Technōs.\n\nEine Diskette.",
+  "texts": {
+    "de": "Eine Straßenbande hat Billy Lees Freundin Marian entführt, und die Brüder Billy und Jimmy prügeln sich durch Stadt und Umland bis zum Versteck. Gegnern lassen sich die Waffen abnehmen, zu zweit wird gemeinsam gekämpft. Umsetzung des Automaten von Technōs.\n\nEine Diskette.",
+    "en": "A street gang has kidnapped Billy Lee's girlfriend Marian, and brothers Billy and Jimmy brawl their way through town and country to the hideout. Weapons can be taken from enemies, and two players fight side by side. A conversion of the Technōs arcade game.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/ef/ef8a599709e6d52af6d4f23b6faf1f19eb6a4bc9.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f42441e7ffa6a8cc1fd2e82b22d994c2e99d1a05",
+  "md5": "563000e19e4a1f123e6bc9218d1cd320",
+  "crc32": "403ed221",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "SnowBallFight.adf"
+  ],
+  "title": "Snowball Fight",
+  "year": "2026",
+  "publisher": "Mjnurney",
+  "developer": "Mjnurney",
+  "genres": [
+    "Action",
+    "Gelegenheitsspiel"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine weihnachtliche Schneeballschlacht im Stil von Cannon Fodder für einen oder zwei Spieler. Statt mit Waffen wird mit Schneebällen aufeinander geworfen. Das Spielprinzip ist bewusst einfach gehalten, begleitet von weihnachtlicher Musik.\n\nEine Diskette. Für den Amiga 1200.",
+  "texts": {
+    "de": "Eine weihnachtliche Schneeballschlacht im Stil von Cannon Fodder für einen oder zwei Spieler. Statt mit Waffen wird mit Schneebällen aufeinander geworfen. Das Spielprinzip ist bewusst einfach gehalten, begleitet von weihnachtlicher Musik.\n\nEine Diskette. Für den Amiga 1200.",
+    "en": "A Christmas snowball fight in the style of Cannon Fodder for one or two players. Instead of weapons, the combatants throw snowballs at each other. The gameplay is deliberately simple and comes with a Christmas jingle.\n\nOne disk. For the Amiga 1200."
+  },
+  "images": {
+    "ss": "images/89/89d17936bdeaf564c223d1a6f85f5423a7f89fdd.png",
+    "sstitle": "images/30/303e3f3dc931530d9c7b77c3a0769e8911b3da56.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

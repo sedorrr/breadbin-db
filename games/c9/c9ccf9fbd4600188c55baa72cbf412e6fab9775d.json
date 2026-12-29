@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "c9ccf9fbd4600188c55baa72cbf412e6fab9775d",
+  "md5": "b58d297c6707e0ac129692a43dcace26",
+  "crc32": "6f0373a0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Gunship.adf"
+  ],
+  "title": "Gunship",
+  "year": "1989",
+  "publisher": "MicroProse",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Simulation des Kampfhubschraubers AH-64A Apache. Nach Trainingsflügen folgen zahlreiche Einsätze in mehreren Weltregionen, etwa Südostasien, Mittelamerika, Nahost und Europa. Bordkanone, Raketen und lasergelenkte Hellfire-Geschosse stehen zur Verfügung.\n\nEine Diskette. Crack von Quartex.",
+  "texts": {
+    "de": "Simulation des Kampfhubschraubers AH-64A Apache. Nach Trainingsflügen folgen zahlreiche Einsätze in mehreren Weltregionen, etwa Südostasien, Mittelamerika, Nahost und Europa. Bordkanone, Raketen und lasergelenkte Hellfire-Geschosse stehen zur Verfügung.\n\nEine Diskette. Crack von Quartex.",
+    "en": "A simulation of the AH-64A Apache attack helicopter. Training flights are followed by numerous missions in several regions of the world, such as Southeast Asia, Central America, the Middle East and Europe. A cannon, rockets and laser-guided Hellfire missiles are available.\n\nOne disk. Crack by Quartex."
+  },
+  "images": {
+    "sstitle": "images/6b/6b94951bef9e0d43e941c93fa90a9a619f9b7aae.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

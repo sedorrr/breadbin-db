@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ec3d9f3b20216464870fa4332a5eb1c0fa2cfdfd",
+  "md5": "5fc7b429990d499cebd8b66ea844c034",
+  "crc32": "f97411d9",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "New Zealand Story, The.adf"
+  ],
+  "title": "The NewZealand Story",
+  "year": "1989",
+  "publisher": "Ocean Software",
+  "developer": "Choice Software",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-2",
+  "synopsis": "Der Kiwi Tiki befreit seine gefangenen Freunde, die in verwinkelten Leveln in Käfigen sitzen. Er schießt mit Pfeilen und anderen Waffen und kann Gegnern ihre Fluggeräte abnehmen, um damit selbst zu fliegen. Umsetzung des Automaten von Taito.\n\nEine Diskette. Fassung von Flashtro mit Trainer (+4): Leben, Sauerstoff, keine Kollision, Tasten im Spiel.\n\nCode: C. Gordon · Grafik: S. Connor",
+  "texts": {
+    "de": "Der Kiwi Tiki befreit seine gefangenen Freunde, die in verwinkelten Leveln in Käfigen sitzen. Er schießt mit Pfeilen und anderen Waffen und kann Gegnern ihre Fluggeräte abnehmen, um damit selbst zu fliegen. Umsetzung des Automaten von Taito.\n\nEine Diskette. Fassung von Flashtro mit Trainer (+4): Leben, Sauerstoff, keine Kollision, Tasten im Spiel.\n\nCode: C. Gordon · Grafik: S. Connor",
+    "en": "Tiki the kiwi frees his captured friends, who sit in cages in maze-like levels. He fires arrows and other weapons and can take flying craft from enemies in order to use them himself. Conversion of the Taito arcade game.\n\nOne disk. Flashtro version with trainer (+4): lives, oxygen, no collision, in-game keys.\n\nCode: C. Gordon · Graphics: S. Connor"
+  },
+  "images": {
+    "ss": "images/84/84899768689f884456849d35de43452f0584b9dd.png",
+    "sstitle": "images/2a/2aa7b9620bfd22bf7b524dd435f9aab339efe959.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

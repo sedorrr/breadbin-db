@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a4a01d5242d477873fc63dce57074311ea122c12",
+  "md5": "e9e366590777221c4c2057fc64d698e1",
+  "crc32": "f26ec9b5",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Willow.adf"
+  ],
+  "title": "Willow",
+  "year": "1988",
+  "publisher": "Mindscape",
+  "developer": "MidNite Software",
+  "genres": [
+    "Action",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Spiel zum gleichnamigen Film. Eine Schriftrolle erzählt die Handlung, ein Klick auf hervorgehobene Wörter öffnet einzelne Spielszenen. Willow muss unter anderem aus den Verliesen der Burg Nockmaar fliehen und das Kind Elora Danan durch die Wälder an Soldaten und Todeshunden vorbeibringen.\n\nEine Diskette.",
+  "texts": {
+    "de": "Spiel zum gleichnamigen Film. Eine Schriftrolle erzählt die Handlung, ein Klick auf hervorgehobene Wörter öffnet einzelne Spielszenen. Willow muss unter anderem aus den Verliesen der Burg Nockmaar fliehen und das Kind Elora Danan durch die Wälder an Soldaten und Todeshunden vorbeibringen.\n\nEine Diskette.",
+    "en": "The game based on the film of the same name. A scroll tells the story, and clicking on highlighted words opens individual scenes. Among other things, Willow has to escape from the dungeons of Nockmaar Castle and take the child Elora Danan through the woods past soldiers and death dogs.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/56/567bfbbe9373dd9b2eaffbcc648764bc026955d9.png",
+    "sstitle": "images/e1/e178f178a0542abc4a14486a4c2fb57c8266829b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

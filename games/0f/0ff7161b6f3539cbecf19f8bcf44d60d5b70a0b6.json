@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0ff7161b6f3539cbecf19f8bcf44d60d5b70a0b6",
+  "md5": "386760422bd8bf8f42561784c6584130",
+  "crc32": "87504f0f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Supaplex.adf"
+  ],
+  "title": "Supaplex",
+  "year": "1991",
+  "publisher": "Digital Integration",
+  "developer": "Think!Ware Development",
+  "genres": [
+    "Puzzle",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Erweiterte Variante von Boulder Dash. Die rote Figur Murphy bewegt sich durch die Innereien eines Computers und sammelt Infotrons, bis sich der Ausgang öffnet. Fallende Zonks, Gegner und Disketten, die explodieren, verlangen überlegtes Vorgehen.\n\nEine Diskette. Crack von Crystal mit Trainer von Alpha Flight.\n\nDesign: Philip Jespersen, Michael Stopp",
+  "texts": {
+    "de": "Erweiterte Variante von Boulder Dash. Die rote Figur Murphy bewegt sich durch die Innereien eines Computers und sammelt Infotrons, bis sich der Ausgang öffnet. Fallende Zonks, Gegner und Disketten, die explodieren, verlangen überlegtes Vorgehen.\n\nEine Diskette. Crack von Crystal mit Trainer von Alpha Flight.\n\nDesign: Philip Jespersen, Michael Stopp",
+    "en": "An extended take on Boulder Dash. The red character Murphy moves through the insides of a computer and collects Infotrons until the exit opens. Falling Zonks, enemies and exploding disks call for careful planning.\n\nOne disk. Crack by Crystal with trainer by Alpha Flight.\n\nDesign: Philip Jespersen, Michael Stopp"
+  },
+  "images": {
+    "ss": "images/fe/fe76320b254589e82bca2245b98c447f17e57163.png",
+    "sstitle": "images/54/54d6b097c6969d3f83b0ebced9b02f809e522d6b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

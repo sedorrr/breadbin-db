@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "97dcd4efb276fffed861473a9bc1bdd2038ba94a",
+  "md5": "2cd9c2607008ee6119129ddb39a8c9f1",
+  "crc32": "c543505a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "ZaubsOrbs.ADF"
+  ],
+  "title": "Zaub's Orbs",
+  "year": "2026",
+  "publisher": "Kalsolar",
+  "developer": "Kalsolar",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Push-Scroll-Shooter, bei dem Zaub vier wertvolle Kugeln finden, das Spielende erreichen und 200.000 Punkte erzielen soll. Dämonen, Fledermäuse, fliegende Schwerter, Spinnen und Bosse stellen sich in den Weg, dazu Lavabecken und Sperren. Die Urfassung entstand um 1990 mit SEUCK.\n\nEine Diskette. Joystick.",
+  "texts": {
+    "de": "Push-Scroll-Shooter, bei dem Zaub vier wertvolle Kugeln finden, das Spielende erreichen und 200.000 Punkte erzielen soll. Dämonen, Fledermäuse, fliegende Schwerter, Spinnen und Bosse stellen sich in den Weg, dazu Lavabecken und Sperren. Die Urfassung entstand um 1990 mit SEUCK.\n\nEine Diskette. Joystick.",
+    "en": "A push-scrolling shooter in which Zaub has to find four precious orbs, reach the end and score 200,000 points. Demons, bats, flying swords, spiders and bosses stand in the way, along with lava pools and barriers. The original version was made around 1990 with SEUCK.\n\nOne disk. Joystick."
+  },
+  "images": {
+    "ss": "images/78/78639f7289f782d7abde28d223a43d9cb3ace9a5.png",
+    "sstitle": "images/26/26d30327a85ad8e0558ed7e078003edda3e5ab43.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

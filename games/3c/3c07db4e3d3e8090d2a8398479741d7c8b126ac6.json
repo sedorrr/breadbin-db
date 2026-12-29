@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3c07db4e3d3e8090d2a8398479741d7c8b126ac6",
+  "md5": "7b0423b7b04db6c10358d21accf5675f",
+  "crc32": "f299eec7",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "MicroProse Soccer.adf"
+  ],
+  "title": "MicroProse Soccer",
+  "year": "1989",
+  "publisher": "MicroProse",
+  "developer": "Electronic Pencil Company",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Fußballspiel in der Draufsicht, das ursprünglich von Sensible Software für den C64 entstand und vom Automaten „Tehkan World Cup“ angeregt wurde. Gespielt wird gegen den Computer oder zu zweit; Turniere sind mit bis zu 16 Teilnehmern möglich. Es gilt als Vorläufer der Reihe „Sensible Soccer“.\n\nEine Diskette. Crack von Vision Factory.",
+  "texts": {
+    "de": "Fußballspiel in der Draufsicht, das ursprünglich von Sensible Software für den C64 entstand und vom Automaten „Tehkan World Cup“ angeregt wurde. Gespielt wird gegen den Computer oder zu zweit; Turniere sind mit bis zu 16 Teilnehmern möglich. Es gilt als Vorläufer der Reihe „Sensible Soccer“.\n\nEine Diskette. Crack von Vision Factory.",
+    "en": "A top-down football game originally created by Sensible Software for the C64 and inspired by the arcade game “Tehkan World Cup”. It is played against the computer or by two players, with tournaments for up to 16 participants. It is a forerunner of the “Sensible Soccer” series.\n\nOne disk. Crack by Vision Factory."
+  },
+  "images": {
+    "sstitle": "images/a9/a9646b7099b2288ee3cc09f9648359b50a88ac77.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

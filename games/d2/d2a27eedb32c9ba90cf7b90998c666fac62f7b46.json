@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "d2a27eedb32c9ba90cf7b90998c666fac62f7b46",
+  "md5": "719d606b41db5ded23a2088166fe43d0",
+  "crc32": "cadfbd8d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "MSM.adf"
+  ],
+  "title": "Mirror, Signal, Manslaughter",
+  "year": "2026",
+  "publisher": "LukHash",
+  "developer": "LukHash",
+  "genres": [
+    "Rennen",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Fahrspiel in der Draufsicht mit schwarzem Humor: Als neuer Fluchtwagenfahrer einer kleinen Bande bekommt man Aufträge gegen die Ganoven der Stadt. Ein Pfeil zeigt, wohin es geht oder wen es zu überfahren gilt; Unbeteiligte anzufahren ruft die Polizei auf den Plan. Jeder Auftrag läuft gegen die Uhr, und nach drei Verwarnungen ist man den Job los.\n\nEine Diskette.",
+  "texts": {
+    "de": "Fahrspiel in der Draufsicht mit schwarzem Humor: Als neuer Fluchtwagenfahrer einer kleinen Bande bekommt man Aufträge gegen die Ganoven der Stadt. Ein Pfeil zeigt, wohin es geht oder wen es zu überfahren gilt; Unbeteiligte anzufahren ruft die Polizei auf den Plan. Jeder Auftrag läuft gegen die Uhr, und nach drei Verwarnungen ist man den Job los.\n\nEine Diskette.",
+    "en": "A top-down driving game with dark humour: as the new getaway driver of a small gang you are given jobs against the crooks of the town. An arrow shows where to go or whom to run over; hitting innocent people brings the police. Every job is against the clock, and after three warnings you are sacked.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/f9/f92ccbbf398b4fdcd6d8293ff1f70a9fb33e9aa0.png",
+    "sstitle": "images/a0/a069bef5c49bf3c73c3fbfaf0bc145526c36d3ca.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

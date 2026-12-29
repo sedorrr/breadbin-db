@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1019a7541e556e2f2ad88df242ef416455fa2422",
+  "md5": "c4364873c4c238e8d59cf652068249a1",
+  "crc32": "d38ea8a6",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Captain Blood.adf"
+  ],
+  "title": "Captain Blood",
+  "year": "1988",
+  "publisher": "Infogrames (Exxos)",
+  "developer": "ERE Informatique",
+  "genres": [
+    "Abenteuer",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Science-Fiction-Abenteuer: Captain Blood muss quer durch die Galaxie seine Klone aufspüren, um selbst zu überleben. Er fliegt Planeten an, landet mit einer Sonde über fraktale Landschaften und unterhält sich mit Außerirdischen über eine Symbolsprache. Die Titelmusik basiert auf „Ethnicolor“ von Jean-Michel Jarre.\n\nEine Diskette. Steuerung mit der Maus.\n\nMusik: Titelstück nach Jean-Michel Jarre",
+  "texts": {
+    "de": "Science-Fiction-Abenteuer: Captain Blood muss quer durch die Galaxie seine Klone aufspüren, um selbst zu überleben. Er fliegt Planeten an, landet mit einer Sonde über fraktale Landschaften und unterhält sich mit Außerirdischen über eine Symbolsprache. Die Titelmusik basiert auf „Ethnicolor“ von Jean-Michel Jarre.\n\nEine Diskette. Steuerung mit der Maus.\n\nMusik: Titelstück nach Jean-Michel Jarre",
+    "en": "A science-fiction adventure: Captain Blood must track down his clones across the galaxy in order to survive. He travels to planets, sends a probe down over fractal landscapes and talks to aliens using a language of icons. The title tune is based on “Ethnicolor” by Jean-Michel Jarre.\n\nOne disk. Mouse control.\n\nMusic: Titelstück nach Jean-Michel Jarre"
+  },
+  "images": {
+    "sstitle": "images/03/039f22db50e9a658ff0496a077fb899638fb12cf.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

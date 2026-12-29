@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "801d9c5b33239f9b7f67cc82659f10640b010f68",
+  "md5": "8d2fdfcfd4b4a34c3148699cd260bdbd",
+  "crc32": "f778abaa",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Storm Master.adf"
+  ],
+  "title": "Storm Master",
+  "year": "1991",
+  "publisher": "Silmarils",
+  "developer": "Silmarils",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Rundenbasiertes Strategiespiel: Man regiert das fantastisch-mittelalterliche Land Eolia, das mit dem Nachbarn Shaarkania im Krieg liegt. Zu verwalten sind Wirtschaft und Flotte windgetriebener Luftschiffe; Ziel ist es, sämtliche feindlichen Städte zu erobern.\n\nEine Diskette. Crack von Crystal.",
+  "texts": {
+    "de": "Rundenbasiertes Strategiespiel: Man regiert das fantastisch-mittelalterliche Land Eolia, das mit dem Nachbarn Shaarkania im Krieg liegt. Zu verwalten sind Wirtschaft und Flotte windgetriebener Luftschiffe; Ziel ist es, sämtliche feindlichen Städte zu erobern.\n\nEine Diskette. Crack von Crystal.",
+    "en": "A turn-based strategy game in which the player governs Eolia, a fantasy land with medieval traits at war with its neighbour Shaarkania. The economy and a fleet of wind-driven airships have to be managed, with the aim of sacking all enemy cities.\n\nOne disk. Crack by Crystal."
+  },
+  "images": {
+    "ss": "images/66/668fdef756863c9faff74a6dbe5164d2f62fccd2.png",
+    "sstitle": "images/02/02cf4873481745e2647240727192b19592aba7cd.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

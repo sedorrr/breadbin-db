@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "5ac038dd2b04112fc86a46115d658bb413902fa7",
+  "md5": "ee5823765283028573d049b708a7e81a",
+  "crc32": "bcb20b35",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "LickOfPaint_1.1.adf"
+  ],
+  "title": "A Lick of Paint",
+  "year": "2026",
+  "publisher": "Nelix",
+  "developer": "Nelix",
+  "genres": [
+    "Plattform",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Baron Bleak hat der Welt die Farbe genommen. Das Chamäleon Dab mit Pinselschwanz leckt an Farbtöpfen und nutzt die Farbe als Fähigkeit oder malt damit die Welt wieder bunt: Rot zertrümmert rissige Wände, Gelb lässt höher springen und macht Blöcke zu Gummi, Blau lässt schwimmen. Acht Welten führen bis zum Turm des Barons.\n\nEine Diskette. Für Amiga 1200 (AGA, 2 MB Chip-RAM).",
+  "texts": {
+    "de": "Baron Bleak hat der Welt die Farbe genommen. Das Chamäleon Dab mit Pinselschwanz leckt an Farbtöpfen und nutzt die Farbe als Fähigkeit oder malt damit die Welt wieder bunt: Rot zertrümmert rissige Wände, Gelb lässt höher springen und macht Blöcke zu Gummi, Blau lässt schwimmen. Acht Welten führen bis zum Turm des Barons.\n\nEine Diskette. Für Amiga 1200 (AGA, 2 MB Chip-RAM).",
+    "en": "Baron Bleak has drained the colour from the world. Dab, a chameleon with a paintbrush tail, licks paint pots and uses the colour as a power or paints the world back to life with it: red smashes cracked walls, yellow jumps higher and turns blocks to rubber, blue can swim. Eight worlds lead to the baron's tower.\n\nOne disk. For Amiga 1200 (AGA, 2 MB chip RAM)."
+  },
+  "images": {
+    "ss": "images/a0/a05df92485aa1945794b95ce7b1243f57d313fb2.png",
+    "sstitle": "images/4d/4d2f92231050df4ff835944edac9bbe6ef96c6cd.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

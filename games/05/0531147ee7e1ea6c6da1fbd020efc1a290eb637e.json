@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0531147ee7e1ea6c6da1fbd020efc1a290eb637e",
+  "md5": "6c15262251cc777c57611ef95cde0e2e",
+  "crc32": "fdc2b405",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Datastorm.adf"
+  ],
+  "title": "Datastorm",
+  "year": "1989",
+  "publisher": "Visionary Design",
+  "developer": "Visionary Design",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Horizontal scrollendes Weltraumballern in der Tradition von Defender: Mit dem Raumschiff beschützt man Kapseln mit den Überlebenden eines zerstörten Planeten, während zahlreiche Gegner gleichzeitig angreifen. Schild, Raketen und Smartbombs helfen dabei. Zu zweit wird mit- oder gegeneinander gespielt.\n\nEine Diskette. Crack von Divine mit Trainer: Leben, Bomben, Waffen und Tasten im Spiel.",
+  "texts": {
+    "de": "Horizontal scrollendes Weltraumballern in der Tradition von Defender: Mit dem Raumschiff beschützt man Kapseln mit den Überlebenden eines zerstörten Planeten, während zahlreiche Gegner gleichzeitig angreifen. Schild, Raketen und Smartbombs helfen dabei. Zu zweit wird mit- oder gegeneinander gespielt.\n\nEine Diskette. Crack von Divine mit Trainer: Leben, Bomben, Waffen und Tasten im Spiel.",
+    "en": "A horizontally scrolling space shooter in the tradition of Defender: the player's ship protects pods carrying the survivors of a destroyed planet while swarms of enemies attack at once. Shields, missiles and smart bombs help out. Two players can cooperate or compete.\n\nOne disk. Crack by Divine with trainer: lives, bombs, weapons and in-game keys."
+  },
+  "images": {
+    "ss": "images/8f/8f1747dc5701c508cf0014157a3d5a85b3898ff9.png",
+    "sstitle": "images/4f/4f571ca7dc66758ba880a4b0cd9d61f6522627e3.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

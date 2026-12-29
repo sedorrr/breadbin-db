@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "03b09f157467839e577b05753c4579d708853963",
+  "md5": "c14cbebbf11b70b6a7542e6c398504fd",
+  "crc32": "57c5c5c0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Arkanoid.adf"
+  ],
+  "title": "Arkanoid",
+  "year": "1987",
+  "publisher": "Discovery Software",
+  "developer": "Taito",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Mit dem Raumschiff „Vaus“ als Schläger lenkt man einen Ball gegen Mauern aus farbigen Steinen. Herabfallende Kapseln verlängern den Schläger, vervielfachen die Bälle oder rüsten ihn mit Lasern aus. Umsetzung des Automaten von Taito.\n\nEine Diskette.\n\nAutomat: Akira Fujita, Hiroshi Tsujino",
+  "texts": {
+    "de": "Mit dem Raumschiff „Vaus“ als Schläger lenkt man einen Ball gegen Mauern aus farbigen Steinen. Herabfallende Kapseln verlängern den Schläger, vervielfachen die Bälle oder rüsten ihn mit Lasern aus. Umsetzung des Automaten von Taito.\n\nEine Diskette.\n\nAutomat: Akira Fujita, Hiroshi Tsujino",
+    "en": "Using the “Vaus” spacecraft as a paddle, you steer a ball against walls of coloured bricks. Falling capsules lengthen the paddle, multiply the balls or equip it with lasers. Conversion of the Taito arcade game.\n\nOne disk.\n\nArcade game: Akira Fujita, Hiroshi Tsujino"
+  },
+  "images": {
+    "ss": "images/e3/e31b140f0c7298a0b576c8974efbef98d327f542.png",
+    "sstitle": "images/e0/e009030936ba032f653ae4e63f8d18ccf4764cc0.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b2e281c47001e862c85c6230be9dafb4d2025b66",
+  "md5": "fcfe9a7a350ebf4487c35ccb6d26f81e",
+  "crc32": "8029b69f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Terramex.adf"
+  ],
+  "title": "Terramex",
+  "year": "1987",
+  "publisher": "Grandslam",
+  "developer": "Teque Software",
+  "genres": [
+    "Abenteuer / Grafik",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Professor Eyestrain hat den Einschlag eines Asteroiden vorhergesagt, und nur er weiß, wie man die Erde retten kann. Fünf Abenteurer aus verschiedenen Ländern stehen zur Wahl, um ihn zu suchen. Unterwegs läuft und springt die Figur durch weitläufige Landschaften, sammelt Gegenstände ein und setzt sie an der passenden Stelle ein, um Hindernisse zu überwinden.\n\nEine Diskette.\n\nCode: S. Hollingworth, P. Harrap",
+  "texts": {
+    "de": "Professor Eyestrain hat den Einschlag eines Asteroiden vorhergesagt, und nur er weiß, wie man die Erde retten kann. Fünf Abenteurer aus verschiedenen Ländern stehen zur Wahl, um ihn zu suchen. Unterwegs läuft und springt die Figur durch weitläufige Landschaften, sammelt Gegenstände ein und setzt sie an der passenden Stelle ein, um Hindernisse zu überwinden.\n\nEine Diskette.\n\nCode: S. Hollingworth, P. Harrap",
+    "en": "Professor Eyestrain has predicted an asteroid strike, and only he knows how to save the Earth. Five adventurers from different countries can be chosen to search for him. Along the way the character walks and jumps through sprawling landscapes, picks up objects and uses each in the right place to get past obstacles.\n\nOne disk.\n\nCode: S. Hollingworth, P. Harrap"
+  },
+  "images": {
+    "ss": "images/17/170d4b866fe2779aed3266269b756ebb501c6818.png",
+    "sstitle": "images/f0/f06a8bdfb85dfc81ed7b164e70b6b632b8ac99b6.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

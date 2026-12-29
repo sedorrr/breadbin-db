@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "04e81a902e4ef94befae629605147c6d7f8bd289",
+  "md5": "27992ef6f1b35404e63b0f33ea3ef4bf",
+  "crc32": "86cb2968",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Pac-Mania.adf"
+  ],
+  "title": "Pac-Mania",
+  "year": "1988",
+  "publisher": "Grandslam",
+  "developer": "Teque Software",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Pac-Man in Schrägansicht: Die Labyrinthe scrollen, und die Figur kann über die Geister springen. Manche Geister springen allerdings mit. Punkte und Kraftpillen funktionieren wie beim Vorbild. Umsetzung des Automaten von Namco.\n\nEine Diskette. Crack von The Band mit Trainer: Leben und Startlevel.\n\nMusik: Ben Daglish",
+  "texts": {
+    "de": "Pac-Man in Schrägansicht: Die Labyrinthe scrollen, und die Figur kann über die Geister springen. Manche Geister springen allerdings mit. Punkte und Kraftpillen funktionieren wie beim Vorbild. Umsetzung des Automaten von Namco.\n\nEine Diskette. Crack von The Band mit Trainer: Leben und Startlevel.\n\nMusik: Ben Daglish",
+    "en": "Pac-Man seen at an angle: the mazes scroll, and the character can jump over the ghosts, although some ghosts jump as well. Dots and power pellets work as in the original. Conversion of the Namco arcade game.\n\nOne disk. Crack by The Band with trainer: lives and starting level.\n\nMusic: Ben Daglish"
+  },
+  "images": {
+    "ss": "images/1f/1f5acab7c15f83748beeb42910b808240a321830.png",
+    "sstitle": "images/21/2103bf3b6fac3c62b030761a6c4d3ee48a669069.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

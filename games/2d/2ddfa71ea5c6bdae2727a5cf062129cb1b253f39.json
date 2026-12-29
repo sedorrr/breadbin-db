@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "2ddfa71ea5c6bdae2727a5cf062129cb1b253f39",
+  "md5": "f6f0ab73295d686d4f473533efaa5ade",
+  "crc32": "92882a0f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Ninja Mission.adf"
+  ],
+  "title": "Ninja Mission",
+  "year": "1987",
+  "publisher": "Mastertronic",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "synopsis": "Ein Ninja dringt in eine Festung ein, deren Räume als einzelne Bildschirme ohne Scrollen aufgebaut sind, und wehrt sich mit Kampftechniken und Wurfwaffen gegen feindliche Krieger. Ziel ist es, die im Palast verstreuten Götzenfiguren einzusammeln. Die Räume lassen sich in beliebiger Reihenfolge erkunden. Vorlage ist „Ninja“ von 1986 für die 8-Bit-Rechner.\n\nEine Diskette.\n\nCode: Rick Nooner, Bruce Milner · Grafik: Tanya Platt, Joe Hitchens",
+  "texts": {
+    "de": "Ein Ninja dringt in eine Festung ein, deren Räume als einzelne Bildschirme ohne Scrollen aufgebaut sind, und wehrt sich mit Kampftechniken und Wurfwaffen gegen feindliche Krieger. Ziel ist es, die im Palast verstreuten Götzenfiguren einzusammeln. Die Räume lassen sich in beliebiger Reihenfolge erkunden. Vorlage ist „Ninja“ von 1986 für die 8-Bit-Rechner.\n\nEine Diskette.\n\nCode: Rick Nooner, Bruce Milner · Grafik: Tanya Platt, Joe Hitchens",
+    "en": "A ninja enters a fortress built from single non-scrolling screens and fends off enemy warriors with martial arts moves and throwing weapons. The goal is to collect the idols scattered around the palace. The rooms can be explored in any order. The game is based on the 1986 8-bit title “Ninja”.\n\nOne disk.\n\nCode: Rick Nooner, Bruce Milner · Graphics: Tanya Platt, Joe Hitchens"
+  },
+  "images": {
+    "ss": "images/40/4060e74a04ad900b498de110c2dc0b34939137a7.png",
+    "sstitle": "images/b5/b56e2787daceaf95116894b8961e0497841fcd42.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

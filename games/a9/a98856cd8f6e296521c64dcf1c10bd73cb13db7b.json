@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a98856cd8f6e296521c64dcf1c10bd73cb13db7b",
+  "md5": "46ee08512eee8874db166c591e2eca5a",
+  "crc32": "8c7eed79",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "P47 Thunderbolt.adf"
+  ],
+  "title": "P47 Thunderbolt",
+  "year": "1990",
+  "publisher": "Firebird",
+  "developer": "Source",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Horizontal scrollendes Shoot'em Up im Zweiten Weltkrieg, Umsetzung des Automaten P-47 von NMK und Jaleco. Mit einer Republic P-47 Thunderbolt kämpft man gegen Flugzeugverbände und Bodenziele, sammelt neue Waffen ein und stellt sich großen Endgegnern. Zwei Personen können gleichzeitig fliegen.\n\nEine Diskette. Fassung mit Trainer von Subway: Leben, Startlevel und Tasten im Spiel.",
+  "texts": {
+    "de": "Horizontal scrollendes Shoot'em Up im Zweiten Weltkrieg, Umsetzung des Automaten P-47 von NMK und Jaleco. Mit einer Republic P-47 Thunderbolt kämpft man gegen Flugzeugverbände und Bodenziele, sammelt neue Waffen ein und stellt sich großen Endgegnern. Zwei Personen können gleichzeitig fliegen.\n\nEine Diskette. Fassung mit Trainer von Subway: Leben, Startlevel und Tasten im Spiel.",
+    "en": "A horizontally scrolling shoot 'em up set in the Second World War, a conversion of the arcade game P-47 by NMK and Jaleco. Flying a Republic P-47 Thunderbolt, the player battles aircraft formations and ground targets, collects new weapons and faces large bosses. Two players can fly at the same time.\n\nOne disk. Version with trainer by Subway: lives, starting level and in-game keys."
+  },
+  "images": {
+    "ss": "images/33/33dc38bd43a9f97a77b6b970037cdea3fc6e22c1.png",
+    "sstitle": "images/9c/9c6366a6531f59506886ce62d68c9da8b90edbfb.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

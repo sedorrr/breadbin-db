@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "766913a6d7c908f7f05c5ff299d63bcd0be7ada6",
+  "md5": "1634d0e0ba1f3b6d3657c004bb27b3ca",
+  "crc32": "9fb42acc",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "ChopperX-1.2.adf"
+  ],
+  "title": "Chopper X",
+  "year": "2026",
+  "publisher": "mrdig",
+  "developer": "MrDig",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung der Atari-ST-Fassung von Chopper X (Paradox, 1988), die vom Automaten Tiger-Heli angeregt ist. Ein Hubschrauber fliegt über eine scrollende Landschaft und beschießt Ziele mit Raketen. Der ST-Code läuft unverändert bis auf die Hardwarezugriffe. Neben der originalgetreuen Variante gibt es eine überarbeitete mit weicherem Scrollen und neuen Klängen.\n\nEine Diskette.\n\nCode: Janko Mrsic-Flögel · Grafik: Mungo Amyatt-Leir · Musik: Janko Mrsic-Flögel",
+  "texts": {
+    "de": "Umsetzung der Atari-ST-Fassung von Chopper X (Paradox, 1988), die vom Automaten Tiger-Heli angeregt ist. Ein Hubschrauber fliegt über eine scrollende Landschaft und beschießt Ziele mit Raketen. Der ST-Code läuft unverändert bis auf die Hardwarezugriffe. Neben der originalgetreuen Variante gibt es eine überarbeitete mit weicherem Scrollen und neuen Klängen.\n\nEine Diskette.\n\nCode: Janko Mrsic-Flögel · Grafik: Mungo Amyatt-Leir · Musik: Janko Mrsic-Flögel",
+    "en": "A conversion of the Atari ST version of Chopper X (Paradox, 1988), which was inspired by the arcade game Tiger-Heli. A helicopter flies over a scrolling landscape and fires missiles at targets. The ST code runs unchanged apart from hardware access. Besides the faithful mode there is an enhanced one with smoother scrolling and new sounds.\n\nOne disk.\n\nCode: Janko Mrsic-Flögel · Graphics: Mungo Amyatt-Leir · Music: Janko Mrsic-Flögel"
+  },
+  "images": {
+    "ss": "images/89/89f221359e85c9bc689a69639086f0ebee5a18db.png",
+    "sstitle": "images/e4/e41da7b5a2faebb2e332d78081bce5cfe8540899.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

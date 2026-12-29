@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4c289ce2159a63ee634384169624d5498b8b9080",
+  "md5": "fe2f57ab4fe6b20152c5ff877e47141c",
+  "crc32": "1236c653",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "CarVup.adf"
+  ],
+  "title": "Car-Vup",
+  "year": "1990",
+  "publisher": "Core Design",
+  "developer": "Core Design",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Von Jalecos Automatenspiel City Connection angeregtes Plattformspiel. Das kleine Auto Arnie hat keine Bremsen und muss springend jede Plattform eines Levels befahren, Gegnern ausweichen und dabei die Zeit beachten. Nach je drei Levels befreit es einen Tierfreund.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Waffen, Tasten im Spiel und Startlevel.\n\nCode: Robert Toon · Grafik: Terry Lloyd · Musik: Matthew Simmonds",
+  "texts": {
+    "de": "Von Jalecos Automatenspiel City Connection angeregtes Plattformspiel. Das kleine Auto Arnie hat keine Bremsen und muss springend jede Plattform eines Levels befahren, Gegnern ausweichen und dabei die Zeit beachten. Nach je drei Levels befreit es einen Tierfreund.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Waffen, Tasten im Spiel und Startlevel.\n\nCode: Robert Toon · Grafik: Terry Lloyd · Musik: Matthew Simmonds",
+    "en": "A platform game inspired by Jaleco's arcade title City Connection. Arnie, a little car without brakes, has to jump around and drive over every platform in a level while avoiding enemies and watching the clock. After every three levels it rescues an animal friend.\n\nOne disk. Flashtro version with trainer: lives, weapons, in-game keys and starting level.\n\nCode: Robert Toon · Graphics: Terry Lloyd · Music: Matthew Simmonds"
+  },
+  "images": {
+    "ss": "images/da/da1b8e221e71c7e56d80bf3f2e791a03e808bf9a.png",
+    "sstitle": "images/a5/a516fab5d736e2d6fabd9d305dde760cea645617.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

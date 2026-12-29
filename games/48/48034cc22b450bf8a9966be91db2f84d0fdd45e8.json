@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "48034cc22b450bf8a9966be91db2f84d0fdd45e8",
+  "md5": "3ac42a5a46f5f6cca87e8acc8b238203",
+  "crc32": "9a32f2ea",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Rock'n Roll.adf"
+  ],
+  "title": "Rock'n Roll",
+  "year": "1989",
+  "publisher": "Rainbow Arts",
+  "developer": "Dynamic Visions",
+  "genres": [
+    "Puzzle",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Mit der Maus rollt man eine Kugel durch verwinkelte Level voller Hindernisse, Fallen und Schalter und sammelt nützliche Gegenstände ein, um den Ausgang zu erreichen. Idee und Programm stammen von Frank Prasse, die Musik der Amiga-Fassung von Chris Hülsbeck.\n\nEine Diskette. Wird mit der Maus gespielt.\n\nCode: Frank Prasse · Musik: Chris Hülsbeck",
+  "texts": {
+    "de": "Mit der Maus rollt man eine Kugel durch verwinkelte Level voller Hindernisse, Fallen und Schalter und sammelt nützliche Gegenstände ein, um den Ausgang zu erreichen. Idee und Programm stammen von Frank Prasse, die Musik der Amiga-Fassung von Chris Hülsbeck.\n\nEine Diskette. Wird mit der Maus gespielt.\n\nCode: Frank Prasse · Musik: Chris Hülsbeck",
+    "en": "A ball is rolled with the mouse through convoluted levels full of obstacles, traps and switches, collecting useful items on the way to the exit. Idea and programming are by Frank Prasse, and the music of the Amiga version is by Chris Huelsbeck.\n\nOne disk. Played with the mouse.\n\nCode: Frank Prasse · Music: Chris Hülsbeck"
+  },
+  "images": {
+    "sstitle": "images/91/91977ddca6c59f28372e382c7bea33a640069d41.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

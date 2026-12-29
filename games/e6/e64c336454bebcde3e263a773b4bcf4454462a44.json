@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e64c336454bebcde3e263a773b4bcf4454462a44",
+  "md5": "217613fe67a6e73189fd106fc1ac806f",
+  "crc32": "0dd7dd14",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Pipe Mania.adf"
+  ],
+  "title": "Pipe Mania",
+  "year": "1989",
+  "publisher": "Empire",
+  "developer": "The Assembly Line",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "Aus zufällig vorgegebenen Rohrstücken, die sich nicht drehen lassen, baut man auf einem Raster eine Leitung, bevor die Flüssigkeit zu fließen beginnt. Jedes Level verlangt eine Mindestlänge; später fließt der Schleim schneller und Hindernisse erschweren den Bau.\n\nEine Diskette. Crack von Oracle.",
+  "texts": {
+    "de": "Aus zufällig vorgegebenen Rohrstücken, die sich nicht drehen lassen, baut man auf einem Raster eine Leitung, bevor die Flüssigkeit zu fließen beginnt. Jedes Level verlangt eine Mindestlänge; später fließt der Schleim schneller und Hindernisse erschweren den Bau.\n\nEine Diskette. Crack von Oracle.",
+    "en": "Using randomly dispensed pipe pieces that cannot be rotated, the player lays a pipeline on a grid before the liquid starts to flow. Each level requires a minimum length; later the slime moves faster and obstacles get in the way.\n\nOne disk. Crack by Oracle."
+  },
+  "images": {
+    "ss": "images/99/997147236032e384b3fc709b6b8e44f2f4e66060.png",
+    "sstitle": "images/f8/f8fd92d156efdaeffe91ecc39349dee414b3cebf.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "d0fa114221403b0ae70678b509543cb7eeee5e7e",
+  "md5": "085b886b187b134e656842178b539343",
+  "crc32": "dea5c553",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Crazy Sue Goes On.adf"
+  ],
+  "title": "Crazy Sue Goes On",
+  "year": "1992",
+  "publisher": "Amiga Fun",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Fortsetzung von Crazy Sue: Das kleine Mädchen Sue bekommt es diesmal mit der Frau des bösen Zauberers zu tun, den sie im ersten Teil besiegt hat. In seitlich scrollenden Leveln wird gelaufen und gesprungen, während Gegnern und Hindernissen auszuweichen ist.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Zeit, keine Kollision, Tasten im Spiel und Schlüssel.",
+  "texts": {
+    "de": "Fortsetzung von Crazy Sue: Das kleine Mädchen Sue bekommt es diesmal mit der Frau des bösen Zauberers zu tun, den sie im ersten Teil besiegt hat. In seitlich scrollenden Leveln wird gelaufen und gesprungen, während Gegnern und Hindernissen auszuweichen ist.\n\nEine Diskette. Fassung von Flashtro mit Trainer: Leben, Zeit, keine Kollision, Tasten im Spiel und Schlüssel.",
+    "en": "In the sequel to Crazy Sue, the little girl now has to deal with the wife of the evil wizard she defeated in the first game. The side-scrolling levels call for running and jumping while avoiding enemies and obstacles.\n\nOne disk. Flashtro version with trainer: lives, time, no collision, in-game keys and keys."
+  },
+  "images": {
+    "ss": "images/4f/4f765a7a0fd71e1ed83f27c767d955627501d349.png",
+    "sstitle": "images/e1/e1ba561d54d3554442ddcead3d2c3a92478cb27b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "a40b1caad8f6f47a94a26e263c2dfa71e328bd37",
+  "md5": "88a0301c12588218aa92aa801ff57d9c",
+  "crc32": "79529871",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Galaga '92.adf"
+  ],
+  "title": "Galaga '92",
+  "year": "1992",
+  "developer": "Geert Coelmont, Romain Voes",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Variante des Klassikers Galaga: Am unteren Bildschirmrand bewegt man ein Raumschiff und schießt auf Alien-Formationen, die im Sturzflug angreifen. Die vielen Level bieten große Gegner am Ende der Abschnitte, Bonusrunden und Kamikaze-Angriffe.\n\nEine Diskette.",
+  "texts": {
+    "de": "Variante des Klassikers Galaga: Am unteren Bildschirmrand bewegt man ein Raumschiff und schießt auf Alien-Formationen, die im Sturzflug angreifen. Die vielen Level bieten große Gegner am Ende der Abschnitte, Bonusrunden und Kamikaze-Angriffe.\n\nEine Diskette.",
+    "en": "A variation on the classic Galaga: a ship moves along the bottom of the screen and shoots alien formations that swoop down to attack. The numerous levels offer big enemies at the end of stages, bonus rounds and kamikaze raids.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/a5/a5e5c22460184086f5b4f429da2daa313e9baf82.png",
+    "sstitle": "images/6d/6d155e631f6fc074d9b8b4eeefc15b5ba9333a08.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

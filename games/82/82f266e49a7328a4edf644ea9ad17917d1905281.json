@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "82f266e49a7328a4edf644ea9ad17917d1905281",
+  "md5": "f11dc845a361c9c90ba36a7126d00305",
+  "crc32": "2248c9b4",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Barbarian - The Ultimate Warrior.adf"
+  ],
+  "title": "Barbarian: The Ultimate Warrior",
+  "year": "1988",
+  "publisher": "Palace Software",
+  "developer": "Palace Software",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Schwertkampfspiel von Palace: Zwei Barbaren treten in seitlicher Ansicht gegeneinander an und setzen Hiebe, Tritte, Rollen und Paraden ein, bis hin zum abgeschlagenen Kopf. Allein kämpft man sich durch eine Reihe von Gegnern, um die Prinzessin aus der Gewalt des Zauberers Drax zu befreien. Zu zweit gibt es Duelle.\n\nEine Diskette.",
+  "texts": {
+    "de": "Schwertkampfspiel von Palace: Zwei Barbaren treten in seitlicher Ansicht gegeneinander an und setzen Hiebe, Tritte, Rollen und Paraden ein, bis hin zum abgeschlagenen Kopf. Allein kämpft man sich durch eine Reihe von Gegnern, um die Prinzessin aus der Gewalt des Zauberers Drax zu befreien. Zu zweit gibt es Duelle.\n\nEine Diskette.",
+    "en": "A sword-fighting game from Palace: two barbarians face each other in side view, using slashes, kicks, rolls and parries, up to a decapitating blow. A single player battles through a series of opponents to free the princess from the wizard Drax. Two players can duel.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/9e/9e252eccf13e337342c9260dce591b850d43b7c8.png",
+    "sstitle": "images/d6/d6eab5ceb97fbbba3385eb9495dd738d7ba22966.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

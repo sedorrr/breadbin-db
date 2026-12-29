@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "930e46bead38aed2cf492235d05c86e4481318aa",
+  "md5": "0600831f74fb3b18b3f4be0c40661da1",
+  "crc32": "64970204",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Exolon.adf"
+  ],
+  "title": "Exolon",
+  "year": "1989",
+  "publisher": "Hewson",
+  "developer": "Linel",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein Raumsoldat marschiert Bildschirm für Bildschirm durch eine fremde Welt. Mit dem Blaster werden Aliens abgeschossen, Granaten zerstören größere Hindernisse, und der begrenzte Vorrat will an Stationen aufgefüllt werden. Ein Kampfanzug bietet zusätzlichen Schutz.\n\nEine Diskette. Fassung mit Trainer von Cosmos: Leben, Munition und Bomben.",
+  "texts": {
+    "de": "Ein Raumsoldat marschiert Bildschirm für Bildschirm durch eine fremde Welt. Mit dem Blaster werden Aliens abgeschossen, Granaten zerstören größere Hindernisse, und der begrenzte Vorrat will an Stationen aufgefüllt werden. Ein Kampfanzug bietet zusätzlichen Schutz.\n\nEine Diskette. Fassung mit Trainer von Cosmos: Leben, Munition und Bomben.",
+    "en": "A space soldier marches screen by screen through an alien world. Aliens are shot with the blaster, grenades destroy larger obstacles, and the limited supply has to be topped up at dispensers. An exoskeleton suit offers extra protection.\n\nOne disk. Version with trainer by Cosmos: lives, ammo and bombs."
+  },
+  "images": {
+    "ss": "images/36/36a7d1f4abe866d3b4968f69d70d1793e5432ff9.png",
+    "sstitle": "images/1f/1f590a582507d434dd5b694f1895fa57b4109918.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "83919b064f234f7c22a14ab50079c672199c25e4",
+  "md5": "060943e951cb815ae370c96527f01bb2",
+  "crc32": "f4d8d1ea",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "vinefall.adf"
+  ],
+  "title": "VineFall",
+  "year": "2026",
+  "publisher": "8 Bit Games",
+  "developer": "8 Bit Games",
+  "genres": [
+    "Plattform",
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Dschungel- und Höhlenerkundung im Stil von Pitfall: In 32 Räumen müssen innerhalb von 20 Minuten alle 16 Götzenfiguren gefunden werden. Man läuft, springt, schwingt an Lianen und steigt Leitern hinab. Ratten, Wespen, Piranhas, Fässer, Wasser und Fallgruben kosten Herzen oder Leben; Steinwände trennen die Höhlen, sodass manche Figuren nur über bestimmte Wege erreichbar sind.\n\nEine Diskette. 1 MB RAM (512 KB Chip + 512 KB Slow); PAL.",
+  "texts": {
+    "de": "Dschungel- und Höhlenerkundung im Stil von Pitfall: In 32 Räumen müssen innerhalb von 20 Minuten alle 16 Götzenfiguren gefunden werden. Man läuft, springt, schwingt an Lianen und steigt Leitern hinab. Ratten, Wespen, Piranhas, Fässer, Wasser und Fallgruben kosten Herzen oder Leben; Steinwände trennen die Höhlen, sodass manche Figuren nur über bestimmte Wege erreichbar sind.\n\nEine Diskette. 1 MB RAM (512 KB Chip + 512 KB Slow); PAL.",
+    "en": "A jungle and cave exploration game in the style of Pitfall: all 16 idols hidden in 32 rooms have to be found within 20 minutes. The explorer runs, jumps, swings on vines and climbs down ladders. Rats, wasps, piranhas, barrels, water and pits cost hearts or lives; stone walls split the caves, so some idols can only be reached by particular routes.\n\nOne disk. 1 MB RAM (512 KB chip + 512 KB slow); PAL."
+  },
+  "images": {
+    "ss": "images/07/07881de78e071d92c6b93b5c5d6c2210d3f9afd7.png",
+    "sstitle": "images/0e/0e1621c83794d69873c5809dd0155a38246b59a3.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

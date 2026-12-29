@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8fe845f10fe2f0c01f500e47c2949172dd768a89",
+  "md5": "19c137a96eeda13a8de9762f16909c74",
+  "crc32": "069d2b17",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Joan of Arc (1989)(Chip)(De)(Disk 2 of 2).adf"
+  ],
+  "title": "Joan of Arc",
+  "year": "1989",
+  "publisher": "Brøderbund",
+  "developer": "Chip",
+  "genres": [
+    "Strategie",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Strategiespiel mit Actionszenen zum Hundertjährigen Krieg. In der Rolle des französischen Königs Karl VII. verwaltet man Finanzen und Truppen, führt Feldzüge gegen die Engländer und erobert mit Jeanne d’Arc nach und nach das Land zurück.\n\nZwei Disketten.",
+  "texts": {
+    "de": "Strategiespiel mit Actionszenen zum Hundertjährigen Krieg. In der Rolle des französischen Königs Karl VII. verwaltet man Finanzen und Truppen, führt Feldzüge gegen die Engländer und erobert mit Jeanne d’Arc nach und nach das Land zurück.\n\nZwei Disketten.",
+    "en": "A strategy game with action scenes set in the Hundred Years’ War. Playing the French king Charles VII, one manages money and troops, leads campaigns against the English and, with Joan of Arc, wins back the country step by step.\n\nTwo disks."
+  },
+  "images": {
+    "ss": "images/d0/d004a8ae6a72522ff0147533c9457b35aa12ca3e.png",
+    "sstitle": "images/59/59d0bd7c29dfeec2c813743fcadbb474926cc7bd.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

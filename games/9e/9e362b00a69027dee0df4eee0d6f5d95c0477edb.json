@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "9e362b00a69027dee0df4eee0d6f5d95c0477edb",
+  "md5": "22153b242ea699a0d64262a18bfdf438",
+  "crc32": "2b002485",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Super Huey.adf"
+  ],
+  "title": "Super Huey",
+  "year": "1986",
+  "publisher": "Cosmi",
+  "developer": "Cosmi",
+  "genres": [
+    "Simulation"
+  ],
+  "synopsis": "Hubschraubersimulation mit Blick aus dem Cockpit. Drehzahl, Höhe, Geschwindigkeit und weitere Werte werden über die Instrumente überwacht, ein Bordbildschirm zeigt Meldungen an. Neben einer Flugschule gehören Erkundungs-, Rettungs- und Kampfeinsätze zum Spiel. Vorlage ist „Super Huey UH-IX“, das 1985 zuerst für den C64 erschien.\n\nEine Diskette.",
+  "texts": {
+    "de": "Hubschraubersimulation mit Blick aus dem Cockpit. Drehzahl, Höhe, Geschwindigkeit und weitere Werte werden über die Instrumente überwacht, ein Bordbildschirm zeigt Meldungen an. Neben einer Flugschule gehören Erkundungs-, Rettungs- und Kampfeinsätze zum Spiel. Vorlage ist „Super Huey UH-IX“, das 1985 zuerst für den C64 erschien.\n\nEine Diskette.",
+    "en": "A helicopter simulation seen from the cockpit. Rotor speed, altitude, air speed and other values are monitored on the instruments, and an on-board screen displays messages. Besides a flight school, the game contains exploration, rescue and combat missions. It is based on “Super Huey UH-IX”, first released for the C64 in 1985.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/37/37a90738d6fd3a7f56acd261dc784d94cb240183.png",
+    "sstitle": "images/0a/0a159894bfb0b5eefc683a84d54dc1c3f29c7418.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

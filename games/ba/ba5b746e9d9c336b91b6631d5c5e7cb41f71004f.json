@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ba5b746e9d9c336b91b6631d5c5e7cb41f71004f",
+  "md5": "3110417e1e2ae0c1877db6602894ae3a",
+  "crc32": "d91e76e0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Austerlitz.adf"
+  ],
+  "title": "Austerlitz",
+  "year": "1989",
+  "publisher": "Mirrorsoft",
+  "developer": "Personal Software Services",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Rundenbasiertes Strategiespiel zur Schlacht von Austerlitz in den Napoleonischen Kriegen: Napoleons Truppen verteidigen das Dorf Austerlitz gegen die anrückende Armee des russischen Zaren Alexander I. Der Entwickler Peter Turcan schuf ähnliche Spiele wie Waterloo und Borodino.\n\nEine Diskette.\n\nCode: Peter Turcan",
+  "texts": {
+    "de": "Rundenbasiertes Strategiespiel zur Schlacht von Austerlitz in den Napoleonischen Kriegen: Napoleons Truppen verteidigen das Dorf Austerlitz gegen die anrückende Armee des russischen Zaren Alexander I. Der Entwickler Peter Turcan schuf ähnliche Spiele wie Waterloo und Borodino.\n\nEine Diskette.\n\nCode: Peter Turcan",
+    "en": "A turn-based strategy game about the Battle of Austerlitz in the Napoleonic Wars: Napoleon's forces defend the village of Austerlitz against the advancing army of the Russian Tsar Alexander I. Its developer Peter Turcan also wrote similar games such as Waterloo and Borodino.\n\nOne disk.\n\nCode: Peter Turcan"
+  },
+  "images": {
+    "ss": "images/83/83a63d2e5abae2ab6fa20faa6d13b7fc00165c86.png",
+    "sstitle": "images/7d/7d2a4f3f4f77f423e54b57c4059abc1fd6530942.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

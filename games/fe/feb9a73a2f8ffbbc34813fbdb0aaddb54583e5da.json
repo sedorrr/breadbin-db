@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "feb9a73a2f8ffbbc34813fbdb0aaddb54583e5da",
+  "md5": "f52f2b55240da1afdceb1af731fc1ac7",
+  "crc32": "dda70df0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "scion_ex_v1.0h.adf"
+  ],
+  "title": "Scion Ex",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten Scion von 1984, erweitert um Bosskämpfe und ein rollendes Raumschiff; beides lässt sich für das ursprüngliche Spielgefühl abschalten. Mit Bomben, die erst nach dem Einsammeln eines Pods verfügbar sind, zerstört man Energiegeneratoren, was zum Abschluss der Stufen nötig ist. Einstellungen und Bestenliste werden auf Diskette gespeichert.\n\nEine Diskette. Läuft auf Amiga 500 mit 512 KB; Bombe per zweitem Feuerknopf oder ALT.\n\nCode: Peppe74",
+  "texts": {
+    "de": "Umsetzung des Automaten Scion von 1984, erweitert um Bosskämpfe und ein rollendes Raumschiff; beides lässt sich für das ursprüngliche Spielgefühl abschalten. Mit Bomben, die erst nach dem Einsammeln eines Pods verfügbar sind, zerstört man Energiegeneratoren, was zum Abschluss der Stufen nötig ist. Einstellungen und Bestenliste werden auf Diskette gespeichert.\n\nEine Diskette. Läuft auf Amiga 500 mit 512 KB; Bombe per zweitem Feuerknopf oder ALT.\n\nCode: Peppe74",
+    "en": "A conversion of the 1984 arcade game Scion, extended with boss fights and a rolling ship; both can be switched off for the original experience. Bombs, available only after collecting a pod, destroy the energy generators, which is required to complete the stages. Settings and high scores are saved to disk.\n\nOne disk. Runs on an Amiga 500 with 512 KB; bomb on the second button or ALT.\n\nCode: Peppe74"
+  },
+  "images": {
+    "ss": "images/e0/e060579bf63ef036399a4e82a4df34b6e28f9385.png",
+    "sstitle": "images/c1/c1c1edabfaa25906bf1a21faa819d37353e7fc0f.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

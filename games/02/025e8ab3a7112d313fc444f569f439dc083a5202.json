@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "025e8ab3a7112d313fc444f569f439dc083a5202",
+  "md5": "c7c2a5a99a21d886c15f39b7e3077469",
+  "crc32": "fb21b86d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Flight Simulator II.adf"
+  ],
+  "title": "Flight Simulator II",
+  "year": "1986",
+  "publisher": "subLOGIC",
+  "developer": "subLOGIC",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Zivile Flugsimulation von Bruce Artwick: Ein Propellerflugzeug wird mit Instrumenten gesteuert, während die Landschaft mit Flughäfen in 3D zu sehen ist. Start, Navigation und Landung wollen gelernt sein, Wetter und Tageszeit lassen sich einstellen.\n\nEine Diskette. Spielsprache Englisch oder Deutsch.",
+  "texts": {
+    "de": "Zivile Flugsimulation von Bruce Artwick: Ein Propellerflugzeug wird mit Instrumenten gesteuert, während die Landschaft mit Flughäfen in 3D zu sehen ist. Start, Navigation und Landung wollen gelernt sein, Wetter und Tageszeit lassen sich einstellen.\n\nEine Diskette. Spielsprache Englisch oder Deutsch.",
+    "en": "A civil flight simulation by Bruce Artwick: a propeller aircraft is flown using its instruments while the landscape with its airports is shown in 3D. Take-off, navigation and landing take practice, and weather and time of day can be set.\n\nOne disk. Available in English or German."
+  },
+  "images": {
+    "ss": "images/b3/b38a9ad5e010238e865effdfb7189ec9cb1def5e.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

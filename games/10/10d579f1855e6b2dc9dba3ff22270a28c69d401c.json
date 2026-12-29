@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "10d579f1855e6b2dc9dba3ff22270a28c69d401c",
+  "md5": "4eb4934ce857665633efc6c9c88b4013",
+  "crc32": "b8487e0d",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Sherlock - The Riddle of the Crown Jewels.adf"
+  ],
+  "title": "Sherlock: The Riddle of the Crown Jewels",
+  "year": "1988",
+  "publisher": "Infocom",
+  "developer": "Challenge, Inc.",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Im London des Jahres 1887 sind kurz vor dem Thronjubiläum von Königin Victoria die Kronjuwelen aus dem Tower verschwunden. Sherlock Holmes überlässt die Ermittlungen Dr. Watson, der 48 Stunden Zeit hat. Das reine Textadventure führt, teils per Kutsche, zu Orten wie Westminster Abbey, Madame Tussauds und Big Ben, wo Rätsel und Hinweise auf die Spur der Juwelen bringen.\n\nEine Diskette. Eingabe englischer Befehle über die Tastatur.\n\nCode: Bob Bates",
+  "texts": {
+    "de": "Im London des Jahres 1887 sind kurz vor dem Thronjubiläum von Königin Victoria die Kronjuwelen aus dem Tower verschwunden. Sherlock Holmes überlässt die Ermittlungen Dr. Watson, der 48 Stunden Zeit hat. Das reine Textadventure führt, teils per Kutsche, zu Orten wie Westminster Abbey, Madame Tussauds und Big Ben, wo Rätsel und Hinweise auf die Spur der Juwelen bringen.\n\nEine Diskette. Eingabe englischer Befehle über die Tastatur.\n\nCode: Bob Bates",
+    "en": "In the London of 1887, the Crown Jewels have vanished from the Tower just before Queen Victoria's jubilee. Sherlock Holmes leaves the investigation to Dr Watson, who has 48 hours. The pure text adventure leads, partly by cab, to places such as Westminster Abbey, Madame Tussauds and Big Ben, where riddles and clues point the way to the jewels.\n\nOne disk. Commands are typed in English on the keyboard.\n\nCode: Bob Bates"
+  },
+  "images": {
+    "ss": "images/59/59143bb966f9bd3ba87f7591f896e8fae3068944.png",
+    "sstitle": "images/4d/4d0427150d699d6445f149b3e15d3c346c91ab67.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b95582b0412df3fd36003694ef648cfd50c9ac8a",
+  "md5": "9798f705462bbd9a69c37783def6fa10",
+  "crc32": "242341f2",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "BuilderLand - The Story of Melba.adf"
+  ],
+  "title": "BuilderLand: The Story of Melba",
+  "year": "1991",
+  "publisher": "Loriciel",
+  "genres": [
+    "Puzzle",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Knobelspiel in seitlich scrollenden Abschnitten. Man sammelt Gegenstände wie Kisten, Waffen und Plattformen ein und setzt sie so ein, dass die Figur die Gefahren auf ihrem Weg überlebt. Neben dem Planen gibt es auch Kampfeinlagen.\n\nEine Diskette.",
+  "texts": {
+    "de": "Knobelspiel in seitlich scrollenden Abschnitten. Man sammelt Gegenstände wie Kisten, Waffen und Plattformen ein und setzt sie so ein, dass die Figur die Gefahren auf ihrem Weg überlebt. Neben dem Planen gibt es auch Kampfeinlagen.\n\nEine Diskette.",
+    "en": "A puzzle game in side-scrolling stages. The player collects items such as boxes, weapons and platforms and places them so that the character survives the dangers along the way. Besides planning there are also combat sections.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/1d/1db86587968a3e022d83eb041be6a283081a9e12.png",
+    "sstitle": "images/0f/0f9b72dacc7878f71fb1071dbdfb0fa4bde55a8c.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

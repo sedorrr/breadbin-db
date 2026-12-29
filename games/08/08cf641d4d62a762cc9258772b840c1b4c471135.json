@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "08cf641d4d62a762cc9258772b840c1b4c471135",
+  "md5": "0cd7cf06fd85294d825d731de78783ae",
+  "crc32": "862822e4",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "X-Out (1990)(Rainbow Arts).adf"
+  ],
+  "title": "X-Out",
+  "year": "1990",
+  "publisher": "Rainbow Arts",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Horizontal scrollender Shooter, der unter Wasser spielt. Durch fünf Levels mit Zwischen- und Endgegnern feuert man auf Scharen von Feinden. Vor jedem Level kauft man im Laden Schiffe und Waffen und ordnet die Waffen frei am Rumpf an.\n\nEine Diskette.",
+  "texts": {
+    "de": "Horizontal scrollender Shooter, der unter Wasser spielt. Durch fünf Levels mit Zwischen- und Endgegnern feuert man auf Scharen von Feinden. Vor jedem Level kauft man im Laden Schiffe und Waffen und ordnet die Waffen frei am Rumpf an.\n\nEine Diskette.",
+    "en": "A horizontally scrolling shooter set underwater. Across five levels with mid- and end-level bosses the player fires at swarms of enemies. Between levels, ships and weapons are bought in a shop and the weapons can be mounted freely on the hull.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/d2/d28a93675cdf41cc885ef6d21de2bd0fa8b65964.png",
+    "sstitle": "images/33/3357a519ed0b25863d6d5632b22c11042f4029be.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

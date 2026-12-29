@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5b3adeb44beb613649f2460829f6cbc402a4ec6e",
+  "md5": "a42cae738fcaee282bc88e0435bcb7bc",
+  "crc32": "10f47a2b",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Speedboat Assassins.adf"
+  ],
+  "title": "Speedboat Assassin",
+  "year": "1989",
+  "publisher": "Mastertronic",
+  "developer": "Binary Design",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "Mit einem bewaffneten Rennboot, von hinten gesehen, geht es unter Zeitdruck durch berühmte Häfen, angefangen in New York. Treibende Minen säumen die Fahrrinne, ein Hubschrauber greift an. In jedem Hafen sind feindliche Ziele auszuschalten, ehe es weitergeht.\n\nEine Diskette.\n\nCode: Grant Evans",
+  "texts": {
+    "de": "Mit einem bewaffneten Rennboot, von hinten gesehen, geht es unter Zeitdruck durch berühmte Häfen, angefangen in New York. Treibende Minen säumen die Fahrrinne, ein Hubschrauber greift an. In jedem Hafen sind feindliche Ziele auszuschalten, ehe es weitergeht.\n\nEine Diskette.\n\nCode: Grant Evans",
+    "en": "An armed speedboat, seen from behind, races against the clock through famous harbours, starting in New York. Floating mines line the channel and a helicopter attacks. In each harbour enemy targets have to be destroyed before the mission moves on.\n\nOne disk.\n\nCode: Grant Evans"
+  },
+  "images": {
+    "ss": "images/bc/bc07fa26cb75d656002b07fa69ec67556b6fb0db.png",
+    "sstitle": "images/6f/6f95a820ed7157b4f3596d15247c3bed40b4d617.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

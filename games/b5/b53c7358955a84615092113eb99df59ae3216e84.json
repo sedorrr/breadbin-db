@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b53c7358955a84615092113eb99df59ae3216e84",
+  "md5": "e2171e29a14e54ee271d7e2c01ac9e86",
+  "crc32": "ec3ab7d9",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Encounter.adf"
+  ],
+  "title": "Encounter",
+  "year": "1991",
+  "publisher": "Novagen",
+  "developer": "Paul Woakes",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Neufassung des 1983 für Atari 8-Bit und C64 erschienenen Shooters von Paul Woakes. Aus der Ich-Perspektive steuert man ein Fahrzeug über eine weite Ebene voller Säulen und bekämpft angreifende Flugobjekte, wobei die Säulen als Deckung dienen. Ist die vorgegebene Zahl an Zielen abgeschossen, geht es in den nächsten Level; der Schild verträgt nur wenige Treffer.\n\nEine Diskette. Crack von Skid Row mit Trainer von Setrox: Energie und Startlevel.\n\nCode: Paul Woakes",
+  "texts": {
+    "de": "Neufassung des 1983 für Atari 8-Bit und C64 erschienenen Shooters von Paul Woakes. Aus der Ich-Perspektive steuert man ein Fahrzeug über eine weite Ebene voller Säulen und bekämpft angreifende Flugobjekte, wobei die Säulen als Deckung dienen. Ist die vorgegebene Zahl an Zielen abgeschossen, geht es in den nächsten Level; der Schild verträgt nur wenige Treffer.\n\nEine Diskette. Crack von Skid Row mit Trainer von Setrox: Energie und Startlevel.\n\nCode: Paul Woakes",
+    "en": "A new version of Paul Woakes' shooter first released in 1983 for Atari 8-bit computers and the C64. From a first-person view the player drives across a wide plain dotted with pillars and fights attacking craft, using the pillars as cover. Once the required number of targets has been destroyed, the next level follows; the shield only withstands a few hits.\n\nOne disk. Crack by Skid Row with trainer by Setrox: energy and starting level.\n\nCode: Paul Woakes"
+  },
+  "images": {
+    "ss": "images/8d/8d9f4109278806ca441f6801c5c404845bfe0447.png",
+    "sstitle": "images/dd/dd01bfcd4a07b80bf49f51daa148285c74376381.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

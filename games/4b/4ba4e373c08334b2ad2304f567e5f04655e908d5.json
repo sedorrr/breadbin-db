@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "4ba4e373c08334b2ad2304f567e5f04655e908d5",
+  "md5": "343dfcfb53e1122a4dea441243f48450",
+  "crc32": "710943f0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Knight Orc.adf"
+  ],
+  "title": "Knight Orc",
+  "year": "1987",
+  "publisher": "Rainbird",
+  "developer": "Level 9",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "synopsis": "Textadventure mit Grafiken, in dem man die Rolle des Orks Grindleguts übernimmt. Er erwacht nach einem Gelage mitten am Tag in misslicher Lage und muss sich in einer Fantasiewelt durchschlagen, in der er bei den übrigen Bewohnern nicht gern gesehen ist. Befehle werden in ganzen Sätzen eingetippt.\n\nEine Diskette. Die Texte sind auf Englisch. Crack von Delta Force.",
+  "texts": {
+    "de": "Textadventure mit Grafiken, in dem man die Rolle des Orks Grindleguts übernimmt. Er erwacht nach einem Gelage mitten am Tag in misslicher Lage und muss sich in einer Fantasiewelt durchschlagen, in der er bei den übrigen Bewohnern nicht gern gesehen ist. Befehle werden in ganzen Sätzen eingetippt.\n\nEine Diskette. Die Texte sind auf Englisch. Crack von Delta Force.",
+    "en": "A text adventure with pictures in which the player takes the role of Grindleguts the orc. He wakes up in broad daylight after a binge, in an awkward spot, and has to make his way through a fantasy world where the other inhabitants are not fond of him. Commands are typed as sentences.\n\nOne disk. The game text is in English. Crack by Delta Force."
+  },
+  "images": {
+    "ss": "images/92/9222cf6311aa064850527b87d05e666025e17961.png",
+    "sstitle": "images/4f/4f73bc87e87a04290e8f52abfdceaf2fe93f0d91.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

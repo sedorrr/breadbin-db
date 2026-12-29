@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "2a3776e9550724860061c5c8b28df9e459971699",
+  "md5": "924ec7f1bdf68dff29a20567e30085e5",
+  "crc32": "28d6d13f",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "SnowDaySled_AGA_R9.adf"
+  ],
+  "title": "Amiga Snow Day Sled",
+  "year": "2026",
+  "publisher": "Amigos Retro Gaming",
+  "developer": "Boatofcar",
+  "genres": [
+    "Rennen",
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Weihnachtliches Schlittenrennen über drei Hügel mit insgesamt neun zu holenden Sternen. Nach einem gut getimten Start nimmt man Schwung für die Sprünge mit, fädelt durch Tore und stellt sich am Ende der steilsten Abfahrt. Knappe Ausweichmanöver füllen die Boost-Anzeige, und das Ziel muss vor Ablauf der Zeit erreicht werden.\n\nEine Diskette. Für Amiga 1200 (PAL); 4 MB Fast-RAM empfohlen.",
+  "texts": {
+    "de": "Weihnachtliches Schlittenrennen über drei Hügel mit insgesamt neun zu holenden Sternen. Nach einem gut getimten Start nimmt man Schwung für die Sprünge mit, fädelt durch Tore und stellt sich am Ende der steilsten Abfahrt. Knappe Ausweichmanöver füllen die Boost-Anzeige, und das Ziel muss vor Ablauf der Zeit erreicht werden.\n\nEine Diskette. Für Amiga 1200 (PAL); 4 MB Fast-RAM empfohlen.",
+    "en": "A Christmas sledding race over three hills with nine stars to earn. After a well-timed start the sledder carries speed into the jumps, threads gates and finally takes on the steepest run. Close calls fill the boost meter, and the finish line has to be reached before the clock runs out.\n\nOne disk. For Amiga 1200 (PAL); 4 MB of Fast RAM recommended."
+  },
+  "images": {
+    "ss": "images/19/199ce54ea878ed783b2e509a8a5184d06b9a4984.png",
+    "sstitle": "images/52/52075c5048d94a9589e7b12d36de881939be626d.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

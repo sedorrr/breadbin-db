@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "75f92bce8065de54cd0113c906ad6a3348cddcdd",
+  "md5": "412ef03e037eef58156dd1075000e92f",
+  "crc32": "a83c5f82",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Lost Dutchman Mine.adf"
+  ],
+  "title": "Lost Dutchman Mine",
+  "year": "1989",
+  "publisher": "Magnetic Images",
+  "genres": [
+    "Abenteuer",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Als Goldsucher im Jahr 1896 sucht man nach der sagenhaften Mine des „Lost Dutchman“. Wüste und Stadt lassen sich frei erkunden; Geld bringen Goldwaschen, Bergbau oder das Fangen gesuchter Banditen. Nahrung und ein sicherer Schlafplatz dürfen nicht fehlen, und die Lage von Minen und Flüssen wechselt von Partie zu Partie.\n\nEine Diskette. Sprache: Englisch.",
+  "texts": {
+    "de": "Als Goldsucher im Jahr 1896 sucht man nach der sagenhaften Mine des „Lost Dutchman“. Wüste und Stadt lassen sich frei erkunden; Geld bringen Goldwaschen, Bergbau oder das Fangen gesuchter Banditen. Nahrung und ein sicherer Schlafplatz dürfen nicht fehlen, und die Lage von Minen und Flüssen wechselt von Partie zu Partie.\n\nEine Diskette. Sprache: Englisch.",
+    "en": "Playing a prospector in 1896, the goal is to find the legendary Lost Dutchman mine. Desert and town can be explored freely, and money comes from panning, mining or catching wanted bandits. Food and a safe place to sleep are vital, and the location of mines and rivers changes from game to game.\n\nOne disk. Language: English."
+  },
+  "images": {
+    "ss": "images/72/72331d58dfeaab86e577b33a742b15d06d9a86e0.png",
+    "sstitle": "images/45/45be303e7f1813e919c6f22ea927d9ed513a8a75.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

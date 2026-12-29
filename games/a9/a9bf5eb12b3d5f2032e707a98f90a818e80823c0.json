@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a9bf5eb12b3d5f2032e707a98f90a818e80823c0",
+  "md5": "3c2e920d1511ded689e4c32654332849",
+  "crc32": "f9d0e0e4",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "DonkeyKong500.adf"
+  ],
+  "title": "Donkey Kong 500",
+  "year": "2024",
+  "publisher": "jotd666",
+  "developer": "jotd666",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Amiga-Umsetzung des Automaten „Donkey Kong“ von Nintendo, von jotd666 aus dem Programmcode der Vorlage übertragen. Die Spielfigur klettert über Gerüste und Leitern, springt über rollende Fässer und will die vom großen Affen entführte Frau befreien, die ganz oben wartet.\n\nEine Diskette.",
+  "texts": {
+    "de": "Amiga-Umsetzung des Automaten „Donkey Kong“ von Nintendo, von jotd666 aus dem Programmcode der Vorlage übertragen. Die Spielfigur klettert über Gerüste und Leitern, springt über rollende Fässer und will die vom großen Affen entführte Frau befreien, die ganz oben wartet.\n\nEine Diskette.",
+    "en": "An Amiga version of Nintendo's arcade game “Donkey Kong”, transcoded by jotd666 from the original program. The hero climbs girders and ladders, jumps over rolling barrels and tries to rescue the woman carried off by the giant ape, who waits at the top.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/6e/6e3fafa097096bfb954c354a22f0029972405b3b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

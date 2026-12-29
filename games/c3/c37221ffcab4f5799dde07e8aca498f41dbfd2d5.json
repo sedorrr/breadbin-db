@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c37221ffcab4f5799dde07e8aca498f41dbfd2d5",
+  "md5": "db33857e6c9ef01803c87c52cf95e711",
+  "crc32": "82179acd",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Snake_s_Snack_AMIGA_500.adf"
+  ],
+  "title": "Snake's Snack",
+  "year": "2026",
+  "publisher": "Fourseasons",
+  "developer": "Alberto Sgaggero",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Eigene Variante des Klassikers Snake, geschrieben in AMOS Professional. Die Schlange frisst Äpfel und wird dabei länger; die Spielfeldränder führen zur anderen Seite, die Mauern der Arena beenden das Spiel. Zeitlich begrenzte Extras ändern Länge oder Tempo. 16 Arenen, Starttempo und Startlänge sind wählbar.\n\nEine Diskette.\n\nCode: Alberto „BCO“ Sgaggero",
+  "texts": {
+    "de": "Eigene Variante des Klassikers Snake, geschrieben in AMOS Professional. Die Schlange frisst Äpfel und wird dabei länger; die Spielfeldränder führen zur anderen Seite, die Mauern der Arena beenden das Spiel. Zeitlich begrenzte Extras ändern Länge oder Tempo. 16 Arenen, Starttempo und Startlänge sind wählbar.\n\nEine Diskette.\n\nCode: Alberto „BCO“ Sgaggero",
+    "en": "A personal take on the classic Snake, written in AMOS Professional. The snake grows by eating apples; the screen edges wrap around, while touching an arena wall ends the game. Timed power-ups change its length or speed. There are 16 arenas, and starting speed and length can be chosen.\n\nOne disk.\n\nCode: Alberto „BCO“ Sgaggero"
+  },
+  "images": {
+    "sstitle": "images/2e/2e46d5340b18db0b445c4af43c5c25b61e22a91b.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

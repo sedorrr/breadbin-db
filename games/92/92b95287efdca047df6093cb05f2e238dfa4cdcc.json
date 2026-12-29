@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "92b95287efdca047df6093cb05f2e238dfa4cdcc",
+  "md5": "4293c171d159417afb8e304dd897f99e",
+  "crc32": "9dcb2eeb",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Passing Shot.adf"
+  ],
+  "title": "Passing Shot",
+  "year": "1989",
+  "publisher": "Image Works",
+  "developer": "Teque",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Tennisspiel, Umsetzung des Automaten von Sega. Der Aufschlag wird in einer Ansicht hinter der Spielfigur gewählt, die Ballwechsel laufen in der Draufsicht. Die Turniere führen durch Frankreich, Australien, die USA und England; zu zweit bildet man ein Doppel gegen den Computer.\n\nEine Diskette. Crack von The Band.",
+  "texts": {
+    "de": "Tennisspiel, Umsetzung des Automaten von Sega. Der Aufschlag wird in einer Ansicht hinter der Spielfigur gewählt, die Ballwechsel laufen in der Draufsicht. Die Turniere führen durch Frankreich, Australien, die USA und England; zu zweit bildet man ein Doppel gegen den Computer.\n\nEine Diskette. Crack von The Band.",
+    "en": "A tennis game converted from Sega's arcade machine. The serve is chosen in a view from behind the player, while rallies are shown from above. The tournaments lead through France, Australia, the USA and England; two players team up in doubles against the computer.\n\nOne disk. Crack by The Band."
+  },
+  "images": {
+    "ss": "images/e6/e60f749017d83e2be7a8a134b1dcf2776eaaa296.png",
+    "sstitle": "images/fb/fb61d849776b9706d87b830778de0a1a72ac43ce.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

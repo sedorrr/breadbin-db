@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "554819af5aba96b34edb73dd4516b1349095ae31",
+  "md5": "1eca374385bd9001ce959218bd81f82b",
+  "crc32": "ed0ea00c",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Aaargh!.adf"
+  ],
+  "title": "Aaargh!",
+  "year": "1988",
+  "publisher": "Melbourne House",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "An Rampage erinnerndes Spiel, in dem man als Riesenoger oder Riesenechse über eine Insel zieht und Gebäude zertrümmert. In den Trümmern sind die Eier des Vogels Roch versteckt, die besondere Kräfte verleihen. Zu zweit spielt man gleichzeitig. Ursprung ist ein Automat auf Amiga-Basis.\n\nEine Diskette.",
+  "texts": {
+    "de": "An Rampage erinnerndes Spiel, in dem man als Riesenoger oder Riesenechse über eine Insel zieht und Gebäude zertrümmert. In den Trümmern sind die Eier des Vogels Roch versteckt, die besondere Kräfte verleihen. Zu zweit spielt man gleichzeitig. Ursprung ist ein Automat auf Amiga-Basis.\n\nEine Diskette.",
+    "en": "In a game reminiscent of Rampage, the player roams an island as a giant ogre or lizard and smashes buildings. Hidden among the rubble are the eggs of the Roc, which grant special powers. Two players can play at the same time. It originated as an arcade machine based on Amiga hardware.\n\nOne disk."
+  },
+  "images": {
+    "ss": "images/f1/f14c3180d4f2eaed09a54c7e91895ae98210360c.png",
+    "sstitle": "images/5c/5cc8ef50c905b3b13ad8788b1846698aa2e64535.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

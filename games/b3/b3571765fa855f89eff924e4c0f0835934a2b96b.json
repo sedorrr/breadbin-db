@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b3571765fa855f89eff924e4c0f0835934a2b96b",
+  "md5": "db9e2e2a1ca787af75d3ce6fc1df8e18",
+  "crc32": "2e648415",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "PenguinAdventure.adf"
+  ],
+  "title": "Penguin Adventure",
+  "year": "2026",
+  "publisher": "Peppe74",
+  "developer": "Peppe74",
+  "genres": [
+    "Rennen",
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung von Konamis MSX-Spiel von 1986, dem Nachfolger von Antarctic Adventure. Der Pinguin Penta läuft in Pseudo-3D gegen die Zeit durch 24 Etappen mit Eishöhlen, Flüssen und Unterwasserabschnitten, um mit dem goldenen Apfel die Prinzessin zu retten. Gesammelte Fische bezahlen Extras in versteckten Läden, am Weg warten Endgegner.\n\nEine Diskette. Für 512 KB; Schießen mit zweitem Feuerknopf oder Taste M, NTSC-Modus noch experimentell.",
+  "texts": {
+    "de": "Umsetzung von Konamis MSX-Spiel von 1986, dem Nachfolger von Antarctic Adventure. Der Pinguin Penta läuft in Pseudo-3D gegen die Zeit durch 24 Etappen mit Eishöhlen, Flüssen und Unterwasserabschnitten, um mit dem goldenen Apfel die Prinzessin zu retten. Gesammelte Fische bezahlen Extras in versteckten Läden, am Weg warten Endgegner.\n\nEine Diskette. Für 512 KB; Schießen mit zweitem Feuerknopf oder Taste M, NTSC-Modus noch experimentell.",
+    "en": "A port of Konami’s 1986 MSX game, the sequel to Antarctic Adventure. The penguin Penta races in pseudo-3D against the clock through 24 stages with ice caves, rivers and underwater sections to find the golden apple and save the princess. Collected fish buy upgrades at hidden shops, and bosses await along the way.\n\nOne disk. For 512 KB; fire the gun with a second button or the M key, NTSC mode still experimental."
+  },
+  "images": {
+    "ss": "images/98/98730b715aee3793c0aa184bd74ae43e4f296f52.png",
+    "sstitle": "images/85/85662b0f5678be71bf843264c8935d0e0400548c.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

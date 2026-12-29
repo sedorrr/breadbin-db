@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "97f9ce5173232fd2937a46c15ae5d910420a2278",
+  "md5": "5391cb4f1dfce2616525e43b6b1d8265",
+  "crc32": "28486568",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "MoonPatrol500.adf"
+  ],
+  "title": "Moon Patrol 500",
+  "year": "2024",
+  "publisher": "jotd666",
+  "developer": "JOTD",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Amiga-Umsetzung des Automaten „Moon Patrol“ von Irem, von JOTD aus dem Programmcode der Vorlage übertragen. Ein Mondfahrzeug rollt seitwärts über die Oberfläche, springt über Krater und Felsen und schießt nach vorn und nach oben auf Hindernisse und angreifende Raumschiffe.\n\nEine Diskette. Die ECS-Fassung braucht 1 MB; AGA-Rechner mit Fast-RAM erreichen die volle Bildrate.\n\nCode und Grafik: JOTD · Musik: no9",
+  "texts": {
+    "de": "Amiga-Umsetzung des Automaten „Moon Patrol“ von Irem, von JOTD aus dem Programmcode der Vorlage übertragen. Ein Mondfahrzeug rollt seitwärts über die Oberfläche, springt über Krater und Felsen und schießt nach vorn und nach oben auf Hindernisse und angreifende Raumschiffe.\n\nEine Diskette. Die ECS-Fassung braucht 1 MB; AGA-Rechner mit Fast-RAM erreichen die volle Bildrate.\n\nCode und Grafik: JOTD · Musik: no9",
+    "en": "An Amiga conversion of Irem's arcade game “Moon Patrol”, transcoded by JOTD from the original program. A lunar buggy drives sideways across the surface, jumps over craters and rocks and fires ahead and upwards at obstacles and attacking spacecraft.\n\nOne disk. The ECS version needs 1 MB; AGA machines with fast RAM reach the full frame rate.\n\nCode and graphics: JOTD · Music: no9"
+  },
+  "images": {
+    "ss": "images/2d/2d1d77d7f1fb5e40da740606ef5e340a36053806.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

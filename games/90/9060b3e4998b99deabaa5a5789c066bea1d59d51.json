@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9060b3e4998b99deabaa5a5789c066bea1d59d51",
+  "md5": "c383df00ade8d1812d6f4395c606dac1",
+  "crc32": "e9a247d1",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Sarakon.adf"
+  ],
+  "title": "Sarakon",
+  "year": "1991",
+  "publisher": "Starbyte",
+  "developer": "Starbyte",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "synopsis": "Legespiel nach Art von Mahjongg-Solitär beziehungsweise Shanghai: Steine mit Symbolen werden paarweise abgeräumt, bevor die Zeit abläuft. Ein Stein lässt sich nur nehmen, wenn er frei liegt, deshalb muss die Reihenfolge gut geplant werden. Es gibt 40 Level und zwei Spielvarianten.\n\nEine Diskette. Crack von Skid Row und Valhalla.\n\nMusik: Stefan Jeworowski",
+  "texts": {
+    "de": "Legespiel nach Art von Mahjongg-Solitär beziehungsweise Shanghai: Steine mit Symbolen werden paarweise abgeräumt, bevor die Zeit abläuft. Ein Stein lässt sich nur nehmen, wenn er frei liegt, deshalb muss die Reihenfolge gut geplant werden. Es gibt 40 Level und zwei Spielvarianten.\n\nEine Diskette. Crack von Skid Row und Valhalla.\n\nMusik: Stefan Jeworowski",
+    "en": "A tile game in the manner of mahjong solitaire or Shanghai: tiles bearing symbols are removed in pairs before time runs out. A tile can only be taken when it is free, so the order has to be planned carefully. There are 40 levels and two game variants.\n\nOne disk. Crack by Skid Row and Valhalla.\n\nMusic: Stefan Jeworowski"
+  },
+  "images": {
+    "ss": "images/1a/1abfbe3116769d88d728ecdb71a526c8cc586f34.png",
+    "sstitle": "images/da/da8859453a7e6760d064554c6324601fc7068e49.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

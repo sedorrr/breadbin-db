@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "29f17510cbd6cbba126532e293b102f26f8dd157",
+  "md5": "8981844c672555691aca325e5d808056",
+  "crc32": "f678a6c0",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "TheCastleMystery_A1200.adf"
+  ],
+  "title": "The Castle Mystery",
+  "year": "2026",
+  "publisher": "DR-Soft",
+  "developer": "DR-Soft",
+  "genres": [
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Krimi im Jahr 1893: Lord Hartley liegt tot in seinem Arbeitszimmer, und ein Sturm hält den Mörder im Schloss fest. Als Inspektor Wiggins durchsucht man 51 Räume, sammelt Hinweise, befragt zwölf Personen und muss Täter, Waffe und Beweis nennen; dafür gibt es drei Anklagen.\n\nEine Diskette. Für den Amiga 1200; Texte in Englisch, Italienisch, Französisch, Deutsch und Spanisch.",
+  "texts": {
+    "de": "Krimi im Jahr 1893: Lord Hartley liegt tot in seinem Arbeitszimmer, und ein Sturm hält den Mörder im Schloss fest. Als Inspektor Wiggins durchsucht man 51 Räume, sammelt Hinweise, befragt zwölf Personen und muss Täter, Waffe und Beweis nennen; dafür gibt es drei Anklagen.\n\nEine Diskette. Für den Amiga 1200; Texte in Englisch, Italienisch, Französisch, Deutsch und Spanisch.",
+    "en": "A murder mystery set in 1893: Lord Hartley lies dead in his study and a storm traps the killer inside the castle. As Inspector Wiggins the player explores 51 rooms, collects clues, questions twelve people and has to name culprit, weapon and proof, with three accusations to spend.\n\nOne disk. For the Amiga 1200; texts in English, Italian, French, German and Spanish."
+  },
+  "images": {
+    "sstitle": "images/2e/2ed5ba07cec9420c6b3032c5dcfcd5f7d1f4dddb.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

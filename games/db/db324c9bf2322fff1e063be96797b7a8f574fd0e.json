@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "db324c9bf2322fff1e063be96797b7a8f574fd0e",
+  "md5": "a1e1eb585f0fc0ed2e05439c2d8e832e",
+  "crc32": "cf2b31d4",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "BadLands.adf"
+  ],
+  "title": "BadLands",
+  "year": "1990",
+  "publisher": "Domark",
+  "developer": "Teque Software Development",
+  "genres": [
+    "Rennen",
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automaten von Atari Games: Gepanzerte Autos rasen in der Ansicht von oben über acht Strecken in einer verwüsteten Zukunft und beschießen dabei Drohnen und einander. Zwischen den Rennen baut man das Fahrzeug mit Raketen, Tempo, Reifen, Turbo und Schilden aus. Öllachen und andere Gefahren lauern.\n\nEine Diskette. Fassung mit Trainer von Testament: Credits.\n\nTeam: Jim McLeod, Matt Furniss",
+  "texts": {
+    "de": "Umsetzung des Automaten von Atari Games: Gepanzerte Autos rasen in der Ansicht von oben über acht Strecken in einer verwüsteten Zukunft und beschießen dabei Drohnen und einander. Zwischen den Rennen baut man das Fahrzeug mit Raketen, Tempo, Reifen, Turbo und Schilden aus. Öllachen und andere Gefahren lauern.\n\nEine Diskette. Fassung mit Trainer von Testament: Credits.\n\nTeam: Jim McLeod, Matt Furniss",
+    "en": "A conversion of the Atari Games coin-op: armoured cars race across eight tracks in a ravaged future, seen from above, while blasting drones and each other. Between races the car can be fitted with extra missiles, speed, tyres, turbo boosts and shields. Oil slicks and other hazards lie in wait.\n\nOne disk. Version with trainer by Testament: credits.\n\nTeam: Jim McLeod, Matt Furniss"
+  },
+  "images": {
+    "ss": "images/0e/0e57bb31892bde530a3af93add302220268fe494.png",
+    "sstitle": "images/3b/3ba299226d9b720e8b558f089627595e51db24fd.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

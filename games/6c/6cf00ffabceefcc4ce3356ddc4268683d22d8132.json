@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6cf00ffabceefcc4ce3356ddc4268683d22d8132",
+  "md5": "e838bd915dadee638538f86dcc0b8570",
+  "crc32": "461c87b5",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Battle Chess.adf"
+  ],
+  "title": "Battle Chess",
+  "year": "1988",
+  "publisher": "Interplay Productions",
+  "developer": "Interplay Productions",
+  "genres": [
+    "Brettspiele",
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Schach mit lebendigen Figuren: Schlägt eine Figur eine andere, tragen beide den Zug als animierten Kampf aus. Gespielt wird gegen den Rechner oder zu zweit; wer sich auf die Partie konzentrieren will, schaltet auf eine schlichte 2D-Ansicht ohne Animationen um.\n\nEine Diskette. Gestartet wird von der Workbench aus mit einem Doppelklick auf das Symbol.\n\nEntwurf: Michael Quarles, Jayesh J. Patel, Troy P. Worrell · Grafik: Todd J. Camasta, Bruce Schlickbernd",
+  "texts": {
+    "de": "Schach mit lebendigen Figuren: Schlägt eine Figur eine andere, tragen beide den Zug als animierten Kampf aus. Gespielt wird gegen den Rechner oder zu zweit; wer sich auf die Partie konzentrieren will, schaltet auf eine schlichte 2D-Ansicht ohne Animationen um.\n\nEine Diskette. Gestartet wird von der Workbench aus mit einem Doppelklick auf das Symbol.\n\nEntwurf: Michael Quarles, Jayesh J. Patel, Troy P. Worrell · Grafik: Todd J. Camasta, Bruce Schlickbernd",
+    "en": "Chess with living pieces: when one piece takes another, the two act out the move as an animated fight. You play against the computer or another person; a plain 2D view without animations is available for concentrating on the game.\n\nOne disk. The game is started from the Workbench by double-clicking the icon.\n\nDesign: Michael Quarles, Jayesh J. Patel, Troy P. Worrell · Graphics: Todd J. Camasta, Bruce Schlickbernd"
+  },
+  "images": {
+    "ss": "images/8a/8ace7fa9a9746aa7de3e55cdd0117a0d4bb17ed1.png",
+    "sstitle": "images/3f/3f88a60cc2e952bd1e0820a088eeb1e6fbd955a1.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

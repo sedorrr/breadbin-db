@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "f71e057e438775a0cbbdb8ae8c53ea14f80892b7",
+  "md5": "4dced958208747adcbd1e8ae95d1ae6c",
+  "crc32": "d5374129",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "Insanity Fight.adf"
+  ],
+  "title": "Insanity Fight",
+  "year": "1987",
+  "publisher": "Microdeal",
+  "developer": "Linel",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "synopsis": "Vertikal scrollendes Weltraum-Ballerspiel: Ein Raumjäger fliegt über Konstruktionen mitten im All, schießt Gegner und Anlagen ab und muss den Angriffen ausweichen. Eine Instrumentenleiste am unteren Rand zeigt den Zustand des Schiffs und den Punktestand.\n\nEine Diskette.\n\nCode: Christian Haller · Grafik: Jann Six, Orlando Petermann, René Straub, Markus Grimmer",
+  "texts": {
+    "de": "Vertikal scrollendes Weltraum-Ballerspiel: Ein Raumjäger fliegt über Konstruktionen mitten im All, schießt Gegner und Anlagen ab und muss den Angriffen ausweichen. Eine Instrumentenleiste am unteren Rand zeigt den Zustand des Schiffs und den Punktestand.\n\nEine Diskette.\n\nCode: Christian Haller · Grafik: Jann Six, Orlando Petermann, René Straub, Markus Grimmer",
+    "en": "A vertically scrolling space shoot 'em up: a fighter flies over structures floating in space, destroying enemies and installations while dodging their attacks. An instrument panel at the bottom shows the state of the ship and the score.\n\nOne disk.\n\nCode: Christian Haller · Graphics: Jann Six, Orlando Petermann, René Straub, Markus Grimmer"
+  },
+  "images": {
+    "ss": "images/3a/3a6a5fb48ef82c1fb61a83bfc574dc25db35c2ab.png",
+    "sstitle": "images/49/49fab69b3cc2ebde0be4380b33f0e9dccea51d71.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

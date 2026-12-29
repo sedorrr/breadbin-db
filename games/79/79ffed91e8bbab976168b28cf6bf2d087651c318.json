@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "79ffed91e8bbab976168b28cf6bf2d087651c318",
+  "md5": "a0c5f0c7d2c95d99d4d995fed199258e",
+  "crc32": "d0202a0a",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "graveyardshadows.adf"
+  ],
+  "title": "Graveyard Shadows",
+  "year": "2026",
+  "publisher": "Rozsoft",
+  "developer": "Rozsoft",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "In der Nachtschicht eines Friedhofswärters öffnen sich die Gräber. Man sammelt verstreute Knochen ein und trägt sie zurück in die offenen Gräber, bevor der Mond den Himmel überquert hat. Skelette, Geister und Dämonen stören; die Schaufel wird als Waffe geworfen. Geister sind nur mit einer blauen Flamme zu besiegen, Dämonen gar nicht. Es gibt zehn Level.\n\nEine Diskette. Benötigt ECS oder AGA und 1,5 MB Chip-RAM.\n\nCode: Rozsoft · Musik: Pyromaniac, Spirit/Regality, Goto80",
+  "texts": {
+    "de": "In der Nachtschicht eines Friedhofswärters öffnen sich die Gräber. Man sammelt verstreute Knochen ein und trägt sie zurück in die offenen Gräber, bevor der Mond den Himmel überquert hat. Skelette, Geister und Dämonen stören; die Schaufel wird als Waffe geworfen. Geister sind nur mit einer blauen Flamme zu besiegen, Dämonen gar nicht. Es gibt zehn Level.\n\nEine Diskette. Benötigt ECS oder AGA und 1,5 MB Chip-RAM.\n\nCode: Rozsoft · Musik: Pyromaniac, Spirit/Regality, Goto80",
+    "en": "On a gravekeeper's night shift the graves are opening. The player gathers scattered bones and returns them to the open graves before the moon has crossed the sky. Skeletons, ghosts and demons interfere, and the shovel serves as a thrown weapon. Ghosts fall only after picking up a blue flame, demons never. There are ten levels.\n\nOne disk. Requires ECS or AGA and 1.5 MB chip RAM.\n\nCode: Rozsoft · Music: Pyromaniac, Spirit/Regality, Goto80"
+  },
+  "images": {
+    "ss": "images/be/be840e8d3fd21efb527aca680b0cd89047102bd6.png",
+    "sstitle": "images/c9/c9159a99a740d3dfd88244fec4512484a160ff12.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

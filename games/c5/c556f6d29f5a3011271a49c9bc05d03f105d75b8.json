@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "c556f6d29f5a3011271a49c9bc05d03f105d75b8",
+  "md5": "b84cb193b2bb93989680f96ec080cf19",
+  "crc32": "0ebe1668",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "BlastGrid-aga.adf"
+  ],
+  "title": "Blast Grid",
+  "year": "2026",
+  "publisher": "sandlbn",
+  "developer": "sandlbn",
+  "genres": [
+    "Action / Labyrinth",
+    "Action"
+  ],
+  "players": "1-4",
+  "synopsis": "Actionspiel im Stil von Bomberman: Mit Bomben sprengt man sich durch fünf Welten zu je sechs Abschnitten mit einem Boss am Ende, allein oder zu zweit. Im Battle-Modus treten zwei bis vier menschliche oder computergesteuerte Spieler in fünf Arenen gegeneinander an.\n\nEine Diskette. AGA-Amiga (68020) mit Kickstart 3.1 und 2 MB Chip-RAM; für 3 und 4 Spieler ist ein Parallelport-Adapter nötig.",
+  "texts": {
+    "de": "Actionspiel im Stil von Bomberman: Mit Bomben sprengt man sich durch fünf Welten zu je sechs Abschnitten mit einem Boss am Ende, allein oder zu zweit. Im Battle-Modus treten zwei bis vier menschliche oder computergesteuerte Spieler in fünf Arenen gegeneinander an.\n\nEine Diskette. AGA-Amiga (68020) mit Kickstart 3.1 und 2 MB Chip-RAM; für 3 und 4 Spieler ist ein Parallelport-Adapter nötig.",
+    "en": "A Bomberman-style action game: the player blasts through five worlds of six stages each with a boss at the end, alone or with a partner. In Battle mode two to four human or computer players compete in five arenas.\n\nOne disk. AGA Amiga (68020) with Kickstart 3.1 and 2 MB chip RAM; players 3 and 4 need a parallel-port adapter."
+  },
+  "images": {
+    "ss": "images/f0/f00eb6eaf61b8b7626d8f971d2e84a4e03f7d75b.png",
+    "sstitle": "images/1a/1a186430f4fd840d346a85d9e86ff05b8152bf13.png"
+  },
+  "platform": "amiga",
+  "model": "a1200",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

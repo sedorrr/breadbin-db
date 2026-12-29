@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "104b708701da3f46f195eb671cd071e6b5b4fc99",
+  "md5": "1e84d597d551a3779164162acf734353",
+  "crc32": "717e5916",
+  "size": 901120,
+  "format": "ADF",
+  "files": [
+    "SuperPacMan v1.1.adf"
+  ],
+  "title": "Super Pac-Man",
+  "year": "2026",
+  "publisher": "TjLaZer",
+  "developer": "TjLaZer",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung von Namcos Automaten Super Pac-Man aus dem Jahr 1982. Im Labyrinth öffnen Schlüssel verschlossene Türen, hinter denen Früchte und andere Gegenstände liegen, während Geister Jagd machen. Superpillen lassen Pac-Man wachsen, ein Knopf beschleunigt ihn. Sound und Musik orientieren sich am Automaten, zwei Spieler sind möglich.\n\nEine Diskette. Läuft auf OCS-Amigas mit 512 KB.",
+  "texts": {
+    "de": "Umsetzung von Namcos Automaten Super Pac-Man aus dem Jahr 1982. Im Labyrinth öffnen Schlüssel verschlossene Türen, hinter denen Früchte und andere Gegenstände liegen, während Geister Jagd machen. Superpillen lassen Pac-Man wachsen, ein Knopf beschleunigt ihn. Sound und Musik orientieren sich am Automaten, zwei Spieler sind möglich.\n\nEine Diskette. Läuft auf OCS-Amigas mit 512 KB.",
+    "en": "A conversion of Namco’s 1982 arcade game Super Pac-Man. Keys open locked doors in the maze that guard fruit and other items, while ghosts give chase. Super pellets make Pac-Man grow, and a button speeds him up. Sound and music follow the arcade original, and two players are supported.\n\nOne disk. Runs on OCS Amigas with 512 KB."
+  },
+  "images": {
+    "ss": "images/83/833ec4b68751edd568c4485bc329d47e9c595031.png",
+    "sstitle": "images/f3/f3310e810e04dc4b0196320a97f2cc0ecbb38949.png"
+  },
+  "platform": "amiga",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}
