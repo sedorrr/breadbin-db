@@ -24,6 +24,7 @@ return [
 
     // Veröffentlichter Stand für den Vergleich auf der Prüfseite (neu / geändert / unverändert).
     // Standard: der Spiegel neben dem Annahme-Ordner (<web>/breadbindb/breadbin-db.zip). Nur nötig, wenn er woanders liegt.
+    // Die Dateien der anderen Systeme (breadbin-db-c16.zip …) werden im selben Ordner gesucht.
     // 'stand_zip' => '/pfad/zu/breadbin-db.zip',
 
     // Abholung angenommener Beiträge durch GitHub (api/export.php, Workflow „Beiträge übernehmen“):

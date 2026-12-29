@@ -7,7 +7,7 @@ ohne eigenen Dienst und ohne Shell.
 
 ## 3a: Spiegel der Daten (ohne Programmierung auf dem Server)
 
-Der Workflow `.github/workflows/spiegel.yml` legt nach jeder Änderung `breadbin-db.zip` und `stand.json` per
+Der Workflow `.github/workflows/spiegel.yml` legt nach jeder Änderung je System eine Datei (`breadbin-db.zip` für den C64, `breadbin-db-<c16|vc20|amiga>.zip`, dazu `stand*.json`) per
 FTPS auf den Webspace. Dazu im Daten-Repository unter *Settings → Secrets and variables → Actions* anlegen:
 
 | Secret | Beispiel |
@@ -30,7 +30,7 @@ URL-kodiert, und GitHub blendet diese Form nicht aus.
 | `public/api/beitrag.php` | nimmt Beiträge an (POST, Feld `datei` = Austauschdatei, freiwillig `name`, `hinweis`); Antwort mit Nummer und Abrufschlüssel (`schluessel`, gespeichert nur als SHA-256); `GET` zeigt die Grenzen |
 | `public/api/status.php` | Stand eingesandter Beiträge für die App (POST JSON `{beitraege: [{id, schluessel}]}`): Status, Zahl übernommener Spiele, „Nachricht an den Einsender“ von der Prüfseite, ob schon in den Gemeinschaftsdaten; falscher Schlüssel = „unbekannt“. Fehlende Spalten (`schluessel`, `nachricht`, `angenommen_spiele`) legt der Server selbst an |
 | `public/admin/index.php` | Prüfseite (Reiter Neu/Angenommen/Abgelehnt/Statistik, je Reiter eine Übersichtstabelle der Beiträge mit Zählern; ein Beitrag öffnet sich unter `?beitrag=N` mit Spielen als einklappbaren Zeilen, Filtern, Suche, Sortierung „Auffällige zuerst“, fester Entscheidungsleiste und je Spiel ohne Text bzw. ohne Übersetzung einem Haken „Text von Claude“/„Übersetzung DE|EN“, der sofort einen Auftrag für die nächste Durchsicht speichert): Beiträge mit Texten und Bildern ansehen, Spiele einzeln übernehmen oder weglassen, Angaben bearbeiten und Bilder abwählen (gespeichert neben dem Beitrag, das Original bleibt), annehmen oder ablehnen, geprüfte ZIP herunterladen; vergleicht jedes Spiel mit dem veröffentlichten Stand (neu / geändert mit Feldvergleich und Bildern bisher–eingereicht / unverändert – diese sind nicht angehakt) |
-| `lib/vergleich.php` | Vergleich mit dem Stand: liest `breadbin-db.zip` des Spiegels (Standard `../../breadbindb/breadbin-db.zip` vom Annahme-Ordner aus, sonst `stand_zip` in config.php), Zwischenspeicher `daten/stand-cache.json` |
+| `lib/vergleich.php` | Vergleich mit dem Stand: liest `breadbin-db.zip` des Spiegels und die Dateien der anderen Systeme daneben (Standard `../../breadbindb/breadbin-db.zip` vom Annahme-Ordner aus, sonst `stand_zip` in config.php), Zwischenspeicher `daten/stand-cache.json` |
 | `lib/pruefen.php` | Prüfregeln, dieselben wie `tools/pruefen.py` |
 | `lib/vorpruefung.php` | Vorprüfung: Hinweise je Spiel auf der Prüfseite (fehlende Texte, kein Spiel, Links, Spam, Plausibilität, Bilder) – siehe `VORPRUEFUNG.md` |
 | `public/api/durchsicht.php` | Durchsicht durch Claude: offene Beiträge lesen, Empfehlungen ablegen (eigener Schlüssel) – siehe `VORPRUEFUNG.md` |

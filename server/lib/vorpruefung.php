@@ -403,7 +403,8 @@ function vp_bilder(array $g, array $bildInfo, array &$h): void
                 vp_hinweis($h, 'gelb', 'bild', "$name: sehr klein ({$b}×{$ho})");
             } elseif ($b > 2000 || $ho > 2000) {
                 vp_hinweis($h, 'gelb', 'bild', "$name: sehr groß ({$b}×{$ho}) – Foto statt Bildschirmaufnahme?");
-            } elseif (!in_array("{$b}x{$ho}", ['320x200', '384x272', '403x284', '384x247', '402x292', '360x240', '384x288', '640x400', '768x544', '768x576', '640x480', '720x576', '1280x800', '1920x1080'], true)) {
+            } elseif (in_array(bb_system($g), ['c64', 'c16'], true) // VC20 und Amiga: je nach Emulator und Modus sehr verschieden
+                && !in_array("{$b}x{$ho}", ['320x200', '384x272', '403x284', '384x247', '402x292', '360x240', '384x288', '640x400', '768x544', '768x576', '640x480', '720x576', '1280x800', '1920x1080'], true)) {
                 vp_hinweis($h, 'info', 'bild', "$name: ungewöhnliche Maße {$b}×{$ho}");
             }
         }
