@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ca29bbdf9c82d885f54c453a0cb44a8dcc12979f",
+  "md5": "9a6fdbf004fbbeba9ce3743dda5aad1e",
+  "crc32": "3f439548",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "mini-zork_ii.d64"
+  ],
+  "title": "Mini-Zork II",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Dave Lebling, Marc Blank, Torbjörn Andersson",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Verkleinerte Fassung des Textadventures „Zork II“. Im unterirdischen Reich sucht man weitere Schätze und bekommt es immer wieder mit dem Zauberer von Frobozz zu tun, der plötzlich auftaucht und einen verhext. Infocom hatte das Spiel nicht fertiggestellt; Torbjörn Andersson hat es wiederhergestellt und vervollständigt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Dave Lebling, Marc Blank",
+  "texts": {
+    "de": "Verkleinerte Fassung des Textadventures „Zork II“. Im unterirdischen Reich sucht man weitere Schätze und bekommt es immer wieder mit dem Zauberer von Frobozz zu tun, der plötzlich auftaucht und einen verhext. Infocom hatte das Spiel nicht fertiggestellt; Torbjörn Andersson hat es wiederhergestellt und vervollständigt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Dave Lebling, Marc Blank",
+    "en": "A scaled-down version of the text adventure “Zork II”. You look for more treasures in the underground empire and keep running into the Wizard of Frobozz, who appears without warning and casts spells on you. Infocom never finished the game; Torbjörn Andersson restored and completed it.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Dave Lebling, Marc Blank"
+  },
+  "images": {
+    "ss": "images/64/64791027253f92e6d26f3a69b4dba759d020ae51.png",
+    "sstitle": "images/cc/cccf6e8d956b46cb90680377c5307ad474e52857.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

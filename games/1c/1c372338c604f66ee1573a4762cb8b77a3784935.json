@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1c372338c604f66ee1573a4762cb8b77a3784935",
+  "md5": "633f935dc8078b847a501e00171f0a32",
+  "crc32": "62c63c36",
+  "size": 109906,
+  "format": "TAP",
+  "files": [
+    "Runner (1985)(K A Moughtin).tap"
+  ],
+  "title": "Runner",
+  "year": "1986",
+  "publisher": "Firebird",
+  "developer": "Kevin A. Moughtin",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Auf Plattformen und Leitern läuft man Robotern davon, gräbt Löcher in den Boden und sammelt ein, was in den Stockwerken liegt, solange der Treibstoff reicht.\n\nFür den C16 mit 16 KB, nur PAL. Joystick in beiden Ports, Startlevel wählbar.\n\nCode: Kevin A. Moughtin",
+  "texts": {
+    "de": "Auf Plattformen und Leitern läuft man Robotern davon, gräbt Löcher in den Boden und sammelt ein, was in den Stockwerken liegt, solange der Treibstoff reicht.\n\nFür den C16 mit 16 KB, nur PAL. Joystick in beiden Ports, Startlevel wählbar.\n\nCode: Kevin A. Moughtin",
+    "en": "On platforms and ladders you run from robots, dig holes in the floor and collect what is lying around while the fuel lasts.\n\nFor the C16 with 16 KB, PAL only. Joystick in either port, selectable starting level.\n\nCode: Kevin A. Moughtin"
+  },
+  "images": {
+    "ss": "images/6c/6c313396d9e96aaf402d3e78789345566430bd6b.png",
+    "sstitle": "images/f4/f412064e7f70a48532a606bcaaba6807eb66588c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

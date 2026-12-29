@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e74b4e66fda98ebf7dd1d75d288f8b6ca3afd46b",
+  "md5": "2485da67422f9a6456d59d42c7c5396d",
+  "crc32": "53ebbe15",
+  "size": 25842,
+  "format": "PRG",
+  "files": [
+    "Championship Wrestling (1987)(U.S. Gold)[cr HCS].prg"
+  ],
+  "title": "Championship Wrestling",
+  "year": "1987",
+  "publisher": "U.S. Gold",
+  "developer": "Tamás Medgyesi, Péter Füzes (Octasoft)",
+  "genres": [
+    "Sport",
+    "Beat'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Wrestling im Ring: Man wählt einen Kämpfer, schlägt, wirft und hält den Gegner am Boden fest, gegen den Computer oder eine zweite Person.\n\nFür den C16 mit 16 KB, nur PAL. In Ungarn entstandene Fassung des Epyx-Spiels.\n\nCode: Tamás Medgyesi, Péter Füzes",
+  "texts": {
+    "de": "Wrestling im Ring: Man wählt einen Kämpfer, schlägt, wirft und hält den Gegner am Boden fest, gegen den Computer oder eine zweite Person.\n\nFür den C16 mit 16 KB, nur PAL. In Ungarn entstandene Fassung des Epyx-Spiels.\n\nCode: Tamás Medgyesi, Péter Füzes",
+    "en": "Wrestling in the ring: you choose a fighter, strike, throw and pin your opponent, against the computer or a second person.\n\nFor the C16 with 16 KB, PAL only. A version of the Epyx game made in Hungary.\n\nCode: Tamás Medgyesi, Péter Füzes"
+  },
+  "images": {
+    "ss": "images/c9/c937b120e008d60cea8a57dabcbd4750f98d1bb1.png",
+    "sstitle": "images/17/175891b1572b7058a34a78af596d35c67cb4d095.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

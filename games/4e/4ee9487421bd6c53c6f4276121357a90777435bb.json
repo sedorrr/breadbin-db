@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4ee9487421bd6c53c6f4276121357a90777435bb",
+  "md5": "73d0ec28c6c70be9bf26fb622aa23118",
+  "crc32": "9be0697d",
+  "size": 51395,
+  "format": "PRG",
+  "files": [
+    "bruce_lee_anniversary_edition.prg"
+  ],
+  "title": "Bruce Lee Anniversary Edition",
+  "year": "2022",
+  "publisher": "TCFS",
+  "developer": "TCFS; Original: Ron J. Fortier, Kelly Day",
+  "genres": [
+    "Plattform",
+    "Beat'em Up"
+  ],
+  "players": "1-3",
+  "synopsis": "Bruce Lee dringt in die Festung eines Zauberers ein und sammelt in jedem Raum Laternen, um neue Wege zu öffnen. Der Ninja und der grüne Yamo verfolgen ihn; er wehrt sie mit Schlägen und Sprungtritten ab und weicht Fallen aus.\n\nNeufassung des C64-Spiels von 1984 für den Plus/4 mit 64 KB, für ein bis drei Spieler, PAL und NTSC.\n\nCode: TCFS · Zusätzliche Grafik: Chronos · Musik: Csabo",
+  "texts": {
+    "de": "Bruce Lee dringt in die Festung eines Zauberers ein und sammelt in jedem Raum Laternen, um neue Wege zu öffnen. Der Ninja und der grüne Yamo verfolgen ihn; er wehrt sie mit Schlägen und Sprungtritten ab und weicht Fallen aus.\n\nNeufassung des C64-Spiels von 1984 für den Plus/4 mit 64 KB, für ein bis drei Spieler, PAL und NTSC.\n\nCode: TCFS · Zusätzliche Grafik: Chronos · Musik: Csabo",
+    "en": "Bruce Lee enters a sorcerer's fortress and collects lanterns in every room to open new paths. The ninja and the green Yamo pursue him; he fends them off with punches and flying kicks and avoids traps.\n\nRemake of the 1984 C64 game for the Plus/4 with 64 KB, for one to three players, PAL and NTSC.\n\nCode: TCFS · Additional graphics: Chronos · Music: Csabo"
+  },
+  "images": {
+    "ss": "images/fa/fa305310920c0aaee91a0d6b43fc3701911f5111.png",
+    "sstitle": "images/c1/c10ecf39703fc9a5de99b8cfb82ec738770009d4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

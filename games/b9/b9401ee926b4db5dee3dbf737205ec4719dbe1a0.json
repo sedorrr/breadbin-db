@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b9401ee926b4db5dee3dbf737205ec4719dbe1a0",
+  "md5": "d0c07fe392ef4a171dee70e80afd0e56",
+  "crc32": "c1448849",
+  "size": 42347,
+  "format": "PRG",
+  "files": [
+    "Rozsaszin Parduc (1988)(Novotrade)(hu).prg"
+  ],
+  "title": "Rózsaszín Párduc",
+  "year": "1988",
+  "publisher": "Géza Sági",
+  "developer": "Géza Sági",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Der rosarote Panther erkundet ein Gebäude voller Plattformen, Aufzüge und Roboter und durchsucht dabei die Einrichtung.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Von Impossible Mission angeregt. Ungarische Texte; der volle Titel bedeutet: Der rosarote Panther in der Vorhölle.\n\nCode: Géza Sági",
+  "texts": {
+    "de": "Der rosarote Panther erkundet ein Gebäude voller Plattformen, Aufzüge und Roboter und durchsucht dabei die Einrichtung.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Von Impossible Mission angeregt. Ungarische Texte; der volle Titel bedeutet: Der rosarote Panther in der Vorhölle.\n\nCode: Géza Sági",
+    "en": "The Pink Panther explores a building full of platforms, lifts and robots and searches the furniture along the way.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Inspired by Impossible Mission. Text in Hungarian; the full title means Pink Panther in limbo.\n\nCode: Géza Sági"
+  },
+  "images": {
+    "ss": "images/98/983e99025451d108ef8f07757b06d7167a13ecbe.png",
+    "sstitle": "images/1d/1dfb48fcdb16c45e520a02f7ee9aac50a6e998ac.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

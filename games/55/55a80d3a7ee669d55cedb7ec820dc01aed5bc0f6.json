@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "55a80d3a7ee669d55cedb7ec820dc01aed5bc0f6",
+  "md5": "8ed31cc2ce811f63cfa7e724a0e3780c",
+  "crc32": "2c220d45",
+  "size": 38478,
+  "format": "PRG",
+  "files": [
+    "dan_dare_+4.prg"
+  ],
+  "title": "Dan Dare +4",
+  "year": "2026",
+  "publisher": "KiCHY",
+  "developer": "KiCHY; Original: Gang of Five (Virgin)",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Spectrum-Spiels Dan Dare: Pilot of the Future: Der Mekon schickt einen Asteroiden auf die Erde. Dan sucht im Inneren die Teile der Selbstzerstörung, bringt sie einzeln in die Zentrale und schießt sich durch die Treens.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Die Datei enthält eine Anleitung zum Blättern; ESC startet das Spiel.\n\nUmsetzung: KiCHY",
+  "texts": {
+    "de": "Umsetzung des Spectrum-Spiels Dan Dare: Pilot of the Future: Der Mekon schickt einen Asteroiden auf die Erde. Dan sucht im Inneren die Teile der Selbstzerstörung, bringt sie einzeln in die Zentrale und schießt sich durch die Treens.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Die Datei enthält eine Anleitung zum Blättern; ESC startet das Spiel.\n\nUmsetzung: KiCHY",
+    "en": "A conversion of the Spectrum game Dan Dare: Pilot of the Future: the Mekon has sent an asteroid towards Earth. Inside it, Dan looks for the parts of the self-destruct mechanism, carries them one by one to the control room and fights the Treens.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. The file includes a paged manual; ESC starts the game.\n\nConversion: KiCHY"
+  },
+  "images": {
+    "ss": "images/ce/ce80697bcc743bd3e477aa3808f0cb3934009997.png",
+    "sstitle": "images/f2/f2023e4507b9731d7b8b92aa4c3b49078742ec84.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

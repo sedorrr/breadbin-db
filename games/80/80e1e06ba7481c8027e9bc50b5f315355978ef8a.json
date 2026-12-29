@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "80e1e06ba7481c8027e9bc50b5f315355978ef8a",
+  "md5": "8cc90255c51f964a69c71ad5e2a06ae4",
+  "crc32": "f1bf54b7",
+  "size": 16251,
+  "format": "PRG",
+  "files": [
+    "Crystals (1990)(Olly)(PD).prg"
+  ],
+  "title": "Crystals",
+  "year": "1990",
+  "developer": "Olly",
+  "genres": [
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Im Innern eines Würfels ist ein Kristall aus Atomen und Ionen verborgen. Man schießt Teilchen hinein, beobachtet, wo sie wieder herauskommen, und schließt daraus auf den Aufbau.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. BASIC-Programm mit Fenstern und Menüs in englischer Sprache.\n\nCode: Olly",
+  "texts": {
+    "de": "Im Innern eines Würfels ist ein Kristall aus Atomen und Ionen verborgen. Man schießt Teilchen hinein, beobachtet, wo sie wieder herauskommen, und schließt daraus auf den Aufbau.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. BASIC-Programm mit Fenstern und Menüs in englischer Sprache.\n\nCode: Olly",
+    "en": "A crystal made of atoms and ions is hidden inside a cube. You shoot particles into it, watch where they come out again and deduce the structure from that.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. A BASIC program with windows and menus in English.\n\nCode: Olly"
+  },
+  "images": {
+    "ss": "images/56/56b0232a72b3483ecee31bd290bb36cadc841541.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

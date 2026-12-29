@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e8e314ca4cae942be983e620883ac73fe82956bf",
+  "md5": "4240332991cba4a601fd9cf502fd7e7f",
+  "crc32": "440e0702",
+  "size": 150674,
+  "format": "TAP",
+  "files": [
+    "Liberator (1986)(Magnificent Seven Software).tap"
+  ],
+  "title": "Liberator",
+  "year": "1987",
+  "publisher": "Alternative Software",
+  "developer": "David R. Gamon (Magnificent 7)",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Raumschiffspiel, das seitlich über gewaltige Stationen im All scrollt. Man schießt auf angreifende Schwärme und auf Anlagen an der Oberfläche.\n\nFür den C16 mit 16 KB, nur PAL. Zuvor schon auf einer Sammlung mit Space Fiends.\n\nCode: David R. Gamon",
+  "texts": {
+    "de": "Raumschiffspiel, das seitlich über gewaltige Stationen im All scrollt. Man schießt auf angreifende Schwärme und auf Anlagen an der Oberfläche.\n\nFür den C16 mit 16 KB, nur PAL. Zuvor schon auf einer Sammlung mit Space Fiends.\n\nCode: David R. Gamon",
+    "en": "A spaceship game scrolling sideways across huge stations in space. You shoot at attacking swarms and at installations on the surface.\n\nFor the C16 with 16 KB, PAL only. Previously available on a compilation with Space Fiends.\n\nCode: David R. Gamon"
+  },
+  "images": {
+    "ss": "images/41/41c65bde93a045ca62fa6f33a9592a50e35dfcf2.png",
+    "sstitle": "images/a3/a3ae304bf7c2e45abb21b308671e5fe7c8f118b9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

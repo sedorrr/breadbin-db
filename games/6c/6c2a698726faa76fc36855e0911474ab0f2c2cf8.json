@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6c2a698726faa76fc36855e0911474ab0f2c2cf8",
+  "md5": "09ede8d54791b19be7e6e1851e3db49c",
+  "crc32": "d819bf06",
+  "size": 26531,
+  "format": "PRG",
+  "files": [
+    "ember.prg"
+  ],
+  "title": "Ember",
+  "year": "2026",
+  "publisher": "Vilmos Molnár",
+  "developer": "Vilmos Molnár",
+  "genres": [
+    "Action / Labyrinth",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Die Sonne ist erloschen, und man spielt ihren letzten Funken. In 25 dunklen Hallen entzündet man alle Feuerschalen, damit sich das Tor öffnet. Das eigene Licht ist zugleich Leben und Waffe: Es brennt mit der Zeit herunter, und jeder geworfene Funke kostet etwas davon.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nGestaltung: Vilmos Molnár",
+  "texts": {
+    "de": "Die Sonne ist erloschen, und man spielt ihren letzten Funken. In 25 dunklen Hallen entzündet man alle Feuerschalen, damit sich das Tor öffnet. Das eigene Licht ist zugleich Leben und Waffe: Es brennt mit der Zeit herunter, und jeder geworfene Funke kostet etwas davon.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nGestaltung: Vilmos Molnár",
+    "en": "The sun has gone out and you play its last spark. In 25 dark halls you light every brazier so that the gate opens. Your own light is both life and weapon: it burns down over time, and every spark you throw costs some of it.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nDesign: Vilmos Molnár"
+  },
+  "images": {
+    "ss": "images/47/479177cd7f83b6314c83204bb53f61852947cd75.png",
+    "sstitle": "images/ae/aeeaceac17ff8bafda7331e44fde121c7795790c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

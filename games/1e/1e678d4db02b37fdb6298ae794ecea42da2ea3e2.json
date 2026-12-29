@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1e678d4db02b37fdb6298ae794ecea42da2ea3e2",
+  "md5": "4f12057347ef842bceea0a296e7dece9",
+  "crc32": "64bb7e6c",
+  "size": 8270,
+  "format": "PRG",
+  "files": [
+    "Chipy (1989)(Kingsoft)[cr Obelix].prg"
+  ],
+  "title": "Chipy",
+  "year": "1989",
+  "publisher": "Kingsoft",
+  "developer": "MCS",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Tetris-Variante: Man dreht und verschiebt fallende Steine, bis sie lückenlose Reihen bilden.\n\nFür den C16 mit 16 KB, nur PAL. Auf der Kassette Chipx genannt.\n\nCode: MCS",
+  "texts": {
+    "de": "Tetris-Variante: Man dreht und verschiebt fallende Steine, bis sie lückenlose Reihen bilden.\n\nFür den C16 mit 16 KB, nur PAL. Auf der Kassette Chipx genannt.\n\nCode: MCS",
+    "en": "A Tetris variant: you rotate and move falling pieces until they form complete rows.\n\nFor the C16 with 16 KB, PAL only. Called Chipx on the tape.\n\nCode: MCS"
+  },
+  "images": {
+    "ss": "images/9e/9e3cac844cac30baca4aa22162c3c324a2c6829a.png",
+    "sstitle": "images/c5/c550351fa90e3857320b79c1d8d5f8a60c2e6cff.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

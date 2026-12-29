@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "74dc0afcecf79cca3812a5bedf572793b2526350",
+  "md5": "f5f7a53d6864fef7b04a3610b543ee25",
+  "crc32": "de65ac10",
+  "size": 8534,
+  "format": "PRG",
+  "files": [
+    "Cuthbert - Enters the Tombs of Doom (1984)(Microdeal).prg"
+  ],
+  "title": "Cuthbert Enters the Tombs of Doom",
+  "year": "1984",
+  "publisher": "Microdeal",
+  "developer": "Microdeal",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Cuthbert durchsucht Grabkammern, die als Labyrinthe von oben zu sehen sind. Er sammelt Schlüssel und Früchte und weicht den Gestalten aus, die durch die Gänge laufen. Eine Bonusleiste läuft gegen den Spieler ab.\n\nFür PAL und NTSC. Die Figur Cuthbert stammt aus einer Reihe von Microdeal-Spielen, zu der auf dem C16 auch „Cuthbert in Space“ gehört.",
+  "texts": {
+    "de": "Cuthbert durchsucht Grabkammern, die als Labyrinthe von oben zu sehen sind. Er sammelt Schlüssel und Früchte und weicht den Gestalten aus, die durch die Gänge laufen. Eine Bonusleiste läuft gegen den Spieler ab.\n\nFür PAL und NTSC. Die Figur Cuthbert stammt aus einer Reihe von Microdeal-Spielen, zu der auf dem C16 auch „Cuthbert in Space“ gehört.",
+    "en": "Cuthbert searches burial chambers shown as mazes from above. He collects keys and fruit and avoids the figures wandering the corridors. A bonus bar runs down against the player.\n\nFor PAL and NTSC. Cuthbert appears in a series of Microdeal games, which on the C16 also includes \"Cuthbert in Space\"."
+  },
+  "images": {
+    "ss": "images/58/58ab62de67c47bef39596289089bc1c108a4a1ec.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

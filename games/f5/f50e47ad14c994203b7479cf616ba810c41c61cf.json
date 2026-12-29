@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "f50e47ad14c994203b7479cf616ba810c41c61cf",
+  "md5": "5ff52aa4cb2211519d49913750cf377b",
+  "crc32": "f3945ad3",
+  "size": 31520,
+  "format": "PRG",
+  "files": [
+    "AFL Boulderdash (1991)(The Great Hawk)(HU)(en)(FW).prg"
+  ],
+  "title": "AFL Boulderdash",
+  "year": "1991",
+  "developer": "TGH (The Great Hawk)",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1-2",
+  "synopsis": "Weitere Höhlen nach dem Vorbild von Boulder Dash: Man gräbt sich durch die Erde, sammelt die geforderten Edelsteine und erreicht vor Ablauf der Zeit den Ausgang, ohne von Felsen erschlagen zu werden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.\n\nUmsetzung: TGH",
+  "texts": {
+    "de": "Weitere Höhlen nach dem Vorbild von Boulder Dash: Man gräbt sich durch die Erde, sammelt die geforderten Edelsteine und erreicht vor Ablauf der Zeit den Ausgang, ohne von Felsen erschlagen zu werden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.\n\nUmsetzung: TGH",
+    "en": "More caves in the style of Boulder Dash: you dig through the earth, collect the required gems and reach the exit before time runs out without being crushed by rocks.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC.\n\nConversion: TGH"
+  },
+  "images": {
+    "ss": "images/0a/0a09808899b176d1eec89aaf27893e267f5d0dea.png",
+    "sstitle": "images/5e/5e411a1231dea19c6e2fa00d047de66ba9911724.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

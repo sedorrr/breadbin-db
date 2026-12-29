@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3360d534559dd46d2373d847464f735386cf60c9",
+  "md5": "e829e359bc22c1e5988ac5729e3793b5",
+  "crc32": "60be655b",
+  "size": 12275,
+  "format": "PRG",
+  "files": [
+    "Pokoli Torony (1988)(Mucsi)(hu).prg"
+  ],
+  "title": "Pokoli Torony",
+  "year": "1988",
+  "publisher": "Mucsi",
+  "developer": "Mucsi",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein Feuerwehrmann muss an die Spitze eines Hochhauses mit 99 Stockwerken, um dort den Wassertank zu öffnen. Unterwegs löscht er kleine Brände und weicht herabfallenden Trümmern aus.\n\nFür den C16 mit 16 KB, nur PAL. Ungarische Texte; der Titel bedeutet höllischer Turm.\n\nCode: Mucsi",
+  "texts": {
+    "de": "Ein Feuerwehrmann muss an die Spitze eines Hochhauses mit 99 Stockwerken, um dort den Wassertank zu öffnen. Unterwegs löscht er kleine Brände und weicht herabfallenden Trümmern aus.\n\nFür den C16 mit 16 KB, nur PAL. Ungarische Texte; der Titel bedeutet höllischer Turm.\n\nCode: Mucsi",
+    "en": "A firefighter has to reach the top of a tower with 99 floors to open the water tank there. On the way he puts out small fires and avoids falling debris.\n\nFor the C16 with 16 KB, PAL only. Text in Hungarian; the title means hellish tower.\n\nCode: Mucsi"
+  },
+  "images": {
+    "sstitle": "images/00/003f9791ead6bf1d9a2913ebe91006f7ae444ddb.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

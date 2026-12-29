@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3dc398e517bdafa256f5cfab751b02985b117857",
+  "md5": "24f80ca43cbdb103449a25694eaeb4ab",
+  "crc32": "1e9f6436",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "iowa_jack_and_the_crystals_of_chaos.d64"
+  ],
+  "title": "Iowa Jack and the Crystals of Chaos",
+  "year": "2026",
+  "publisher": "Binary Legends",
+  "developer": "Richard J. Derocher",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure um Iowa Jack, Abenteurer, Grabräuber und Pilot, der einen legendären Schatz sucht. Gespielt wird mit englischen Zwei-Wort-Befehlen; Sackgassen und einen Spieltod gibt es nicht. Anleitung und Lösung sind im Menü abrufbar.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte.\n\nEntwurf und Code: Richard J. Derocher · Musik: Richard Bayliss, Bob Huffman",
+  "texts": {
+    "de": "Textadventure um Iowa Jack, Abenteurer, Grabräuber und Pilot, der einen legendären Schatz sucht. Gespielt wird mit englischen Zwei-Wort-Befehlen; Sackgassen und einen Spieltod gibt es nicht. Anleitung und Lösung sind im Menü abrufbar.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte.\n\nEntwurf und Code: Richard J. Derocher · Musik: Richard Bayliss, Bob Huffman",
+    "en": "A text adventure about Iowa Jack, adventurer, tomb raider and pilot, who is searching for a legendary treasure. It is played with two-word commands; there are no dead ends and no deaths. Instructions and a walkthrough are available from the menu.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English.\n\nDesign and code: Richard J. Derocher · Music: Richard Bayliss, Bob Huffman"
+  },
+  "images": {
+    "ss": "images/3a/3a81490cffec574becd84f36edddcd761ac9be6a.png",
+    "sstitle": "images/e1/e1ba4f8786d1c82600e99ed87f716403e5820ae2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

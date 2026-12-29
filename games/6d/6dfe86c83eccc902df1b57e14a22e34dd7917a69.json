@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6dfe86c83eccc902df1b57e14a22e34dd7917a69",
+  "md5": "3dea722a9aedec9acb7140f50d628cca",
+  "crc32": "325b6c60",
+  "size": 25310,
+  "format": "PRG",
+  "files": [
+    "Rogue Trooper (1993)(CSORY)[p].prg"
+  ],
+  "title": "Rogue Trooper",
+  "year": "1993",
+  "publisher": "Csory",
+  "developer": "Csory; Original: Design Design (Piranha)",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der Soldat Rogue aus dem Comicheft 2000 AD streift über Nu Earth, sammelt die Tonbänder eines Verräters und verteidigt sich gegen Nordland-Soldaten. Die Landschaft wird schräg von oben gezeigt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Tasten frei belegbar, Anleitung im Spiel.\n\nUmsetzung: Csory",
+  "texts": {
+    "de": "Der Soldat Rogue aus dem Comicheft 2000 AD streift über Nu Earth, sammelt die Tonbänder eines Verräters und verteidigt sich gegen Nordland-Soldaten. Die Landschaft wird schräg von oben gezeigt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Tasten frei belegbar, Anleitung im Spiel.\n\nUmsetzung: Csory",
+    "en": "The soldier Rogue from the comic 2000 AD roams Nu Earth, collects a traitor's tapes and defends himself against Nort soldiers. The landscape is shown at an angle from above.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Definable keys, instructions in the game.\n\nConversion: Csory"
+  },
+  "images": {
+    "ss": "images/6d/6d3328559f87240c1b8a02f8e55b2193fc8f9bed.png",
+    "sstitle": "images/43/4363a5e9f52bf3afcd045b94639bb24ab3bccf2a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

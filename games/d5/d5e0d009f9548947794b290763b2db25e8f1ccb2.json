@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "d5e0d009f9548947794b290763b2db25e8f1ccb2",
+  "md5": "b1f88c0629eb1f4743325478f68847e1",
+  "crc32": "dd3dabed",
+  "size": 582304,
+  "format": "TAP",
+  "files": [
+    "Arrow of Death (1984)(Paxman Promotions)(GB).tap"
+  ],
+  "title": "Arrow of Death",
+  "year": "1985",
+  "publisher": "Paxman Promotions",
+  "developer": "Brian Howarth",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Dritter Teil der Mysterious Adventures: Ein Unheil liegt über dem Königreich. Man sucht die Teile eines Pfeils, der die Ursache des Übels treffen soll, und gibt dazu kurze Befehle auf Englisch ein.\n\nFür den C16 mit 16 KB, nur PAL. Die C16-Fassung hat nur Text; die Umsetzung vom C64 durch Pigmy zeigt auch Bilder.\n\nCode: Brian Howarth",
+  "texts": {
+    "de": "Dritter Teil der Mysterious Adventures: Ein Unheil liegt über dem Königreich. Man sucht die Teile eines Pfeils, der die Ursache des Übels treffen soll, und gibt dazu kurze Befehle auf Englisch ein.\n\nFür den C16 mit 16 KB, nur PAL. Die C16-Fassung hat nur Text; die Umsetzung vom C64 durch Pigmy zeigt auch Bilder.\n\nCode: Brian Howarth",
+    "en": "Third part of the Mysterious Adventures: a blight lies over the kingdom. You look for the parts of an arrow meant to strike the source of the evil, typing short commands in English.\n\nFor the C16 with 16 KB, PAL only. The C16 version is text only; Pigmy's conversion from the C64 also shows pictures.\n\nCode: Brian Howarth"
+  },
+  "images": {
+    "ss": "images/9c/9ca40b4326ec39434af5c8da47dc76c1eae2f361.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

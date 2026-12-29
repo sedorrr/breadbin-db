@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "cf44695a0e7c51073c4eb847faf47bd7f3329a1b",
+  "md5": "b3b59a39e10c41b72c3d27af80ad68dc",
+  "crc32": "fd557690",
+  "size": 9333,
+  "format": "PRG",
+  "files": [
+    "Daley Thompson's Star Events (1985)(Ocean)(Side B).prg"
+  ],
+  "title": "Daley Thompson's Star Events",
+  "year": "1985",
+  "publisher": "Ocean",
+  "developer": "Jason Perkins, Anthony J. Clarke",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Leichtathletik in der Art von Decathlon: In mehreren Disziplinen, verteilt auf zwei Tage, rüttelt man am Joystick, um Tempo aufzunehmen, und drückt für Sprung und Wurf im richtigen Moment den Feuerknopf.\n\nFür den C16 mit 16 KB, nur PAL. Die beiden Tage liegen als zwei getrennte Programme vor.\n\nCode: Jason Perkins, Anthony J. Clarke · Musik: Martin Galway",
+  "texts": {
+    "de": "Leichtathletik in der Art von Decathlon: In mehreren Disziplinen, verteilt auf zwei Tage, rüttelt man am Joystick, um Tempo aufzunehmen, und drückt für Sprung und Wurf im richtigen Moment den Feuerknopf.\n\nFür den C16 mit 16 KB, nur PAL. Die beiden Tage liegen als zwei getrennte Programme vor.\n\nCode: Jason Perkins, Anthony J. Clarke · Musik: Martin Galway",
+    "en": "Track and field in the style of Decathlon: in several events spread over two days you waggle the joystick to gain speed and press fire at the right moment to jump and throw.\n\nFor the C16 with 16 KB, PAL only. The two days are two separate programs.\n\nCode: Jason Perkins, Anthony J. Clarke · Music: Martin Galway"
+  },
+  "images": {
+    "ss": "images/9d/9de97c1dce0371824490f194e8b69c7234fe40a7.png",
+    "sstitle": "images/70/7072a398375a18654ae1d30b360c589963390614.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

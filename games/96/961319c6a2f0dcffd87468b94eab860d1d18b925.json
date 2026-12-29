@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "961319c6a2f0dcffd87468b94eab860d1d18b925",
+  "md5": "edfa38a5ff93a17cf929136c4c94fa35",
+  "crc32": "9aa3cf5d",
+  "size": 33869,
+  "format": "PRG",
+  "files": [
+    "Arrow of Death 2 (1990)(Pigmy)(HU)(en)(FW).prg"
+  ],
+  "title": "Arrow of Death Part 2",
+  "year": "1990",
+  "publisher": "Pigmy",
+  "developer": "Pigmy; Original: Brian Howarth",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Vierter Teil der Mysterious Adventures und Fortsetzung von Arrow of Death: Die Teile des Pfeils sind gefunden, nun geht es zum Gegner Xerdon. Textadventure mit Bildern und Eingabe auf Englisch.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.\n\nUmsetzung: Pigmy",
+  "texts": {
+    "de": "Vierter Teil der Mysterious Adventures und Fortsetzung von Arrow of Death: Die Teile des Pfeils sind gefunden, nun geht es zum Gegner Xerdon. Textadventure mit Bildern und Eingabe auf Englisch.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.\n\nUmsetzung: Pigmy",
+    "en": "Fourth part of the Mysterious Adventures and sequel to Arrow of Death: the parts of the arrow have been found, now the way leads to the enemy Xerdon. A text adventure with pictures and input in English.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion of the C64 version.\n\nConversion: Pigmy"
+  },
+  "images": {
+    "ss": "images/a1/a10f44a5ca19feb4baa70b8798fd7c0a0b060235.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

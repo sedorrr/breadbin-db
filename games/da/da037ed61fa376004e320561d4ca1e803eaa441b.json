@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "da037ed61fa376004e320561d4ca1e803eaa441b",
+  "md5": "48c0840b2f00c8f6c2bd1ab569c4f120",
+  "crc32": "6fa429f2",
+  "size": 534040,
+  "format": "TAP",
+  "files": [
+    "sqij.tap"
+  ],
+  "title": "Sqij",
+  "year": "1987",
+  "publisher": "The Power House",
+  "developer": "Mark J. M. McCubbin",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Als Vogel fliegt man durch ein Höhlenlabyrinth aus vielen Bildschirmen, weicht Gegnern aus oder schießt auf sie und sucht die Gegenstände, die man für das Ziel braucht. Die Energie nimmt bei Berührungen ab.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Mark J. M. McCubbin",
+  "texts": {
+    "de": "Als Vogel fliegt man durch ein Höhlenlabyrinth aus vielen Bildschirmen, weicht Gegnern aus oder schießt auf sie und sucht die Gegenstände, die man für das Ziel braucht. Die Energie nimmt bei Berührungen ab.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Mark J. M. McCubbin",
+    "en": "As a bird you fly through a cave maze of many screens, avoid or shoot enemies and look for the items needed to reach the goal. Contact drains your energy.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Mark J. M. McCubbin"
+  },
+  "images": {
+    "ss": "images/cd/cda7e407950e76309f7f56db3bc770f42f121af4.png",
+    "sstitle": "images/17/1719d679a5b49d371fd0ee1352d1992ccf2410e0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

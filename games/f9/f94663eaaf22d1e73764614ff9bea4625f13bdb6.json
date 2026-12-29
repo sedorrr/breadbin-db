@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "f94663eaaf22d1e73764614ff9bea4625f13bdb6",
+  "md5": "b62990ddabef80319746208b71798f8d",
+  "crc32": "450c921d",
+  "size": 7073,
+  "format": "PRG",
+  "files": [
+    "Sir Knight (19xx)(Tynesoft Computer Software)(GB).prg"
+  ],
+  "title": "Sir Knight",
+  "publisher": "Tynesoft",
+  "developer": "Chris Robbins",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach Art von Hunchback: Ein Ritter läuft über die Burgmauer, springt über Geschosse und erreicht rechts das Seil, um in das nächste Bild zu gelangen.\n\nBraucht 32 KB Speicher, nur PAL.\n\nCode: Chris Robbins",
+  "texts": {
+    "de": "Spiel nach Art von Hunchback: Ein Ritter läuft über die Burgmauer, springt über Geschosse und erreicht rechts das Seil, um in das nächste Bild zu gelangen.\n\nBraucht 32 KB Speicher, nur PAL.\n\nCode: Chris Robbins",
+    "en": "A game in the style of Hunchback: a knight runs along the castle wall, jumps over missiles and reaches the rope on the right to get to the next screen.\n\nNeeds 32 KB of memory, PAL only.\n\nCode: Chris Robbins"
+  },
+  "images": {
+    "ss": "images/96/9658d6128d664076f8f226c6ae31f8404c06eb23.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

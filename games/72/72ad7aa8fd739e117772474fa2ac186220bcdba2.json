@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "72ad7aa8fd739e117772474fa2ac186220bcdba2",
+  "md5": "5edf5d052ff37c694c93f355545dbefd",
+  "crc32": "418aa1dd",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "the_spirit_of_garmon.d64"
+  ],
+  "title": "The Spirit of Garmon",
+  "year": "2026",
+  "publisher": "The BDB Project",
+  "developer": "Garry Francis; Original: Bonaventura Di Bello",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure: Der Krieger Garmon wurde vom bösen Prinzen Grenhor in Stein verwandelt und seine Braut Helda verschleppt. Als sein Freund Zoran zieht man los, sucht ein legendäres Schwert und ein Amulett und will Grenhor besiegen, damit der Zauber bricht.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Überarbeitete englische Fassung des italienischen Adventures Zoran il Guerriero: L'Ombra di Garmon. HINT gibt Hinweise.",
+  "texts": {
+    "de": "Textadventure: Der Krieger Garmon wurde vom bösen Prinzen Grenhor in Stein verwandelt und seine Braut Helda verschleppt. Als sein Freund Zoran zieht man los, sucht ein legendäres Schwert und ein Amulett und will Grenhor besiegen, damit der Zauber bricht.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Überarbeitete englische Fassung des italienischen Adventures Zoran il Guerriero: L'Ombra di Garmon. HINT gibt Hinweise.",
+    "en": "A text adventure: the warrior Garmon has been turned to stone by the evil Prince Grenhor and his bride Helda abducted. As his friend Zoran you set out to find a legendary sword and an amulet and defeat Grenhor so that the spell is broken.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Enhanced English version of the Italian adventure Zoran il Guerriero: L'Ombra di Garmon. HINT gives hints."
+  },
+  "images": {
+    "ss": "images/08/08699c2d0110e3ffe9ad01ba7b695625dc55e0af.png",
+    "sstitle": "images/e2/e258a5c2ce8a5018b3850940d3c831ad751b43c9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

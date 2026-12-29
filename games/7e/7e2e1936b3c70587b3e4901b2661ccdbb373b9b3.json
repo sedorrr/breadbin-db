@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7e2e1936b3c70587b3e4901b2661ccdbb373b9b3",
+  "md5": "70b4473ad293d575d242aa31dbd5b025",
+  "crc32": "54c8ba00",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "dizzy_v_-_spellbound_dizzy.d64"
+  ],
+  "title": "Spellbound Dizzy",
+  "year": "2020",
+  "publisher": "Ulysses777",
+  "developer": "Ulysses777 (Umsetzung); Original: Codemasters",
+  "genres": [
+    "Action / Abenteuer",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Ein missglückter Zauber hat Dizzy und die Yolkfolk in eine unterirdische Welt versetzt. Dizzy sammelt Sterne und Gegenstände, löst damit Aufgaben und hilft seinen Freunden einem nach dem anderen nach Hause.\n\nFünfter Teil der Reihe, Umsetzung für den Plus/4 mit 64 KB, eine Diskette, für PAL und NTSC. Enthalten sind die normale Fassung und eine Lite-Fassung mit kleinerer Karte.",
+  "texts": {
+    "de": "Ein missglückter Zauber hat Dizzy und die Yolkfolk in eine unterirdische Welt versetzt. Dizzy sammelt Sterne und Gegenstände, löst damit Aufgaben und hilft seinen Freunden einem nach dem anderen nach Hause.\n\nFünfter Teil der Reihe, Umsetzung für den Plus/4 mit 64 KB, eine Diskette, für PAL und NTSC. Enthalten sind die normale Fassung und eine Lite-Fassung mit kleinerer Karte.",
+    "en": "A spell gone wrong has moved Dizzy and the Yolkfolk to an underground world. Dizzy collects stars and items, uses them to solve tasks and helps his friends home one after another.\n\nFifth part of the series, converted for the Plus/4 with 64 KB, one disk, for PAL and NTSC. It includes the normal version and a Lite version with a smaller map."
+  },
+  "images": {
+    "sstitle": "images/b5/b59e5596742354241e37be0748779ec2f5e73d0e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

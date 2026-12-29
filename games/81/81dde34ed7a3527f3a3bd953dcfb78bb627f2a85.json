@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "81dde34ed7a3527f3a3bd953dcfb78bb627f2a85",
+  "md5": "1f583218c0995536f4a5c802ab551513",
+  "crc32": "aec3cbec",
+  "size": 180325,
+  "format": "TAP",
+  "files": [
+    "Fingers Malone, The Exploits of (1986)(British Soft)(Side B).tap"
+  ],
+  "title": "The Exploits of Fingers Malone",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Doug Turner (British Software)",
+  "genres": [
+    "Action / Labyrinth",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Der Safeknacker Fingers Malone bricht in mehrere Gebäude ein, sammelt Beute ein und muss den Ausgang erreichen, ohne den Wachen in die Hände zu laufen.\n\nFür den C16 mit 16 KB, PAL und NTSC. RETURN schaltet zwischen Joystick und Tastatur um.\n\nCode: Doug Turner",
+  "texts": {
+    "de": "Der Safeknacker Fingers Malone bricht in mehrere Gebäude ein, sammelt Beute ein und muss den Ausgang erreichen, ohne den Wachen in die Hände zu laufen.\n\nFür den C16 mit 16 KB, PAL und NTSC. RETURN schaltet zwischen Joystick und Tastatur um.\n\nCode: Doug Turner",
+    "en": "Safe-cracker Fingers Malone breaks into several buildings, collects loot and has to reach the exit without running into the guards.\n\nFor the C16 with 16 KB, PAL and NTSC. RETURN switches between joystick and keyboard.\n\nCode: Doug Turner"
+  },
+  "images": {
+    "ss": "images/84/84a805e5159134674bd399ffd63683f0c02ab6fc.png",
+    "sstitle": "images/ab/abc418bd4fe0aa4904069f69724e9b82a5e350cf.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

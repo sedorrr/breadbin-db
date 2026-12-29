@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ffc5e80a762fa96db75ccbcb78b5e780996723c9",
+  "md5": "f8edf8ad777d76a26bbc6c6efc6d2bf2",
+  "crc32": "12eaea65",
+  "size": 147106,
+  "format": "TAP",
+  "files": [
+    "One Man and his Droid (19xx)(Mastertronic)(Side B).tap"
+  ],
+  "title": "One Man and His Droid",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Martin C. Sexton; Original: Clive Brooker",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Droiden treibt man die schafähnlichen Ramboids durch Höhlengänge in den Teleporter, und zwar in der richtigen Reihenfolge und innerhalb der Zeit. Der Droide kann fliegen, graben und am Boden laufen.\n\nFür den C16 mit 16 KB, nur PAL. Nur als Kassettenabbild; das Laden dauert.\n\nUmsetzung: Martin C. Sexton",
+  "texts": {
+    "de": "Mit einem Droiden treibt man die schafähnlichen Ramboids durch Höhlengänge in den Teleporter, und zwar in der richtigen Reihenfolge und innerhalb der Zeit. Der Droide kann fliegen, graben und am Boden laufen.\n\nFür den C16 mit 16 KB, nur PAL. Nur als Kassettenabbild; das Laden dauert.\n\nUmsetzung: Martin C. Sexton",
+    "en": "With a droid you herd the sheep-like Ramboids through cave passages into the teleporter, in the right order and within the time limit. The droid can fly, tunnel and move on the ground.\n\nFor the C16 with 16 KB, PAL only. Tape images only, so loading takes a while.\n\nConversion: Martin C. Sexton"
+  },
+  "images": {
+    "ss": "images/16/166f7e4315e9df94fbcfea3cb6fb6d2866da49ac.png",
+    "sstitle": "images/53/53452782fa3af389fe383858ec141217cebf6fc5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

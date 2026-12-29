@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2dbcd8ed7c006202ef0967e1f61083e54f482198",
+  "md5": "1f2006650789e07245883751e903a7cf",
+  "crc32": "ea217d1b",
+  "size": 32281,
+  "format": "PRG",
+  "files": [
+    "herberts_dummy_run.prg"
+  ],
+  "title": "Herbert's Dummy Run",
+  "year": "2026",
+  "publisher": "Proky",
+  "developer": "Proky; Original: Mikro-Gen",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Baby Herbert, der Sohn von Wally Week, ist in einem Kaufhaus verloren gegangen. Man läuft durch die Abteilungen, tauscht Gegenstände, löst kleine Aufgaben und sucht den Weg zum Fundbüro und zu den Eltern.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung des ZX-Spectrum-Spiels, vierter Teil der Wally-Reihe.\n\nUmsetzung: Proky",
+  "texts": {
+    "de": "Baby Herbert, der Sohn von Wally Week, ist in einem Kaufhaus verloren gegangen. Man läuft durch die Abteilungen, tauscht Gegenstände, löst kleine Aufgaben und sucht den Weg zum Fundbüro und zu den Eltern.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung des ZX-Spectrum-Spiels, vierter Teil der Wally-Reihe.\n\nUmsetzung: Proky",
+    "en": "Baby Herbert, son of Wally Week, has got lost in a department store. You walk through the departments, swap objects, solve small tasks and look for the way to the lost-and-found office and his parents.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion of the ZX Spectrum game, the fourth part of the Wally series.\n\nConversion: Proky"
+  },
+  "images": {
+    "sstitle": "images/d7/d77e0db9a10c13d77bd2e0aa079003d741d9dd34.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

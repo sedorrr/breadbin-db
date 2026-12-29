@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "013441807c8fbde1997ae7c4a764f0d01898e9ed",
+  "md5": "3c4cdedce2cf2324d22ca9495b4c0753",
+  "crc32": "c3877267",
+  "size": 26080,
+  "format": "PRG",
+  "files": [
+    "Beamphobia (1994-02-05)(GOTU)(PD).prg"
+  ],
+  "title": "Beamphobia",
+  "year": "1994",
+  "publisher": "Gods of the Universe",
+  "developer": "Lavina",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Denkspiel mit Lichtstrahlen in 31 Leveln: Man dreht Spiegel und andere Teile so, dass der Strahl umgelenkt wird und alle Ziele trifft.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Lavina, TLC · Grafik: Harry",
+  "texts": {
+    "de": "Denkspiel mit Lichtstrahlen in 31 Leveln: Man dreht Spiegel und andere Teile so, dass der Strahl umgelenkt wird und alle Ziele trifft.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Lavina, TLC · Grafik: Harry",
+    "en": "A puzzle game with light beams in 31 levels: you rotate mirrors and other parts so that the beam is deflected and hits all the targets.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Lavina, TLC · Graphics: Harry"
+  },
+  "images": {
+    "ss": "images/d6/d60117cddadfe82fff8289ce66af0acf19b2c8e9.png",
+    "sstitle": "images/bb/bba4ce688129d724cb3da9fda70755accf6e094a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

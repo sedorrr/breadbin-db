@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b191246e551400d7ad1fa41799d823fed8530ab5",
+  "md5": "4325e1c8852692cdefe973a0acba68ad",
+  "crc32": "fc8f4f19",
+  "size": 26014,
+  "format": "PRG",
+  "files": [
+    "Ferrox (1984)(CBM).prg"
+  ],
+  "title": "Ferrox",
+  "year": "1984",
+  "publisher": "Commodore",
+  "developer": "Simon Taylor",
+  "genres": [
+    "Simulation",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Landespiel: Man lenkt eine kleine Raumkapsel zwischen zerklüfteten Felsen hindurch und setzt sie in einer der engen Schluchten auf, ohne anzustoßen.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Simon Taylor",
+  "texts": {
+    "de": "Landespiel: Man lenkt eine kleine Raumkapsel zwischen zerklüfteten Felsen hindurch und setzt sie in einer der engen Schluchten auf, ohne anzustoßen.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Simon Taylor",
+    "en": "A landing game: you steer a small space capsule between jagged rocks and set it down in one of the narrow canyons without touching the walls.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: Simon Taylor"
+  },
+  "images": {
+    "ss": "images/d7/d738b895ab6afcb24c81992d83d76d0fe4d903c2.png",
+    "sstitle": "images/d7/d7c4de33e5a6a02e31299990eccf1255eb6b30cd.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

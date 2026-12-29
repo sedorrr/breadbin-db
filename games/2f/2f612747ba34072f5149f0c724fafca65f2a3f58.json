@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2f612747ba34072f5149f0c724fafca65f2a3f58",
+  "md5": "8dec9aee528933fc58a3cbdb2bce75ee",
+  "crc32": "67c7732e",
+  "size": 11375,
+  "format": "PRG",
+  "files": [
+    "blessing_of_ra.prg"
+  ],
+  "title": "Blessing Of Ra",
+  "year": "2026",
+  "publisher": "Teletype Games",
+  "developer": "rastasi",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "2",
+  "synopsis": "Gemeinschaftsspiel für zwei im alten Ägypten: Einer steuert den Arbeiter, der andere den Sonnengott Ra. Zusammen suchen sie im dunklen Labyrinth der Pyramide den Ausgang.\n\nFür den C16 mit 16 KB, nur PAL. Tasten WASD und IJKL oder zwei Joysticks.",
+  "texts": {
+    "de": "Gemeinschaftsspiel für zwei im alten Ägypten: Einer steuert den Arbeiter, der andere den Sonnengott Ra. Zusammen suchen sie im dunklen Labyrinth der Pyramide den Ausgang.\n\nFür den C16 mit 16 KB, nur PAL. Tasten WASD und IJKL oder zwei Joysticks.",
+    "en": "A cooperative game for two set in ancient Egypt: one player controls the worker, the other the sun god Ra. Together they look for the exit from the dark maze of the pyramid.\n\nFor the C16 with 16 KB, PAL only. Keys WASD and IJKL or two joysticks."
+  },
+  "images": {
+    "ss": "images/4f/4f1541140c4277ecbf80689f7485a69fb3106bcc.png",
+    "sstitle": "images/60/601c38c158ecd1935e4249823c705e668462bf23.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

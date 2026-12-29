@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "84f2c9118bbdefa6119641d7249c9bc823bbe18f",
+  "md5": "47e0525a1bde7294142e3203401c3efc",
+  "crc32": "30d4492c",
+  "size": 8722,
+  "format": "PRG",
+  "files": [
+    "yars_revenge.prg"
+  ],
+  "title": "Yars' Revenge",
+  "year": "2026",
+  "publisher": "Anthonello Phallani",
+  "developer": "Anthonello Phallani; Original: Howard Scott Warshaw (Atari)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Atari-2600-Spiels: Als Insekt nagt oder schießt man Löcher in den Schild des Qotile, ruft die Zorlon-Kanone herbei und trifft den Gegner damit. Im bunten Streifen in der Mitte ist man geschützt, kann dort aber nicht schießen.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nUmsetzung: Anthonello Phallani",
+  "texts": {
+    "de": "Umsetzung des Atari-2600-Spiels: Als Insekt nagt oder schießt man Löcher in den Schild des Qotile, ruft die Zorlon-Kanone herbei und trifft den Gegner damit. Im bunten Streifen in der Mitte ist man geschützt, kann dort aber nicht schießen.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nUmsetzung: Anthonello Phallani",
+    "en": "A conversion of the Atari 2600 game: as an insect you nibble or shoot holes in the Qotile's shield, summon the Zorlon Cannon and hit the enemy with it. The coloured strip in the middle protects you, but you cannot fire there.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nConversion: Anthonello Phallani"
+  },
+  "images": {
+    "ss": "images/d2/d24d8a98a7e48e95b6837caf69a72fb7387b5f83.png",
+    "sstitle": "images/5c/5ccdb0e0a52b01b684ab65f8261fe8b6ba7b8c2d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0ac97b4b61775dedd0321cc313efeb2c605dd0d8",
+  "md5": "31f066e1525753eaed0f5ee9db31e46d",
+  "crc32": "b2c3fd21",
+  "size": 199558,
+  "format": "TAP",
+  "files": [
+    "Number Builder (1985)(Commodore).tap"
+  ],
+  "title": "Number Builder",
+  "year": "1985",
+  "publisher": "Commodore",
+  "developer": "A.S.K.",
+  "genres": [
+    "Lernspiel",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Rechenspiel auf einer Baustelle: Ein Arbeiter klettert über Leitern und Gerüste und sammelt Rechenschritte wie +7 oder −4 ein, bis die Summe der Zielzahl entspricht. Läuft die Zeit ab, kippt der Zementkübel um. Zwölf Schwierigkeitsstufen.\n\nBraucht 32 KB Speicher, nur PAL. Auf anderen Rechnern hieß es auch Number Painter.",
+  "texts": {
+    "de": "Rechenspiel auf einer Baustelle: Ein Arbeiter klettert über Leitern und Gerüste und sammelt Rechenschritte wie +7 oder −4 ein, bis die Summe der Zielzahl entspricht. Läuft die Zeit ab, kippt der Zementkübel um. Zwölf Schwierigkeitsstufen.\n\nBraucht 32 KB Speicher, nur PAL. Auf anderen Rechnern hieß es auch Number Painter.",
+    "en": "An arithmetic game on a building site: a workman climbs ladders and scaffolding and collects sums such as +7 or −4 until the total matches the target number. If time runs out the cement bucket tips over. There are twelve levels.\n\nNeeds 32 KB of memory, PAL only. On some other computers it was called Number Painter."
+  },
+  "images": {
+    "ss": "images/0d/0d03c558cdab9191b56f870b709d23a3be91e59c.png",
+    "sstitle": "images/bd/bd9772638aa1b46806a2b1a2bd9e767248329e69.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

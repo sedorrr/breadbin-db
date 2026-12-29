@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "34ac7da89bb9458df566981230051104446f6575",
+  "md5": "45e41f6c9ba54bbbc6d3becc1b8efc85",
+  "crc32": "43a50ab3",
+  "size": 48960,
+  "format": "PRG",
+  "files": [
+    "Dizzy - Prince Of The Yolkfolk (19xx)(TGMS)[p].prg"
+  ],
+  "title": "Dizzy: Prince of the Yolkfolk",
+  "year": "1993",
+  "publisher": "TGMS",
+  "developer": "TGMS; Original: Codemasters",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Das Ei Dizzy sucht einen Weg, Daisy aus ihrem verzauberten Schlaf zu wecken. Man läuft und springt durch eine Märchenwelt, sammelt Gegenstände und setzt sie an der passenden Stelle ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung des sechsten Teils der Reihe.\n\nUmsetzung: TGMS · Code: St.GLS",
+  "texts": {
+    "de": "Das Ei Dizzy sucht einen Weg, Daisy aus ihrem verzauberten Schlaf zu wecken. Man läuft und springt durch eine Märchenwelt, sammelt Gegenstände und setzt sie an der passenden Stelle ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung des sechsten Teils der Reihe.\n\nUmsetzung: TGMS · Code: St.GLS",
+    "en": "Dizzy the egg looks for a way to wake Daisy from an enchanted sleep. You run and jump through a fairy-tale world, collect objects and use them in the right place.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion of the sixth part of the series.\n\nConversion: TGMS · Code: St.GLS"
+  },
+  "images": {
+    "sstitle": "images/09/0912b7623c225bb373e48ff687cf8dac4faca6c5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

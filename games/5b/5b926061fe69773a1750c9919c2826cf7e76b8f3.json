@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5b926061fe69773a1750c9919c2826cf7e76b8f3",
+  "md5": "e781e2a4a1e494a50b69e6aa8e7cc617",
+  "crc32": "e0429153",
+  "size": 47040,
+  "format": "PRG",
+  "files": [
+    "Patt Ball (1989)(TCFS)(hu)(PD).prg"
+  ],
+  "title": "Patt Ball",
+  "year": "1989",
+  "publisher": "TCFS",
+  "developer": "TCFS",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Ein springender Ball hüpft durch 100 Bildschirme und muss alle blinkenden Kugeln einsammeln, ohne in Fallen zu geraten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS · Musik: Herman",
+  "texts": {
+    "de": "Ein springender Ball hüpft durch 100 Bildschirme und muss alle blinkenden Kugeln einsammeln, ohne in Fallen zu geraten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS · Musik: Herman",
+    "en": "A bouncing ball hops through 100 screens and has to collect all the flashing orbs without falling into traps.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: TCFS · Music: Herman"
+  },
+  "images": {
+    "ss": "images/59/597ec1f71a7cb56f2bc586dac2d3fb01ca91d4d9.png",
+    "sstitle": "images/70/7091a79418fd8f64b8550fa2ee80fde0a8c41d05.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "bf885d9a0499878b1fd45ee856479075d4c6d846",
+  "md5": "8b0104a1a1fe2f4c1f5948fb018cd6cb",
+  "crc32": "3ca6df71",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Dingbat (1988)(Mastertronic)[G3000].prg"
+  ],
+  "title": "Dingbat",
+  "year": "1988",
+  "publisher": "Mastertronic",
+  "developer": "Mr. Chip Software (Sout)",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "In 16 Leveln fliegt man seine Figur mit Schub nach links und rechts, sammelt die geforderte Zahl an Gegenständen ein und schießt dabei auf Hubschrauber, Panzer und andere Gegner. Schub und Schuss liegen auf derselben Taste.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Sout",
+  "texts": {
+    "de": "In 16 Leveln fliegt man seine Figur mit Schub nach links und rechts, sammelt die geforderte Zahl an Gegenständen ein und schießt dabei auf Hubschrauber, Panzer und andere Gegner. Schub und Schuss liegen auf derselben Taste.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Sout",
+    "en": "Across 16 levels you fly your character left and right with thrust, collect the required number of items and shoot at helicopters, tanks and other enemies. Thrust and fire share the same button.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Sout"
+  },
+  "images": {
+    "ss": "images/82/82707e2bae8aa0ab9489940a99a60ae180576b0a.png",
+    "sstitle": "images/9f/9f56dcccd0fc40715f88cd271f6a4374f1e0c89d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

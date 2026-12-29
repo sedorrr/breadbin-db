@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0aaafde1c260da79e953e4f8e3308186450aac9b",
+  "md5": "c828787567072e85a034d269e9507c69",
+  "crc32": "c559d9c6",
+  "size": 155370,
+  "format": "TAP",
+  "files": [
+    "Xargon Wars (19xx)(Gremlin).tap"
+  ],
+  "title": "Xargon Wars",
+  "year": "1984",
+  "publisher": "Gremlin Graphics",
+  "developer": "Micro Projects (Anthony J. Clarke)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraumspiel mit mehreren Angriffswellen: Man verteidigt sich gegen die Xargoner, die in wechselnden Formationen anfliegen. Im Menü stellt man Zahl der Schiffe und Ton ein.\n\nFür den C16 mit 16 KB, PAL und NTSC. Laut Autor nach dem Oric-1-Spiel The Ultra.\n\nCode: Anthony J. Clarke · Grafik: Matthew Clarke",
+  "texts": {
+    "de": "Weltraumspiel mit mehreren Angriffswellen: Man verteidigt sich gegen die Xargoner, die in wechselnden Formationen anfliegen. Im Menü stellt man Zahl der Schiffe und Ton ein.\n\nFür den C16 mit 16 KB, PAL und NTSC. Laut Autor nach dem Oric-1-Spiel The Ultra.\n\nCode: Anthony J. Clarke · Grafik: Matthew Clarke",
+    "en": "A space shooter with several attack waves: you defend yourself against the Xargons, who fly in with changing formations. The menu sets the number of ships and the sound.\n\nFor the C16 with 16 KB, PAL and NTSC. According to its author, based on the Oric-1 game The Ultra.\n\nCode: Anthony J. Clarke · Graphics: Matthew Clarke"
+  },
+  "images": {
+    "ss": "images/c7/c7770f60256e2e23cb0528273c51154767ff11b5.png",
+    "sstitle": "images/38/38f9c87de5a1203faeceb838d85de9a24772b8d5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

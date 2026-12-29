@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b11f14cbeaf44161e4dea0e6a198bb846c9d15df",
+  "md5": "df75c8859014de9507325938deff26ed",
+  "crc32": "edf798dc",
+  "size": 14720,
+  "format": "PRG",
+  "files": [
+    "Project Nova (1986)(Gremlin Graphics).prg"
+  ],
+  "title": "Project Nova",
+  "year": "1986",
+  "publisher": "Gremlin Graphics",
+  "developer": "Mark J. Moore",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Aus dem Cockpit eines Raumschiffs blickt man ins All, fliegt von Sektor zu Sektor und spürt mit der Verfolgungsanzeige gegnerische Schiffe auf. Energie, Tempo und der eigene Rang stehen am Bildschirmrand.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Mark J. Moore",
+  "texts": {
+    "de": "Aus dem Cockpit eines Raumschiffs blickt man ins All, fliegt von Sektor zu Sektor und spürt mit der Verfolgungsanzeige gegnerische Schiffe auf. Energie, Tempo und der eigene Rang stehen am Bildschirmrand.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Mark J. Moore",
+    "en": "From the cockpit of a spaceship you look out into space, travel from sector to sector and use the tracking display to find enemy ships. Energy, speed and your rating are shown around the screen.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Mark J. Moore"
+  },
+  "images": {
+    "ss": "images/6e/6e517644aed61d71f2b68f1efef2447572e56a8b.png",
+    "sstitle": "images/bd/bd8f4af5f13c98107f4d3d4cadf6801c0a0ef0e2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

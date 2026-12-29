@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7c5c7f4472505187f9d35b4b32a399b4aa0dfff8",
+  "md5": "1915c14374ccba8c87ac1b8a7cec7036",
+  "crc32": "0dd05afa",
+  "size": 11308,
+  "format": "PRG",
+  "files": [
+    "thread_of_ariadne.prg"
+  ],
+  "title": "Thread of Ariadne",
+  "year": "2026",
+  "publisher": "Teletype Games",
+  "developer": "rastasi",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "2",
+  "synopsis": "Gemeinschaftsspiel für zwei: Theseus läuft aus der Mitte eines achteckigen Labyrinths nach außen und zieht dabei den roten Faden hinter sich her. Ariadne dreht die vier Ringe so, dass ihre Türen den Weg freigeben. In acht Stufen streifen Minotauren durch die Gänge, und der Faden wird jedes Mal kürzer.\n\nFür den C16 mit 16 KB, nur PAL. Tasten WASD und IJKL oder zwei Joysticks.",
+  "texts": {
+    "de": "Gemeinschaftsspiel für zwei: Theseus läuft aus der Mitte eines achteckigen Labyrinths nach außen und zieht dabei den roten Faden hinter sich her. Ariadne dreht die vier Ringe so, dass ihre Türen den Weg freigeben. In acht Stufen streifen Minotauren durch die Gänge, und der Faden wird jedes Mal kürzer.\n\nFür den C16 mit 16 KB, nur PAL. Tasten WASD und IJKL oder zwei Joysticks.",
+    "en": "A cooperative game for two: Theseus runs from the centre of an octagonal labyrinth to its rim, trailing the red thread behind him. Ariadne turns the four rings so that their doors open the way. Minotaurs roam the corridors through eight levels, and the thread gets shorter each time.\n\nFor the C16 with 16 KB, PAL only. Keys WASD and IJKL or two joysticks."
+  },
+  "images": {
+    "ss": "images/28/284a7b5739183a42a270470a06d4fc8ff596b4f4.png",
+    "sstitle": "images/96/96e85b852f458d906cb44f7397087ee8cff2f0d6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

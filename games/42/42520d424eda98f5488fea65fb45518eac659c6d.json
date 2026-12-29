@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "42520d424eda98f5488fea65fb45518eac659c6d",
+  "md5": "994aae4fb4d57caabdcb4d738e882603",
+  "crc32": "437330ae",
+  "size": 28560,
+  "format": "PRG",
+  "files": [
+    "Amoba 2 (1996)(Scorpions)(Plus4)(HU)(en)(FW).prg"
+  ],
+  "title": "Amoba 2",
+  "year": "1996",
+  "publisher": "Scorpions",
+  "developer": "Skoro",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Fünf in einer Reihe auf einem großen Gitter: Abwechselnd setzt man seine Zeichen und versucht, zuerst eine Reihe zu schließen. Neu ist, dass man auch gegen den Computer antreten kann.\n\nFür den C16 mit 16 KB, nur PAL. Mit SID-Unterstützung.\n\nCode: Skoro · Grafik: Reddi",
+  "texts": {
+    "de": "Fünf in einer Reihe auf einem großen Gitter: Abwechselnd setzt man seine Zeichen und versucht, zuerst eine Reihe zu schließen. Neu ist, dass man auch gegen den Computer antreten kann.\n\nFür den C16 mit 16 KB, nur PAL. Mit SID-Unterstützung.\n\nCode: Skoro · Grafik: Reddi",
+    "en": "Five in a row on a large grid: players take turns placing their marks and try to be the first to complete a line. New in this version is that you can also play against the computer.\n\nFor the C16 with 16 KB, PAL only. With SID support.\n\nCode: Skoro · Graphics: Reddi"
+  },
+  "images": {
+    "sstitle": "images/4f/4f498e2a4995c37a9ce017cafce72c4b98fe122b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

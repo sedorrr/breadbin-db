@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "8f92a25b3efcf06a4d6c93a053db913b261da4e0",
+  "md5": "9977f8357aef7da3782bc7c7b643ae7a",
+  "crc32": "5de5e1f9",
+  "size": 33040,
+  "format": "PRG",
+  "files": [
+    "Explosive Net (1994)(Moldi)(PD).prg"
+  ],
+  "title": "Explosive Net",
+  "year": "1994",
+  "developer": "Moldi",
+  "genres": [
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Denkspiel mit unsichtbaren Minen: Man muss über alle Felder gehen, auf denen keine Mine liegt. Aus der Zahl der Minen in den Nachbarfeldern schließt man, welche man meiden muss.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische und englische Texte.\n\nCode: Moldi",
+  "texts": {
+    "de": "Denkspiel mit unsichtbaren Minen: Man muss über alle Felder gehen, auf denen keine Mine liegt. Aus der Zahl der Minen in den Nachbarfeldern schließt man, welche man meiden muss.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische und englische Texte.\n\nCode: Moldi",
+    "en": "A thinking game with invisible mines: you have to walk over all squares without a mine. From the number of mines in the neighbouring squares you work out which ones to avoid.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian and English.\n\nCode: Moldi"
+  },
+  "images": {
+    "sstitle": "images/1c/1c7ae0380ce83f92124891812ec80131b88754f1.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

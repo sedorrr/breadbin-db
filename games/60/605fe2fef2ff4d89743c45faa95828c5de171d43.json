@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "605fe2fef2ff4d89743c45faa95828c5de171d43",
+  "md5": "b13f9f48fe43e2aa6d97b2a86ab3e51c",
+  "crc32": "7138bca8",
+  "size": 4345,
+  "format": "PRG",
+  "files": [
+    "Zolyx (1987)(Firebird).prg"
+  ],
+  "title": "Zolyx",
+  "year": "1987",
+  "publisher": "Firebird",
+  "developer": "Zoltán Tass",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach dem Prinzip von Qix: Vom Rand aus zieht man Linien über das Spielfeld und schneidet damit Flächen ab, die gefüllt werden. Springende Punkte dürfen weder die Figur noch die unfertige Linie berühren. Der Anteil der gefüllten Fläche steht in Prozent am oberen Rand.\n\nFür PAL-Geräte. Der Programmierer schrieb auch die C64-Fassung.\n\nCode: Zoltán Tass",
+  "texts": {
+    "de": "Spiel nach dem Prinzip von Qix: Vom Rand aus zieht man Linien über das Spielfeld und schneidet damit Flächen ab, die gefüllt werden. Springende Punkte dürfen weder die Figur noch die unfertige Linie berühren. Der Anteil der gefüllten Fläche steht in Prozent am oberen Rand.\n\nFür PAL-Geräte. Der Programmierer schrieb auch die C64-Fassung.\n\nCode: Zoltán Tass",
+    "en": "A game based on the idea of Qix: from the border you draw lines across the playfield and cut off areas, which are then filled. The bouncing dots must touch neither you nor the unfinished line. The share of the area filled is shown as a percentage at the top.\n\nFor PAL machines. The programmer also wrote the C64 version.\n\nCode: Zoltán Tass"
+  },
+  "images": {
+    "ss": "images/57/57e1be83367379ee825e874dd8aaf624c3823133.png",
+    "sstitle": "images/df/df4e63504d12564e568496abe21c5f473302d90f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

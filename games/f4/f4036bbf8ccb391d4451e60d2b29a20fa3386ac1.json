@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f4036bbf8ccb391d4451e60d2b29a20fa3386ac1",
+  "md5": "c64bc9a5620eb62a114007bfd586e099",
+  "crc32": "59480404",
+  "size": 30391,
+  "format": "PRG",
+  "files": [
+    "old_tower.prg"
+  ],
+  "title": "Old Tower",
+  "year": "2026",
+  "publisher": "Ian McDowell (boghead)",
+  "developer": "Ian McDowell; Original: Denis Grachev (RetroSouls)",
+  "genres": [
+    "Plattform",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "In einem alten Turm gleitet die Figur in jede Richtung, bis sie an eine Wand stößt. So sammelt man in jedem Raum die Münzen ein und weicht Stacheln und Fallen aus, um den Ausgang zu erreichen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Umsetzung des Spectrum-Spiels von 2018, Version 2.0.\n\nOriginal: Denis Grachev · Grafik: Ivan Seleznev · Musik: Oleg Nikitin",
+  "texts": {
+    "de": "In einem alten Turm gleitet die Figur in jede Richtung, bis sie an eine Wand stößt. So sammelt man in jedem Raum die Münzen ein und weicht Stacheln und Fallen aus, um den Ausgang zu erreichen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Umsetzung des Spectrum-Spiels von 2018, Version 2.0.\n\nOriginal: Denis Grachev · Grafik: Ivan Seleznev · Musik: Oleg Nikitin",
+    "en": "In an old tower the character slides in any direction until it hits a wall. This is how you collect the coins in every room and avoid spikes and traps to reach the exit.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Conversion of the 2018 Spectrum game, version 2.0.\n\nOriginal: Denis Grachev · Graphics: Ivan Seleznev · Music: Oleg Nikitin"
+  },
+  "images": {
+    "ss": "images/99/990334252a933a8d5b5999896aa50605b824d371.png",
+    "sstitle": "images/de/defb48544dfa9ed74a0770e9ffea9232aaa27df3.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

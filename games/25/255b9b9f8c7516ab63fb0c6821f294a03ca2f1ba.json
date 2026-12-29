@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "255b9b9f8c7516ab63fb0c6821f294a03ca2f1ba",
+  "md5": "64839dc8ce05f12309188b16d4ff82ea",
+  "crc32": "d71f6bed",
+  "size": 36603,
+  "format": "PRG",
+  "files": [
+    "Tir Na Nog (1988)(Pigmy)[p].prg"
+  ],
+  "title": "Tir Na Nog",
+  "year": "1987",
+  "publisher": "Pigmy",
+  "developer": "Pigmy; Original: Gargoyle Games",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der keltische Held Cuchulainn wandert durch die Anderswelt, sucht die vier Teile des Siegels von Calum und legt sie auf den Altar. Die Sidhe stellen sich ihm in den Weg.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.\n\nUmsetzung: Pigmy",
+  "texts": {
+    "de": "Der keltische Held Cuchulainn wandert durch die Anderswelt, sucht die vier Teile des Siegels von Calum und legt sie auf den Altar. Die Sidhe stellen sich ihm in den Weg.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.\n\nUmsetzung: Pigmy",
+    "en": "The Celtic hero Cuchulainn wanders through the Otherworld, looks for the four parts of the Seal of Calum and places them on the altar. The Sidhe stand in his way.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion of the C64 version.\n\nConversion: Pigmy"
+  },
+  "images": {
+    "sstitle": "images/11/11a2ac30231e1f667413e993d1bcdb30e983e360.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

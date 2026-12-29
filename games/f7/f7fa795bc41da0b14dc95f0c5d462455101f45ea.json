@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f7fa795bc41da0b14dc95f0c5d462455101f45ea",
+  "md5": "564b3baa5c751d34486c630deb8a1b76",
+  "crc32": "3bf8e32b",
+  "size": 27902,
+  "format": "PRG",
+  "files": [
+    "Agent (1989-01)(Compute Mit)(DE).prg"
+  ],
+  "title": "Agent",
+  "year": "1989",
+  "publisher": "Tronic-Verlag",
+  "developer": "Carsten Dierks",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textabenteuer: Im Auftrag der Regierung sucht man einen gestohlenen Mikrochip. Man beginnt auf einem Waldweg, gibt kurze Befehle ein und trägt höchstens zehn Gegenstände bei sich. Spielstände lassen sich auf Diskette sichern.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Deutsche Texte.\n\nCode: Carsten Dierks",
+  "texts": {
+    "de": "Textabenteuer: Im Auftrag der Regierung sucht man einen gestohlenen Mikrochip. Man beginnt auf einem Waldweg, gibt kurze Befehle ein und trägt höchstens zehn Gegenstände bei sich. Spielstände lassen sich auf Diskette sichern.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Deutsche Texte.\n\nCode: Carsten Dierks",
+    "en": "A text adventure: on behalf of the government you look for a stolen microchip. You start on a forest path, type short commands and can carry up to ten items. Games can be saved to disk.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. A type-in program from the German magazine “Compute mit”. Text in German.\n\nCode: Carsten Dierks"
+  },
+  "images": {
+    "ss": "images/bc/bc00fd2834dbe9aaf9df475b6751518d4012ccad.png",
+    "sstitle": "images/33/3304d990d5ceba6485ef582b1bbf565d25db13cd.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f1fa07b70992d4eb096ca5a238c5d1d094895d0c",
+  "md5": "7577df26f2156ffe3a89ddb27a7ce299",
+  "crc32": "c8eeb7cd",
+  "size": 7873,
+  "format": "PRG",
+  "files": [
+    "Canoe Slalom (1986)(Anco).prg"
+  ],
+  "title": "Canoe Slalom",
+  "year": "1986",
+  "publisher": "Anco",
+  "developer": "Red-Arrow Software",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Mit dem Kanu fährt man einen Fluss entlang, der seitlich vorbeizieht, und muss auf Zeit zwölf Bojen richtig umfahren; Fehler werden gezählt. Vor dem Start wählt man leicht, mittel oder schwer.\n\nFür C16 und Plus/4. Es gibt ein gleichnamiges Spiel von Tynesoft.",
+  "texts": {
+    "de": "Mit dem Kanu fährt man einen Fluss entlang, der seitlich vorbeizieht, und muss auf Zeit zwölf Bojen richtig umfahren; Fehler werden gezählt. Vor dem Start wählt man leicht, mittel oder schwer.\n\nFür C16 und Plus/4. Es gibt ein gleichnamiges Spiel von Tynesoft.",
+    "en": "You paddle a canoe along a river that scrolls sideways and have to round twelve buoys correctly against the clock; faults are counted. Easy, medium or hard is chosen before the start.\n\nFor the C16 and Plus/4. There is another game of the same name by Tynesoft."
+  },
+  "images": {
+    "ss": "images/1f/1fc012b2c389fa3d71c610075c7b50bc51d29de8.png",
+    "sstitle": "images/cc/cc230e01d86c8929f4b8595cdc40bf4f88c8d691.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

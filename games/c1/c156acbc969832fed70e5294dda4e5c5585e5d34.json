@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "c156acbc969832fed70e5294dda4e5c5585e5d34",
+  "md5": "19d4eefed137910c2731a7205f6d0660",
+  "crc32": "70511fad",
+  "size": 11265,
+  "format": "PRG",
+  "files": [
+    "c16_flappy_bird.prg"
+  ],
+  "title": "C16 Flappy Bird",
+  "year": "2026",
+  "publisher": "Patrick Hausser",
+  "developer": "Patrick Hausser",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung von Flappy Bird: Mit einem Knopf lässt man den Vogel flattern und lenkt ihn durch die Lücken zwischen den Röhren.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Patrick Hausser",
+  "texts": {
+    "de": "Umsetzung von Flappy Bird: Mit einem Knopf lässt man den Vogel flattern und lenkt ihn durch die Lücken zwischen den Röhren.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Patrick Hausser",
+    "en": "A version of Flappy Bird: with a single button you make the bird flap and guide it through the gaps between the pipes.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Patrick Hausser"
+  },
+  "images": {
+    "ss": "images/bf/bf45ca0a877d1747b660f5dc1234650260755472.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

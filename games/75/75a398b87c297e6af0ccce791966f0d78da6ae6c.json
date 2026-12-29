@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "75a398b87c297e6af0ccce791966f0d78da6ae6c",
+  "md5": "4ca7e18b6f143851b67b97cc96f5d9be",
+  "crc32": "c3003951",
+  "size": 18913,
+  "format": "PRG",
+  "files": [
+    "Break Dance (1989)(A.C. Softgroup)(hu)[cr Headbanger Crackers].prg"
+  ],
+  "title": "Break Dance",
+  "year": "1989",
+  "publisher": "Chip Software",
+  "developer": "Attila Kardos (A. C. Softgroup)",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Man sieht eine Folge von Breakdance-Figuren und tanzt sie aus dem Gedächtnis nach. Bewertet wird die Genauigkeit; ab zehn Punkten geht es in den nächsten Level.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: Attila Kardos · Grafik und Musik: Attila Róth",
+  "texts": {
+    "de": "Man sieht eine Folge von Breakdance-Figuren und tanzt sie aus dem Gedächtnis nach. Bewertet wird die Genauigkeit; ab zehn Punkten geht es in den nächsten Level.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: Attila Kardos · Grafik und Musik: Attila Róth",
+    "en": "You watch a sequence of breakdance moves and repeat it from memory. Accuracy is scored; ten points are needed for the next level.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian.\n\nCode: Attila Kardos · Graphics and music: Attila Róth"
+  },
+  "images": {
+    "ss": "images/eb/ebeccc773e4b74c692fc8bd93b94278547548ec6.png",
+    "sstitle": "images/9e/9e1601767cd967f6ea0a80dc6b4ac068115e9483.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

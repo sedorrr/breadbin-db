@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ac556fe97c614b144f7a53d86c30af96257268f5",
+  "md5": "1da60b66ef68b10718bd3d92a1b41a61",
+  "crc32": "a76a1e8e",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "lemmings.d64"
+  ],
+  "title": "Lemmings",
+  "year": "2023",
+  "publisher": "TCFS",
+  "developer": "TCFS; Original: DMA Design",
+  "genres": [
+    "Puzzle",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Aus einer Luke fallen Lemminge und marschieren stur geradeaus, auch in den Abgrund. Man weist einzelnen Tieren Aufgaben zu, zum Beispiel graben, klettern, Treppen bauen oder andere aufhalten, damit ein vorgegebener Anteil der Gruppe den Ausgang erreicht. Zeit und Zahl der Fähigkeiten sind in jedem Level begrenzt.\n\nUmsetzung des Spiels von 1991 für den Plus/4 mit 64 KB, eine Diskette, für PAL und NTSC. Eine Fassung mit Mausunterstützung ist gesondert erschienen.\n\nCode: TCFS · Grafik: Unreal · Musik: Csabo",
+  "texts": {
+    "de": "Aus einer Luke fallen Lemminge und marschieren stur geradeaus, auch in den Abgrund. Man weist einzelnen Tieren Aufgaben zu, zum Beispiel graben, klettern, Treppen bauen oder andere aufhalten, damit ein vorgegebener Anteil der Gruppe den Ausgang erreicht. Zeit und Zahl der Fähigkeiten sind in jedem Level begrenzt.\n\nUmsetzung des Spiels von 1991 für den Plus/4 mit 64 KB, eine Diskette, für PAL und NTSC. Eine Fassung mit Mausunterstützung ist gesondert erschienen.\n\nCode: TCFS · Grafik: Unreal · Musik: Csabo",
+    "en": "Lemmings drop from a hatch and march straight ahead, even over a cliff. You assign tasks to individual animals, such as digging, climbing, building stairs or blocking others, so that a set share of the group reaches the exit. Time and the number of skills are limited in every level.\n\nConversion of the 1991 game for the Plus/4 with 64 KB, one disk, for PAL and NTSC. A version with mouse support was released separately.\n\nCode: TCFS · Graphics: Unreal · Music: Csabo"
+  },
+  "images": {
+    "ss": "images/36/364894a7e045eb7ef71e970efa120d21e09aaf19.png",
+    "sstitle": "images/aa/aafeae48e8d442ca5ae15216db74979cddc37bd1.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

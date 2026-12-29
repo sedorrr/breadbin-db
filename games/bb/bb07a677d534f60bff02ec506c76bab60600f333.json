@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "bb07a677d534f60bff02ec506c76bab60600f333",
+  "md5": "be4d99f29215edcb5933b2ca819daf0c",
+  "crc32": "3ce56de3",
+  "size": 21505,
+  "format": "PRG",
+  "files": [
+    "prism_isle.prg"
+  ],
+  "title": "Prism Isle",
+  "year": "2026",
+  "publisher": "Ian McDowell",
+  "developer": "Ian McDowell",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "An Rainbow Islands angelehntes Plattformspiel: Man springt nach oben, zaubert Regenbogen als Brücken und Waffe und sammelt Süßigkeiten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Ein Level.\n\nGestaltung: Ian McDowell",
+  "texts": {
+    "de": "An Rainbow Islands angelehntes Plattformspiel: Man springt nach oben, zaubert Regenbogen als Brücken und Waffe und sammelt Süßigkeiten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Ein Level.\n\nGestaltung: Ian McDowell",
+    "en": "A platform game inspired by Rainbow Islands: you jump upwards, conjure rainbows as bridges and weapons and collect sweets.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. One level.\n\nDesign: Ian McDowell"
+  },
+  "images": {
+    "ss": "images/4d/4d2a4cf00a57ac35004fe833d909656199117c13.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d3c372e9daa727de739aa79a976a91d9341f2e58",
+  "md5": "7c21eea3d9c67559468f44622ac24177",
+  "crc32": "5689d349",
+  "size": 60671,
+  "format": "PRG",
+  "files": [
+    "alex_is_back.prg"
+  ],
+  "title": "Alex Is Back",
+  "year": "2026",
+  "publisher": "Vilmos Molnár",
+  "developer": "Vilmos Molnár",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Alex will erneut die von Sir Willy entführte Königstochter befreien. Dafür läuft, springt, klettert und schießt man sich durch 100 Räume in fünf Welten und sammelt alle Edelsteine ein, damit sich die Tür öffnet. In jedem zehnten Raum stellt sich Sir Willy selbst in den Weg.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Jeder Raum hat einen Code zum Weiterspielen. Mit Sprachausgabe.\n\nGestaltung: Vilmos Molnár",
+  "texts": {
+    "de": "Alex will erneut die von Sir Willy entführte Königstochter befreien. Dafür läuft, springt, klettert und schießt man sich durch 100 Räume in fünf Welten und sammelt alle Edelsteine ein, damit sich die Tür öffnet. In jedem zehnten Raum stellt sich Sir Willy selbst in den Weg.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Jeder Raum hat einen Code zum Weiterspielen. Mit Sprachausgabe.\n\nGestaltung: Vilmos Molnár",
+    "en": "Alex once more sets out to free the king's daughter, abducted by Sir Willy. You run, jump, climb and shoot through 100 rooms in five worlds and collect every gem so that the door opens. In every tenth room Sir Willy himself stands in the way.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Every room has a code for continuing. With digitised speech.\n\nDesign: Vilmos Molnár"
+  },
+  "images": {
+    "ss": "images/6e/6ee0f694360a39e5ba358e77b888f78e3088e896.png",
+    "sstitle": "images/78/7805d594982b6b346ad8450013d235d2c438a54c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

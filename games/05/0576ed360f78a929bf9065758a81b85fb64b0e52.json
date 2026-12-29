@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "0576ed360f78a929bf9065758a81b85fb64b0e52",
+  "md5": "092eac60b7fd6bb5310e881e99b5f25d",
+  "crc32": "a8d4731e",
+  "size": 155298,
+  "format": "TAP",
+  "files": [
+    "Knockout (19xx)(Solar Soft).tap"
+  ],
+  "title": "Knock Out",
+  "year": "1985",
+  "developer": "J. P. Shaw",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel nach Art von Breakout: Mit dem Schläger am unteren Rand schießt man den Ball gegen vier farbige Reihen von Steinen und baut sie ab. Gespielt wird mit Joystick oder Tasten.\n\nFür C16 und Plus/4.\n\nCode: J. P. Shaw",
+  "texts": {
+    "de": "Ein Spiel nach Art von Breakout: Mit dem Schläger am unteren Rand schießt man den Ball gegen vier farbige Reihen von Steinen und baut sie ab. Gespielt wird mit Joystick oder Tasten.\n\nFür C16 und Plus/4.\n\nCode: J. P. Shaw",
+    "en": "A game in the style of Breakout: with the bat at the bottom you hit the ball against four coloured rows of bricks and knock them away. Played with joystick or keys.\n\nFor the C16 and Plus/4.\n\nCode: J. P. Shaw"
+  },
+  "images": {
+    "ss": "images/bc/bc018e619321734f913964abe4f74c55499e3dd2.png",
+    "sstitle": "images/e0/e0f5dfa786260711bf2af256ce3b348b6ddcf0c4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

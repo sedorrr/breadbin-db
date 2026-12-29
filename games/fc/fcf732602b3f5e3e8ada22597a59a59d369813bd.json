@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "fcf732602b3f5e3e8ada22597a59a59d369813bd",
+  "md5": "57f9192e748da4bd9ae7bcdb654e7504",
+  "crc32": "852e22c3",
+  "size": 25653,
+  "format": "PRG",
+  "files": [
+    "stake_io!.prg"
+  ],
+  "title": "Stake.io!",
+  "year": "2026",
+  "developer": "Proky",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Echtzeit-Strategiespiel nach dem Handyspiel „State.io“: Man schickt Truppen in benachbarte Gebiete, erobert Fabriken und Festungen und nimmt nach und nach 40 Karten ein. Zwischen den Leveln erscheinen Scherzwerbung und eine Cookie-Abfrage nach dem Vorbild von Handyspielen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Drei Schwierigkeitsgrade. Mit Maus oder Pfeiltasten; Leertaste halten und ziehen schickt Truppen.\n\nCode: Proky",
+  "texts": {
+    "de": "Echtzeit-Strategiespiel nach dem Handyspiel „State.io“: Man schickt Truppen in benachbarte Gebiete, erobert Fabriken und Festungen und nimmt nach und nach 40 Karten ein. Zwischen den Leveln erscheinen Scherzwerbung und eine Cookie-Abfrage nach dem Vorbild von Handyspielen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Drei Schwierigkeitsgrade. Mit Maus oder Pfeiltasten; Leertaste halten und ziehen schickt Truppen.\n\nCode: Proky",
+    "en": "A real-time strategy game based on the mobile game “State.io”: you send troops into neighbouring territories, capture factories and forts and conquer 40 maps one by one. Mock adverts and a cookie prompt appear between levels, imitating mobile games.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Three difficulty levels. Mouse or cursor keys; hold SPACE and move to send troops.\n\nCode: Proky"
+  },
+  "images": {
+    "ss": "images/71/7196741dacf67073723c500164dd502c6d6da02e.png",
+    "sstitle": "images/e1/e115893adcc031a6e1876434c074152532472226.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

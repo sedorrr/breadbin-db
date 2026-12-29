@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b6d26b3ba105497d0248fdd09988789a4aff506b",
+  "md5": "48e42f4ba33664e0f0343851444d4f47",
+  "crc32": "b4fe0472",
+  "size": 12679,
+  "format": "PRG",
+  "files": [
+    "Demolition (1987)(Anco)[cr Bitsoft].prg"
+  ],
+  "title": "Demolition",
+  "year": "1987",
+  "publisher": "Kingsoft",
+  "developer": "Jörg Dierks",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Seitlich gedrehtes Breakout nach dem Vorbild von Krakout: Der Schläger bewegt sich auf und ab und hält den Ball im Spiel, der die Steine auf 36 Bildschirmen abräumt. Manche Steine geben Extras frei.\n\nFür den C16 mit 16 KB, nur PAL. Geschwindigkeit und Zahl der Leben lassen sich im Menü einstellen.\n\nCode: Jörg Dierks",
+  "texts": {
+    "de": "Seitlich gedrehtes Breakout nach dem Vorbild von Krakout: Der Schläger bewegt sich auf und ab und hält den Ball im Spiel, der die Steine auf 36 Bildschirmen abräumt. Manche Steine geben Extras frei.\n\nFür den C16 mit 16 KB, nur PAL. Geschwindigkeit und Zahl der Leben lassen sich im Menü einstellen.\n\nCode: Jörg Dierks",
+    "en": "Breakout turned on its side in the style of Krakout: the bat moves up and down and keeps the ball in play as it clears the bricks on 36 screens. Some bricks release extras.\n\nFor the C16 with 16 KB, PAL only. Speed and number of lives can be set in the menu.\n\nCode: Jörg Dierks"
+  },
+  "images": {
+    "ss": "images/3c/3ccb790e40fa7b9fc766221fdffe63f5be66e2d4.png",
+    "sstitle": "images/ce/ce446c428f2da3e0685e690193ee689df2b18919.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

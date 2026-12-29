@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "134f3e9c55bbcd842139d6ea7d3c762bde68d4dc",
+  "md5": "4c54c6b61a6d8c81f154f2515b1f0cc8",
+  "crc32": "9f8e99f1",
+  "size": 11354,
+  "format": "PRG",
+  "files": [
+    "Dooly (1987)(Falcon Software)[t +1 Coby].prg"
+  ],
+  "title": "Dooly",
+  "year": "1987",
+  "publisher": "Falcon Software",
+  "developer": "Hakan Akbiyik",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Dooly läuft und springt über Plattformen, sammelt Gegenstände und weicht Gegnern aus.\n\nFür den C16 mit 16 KB, nur PAL. Programm zum Abtippen.\n\nCode: Hakan Akbiyik",
+  "texts": {
+    "de": "Dooly läuft und springt über Plattformen, sammelt Gegenstände und weicht Gegnern aus.\n\nFür den C16 mit 16 KB, nur PAL. Programm zum Abtippen.\n\nCode: Hakan Akbiyik",
+    "en": "Dooly runs and jumps across platforms, collects objects and avoids enemies.\n\nFor the C16 with 16 KB, PAL only. A type-in program.\n\nCode: Hakan Akbiyik"
+  },
+  "images": {
+    "ss": "images/11/11371b98fc8cbd40358f94aa7d5e93b93756497b.png",
+    "sstitle": "images/96/9689b85661d54fb7f199b360e874756729108b2e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

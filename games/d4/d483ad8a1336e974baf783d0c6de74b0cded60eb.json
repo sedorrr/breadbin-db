@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d483ad8a1336e974baf783d0c6de74b0cded60eb",
+  "md5": "babcc8c7f16a81ad0890bd50863d1066",
+  "crc32": "18d0a2c7",
+  "size": 17607,
+  "format": "PRG",
+  "files": [
+    "Columns (1992)(Synergy)[p].prg"
+  ],
+  "title": "Columns",
+  "year": "1992",
+  "publisher": "Synergy",
+  "developer": "Bionic; Original: Sega",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Säulen aus drei Edelsteinen fallen in den Schacht. Man ändert ihre Reihenfolge und legt drei gleiche waagerecht, senkrecht oder schräg nebeneinander.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Bionic · Grafik: Galli",
+  "texts": {
+    "de": "Säulen aus drei Edelsteinen fallen in den Schacht. Man ändert ihre Reihenfolge und legt drei gleiche waagerecht, senkrecht oder schräg nebeneinander.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Bionic · Grafik: Galli",
+    "en": "Columns of three jewels fall into the well. You change their order and line up three of a kind horizontally, vertically or diagonally.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nConversion: Bionic · Graphics: Galli"
+  },
+  "images": {
+    "ss": "images/cc/ccf6baa2689f159d0673210dd58034d8ca949610.png",
+    "sstitle": "images/de/de8a27eb728c95639189368c023d40257dde0f31.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

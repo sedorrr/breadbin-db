@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3710bb7908b725d23db971340fb810146b927faa",
+  "md5": "81865b2cfc084678e6a060cc20375706",
+  "crc32": "32d5d877",
+  "size": 19209,
+  "format": "PRG",
+  "files": [
+    "columns_8-bit_basic.prg"
+  ],
+  "title": "Columns (8-Bit Basic)",
+  "year": "2026",
+  "developer": "8-Bit Basic (Sydney)",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung von „Columns“: Säulen aus drei Edelsteinen fallen in einen Schacht. Man verschiebt sie, vertauscht die Reihenfolge der Steine und bildet Reihen aus gleichen Farben, damit sie verschwinden.\n\nFür den C16 mit 16 KB, PAL und NTSC. Nach dem Start werden die Grafiken etwa eine Minute lang vorbereitet.",
+  "texts": {
+    "de": "Umsetzung von „Columns“: Säulen aus drei Edelsteinen fallen in einen Schacht. Man verschiebt sie, vertauscht die Reihenfolge der Steine und bildet Reihen aus gleichen Farben, damit sie verschwinden.\n\nFür den C16 mit 16 KB, PAL und NTSC. Nach dem Start werden die Grafiken etwa eine Minute lang vorbereitet.",
+    "en": "A version of “Columns”: stacks of three jewels fall into a shaft. You move them, change the order of the jewels and line up matching colours to make them disappear.\n\nFor the C16 with 16 KB, PAL and NTSC. After starting, the graphics take about a minute to prepare."
+  },
+  "images": {
+    "ss": "images/42/42ff0947b3a1e1e591701d160b59e1ae8f2d52fe.png",
+    "sstitle": "images/95/95d4face3ac176c2d3ca2f29002a10f9fb606d26.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

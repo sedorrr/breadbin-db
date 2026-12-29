@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5559d88481bad191b4441f5534ef3d28c7326476",
+  "md5": "285292d87e5918461a37c86f50f38c85",
+  "crc32": "1d963868",
+  "size": 36374,
+  "format": "PRG",
+  "files": [
+    "A-07 (1987)(Braintron)(PL)(en)[a].prg"
+  ],
+  "title": "A-07",
+  "year": "1987",
+  "publisher": "Braintron",
+  "developer": "Bohdan R. Rau",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach dem Vorbild von Impossible Mission: In einem unterirdischen Labor ist ein Versuch außer Kontrolle geraten, und man hat 45 Minuten Zeit. Man durchsucht die Räume nach Disketten und Passwörtern und öffnet sich an Terminals den Weg nach draußen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Aus Polen, Texte in Englisch.\n\nCode: Bohdan R. Rau",
+  "texts": {
+    "de": "Spiel nach dem Vorbild von Impossible Mission: In einem unterirdischen Labor ist ein Versuch außer Kontrolle geraten, und man hat 45 Minuten Zeit. Man durchsucht die Räume nach Disketten und Passwörtern und öffnet sich an Terminals den Weg nach draußen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Aus Polen, Texte in Englisch.\n\nCode: Bohdan R. Rau",
+    "en": "A game modelled on Impossible Mission: an experiment in an underground laboratory has got out of control and you have 45 minutes. You search the rooms for disks and passwords and use terminals to open your way out.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. From Poland, text in English.\n\nCode: Bohdan R. Rau"
+  },
+  "images": {
+    "ss": "images/7e/7e70036d2068c0d9394b46496f7bdf09fd2cfdbb.png",
+    "sstitle": "images/39/39991e85258151f7954e712d35d43c3fe9b3c975.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "049fa8eb3af84d5b26dbf11456c5e387b3a6b2c2",
+  "md5": "a684788e766d1516d0c1d7af6189fdfe",
+  "crc32": "8588cbf6",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "giana_sisters.d64"
+  ],
+  "title": "Giana Sisters",
+  "year": "2024",
+  "publisher": "TCFS",
+  "developer": "TCFS; Original: Time Warp (Armin Gessert, Manfred Trenz, Chris Hülsbeck)",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-2",
+  "synopsis": "Giana läuft und springt durch seitlich scrollende Level, sammelt Diamanten und zerschlägt mit dem Kopf Steine, in denen Bonusgegenstände stecken. Eine Kugel verwandelt sie in einen Punk, der Steine zerstören kann; weitere Gegenstände geben ihr Schüsse. Gegner erledigt man durch Daraufspringen.\n\nUmsetzung von „The Great Giana Sisters“ (1987) für den Plus/4 mit 64 KB, eine Diskette, für PAL und NTSC.\n\nCode: TCFS · Zusätzliche Grafik: Unreal · Musik: Csabo",
+  "texts": {
+    "de": "Giana läuft und springt durch seitlich scrollende Level, sammelt Diamanten und zerschlägt mit dem Kopf Steine, in denen Bonusgegenstände stecken. Eine Kugel verwandelt sie in einen Punk, der Steine zerstören kann; weitere Gegenstände geben ihr Schüsse. Gegner erledigt man durch Daraufspringen.\n\nUmsetzung von „The Great Giana Sisters“ (1987) für den Plus/4 mit 64 KB, eine Diskette, für PAL und NTSC.\n\nCode: TCFS · Zusätzliche Grafik: Unreal · Musik: Csabo",
+    "en": "Giana runs and jumps through side-scrolling levels, collects diamonds and breaks blocks with her head that hide bonus items. A ball turns her into a punk who can smash bricks; further items give her shots. Enemies are defeated by jumping on them.\n\nConversion of \"The Great Giana Sisters\" (1987) for the Plus/4 with 64 KB, one disk, for PAL and NTSC.\n\nCode: TCFS · Additional graphics: Unreal · Music: Csabo"
+  },
+  "images": {
+    "ss": "images/1c/1cb1b4c3eefc6a9426ccb7d2f323dfa0afcfdc1a.png",
+    "sstitle": "images/b2/b218e0d0b5548051a734fffd5461529c0993b67d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

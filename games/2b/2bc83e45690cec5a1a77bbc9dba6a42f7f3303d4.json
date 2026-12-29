@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "2bc83e45690cec5a1a77bbc9dba6a42f7f3303d4",
+  "md5": "48ab92967171132ae575c5d6d061f1db",
+  "crc32": "a5b1874b",
+  "size": 32670,
+  "format": "PRG",
+  "files": [
+    "paddle_shooter_war_at_jupiter_sys16384.prg"
+  ],
+  "title": "Paddle Shooter: War At Jupiter",
+  "year": "2026",
+  "developer": "Chizman",
+  "genres": [
+    "Action"
+  ],
+  "players": "2",
+  "synopsis": "Schießspiel für zwei an einer Tastatur: Links und rechts steht je ein Schläger, der sich auf und ab bewegt und auf die andere Seite schießt. Der Hintergrund zeigt den Weltraum am Jupiter.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Nach dem Laden mit SYS 16384 starten. Links A, Z und X, rechts K, M und N. Musik nur über eine MIDI-Schnittstelle.\n\nCode: Chizman",
+  "texts": {
+    "de": "Schießspiel für zwei an einer Tastatur: Links und rechts steht je ein Schläger, der sich auf und ab bewegt und auf die andere Seite schießt. Der Hintergrund zeigt den Weltraum am Jupiter.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Nach dem Laden mit SYS 16384 starten. Links A, Z und X, rechts K, M und N. Musik nur über eine MIDI-Schnittstelle.\n\nCode: Chizman",
+    "en": "A shooting game for two at one keyboard: each side has a paddle that moves up and down and fires at the other side. The background shows space near Jupiter.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. After loading, start it with SYS 16384. Left: A, Z and X, right: K, M and N. Music only through a MIDI interface.\n\nCode: Chizman"
+  },
+  "images": {
+    "ss": "images/6b/6bb06a5a48b160b66053b3b6f0b084acda7f6c7a.png",
+    "sstitle": "images/29/2916c9522ccb64f02b15dccf7000bb31f9e15e10.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

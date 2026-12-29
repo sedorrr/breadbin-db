@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f4c68500a2a9d8ec9f563cd89b579325518e1814",
+  "md5": "fd971765ed21c056b271460ec31717d2",
+  "crc32": "ef233437",
+  "size": 26858,
+  "format": "PRG",
+  "files": [
+    "sandris.prg"
+  ],
+  "title": "Sandris",
+  "year": "2026",
+  "publisher": "Methabolix",
+  "developer": "Rachy",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Die fallenden Steine erinnern an Tetris, zerrieseln beim Aufkommen aber zu Sand. Verbindet eine einzige Farbe die linke mit der rechten Wand, verschwindet dieser Sand und bringt Punkte. Das Spiel endet, wenn der Sand oben ankommt.\n\nFür PAL-Geräte mit 64 KB.\n\nCode: Rachy · Grafik: Unreal · Musik: Csabo",
+  "texts": {
+    "de": "Die fallenden Steine erinnern an Tetris, zerrieseln beim Aufkommen aber zu Sand. Verbindet eine einzige Farbe die linke mit der rechten Wand, verschwindet dieser Sand und bringt Punkte. Das Spiel endet, wenn der Sand oben ankommt.\n\nFür PAL-Geräte mit 64 KB.\n\nCode: Rachy · Grafik: Unreal · Musik: Csabo",
+    "en": "The falling pieces resemble Tetris but crumble into sand when they land. When a single colour connects the left wall to the right one, that sand disappears and scores points. The game ends when the sand reaches the top.\n\nFor PAL machines with 64 KB.\n\nCode: Rachy · Graphics: Unreal · Music: Csabo"
+  },
+  "images": {
+    "ss": "images/ce/ce0c09cd0c4e34873a28323fc9da6033b79693ad.png",
+    "sstitle": "images/8c/8c5148b376820aed423d590912477cc188918e10.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "40c88fa4b8efc145fc768c79b129147341f305c2",
+  "md5": "f7c19920d80cf2f797f014364037fca0",
+  "crc32": "3b820d8c",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "mini-zork_i.d64"
+  ],
+  "title": "Mini-Zork I",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Dave Lebling, Marc Blank",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Verkleinerte Fassung des Textadventures „Zork I“. Vom weißen Haus aus steigt man in das unterirdische Reich hinab, sammelt Schätze und bringt sie in die Vitrine im Wohnzimmer. Unterwegs trifft man auf den Troll und den Dieb, und ohne Licht lauern im Dunkeln die Grues.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Dave Lebling, Marc Blank",
+  "texts": {
+    "de": "Verkleinerte Fassung des Textadventures „Zork I“. Vom weißen Haus aus steigt man in das unterirdische Reich hinab, sammelt Schätze und bringt sie in die Vitrine im Wohnzimmer. Unterwegs trifft man auf den Troll und den Dieb, und ohne Licht lauern im Dunkeln die Grues.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Dave Lebling, Marc Blank",
+    "en": "A scaled-down version of the text adventure “Zork I”. From the white house you descend into the underground empire, collect treasures and put them in the trophy case in the living room. On the way you meet the troll and the thief, and without a light the grues are waiting in the dark.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Dave Lebling, Marc Blank"
+  },
+  "images": {
+    "ss": "images/d7/d733c475261b1f949f9d7c4049c7ca94b56d24ed.png",
+    "sstitle": "images/3c/3c31985d074bb3a0b66d47c13241f56266e434ee.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

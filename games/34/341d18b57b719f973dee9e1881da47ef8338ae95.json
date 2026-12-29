@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "341d18b57b719f973dee9e1881da47ef8338ae95",
+  "md5": "c1c5e7795be22887e48e0e3c77907536",
+  "crc32": "774e1dbe",
+  "size": 185237,
+  "format": "TAP",
+  "files": [
+    "Tutti Frutti (1985)(Mr Chip).tap"
+  ],
+  "title": "Tutti Frutti",
+  "year": "1985",
+  "publisher": "Mastertronic",
+  "developer": "Mr. Chip Software (Shaun Southern)",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach Art von Mr. Do!: Als „Super Strawberry“ gräbt man Gänge durch das Erdreich und sammelt Früchte ein, während saure Äpfel die Verfolgung aufnehmen. Je schneller ein Level leer ist, desto höher fällt der Bonus aus.\n\nFür den C16 mit 16 KB, PAL-Geräte.\n\nCode: Shaun Southern",
+  "texts": {
+    "de": "Spiel nach Art von Mr. Do!: Als „Super Strawberry“ gräbt man Gänge durch das Erdreich und sammelt Früchte ein, während saure Äpfel die Verfolgung aufnehmen. Je schneller ein Level leer ist, desto höher fällt der Bonus aus.\n\nFür den C16 mit 16 KB, PAL-Geräte.\n\nCode: Shaun Southern",
+    "en": "A game in the style of Mr. Do!: as \"Super Strawberry\" you dig tunnels through the earth and collect fruit while acid apples give chase. The faster a level is cleared, the higher the bonus.\n\nFor the C16 with 16 KB, PAL machines.\n\nCode: Shaun Southern"
+  },
+  "images": {
+    "ss": "images/20/2034f405ae92b1447736820c3f1c2ff763cd1204.png",
+    "sstitle": "images/ec/ec0f41ae2a4d7988b422d9d2087f3de3e0c7c38e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

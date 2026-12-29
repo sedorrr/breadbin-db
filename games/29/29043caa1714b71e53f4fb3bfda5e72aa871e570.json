@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "29043caa1714b71e53f4fb3bfda5e72aa871e570",
+  "md5": "8b7866f98701b472fdbf85850e16c8da",
+  "crc32": "451cd932",
+  "size": 20624,
+  "format": "PRG",
+  "files": [
+    "Lancer-Lord (1990)(Muffbusters)(Plus4)[p].prg"
+  ],
+  "title": "Lancer Lord",
+  "year": "1990",
+  "publisher": "Muffbusters",
+  "developer": "Mucsi; Original: Rabbit Software",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung eines C64-Spiels nach Art von Joust: Man reitet auf einem fliegenden Tier und stößt Gegner von oben an.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Mucsi",
+  "texts": {
+    "de": "Umsetzung eines C64-Spiels nach Art von Joust: Man reitet auf einem fliegenden Tier und stößt Gegner von oben an.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Mucsi",
+    "en": "A conversion of a C64 game in the style of Joust: you ride a flying animal and knock down opponents from above.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nConversion: Mucsi"
+  },
+  "images": {
+    "ss": "images/41/4167cec4607476bfe4a4a4ba2a3b4e00397f2bcc.png",
+    "sstitle": "images/ff/fff1a312e833e2512575a5895e883815d1ca6729.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

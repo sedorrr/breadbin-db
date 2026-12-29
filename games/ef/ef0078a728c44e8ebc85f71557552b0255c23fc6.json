@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ef0078a728c44e8ebc85f71557552b0255c23fc6",
+  "md5": "a5825cc41613dca62fd28ab843668183",
+  "crc32": "3690e047",
+  "size": 13569,
+  "format": "PRG",
+  "files": [
+    "Robo Knight (1986)(Americana Software).prg"
+  ],
+  "title": "Robo Knight",
+  "year": "1986",
+  "publisher": "Americana Software",
+  "developer": "Peter J. Bartlett",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Ein Roboterritter läuft und springt durch die Räume einer Burg, sammelt Schilde ein und weicht allen Gefahren aus, bevor die Zeit abläuft.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Peter J. Bartlett",
+  "texts": {
+    "de": "Ein Roboterritter läuft und springt durch die Räume einer Burg, sammelt Schilde ein und weicht allen Gefahren aus, bevor die Zeit abläuft.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Peter J. Bartlett",
+    "en": "A robot knight runs and jumps through the rooms of a castle, collects shields and avoids all hazards before time runs out.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Peter J. Bartlett"
+  },
+  "images": {
+    "ss": "images/fc/fc02ac458a7cfd815c6150a79be0f8903f896f89.png",
+    "sstitle": "images/ab/ab98ace481692c5e3b4e631cf3a8ce3f8446630f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

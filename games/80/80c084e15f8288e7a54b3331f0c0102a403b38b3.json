@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "80c084e15f8288e7a54b3331f0c0102a403b38b3",
+  "md5": "7266375918c871840f05dbfaa3c6c12a",
+  "crc32": "c6c8637b",
+  "size": 160387,
+  "format": "TAP",
+  "files": [
+    "Bmx Racers (1985)(Mastertronic).tap"
+  ],
+  "title": "BMX Racers",
+  "year": "1985",
+  "publisher": "Mastertronic",
+  "developer": "Tony Kelly",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Mit dem BMX-Rad fährt man über eine Strecke voller Hindernisse und Ölflecken, wird schneller oder langsamer und lenkt im richtigen Moment, um möglichst weit zu kommen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Im Spiel heißt es BMX Racer; eine Datei der Sammlung trägt den Namen BMX Racing. Joystick in Port 2 oder Tastatur.\n\nCode: Tony Kelly",
+  "texts": {
+    "de": "Mit dem BMX-Rad fährt man über eine Strecke voller Hindernisse und Ölflecken, wird schneller oder langsamer und lenkt im richtigen Moment, um möglichst weit zu kommen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Im Spiel heißt es BMX Racer; eine Datei der Sammlung trägt den Namen BMX Racing. Joystick in Port 2 oder Tastatur.\n\nCode: Tony Kelly",
+    "en": "On a BMX bike you ride along a course full of obstacles and oil patches, speeding up, slowing down and steering at the right moment to get as far as possible.\n\nFor the C16 with 16 KB, PAL and NTSC. The game calls itself BMX Racer; one file of the collection is named BMX Racing. Joystick in port 2 or keyboard.\n\nCode: Tony Kelly"
+  },
+  "images": {
+    "sstitle": "images/13/13a9393bb33316f179219b187a34908dfd6690b5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

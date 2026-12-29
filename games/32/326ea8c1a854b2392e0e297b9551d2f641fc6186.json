@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "326ea8c1a854b2392e0e297b9551d2f641fc6186",
+  "md5": "a6094ab8d5a73eca37628205f6883941",
+  "crc32": "b7532945",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Apple Panic (1986)(Zilla, Andreas - K., A.)(DE)(FW).d64"
+  ],
+  "title": "Apple Panic",
+  "year": "1986",
+  "publisher": "Markt & Technik",
+  "developer": "Andreas Zilla",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Labyrinthspiel mit einfacher Grafik: Man läuft durch verzweigte Gänge, sammelt die verstreuten Symbole ein und hat dafür nur begrenzte Zeit.\n\nFür den C16 mit 16 KB, PAL und NTSC, nur auf Diskette. Programm zum Abtippen mit deutschen Texten.\n\nCode: Andreas Zilla",
+  "texts": {
+    "de": "Labyrinthspiel mit einfacher Grafik: Man läuft durch verzweigte Gänge, sammelt die verstreuten Symbole ein und hat dafür nur begrenzte Zeit.\n\nFür den C16 mit 16 KB, PAL und NTSC, nur auf Diskette. Programm zum Abtippen mit deutschen Texten.\n\nCode: Andreas Zilla",
+    "en": "A maze game with simple graphics: you run through branching corridors and collect the scattered symbols within a limited time.\n\nFor the C16 with 16 KB, PAL and NTSC, disk only. A type-in program with German text.\n\nCode: Andreas Zilla"
+  },
+  "images": {
+    "ss": "images/ef/ef1f19501396df0c33d86f36ace2607a5277b3ba.png",
+    "sstitle": "images/3f/3f46c4c1f522cc17f171f2a17133c8c978b2332a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

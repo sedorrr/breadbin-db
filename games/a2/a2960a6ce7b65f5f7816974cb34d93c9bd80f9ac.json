@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "a2960a6ce7b65f5f7816974cb34d93c9bd80f9ac",
+  "md5": "426ba1558d0607e4f0c36f7fc1c6bf56",
+  "crc32": "a02936fb",
+  "size": 16941,
+  "format": "PRG",
+  "files": [
+    "Shoot Down (1990)(CSM)(PD).prg"
+  ],
+  "title": "Shoot Down",
+  "year": "1990",
+  "publisher": "CSM",
+  "developer": "CSM",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "2",
+  "synopsis": "Duell für zwei Personen: Links und rechts steht je ein Raumschiff. Man bewegt es auf und ab und versucht, das andere abzuschießen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: CSM",
+  "texts": {
+    "de": "Duell für zwei Personen: Links und rechts steht je ein Raumschiff. Man bewegt es auf und ab und versucht, das andere abzuschießen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: CSM",
+    "en": "A duel for two people: one spaceship stands on the left and one on the right. You move up and down and try to shoot the other one.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian.\n\nCode: CSM"
+  },
+  "images": {
+    "sstitle": "images/98/98466d1318d95d5fdca8175f56942457298cc188.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

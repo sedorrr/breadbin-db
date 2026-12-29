@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3d617c21fe5b01a5905f1a5a8b6919829cfee755",
+  "md5": "7756b73a7ee4b5f9e31c4534ab30b3a6",
+  "crc32": "38ed0c75",
+  "size": 26052,
+  "format": "PRG",
+  "files": [
+    "Blockout (19xx)(Csory)[p].prg"
+  ],
+  "title": "Blockout",
+  "year": "1992",
+  "publisher": "Csory",
+  "developer": "Csory; Original: California Dreams",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Tetris in drei Dimensionen: Man blickt von oben in einen Schacht, dreht die fallenden Körper um alle Achsen und füllt ganze Ebenen, die dann verschwinden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Csory",
+  "texts": {
+    "de": "Tetris in drei Dimensionen: Man blickt von oben in einen Schacht, dreht die fallenden Körper um alle Achsen und füllt ganze Ebenen, die dann verschwinden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Csory",
+    "en": "Tetris in three dimensions: you look down into a pit, rotate the falling shapes around all axes and fill complete layers, which then disappear.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nConversion: Csory"
+  },
+  "images": {
+    "sstitle": "images/fd/fdb71393904fba45b70edea5f90c3333cf6c2110.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

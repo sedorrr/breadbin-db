@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "072d04398b4f64e94b0b65e4ea43aad94504086f",
+  "md5": "76bf51cd1368300e0e11ec8fbd1c3117",
+  "crc32": "c13e0de7",
+  "size": 12906,
+  "format": "PRG",
+  "files": [
+    "Adventures Dream (19xx)(HSO Software)(DE)(FW).prg"
+  ],
+  "title": "Adventures Dream",
+  "year": "1985",
+  "publisher": "CBM Revue",
+  "developer": "Kai Clausenhitzer",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Als Hobbit Oric verlässt man die Stadt und sucht einen verborgenen Schatz. Man gibt kurze Befehle in deutscher Sprache ein, eine Liste der wichtigsten Wörter zeigt das Programm am Anfang.\n\nBraucht 32 KB Speicher, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „CBM Revue“. Hier in der Fassung mit Vorspann von HSO Software.\n\nCode: Kai Clausenhitzer",
+  "texts": {
+    "de": "Als Hobbit Oric verlässt man die Stadt und sucht einen verborgenen Schatz. Man gibt kurze Befehle in deutscher Sprache ein, eine Liste der wichtigsten Wörter zeigt das Programm am Anfang.\n\nBraucht 32 KB Speicher, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „CBM Revue“. Hier in der Fassung mit Vorspann von HSO Software.\n\nCode: Kai Clausenhitzer",
+    "en": "As the hobbit Oric you leave town in search of a hidden treasure. You type short commands in German; the program shows a list of the most important words at the start.\n\nNeeds 32 KB of memory, PAL and NTSC. A type-in program from the German magazine “CBM Revue”. This is the version with an intro screen by HSO Software.\n\nCode: Kai Clausenhitzer"
+  },
+  "images": {
+    "sstitle": "images/2e/2eca89eec56b45dc9c98f636f1428fa715bf6120.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

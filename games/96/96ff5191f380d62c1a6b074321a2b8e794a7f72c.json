@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "96ff5191f380d62c1a6b074321a2b8e794a7f72c",
+  "md5": "7b219ca78e6bdd8711e370070a97cb10",
+  "crc32": "486edb53",
+  "size": 44987,
+  "format": "PRG",
+  "files": [
+    "the_empire_strikes_back.prg"
+  ],
+  "title": "The Empire Strikes Back",
+  "year": "2023",
+  "publisher": "TCFS",
+  "developer": "TCFS; Original: Parker Brothers",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Schlacht um Hoth: Im Schneegleiter fliegt man über die Eisebene und beschießt die Kampfläufer des Imperiums, bevor sie die Basis der Rebellen erreichen. Jeder Läufer hält viele Treffer aus; ein kurz aufblinkender Punkt zeigt eine verwundbare Stelle.\n\nAcht Angriffswellen, für den Plus/4 mit 64 KB, PAL und NTSC.\n\nCode: TCFS · Zusätzliche Grafik: Unreal · Musik: Csabo",
+  "texts": {
+    "de": "Schlacht um Hoth: Im Schneegleiter fliegt man über die Eisebene und beschießt die Kampfläufer des Imperiums, bevor sie die Basis der Rebellen erreichen. Jeder Läufer hält viele Treffer aus; ein kurz aufblinkender Punkt zeigt eine verwundbare Stelle.\n\nAcht Angriffswellen, für den Plus/4 mit 64 KB, PAL und NTSC.\n\nCode: TCFS · Zusätzliche Grafik: Unreal · Musik: Csabo",
+    "en": "The battle of Hoth: in a snowspeeder you fly over the icy plain and fire at the Empire's walkers before they reach the rebel base. Each walker takes many hits; a briefly flashing point shows a weak spot.\n\nEight waves of attack, for the Plus/4 with 64 KB, PAL and NTSC.\n\nCode: TCFS · Additional graphics: Unreal · Music: Csabo"
+  },
+  "images": {
+    "ss": "images/53/5367548a12a6563718080f9051826d6fa5f71bb9.png",
+    "sstitle": "images/12/12c91f40ae58ffe308cfb6ae5e383cfe498b027d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

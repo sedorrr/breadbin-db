@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "06366c1cdf35635af50947ccf5e1809a01d6d0db",
+  "md5": "56711ae97055eb2aec13b8401201e770",
+  "crc32": "b298a8ed",
+  "size": 12303,
+  "format": "PRG",
+  "files": [
+    "Jetbrix (1986)(Gremlin Graphics).prg"
+  ],
+  "title": "Jetbrix",
+  "year": "1986",
+  "publisher": "Gremlin Graphics",
+  "developer": "Mr. Chip Software (Sout)",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Mit dem Raketenrucksack fliegt man über den Boden, während von oben Steine fallen und sich stapeln. Man weicht ihnen aus, sammelt Punkte und muss die Runde innerhalb der Zeit schaffen.\n\nFür den C16 mit 16 KB, nur PAL. Baut auf dem Listing Brickblaster des Autors auf, das 1982 in einer Zeitschrift erschien.\n\nCode: Sout",
+  "texts": {
+    "de": "Mit dem Raketenrucksack fliegt man über den Boden, während von oben Steine fallen und sich stapeln. Man weicht ihnen aus, sammelt Punkte und muss die Runde innerhalb der Zeit schaffen.\n\nFür den C16 mit 16 KB, nur PAL. Baut auf dem Listing Brickblaster des Autors auf, das 1982 in einer Zeitschrift erschien.\n\nCode: Sout",
+    "en": "With a jetpack you fly above the ground while bricks fall and pile up. You avoid them, score points and have to finish the round within the time limit.\n\nFor the C16 with 16 KB, PAL only. Based on the author's type-in game Brickblaster, published in a magazine in 1982.\n\nCode: Sout"
+  },
+  "images": {
+    "ss": "images/9b/9bccb674634c1d9d090ee7f7db3094be0fb2286f.png",
+    "sstitle": "images/d9/d9fb442e2f50bf1899a2099f14892f61c32c3aab.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

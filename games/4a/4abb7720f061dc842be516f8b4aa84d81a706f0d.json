@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "4abb7720f061dc842be516f8b4aa84d81a706f0d",
+  "md5": "cf1a60de5bafc38051eaecf3829b1d1d",
+  "crc32": "c30b7ebc",
+  "size": 28929,
+  "format": "PRG",
+  "files": [
+    "Alex (1988)(Novotrade)(HU).prg"
+  ],
+  "title": "Alex",
+  "year": "1988",
+  "publisher": "Novotrade",
+  "developer": "DELTASoft",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der Ritter Taksony hat die Tochter von König Willy entführt. Alex soll sie zurückholen und muss dafür fünf Säle durchqueren, in denen böse Wesen lauern.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. Mit Sprachausgabe.\n\nCode: Vilmos Molnár, The Mad · Entwurf: Supy",
+  "texts": {
+    "de": "Der Ritter Taksony hat die Tochter von König Willy entführt. Alex soll sie zurückholen und muss dafür fünf Säle durchqueren, in denen böse Wesen lauern.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. Mit Sprachausgabe.\n\nCode: Vilmos Molnár, The Mad · Entwurf: Supy",
+    "en": "The knight Taksony has abducted King Willy's daughter. Alex is to bring her back and has to cross five halls where evil creatures lie in wait.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian. With digitised speech.\n\nCode: Vilmos Molnár, The Mad · Design: Supy"
+  },
+  "images": {
+    "sstitle": "images/d0/d0105e7f8083299498142f013e871850052a7888.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

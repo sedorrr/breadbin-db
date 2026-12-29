@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "89d8d8ccfc1c97a6de1b2a5b0e3876412bf0a185",
+  "md5": "9e0c153cc0e6c249ddb46c6cc41fb10d",
+  "crc32": "ceabc8f6",
+  "size": 819200,
+  "format": "D81",
+  "files": [
+    "nord_and_bert_couldnt_make_head_or_tail_of_it.d81"
+  ],
+  "title": "Nord and Bert Couldn't Make Head or Tail of It",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Jeff O'Neill",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1987. Acht kurze Geschichten drehen sich um Wortspiele: Man löst die Aufgaben mit Redewendungen, Schüttelreimen und gleich klingenden Wörtern. Himmelsrichtungen braucht man nicht, zu einem Ort geht man über seinen Namen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte, läuft mit dem Interpreter Ozmoo. Die Diskette braucht das Laufwerk 1581.\n\nText: Jeff O'Neill",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1987. Acht kurze Geschichten drehen sich um Wortspiele: Man löst die Aufgaben mit Redewendungen, Schüttelreimen und gleich klingenden Wörtern. Himmelsrichtungen braucht man nicht, zu einem Ort geht man über seinen Namen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte, läuft mit dem Interpreter Ozmoo. Die Diskette braucht das Laufwerk 1581.\n\nText: Jeff O'Neill",
+    "en": "A conversion of Infocom's 1987 text adventure. Eight short stories revolve around wordplay: you solve the puzzles with idioms, spoonerisms and words that sound alike. There are no compass directions; you go to a place by naming it.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in English, runs with the Ozmoo interpreter. The disk needs a 1581 drive.\n\nText: Jeff O'Neill"
+  },
+  "images": {
+    "ss": "images/20/2079ac4ce63fbb75c69e27e9be64f9577e313c49.png",
+    "sstitle": "images/5a/5a84e24dcb860b3a2307ad92e155b4ecce4ed509.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

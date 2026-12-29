@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0d09cc1a3eda1293ca70987d0692465935f0d195",
+  "md5": "6bc164c6da617b60f8ff13f6eab7452a",
+  "crc32": "185d9ebf",
+  "size": 11394,
+  "format": "PRG",
+  "files": [
+    "Aardvark (1986)(Bug-Byte)(GB)(Part 1 of 2 )[SYS4992].prg"
+  ],
+  "title": "Aardvark",
+  "year": "1986",
+  "publisher": "Bug-Byte",
+  "developer": "Steve R. Kellett",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Erdferkel steckt seine lange Zunge in den Boden und führt sie durch die Gänge, um Ameisen und Würmer zu fressen. Kommt ein Tier mit dem ungeschützten Teil der Zunge in Berührung, geht ein Leben verloren; rechtzeitig zurückziehen hilft.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Steve R. Kellett · Grafik: Mike Donnelly",
+  "texts": {
+    "de": "Ein Erdferkel steckt seine lange Zunge in den Boden und führt sie durch die Gänge, um Ameisen und Würmer zu fressen. Kommt ein Tier mit dem ungeschützten Teil der Zunge in Berührung, geht ein Leben verloren; rechtzeitig zurückziehen hilft.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Steve R. Kellett · Grafik: Mike Donnelly",
+    "en": "An aardvark pushes its long tongue into the ground and guides it through the tunnels to eat ants and worms. If a creature touches the exposed part of the tongue, a life is lost; pulling it back in time helps.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Steve R. Kellett · Graphics: Mike Donnelly"
+  },
+  "images": {
+    "ss": "images/d6/d6184b3fc0d09fbd4190026b0187dd618c065dbe.png",
+    "sstitle": "images/5c/5c9063f6394949b04e4db1d56799dab4063e9fde.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

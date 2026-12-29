@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d9c441af2fd7910f4903286e0d8aabc79bfedcdf",
+  "md5": "8502dc4bd3acdc1d6aa5063a05a2e33d",
+  "crc32": "3ee5d9f1",
+  "size": 29040,
+  "format": "PRG",
+  "files": [
+    "Block Shoot (19xx)(NST)(PD).prg"
+  ],
+  "title": "Block Shoot",
+  "year": "1992",
+  "publisher": "New System Technology",
+  "developer": "BSZ",
+  "genres": [
+    "Puzzle",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Von oben rückt eine Wand aus Bausteinen heran. Man schießt von unten Steine in die Lücken, sodass vollständige Rechtecke entstehen und verschwinden. Es gibt 96 Spielstufen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette.\n\nCode: BSZ · Grafik: Sensor",
+  "texts": {
+    "de": "Von oben rückt eine Wand aus Bausteinen heran. Man schießt von unten Steine in die Lücken, sodass vollständige Rechtecke entstehen und verschwinden. Es gibt 96 Spielstufen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette.\n\nCode: BSZ · Grafik: Sensor",
+    "en": "A wall of blocks closes in from above. You shoot blocks into the gaps from below so that complete rectangles form and disappear. There are 96 levels.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only, disk only.\n\nCode: BSZ · Graphics: Sensor"
+  },
+  "images": {
+    "ss": "images/21/2124ca38e72c192eddbcf5feb79a0b5e3993bcd4.png",
+    "sstitle": "images/85/85576b4714e471252fbbd369512c78a43f662f78.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

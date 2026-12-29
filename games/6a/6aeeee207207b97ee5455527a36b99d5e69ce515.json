@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6aeeee207207b97ee5455527a36b99d5e69ce515",
+  "md5": "96445fcf5ab34bf0be03cb31d309f20b",
+  "crc32": "800517e2",
+  "size": 35471,
+  "format": "PRG",
+  "files": [
+    "Brainfade (1992-02-01)(Skull Team)(PD).prg"
+  ],
+  "title": "Brainfade",
+  "year": "1992",
+  "publisher": "Skulls",
+  "developer": "Bit-Ikli, Tom",
+  "genres": [
+    "Denkspiel",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Denkspiel nach dem Vorbild von Eoroid auf einem Feld aus fünf mal fünf Steinen: Mit einem Zeiger wählt man Steine aus, bis das Muster des Levels gelöst ist. Die Hilfe-Taste gibt einen Hinweis.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Bit-Ikli, Tom · Grafik: Scatterbrain",
+  "texts": {
+    "de": "Denkspiel nach dem Vorbild von Eoroid auf einem Feld aus fünf mal fünf Steinen: Mit einem Zeiger wählt man Steine aus, bis das Muster des Levels gelöst ist. Die Hilfe-Taste gibt einen Hinweis.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Bit-Ikli, Tom · Grafik: Scatterbrain",
+    "en": "A thinking game in the style of Eoroid on a five by five board: you pick tiles with a pointer until the pattern of the level is solved. The Help key gives a hint.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Bit-Ikli, Tom · Graphics: Scatterbrain"
+  },
+  "images": {
+    "ss": "images/c4/c4ea39b9b240e23bf1ebc96b67535a8e2075e46f.png",
+    "sstitle": "images/dc/dc7be8b8980232503f8c2a04e3d93bbdf6afa87b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

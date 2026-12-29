@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "1aef532cdece6544f0ba62b428a3ff05ed8b9bb2",
+  "md5": "e650bb192ed91c3b676d3fb3e6b35bfa",
+  "crc32": "9443c327",
+  "size": 12290,
+  "format": "PRG",
+  "files": [
+    "Panik! (1986)(Atlantis Software).prg"
+  ],
+  "title": "Panik!",
+  "year": "1986",
+  "publisher": "Atlantis",
+  "developer": "Justin Leck",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Auf mehreren Stockwerken mit Leitern läuft man vor Monstern davon und stellt ihnen Fallen, um sie loszuwerden.\n\nFür den C16 mit 16 KB, nur PAL. Die Tasten lassen sich mit K neu belegen.\n\nCode: Justin Leck",
+  "texts": {
+    "de": "Auf mehreren Stockwerken mit Leitern läuft man vor Monstern davon und stellt ihnen Fallen, um sie loszuwerden.\n\nFür den C16 mit 16 KB, nur PAL. Die Tasten lassen sich mit K neu belegen.\n\nCode: Justin Leck",
+    "en": "On several floors connected by ladders you run from monsters and set traps to get rid of them.\n\nFor the C16 with 16 KB, PAL only. The keys can be redefined with K.\n\nCode: Justin Leck"
+  },
+  "images": {
+    "ss": "images/34/3456bf5db8fac818ad079dd4e19e7c688874fd6a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

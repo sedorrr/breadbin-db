@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d644826dc782a2944d954ff125c9301c3ab46394",
+  "md5": "76ea8e64b73221c2408c782abb37f9a7",
+  "crc32": "8d68943f",
+  "size": 43259,
+  "format": "PRG",
+  "files": [
+    "three_weeks_in_paradise.prg"
+  ],
+  "title": "Three Weeks in Paradise",
+  "year": "2026",
+  "publisher": "Proky",
+  "developer": "Proky; Original: Mikro-Gen",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der Urlaub auf der Insel geht schief: Wilma und Herbert sind bei Kannibalen gefangen. Wally läuft über die Insel, kombiniert Gegenstände, befreit seine Familie und baut ein Floß für die Heimfahrt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung des ZX-Spectrum-Spiels, fünfter Teil der Wally-Reihe.\n\nUmsetzung: Proky",
+  "texts": {
+    "de": "Der Urlaub auf der Insel geht schief: Wilma und Herbert sind bei Kannibalen gefangen. Wally läuft über die Insel, kombiniert Gegenstände, befreit seine Familie und baut ein Floß für die Heimfahrt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung des ZX-Spectrum-Spiels, fünfter Teil der Wally-Reihe.\n\nUmsetzung: Proky",
+    "en": "The holiday on the island goes wrong: Wilma and Herbert are held by cannibals. Wally walks around the island, combines objects, frees his family and builds a raft for the journey home.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion of the ZX Spectrum game, the fifth part of the Wally series.\n\nConversion: Proky"
+  },
+  "images": {
+    "sstitle": "images/f8/f81331717827dead357acf9bff2562ed3318a812.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

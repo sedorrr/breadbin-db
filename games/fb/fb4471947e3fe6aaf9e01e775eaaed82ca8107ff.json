@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "fb4471947e3fe6aaf9e01e775eaaed82ca8107ff",
+  "md5": "ae09cc2557bf7c1927ba8196b0f4ba64",
+  "crc32": "2c4656c9",
+  "size": 56752,
+  "format": "PRG",
+  "files": [
+    "Digital Ball (1989)(Kosir, Attila)[a].prg"
+  ],
+  "title": "Digital Ball",
+  "year": "1989",
+  "publisher": "Novotrade",
+  "developer": "The Mad (Octasoft)",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Breakout mit 33 Leveln und digitalisierten Geräuschen: Wie beim Squash schlägt man den Ball gegen die Wand und räumt die Steine ab. Ein zweites Spiel ist darin versteckt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Auch unter dem Titel Faltenisz.\n\nCode: The Mad",
+  "texts": {
+    "de": "Breakout mit 33 Leveln und digitalisierten Geräuschen: Wie beim Squash schlägt man den Ball gegen die Wand und räumt die Steine ab. Ein zweites Spiel ist darin versteckt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Auch unter dem Titel Faltenisz.\n\nCode: The Mad",
+    "en": "Breakout with 33 levels and digitised sounds: as in squash you hit the ball against the wall and clear the bricks. A second game is hidden inside.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Also known as Faltenisz.\n\nCode: The Mad"
+  },
+  "images": {
+    "sstitle": "images/e4/e460222b1e44eaf16b0df2fd42593cd87aacee7a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "93579ec639f0c33459fd35f2204335534e2742d2",
+  "md5": "367948723f31274d13ba12bc6f8f884f",
+  "crc32": "d26af22d",
+  "size": 14162,
+  "format": "PRG",
+  "files": [
+    "Magician's Curse 3, The (1988)(H., Gabor).prg"
+  ],
+  "title": "The Magician's Curse 3",
+  "year": "1988",
+  "developer": "HG; Original: Gremlin Graphics",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Neue Landschaft zum Spiel The Magician's Curse: Man läuft durch Wald, Dorf und Gewölbe, findet Schlüssel, Nahrung und Gegengift und sammelt Talismane, um den Fluch des Zauberers zu brechen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Bearbeitete Fassung mit neuer Karte.\n\nLevel: HG",
+  "texts": {
+    "de": "Neue Landschaft zum Spiel The Magician's Curse: Man läuft durch Wald, Dorf und Gewölbe, findet Schlüssel, Nahrung und Gegengift und sammelt Talismane, um den Fluch des Zauberers zu brechen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Bearbeitete Fassung mit neuer Karte.\n\nLevel: HG",
+    "en": "A new landscape for the game The Magician's Curse: you walk through woods, village and vaults, find keys, food and an antidote and collect talismans to break the magician's curse.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. A modified version with a new map.\n\nLevel: HG"
+  },
+  "images": {
+    "ss": "images/c4/c4290e4e2926ffe62e7366cddeb74f52195026da.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

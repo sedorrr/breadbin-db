@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "6154e148a525fbc6092102364cd8cc13c898d4f3",
+  "md5": "9f54beefa0c4a91a659406bbeb294902",
+  "crc32": "67ba1b6b",
+  "size": 14105,
+  "format": "PRG",
+  "files": [
+    "qix.prg"
+  ],
+  "title": "Qix",
+  "year": "2026",
+  "developer": "Original: Taito",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automatenspiels: Man zieht Linien durch eine freie Fläche und grenzt so Stück für Stück Gebiete ab. Das umherzuckende Qix darf die unfertige Linie nicht berühren, und am Rand laufen Funken entlang.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.",
+  "texts": {
+    "de": "Umsetzung des Automatenspiels: Man zieht Linien durch eine freie Fläche und grenzt so Stück für Stück Gebiete ab. Das umherzuckende Qix darf die unfertige Linie nicht berühren, und am Rand laufen Funken entlang.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.",
+    "en": "A conversion of the arcade game: you draw lines through an open area and claim it piece by piece. The darting Qix must not touch an unfinished line, and sparks travel along the border.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC."
+  },
+  "images": {
+    "ss": "images/70/70794584692110c8ebfa290b422740a17bdfb37d.png",
+    "sstitle": "images/08/08c488d199cf4d972e5712cc7e0892b22c1e57eb.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

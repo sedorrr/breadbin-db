@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "94c79df4079e12421f237bd92c7165b3dff3c8b8",
+  "md5": "b99ad0f5aa6ef697fa204bad3e9655b3",
+  "crc32": "ac744b34",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "c16_boulder_dash.d64"
+  ],
+  "title": "C16 Boulder Dash",
+  "year": "2026",
+  "publisher": "raspberrypioneer",
+  "developer": "raspberrypioneer; Original: First Star Software",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Boulder Dash für den C16 mit 16 KB: Rockford gräbt sich durch Höhlen, sammelt Diamanten und muss vor Ablauf der Zeit den Ausgang erreichen, ohne von Felsen oder Gegnern getroffen zu werden.\n\nFür den C16 mit 16 KB, nur PAL, nur auf Diskette. Sechs verschiedene Höhlensammlungen auf der Diskette.\n\nCode: raspberrypioneer",
+  "texts": {
+    "de": "Boulder Dash für den C16 mit 16 KB: Rockford gräbt sich durch Höhlen, sammelt Diamanten und muss vor Ablauf der Zeit den Ausgang erreichen, ohne von Felsen oder Gegnern getroffen zu werden.\n\nFür den C16 mit 16 KB, nur PAL, nur auf Diskette. Sechs verschiedene Höhlensammlungen auf der Diskette.\n\nCode: raspberrypioneer",
+    "en": "Boulder Dash for the 16 KB C16: Rockford digs through caves, collects diamonds and has to reach the exit before time runs out without being hit by rocks or enemies.\n\nFor the C16 with 16 KB, PAL only, disk only. Six different sets of caves on the disk.\n\nCode: raspberrypioneer"
+  },
+  "images": {
+    "ss": "images/8a/8adfaeb287ec2be949c66ba3a6a22ec5f70e2dd3.png",
+    "sstitle": "images/1c/1cc53e72539ce52c0aafa2bab56847b203d3a4d4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

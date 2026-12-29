@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c055bca61595a02b181d6a5f116794945da62051",
+  "md5": "c3fedc47933eade2e0d70a3f70e0221f",
+  "crc32": "e2ef2000",
+  "size": 142838,
+  "format": "TAP",
+  "files": [
+    "Lazerzone (1986)(Llamasoft).tap"
+  ],
+  "title": "Laser Zone",
+  "year": "1986",
+  "publisher": "Llamasoft",
+  "developer": "Aaron Liddiment; Original: Jeff Minter",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Man steuert zwei Geschütze zugleich, eines am unteren und eines am rechten Rand, und wehrt Angreifer im ganzen Feld ab. Schießt man quer, kann ein Geschütz das andere treffen.\n\nFür den C16 mit 16 KB, nur PAL. Auf der Kassette zusammen mit Matrix. Zu zweit übernimmt jeder ein Geschütz.\n\nUmsetzung: Aaron Liddiment",
+  "texts": {
+    "de": "Man steuert zwei Geschütze zugleich, eines am unteren und eines am rechten Rand, und wehrt Angreifer im ganzen Feld ab. Schießt man quer, kann ein Geschütz das andere treffen.\n\nFür den C16 mit 16 KB, nur PAL. Auf der Kassette zusammen mit Matrix. Zu zweit übernimmt jeder ein Geschütz.\n\nUmsetzung: Aaron Liddiment",
+    "en": "You control two guns at once, one at the bottom and one at the right edge, and fend off attackers across the field. Firing carelessly can make one gun hit the other.\n\nFor the C16 with 16 KB, PAL only. On the tape together with Matrix. With two players each takes one gun.\n\nConversion: Aaron Liddiment"
+  },
+  "images": {
+    "ss": "images/bc/bc5ca7c5de78b50d6da02ff3f316a4664fdf5c3e.png",
+    "sstitle": "images/f8/f806342d631ca02d69678a773fd752a57023b0b0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

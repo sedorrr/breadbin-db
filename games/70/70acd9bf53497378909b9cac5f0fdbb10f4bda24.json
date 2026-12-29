@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "70acd9bf53497378909b9cac5f0fdbb10f4bda24",
+  "md5": "446a0e8e1af70ec05fe7740138c93d12",
+  "crc32": "882984aa",
+  "size": 164019,
+  "format": "TAP",
+  "files": [
+    "Squirm (1985)(Mastertronic).tap"
+  ],
+  "title": "Squirm",
+  "year": "1985",
+  "publisher": "Mastertronic",
+  "developer": "Mr. Chip Software (Tony Kelly)",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1-2",
+  "synopsis": "In den Gängen eines Wurmbaus sammelt man die Eier der Königin ein, bevor die Arbeiter sie holen. Glühwürmchen füllen den Lichtvorrat auf; in der Bonusrunde darf man alles einsammeln, was zu sehen ist.\n\nFür den C16 mit 16 KB, PAL und NTSC. Feuer beschleunigt. Joystick in Port 2, obwohl die Anleitung Port 1 nennt.\n\nCode: Tony Kelly",
+  "texts": {
+    "de": "In den Gängen eines Wurmbaus sammelt man die Eier der Königin ein, bevor die Arbeiter sie holen. Glühwürmchen füllen den Lichtvorrat auf; in der Bonusrunde darf man alles einsammeln, was zu sehen ist.\n\nFür den C16 mit 16 KB, PAL und NTSC. Feuer beschleunigt. Joystick in Port 2, obwohl die Anleitung Port 1 nennt.\n\nCode: Tony Kelly",
+    "en": "In the tunnels of a worm hive you gather the queen's eggs before the workers get them. Glow-worms top up your light, and in the bonus run you can go for everything in sight.\n\nFor the C16 with 16 KB, PAL and NTSC. Fire speeds you up. Joystick in port 2, although the instructions say port 1.\n\nCode: Tony Kelly"
+  },
+  "images": {
+    "ss": "images/dc/dcff24ad0d179b8c1f6518b8f005e8db61013298.png",
+    "sstitle": "images/3a/3af735ba1291524f732f77ba97c34629aa375e09.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

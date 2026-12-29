@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1d6a5fec8f6c20c9864ebb7e02b56726cdfc9690",
+  "md5": "f7e427dd254a011074858972b7a3d221",
+  "crc32": "0ae17865",
+  "size": 12329,
+  "format": "PRG",
+  "files": [
+    "3 Vetulet (1986)(Deltasoft)(HU).prg"
+  ],
+  "title": "3 Vetület",
+  "year": "1986",
+  "publisher": "DELTASoft",
+  "genres": [
+    "Lernspiel",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Denkspiel für das räumliche Vorstellungsvermögen: Aus der Ansicht von vorn, von links und von oben schließt man auf vier Säulen aus hellen und dunklen Bausteinen und baut sie nach. Es gibt drei Schwierigkeitsstufen.\n\nBraucht 32 KB Speicher, PAL und NTSC. Ungarische Texte. Der Titel bedeutet drei Ansichten.",
+  "texts": {
+    "de": "Denkspiel für das räumliche Vorstellungsvermögen: Aus der Ansicht von vorn, von links und von oben schließt man auf vier Säulen aus hellen und dunklen Bausteinen und baut sie nach. Es gibt drei Schwierigkeitsstufen.\n\nBraucht 32 KB Speicher, PAL und NTSC. Ungarische Texte. Der Titel bedeutet drei Ansichten.",
+    "en": "A thinking game that trains spatial imagination: from the front, left and top views you work out four columns of light and dark blocks and rebuild them. There are three difficulty levels.\n\nNeeds 32 KB of memory, PAL and NTSC. Text in Hungarian. The title means three projections."
+  },
+  "images": {
+    "ss": "images/15/1581d4b22640683f9050d62e5f65cf01dbb737fd.png",
+    "sstitle": "images/54/54a1e1cad865afef3eaf893edd7b00b7390dc9ec.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

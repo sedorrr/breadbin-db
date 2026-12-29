@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4eff331af06eacb0190226edd486b3ecad9267b2",
+  "md5": "e23fe6bcddb328a5a5ec448d6772dc1f",
+  "crc32": "9c36b90c",
+  "size": 12290,
+  "format": "PRG",
+  "files": [
+    "Tazz (1986)(Bubble Bus Software).prg"
+  ],
+  "title": "Tazz",
+  "year": "1986",
+  "publisher": "Bubble Bus",
+  "developer": "Paul Midcalf",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Als Kammerjäger räumt man in geschlossenen Räumen auf: Von allen Seiten schwirren Wesen heran, die man abschießt, während man in alle Richtungen ausweicht. Jede Runde hat ein eigenes Thema, die erste heißt „The Mask Party“; alle paar Level gibt es ein Zusatzleben und eine Bombe.\n\nFür den C16 mit 16 KB, PAL und NTSC. Die Leertaste zeigt im Titelbild die Bestenliste.\n\nCode: Paul Midcalf",
+  "texts": {
+    "de": "Als Kammerjäger räumt man in geschlossenen Räumen auf: Von allen Seiten schwirren Wesen heran, die man abschießt, während man in alle Richtungen ausweicht. Jede Runde hat ein eigenes Thema, die erste heißt „The Mask Party“; alle paar Level gibt es ein Zusatzleben und eine Bombe.\n\nFür den C16 mit 16 KB, PAL und NTSC. Die Leertaste zeigt im Titelbild die Bestenliste.\n\nCode: Paul Midcalf",
+    "en": "As an exterminator you clean up closed rooms: creatures swarm in from all sides and you shoot them while dodging in every direction. Each round has its own theme, the first being “The Mask Party”; every few levels you gain an extra life and a bomb.\n\nFor the C16 with 16 KB, PAL and NTSC. Space shows the high score table on the title screen.\n\nCode: Paul Midcalf"
+  },
+  "images": {
+    "ss": "images/ae/aea3ba237cd1eff99b48a961d1bbfe826f6bc45f.png",
+    "sstitle": "images/ef/ef14867a364c04b36922f69b29a5bf846047eefb.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

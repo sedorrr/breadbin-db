@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "2a94ca7eff62f430480a26d8c7e8f83644716495",
+  "md5": "4e083f0ed73c260fda22073a4d455028",
+  "crc32": "0c80a5fb",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "rush!.d64"
+  ],
+  "title": "Rush!",
+  "year": "2025",
+  "developer": "AnyStone",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Turmverteidigung in zehn Leveln: Gegner ziehen auf einem festen Weg heran. Man baut Türme an den Rand, verbessert sie mit dem verdienten Geld und lässt niemanden bis zum Ziel durch.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Überarbeitete Fassung vom November 2026.\n\nCode: AnyStone, TLC · Musik: Csabo · Grafik: Unreal, Chronos, Murphy",
+  "texts": {
+    "de": "Turmverteidigung in zehn Leveln: Gegner ziehen auf einem festen Weg heran. Man baut Türme an den Rand, verbessert sie mit dem verdienten Geld und lässt niemanden bis zum Ziel durch.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Überarbeitete Fassung vom November 2026.\n\nCode: AnyStone, TLC · Musik: Csabo · Grafik: Unreal, Chronos, Murphy",
+    "en": "Tower defence in ten levels: enemies approach along a fixed path. You build towers beside it, upgrade them with the money you earn and let nobody through to the goal.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Revised version from November 2026.\n\nCode: AnyStone, TLC · Music: Csabo · Graphics: Unreal, Chronos, Murphy"
+  },
+  "images": {
+    "ss": "images/56/5688172fc0106608c95a9f68f97794e29fc32124.png",
+    "sstitle": "images/85/8531505434431e612954c47bbf892f50f46312ce.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

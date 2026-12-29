@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "cbad0e5cd883ade0e82cd41e10dca4727cedbce9",
+  "md5": "20cfe6e02b06698ddcb4064313eb30eb",
+  "crc32": "3b964f81",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "gunfight_junction_tcbm.d64"
+  ],
+  "title": "Gunfight Junction",
+  "year": "2026",
+  "publisher": "Negan",
+  "developer": "Negan",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Schießerei im Wilden Westen: An einer Kreuzung treffen Revolverhelden aufeinander, und man muss schneller zielen und schießen als die Gegner.\n\nBraucht 256 KB Speicher, PAL und NTSC, nur auf Diskette. Ungarischer Titel: Fegyverpárbaj a kereszteződésben. Je eine Diskette für 1541 (Krill) und 1551 (TCBM).\n\nCode: Negan",
+  "texts": {
+    "de": "Schießerei im Wilden Westen: An einer Kreuzung treffen Revolverhelden aufeinander, und man muss schneller zielen und schießen als die Gegner.\n\nBraucht 256 KB Speicher, PAL und NTSC, nur auf Diskette. Ungarischer Titel: Fegyverpárbaj a kereszteződésben. Je eine Diskette für 1541 (Krill) und 1551 (TCBM).\n\nCode: Negan",
+    "en": "A shoot-out in the Wild West: gunfighters meet at a junction and you have to aim and shoot faster than your opponents.\n\nNeeds 256 KB of memory, PAL and NTSC, disk only. Hungarian title: Fegyverpárbaj a kereszteződésben. Separate disks for the 1541 (Krill) and the 1551 (TCBM).\n\nCode: Negan"
+  },
+  "images": {
+    "sstitle": "images/f5/f581beb620cef42e4ad4b7b2eda77d9e464ae645.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

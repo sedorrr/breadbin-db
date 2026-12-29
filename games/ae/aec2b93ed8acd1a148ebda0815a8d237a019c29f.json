@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "aec2b93ed8acd1a148ebda0815a8d237a019c29f",
+  "md5": "1c604a8668b099ea7a93b0fc6dd19af1",
+  "crc32": "6e24b41b",
+  "size": 524864,
+  "format": "CRT",
+  "files": [
+    "dripstone.crt"
+  ],
+  "title": "Dripstone",
+  "year": "2026",
+  "publisher": "Ian McDowell (boghead)",
+  "developer": "Ian McDowell",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach dem Vorbild von H.E.R.O.: Mit dem Fluggerät auf dem Rücken steigt man in Höhlen hinab, schießt auf Tiere, legt Sprengladungen und rettet verschüttete Höhlenforscher.\n\nFür den Plus/4 oder einen C16 mit 64 KB. Nur als Modul mit 512 KB; auf echter Hardware braucht es ein c264-magic-cart. In VICE startet es.",
+  "texts": {
+    "de": "Spiel nach dem Vorbild von H.E.R.O.: Mit dem Fluggerät auf dem Rücken steigt man in Höhlen hinab, schießt auf Tiere, legt Sprengladungen und rettet verschüttete Höhlenforscher.\n\nFür den Plus/4 oder einen C16 mit 64 KB. Nur als Modul mit 512 KB; auf echter Hardware braucht es ein c264-magic-cart. In VICE startet es.",
+    "en": "A game modelled on H.E.R.O.: with a flying pack on your back you descend into caves, shoot at creatures, place charges and rescue trapped cavers.\n\nFor the Plus/4 or a C16 with 64 KB. Only as a 512 KB cartridge; real hardware needs a c264-magic-cart. It starts in VICE."
+  },
+  "images": {
+    "ss": "images/5f/5f8a1d9dbaecdde977c6b3d74cec60f5d1466b50.png",
+    "sstitle": "images/f6/f66bf73d0f29ca60177a74d8435660621c3728ab.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

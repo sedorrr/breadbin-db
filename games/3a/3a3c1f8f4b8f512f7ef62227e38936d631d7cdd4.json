@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3a3c1f8f4b8f512f7ef62227e38936d631d7cdd4",
+  "md5": "fb7132b177f0465c1243d5e80a4e4b31",
+  "crc32": "64bf87e0",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "maze_runner_collection.d64"
+  ],
+  "title": "Maze Runner Collection",
+  "year": "2026",
+  "publisher": "Volker Dirr",
+  "developer": "Volker Dirr",
+  "genres": [
+    "Action / Labyrinth",
+    "Sammlung"
+  ],
+  "players": "1-4",
+  "synopsis": "Diskette mit vier Labyrinthspielen. In Maze Runner 2026 sucht man allein den Ausgang eines Irrgartens in wählbarer Größe. Maze Runner 2027 ist ein Wettlauf über neun Stufen gegen einen Mitspieler oder den Computer, Maze Runner XXL bietet besonders große Irrgärten, und in Maze Runner 4000 laufen vier Spieler in die jeweils gegenüberliegende Ecke.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Nur auf Diskette. Ein Spiel wählt man mit den Tasten 1 bis 4.\n\nCode: Volker Dirr",
+  "texts": {
+    "de": "Diskette mit vier Labyrinthspielen. In Maze Runner 2026 sucht man allein den Ausgang eines Irrgartens in wählbarer Größe. Maze Runner 2027 ist ein Wettlauf über neun Stufen gegen einen Mitspieler oder den Computer, Maze Runner XXL bietet besonders große Irrgärten, und in Maze Runner 4000 laufen vier Spieler in die jeweils gegenüberliegende Ecke.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Nur auf Diskette. Ein Spiel wählt man mit den Tasten 1 bis 4.\n\nCode: Volker Dirr",
+    "en": "A disk with four maze games. In Maze Runner 2026 a single player looks for the exit of a maze of selectable size. Maze Runner 2027 is a race over nine levels against a friend or the computer, Maze Runner XXL offers particularly large mazes, and in Maze Runner 4000 four players race to the opposite corner.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Disk only. A game is chosen with keys 1 to 4.\n\nCode: Volker Dirr"
+  },
+  "images": {
+    "ss": "images/f1/f1a33a0f16f7105e47f28c6a0dba576bffd9e2fc.png",
+    "sstitle": "images/00/005f2322cee55b46c2d63c698973221bf5a71d96.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "d91b7582f174681a4b320b1d828defd776e40295",
+  "md5": "63b21d65c0c6c22358b4762e9d1f4e61",
+  "crc32": "6c7ef828",
+  "size": 18723,
+  "format": "PRG",
+  "files": [
+    "Microchess #3 (1988)(Pigmy)(Plus4).prg"
+  ],
+  "title": "Microchess #3",
+  "year": "1988",
+  "developer": "Gimpy (Umsetzung)",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Schach gegen den Computer. Die Züge gibt man mit den Feldbezeichnungen ein, das Programm antwortet auf einem groß gezeichneten Brett.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.\n\nUmsetzung: Gimpy",
+  "texts": {
+    "de": "Schach gegen den Computer. Die Züge gibt man mit den Feldbezeichnungen ein, das Programm antwortet auf einem groß gezeichneten Brett.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.\n\nUmsetzung: Gimpy",
+    "en": "Chess against the computer. You enter your moves by the names of the squares and the program replies on a board drawn in large graphics.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC.\n\nConversion: Gimpy"
+  },
+  "images": {
+    "ss": "images/29/29c764ecbd6697d24cf3f29a84fbd7bb00d6ecff.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

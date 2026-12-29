@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0e72e17d962794b118b98ca8843e07d33ff64a6e",
+  "md5": "5c61811cf58746f7feaf486b9c89d894",
+  "crc32": "f2534631",
+  "size": 15889,
+  "format": "PRG",
+  "files": [
+    "pac-man_clone.prg"
+  ],
+  "title": "Pac-Man Clone",
+  "year": "2026",
+  "developer": "q4z1",
+  "genres": [
+    "Arcade",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung von „Pac-Man“: Man frisst im Labyrinth alle Punkte und weicht vier Geistern aus. Nach einer Kraftpille lassen sich die Geister selbst fressen.\n\nBraucht 32 KB Speicher, nur PAL.\n\nCode: q4z1",
+  "texts": {
+    "de": "Umsetzung von „Pac-Man“: Man frisst im Labyrinth alle Punkte und weicht vier Geistern aus. Nach einer Kraftpille lassen sich die Geister selbst fressen.\n\nBraucht 32 KB Speicher, nur PAL.\n\nCode: q4z1",
+    "en": "A version of “Pac-Man”: you eat all the dots in the maze and avoid four ghosts. After a power pill, the ghosts can be eaten themselves.\n\nNeeds 32 KB of memory, PAL only.\n\nCode: q4z1"
+  },
+  "images": {
+    "ss": "images/fb/fbe197bd67989998030ae98a748e257dca0acdb0.png",
+    "sstitle": "images/d0/d05e625ed836441d60f50f991fb76b89a1e7903a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

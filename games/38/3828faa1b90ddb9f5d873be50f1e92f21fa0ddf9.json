@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3828faa1b90ddb9f5d873be50f1e92f21fa0ddf9",
+  "md5": "25e398657e1d39723adf87a25f72cb4d",
+  "crc32": "d896f339",
+  "size": 12288,
+  "format": "PRG",
+  "files": [
+    "Torpedo Alley (1986)(Firebird).prg"
+  ],
+  "title": "Torpedo Alley",
+  "year": "1986",
+  "publisher": "Firebird",
+  "developer": "Kevin A. Moughtin",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Durch das Sehrohr eines U-Boots sucht man den Horizont nach Schiffen ab, berechnet den Vorhalt und schießt Torpedos ab. Anzeigen am Rand nennen Laufzeit, Tiefe und Batterie.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Kevin A. Moughtin",
+  "texts": {
+    "de": "Durch das Sehrohr eines U-Boots sucht man den Horizont nach Schiffen ab, berechnet den Vorhalt und schießt Torpedos ab. Anzeigen am Rand nennen Laufzeit, Tiefe und Batterie.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Kevin A. Moughtin",
+    "en": "Through a submarine periscope you scan the horizon for ships, work out the lead and fire torpedoes. Gauges at the side show running time, depth and battery.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Kevin A. Moughtin"
+  },
+  "images": {
+    "ss": "images/bf/bfb18cd0547cf607992456508c970f63812e6db7.png",
+    "sstitle": "images/45/458b498c070eef37b53ab8f289a3aead589a8636.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

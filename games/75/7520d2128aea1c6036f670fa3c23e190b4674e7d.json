@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "7520d2128aea1c6036f670fa3c23e190b4674e7d",
+  "md5": "4793b13ed23591b4b7d4131009e6e4ab",
+  "crc32": "f958f15a",
+  "size": 3446,
+  "format": "PRG",
+  "files": [
+    "Eierlaufen (1987)(Moell, Oliver).prg"
+  ],
+  "title": "Eierlaufen",
+  "year": "1987",
+  "publisher": "Tronic-Verlag",
+  "developer": "Oliver Moell",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Eier rollen über schräge Bretter herab und fallen durch die Lücken. Mit einem Korb läuft man nach links und rechts und fängt sie auf; nach fünf zerbrochenen Eiern ist Schluss.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Deutsche Texte.\n\nCode: Oliver Moell",
+  "texts": {
+    "de": "Eier rollen über schräge Bretter herab und fallen durch die Lücken. Mit einem Korb läuft man nach links und rechts und fängt sie auf; nach fünf zerbrochenen Eiern ist Schluss.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Deutsche Texte.\n\nCode: Oliver Moell",
+    "en": "Eggs roll down sloping boards and drop through the gaps. You move left and right with a basket to catch them; after five broken eggs it is over.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the German magazine “Compute mit”. Text in German.\n\nCode: Oliver Moell"
+  },
+  "images": {
+    "ss": "images/48/483e70b6e30aaa5f217f2bcf848d12cadaf4966c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

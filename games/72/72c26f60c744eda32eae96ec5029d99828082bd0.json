@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "72c26f60c744eda32eae96ec5029d99828082bd0",
+  "md5": "fddf9c302cc236ee584471fce31e98be",
+  "crc32": "dab82f4b",
+  "size": 42064,
+  "format": "PRG",
+  "files": [
+    "Hexenkueche (1990)(TCFS)(PD).prg"
+  ],
+  "title": "Hexenküche",
+  "year": "1990",
+  "publisher": "TCFS",
+  "developer": "TCFS",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach dem Vorbild von Cauldron: Als Hexe fliegt man auf dem Besen über den Wald, findet Schlüssel und steigt damit in drei unterirdische Gewölbe hinab.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+  "texts": {
+    "de": "Spiel nach dem Vorbild von Cauldron: Als Hexe fliegt man auf dem Besen über den Wald, findet Schlüssel und steigt damit in drei unterirdische Gewölbe hinab.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+    "en": "A game modelled on Cauldron: as a witch you fly over the forest on your broom, find keys and use them to descend into three underground vaults.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: TCFS"
+  },
+  "images": {
+    "sstitle": "images/3f/3f6800ee12314eac061a6cbf9a2b93ac34d45efe.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

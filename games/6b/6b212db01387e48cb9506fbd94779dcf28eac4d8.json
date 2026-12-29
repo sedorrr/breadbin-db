@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6b212db01387e48cb9506fbd94779dcf28eac4d8",
+  "md5": "37ac664a378918b409a606112bd9845f",
+  "crc32": "c1a31a74",
+  "size": 10880,
+  "format": "PRG",
+  "files": [
+    "Ninja Master (1986)(Firebird).prg"
+  ],
+  "title": "Ninja Master",
+  "year": "1986",
+  "publisher": "Firebird",
+  "developer": "Kevin A. Moughtin; Original: Tron Software",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Vier Prüfungen auf dem Weg zum Ninja-Meister: Man wehrt Pfeile ab, zerschlägt ein Holz mit Handkanten, stoppt Wurfsterne und trifft Ziele mit dem Blasrohr. Wer die Punktzahl erreicht, steigt im Gürtelgrad auf.\n\nFür den C16 mit 16 KB, nur PAL. Umsetzung des Spectrum-Spiels von Tron Software.\n\nCode: Kevin A. Moughtin",
+  "texts": {
+    "de": "Vier Prüfungen auf dem Weg zum Ninja-Meister: Man wehrt Pfeile ab, zerschlägt ein Holz mit Handkanten, stoppt Wurfsterne und trifft Ziele mit dem Blasrohr. Wer die Punktzahl erreicht, steigt im Gürtelgrad auf.\n\nFür den C16 mit 16 KB, nur PAL. Umsetzung des Spectrum-Spiels von Tron Software.\n\nCode: Kevin A. Moughtin",
+    "en": "Four trials on the way to becoming a ninja master: you block arrows, break wood with your bare hands, stop throwing stars and hit targets with a blowpipe. Reaching the required score earns the next belt.\n\nFor the C16 with 16 KB, PAL only. Conversion of the Spectrum game by Tron Software.\n\nCode: Kevin A. Moughtin"
+  },
+  "images": {
+    "ss": "images/32/32cba915c5aabfe524d7440e9b6e79d0c325228a.png",
+    "sstitle": "images/b3/b3a517faf01cb5c019b3738a79204fa452fb723b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "cf0436f10e2d475cd3885ca7c51a67c9e7de2dab",
+  "md5": "58248f42994ee44036c66c1b0fb41306",
+  "crc32": "87bf0ccb",
+  "size": 627030,
+  "format": "TAP",
+  "files": [
+    "Cave Fighter (1985)(Bubble Bus Software)(Side A).tap"
+  ],
+  "title": "Cave Fighter",
+  "year": "1985",
+  "publisher": "Bubble Bus Software",
+  "developer": "Richard Clark",
+  "genres": [
+    "Plattform",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Man läuft, springt und schießt sich durch ein verzweigtes Höhlensystem voller Gegner und Fallen, Bildschirm für Bildschirm bis zum Ausgang.\n\nFür den C16 mit 16 KB, PAL-Geräte. Auf Seite B der Kassette liegt eine zweite Fassung mit anderen Höhlen; beide Seiten sind als Programmdatei dabei.\n\nCode: Richard Clark",
+  "texts": {
+    "de": "Man läuft, springt und schießt sich durch ein verzweigtes Höhlensystem voller Gegner und Fallen, Bildschirm für Bildschirm bis zum Ausgang.\n\nFür den C16 mit 16 KB, PAL-Geräte. Auf Seite B der Kassette liegt eine zweite Fassung mit anderen Höhlen; beide Seiten sind als Programmdatei dabei.\n\nCode: Richard Clark",
+    "en": "You run, jump and shoot your way through a branching cave system full of enemies and traps, screen by screen towards the exit.\n\nFor the C16 with 16 KB, PAL machines. Side B of the cassette holds a second version with different caves; both sides are included as program files.\n\nCode: Richard Clark"
+  },
+  "images": {
+    "ss": "images/c1/c1e7fc58c63951633e1d0cc1d5ac2ae6facabde0.png",
+    "sstitle": "images/a3/a33aced17362c51a8cf92e6a0a32e2163965704d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

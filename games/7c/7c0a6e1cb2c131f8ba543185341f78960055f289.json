@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "7c0a6e1cb2c131f8ba543185341f78960055f289",
+  "md5": "0bc3b9cfa7e483a511f5ed3d5ddaa624",
+  "crc32": "f0a350fe",
+  "size": 6203,
+  "format": "PRG",
+  "files": [
+    "1000 Miles (1984)(CBM)(US).prg"
+  ],
+  "title": "1000 Miles",
+  "year": "1984",
+  "publisher": "Commodore",
+  "genres": [
+    "Kartenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Kartenspiel nach Mille Bornes gegen den Computer: Man legt Entfernungskarten, bis 1000 Meilen beisammen sind, und bremst den Gegner mit Pannen, leerem Tank oder Tempolimit aus. Gegenkarten beheben die eigenen Pannen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auf der Sammlung Experiences In Software erschienen.",
+  "texts": {
+    "de": "Kartenspiel nach Mille Bornes gegen den Computer: Man legt Entfernungskarten, bis 1000 Meilen beisammen sind, und bremst den Gegner mit Pannen, leerem Tank oder Tempolimit aus. Gegenkarten beheben die eigenen Pannen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auf der Sammlung Experiences In Software erschienen.",
+    "en": "A card game after Mille Bornes against the computer: you play distance cards until you have covered 1000 miles and slow your opponent down with breakdowns, an empty tank or a speed limit. Remedy cards fix your own mishaps.\n\nFor the C16 with 16 KB, PAL and NTSC. Released on the compilation Experiences In Software."
+  },
+  "images": {
+    "ss": "images/d9/d90568ebf67ac87b945347fbe813e324b0eb7b42.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

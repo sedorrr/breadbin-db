@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b7d736cbe2553cb582eac0c3b7526a837f8dd8d3",
+  "md5": "3a6778ed6a96151fd1395456816313c4",
+  "crc32": "c4f29e40",
+  "size": 43350,
+  "format": "PRG",
+  "files": [
+    "Bobby Bearing (19xx)(Plasma + Ceekay)[p].prg"
+  ],
+  "title": "Bobby Bearing",
+  "year": "1991",
+  "publisher": "Plasma, Ceekay",
+  "developer": "Plasma, Ceekay; Original: The Edge",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "In einer schräg von oben gezeigten Welt aus Rampen und Plattformen steuert man die Kugel Bobby Bearing, sucht die verlorenen Geschwister und schiebt sie nach Hause.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. In zwei Tagen entstandene Umsetzung mit einigen Fehlern.\n\nUmsetzung: Plasma, Ceekay",
+  "texts": {
+    "de": "In einer schräg von oben gezeigten Welt aus Rampen und Plattformen steuert man die Kugel Bobby Bearing, sucht die verlorenen Geschwister und schiebt sie nach Hause.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. In zwei Tagen entstandene Umsetzung mit einigen Fehlern.\n\nUmsetzung: Plasma, Ceekay",
+    "en": "In a world of ramps and platforms seen at an angle from above you steer the ball Bobby Bearing, look for the lost siblings and push them home.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. A conversion made in two days, with several bugs.\n\nConversion: Plasma, Ceekay"
+  },
+  "images": {
+    "ss": "images/19/1923e29ca70d28240e75f64b2a06805b17a437da.png",
+    "sstitle": "images/9c/9c4f460e125d69503a2912d40a5066f8e325d734.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

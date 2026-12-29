@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "426f6924fb1de70989db67bce62e2f6713edb818",
+  "md5": "2d7c5ce25e32951fa3b00f0a8694102d",
+  "crc32": "d6e9e35d",
+  "size": 153282,
+  "format": "TAP",
+  "files": [
+    "Terra Cognita (1986)(Code Masters).tap"
+  ],
+  "title": "Terra Cognita",
+  "year": "1986",
+  "publisher": "Codemasters",
+  "developer": "Richard Darling",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Über eine senkrecht scrollende Landschaft fliegt man durch enge Durchgänge, weicht Mauern aus und nimmt Felder mit, die bremsen, beschleunigen oder Punkte bringen.\n\nFür den C16 mit 16 KB, nur PAL. Joystick in Port 1.\n\nCode: Richard Darling, Steve Curtis · Musik: David Whittaker",
+  "texts": {
+    "de": "Über eine senkrecht scrollende Landschaft fliegt man durch enge Durchgänge, weicht Mauern aus und nimmt Felder mit, die bremsen, beschleunigen oder Punkte bringen.\n\nFür den C16 mit 16 KB, nur PAL. Joystick in Port 1.\n\nCode: Richard Darling, Steve Curtis · Musik: David Whittaker",
+    "en": "Flying over a vertically scrolling landscape, you squeeze through narrow gaps, avoid walls and pick up tiles that slow you down, speed you up or score points.\n\nFor the C16 with 16 KB, PAL only. Joystick in port 1.\n\nCode: Richard Darling, Steve Curtis · Music: David Whittaker"
+  },
+  "images": {
+    "ss": "images/31/31fb50987f7eaa71d7c3310adf3146a18cf94a01.png",
+    "sstitle": "images/38/388c8d0ec07d34f5ff96691d548c3fe0e15d1117.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

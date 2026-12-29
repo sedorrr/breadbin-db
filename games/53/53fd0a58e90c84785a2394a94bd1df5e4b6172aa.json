@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "53fd0a58e90c84785a2394a94bd1df5e4b6172aa",
+  "md5": "cfcac0a61dc557b490811e227d98ca33",
+  "crc32": "7701a931",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "chess_xl.d64"
+  ],
+  "title": "Chess XL",
+  "year": "2026",
+  "publisher": "Elborix (Wrong Epoch)",
+  "developer": "Elborix",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Schachprogramm: Man spielt mit Weiß oder Schwarz gegen den Rechner und stellt die Bedenkzeit ein. Eine der Fassungen bewertet die Stellungen mit einem kleinen neuronalen Netz.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Diskette mit beiden Fassungen und Selbstspiel-Vorführungen, dazu zwei Kassettenabbilder; alle auch in der überarbeiteten Version 1.4.\n\nCode: Elborix",
+  "texts": {
+    "de": "Schachprogramm: Man spielt mit Weiß oder Schwarz gegen den Rechner und stellt die Bedenkzeit ein. Eine der Fassungen bewertet die Stellungen mit einem kleinen neuronalen Netz.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Diskette mit beiden Fassungen und Selbstspiel-Vorführungen, dazu zwei Kassettenabbilder; alle auch in der überarbeiteten Version 1.4.\n\nCode: Elborix",
+    "en": "A chess program: you play white or black against the computer and set the thinking time. One of the versions evaluates positions with a small neural network.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Disk with both versions and self-playing demos, plus two tape images; all of them also in the revised version 1.4.\n\nCode: Elborix"
+  },
+  "images": {
+    "ss": "images/18/182ab5f0d613df16d1508eb697a863b48d16189b.png",
+    "sstitle": "images/1b/1bd5d8e72a522495ea86a8e97d7682e629395292.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

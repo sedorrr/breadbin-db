@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2c5e45d179c806f9609dd5fc023f9ffb218322d2",
+  "md5": "261420a316e741ee174336ded00f5c4a",
+  "crc32": "7a2d6c96",
+  "size": 23760,
+  "format": "PRG",
+  "files": [
+    "Cross It II (1994)(Gentlemen Software)(PD).prg"
+  ],
+  "title": "Cross It II",
+  "year": "1994",
+  "publisher": "Gentlemen Software",
+  "developer": "Murphy",
+  "genres": [
+    "Denkspiel",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Denkspiel auf einem Gitter: Jeder Zug kehrt fünf Felder in Kreuzform um. Man soll die vorgegebenen Muster mit wenigen Zügen und vor Ablauf der Zeit wegräumen. Zu den Spielstufen gibt es Codes.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Nach dem C64-Spiel, mit neuen Mustern.\n\nUmsetzung: Murphy · Musik: SLD · Level: Bitecus",
+  "texts": {
+    "de": "Denkspiel auf einem Gitter: Jeder Zug kehrt fünf Felder in Kreuzform um. Man soll die vorgegebenen Muster mit wenigen Zügen und vor Ablauf der Zeit wegräumen. Zu den Spielstufen gibt es Codes.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Nach dem C64-Spiel, mit neuen Mustern.\n\nUmsetzung: Murphy · Musik: SLD · Level: Bitecus",
+    "en": "A thinking game on a grid: each move flips five squares in the shape of a cross. You have to clear the given patterns in a few moves before time runs out. There are codes for the levels.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Based on the C64 game, with new patterns.\n\nConversion: Murphy · Music: SLD · Level: Bitecus"
+  },
+  "images": {
+    "ss": "images/13/13fbc582b67211207d72e81afa75a49d9404add8.png",
+    "sstitle": "images/63/6349759078e37af30d229237a2bb7e2f8ff0dcfd.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

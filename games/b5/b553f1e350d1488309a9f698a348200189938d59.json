@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b553f1e350d1488309a9f698a348200189938d59",
+  "md5": "23c4c4e709bf62befe14b04580fdd04f",
+  "crc32": "d133723c",
+  "size": 36969,
+  "format": "PRG",
+  "files": [
+    "Pegged (1997)(Assassin)(PD).prg"
+  ],
+  "title": "Pegged",
+  "year": "1997",
+  "publisher": "Assassins",
+  "developer": "Skoro",
+  "genres": [
+    "Denkspiel",
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Solitär mit Steckfiguren: Man überspringt einen Stein mit einem anderen und nimmt ihn vom Brett, bis nur noch einer übrig ist. Jeder Level gibt eine andere Figur vor.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Mit SID-Unterstützung.\n\nCode: Skoro · Grafik: EDO · Musik: SLD",
+  "texts": {
+    "de": "Solitär mit Steckfiguren: Man überspringt einen Stein mit einem anderen und nimmt ihn vom Brett, bis nur noch einer übrig ist. Jeder Level gibt eine andere Figur vor.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Mit SID-Unterstützung.\n\nCode: Skoro · Grafik: EDO · Musik: SLD",
+    "en": "Peg solitaire: you jump one peg over another and remove it from the board until only one is left. Every level starts with a different pattern.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Supports a SID card.\n\nCode: Skoro · Graphics: EDO · Music: SLD"
+  },
+  "images": {
+    "ss": "images/0e/0e928ef1fdb6c2200dd7cbc17060ce23b35d1f57.png",
+    "sstitle": "images/b3/b3c7636165302419cbca9ebe8d408fd00a33656d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

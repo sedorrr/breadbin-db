@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "37908ac9b79a61631736a3aeae025230fb459f00",
+  "md5": "82adfb41ad29cb14da5e604369910b6a",
+  "crc32": "7677333a",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Olympic Skier (1985)(Mr. Chip Software).prg"
+  ],
+  "title": "Olympic Skier",
+  "year": "1985",
+  "publisher": "Mr. Chip",
+  "developer": "Shaun Southern",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Drei Skiwettbewerbe: Abfahrt zwischen Bäumen hindurch, Slalom durch die Tore und ein Sprung, bei dem man Anlauf und Landung abstimmen muss. Für schnelle Zeiten gibt es Zusatzpunkte.\n\nFür den C16 mit 16 KB, nur PAL. Erschien zuerst als Ski Sunday für den VC-20. Joystick in Port 1 oder Tastatur.\n\nCode: Shaun Southern",
+  "texts": {
+    "de": "Drei Skiwettbewerbe: Abfahrt zwischen Bäumen hindurch, Slalom durch die Tore und ein Sprung, bei dem man Anlauf und Landung abstimmen muss. Für schnelle Zeiten gibt es Zusatzpunkte.\n\nFür den C16 mit 16 KB, nur PAL. Erschien zuerst als Ski Sunday für den VC-20. Joystick in Port 1 oder Tastatur.\n\nCode: Shaun Southern",
+    "en": "Three skiing events: a downhill run between trees, a slalom through the gates and a jump for which run-up and landing have to be timed. Fast times give bonus points.\n\nFor the C16 with 16 KB, PAL only. First released as Ski Sunday for the VIC-20. Joystick in port 1 or keyboard.\n\nCode: Shaun Southern"
+  },
+  "images": {
+    "sstitle": "images/fa/faf82820e6af12c38d88eb6804bcba4d27a17952.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "c01970495374b50638a44d0921d41f1935842941",
+  "md5": "66928521def2feea9c1e0e0ca3a87419",
+  "crc32": "c980dca3",
+  "size": 31030,
+  "format": "PRG",
+  "files": [
+    "appalachian_trail.prg"
+  ],
+  "title": "Appalachian Trail",
+  "year": "2026",
+  "developer": "David H. Ahl (Original)",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Textsimulation einer Wanderung auf dem Appalachian Trail im Osten der USA: Man plant Ausrüstung, Verpflegung und Tagesstrecken und reagiert auf Wetter und Zwischenfälle, um den ganzen Weg zu schaffen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. BASIC-Programm nach einem Listing für den Commodore PET.\n\nOriginal: David H. Ahl",
+  "texts": {
+    "de": "Textsimulation einer Wanderung auf dem Appalachian Trail im Osten der USA: Man plant Ausrüstung, Verpflegung und Tagesstrecken und reagiert auf Wetter und Zwischenfälle, um den ganzen Weg zu schaffen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. BASIC-Programm nach einem Listing für den Commodore PET.\n\nOriginal: David H. Ahl",
+    "en": "A text simulation of a hike along the Appalachian Trail in the eastern USA: you plan equipment, food and daily distances and respond to weather and incidents in order to complete the whole trail.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. A BASIC program based on a listing for the Commodore PET.\n\nOriginal: David H. Ahl"
+  },
+  "images": {
+    "sstitle": "images/da/dad38674e5f90b0d3b296d09b708a1b06180a5e0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

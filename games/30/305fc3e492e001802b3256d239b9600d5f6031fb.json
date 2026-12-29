@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "305fc3e492e001802b3256d239b9600d5f6031fb",
+  "md5": "953f0b8c37c5d25da2d190ab54afc27c",
+  "crc32": "01144902",
+  "size": 26240,
+  "format": "PRG",
+  "files": [
+    "Trans Logic (1995)(Gentlemen Software)(PD).prg"
+  ],
+  "title": "Trans Logic",
+  "year": "1995",
+  "publisher": "Gentlemen Software",
+  "developer": "Murphy",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Links liegt ein Feld aus Kugeln, rechts das Muster, das entstehen soll. Eine Lücke im Feld erlaubt es, die Kugeln zu verschieben, bis beide Seiten übereinstimmen. Zeit und Leben sind begrenzt, Levelcodes führen zurück in spätere Level.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Das C64-Original erschien 1992 im CP Verlag. Mit SID-Unterstützung.\n\nCode: Murphy · Musik: SLD",
+  "texts": {
+    "de": "Links liegt ein Feld aus Kugeln, rechts das Muster, das entstehen soll. Eine Lücke im Feld erlaubt es, die Kugeln zu verschieben, bis beide Seiten übereinstimmen. Zeit und Leben sind begrenzt, Levelcodes führen zurück in spätere Level.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Das C64-Original erschien 1992 im CP Verlag. Mit SID-Unterstützung.\n\nCode: Murphy · Musik: SLD",
+    "en": "On the left is a board of balls, on the right the pattern to be made. A gap in the board lets you slide the balls until both sides match. Time and lives are limited, level codes take you back to later levels.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. The C64 original was published by CP Verlag in 1992. Supports a SID card.\n\nCode: Murphy · Music: SLD"
+  },
+  "images": {
+    "ss": "images/9d/9dc890cc1637fdf0a24965252270894fb03dc14c.png",
+    "sstitle": "images/e4/e4f4df502b883019f7ea1ad8890f7f13181ba2b3.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b563c6628794d656e6217023cd7b2e701ee547c0",
+  "md5": "50adf9b50acb6a88fece3a8e5cc12e32",
+  "crc32": "5cda73aa",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "savior_of_lost_souls.d64"
+  ],
+  "title": "Savior of Lost Souls",
+  "year": "2026",
+  "publisher": "VirtualJames",
+  "developer": "VirtualJames",
+  "genres": [
+    "Abenteuer / Text",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Adventure mit Bildern und englischen Texteingaben: Als uralter Seelenwächter Lavek erfüllt man fünf Aufgaben, sucht Sally und hält Peter Rutherford auf, bevor die Energie aufgebraucht ist. Jede Bewegung kostet Kraft, Ausruhen bringt sie zurück.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Nach einem Buch von James R. Bateman; zuerst für den ZX81 erschienen.",
+  "texts": {
+    "de": "Adventure mit Bildern und englischen Texteingaben: Als uralter Seelenwächter Lavek erfüllt man fünf Aufgaben, sucht Sally und hält Peter Rutherford auf, bevor die Energie aufgebraucht ist. Jede Bewegung kostet Kraft, Ausruhen bringt sie zurück.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Nach einem Buch von James R. Bateman; zuerst für den ZX81 erschienen.",
+    "en": "An illustrated adventure with typed English commands: as the ancient soul guardian Lavek you complete five tasks, look for Sally and stop Peter Rutherford before your energy runs out. Every move costs energy, resting restores it.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Based on a book by James R. Bateman; first released for the ZX81."
+  },
+  "images": {
+    "ss": "images/68/687be32ed76a4f646388001e82afa77f81e0d5e4.png",
+    "sstitle": "images/d8/d85e9ddcd659ed25544b3cd2e54b65b8bdbe74f4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

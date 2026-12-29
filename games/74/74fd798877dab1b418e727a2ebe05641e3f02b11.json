@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "74fd798877dab1b418e727a2ebe05641e3f02b11",
+  "md5": "936923cfe4498b10fbc20edf4f18649f",
+  "crc32": "ab302f47",
+  "size": 9208,
+  "format": "PRG",
+  "files": [
+    "Cruncher (1985)(Solar Software).prg"
+  ],
+  "title": "Cruncher",
+  "year": "1985",
+  "publisher": "Solar Software",
+  "developer": "John P. Shay",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Labyrinthspiel nach Art von Pac-Man: Man frisst alle Punkte auf und weicht den Geistern aus.\n\nFür den C16 mit 16 KB, nur PAL. Erschien zuerst als Munch Man für den VC-20. Joystick oder Tastatur.\n\nCode: John P. Shay",
+  "texts": {
+    "de": "Labyrinthspiel nach Art von Pac-Man: Man frisst alle Punkte auf und weicht den Geistern aus.\n\nFür den C16 mit 16 KB, nur PAL. Erschien zuerst als Munch Man für den VC-20. Joystick oder Tastatur.\n\nCode: John P. Shay",
+    "en": "A maze game in the style of Pac-Man: eat all the dots and avoid the ghosts.\n\nFor the C16 with 16 KB, PAL only. First released as Munch Man for the VIC-20. Joystick or keyboard.\n\nCode: John P. Shay"
+  },
+  "images": {
+    "ss": "images/66/667578a3f085d28f62e730d64494dbde6ecae0bf.png",
+    "sstitle": "images/a0/a079b4f82a0e0a90a429a7d8a083bf034aee7814.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

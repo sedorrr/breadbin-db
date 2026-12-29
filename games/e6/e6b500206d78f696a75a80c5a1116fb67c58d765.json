@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e6b500206d78f696a75a80c5a1116fb67c58d765",
+  "md5": "89667c36089a9471bf30055acb999b07",
+  "crc32": "d5b8cc13",
+  "size": 1849,
+  "format": "PRG",
+  "files": [
+    "15'er Puzzle (1988-01)(Compute Mit)(DE).prg"
+  ],
+  "title": "15'er Puzzle",
+  "year": "1988",
+  "publisher": "Tronic-Verlag",
+  "developer": "Eckhard Schulz",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Schiebepuzzle mit 15 Zahlen auf einem Feld aus vier mal vier Kästchen. Man schiebt die Zahlen über das leere Feld wieder in die richtige Reihenfolge; das Programm zählt die Züge.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Deutsche Texte.\n\nCode: Eckhard Schulz",
+  "texts": {
+    "de": "Schiebepuzzle mit 15 Zahlen auf einem Feld aus vier mal vier Kästchen. Man schiebt die Zahlen über das leere Feld wieder in die richtige Reihenfolge; das Programm zählt die Züge.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Deutsche Texte.\n\nCode: Eckhard Schulz",
+    "en": "A sliding puzzle with 15 numbers on a four by four board. You use the empty square to slide the numbers back into order while the program counts your moves.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the German magazine “Compute mit”. Text in German.\n\nCode: Eckhard Schulz"
+  },
+  "images": {
+    "ss": "images/63/632b6bf82b6db3c9172b7c003a1033c5ac157d9c.png",
+    "sstitle": "images/39/39dda29a934c163ffe4a7b289ea9a33e97ba2fff.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

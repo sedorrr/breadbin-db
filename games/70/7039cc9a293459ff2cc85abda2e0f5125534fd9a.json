@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "7039cc9a293459ff2cc85abda2e0f5125534fd9a",
+  "md5": "1cd7d120d5de319bf207670357f38aef",
+  "crc32": "1f89024a",
+  "size": 40827,
+  "format": "PRG",
+  "files": [
+    "Pipe Dream (1992)(TLS)(PD).prg"
+  ],
+  "title": "Pipe Dream",
+  "year": "1992",
+  "publisher": "The Little Software",
+  "developer": "Ubi",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach Art von Pipe Mania: Man legt Rohrstücke zu einer möglichst langen Leitung aus, bevor die Flüssigkeit am Ende ankommt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Ubi",
+  "texts": {
+    "de": "Spiel nach Art von Pipe Mania: Man legt Rohrstücke zu einer möglichst langen Leitung aus, bevor die Flüssigkeit am Ende ankommt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Ubi",
+    "en": "A game in the style of Pipe Mania: you lay pieces of pipe into the longest possible line before the liquid reaches the end.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Ubi"
+  },
+  "images": {
+    "sstitle": "images/2c/2c7233999b7f2db0f419c788d26fb1231b9d32ec.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

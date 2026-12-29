@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "368dc1c81ae97cf5854d5652c23f48fe73c0c45b",
+  "md5": "1eca17ff25d1c67afe041354ca601818",
+  "crc32": "60838134",
+  "size": 9830,
+  "format": "PRG",
+  "files": [
+    "Into The Deep (1986)(Firebird).prg"
+  ],
+  "title": "Into the Deep",
+  "year": "1986",
+  "publisher": "Firebird",
+  "developer": "Probe Software (Brian O'Shaughnessy)",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "In einem kleinen Schiff fliegt man durch eine frei scrollende Umgebung voller Felsen, sucht Überlebende und schießt auf angreifende Wesen. Die Schildanzeige am unteren Rand zeigt, wie viele Treffer man noch verträgt.\n\nFür den C16 mit 16 KB, nur PAL. Beim Laden heißt das Spiel Space Mission.\n\nCode: Brian O'Shaughnessy",
+  "texts": {
+    "de": "In einem kleinen Schiff fliegt man durch eine frei scrollende Umgebung voller Felsen, sucht Überlebende und schießt auf angreifende Wesen. Die Schildanzeige am unteren Rand zeigt, wie viele Treffer man noch verträgt.\n\nFür den C16 mit 16 KB, nur PAL. Beim Laden heißt das Spiel Space Mission.\n\nCode: Brian O'Shaughnessy",
+    "en": "In a small ship you fly through a scrolling environment full of rocks, look for survivors and shoot at attacking creatures. The shield gauge at the bottom shows how many hits you can still take.\n\nFor the C16 with 16 KB, PAL only. While loading, the game calls itself Space Mission.\n\nCode: Brian O'Shaughnessy"
+  },
+  "images": {
+    "ss": "images/2e/2e7cfc49a5d22e47250f40054332acf6e2078dc5.png",
+    "sstitle": "images/fe/feead50fcb1886972c1e883601cbcc435625b60f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

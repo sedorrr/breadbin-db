@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "590a636721a1c26b65c03edc89060fda36525826",
+  "md5": "7e41f44313af7d772f2bc4aee1a3cf89",
+  "crc32": "2e3acb22",
+  "size": 196608,
+  "format": "D64",
+  "files": [
+    "lykia_prologue_plus4.d64"
+  ],
+  "title": "Lykia Prologue: Nathan's Journey",
+  "year": "2022",
+  "publisher": "Puls4r",
+  "developer": "Puls4r (Stefan Mader)",
+  "genres": [
+    "Rollenspiele",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Vorgeschichte zu „Lykia: The Lost Island“: Nathan reist auf die kleine Insel Rybolido südöstlich von Rybola. Man spricht mit den Bewohnern, untersucht die Umgebung und setzt gefundene Gegenstände an Personen und Orten ein.\n\nEigenständig spielbar, eine Diskette mit 40 Spuren, für PAL und NTSC; es darf nur ein Laufwerk angeschlossen sein. Joystick in Port 1 oder 2, die Leertaste öffnet das Inventar, Run/Stop hält das Spiel an. Auch für den C64 erschienen.\n\nCode: Mad · Grafik: KiCHY · Musik: 5tarbuck · Geschichte: Olaf Nowacki",
+  "texts": {
+    "de": "Vorgeschichte zu „Lykia: The Lost Island“: Nathan reist auf die kleine Insel Rybolido südöstlich von Rybola. Man spricht mit den Bewohnern, untersucht die Umgebung und setzt gefundene Gegenstände an Personen und Orten ein.\n\nEigenständig spielbar, eine Diskette mit 40 Spuren, für PAL und NTSC; es darf nur ein Laufwerk angeschlossen sein. Joystick in Port 1 oder 2, die Leertaste öffnet das Inventar, Run/Stop hält das Spiel an. Auch für den C64 erschienen.\n\nCode: Mad · Grafik: KiCHY · Musik: 5tarbuck · Geschichte: Olaf Nowacki",
+    "en": "Prequel to \"Lykia: The Lost Island\": Nathan travels to the small island of Rybolido, south-east of Rybola. You talk to the inhabitants, examine the surroundings and use the items you find on people and places.\n\nPlayable on its own, one 40-track disk, for PAL and NTSC; only one drive may be connected. Joystick in port 1 or 2, the space bar opens the inventory, Run/Stop pauses the game. Also released for the C64.\n\nCode: Mad · Graphics: KiCHY · Music: 5tarbuck · Story: Olaf Nowacki"
+  },
+  "images": {
+    "ss": "images/00/00526ce3af10f3235a05e147aeb267ff947b1fb2.png",
+    "sstitle": "images/de/def8a5d5ba1eced0a99cce32107d51b25f39d08b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

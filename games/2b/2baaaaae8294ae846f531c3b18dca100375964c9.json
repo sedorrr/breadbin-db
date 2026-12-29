@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2baaaaae8294ae846f531c3b18dca100375964c9",
+  "md5": "24e0a3e50e09be4667a835718cf01203",
+  "crc32": "ec582481",
+  "size": 46923,
+  "format": "PRG",
+  "files": [
+    "Sanxion (1991)(TYCB)[p].prg"
+  ],
+  "title": "Sanxion",
+  "year": "1991",
+  "publisher": "TYCB",
+  "developer": "TYCB",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Seitlich scrollendes Weltraumspiel, das Grafik und Musik von Sanxion übernimmt, im Ablauf aber neu geschrieben ist.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TYCB",
+  "texts": {
+    "de": "Seitlich scrollendes Weltraumspiel, das Grafik und Musik von Sanxion übernimmt, im Ablauf aber neu geschrieben ist.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TYCB",
+    "en": "A side-scrolling space shooter that takes graphics and music from Sanxion but is newly written.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: TYCB"
+  },
+  "images": {
+    "ss": "images/d1/d145b48268609b00c1858429518907862f89e552.png",
+    "sstitle": "images/ad/ad31ea3ad7f91ec698b2767fcd3d8bb052849adf.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

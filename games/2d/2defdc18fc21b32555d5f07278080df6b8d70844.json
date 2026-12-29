@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2defdc18fc21b32555d5f07278080df6b8d70844",
+  "md5": "c227936106e5344792a7cbca9aea3dd8",
+  "crc32": "e4ab7afa",
+  "size": 9046,
+  "format": "PRG",
+  "files": [
+    "ACE (1985)(Cascade Games)(GB).prg"
+  ],
+  "title": "ACE: Air Combat Emulator",
+  "year": "1985",
+  "publisher": "Cascade Games",
+  "developer": "Ian Martin",
+  "genres": [
+    "Simulation",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Kampfflugsimulator aus der Sicht des Piloten: Man startet das Flugzeug, sucht gegnerische Maschinen auf dem Radar und bekämpft sie mit Raketen und Bordkanone. Dabei müssen Schub, Treibstoff und Schäden im Auge bleiben. Vier Schwierigkeitsgrade stehen zur Wahl.\n\nEs gibt eine Fassung für den C16 mit 16 KB und eine erweiterte für den Plus/4 (ACE +4). Die Titelmusik stammt aus „Mars“ von Gustav Holst.",
+  "texts": {
+    "de": "Kampfflugsimulator aus der Sicht des Piloten: Man startet das Flugzeug, sucht gegnerische Maschinen auf dem Radar und bekämpft sie mit Raketen und Bordkanone. Dabei müssen Schub, Treibstoff und Schäden im Auge bleiben. Vier Schwierigkeitsgrade stehen zur Wahl.\n\nEs gibt eine Fassung für den C16 mit 16 KB und eine erweiterte für den Plus/4 (ACE +4). Die Titelmusik stammt aus „Mars“ von Gustav Holst.",
+    "en": "Air combat simulator from the pilot's view: you fly a fighter, look for enemy aircraft on the radar and engage them with rockets and cannon, while watching thrust, fuel and damage. Four skill levels are available.\n\nThere is a version for the C16 with 16 KB and an extended one for the Plus/4 (ACE +4). The title music is taken from \"Mars\" by Gustav Holst."
+  },
+  "images": {
+    "ss": "images/fc/fc78e0d6430a3db00b2b20eb2186cb83589d560a.png",
+    "sstitle": "images/7e/7e730ec6f2736f0f6efe326fd0c0ad7625127e54.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

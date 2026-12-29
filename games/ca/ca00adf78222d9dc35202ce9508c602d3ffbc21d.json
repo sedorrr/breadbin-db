@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ca00adf78222d9dc35202ce9508c602d3ffbc21d",
+  "md5": "d4294e7f60ac4943a1f1ad4974e4615e",
+  "crc32": "dbdeef8b",
+  "size": 17153,
+  "format": "PRG",
+  "files": [
+    "Boulder Dash (1984)(First Star Software).prg"
+  ],
+  "title": "Boulder Dash",
+  "year": "1988",
+  "publisher": "First Star Software",
+  "developer": "Unbekannt (Umsetzung); Original: Peter Liepa, Chris Gray",
+  "genres": [
+    "Action / Labyrinth",
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "Rockford gräbt sich durch Höhlen und sammelt Diamanten, bevor die Zeit abläuft. Sobald er die Erde unter Felsbrocken wegräumt, rollen und fallen sie; damit lassen sich Gegner erschlagen, aber auch Wege versperren. Hat er genug Diamanten, öffnet sich der Ausgang.\n\nUmsetzung der C64-Fassung mit gleichem Spielablauf und gleichen Leveln, Urheber unbekannt. Für PAL-Geräte.",
+  "texts": {
+    "de": "Rockford gräbt sich durch Höhlen und sammelt Diamanten, bevor die Zeit abläuft. Sobald er die Erde unter Felsbrocken wegräumt, rollen und fallen sie; damit lassen sich Gegner erschlagen, aber auch Wege versperren. Hat er genug Diamanten, öffnet sich der Ausgang.\n\nUmsetzung der C64-Fassung mit gleichem Spielablauf und gleichen Leveln, Urheber unbekannt. Für PAL-Geräte.",
+    "en": "Rockford digs through caves and collects diamonds before time runs out. As soon as he clears the earth beneath boulders they roll and fall, which can crush enemies but also block the way. Once he has enough diamonds, the exit opens.\n\nConversion of the C64 version with the same gameplay and levels, author unknown. For PAL machines."
+  },
+  "images": {
+    "ss": "images/85/853de9b0bc18704aa9ad06d3eb8e139bddd1eb84.png",
+    "sstitle": "images/7f/7fe0ec94750f618980935d56b013604001aaa645.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

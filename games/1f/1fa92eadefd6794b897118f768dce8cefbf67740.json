@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1fa92eadefd6794b897118f768dce8cefbf67740",
+  "md5": "705f59f3a629f9011ab7da6f82d34da8",
+  "crc32": "bcb0432c",
+  "size": 35009,
+  "format": "PRG",
+  "files": [
+    "impossible_mission_+4.prg"
+  ],
+  "title": "Impossible Mission +4",
+  "year": "2022",
+  "publisher": "TCFS",
+  "developer": "TCFS; Original: Dennis Caswell",
+  "genres": [
+    "Action / Abenteuer",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Ein Agent dringt in die unterirdische Festung von Professor Elvin Atombender ein. In den Räumen durchsucht er Möbel nach Teilen eines Lochkartenpuzzles, überspringt Roboter mit Saltos und fährt mit Aufzügen zwischen den Ebenen. Aus den Teilen ergibt sich das Passwort für den Kontrollraum; jeder Tod kostet Zeit.\n\nUmsetzung des C64-Spiels von 1984 für den Plus/4 mit 64 KB, für PAL und NTSC.\n\nCode: TCFS · Zusätzliche Musik: Csabo",
+  "texts": {
+    "de": "Ein Agent dringt in die unterirdische Festung von Professor Elvin Atombender ein. In den Räumen durchsucht er Möbel nach Teilen eines Lochkartenpuzzles, überspringt Roboter mit Saltos und fährt mit Aufzügen zwischen den Ebenen. Aus den Teilen ergibt sich das Passwort für den Kontrollraum; jeder Tod kostet Zeit.\n\nUmsetzung des C64-Spiels von 1984 für den Plus/4 mit 64 KB, für PAL und NTSC.\n\nCode: TCFS · Zusätzliche Musik: Csabo",
+    "en": "An agent enters the underground stronghold of Professor Elvin Atombender. He searches the furniture in the rooms for pieces of a punch-card puzzle, somersaults over robots and takes lifts between the levels. The pieces form the password to the control room; every death costs time.\n\nConversion of the 1984 C64 game for the Plus/4 with 64 KB, for PAL and NTSC.\n\nCode: TCFS · Additional music: Csabo"
+  },
+  "images": {
+    "ss": "images/da/dae7a486837da046206f511b27cbdbeae0d552cf.png",
+    "sstitle": "images/7a/7a1a53e2957ca9f3f57533605900c69ae8790241.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

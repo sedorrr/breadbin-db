@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "825a7183ff692697be932587aa555d240e8632ef",
+  "md5": "23f855787dd725e0af23f36b904b8112",
+  "crc32": "1b299bf8",
+  "size": 12288,
+  "format": "PRG",
+  "files": [
+    "Dork's Dilemma (1985)(Gremlin Graphics).prg"
+  ],
+  "title": "Dork's Dilemma",
+  "year": "1985",
+  "publisher": "Gremlin Graphics",
+  "developer": "Micro Projects (Anthony J. Clarke)",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "In 25 Räumen muss Dork mit einer Bombe eine bestimmte Zahl von Aliens ausschalten und sich vor der Explosion in Sicherheit bringen. Ist ein Raum geschafft, erhält er ein Teil eines Puzzles und verlässt ihn durch einen der Ausgänge. Eine Karte am rechten Rand zeigt, welche Räume noch fehlen.\n\nFür PAL-Geräte. Den Anfangsraum wählt man mit der Leertaste, F1 stellt die Steuerung und F2 den Ton ein.\n\nCode: Anthony J. Clarke",
+  "texts": {
+    "de": "In 25 Räumen muss Dork mit einer Bombe eine bestimmte Zahl von Aliens ausschalten und sich vor der Explosion in Sicherheit bringen. Ist ein Raum geschafft, erhält er ein Teil eines Puzzles und verlässt ihn durch einen der Ausgänge. Eine Karte am rechten Rand zeigt, welche Räume noch fehlen.\n\nFür PAL-Geräte. Den Anfangsraum wählt man mit der Leertaste, F1 stellt die Steuerung und F2 den Ton ein.\n\nCode: Anthony J. Clarke",
+    "en": "In 25 rooms Dork has to destroy a set number of aliens with a bomb and get clear of the blast himself. When a room is done he receives a piece of a jigsaw and leaves through one of the exits. A map on the right shows which rooms are still missing.\n\nFor PAL machines. The starting room is chosen with the space bar, F1 sets the controls and F2 the sound.\n\nCode: Anthony J. Clarke"
+  },
+  "images": {
+    "ss": "images/90/90bb6a6e9f435d07b8673b4e55cd6f4084f02ee8.png",
+    "sstitle": "images/26/26bb62207718934bffbb7b945c7f4bb760e8919a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

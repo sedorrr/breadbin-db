@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "a84556d6175a4012f53723d10e7012896c7c6cd2",
+  "md5": "06400ca6daa39dfaaaaf538039f9f63a",
+  "crc32": "9cad76d1",
+  "size": 29048,
+  "format": "PRG",
+  "files": [
+    "pulsoid_+4.prg"
+  ],
+  "title": "Pulsoid +4",
+  "year": "2026",
+  "publisher": "KiCHY",
+  "developer": "KiCHY",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Breakout-Spiel mit 32 Leveln, in dem statt eines Balls Laserstrahlen von den Wänden und vom Schläger abprallen. Die Strahlen wachsen und teilen sich, wodurch höhere Boni möglich werden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Umsetzung der C64-Fassung; auch mit Maus oder Drehregler spielbar.\n\nUmsetzung: KiCHY",
+  "texts": {
+    "de": "Breakout-Spiel mit 32 Leveln, in dem statt eines Balls Laserstrahlen von den Wänden und vom Schläger abprallen. Die Strahlen wachsen und teilen sich, wodurch höhere Boni möglich werden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Umsetzung der C64-Fassung; auch mit Maus oder Drehregler spielbar.\n\nUmsetzung: KiCHY",
+    "en": "A breakout game with 32 levels in which laser beams bounce off the walls and the bat instead of a ball. The beams grow and split, which allows for bigger bonuses.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Conversion of the C64 version; can also be played with a mouse or paddle.\n\nConversion: KiCHY"
+  },
+  "images": {
+    "sstitle": "images/ef/ef95f95bdebd77e7160ff7880f6486c91096c2dc.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

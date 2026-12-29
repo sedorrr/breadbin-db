@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e62d521c7897c9915c881f850869eac82f6fb45b",
+  "md5": "840890acfc43f8a9b12c6edc15e7b959",
+  "crc32": "6876a8ad",
+  "size": 28062,
+  "format": "PRG",
+  "files": [
+    "goods_sorry.prg"
+  ],
+  "title": "Goods Sorry",
+  "year": "2026",
+  "publisher": "Proky",
+  "developer": "Proky",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Denkspiel ums Einräumen von Regalen: Man verschiebt Waren so, dass gleiche zusammenliegen und das Fach geleert wird.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Proky",
+  "texts": {
+    "de": "Denkspiel ums Einräumen von Regalen: Man verschiebt Waren so, dass gleiche zusammenliegen und das Fach geleert wird.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Proky",
+    "en": "A puzzle game about sorting shelves: you move goods so that matching ones end up together and the compartment is cleared.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Proky"
+  },
+  "images": {
+    "ss": "images/95/958556cac4f39e0a1c7e2f860e9b39729dd5f854.png",
+    "sstitle": "images/1a/1aaf8004f64e8be4d127257cc44ee4cea142249e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "33b2a831afead02f70abb515727afdbb46cec0da",
+  "md5": "dd7013acc273ba492347d9b930ccc2d5",
+  "crc32": "9dd4e224",
+  "size": 401190,
+  "format": "TAP",
+  "files": [
+    "Tomcat (1989)(Players).tap"
+  ],
+  "title": "Tomcat",
+  "year": "1989",
+  "publisher": "Players",
+  "developer": "Darron M. Broad",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Kampfflugzeug fliegt man von unten nach oben über Meer und Stützpunkte, schießt auf Gegner in der Luft und zerstört Anlagen am Boden.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Darron M. Broad",
+  "texts": {
+    "de": "Mit einem Kampfflugzeug fliegt man von unten nach oben über Meer und Stützpunkte, schießt auf Gegner in der Luft und zerstört Anlagen am Boden.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Darron M. Broad",
+    "en": "Flying a fighter plane up the screen over sea and bases, you shoot at airborne enemies and destroy ground installations.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Darron M. Broad"
+  },
+  "images": {
+    "sstitle": "images/92/92e67468d31ef5b46ff0a71f18a7fc6df033d78f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

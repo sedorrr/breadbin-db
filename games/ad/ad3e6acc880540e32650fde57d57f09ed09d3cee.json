@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "ad3e6acc880540e32650fde57d57f09ed09d3cee",
+  "md5": "36a7f4b936ca8865a7507043a74a638b",
+  "crc32": "d1bf76f9",
+  "size": 5574,
+  "format": "PRG",
+  "files": [
+    "lokomotiv.prg"
+  ],
+  "title": "Lokomotív",
+  "publisher": "Ko-Fe Soft",
+  "developer": "Ko-Fe Soft",
+  "genres": [
+    "Gelegenheitsspiel"
+  ],
+  "players": "1-6",
+  "synopsis": "Wettspiel für bis zu sechs Personen: Mehrere Lokomotiven fahren um die Wette, und man setzt vorher auf die, die gewinnen soll. Dazu erklingen ungarische Lieder über die Eisenbahn.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm mit ungarischen Texten.\n\nCode: Ko-Fe Soft",
+  "texts": {
+    "de": "Wettspiel für bis zu sechs Personen: Mehrere Lokomotiven fahren um die Wette, und man setzt vorher auf die, die gewinnen soll. Dazu erklingen ungarische Lieder über die Eisenbahn.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm mit ungarischen Texten.\n\nCode: Ko-Fe Soft",
+    "en": "A betting game for up to six people: several locomotives race, and you bet beforehand on the one you expect to win. Hungarian songs about trains play along.\n\nFor the C16 with 16 KB, PAL and NTSC. A BASIC program with Hungarian text.\n\nCode: Ko-Fe Soft"
+  },
+  "images": {
+    "ss": "images/f4/f438b2313ce8bb37ae329d2d4077ab8509a7a727.png",
+    "sstitle": "images/65/659697430eded2cba9298b152e0a21e195dd3cdf.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

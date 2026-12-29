@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0828f90373ca58a5952c861eadb64aa091097f19",
+  "md5": "45b56f3c583b23681e3d42c5ce482512",
+  "crc32": "6c65e40c",
+  "size": 12288,
+  "format": "PRG",
+  "files": [
+    "Xzap (1984)(CBM).prg"
+  ],
+  "title": "Xzap",
+  "year": "1984",
+  "publisher": "Commodore",
+  "developer": "Mark Wirt",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Shooter auf einem geschlossenen Spielfeld: Aus der Mitte heraus wehrt man Gegner ab, die von allen Seiten kommen, während Blockreihen den Weg versperren. Die Hintergrundfarbe wechselt von Runde zu Runde.\n\nFür PAL und NTSC. Mit F1 lassen sich die Tasten neu belegen, F2 führt zum zuletzt erreichten Level. Laut Plus/4 World erschien das Spiel vermutlich nur als Teil einer Sammlung.\n\nCode: Mark Wirt",
+  "texts": {
+    "de": "Shooter auf einem geschlossenen Spielfeld: Aus der Mitte heraus wehrt man Gegner ab, die von allen Seiten kommen, während Blockreihen den Weg versperren. Die Hintergrundfarbe wechselt von Runde zu Runde.\n\nFür PAL und NTSC. Mit F1 lassen sich die Tasten neu belegen, F2 führt zum zuletzt erreichten Level. Laut Plus/4 World erschien das Spiel vermutlich nur als Teil einer Sammlung.\n\nCode: Mark Wirt",
+    "en": "A shooter on an enclosed playfield: from the centre you fend off enemies coming from all sides while rows of blocks bar the way. The background colour changes from round to round.\n\nFor PAL and NTSC. F1 redefines the keys, F2 goes to the last level reached. According to Plus/4 World the game was probably only released as part of a compilation.\n\nCode: Mark Wirt"
+  },
+  "images": {
+    "ss": "images/c5/c52bcb7358a32299df405fc9a80105796119b9ef.png",
+    "sstitle": "images/9a/9ad05a0ecc244151dfb52d7dfbd1645eaaad4aa1.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

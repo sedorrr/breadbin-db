@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "8c619ee77803359cac82107417b1c3837a69544d",
+  "md5": "662f1291be68022be8c7c44aad2b98e4",
+  "crc32": "581567fe",
+  "size": 6455,
+  "format": "PRG",
+  "files": [
+    "kocka_poker_unisoft.prg"
+  ],
+  "title": "Kocka Póker",
+  "year": "1986",
+  "publisher": "Unisoft",
+  "developer": "Unisoft",
+  "genres": [
+    "Gelegenheitsspiel"
+  ],
+  "synopsis": "Würfelpoker nach Art von Yahtzee: Man würfelt mehrmals, behält passende Würfel und trägt das Ergebnis in eine Tabelle ein.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm mit ungarischen Texten.",
+  "texts": {
+    "de": "Würfelpoker nach Art von Yahtzee: Man würfelt mehrmals, behält passende Würfel und trägt das Ergebnis in eine Tabelle ein.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm mit ungarischen Texten.",
+    "en": "Dice poker in the style of Yahtzee: you roll several times, keep matching dice and enter the result in a table.\n\nFor the C16 with 16 KB, PAL and NTSC. A BASIC program with Hungarian text."
+  },
+  "images": {
+    "ss": "images/1d/1ddbfdc1d7cdb4e81308c4bbdd974a03383788b7.png",
+    "sstitle": "images/5b/5ba47e38ab4e6890372729391abed2a04d8d3f61.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

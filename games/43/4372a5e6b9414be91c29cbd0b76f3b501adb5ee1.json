@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4372a5e6b9414be91c29cbd0b76f3b501adb5ee1",
+  "md5": "60c76751bf54a92ad11f944d544d1965",
+  "crc32": "9cd7dd0a",
+  "size": 30560,
+  "format": "PRG",
+  "files": [
+    "Extasy (19xx)(Muffbusters)(PD)[m Terrorists].prg"
+  ],
+  "title": "Extasy",
+  "year": "1990",
+  "publisher": "Muffbusters",
+  "developer": "Mucsi",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Schiebespiel nach Art von Sokoban: Man schiebt Blöcke auf ihre Plätze und muss jeden Zug bedenken.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Gewann einen ungarischen Programmierwettbewerb.\n\nCode: Mucsi · Grafik: Jeva",
+  "texts": {
+    "de": "Schiebespiel nach Art von Sokoban: Man schiebt Blöcke auf ihre Plätze und muss jeden Zug bedenken.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Gewann einen ungarischen Programmierwettbewerb.\n\nCode: Mucsi · Grafik: Jeva",
+    "en": "A pushing puzzle in the style of Sokoban: you push blocks into place and have to think about every move.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Won a Hungarian programming competition.\n\nCode: Mucsi · Graphics: Jeva"
+  },
+  "images": {
+    "ss": "images/17/17a36d2a8632b0ca61765396161f9ef52c0ab7cc.png",
+    "sstitle": "images/84/844c24bd269ddb30f0a610632fe32eb1b0430f02.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

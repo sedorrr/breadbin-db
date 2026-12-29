@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c873d210f62f1c2d275ae0e8f13f33b7a87809f8",
+  "md5": "ff498ad23aa6099cb9bf399782db6ae7",
+  "crc32": "678f2fcc",
+  "size": 12445,
+  "format": "PRG",
+  "files": [
+    "fortress_underground_hcs.prg"
+  ],
+  "title": "Fortress Underground",
+  "year": "1987",
+  "publisher": "Kingsoft",
+  "developer": "Jörg Dierks",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Mit dem Hubschrauber fliegt man durch eine unterirdische Festung, landet auf allen acht rosafarbenen Plattformen, um sie zu aktivieren, und sucht zum Schluss die graue. Treibstoff und Schwerkraft machen die engen Schächte schwierig; Können und Schwerkraft lassen sich vorher einstellen.\n\nFür den C16 mit 16 KB, nur PAL. Der Crack von HCS braucht mehr als 16 KB.\n\nCode: Jörg Dierks",
+  "texts": {
+    "de": "Mit dem Hubschrauber fliegt man durch eine unterirdische Festung, landet auf allen acht rosafarbenen Plattformen, um sie zu aktivieren, und sucht zum Schluss die graue. Treibstoff und Schwerkraft machen die engen Schächte schwierig; Können und Schwerkraft lassen sich vorher einstellen.\n\nFür den C16 mit 16 KB, nur PAL. Der Crack von HCS braucht mehr als 16 KB.\n\nCode: Jörg Dierks",
+    "en": "You fly a helicopter through an underground fortress, land on all eight pink platforms to activate them and finally look for the grey one. Fuel and gravity make the narrow shafts tricky; pilot skill and gravity can be set beforehand.\n\nFor the C16 with 16 KB, PAL only. The HCS crack needs more than 16 KB.\n\nCode: Jörg Dierks"
+  },
+  "images": {
+    "ss": "images/94/947389000e90f19efb62398f971ea3e76c5fda45.png",
+    "sstitle": "images/53/530f9926cd6c62fe2e3616fa5d80f6bcadf36c4a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

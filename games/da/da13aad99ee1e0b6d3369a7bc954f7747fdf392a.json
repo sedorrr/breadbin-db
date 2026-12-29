@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "da13aad99ee1e0b6d3369a7bc954f7747fdf392a",
+  "md5": "046768d8a6861df9c2063a8f518d6ba5",
+  "crc32": "94ee2d94",
+  "size": 155327,
+  "format": "TAP",
+  "files": [
+    "Reach For The Sky (1986)(Gremlin).tap"
+  ],
+  "title": "Reach for the Sky",
+  "year": "1986",
+  "publisher": "Gremlin Graphics",
+  "developer": "Micro Projects (Jason Perkins)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Luftkampf in der Draufsicht: Mit einem Propellerflugzeug am unteren Bildrand schießt man auf Staffeln, die in Wellen angreifen, und weicht ihrem Feuer aus.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Jason Perkins",
+  "texts": {
+    "de": "Luftkampf in der Draufsicht: Mit einem Propellerflugzeug am unteren Bildrand schießt man auf Staffeln, die in Wellen angreifen, und weicht ihrem Feuer aus.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Jason Perkins",
+    "en": "Aerial combat seen from above: flying a propeller plane at the bottom of the screen, you shoot at squadrons attacking in waves and avoid their fire.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: Jason Perkins"
+  },
+  "images": {
+    "ss": "images/a9/a9a79d0efcab4faf9f461b61a171e2639c347a1c.png",
+    "sstitle": "images/1d/1ddd989e0695c1ff7f7fb7eb660612b56d4443dd.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

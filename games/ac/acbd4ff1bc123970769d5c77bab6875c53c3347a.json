@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "acbd4ff1bc123970769d5c77bab6875c53c3347a",
+  "md5": "a394beed2ed2a0ff48235c82695d7b13",
+  "crc32": "df73057e",
+  "size": 47105,
+  "format": "PRG",
+  "files": [
+    "runnerman_2.prg"
+  ],
+  "title": "Runnerman 2",
+  "year": "2026",
+  "publisher": "Norbert Domján",
+  "developer": "Norbert Domján",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Nachfolger von Runnerman 2026: Der Läufer rennt durch eine Stadt, man springt mit der Leertaste über Hindernisse und sammelt alle Diamanten ein. Es gibt 20 Level und drei Leben.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Bildschirmtexte auf Ungarisch. Vor dem Start fragt ein Menü nach dem Startlevel und den Trainer-Optionen unendlich viele Leben und Unverwundbarkeit (I = ja, N = nein).\n\nGestaltung: Norbert Domján",
+  "texts": {
+    "de": "Nachfolger von Runnerman 2026: Der Läufer rennt durch eine Stadt, man springt mit der Leertaste über Hindernisse und sammelt alle Diamanten ein. Es gibt 20 Level und drei Leben.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Bildschirmtexte auf Ungarisch. Vor dem Start fragt ein Menü nach dem Startlevel und den Trainer-Optionen unendlich viele Leben und Unverwundbarkeit (I = ja, N = nein).\n\nGestaltung: Norbert Domján",
+    "en": "The follow-up to Runnerman 2026: the runner dashes through a city while you jump over obstacles with the space bar and collect all the diamonds. There are 20 levels and three lives.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. On-screen text in Hungarian. Before the start a menu asks for the starting level and the trainer options infinite lives and invulnerability (I = yes, N = no).\n\nDesign: Norbert Domján"
+  },
+  "images": {
+    "ss": "images/b2/b2af2b307c02787aabc592f12f2c22a63256f44b.png",
+    "sstitle": "images/17/17de88ea08ee95a686693b3a5afefc84a30dc8b8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

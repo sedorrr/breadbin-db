@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "fa249894384123dcd41f8c21189732309803c73e",
+  "md5": "6c4f9c70131c8a05e86715025f4e204b",
+  "crc32": "0c2d7339",
+  "size": 28437,
+  "format": "PRG",
+  "files": [
+    "Scroll Adventure (1989)(Muffbusters)[p].prg"
+  ],
+  "title": "Scroll Adventure",
+  "year": "1989",
+  "publisher": "Muffbusters",
+  "developer": "Mucsi",
+  "genres": [
+    "Abenteuer / Grafik",
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textabenteuer mit einfachen Bildern: Man beginnt vor einer hohen Stadtmauer, durchsucht Wüste und Stadt und kann höchstens sechs Gegenstände tragen. Die Eingabe erfolgt mit kurzen englischen Befehlen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung vom C64 aus der Reihe Mountain Valley Adventures.\n\nUmsetzung: Mucsi",
+  "texts": {
+    "de": "Textabenteuer mit einfachen Bildern: Man beginnt vor einer hohen Stadtmauer, durchsucht Wüste und Stadt und kann höchstens sechs Gegenstände tragen. Die Eingabe erfolgt mit kurzen englischen Befehlen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung vom C64 aus der Reihe Mountain Valley Adventures.\n\nUmsetzung: Mucsi",
+    "en": "A text adventure with simple pictures: you start outside a high city wall, search the desert and the city and can carry up to six items. You type short commands in English.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Converted from the C64, part of the Mountain Valley Adventures series.\n\nConversion: Mucsi"
+  },
+  "images": {
+    "ss": "images/0a/0aa91a15d2d76a9be6f41aabc6aa039cfcd300ef.png",
+    "sstitle": "images/06/0601d238d3b7bf8577760616bd672f1ee7def278.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

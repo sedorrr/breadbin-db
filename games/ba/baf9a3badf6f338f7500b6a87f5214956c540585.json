@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "baf9a3badf6f338f7500b6a87f5214956c540585",
+  "md5": "4cce24e1bbca5f4f2127fb66ae9131cd",
+  "crc32": "b53d28b8",
+  "size": 29200,
+  "format": "PRG",
+  "files": [
+    "Puzzle 4 (19xx)(Scorpions)(PD).prg"
+  ],
+  "title": "Puzzle 4",
+  "year": "1995",
+  "publisher": "Scorpions",
+  "developer": "Skoro, Reddi",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Links steht eine Figur zwischen Kugeln, rechts ist die gewünschte Anordnung zu sehen. Man schiebt die Kugeln umher, bis beide Felder übereinstimmen; Zeit und Leben sind begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette.\n\nCode: Skoro, Reddi · Grafik: Sharp",
+  "texts": {
+    "de": "Links steht eine Figur zwischen Kugeln, rechts ist die gewünschte Anordnung zu sehen. Man schiebt die Kugeln umher, bis beide Felder übereinstimmen; Zeit und Leben sind begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette.\n\nCode: Skoro, Reddi · Grafik: Sharp",
+    "en": "On the left a figure stands among balls, on the right you see the arrangement to be made. You push the balls around until both boards match; time and lives are limited.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only, disk only.\n\nCode: Skoro, Reddi · Graphics: Sharp"
+  },
+  "images": {
+    "ss": "images/7e/7e55a654aa13980a660afc8bf06968c3b33043bc.png",
+    "sstitle": "images/c4/c4a65ebb12f96473e861b9d8977e31af6f11991e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4ead6b3c14d556ca12274c57775a286f45f29b35",
+  "md5": "6abbad7cc30e179701b1dcf86546d10e",
+  "crc32": "3cbed205",
+  "size": 6572,
+  "format": "PRG",
+  "files": [
+    "hellgate.prg"
+  ],
+  "title": "Hellgate",
+  "year": "1987",
+  "publisher": "Ariolasoft",
+  "developer": "Jeff Minter (Llamasoft)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Man steuert vier Geschütze an den Rändern des Bildschirms gleichzeitig und wehrt Angreifer in der Mitte ab. Unvorsichtige Schüsse können die eigenen Geschütze treffen.\n\nFür den C16 mit 16 KB, nur PAL. Nur auf einer Sammlung erschienen.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Man steuert vier Geschütze an den Rändern des Bildschirms gleichzeitig und wehrt Angreifer in der Mitte ab. Unvorsichtige Schüsse können die eigenen Geschütze treffen.\n\nFür den C16 mit 16 KB, nur PAL. Nur auf einer Sammlung erschienen.\n\nCode: Jeff Minter",
+    "en": "You control four guns at the edges of the screen at the same time and fend off attackers in the middle. Careless shots can hit your own guns.\n\nFor the C16 with 16 KB, PAL only. Only released on a compilation.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/12/1274c721c93de0ceae65ba3c501a4994d2bffc0d.png",
+    "sstitle": "images/ac/acfc677822c51d93b22433004f3ee186fe62dabd.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0ff64ba23312c8e274cd156d33e5b96cb23dc976",
+  "md5": "2364a84df5b7e9a40abdd7fff0a6e283",
+  "crc32": "172eb3a7",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "pub_team_manager_16.d64"
+  ],
+  "title": "Pub Team Manager 16",
+  "year": "2026",
+  "publisher": "8BitSquad",
+  "developer": "Daz Edwards",
+  "genres": [
+    "Strategie",
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Eigens für den C16 mit 16 KB geschriebener Fußballmanager: Auch hier betreut man eine Kneipenmannschaft, stellt sie auf, verwaltet das Geld und spielt eine Saison.\n\nFür den C16 mit 16 KB, PAL und NTSC, nur auf Diskette. BASIC-Programm.\n\nCode: Daz Edwards",
+  "texts": {
+    "de": "Eigens für den C16 mit 16 KB geschriebener Fußballmanager: Auch hier betreut man eine Kneipenmannschaft, stellt sie auf, verwaltet das Geld und spielt eine Saison.\n\nFür den C16 mit 16 KB, PAL und NTSC, nur auf Diskette. BASIC-Programm.\n\nCode: Daz Edwards",
+    "en": "A football management game written specially for the 16 KB C16: again you look after a pub team, pick the side, manage the money and play a season.\n\nFor the C16 with 16 KB, PAL and NTSC, disk only. A BASIC program.\n\nCode: Daz Edwards"
+  },
+  "images": {
+    "ss": "images/dc/dce446f665b9aacb56e8fb61541ac249cb55bcbb.png",
+    "sstitle": "images/c8/c866700d5ad5426ef2cf892aa9ae82845a77b651.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

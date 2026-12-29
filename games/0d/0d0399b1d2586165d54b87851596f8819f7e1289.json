@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "0d0399b1d2586165d54b87851596f8819f7e1289",
+  "md5": "7e4fec5adf5b07c2a67120119e47d69a",
+  "crc32": "7f0f2226",
+  "size": 21096,
+  "format": "PRG",
+  "files": [
+    "Pince, A (1988)(Angyal Jozsef)(hu).prg"
+  ],
+  "title": "A Pince",
+  "year": "1988",
+  "developer": "József Angyal",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Ungarisches Textabenteuer: Ein Mann namens John soll aus einem weitläufigen Keller 100000 Dollar zusammentragen. Man geht nach Himmelsrichtungen, untersucht die Gänge und achtet auf Einsturzgefahr und Minen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Ungarische Texte. Der Titel bedeutet der Keller.\n\nCode: József Angyal",
+  "texts": {
+    "de": "Ungarisches Textabenteuer: Ein Mann namens John soll aus einem weitläufigen Keller 100000 Dollar zusammentragen. Man geht nach Himmelsrichtungen, untersucht die Gänge und achtet auf Einsturzgefahr und Minen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Ungarische Texte. Der Titel bedeutet der Keller.\n\nCode: József Angyal",
+    "en": "A Hungarian text adventure: a man called John has to gather 100,000 dollars in a sprawling cellar. You move by compass directions, examine the passages and watch out for cave-ins and mines.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in Hungarian. The title means the cellar.\n\nCode: József Angyal"
+  },
+  "images": {
+    "ss": "images/35/354df7ec6e3f52722f9de0b6555667a282960f74.png",
+    "sstitle": "images/99/997ec81c0c7902ac141d3592c9a067d48da77d06.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "82acad89e840b30947d3c1b0e575f48a5b80eea9",
+  "md5": "82983c2dce8ec86f38ec618b62cc3db7",
+  "crc32": "af2ef676",
+  "size": 4198,
+  "format": "PRG",
+  "files": [
+    "Affenwurf (1986-06)(Compute Mit)(DE).prg"
+  ],
+  "title": "Affenwurf",
+  "year": "1986",
+  "publisher": "Tronic-Verlag",
+  "developer": "Andreas Polefka",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "In einem Käfig turnen Affen herum, und unten steht der Spieler. Man läuft nach links und rechts und wirft im richtigen Moment, um die Affen zu treffen, ehe die Leben aufgebraucht sind.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Deutsche Texte.\n\nCode: Andreas Polefka",
+  "texts": {
+    "de": "In einem Käfig turnen Affen herum, und unten steht der Spieler. Man läuft nach links und rechts und wirft im richtigen Moment, um die Affen zu treffen, ehe die Leben aufgebraucht sind.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Deutsche Texte.\n\nCode: Andreas Polefka",
+    "en": "Monkeys swing about in a cage and the player stands below. You run left and right and throw at the right moment to hit the monkeys before your lives run out.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the German magazine “Compute mit”. Text in German.\n\nCode: Andreas Polefka"
+  },
+  "images": {
+    "ss": "images/67/6725c2a4e4aeb33f2c02d28da8f47529f8c21cdf.png",
+    "sstitle": "images/6f/6f21563d1b772fab904b826a2c3b5bf437b613c8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

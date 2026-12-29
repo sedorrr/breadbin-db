@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "9b8d7119d790d65bc6ae029121f6449b22a3c91a",
+  "md5": "951a09353d96599f5eb7091494a88d92",
+  "crc32": "aff26396",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "no_homework.d64"
+  ],
+  "title": "No Homework",
+  "year": "2026",
+  "developer": "Snoopy",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Kurzes Textadventure in den 1980er-Jahren: Statt Hausaufgaben zu machen, sucht man zwei Spieldisketten, die die Mutter versteckt hat. Befehle gibt man auf Englisch ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Läuft mit dem Interpreter Ozmoo.\n\nEntwurf und Code: Snoopy",
+  "texts": {
+    "de": "Kurzes Textadventure in den 1980er-Jahren: Statt Hausaufgaben zu machen, sucht man zwei Spieldisketten, die die Mutter versteckt hat. Befehle gibt man auf Englisch ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Läuft mit dem Interpreter Ozmoo.\n\nEntwurf und Code: Snoopy",
+    "en": "A short text adventure set in the 1980s: instead of doing homework, you look for two game disks that your mum has hidden.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Runs with the Ozmoo interpreter.\n\nDesign and code: Snoopy"
+  },
+  "images": {
+    "ss": "images/b5/b5445f9cdc4b2c1e204e950fd20b393985946c14.png",
+    "sstitle": "images/48/4898acb6c9b5aed8416d2776db521b1f5a2e7134.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f22414d4f33bf56c275a2e2d1a126463b89b0b79",
+  "md5": "2330b0f30a769bd0890883d3d0a6123c",
+  "crc32": "6ee46e7c",
+  "size": 148245,
+  "format": "TAP",
+  "files": [
+    "Las Vegas (1984)(Anirog).tap"
+  ],
+  "title": "Las Vegas",
+  "year": "1984",
+  "publisher": "Anirog",
+  "developer": "Gary Mycroft",
+  "genres": [
+    "Gelegenheitsspiel"
+  ],
+  "players": "1",
+  "synopsis": "Spielautomat mit vier Walzen: Man setzt Geld, lässt die Walzen laufen, hält einzelne fest und versucht, passende Früchte in eine Reihe zu bekommen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Gary Mycroft",
+  "texts": {
+    "de": "Spielautomat mit vier Walzen: Man setzt Geld, lässt die Walzen laufen, hält einzelne fest und versucht, passende Früchte in eine Reihe zu bekommen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Gary Mycroft",
+    "en": "A fruit machine with reels: you stake money, spin, hold individual reels and try to line up matching fruit.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Gary Mycroft"
+  },
+  "images": {
+    "ss": "images/a7/a7a717812c142242a4f599c4d55b2250599f8078.png",
+    "sstitle": "images/b1/b11baed3e29d0ce0cac821c8a0f78f11f13fbacc.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

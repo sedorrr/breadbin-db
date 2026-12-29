@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "2177aac9ab75ba9522ac6b909c35ba3b411de80f",
+  "md5": "7d7b06dba81bdc72f429c16133baf12b",
+  "crc32": "5cef0065",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Spiky Harold (1986)(Firebird).prg"
+  ],
+  "title": "Spiky Harold",
+  "year": "1986",
+  "publisher": "Firebird",
+  "developer": "Simon Sorsbie (Umsetzung); Original: Andrew Rogers",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Der Igel Harold frisst sich vor dem Winterschlaf satt. Er läuft und springt durch Garten und Höhlen, sammelt Futter ein und meidet Vögel, Insekten und andere Tiere. Zu Beginn hat er reichlich Leben, dafür kostet jede Berührung eines.\n\nFür PAL und NTSC; angezeigt werden Leben, gefundene Gegenstände und die Zeit.\n\nCode: Simon Sorsbie",
+  "texts": {
+    "de": "Der Igel Harold frisst sich vor dem Winterschlaf satt. Er läuft und springt durch Garten und Höhlen, sammelt Futter ein und meidet Vögel, Insekten und andere Tiere. Zu Beginn hat er reichlich Leben, dafür kostet jede Berührung eines.\n\nFür PAL und NTSC; angezeigt werden Leben, gefundene Gegenstände und die Zeit.\n\nCode: Simon Sorsbie",
+    "en": "Harold the hedgehog eats his fill before hibernating. He runs and jumps through garden and caves, collects food and avoids birds, insects and other animals. He starts with plenty of lives, but every touch costs one.\n\nFor PAL and NTSC; lives, items found and time are displayed.\n\nCode: Simon Sorsbie"
+  },
+  "images": {
+    "ss": "images/e7/e72afc146dc691b8184078d6034ee863de88cded.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

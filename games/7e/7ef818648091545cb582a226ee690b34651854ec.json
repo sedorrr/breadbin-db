@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "7ef818648091545cb582a226ee690b34651854ec",
+  "md5": "28aa7e48c49869fcfe950745062a041c",
+  "crc32": "bd268a8c",
+  "size": 30909,
+  "format": "PRG",
+  "files": [
+    "Sotet Mancs (1991)(-)[cr Black Sector][t +1 Black Sector][CD TBF].prg"
+  ],
+  "title": "Sötét Mancs",
+  "year": "1991",
+  "publisher": "Black Sector",
+  "developer": "Otto Software",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der Kater Dunkle Pfote will zurück zu seinem Besitzer. Der Weg führt durch zwei Stadtgebiete, zwei Pfade in der Wildnis und ein Schloss. In jedem Abschnitt stiehlt man sechs Gegenstände aus den Häusern und geht Hunden, Schlangen und Wachen aus dem Weg.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Im Vorspann „CD TBF“ eingeben; F3 startet das Spiel.",
+  "texts": {
+    "de": "Der Kater Dunkle Pfote will zurück zu seinem Besitzer. Der Weg führt durch zwei Stadtgebiete, zwei Pfade in der Wildnis und ein Schloss. In jedem Abschnitt stiehlt man sechs Gegenstände aus den Häusern und geht Hunden, Schlangen und Wachen aus dem Weg.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Im Vorspann „CD TBF“ eingeben; F3 startet das Spiel.",
+    "en": "Dark Paw the cat wants to get back to its owner. The way leads through two city areas, two paths in the wilderness and a castle. In each section you steal six objects from the houses and avoid dogs, snakes and guards.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Type “CD TBF” in the intro; F3 starts the game."
+  },
+  "images": {
+    "sstitle": "images/15/15e8c9f8bc80097cafbfa826dc7020c8c4ffd26d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

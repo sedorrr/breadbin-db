@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "558c80598502a1e247c99390bcd3152476bf160e",
+  "md5": "7d1f31bfa5a2197e42b77f5b7fe5c86d",
+  "crc32": "406df6a1",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "help!_ai_slop_has_possessed_my_plus4!.d64"
+  ],
+  "title": "Help! AI Slop Has Possessed My Plus/4!",
+  "year": "2026",
+  "publisher": "8BitSquad",
+  "developer": "Daz Edwards",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Parodie in Textform: Der eigene Plus/4 ist besessen, und man muss den TED-Chip retten. Man gibt Befehle auf Englisch ein, untersucht Dinge und löst Aufgaben.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette.",
+  "texts": {
+    "de": "Parodie in Textform: Der eigene Plus/4 ist besessen, und man muss den TED-Chip retten. Man gibt Befehle auf Englisch ein, untersucht Dinge und löst Aufgaben.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette.",
+    "en": "A parody in text form: your own Plus/4 is possessed and you have to save the TED chip. You type commands in English, examine things and solve tasks.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only."
+  },
+  "images": {
+    "ss": "images/a7/a70ec2a6b9f67a7d2315a0ea74213982f9276dd8.png",
+    "sstitle": "images/0a/0a5ebc476a87ef7883e39e91d06a2e7e277162c6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

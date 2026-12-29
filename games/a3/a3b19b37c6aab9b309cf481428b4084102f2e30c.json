@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "a3b19b37c6aab9b309cf481428b4084102f2e30c",
+  "md5": "01eab83fcd2d7bdf5b382e4e3eb78a7e",
+  "crc32": "4b1a33b5",
+  "size": 325852,
+  "format": "TAP",
+  "files": [
+    "Pharaohs Tomb (19xx)(-).tap"
+  ],
+  "title": "Pharaoh's Tomb",
+  "year": "1986",
+  "publisher": "Magnificent 7 Software",
+  "developer": "Magnificent 7 Software",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Man erkundet das Grab eines Pharaos, sammelt Schätze und Schlüssel und weicht Wächtern und Fallen aus.\n\nFür den C16 mit 16 KB, nur PAL. Erschien zuerst für den VC-20.",
+  "texts": {
+    "de": "Man erkundet das Grab eines Pharaos, sammelt Schätze und Schlüssel und weicht Wächtern und Fallen aus.\n\nFür den C16 mit 16 KB, nur PAL. Erschien zuerst für den VC-20.",
+    "en": "You explore a pharaoh's tomb, collect treasure and keys and avoid guardians and traps.\n\nFor the C16 with 16 KB, PAL only. First released for the VIC-20."
+  },
+  "images": {
+    "ss": "images/99/99a2984e3824aa28d7cfd9a6a9922e9441b26866.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

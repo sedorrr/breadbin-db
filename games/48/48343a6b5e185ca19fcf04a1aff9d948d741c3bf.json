@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "48343a6b5e185ca19fcf04a1aff9d948d741c3bf",
+  "md5": "9c562f40b140b22fa657b00c2982f05b",
+  "crc32": "b4e9621b",
+  "size": 11264,
+  "format": "PRG",
+  "files": [
+    "Saloon Shootout (1987)(-)(PD).prg"
+  ],
+  "title": "Saloon Shootout",
+  "year": "1986",
+  "publisher": "ABC Publishing",
+  "developer": "David Hensley Jr., Kevin Mykytyn",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Schießübung im Saloon: Auf Regalen stehen Bierkrüge, dahinter liegen Fenster, und auf dem Klavier erscheinen Spielkarten. Man zielt mit einem Pfeil und muss mit den Patronen und der Zeit auskommen; links steht, welche Karte gerade zählt.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift Compute!'s Gazette; die PAL-Anpassung stammt von Aldo.\n\nCode: David Hensley Jr., Kevin Mykytyn",
+  "texts": {
+    "de": "Schießübung im Saloon: Auf Regalen stehen Bierkrüge, dahinter liegen Fenster, und auf dem Klavier erscheinen Spielkarten. Man zielt mit einem Pfeil und muss mit den Patronen und der Zeit auskommen; links steht, welche Karte gerade zählt.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift Compute!'s Gazette; die PAL-Anpassung stammt von Aldo.\n\nCode: David Hensley Jr., Kevin Mykytyn",
+    "en": "Target practice in the saloon: beer mugs stand on shelves, there are windows behind them, and playing cards appear on the piano. You aim with an arrow and have to make do with the bullets and the time; the card that currently counts is shown on the left.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the magazine Compute!'s Gazette; the PAL adaptation is by Aldo.\n\nCode: David Hensley Jr., Kevin Mykytyn"
+  },
+  "images": {
+    "ss": "images/2a/2abf141ed17ed7807abf2a46e187fe4319260fc3.png",
+    "sstitle": "images/1c/1cb79cfdde3bbd7121ec9cc3bf3bc2c81efad60b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

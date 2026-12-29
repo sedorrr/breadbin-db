@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2d2edca223227192fde9c06793456815edf6af2d",
+  "md5": "0e43553dd68d42d531bfb4520620e21b",
+  "crc32": "694ac756",
+  "size": 45057,
+  "format": "PRG",
+  "files": [
+    "solfatara.prg"
+  ],
+  "title": "Solfatara",
+  "year": "2026",
+  "publisher": "Vilmos Molnár",
+  "developer": "Vilmos Molnár",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach Art von Scramble in einem Vulkan: Man fliegt durch sechs Zonen bis zur Caldera, wo ein Wächter den Kern bewacht. Feuer schießt und wirft zugleich eine Bombe. Der Rumpf erhitzt sich ständig; zum Abkühlen zerschießt man ein Kälteventil und fliegt durch die Wolke, bevor sie aufsteigt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nGestaltung: Vilmos Molnár",
+  "texts": {
+    "de": "Spiel nach Art von Scramble in einem Vulkan: Man fliegt durch sechs Zonen bis zur Caldera, wo ein Wächter den Kern bewacht. Feuer schießt und wirft zugleich eine Bombe. Der Rumpf erhitzt sich ständig; zum Abkühlen zerschießt man ein Kälteventil und fliegt durch die Wolke, bevor sie aufsteigt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nGestaltung: Vilmos Molnár",
+    "en": "A game in the style of Scramble set in a volcano: you fly through six zones to the caldera, where a guardian watches over the core. Fire shoots and drops a charge at the same time. The hull keeps heating up; to cool it you break a cryo valve and fly through the cloud before it rises.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nDesign: Vilmos Molnár"
+  },
+  "images": {
+    "ss": "images/8b/8bbec33a0bd5ff31286ea065f9f1b894bcb23fb2.png",
+    "sstitle": "images/d1/d177cd6e32a5ce828c62325b79fcaca5b3d1e8c2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

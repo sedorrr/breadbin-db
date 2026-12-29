@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "64a102747e3ee624fabb09418d6a748a7b43d02f",
+  "md5": "d48acfea7a291e9851b1184967d808c9",
+  "crc32": "ef59a427",
+  "size": 22784,
+  "format": "PRG",
+  "files": [
+    "Coloris (1992)(Genius)(PD).prg"
+  ],
+  "title": "Coloris",
+  "year": "1992",
+  "publisher": "Genius",
+  "developer": "Genius",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach Art von Columns: Säulen aus drei farbigen Steinen fallen herab. Man tauscht ihre Reihenfolge und bringt gleiche Farben in Reihen, damit sie verschwinden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Genius",
+  "texts": {
+    "de": "Spiel nach Art von Columns: Säulen aus drei farbigen Steinen fallen herab. Man tauscht ihre Reihenfolge und bringt gleiche Farben in Reihen, damit sie verschwinden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Genius",
+    "en": "A game in the style of Columns: columns of three coloured stones fall down. You change their order and line up matching colours so that they disappear.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Genius"
+  },
+  "images": {
+    "sstitle": "images/16/1619d5be37f9a4bacd8d2eec429a10cfb3707b33.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

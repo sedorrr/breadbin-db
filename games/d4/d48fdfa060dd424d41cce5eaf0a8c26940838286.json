@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d48fdfa060dd424d41cce5eaf0a8c26940838286",
+  "md5": "f925276210f5dfb19fcf2f71f4077b60",
+  "crc32": "87d30658",
+  "size": 6851,
+  "format": "PRG",
+  "files": [
+    "Diabolo (1985)(Engel, Jens).prg"
+  ],
+  "title": "Diabolo",
+  "year": "1985",
+  "publisher": "Markt & Technik",
+  "developer": "Jens Engel",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem fernen Planeten haben Roboter die Macht übernommen. Man schießt sie ab, wobei gefangene Menschen freikommen, die man retten muss, bevor der nächste Roboter explodiert. Wird die eigene Basis getroffen, ist ein Leben verloren.\n\nFür den C16 mit 16 KB, nur PAL. Enthält einen Editor für die Bildschirme.\n\nCode: Jens Engel",
+  "texts": {
+    "de": "Auf einem fernen Planeten haben Roboter die Macht übernommen. Man schießt sie ab, wobei gefangene Menschen freikommen, die man retten muss, bevor der nächste Roboter explodiert. Wird die eigene Basis getroffen, ist ein Leben verloren.\n\nFür den C16 mit 16 KB, nur PAL. Enthält einen Editor für die Bildschirme.\n\nCode: Jens Engel",
+    "en": "On a distant planet robots have seized power. You shoot them, which releases captured humans who must be saved before another robot explodes. If your own base is hit, a life is lost.\n\nFor the C16 with 16 KB, PAL only. Includes a screen editor.\n\nCode: Jens Engel"
+  },
+  "images": {
+    "ss": "images/ca/caf118b94c50647898dc18e62907440fa11a7662.png",
+    "sstitle": "images/31/310b899c615c69d5e699f88804d4f195c78df9f8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

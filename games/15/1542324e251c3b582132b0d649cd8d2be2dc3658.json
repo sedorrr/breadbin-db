@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1542324e251c3b582132b0d649cd8d2be2dc3658",
+  "md5": "c65a0eebd206c9c2c1108de241248cc0",
+  "crc32": "e4f9e980",
+  "size": 32142,
+  "format": "PRG",
+  "files": [
+    "pyjamarama.prg"
+  ],
+  "title": "Pyjamarama",
+  "year": "2026",
+  "publisher": "Proky",
+  "developer": "Proky; Original: Mikro-Gen",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Wally Week träumt und muss im Traum seinen Wecker aufziehen, um rechtzeitig wach zu werden. Man läuft durch sein Haus, trägt höchstens zwei Gegenstände und findet heraus, wozu sie gut sind.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung des ZX-Spectrum-Spiels, zweiter Teil der Wally-Reihe.\n\nUmsetzung: Proky",
+  "texts": {
+    "de": "Wally Week träumt und muss im Traum seinen Wecker aufziehen, um rechtzeitig wach zu werden. Man läuft durch sein Haus, trägt höchstens zwei Gegenstände und findet heraus, wozu sie gut sind.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung des ZX-Spectrum-Spiels, zweiter Teil der Wally-Reihe.\n\nUmsetzung: Proky",
+    "en": "Wally Week is dreaming and has to wind up his alarm clock in the dream to wake up in time. You walk through his house, carry no more than two objects and find out what they are good for.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion of the ZX Spectrum game, the second part of the Wally series.\n\nConversion: Proky"
+  },
+  "images": {
+    "sstitle": "images/40/40ef9e9b4439296c8d694b73c4c14f4a9f39bc74.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

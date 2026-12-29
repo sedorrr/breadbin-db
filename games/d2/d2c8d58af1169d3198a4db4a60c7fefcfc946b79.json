@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d2c8d58af1169d3198a4db4a60c7fefcfc946b79",
+  "md5": "5e20a53016a1719e21dfb5b5f034edcb",
+  "crc32": "d942c4a1",
+  "size": 12287,
+  "format": "PRG",
+  "files": [
+    "Tycoon Tex (1985)(Gremlin Graphics)[cr Illegal Alien].prg"
+  ],
+  "title": "Tycoon Tex",
+  "year": "1985",
+  "publisher": "Gremlin Graphics",
+  "developer": "Micro Projects (Anthony J. Clarke)",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Tex ist im Ölfeld unterwegs: Vor einer Kulisse aus Bohrtürmen läuft er am unteren Bildrand entlang und weicht Hindernissen und Lücken im Boden aus. Oben stehen der Öldruck und der Anteil, der vom Abschnitt schon geschafft ist.\n\nFür PAL-Geräte. Im Menü lassen sich Schwierigkeit, Zahl der Leben und Ton einstellen und eine Demo ansehen; Esc beendet das laufende Spiel, die Leertaste hält es an. Neben der Kassettenfassung liegen gecrackte Dateien vor, eine davon mit Trainer (+1).\n\nCode: Anthony J. Clarke · Grafik: Matthew Clarke",
+  "texts": {
+    "de": "Tex ist im Ölfeld unterwegs: Vor einer Kulisse aus Bohrtürmen läuft er am unteren Bildrand entlang und weicht Hindernissen und Lücken im Boden aus. Oben stehen der Öldruck und der Anteil, der vom Abschnitt schon geschafft ist.\n\nFür PAL-Geräte. Im Menü lassen sich Schwierigkeit, Zahl der Leben und Ton einstellen und eine Demo ansehen; Esc beendet das laufende Spiel, die Leertaste hält es an. Neben der Kassettenfassung liegen gecrackte Dateien vor, eine davon mit Trainer (+1).\n\nCode: Anthony J. Clarke · Grafik: Matthew Clarke",
+    "en": "Tex is out in the oil field: against a backdrop of derricks he runs along the bottom of the screen, avoiding obstacles and gaps in the ground. The oil pressure and the share of the section already completed are shown at the top.\n\nFor PAL machines. The menu sets difficulty, number of lives and sound and offers a demo; Esc quits the current game and the space bar pauses it. Besides the cassette version there are cracked files, one of them with a trainer (+1).\n\nCode: Anthony J. Clarke · Graphics: Matthew Clarke"
+  },
+  "images": {
+    "ss": "images/f3/f38506f956ee5c7c6ebd12f2317ae8bf584448d0.png",
+    "sstitle": "images/98/98fa5bf4c364126f97bb0d13f25284e7077b6ad0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

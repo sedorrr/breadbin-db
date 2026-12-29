@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "02a0bc746d268039a04cc80711e1ff4872ba6787",
+  "md5": "5d6936aae29799f10c6aa0912a6a39c8",
+  "crc32": "d38c50ce",
+  "size": 31200,
+  "format": "PRG",
+  "files": [
+    "Hunter (1993)(GOTU)(PD)[b].prg"
+  ],
+  "title": "Hunter",
+  "year": "1993",
+  "publisher": "Gods Of The Universe",
+  "developer": "Action",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraum-Schießspiel: Für jedes abgeschossene Schiff gibt es drei Punkte. Sind hundert erreicht, erscheint ein großer Gegner, der vierzig Treffer aushält.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische und englische Texte.\n\nCode: Action · Grafik: Harry",
+  "texts": {
+    "de": "Weltraum-Schießspiel: Für jedes abgeschossene Schiff gibt es drei Punkte. Sind hundert erreicht, erscheint ein großer Gegner, der vierzig Treffer aushält.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische und englische Texte.\n\nCode: Action · Grafik: Harry",
+    "en": "A space shooter: every ship shot down scores three points. Once a hundred is reached, a large enemy appears that takes forty hits.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian and English.\n\nCode: Action · Graphics: Harry"
+  },
+  "images": {
+    "ss": "images/2a/2a5bab058668f90598cb7303c58b1362ba9b1f96.png",
+    "sstitle": "images/35/358a6fe55852b347c893134ed41fd1fc1cc166a1.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

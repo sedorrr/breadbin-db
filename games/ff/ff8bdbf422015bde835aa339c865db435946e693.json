@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ff8bdbf422015bde835aa339c865db435946e693",
+  "md5": "e395e99fa1027f79b7ebd4f1fa4dae3f",
+  "crc32": "4d01ec90",
+  "size": 20869,
+  "format": "PRG",
+  "files": [
+    "Taskforce (1989)(Players)[cr Obelix].prg"
+  ],
+  "title": "Taskforce",
+  "year": "1989",
+  "publisher": "Players",
+  "developer": "Darron M. Broad",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Raketenrucksack fliegt ein Soldat durch verwinkelte Höhlen und Anlagen. Man gibt Schub, weicht Wänden aus, schießt auf Stellungen und Gegner und wählt zwischen mehreren Waffen.\n\nFür den C16 mit 16 KB, nur PAL. Titelbild nennt Phillip Ruston, Autor der C64-Fassung.\n\nCode: D. M. Broad · Grafik: P. Ruston",
+  "texts": {
+    "de": "Mit einem Raketenrucksack fliegt ein Soldat durch verwinkelte Höhlen und Anlagen. Man gibt Schub, weicht Wänden aus, schießt auf Stellungen und Gegner und wählt zwischen mehreren Waffen.\n\nFür den C16 mit 16 KB, nur PAL. Titelbild nennt Phillip Ruston, Autor der C64-Fassung.\n\nCode: D. M. Broad · Grafik: P. Ruston",
+    "en": "A soldier with a rocket pack flies through winding caves and installations. You apply thrust, avoid the walls, shoot at emplacements and enemies and choose between several weapons.\n\nFor the C16 with 16 KB, PAL only. The title screen credits Phillip Ruston, author of the C64 version.\n\nCode: D. M. Broad · Graphics: P. Ruston"
+  },
+  "images": {
+    "ss": "images/18/18a0ff8fa24be94ba777b8cd27ec0ea9e5967639.png",
+    "sstitle": "images/37/371958f937cd889036bd0968de54fced662dd20f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "e2cd08b317b73029a2173d56ff52f3429e556f4e",
+  "md5": "37ed2981d8286aa14f8f5bf42bb2aef0",
+  "crc32": "b1b8663c",
+  "size": 12225,
+  "format": "PRG",
+  "files": [
+    "savage_island_16_part_one_rework.prg"
+  ],
+  "title": "Savage Island 16 Part One Rework",
+  "year": "2026",
+  "developer": "MCG (Bearbeitung); Original: Scott Adams",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure von Scott Adams: Man beginnt am Strand einer wilden Insel mit Dschungel, Steinkopf und erloschenem Vulkan, nur mit einer Uhr ausgerüstet, die die Schritte zählt. Befehle gibt man als Verb und Hauptwort auf Englisch ein.\n\nFür den C16 mit 16 KB, PAL und NTSC. Überarbeitete Fassung des C16-Spiels mit verbesserten Texten und Speichern auf Diskette.\n\nBearbeitung: MCG",
+  "texts": {
+    "de": "Textadventure von Scott Adams: Man beginnt am Strand einer wilden Insel mit Dschungel, Steinkopf und erloschenem Vulkan, nur mit einer Uhr ausgerüstet, die die Schritte zählt. Befehle gibt man als Verb und Hauptwort auf Englisch ein.\n\nFür den C16 mit 16 KB, PAL und NTSC. Überarbeitete Fassung des C16-Spiels mit verbesserten Texten und Speichern auf Diskette.\n\nBearbeitung: MCG",
+    "en": "A text adventure by Scott Adams: you begin on the beach of a wild island with a jungle, a stone head and an extinct volcano, equipped only with a watch that counts your steps. Commands are entered as a verb and a noun.\n\nFor the C16 with 16 KB, PAL and NTSC. A reworked version of the C16 game with improved text and saving to disk.\n\nEdited by: MCG"
+  },
+  "images": {
+    "ss": "images/e2/e214ed0af637d979e32c0a57c358eeb038b93161.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

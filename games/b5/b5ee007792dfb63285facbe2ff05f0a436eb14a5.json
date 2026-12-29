@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "b5ee007792dfb63285facbe2ff05f0a436eb14a5",
+  "md5": "aa93220d2b4edcc11d6d98ae77167b1c",
+  "crc32": "827844c0",
+  "size": 780,
+  "format": "PRG",
+  "files": [
+    "guess_the_number_pet.prg"
+  ],
+  "title": "Guess the Number",
+  "year": "2026",
+  "developer": "David H. Ahl (Original)",
+  "genres": [
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Das Programm denkt sich eine Zahl zwischen 1 und 100. Nach jedem Tipp erfährt man, ob die gesuchte Zahl größer oder kleiner ist.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm nach einem Listing für den Commodore PET.\n\nOriginal: David H. Ahl",
+  "texts": {
+    "de": "Das Programm denkt sich eine Zahl zwischen 1 und 100. Nach jedem Tipp erfährt man, ob die gesuchte Zahl größer oder kleiner ist.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm nach einem Listing für den Commodore PET.\n\nOriginal: David H. Ahl",
+    "en": "The program thinks of a number between 1 and 100. After each guess you are told whether it is higher or lower.\n\nFor the C16 with 16 KB, PAL and NTSC. A BASIC program based on a listing for the Commodore PET.\n\nOriginal: David H. Ahl"
+  },
+  "images": {
+    "ss": "images/6a/6a9e4112735e6ddb08aa222519d988ebe5693e72.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

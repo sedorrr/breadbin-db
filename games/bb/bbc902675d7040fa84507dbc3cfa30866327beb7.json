@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "bbc902675d7040fa84507dbc3cfa30866327beb7",
+  "md5": "141a27f5253a294b8d743e401616b419",
+  "crc32": "e1282477",
+  "size": 9850,
+  "format": "PRG",
+  "files": [
+    "Astroid Belt (1985)(Bug Byte)(GB)[SYS11739].prg"
+  ],
+  "title": "Asteroid Belt",
+  "year": "1985",
+  "publisher": "Bug-Byte",
+  "developer": "Lynne Gannon",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Man fliegt mit einem kleinen Raumschiff mitten durch einen Asteroidengürtel, weicht den treibenden Brocken aus und schießt sie ab. Schutzschilde helfen in brenzligen Lagen.\n\nFür den C16 mit 16 KB, nur PAL. Nur auf einer Sammlung erschienen.\n\nCode: Lynne Gannon",
+  "texts": {
+    "de": "Man fliegt mit einem kleinen Raumschiff mitten durch einen Asteroidengürtel, weicht den treibenden Brocken aus und schießt sie ab. Schutzschilde helfen in brenzligen Lagen.\n\nFür den C16 mit 16 KB, nur PAL. Nur auf einer Sammlung erschienen.\n\nCode: Lynne Gannon",
+    "en": "You fly a small spaceship right through an asteroid belt, dodge the drifting rocks and shoot them. Shields help in tight spots.\n\nFor the C16 with 16 KB, PAL only. Only released on a compilation.\n\nCode: Lynne Gannon"
+  },
+  "images": {
+    "ss": "images/ff/ff4a6c29ef761d2788f4c4d87dc5ac98e2539391.png",
+    "sstitle": "images/92/92a5cf50c4946e9c4f4c64f32446afb4bbc98737.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

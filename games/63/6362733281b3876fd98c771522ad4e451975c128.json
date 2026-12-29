@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6362733281b3876fd98c771522ad4e451975c128",
+  "md5": "a475c84971954f3e23402c833f71ac9e",
+  "crc32": "1b5d61c0",
+  "size": 121342,
+  "format": "TAP",
+  "files": [
+    "Zodiac (1985)(Anirog).tap"
+  ],
+  "title": "Zodiac",
+  "year": "1985",
+  "publisher": "Anirog",
+  "developer": "Robert Henderson",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Labyrinth mit fast 400 Bildschirmen nach dem Vorbild von Shamus: Man läuft durch die Räume, schießt auf Gegner und sammelt die zwölf Zeichen des Tierkreises.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nUmsetzung: Robert Henderson",
+  "texts": {
+    "de": "Labyrinth mit fast 400 Bildschirmen nach dem Vorbild von Shamus: Man läuft durch die Räume, schießt auf Gegner und sammelt die zwölf Zeichen des Tierkreises.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nUmsetzung: Robert Henderson",
+    "en": "A maze of nearly 400 screens modelled on Shamus: you move through the rooms, shoot at enemies and collect the twelve signs of the zodiac.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nConversion: Robert Henderson"
+  },
+  "images": {
+    "ss": "images/31/31995476600ac89111c3d6b1c065ddf14eae04f7.png",
+    "sstitle": "images/08/0862c6309a7e5ad80028757919f6ed3a85c742f7.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

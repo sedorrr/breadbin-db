@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9ab84981d8a309c526ba33c91125821554922468",
+  "md5": "71f78378cb78831af2287ccb43e38bd3",
+  "crc32": "cbe5d6a7",
+  "size": 24515,
+  "format": "PRG",
+  "files": [
+    "Trailblazer - The Megablazer (1991)(TCFS)(PD).prg"
+  ],
+  "title": "Megablazer",
+  "year": "1991",
+  "publisher": "TCFS",
+  "developer": "TCFS",
+  "genres": [
+    "Rennen",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach Art von Trailblazer: Ein Ball rollt über eine Bahn aus Kacheln in die Tiefe. Man lenkt ihn an Löchern vorbei oder überspringt sie; die Zahl der Sprünge ist begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+  "texts": {
+    "de": "Spiel nach Art von Trailblazer: Ein Ball rollt über eine Bahn aus Kacheln in die Tiefe. Man lenkt ihn an Löchern vorbei oder überspringt sie; die Zahl der Sprünge ist begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+    "en": "A game in the style of Trailblazer: a ball rolls into the distance along a track of tiles. You steer it past holes or jump over them; the number of jumps is limited.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: TCFS"
+  },
+  "images": {
+    "ss": "images/9c/9cbaf426bf9bd8dfebdcd2957246bf8b066d1482.png",
+    "sstitle": "images/93/930ea96e2abe3430453ca5a9fc933dfc4da0c459.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

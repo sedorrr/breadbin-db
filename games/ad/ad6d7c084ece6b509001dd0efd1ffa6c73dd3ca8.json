@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ad6d7c084ece6b509001dd0efd1ffa6c73dd3ca8",
+  "md5": "1bfab79038f253bf8051d8a41a41a1d2",
+  "crc32": "2c6ae504",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Berks (1985)(CRL Group).prg"
+  ],
+  "title": "Berks",
+  "year": "1985",
+  "publisher": "CRL Group",
+  "developer": "Jon Williams",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "In einer umrandeten Arena schießt man auf die „Berks“, die sich zwischen Mauerstücken bewegen; oben steht, wie viele noch übrig sind. Eine Energieleiste am unteren Rand nimmt im Lauf des Spiels ab. Der Schwierigkeitsgrad ist vor dem Start wählbar.\n\nFür PAL und NTSC. Gesteuert wird mit Joystick in Anschluss 2 oder Tastatur. Mit „Major Blink“ und „Berks III“ folgten weitere Teile.\n\nCode: Jon Williams",
+  "texts": {
+    "de": "In einer umrandeten Arena schießt man auf die „Berks“, die sich zwischen Mauerstücken bewegen; oben steht, wie viele noch übrig sind. Eine Energieleiste am unteren Rand nimmt im Lauf des Spiels ab. Der Schwierigkeitsgrad ist vor dem Start wählbar.\n\nFür PAL und NTSC. Gesteuert wird mit Joystick in Anschluss 2 oder Tastatur. Mit „Major Blink“ und „Berks III“ folgten weitere Teile.\n\nCode: Jon Williams",
+    "en": "In a bordered arena you shoot at the \"Berks\" moving between pieces of wall; the number left is shown at the top. An energy bar at the bottom runs down during play. The skill level can be chosen before starting.\n\nFor PAL and NTSC. Controlled by joystick in port 2 or keyboard. It was followed by \"Major Blink\" and \"Berks III\".\n\nCode: Jon Williams"
+  },
+  "images": {
+    "ss": "images/8b/8b4705bc7c576790fc0f340c6692ec97dfa35f51.png",
+    "sstitle": "images/bc/bc1af4fc5a48d504ac8722e4a131c71d9b08ed0f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

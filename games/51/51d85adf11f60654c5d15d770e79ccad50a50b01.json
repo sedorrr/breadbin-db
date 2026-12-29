@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "51d85adf11f60654c5d15d770e79ccad50a50b01",
+  "md5": "4d38dbcb7acc68efd2059b79f5f17109",
+  "crc32": "a7af733a",
+  "size": 60414,
+  "format": "PRG",
+  "files": [
+    "rally-x.prg"
+  ],
+  "title": "Rally-X",
+  "year": "2026",
+  "developer": "Original: Namco",
+  "genres": [
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automatenspiels von 1980: Mit dem blauen Wagen fährt man durch ein Straßenlabyrinth und sammelt zehn Flaggen ein, bevor der Treibstoff ausgeht. Roten Wagen und Felsen muss man ausweichen. Eine Karte am Rand zeigt, wo die Flaggen stehen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. F1 wechselt zwischen Tastatur und Joystick, F2 zwischen einem und zwei Spielern. Bei 20.000 Punkten gibt es einen zusätzlichen Wagen.",
+  "texts": {
+    "de": "Umsetzung des Automatenspiels von 1980: Mit dem blauen Wagen fährt man durch ein Straßenlabyrinth und sammelt zehn Flaggen ein, bevor der Treibstoff ausgeht. Roten Wagen und Felsen muss man ausweichen. Eine Karte am Rand zeigt, wo die Flaggen stehen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. F1 wechselt zwischen Tastatur und Joystick, F2 zwischen einem und zwei Spielern. Bei 20.000 Punkten gibt es einen zusätzlichen Wagen.",
+    "en": "A conversion of the 1980 arcade game: you drive the blue car through a maze of roads and collect ten flags before the fuel runs out. Red cars and rocks have to be avoided. A map at the side shows where the flags are.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. F1 switches between keyboard and joystick, F2 between one and two players. A bonus car is awarded at 20,000 points."
+  },
+  "images": {
+    "ss": "images/09/092e1afd9889112642098e23679b836b390af390.png",
+    "sstitle": "images/74/74650c4607ae0e42bde05f556368056b776ba23d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

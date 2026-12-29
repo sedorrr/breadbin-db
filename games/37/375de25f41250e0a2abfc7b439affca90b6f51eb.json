@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "375de25f41250e0a2abfc7b439affca90b6f51eb",
+  "md5": "233e75d0bfb920b4d3d4d771d4fcfb5a",
+  "crc32": "e9dd5e04",
+  "size": 616170,
+  "format": "TAP",
+  "files": [
+    "Spore (1987)(Mastertronic).tap"
+  ],
+  "title": "Spore",
+  "year": "1987",
+  "publisher": "Mastertronic (Bulldog)",
+  "developer": "Jim Baguley",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Actionspiel in der Draufsicht nach Art von Gauntlet: Man läuft durch verzweigte Räume, schießt auf die Sporen und ihre Erzeuger und sucht den Ausgang. Ein eingebauter Editor erlaubt eigene Räume.\n\nFür den C16 mit 16 KB, nur PAL. Mit 16 KB hat das Spiel 10 Level, ab 32 KB 50. Joystick in Port 2. Nur als Kassettenabbild.\n\nCode: Jim Baguley",
+  "texts": {
+    "de": "Actionspiel in der Draufsicht nach Art von Gauntlet: Man läuft durch verzweigte Räume, schießt auf die Sporen und ihre Erzeuger und sucht den Ausgang. Ein eingebauter Editor erlaubt eigene Räume.\n\nFür den C16 mit 16 KB, nur PAL. Mit 16 KB hat das Spiel 10 Level, ab 32 KB 50. Joystick in Port 2. Nur als Kassettenabbild.\n\nCode: Jim Baguley",
+    "en": "A top-down action game in the style of Gauntlet: you move through branching rooms, shoot at the spores and their generators and look for the exit. A built-in editor lets you design your own screens.\n\nFor the C16 with 16 KB, PAL only. With 16 KB the game has 10 levels, with 32 KB or more 50. Joystick in port 2. Tape image only.\n\nCode: Jim Baguley"
+  },
+  "images": {
+    "sstitle": "images/8d/8dcf6e38cba0fcdce72cd73734625ee66540a919.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

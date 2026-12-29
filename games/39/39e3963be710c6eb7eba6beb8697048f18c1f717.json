@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "39e3963be710c6eb7eba6beb8697048f18c1f717",
+  "md5": "e5c14c255e428bcd8dd11c33abc8b376",
+  "crc32": "2f12401d",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Rig Attack (1984)(Tynesoft Computer Software)(GB).prg"
+  ],
+  "title": "Rig Attack",
+  "year": "1984",
+  "publisher": "Tynesoft",
+  "developer": "Ian Davison",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Hubschrauber startet man von einer Bohrinsel, überwacht die umliegenden Plattformen und wehrt Angreifer ab. Zum Auftanken kehrt man zur Landefläche zurück.\n\nFür den C16 mit 16 KB, nur PAL. Erste Fassung nur für 16 KB; spätere laufen auch auf dem Plus/4.\n\nCode: Ian Davison",
+  "texts": {
+    "de": "Mit einem Hubschrauber startet man von einer Bohrinsel, überwacht die umliegenden Plattformen und wehrt Angreifer ab. Zum Auftanken kehrt man zur Landefläche zurück.\n\nFür den C16 mit 16 KB, nur PAL. Erste Fassung nur für 16 KB; spätere laufen auch auf dem Plus/4.\n\nCode: Ian Davison",
+    "en": "You take off from an oil rig in a helicopter, patrol the surrounding platforms and fend off attackers, returning to the pad to refuel.\n\nFor the C16 with 16 KB, PAL only. The first version works with 16 KB only; later ones also run on the Plus/4.\n\nCode: Ian Davison"
+  },
+  "images": {
+    "ss": "images/65/65d060601cf01928d0837057782dc1bb0678f13e.png",
+    "sstitle": "images/17/174fd348d1838f22653f3437e59def01b7ed59ab.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

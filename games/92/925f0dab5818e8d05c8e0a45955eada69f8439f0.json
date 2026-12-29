@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "925f0dab5818e8d05c8e0a45955eada69f8439f0",
+  "md5": "b085ce236ca1f89f80a6d3c15c4b3638",
+  "crc32": "88a2eb6c",
+  "size": 305452,
+  "format": "TAP",
+  "files": [
+    "Sea Strike (1985)(Razorsoft).tap"
+  ],
+  "title": "Sea Strike",
+  "year": "1985",
+  "publisher": "Razorsoft",
+  "developer": "Robert W. Kent",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Kampfflugzeug greift man über dem Meer Schiffe und Fluggeräte an. Die Anzeige am unteren Rand zeigt Leben, Radar, Munition und Treibstoff. Die Tasten lassen sich vor dem Start selbst belegen.\n\nFür den C16 mit 16 KB, nur PAL. Später von Paxman Promotions neu aufgelegt.\n\nCode: Robert W. Kent",
+  "texts": {
+    "de": "Mit einem Kampfflugzeug greift man über dem Meer Schiffe und Fluggeräte an. Die Anzeige am unteren Rand zeigt Leben, Radar, Munition und Treibstoff. Die Tasten lassen sich vor dem Start selbst belegen.\n\nFür den C16 mit 16 KB, nur PAL. Später von Paxman Promotions neu aufgelegt.\n\nCode: Robert W. Kent",
+    "en": "You attack ships and aircraft over the sea in a fighter plane. The panel at the bottom shows lives, radar, ammunition and fuel. The keys can be redefined before you start.\n\nFor the C16 with 16 KB, PAL only. Later re-released by Paxman Promotions.\n\nCode: Robert W. Kent"
+  },
+  "images": {
+    "ss": "images/9e/9eef008e6f19fb9054bb68168b08b3312d90da11.png",
+    "sstitle": "images/a1/a1d23bd338c4df7f53ae36df4c91d168dc4c2104.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

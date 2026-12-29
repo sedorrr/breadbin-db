@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "db5acf845712c3eba17892c2f645bd74fa316428",
+  "md5": "bc6d04afeeaeba77e47bfce78b7ef7e3",
+  "crc32": "6b3ba726",
+  "size": 22206,
+  "format": "PRG",
+  "files": [
+    "Wrath of Kahn, The (1987)(Robsoft Programming).prg"
+  ],
+  "title": "The Wrath of Kahn",
+  "year": "1987",
+  "publisher": "Robsoft",
+  "developer": "Michael Kaszubski",
+  "genres": [
+    "Abenteuer / Text",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Textabenteuer nach Star Trek II: Als Captain Kirk steht man auf der Brücke der beschädigten Enterprise und muss sie reparieren, bevor Kahn erneut angreift.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte.\n\nCode: Michael Kaszubski",
+  "texts": {
+    "de": "Textabenteuer nach Star Trek II: Als Captain Kirk steht man auf der Brücke der beschädigten Enterprise und muss sie reparieren, bevor Kahn erneut angreift.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte.\n\nCode: Michael Kaszubski",
+    "en": "A text adventure based on Star Trek II: as Captain Kirk you stand on the bridge of the damaged Enterprise and have to repair it before Kahn attacks again.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in English.\n\nCode: Michael Kaszubski"
+  },
+  "images": {
+    "ss": "images/3c/3c3256264b43395515d00516c7795310992b329f.png",
+    "sstitle": "images/8c/8c5621605fa3fc041b8faa5870f202929e4ce0e2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

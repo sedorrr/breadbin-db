@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "9b790fe378ed795a84deb910c8ff79598c4571f8",
+  "md5": "fe39ed3818fb2e0891914f63fff6f9c1",
+  "crc32": "d1080769",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Baby Berks (1985)(Williams, Jon).prg"
+  ],
+  "title": "Baby Berks",
+  "year": "1985",
+  "publisher": "CRL Group",
+  "developer": "Jon Williams",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Kleiner Bruder von Berks: In einem Raum mit Mauerstücken schießt man auf eine Schar von Berks und weicht ihnen aus, bis keiner mehr übrig ist. Die Schwierigkeit lässt sich vor dem Start wählen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Erschien auch als Listing zum Abtippen.\n\nCode: Jon Williams",
+  "texts": {
+    "de": "Kleiner Bruder von Berks: In einem Raum mit Mauerstücken schießt man auf eine Schar von Berks und weicht ihnen aus, bis keiner mehr übrig ist. Die Schwierigkeit lässt sich vor dem Start wählen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Erschien auch als Listing zum Abtippen.\n\nCode: Jon Williams",
+    "en": "The little brother of Berks: in a room with pieces of wall you shoot at a crowd of Berks and avoid them until none are left. The skill level can be chosen before the start.\n\nFor the C16 with 16 KB, PAL and NTSC. Also published as a type-in listing.\n\nCode: Jon Williams"
+  },
+  "images": {
+    "ss": "images/c5/c59d648ce860b8f36f8658af950c2a5fd0889f9e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

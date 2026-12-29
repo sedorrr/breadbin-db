@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "40db0979c750424afe6e190605d255a08b508f98",
+  "md5": "1724e5021abc6aec3d36901b40ede3a9",
+  "crc32": "f6585dd3",
+  "size": 155314,
+  "format": "TAP",
+  "files": [
+    "Exorcist,the (1984)(Commodore).tap"
+  ],
+  "title": "The Exorcist",
+  "year": "1984",
+  "publisher": "Commodore",
+  "developer": "Greg Duddle (Mr. Micro)",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Sparkie läuft durch dunkle Katakomben und beleuchtet dabei die Wände. Man sucht Schätze, die eine Karte der Gänge liefern, geht Geistern aus dem Weg und findet am Ende den bewachten Ausgang.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Greg Duddle · Musik: David Whittaker",
+  "texts": {
+    "de": "Sparkie läuft durch dunkle Katakomben und beleuchtet dabei die Wände. Man sucht Schätze, die eine Karte der Gänge liefern, geht Geistern aus dem Weg und findet am Ende den bewachten Ausgang.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Greg Duddle · Musik: David Whittaker",
+    "en": "Sparkie walks through dark catacombs, lighting up the walls as he goes. You look for treasures that provide a map of the passages, avoid ghosts and finally find the guarded exit.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: Greg Duddle · Music: David Whittaker"
+  },
+  "images": {
+    "sstitle": "images/06/06f1139d99b8c3f67a55c0b6437e1a321f9152e5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

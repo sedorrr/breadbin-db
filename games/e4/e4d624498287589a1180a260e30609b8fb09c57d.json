@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e4d624498287589a1180a260e30609b8fb09c57d",
+  "md5": "4d96c62b8194d0144b9180fe9d3310f2",
+  "crc32": "b1e910e6",
+  "size": 37356,
+  "format": "PRG",
+  "files": [
+    "donkey_kong.prg"
+  ],
+  "title": "Donkey Kong",
+  "year": "2025",
+  "publisher": "TCFS",
+  "developer": "TCFS; Original: Nintendo",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Donkey Kong hat Pauline auf ein Baugerüst verschleppt. Jumpman läuft über Träger, klettert Leitern hinauf und springt über rollende Fässer und Feuer, bis er oben ankommt. Mit dem Hammer lassen sich Hindernisse eine Zeit lang zerschlagen.\n\nUmsetzung des Automaten von 1981 für den Plus/4 mit 64 KB, für PAL und NTSC.\n\nCode: TCFS · Zusätzliche Grafik: Unreal, Chronos · Titelbild: Veto · Musik: Csabo",
+  "texts": {
+    "de": "Donkey Kong hat Pauline auf ein Baugerüst verschleppt. Jumpman läuft über Träger, klettert Leitern hinauf und springt über rollende Fässer und Feuer, bis er oben ankommt. Mit dem Hammer lassen sich Hindernisse eine Zeit lang zerschlagen.\n\nUmsetzung des Automaten von 1981 für den Plus/4 mit 64 KB, für PAL und NTSC.\n\nCode: TCFS · Zusätzliche Grafik: Unreal, Chronos · Titelbild: Veto · Musik: Csabo",
+    "en": "Donkey Kong has carried Pauline off to a construction site. Jumpman runs along girders, climbs ladders and jumps over rolling barrels and fire until he reaches the top. A hammer lets him smash obstacles for a while.\n\nConversion of the 1981 arcade machine for the Plus/4 with 64 KB, for PAL and NTSC.\n\nCode: TCFS · Additional graphics: Unreal, Chronos · Title picture: Veto · Music: Csabo"
+  },
+  "images": {
+    "ss": "images/9f/9f18f3dfd5acf92ed12ed1a9bc172af734d1f2eb.png",
+    "sstitle": "images/a1/a1973cbd6d5314badb13e204794967c1a1b65ce6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

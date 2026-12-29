@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "773f9a01df027d5e6aa1250821388dd75eb66790",
+  "md5": "dd8ee7b0dc895b856e5c7c6f6223f29c",
+  "crc32": "a3326467",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "sorcerer_infocom.d64"
+  ],
+  "title": "Sorcerer (Infocom)",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Steve Meretzky",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1984, der Fortsetzung von „Enchanter“. Belboz, der Leiter der Zaubererzunft, ist verschwunden. Man sucht ihn mit Hilfe von Zaubersprüchen und Zaubertränken und stößt dabei auf den Dämon Jeearr.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Steve Meretzky",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1984, der Fortsetzung von „Enchanter“. Belboz, der Leiter der Zaubererzunft, ist verschwunden. Man sucht ihn mit Hilfe von Zaubersprüchen und Zaubertränken und stößt dabei auf den Dämon Jeearr.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Steve Meretzky",
+    "en": "A conversion of Infocom's 1984 text adventure, the sequel to “Enchanter”. Belboz, the head of the Circle of Enchanters, has disappeared. You search for him with the help of spells and potions and come up against the demon Jeearr.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Steve Meretzky"
+  },
+  "images": {
+    "ss": "images/39/396d6805e8c081d11cfe6d7499a2ed53a78ce23e.png",
+    "sstitle": "images/02/02a273963ce616e94a5a94377b7fbd6e0d382d31.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9b5f0b81c2fea861f804272d7e762ed3bc7d8cc7",
+  "md5": "1be74e6d91c90822e64db64eeff3aac9",
+  "crc32": "32c4d6d1",
+  "size": 48880,
+  "format": "PRG",
+  "files": [
+    "Driller (1990)(Pigmy)(Plus4)[p].prg"
+  ],
+  "title": "Driller",
+  "year": "1990",
+  "publisher": "Pigmy",
+  "developer": "Pigmy; Original: Incentive",
+  "genres": [
+    "Abenteuer",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Erstes Freescape-Spiel: Auf dem Mond Mitral sammelt sich Gas, das bald explodiert. In dreidimensionaler Flächengrafik fährt man durch 18 Sektoren, sucht in jedem die richtige Stelle und setzt dort einen Bohrturm.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Eine Trainerfassung und eine überarbeitete Fassung sind vorhanden.\n\nUmsetzung: Pigmy",
+  "texts": {
+    "de": "Erstes Freescape-Spiel: Auf dem Mond Mitral sammelt sich Gas, das bald explodiert. In dreidimensionaler Flächengrafik fährt man durch 18 Sektoren, sucht in jedem die richtige Stelle und setzt dort einen Bohrturm.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Eine Trainerfassung und eine überarbeitete Fassung sind vorhanden.\n\nUmsetzung: Pigmy",
+    "en": "The first Freescape game: gas is building up on the moon Mitral and will soon explode. In solid three-dimensional graphics you travel through 18 sectors, look for the right spot in each and place a drilling rig there.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. A version with trainers and a revised version exist.\n\nConversion: Pigmy"
+  },
+  "images": {
+    "ss": "images/a4/a401dc53bc12dd84a6a825c7d86aa2b8ab9df429.png",
+    "sstitle": "images/3f/3fd6ceafba615a835c375f1399ec6062b5204628.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

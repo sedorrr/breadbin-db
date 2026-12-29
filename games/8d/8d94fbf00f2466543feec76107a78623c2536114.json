@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8d94fbf00f2466543feec76107a78623c2536114",
+  "md5": "a2e9e98cbba18123ab40f4777c035cfc",
+  "crc32": "f91a4e39",
+  "size": 7121,
+  "format": "PRG",
+  "files": [
+    "Helix (1988)(Falcon Software)(NTSC).prg"
+  ],
+  "title": "Helix",
+  "year": "1988",
+  "publisher": "Tronic-Verlag",
+  "developer": "Hakan Akbiyik",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Tetris-Variante zum Abtippen: Fallende Steine werden gedreht und zu vollen Reihen zusammengesetzt.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Hakan Akbiyik",
+  "texts": {
+    "de": "Tetris-Variante zum Abtippen: Fallende Steine werden gedreht und zu vollen Reihen zusammengesetzt.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Hakan Akbiyik",
+    "en": "A type-in Tetris variant: falling pieces are rotated and fitted into complete rows.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: Hakan Akbiyik"
+  },
+  "images": {
+    "ss": "images/39/397d0d84552c2f0ea17ff98da05ff7ead887a422.png",
+    "sstitle": "images/69/696fa4b003f143678a37194e48681647b16cc2e4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

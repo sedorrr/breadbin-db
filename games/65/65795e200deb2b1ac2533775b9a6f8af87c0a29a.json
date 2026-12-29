@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "65795e200deb2b1ac2533775b9a6f8af87c0a29a",
+  "md5": "f67624f2f9c888b4531f159b34ceef0f",
+  "crc32": "ab7d1f3d",
+  "size": 922317,
+  "format": "TAP",
+  "files": [
+    "ACE 2 (1987)(Cascade Games)(GB).tap"
+  ],
+  "title": "ACE 2",
+  "year": "1987",
+  "publisher": "Cascade Games",
+  "developer": "Ian Martin",
+  "genres": [
+    "Simulation",
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "Der Nachfolger von ACE stellt das Duell in den Mittelpunkt: Der Bildschirm ist waagerecht geteilt, jeder Pilot hat sein eigenes Cockpit. Zwei Spieler fliegen gegeneinander oder einer gegen den Computer. Vor dem Kampf stellt man unter anderem Szenario, Zahl der Flugzeuge und die nötigen Raketentreffer ein.\n\nFür PAL und NTSC. Die PRG-Datei ist eine gecrackte Fassung mit eigenem Vorspann.\n\nCode: Ian Martin · Grafik: Damon Redmond",
+  "texts": {
+    "de": "Der Nachfolger von ACE stellt das Duell in den Mittelpunkt: Der Bildschirm ist waagerecht geteilt, jeder Pilot hat sein eigenes Cockpit. Zwei Spieler fliegen gegeneinander oder einer gegen den Computer. Vor dem Kampf stellt man unter anderem Szenario, Zahl der Flugzeuge und die nötigen Raketentreffer ein.\n\nFür PAL und NTSC. Die PRG-Datei ist eine gecrackte Fassung mit eigenem Vorspann.\n\nCode: Ian Martin · Grafik: Damon Redmond",
+    "en": "The sequel to ACE puts the duel at its centre: the screen is split horizontally and each pilot has a cockpit of their own. Two players fly against each other, or one against the computer. Before the fight you set the scenario, the number of planes and the missile hits needed, among other things.\n\nFor PAL and NTSC. The PRG file is a cracked version with its own intro.\n\nCode: Ian Martin · Graphics: Damon Redmond"
+  },
+  "images": {
+    "ss": "images/ad/ad7c4b168a3827772c50ce79e90f9bd3d17363fd.png",
+    "sstitle": "images/cd/cd52753c3e37a2fd4b0fd7d2057c1de08ba7d67f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

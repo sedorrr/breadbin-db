@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d3423d93dc7d188ed2ff2d8b0521a30f57559cbe",
+  "md5": "d8057ab236d79821fe789646e7154122",
+  "crc32": "af95001b",
+  "size": 178772,
+  "format": "TAP",
+  "files": [
+    "Blagger (1985)(Alligata).tap"
+  ],
+  "title": "Blagger",
+  "year": "1985",
+  "publisher": "Alligata Software",
+  "developer": "Brandon James",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Einbrecher Roger sammelt in jedem Bildschirm alle Schlüssel ein und öffnet damit den Tresor. Er springt über Plattformen und Fließbänder, manche Böden zerbröseln, und Gegner wandern auf festen Bahnen. Die Zeit ist knapp, und Stürze aus großer Höhe enden tödlich.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Brandon James",
+  "texts": {
+    "de": "Einbrecher Roger sammelt in jedem Bildschirm alle Schlüssel ein und öffnet damit den Tresor. Er springt über Plattformen und Fließbänder, manche Böden zerbröseln, und Gegner wandern auf festen Bahnen. Die Zeit ist knapp, und Stürze aus großer Höhe enden tödlich.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Brandon James",
+    "en": "Roger the burglar collects all the keys on each screen and opens the safe with them. He jumps across platforms and conveyor belts, some floors crumble, and enemies patrol fixed paths. Time is short, and long falls are fatal.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: Brandon James"
+  },
+  "images": {
+    "ss": "images/99/991b8a4552ab093ef44e7f7c7b574580941bca41.png",
+    "sstitle": "images/d2/d294f62ccbfb6c8d02b74f5d6f0c049060522626.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

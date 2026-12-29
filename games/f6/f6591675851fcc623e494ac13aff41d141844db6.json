@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f6591675851fcc623e494ac13aff41d141844db6",
+  "md5": "eb1564244dd65d63e5e67f49cb72ac87",
+  "crc32": "471401af",
+  "size": 155881,
+  "format": "TAP",
+  "files": [
+    "Saboteur (1987)(Alternative).tap"
+  ],
+  "title": "Saboteur",
+  "year": "1986",
+  "publisher": "Durell Software",
+  "developer": "Branko Špoljarić (Umsetzung); Original: Clive Townsend",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Als Ninja dringt man vom Wasser aus in ein bewachtes Lagerhaus ein, sucht eine Diskette mit wichtigen Daten und muss rechtzeitig wieder entkommen. Wachen und Hunde schaltet man mit Tritten, Schlägen und geworfenen Gegenständen aus. Neun Schwierigkeitsgrade bestimmen unter anderem die Zeit.\n\nFür PAL-Geräte. Die Dateien stammen von der Wiederveröffentlichung durch Alternative Software.",
+  "texts": {
+    "de": "Als Ninja dringt man vom Wasser aus in ein bewachtes Lagerhaus ein, sucht eine Diskette mit wichtigen Daten und muss rechtzeitig wieder entkommen. Wachen und Hunde schaltet man mit Tritten, Schlägen und geworfenen Gegenständen aus. Neun Schwierigkeitsgrade bestimmen unter anderem die Zeit.\n\nFür PAL-Geräte. Die Dateien stammen von der Wiederveröffentlichung durch Alternative Software.",
+    "en": "As a ninja you enter a guarded warehouse from the water, look for a disk with important data and must escape in time. Guards and dogs are dealt with by kicks, punches and thrown objects. Nine difficulty levels set the time limit, among other things.\n\nFor PAL machines. The files come from the re-release by Alternative Software."
+  },
+  "images": {
+    "ss": "images/07/07440b455b223ea556e22b156791d36061fa0f82.png",
+    "sstitle": "images/4a/4ac58508cf8003406568fd9ae0df15b9a60eab1c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

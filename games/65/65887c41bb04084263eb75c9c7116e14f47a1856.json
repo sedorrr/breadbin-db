@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "65887c41bb04084263eb75c9c7116e14f47a1856",
+  "md5": "96164c616c6d3293aa7675841b2a3cbc",
+  "crc32": "49f7f62c",
+  "size": 51536,
+  "format": "PRG",
+  "files": [
+    "cash_n_grab.prg"
+  ],
+  "title": "Cash 'n' Grab",
+  "year": "2026",
+  "publisher": "Absence",
+  "developer": "Chronos; Original: Zeppelin",
+  "genres": [
+    "Gelegenheitsspiel"
+  ],
+  "players": "1",
+  "synopsis": "Spielautomat für den Bildschirm: Man wirft Kredite ein, dreht die drei Walzen, hält einzelne fest und riskiert Gewinne in Zusatzspielen. Am Ende zählt die Punktzahl, die auf Diskette gespeichert wird.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Umsetzung der C64-Fassung von 1990, auch Arcade Fruit Machine genannt.\n\nCode: Chronos, TLC",
+  "texts": {
+    "de": "Spielautomat für den Bildschirm: Man wirft Kredite ein, dreht die drei Walzen, hält einzelne fest und riskiert Gewinne in Zusatzspielen. Am Ende zählt die Punktzahl, die auf Diskette gespeichert wird.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Umsetzung der C64-Fassung von 1990, auch Arcade Fruit Machine genannt.\n\nCode: Chronos, TLC",
+    "en": "A fruit machine for the screen: you insert credits, spin the three reels, hold some of them and gamble your winnings in bonus features. The final score is saved to disk.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Conversion of the 1990 C64 version, also known as Arcade Fruit Machine.\n\nCode: Chronos, TLC"
+  },
+  "images": {
+    "ss": "images/21/2111c9e968690cb699dffc7d3e2aa8ce06591240.png",
+    "sstitle": "images/57/572c0389347ef70a7ddf3f891e37eadbd40e6daa.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

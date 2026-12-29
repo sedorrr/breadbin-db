@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "17e01f8e0d20988059e15af07841baf7b631117d",
+  "md5": "dfc8f580e05989794af75dc0d231758e",
+  "crc32": "16fddd83",
+  "size": 27289,
+  "format": "PRG",
+  "files": [
+    "Emerald Mine II (1989)(Kingsoft)[cr Obelix].prg"
+  ],
+  "title": "Emerald Mine II",
+  "year": "1988",
+  "publisher": "Kingsoft",
+  "developer": "Jörg Dierks",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1-2",
+  "synopsis": "Zweiter Teil des Grabespiels: Man gräbt sich durch Erdreich, sammelt Smaragde und Diamanten und achtet auf fallende Steine, Bomben und Gegner. Mit dem eingebauten Editor baut man eigene Höhlen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Wegen eines Fehlers werden keine Punkte gezählt.\n\nCode: Jörg Dierks · Musik: Martina Förster",
+  "texts": {
+    "de": "Zweiter Teil des Grabespiels: Man gräbt sich durch Erdreich, sammelt Smaragde und Diamanten und achtet auf fallende Steine, Bomben und Gegner. Mit dem eingebauten Editor baut man eigene Höhlen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Wegen eines Fehlers werden keine Punkte gezählt.\n\nCode: Jörg Dierks · Musik: Martina Förster",
+    "en": "The second part of the digging game: you tunnel through earth, collect emeralds and diamonds and watch out for falling rocks, bombs and enemies. The built-in editor lets you create caves of your own.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Because of a bug no points are counted.\n\nCode: Jörg Dierks · Music: Martina Förster"
+  },
+  "images": {
+    "ss": "images/05/05c8f173ca9561b9aab574d7ce340d2808b6c362.png",
+    "sstitle": "images/b8/b88352bfd36ff6413608737589b792f1c47cc8d2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

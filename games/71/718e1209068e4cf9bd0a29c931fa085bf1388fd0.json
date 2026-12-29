@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "718e1209068e4cf9bd0a29c931fa085bf1388fd0",
+  "md5": "3bfa823f13a65356d9544d2a1c1d514a",
+  "crc32": "f83f2b6b",
+  "size": 819200,
+  "format": "D81",
+  "files": [
+    "bureaucracy.d81"
+  ],
+  "title": "Bureaucracy",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Douglas Adams, Infocom",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1987. Man ist gerade umgezogen und möchte nur, dass die Bank die neue Adresse erfährt. Daraus wird ein Kampf gegen Formulare, Fluggesellschaften und Behörden, bei dem der Blutdruck der Spielfigur nicht zu hoch steigen darf.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte, läuft mit dem Interpreter Ozmoo. Die Diskette braucht das Laufwerk 1581.\n\nText: Douglas Adams, Infocom",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1987. Man ist gerade umgezogen und möchte nur, dass die Bank die neue Adresse erfährt. Daraus wird ein Kampf gegen Formulare, Fluggesellschaften und Behörden, bei dem der Blutdruck der Spielfigur nicht zu hoch steigen darf.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte, läuft mit dem Interpreter Ozmoo. Die Diskette braucht das Laufwerk 1581.\n\nText: Douglas Adams, Infocom",
+    "en": "A conversion of Infocom's 1987 text adventure. You have just moved house and only want your bank to take note of the new address. This turns into a struggle with forms, airlines and officials in which your character's blood pressure must not rise too high.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in English, runs with the Ozmoo interpreter. The disk needs a 1581 drive.\n\nText: Douglas Adams, Infocom"
+  },
+  "images": {
+    "ss": "images/9c/9c8ff4fb1bb4d66235de1d85248d6beaa5689b92.png",
+    "sstitle": "images/4b/4b0f7e6c98cbb0c10886cc4d167d52963796bf73.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

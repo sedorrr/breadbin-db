@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "442d77d36a1b106daa988c813beeb9ee5656b3c6",
+  "md5": "52cc234ec74bbba52aad0cdd981dbc32",
+  "crc32": "6a598ccd",
+  "size": 30012,
+  "format": "PRG",
+  "files": [
+    "Crackball - The Second Version (1988)(48-TPI)[p].prg"
+  ],
+  "title": "Crackball 2",
+  "year": "1988",
+  "publisher": "48-TPI",
+  "developer": "Alf",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel nach Art von Breakout: Mit dem Schläger am unteren Rand hält man den Ball im Spiel und räumt die Steine ab, die in den ersten Bildern Schriftzüge bilden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Nachfolger von Crackerball.\n\nCode: Alf",
+  "texts": {
+    "de": "Ein Spiel nach Art von Breakout: Mit dem Schläger am unteren Rand hält man den Ball im Spiel und räumt die Steine ab, die in den ersten Bildern Schriftzüge bilden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Nachfolger von Crackerball.\n\nCode: Alf",
+    "en": "A game in the style of Breakout: with the bat at the bottom you keep the ball in play and clear the bricks, which form lettering in the first screens.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Sequel to Crackerball.\n\nCode: Alf"
+  },
+  "images": {
+    "ss": "images/56/5619e6dab8f3b2cc8610040bdaef995d19ac59dd.png",
+    "sstitle": "images/47/47039f290b31ceebd5c12292cff3032f7fa7a597.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "db20a59407604511fd1d2c88109e1548a21d0b56",
+  "md5": "59631732700af20abeb610e24d580826",
+  "crc32": "4d6b71c1",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "infocom_sampler_2.d64"
+  ],
+  "title": "Infocom Sampler #2",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Infocom",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung der Infocom-Probediskette von 1987. Sie enthält kurze Ausschnitte aus den Textadventures „Zork I“, „Trinity“ und „Leather Goddesses of Phobos“ sowie eine Einführung anhand von „Wishbringer“. Den Ausschnitt wählt man in einem Menü.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Infocom",
+  "texts": {
+    "de": "Umsetzung der Infocom-Probediskette von 1987. Sie enthält kurze Ausschnitte aus den Textadventures „Zork I“, „Trinity“ und „Leather Goddesses of Phobos“ sowie eine Einführung anhand von „Wishbringer“. Den Ausschnitt wählt man in einem Menü.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Infocom",
+    "en": "A conversion of Infocom's 1987 sampler disk. It contains short excerpts from the text adventures “Zork I”, “Trinity” and “Leather Goddesses of Phobos” as well as a tutorial based on “Wishbringer”. You choose the excerpt from a menu.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Infocom"
+  },
+  "images": {
+    "ss": "images/f2/f235dcfac29ca687f770c0fe44b6cddccd2aea85.png",
+    "sstitle": "images/ca/ca00c95067f2b42fbe524c47cddabe27ccacee75.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

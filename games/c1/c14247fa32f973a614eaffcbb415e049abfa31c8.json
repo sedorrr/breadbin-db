@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c14247fa32f973a614eaffcbb415e049abfa31c8",
+  "md5": "b080f7161dbd1e8c5f45dc86060bb204",
+  "crc32": "e70b49e3",
+  "size": 4169,
+  "format": "PRG",
+  "files": [
+    "Crazy Factory (1988)(Reinke, Carsten)(de).prg"
+  ],
+  "title": "Crazy Factory",
+  "year": "1988",
+  "publisher": "Tronic-Verlag",
+  "developer": "Eques-soft",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "In einer Porzellanfabrik spielen die Computer verrückt, und sieben Roboter-Bulldozer schieben Kisten auf den Abgrund zu. Mit dem Fahrstuhl fährt man auf und ab und legt für kurze Zeit Fließbänder aus, um sie zu retten. Nach zehn verlorenen Kisten ist Schluss.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm zum Abtippen mit deutschen Texten.\n\nCode: Eques-soft",
+  "texts": {
+    "de": "In einer Porzellanfabrik spielen die Computer verrückt, und sieben Roboter-Bulldozer schieben Kisten auf den Abgrund zu. Mit dem Fahrstuhl fährt man auf und ab und legt für kurze Zeit Fließbänder aus, um sie zu retten. Nach zehn verlorenen Kisten ist Schluss.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm zum Abtippen mit deutschen Texten.\n\nCode: Eques-soft",
+    "en": "The computers in a porcelain factory have gone haywire, and seven robot bulldozers push crates towards the abyss. You ride a lift up and down and extend conveyor belts for a short time to save them. After ten lost crates the game is over.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in BASIC program with German text.\n\nCode: Eques-soft"
+  },
+  "images": {
+    "ss": "images/0a/0a9a98e3396dcb656bdf9fa5b8ecd5e0ff81efff.png",
+    "sstitle": "images/2f/2ff1f3c2fbf40b9393b4c03e52e9a6b042fd695f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

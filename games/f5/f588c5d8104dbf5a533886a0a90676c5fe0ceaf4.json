@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "f588c5d8104dbf5a533886a0a90676c5fe0ceaf4",
+  "md5": "c415a7214b86096d7879b7ed0652500a",
+  "crc32": "ed4874a8",
+  "size": 420534,
+  "format": "TAP",
+  "files": [
+    "gilded_gloaming.tap"
+  ],
+  "title": "Gilded Gloaming",
+  "year": "2026",
+  "developer": "Fabrizio Fiorucci",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Plattformspiel in sechs Straßen: In der Abenddämmerung zündet man Laterne um Laterne an, bis der ganze Himmel golden ist und sich das Tor öffnet. Gegner löschen die Lichter wieder; man springt auf sie oder trifft sie mit Funken.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nEntwurf und Code: Fabrizio Fiorucci",
+  "texts": {
+    "de": "Plattformspiel in sechs Straßen: In der Abenddämmerung zündet man Laterne um Laterne an, bis der ganze Himmel golden ist und sich das Tor öffnet. Gegner löschen die Lichter wieder; man springt auf sie oder trifft sie mit Funken.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nEntwurf und Code: Fabrizio Fiorucci",
+    "en": "A platform game in six streets: at dusk you light lantern after lantern until the whole sky has turned gold and the gate opens. Enemies put the lights out again; you jump on them or hit them with sparks.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nDesign and code: Fabrizio Fiorucci"
+  },
+  "images": {
+    "ss": "images/a3/a32ced5808ce01b69bcf9c1b5f13e0b290e09995.png",
+    "sstitle": "images/21/212a4467234364e7a4fbef45b4b43f0ab7cd35e8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

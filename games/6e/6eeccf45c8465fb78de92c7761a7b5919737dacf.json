@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "6eeccf45c8465fb78de92c7761a7b5919737dacf",
+  "md5": "35aae06f0047eda3084d6a9274cb4ee2",
+  "crc32": "27498929",
+  "size": 45056,
+  "format": "PRG",
+  "files": [
+    "David's Midnight Magic (1987)(-)[cr TPPC].prg"
+  ],
+  "title": "David's Midnight Magic",
+  "year": "1987",
+  "developer": "Original: David Snider (Broderbund)",
+  "genres": [
+    "Flipper"
+  ],
+  "players": "1",
+  "synopsis": "Flipper mit einem Tisch auf einem Bildschirm: Neben den Bumpern gibt es Fallziele, mehrere Flipperpaare und einen zusätzlichen Bereich oben. Auch zwei Kugeln zugleich sind möglich.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.",
+  "texts": {
+    "de": "Flipper mit einem Tisch auf einem Bildschirm: Neben den Bumpern gibt es Fallziele, mehrere Flipperpaare und einen zusätzlichen Bereich oben. Auch zwei Kugeln zugleich sind möglich.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.",
+    "en": "Pinball with a single-screen table: besides bumpers there are drop targets, several pairs of flippers and an extra area at the top. Two balls at once are also possible.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion of the C64 version."
+  },
+  "images": {
+    "ss": "images/31/316058d63370a54054dd528d493659e5d2d30e02.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

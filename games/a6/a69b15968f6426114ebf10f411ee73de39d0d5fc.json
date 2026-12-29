@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a69b15968f6426114ebf10f411ee73de39d0d5fc",
+  "md5": "47c4e1899e04118598403f8a58fb457a",
+  "crc32": "5f8b7bf2",
+  "size": 8599,
+  "format": "PRG",
+  "files": [
+    "huey_c-16_w_mueller.prg"
+  ],
+  "title": "Huey C-16",
+  "year": "1986",
+  "publisher": "Markt & Technik",
+  "developer": "Dieter Kuhlmann",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Hubschrauber-Simulation zum Abtippen aus dem 64'er-Sonderheft 3/86. Man blickt aus dem Cockpit auf die Landschaft und liest Tempo, Höhe, Drehzahl und Treibstoff an den Instrumenten ab; Munition und Raketen sind begrenzt. Vor dem Flug gibt man seinen Namen und eine Stufe von 1 bis 6 ein.\n\nFür den C16 mit 16 KB, PAL und NTSC. In BASIC geschrieben. Vier Fassungen: Die ursprüngliche läuft nur auf einem C16 mit 16 KB richtig. Hueyi-16, eine ungarische Fassung von KS-Software und eine Bearbeitung von W. Mueller laufen auch auf dem Plus/4.",
+  "texts": {
+    "de": "Hubschrauber-Simulation zum Abtippen aus dem 64'er-Sonderheft 3/86. Man blickt aus dem Cockpit auf die Landschaft und liest Tempo, Höhe, Drehzahl und Treibstoff an den Instrumenten ab; Munition und Raketen sind begrenzt. Vor dem Flug gibt man seinen Namen und eine Stufe von 1 bis 6 ein.\n\nFür den C16 mit 16 KB, PAL und NTSC. In BASIC geschrieben. Vier Fassungen: Die ursprüngliche läuft nur auf einem C16 mit 16 KB richtig. Hueyi-16, eine ungarische Fassung von KS-Software und eine Bearbeitung von W. Mueller laufen auch auf dem Plus/4.",
+    "en": "A helicopter simulation published as a type-in listing in the German magazine special 64'er Sonderheft 3/86. You look out of the cockpit at the landscape and read speed, altitude, rotor speed and fuel from the instruments; ammunition and rockets are limited. Before the flight you enter your name and a level from 1 to 6.\n\nFor the C16 with 16 KB, PAL and NTSC. Written in BASIC. Four versions: the original only runs correctly on a C16 with 16 KB. Hueyi-16, a Hungarian version by KS-Software and an adaptation by W. Mueller also run on the Plus/4."
+  },
+  "images": {
+    "ss": "images/82/82b72cbfb8ecae164cf7cd1d49aac53cdc61c9fd.png",
+    "sstitle": "images/b1/b17637282b675c48023d781992b1cf4a53d5a8f1.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

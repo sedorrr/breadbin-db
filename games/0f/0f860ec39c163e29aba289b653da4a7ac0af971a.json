@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0f860ec39c163e29aba289b653da4a7ac0af971a",
+  "md5": "d5ad855abd7548c031fb17adeefcd7c4",
+  "crc32": "e1c10454",
+  "size": 26679,
+  "format": "PRG",
+  "files": [
+    "nut_sorry.prg"
+  ],
+  "title": "Nut Sorry",
+  "year": "2026",
+  "publisher": "Proky",
+  "developer": "Proky",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Sortierspiel: Auf mehreren Schrauben sitzen bunte Muttern. Man versetzt sie so, dass am Ende auf jeder Schraube nur noch eine Farbe sitzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Proky",
+  "texts": {
+    "de": "Sortierspiel: Auf mehreren Schrauben sitzen bunte Muttern. Man versetzt sie so, dass am Ende auf jeder Schraube nur noch eine Farbe sitzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Proky",
+    "en": "A sorting puzzle: coloured nuts sit on several bolts. You move them until each bolt holds only one colour.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Proky"
+  },
+  "images": {
+    "ss": "images/56/563006109723d133375afabf05af2d2f9c0aeeb6.png",
+    "sstitle": "images/a1/a1089a1cf794a74c4d349d78a1bb89711c0375a5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

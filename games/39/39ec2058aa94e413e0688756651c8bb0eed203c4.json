@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "39ec2058aa94e413e0688756651c8bb0eed203c4",
+  "md5": "df5f833055317bc14b5c115f9229497e",
+  "crc32": "39052583",
+  "size": 15648,
+  "format": "PRG",
+  "files": [
+    "ATA (1992)(Greyrat)(DE)(en)(FW).prg"
+  ],
+  "title": "ATA",
+  "year": "1992",
+  "publisher": "The Dream Co-op",
+  "developer": "Greyrat",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Tetris-Variante: Steine aus vier Quadraten fallen in den Schacht, werden gedreht und zu vollen Reihen zusammengesetzt. Der Name steht für All Tetris Arcades.\n\nBraucht 32 KB Speicher, nur PAL.\n\nCode: Greyrat, Cream",
+  "texts": {
+    "de": "Tetris-Variante: Steine aus vier Quadraten fallen in den Schacht, werden gedreht und zu vollen Reihen zusammengesetzt. Der Name steht für All Tetris Arcades.\n\nBraucht 32 KB Speicher, nur PAL.\n\nCode: Greyrat, Cream",
+    "en": "A Tetris variant: pieces made of four squares fall into the well, are rotated and fitted into complete rows. The name stands for All Tetris Arcades.\n\nNeeds 32 KB of memory, PAL only.\n\nCode: Greyrat, Cream"
+  },
+  "images": {
+    "ss": "images/7b/7b5d10c0772040f89c35caa0751e96d71628755f.png",
+    "sstitle": "images/c3/c314977b88d336631f0608edcfc7ba81974e893b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f154ee1b1ce3a3d15a5112f5c15fadd992abd22c",
+  "md5": "6300a1a50e4ec018bd73c8ef96564677",
+  "crc32": "677accda",
+  "size": 6145,
+  "format": "PRG",
+  "files": [
+    "amoba_novotrade.prg",
+    "Amoba (19xx)(Novotrade)(HU).prg"
+  ],
+  "title": "Amőba",
+  "year": "1986",
+  "publisher": "Novotrade",
+  "developer": "DELTASoft (Gábor Babán, István Masa)",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Fünf in eine Reihe gegen den Rechner: Auf einem Brett setzen beide Seiten abwechselnd ihre Steine, und wer zuerst fünf nebeneinander hat, gewinnt. Ein gezeichneter Roboter sitzt als Gegner neben dem Brett.\n\nFür den C16 mit 16 KB, nur PAL. Ungarische Texte.\n\nCode: Gábor Babán, István Masa",
+  "texts": {
+    "de": "Fünf in eine Reihe gegen den Rechner: Auf einem Brett setzen beide Seiten abwechselnd ihre Steine, und wer zuerst fünf nebeneinander hat, gewinnt. Ein gezeichneter Roboter sitzt als Gegner neben dem Brett.\n\nFür den C16 mit 16 KB, nur PAL. Ungarische Texte.\n\nCode: Gábor Babán, István Masa",
+    "en": "Five in a row against the computer: both sides take turns placing pieces on a board, and the first to line up five wins. A drawn robot sits beside the board as your opponent.\n\nFor the C16 with 16 KB, PAL only. Hungarian text.\n\nCode: Gábor Babán, István Masa"
+  },
+  "images": {
+    "sstitle": "images/ac/ac6dcfdb3c3ca13ba5b120298cb193c96f6bd7d2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

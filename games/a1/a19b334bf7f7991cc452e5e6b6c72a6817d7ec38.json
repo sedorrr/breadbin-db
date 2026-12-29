@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a19b334bf7f7991cc452e5e6b6c72a6817d7ec38",
+  "md5": "76b886302d2c620df18715191086614b",
+  "crc32": "0e1f80ff",
+  "size": 301547,
+  "format": "TAP",
+  "files": [
+    "Megabolts (19xx)(Mastertronic).tap"
+  ],
+  "title": "Megabolts",
+  "year": "1987",
+  "publisher": "Mastertronic",
+  "developer": "Stuart Cross (Mr. Chip)",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Man läuft durch ein großes Labyrinth aus vielen Räumen, sammelt Megabolts ein und weicht Wächtern aus. Der Treibstoff nimmt ständig ab.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Stuart Cross · Gestaltung: Simon Cross",
+  "texts": {
+    "de": "Man läuft durch ein großes Labyrinth aus vielen Räumen, sammelt Megabolts ein und weicht Wächtern aus. Der Treibstoff nimmt ständig ab.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Stuart Cross · Gestaltung: Simon Cross",
+    "en": "You move through a large maze of many rooms, collect megabolts and avoid guards. Fuel is running down all the time.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Stuart Cross · Design: Simon Cross"
+  },
+  "images": {
+    "ss": "images/2d/2d92759bc17a8dbeb295f0193561330600cff9e2.png",
+    "sstitle": "images/c0/c089c5197427cf7718260920098e6355b33fb96e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

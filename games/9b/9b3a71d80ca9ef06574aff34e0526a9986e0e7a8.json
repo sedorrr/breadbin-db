@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9b3a71d80ca9ef06574aff34e0526a9986e0e7a8",
+  "md5": "0bdeedbe7cb65b3164cb2002d1244dea",
+  "crc32": "091d549f",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "western_duel_v1.0_krill_1541.d64"
+  ],
+  "title": "Western Duel",
+  "year": "2026",
+  "publisher": "Negan",
+  "developer": "Negan",
+  "genres": [
+    "Action"
+  ],
+  "players": "2",
+  "synopsis": "Duell für zwei Personen am selben Gerät: Zwei Revolverhelden stehen sich an den Ufern eines Flusses gegenüber, nutzen Fässer und Kakteen als Deckung und schießen aufeinander. Die Zahl der nötigen Siege stellt man im Titelbild ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette. Braucht zwei Joysticks. Die Krill-Fassung ist für die 1541, die Kernal-Fassung für die 1551.\n\nCode: Negan · Schnelllader: Krill",
+  "texts": {
+    "de": "Duell für zwei Personen am selben Gerät: Zwei Revolverhelden stehen sich an den Ufern eines Flusses gegenüber, nutzen Fässer und Kakteen als Deckung und schießen aufeinander. Die Zahl der nötigen Siege stellt man im Titelbild ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette. Braucht zwei Joysticks. Die Krill-Fassung ist für die 1541, die Kernal-Fassung für die 1551.\n\nCode: Negan · Schnelllader: Krill",
+    "en": "A duel for two players on one machine: two gunfighters face each other across a river, use barrels and cacti as cover and shoot at each other. The number of wins needed is set on the title screen.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only, disk only. Needs two joysticks. The Krill version is for the 1541, the Kernal version for the 1551.\n\nCode: Negan · Fast loader: Krill"
+  },
+  "images": {
+    "ss": "images/f2/f2fe973bb9a5f33d70d340b54e04d9702e7bb62b.png",
+    "sstitle": "images/9f/9faac73a4140d44c2fc9b78a40da2a9c51cbb43e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

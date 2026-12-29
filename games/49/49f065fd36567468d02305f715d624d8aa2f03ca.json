@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "49f065fd36567468d02305f715d624d8aa2f03ca",
+  "md5": "3ff552531c25590aefc215c28a81da59",
+  "crc32": "fc21c2ad",
+  "size": 3334672,
+  "format": "TAP",
+  "files": [
+    "Space Sweep (1984)(Mr Micro)[a].tap"
+  ],
+  "title": "Space Sweep",
+  "year": "1984",
+  "publisher": "Commodore",
+  "developer": "David Whittaker (Mr. Micro)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Man steuert ein Raumschiff durch ein Feld voller Trümmer, schießt darauf und achtet auf den Treibstoff.\n\nFür den C16 mit 16 KB, nur PAL. Auf einer Kassette zusammen mit Invaders.\n\nCode: David Whittaker",
+  "texts": {
+    "de": "Man steuert ein Raumschiff durch ein Feld voller Trümmer, schießt darauf und achtet auf den Treibstoff.\n\nFür den C16 mit 16 KB, nur PAL. Auf einer Kassette zusammen mit Invaders.\n\nCode: David Whittaker",
+    "en": "You steer a spaceship through a field of debris, shoot at it and keep an eye on the fuel.\n\nFor the C16 with 16 KB, PAL only. On one tape together with Invaders.\n\nCode: David Whittaker"
+  },
+  "images": {
+    "ss": "images/7d/7d230e2553fa322b38d7df967ab203744d92bbae.png",
+    "sstitle": "images/98/98b85fe1a11ff0a1ffc5c8d56e65bc457c78512d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

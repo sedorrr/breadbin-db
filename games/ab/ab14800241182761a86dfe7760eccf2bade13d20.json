@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ab14800241182761a86dfe7760eccf2bade13d20",
+  "md5": "eec11bac52bc63d51bf22b5600a9dd51",
+  "crc32": "0248aa84",
+  "size": 819200,
+  "format": "D81",
+  "files": [
+    "beyond_zork.d81"
+  ],
+  "title": "Beyond Zork",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Brian Moriarty",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1987. Im Land Quendor schwindet die Magie, und man sucht die Kokosnuss von Quendor, in der das Wissen der Zauberer bewahrt ist. Neben den Rätseln gibt es Elemente eines Rollenspiels: eine Figur mit Eigenschaften wie Stärke und Ausdauer, Kämpfe und eine Karte auf dem Bildschirm.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte, läuft mit dem Interpreter Ozmoo. Die Diskette braucht das Laufwerk 1581. Das Titelbild ist für 80 Zeichen je Zeile angelegt und erscheint deshalb versetzt.\n\nText: Brian Moriarty",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1987. Im Land Quendor schwindet die Magie, und man sucht die Kokosnuss von Quendor, in der das Wissen der Zauberer bewahrt ist. Neben den Rätseln gibt es Elemente eines Rollenspiels: eine Figur mit Eigenschaften wie Stärke und Ausdauer, Kämpfe und eine Karte auf dem Bildschirm.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte, läuft mit dem Interpreter Ozmoo. Die Diskette braucht das Laufwerk 1581. Das Titelbild ist für 80 Zeichen je Zeile angelegt und erscheint deshalb versetzt.\n\nText: Brian Moriarty",
+    "en": "A conversion of Infocom's 1987 text adventure. Magic is fading from the land of Quendor, and you are looking for the Coconut of Quendor, which holds the wizards' knowledge. Besides puzzles there are role-playing elements: a character with attributes such as strength and endurance, combat and an on-screen map.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in English, runs with the Ozmoo interpreter. The disk needs a 1581 drive. The title screen is laid out for 80 columns and therefore appears out of alignment.\n\nText: Brian Moriarty"
+  },
+  "images": {
+    "ss": "images/4a/4aa012219ae1f869635ad40515856a891eebfbd7.png",
+    "sstitle": "images/35/355a38016056a11e3c55fa67b6e37a42739d0ca2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

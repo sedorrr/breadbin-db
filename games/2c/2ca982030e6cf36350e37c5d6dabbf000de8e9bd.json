@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "2ca982030e6cf36350e37c5d6dabbf000de8e9bd",
+  "md5": "9aab24b069d0fb2a21554bc1682d0ce2",
+  "crc32": "b5176bfc",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "wally_collection.d64"
+  ],
+  "title": "Wally Collection",
+  "year": "2026",
+  "publisher": "Proky",
+  "developer": "Proky; Original: Mikro-Gen",
+  "genres": [
+    "Sammlung"
+  ],
+  "players": "1",
+  "synopsis": "Alle Umsetzungen der Reihe um Wally Week auf einer Diskette, von Automania über Pyjamarama bis Three Weeks in Paradise.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette.\n\nUmsetzung: Proky",
+  "texts": {
+    "de": "Alle Umsetzungen der Reihe um Wally Week auf einer Diskette, von Automania über Pyjamarama bis Three Weeks in Paradise.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette.\n\nUmsetzung: Proky",
+    "en": "All conversions of the Wally Week series on one disk, from Automania and Pyjamarama to Three Weeks in Paradise.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only, disk only.\n\nConversion: Proky"
+  },
+  "images": {
+    "sstitle": "images/41/414835c92da0bba34df9143aceb9931639733302.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

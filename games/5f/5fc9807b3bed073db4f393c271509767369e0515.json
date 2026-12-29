@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5fc9807b3bed073db4f393c271509767369e0515",
+  "md5": "83c98a8229ddda8009e54526d0502ce4",
+  "crc32": "4287454d",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Danger-Willi (1987)(Potsch, Michael)[cr Kali - PPCS].prg"
+  ],
+  "title": "Danger-Willi",
+  "year": "1987",
+  "publisher": "Tronic-Verlag",
+  "developer": "Michael Potsch",
+  "genres": [
+    "Geschicklichkeit",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Willi fährt einen Gabelstapler. Über ein Förderband kommen gefährliche Fässer, und man muss sie rechtzeitig mit der Gabel auffangen und auf das andere Band bringen.\n\nBraucht 32 KB Speicher, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Hier in der Fassung von PPCS.\n\nCode: Michael Potsch · Grafik: Christian Aumeier",
+  "texts": {
+    "de": "Willi fährt einen Gabelstapler. Über ein Förderband kommen gefährliche Fässer, und man muss sie rechtzeitig mit der Gabel auffangen und auf das andere Band bringen.\n\nBraucht 32 KB Speicher, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Hier in der Fassung von PPCS.\n\nCode: Michael Potsch · Grafik: Christian Aumeier",
+    "en": "Willi drives a forklift truck. Dangerous barrels arrive on a conveyor belt and you have to catch them in time with the fork and carry them to the other belt.\n\nNeeds 32 KB of memory, PAL and NTSC. A type-in program from the German magazine “Compute mit”. This is the version by PPCS.\n\nCode: Michael Potsch · Graphics: Christian Aumeier"
+  },
+  "images": {
+    "ss": "images/46/463d68f22828f5aaf41888220f3392101c71d260.png",
+    "sstitle": "images/15/15a639f22921b0fe2f6f033438388a556da7ee68.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

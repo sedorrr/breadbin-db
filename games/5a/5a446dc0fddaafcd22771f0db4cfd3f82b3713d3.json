@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5a446dc0fddaafcd22771f0db4cfd3f82b3713d3",
+  "md5": "401a8b1c14e600f66d0e169f6a89f8c7",
+  "crc32": "a7e90cb4",
+  "size": 20444,
+  "format": "PRG",
+  "files": [
+    "Giana Sister (1989)(T+K Software).prg"
+  ],
+  "title": "Giana Sister",
+  "year": "1989",
+  "publisher": "T+K Software",
+  "developer": "T+K Software",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Kleines Sprungspiel mit der Figur Giana: Auf sechs Bildschirmen weicht man Hindernissen aus und sammelt jeweils fünf Diamanten ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Nicht zu verwechseln mit der Umsetzung The Great Giana Sisters.\n\nCode: T+K Software",
+  "texts": {
+    "de": "Kleines Sprungspiel mit der Figur Giana: Auf sechs Bildschirmen weicht man Hindernissen aus und sammelt jeweils fünf Diamanten ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Nicht zu verwechseln mit der Umsetzung The Great Giana Sisters.\n\nCode: T+K Software",
+    "en": "A small jumping game with the character Giana: on six screens you avoid obstacles and collect five diamonds each time.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Not to be confused with the conversion The Great Giana Sisters.\n\nCode: T+K Software"
+  },
+  "images": {
+    "ss": "images/c0/c03048ac770237d8d29784f0fbeedd17b7e1f1e2.png",
+    "sstitle": "images/02/02e7b4eaff8258f5c17398f5203cd2cadc095a98.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

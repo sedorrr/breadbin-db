@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "928842841461a37022fadf11e273f7b75a7b4ff2",
+  "md5": "8efc4a0ef5a0e1778dd46cebaa26d556",
+  "crc32": "2d06240a",
+  "size": 11680,
+  "format": "PRG",
+  "files": [
+    "Reflex (1988)(Players).prg"
+  ],
+  "title": "Reflex",
+  "year": "1988",
+  "publisher": "Players",
+  "developer": "Julian Jones",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Breakout mit zwei Schlägern, die links und rechts stehen: Dazwischen liegt eine Mauer aus Steinen, die der Ball abräumen muss. Extras fallen aus manchen Steinen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Julian Jones",
+  "texts": {
+    "de": "Breakout mit zwei Schlägern, die links und rechts stehen: Dazwischen liegt eine Mauer aus Steinen, die der Ball abräumen muss. Extras fallen aus manchen Steinen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Julian Jones",
+    "en": "Breakout with two bats, one on the left and one on the right: between them stands a wall of bricks for the ball to clear. Some bricks release extras.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Julian Jones"
+  },
+  "images": {
+    "ss": "images/62/6275959bc261ce83d5e49b2f0bfee9d6c3dc9b1a.png",
+    "sstitle": "images/42/42741173dae461b1a2b50cbfd2dd6438840825bf.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

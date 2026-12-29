@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "cb07e9af20ab40ac1be87c244508425a00ec5a95",
+  "md5": "faa6e8d6026425f6bdb871a69462836e",
+  "crc32": "02b1da24",
+  "size": 50720,
+  "format": "PRG",
+  "files": [
+    "Rubik Kocka (1989)(Batya)(hu)(PD).prg"
+  ],
+  "title": "Rubik Kocka",
+  "year": "1989",
+  "developer": "Batya",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Der Zauberwürfel auf dem Bildschirm: Man dreht die Ebenen des dreidimensional gezeichneten Würfels, bis jede Seite wieder eine Farbe hat.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: Batya",
+  "texts": {
+    "de": "Der Zauberwürfel auf dem Bildschirm: Man dreht die Ebenen des dreidimensional gezeichneten Würfels, bis jede Seite wieder eine Farbe hat.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: Batya",
+    "en": "Rubik's cube on the screen: you turn the layers of a cube drawn in three dimensions until each side is a single colour again.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian.\n\nCode: Batya"
+  },
+  "images": {
+    "sstitle": "images/61/61f7f48150ce76dfea609520781ef92b126f2334.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

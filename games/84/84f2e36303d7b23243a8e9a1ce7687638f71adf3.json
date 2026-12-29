@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "84f2e36303d7b23243a8e9a1ce7687638f71adf3",
+  "md5": "9dce07beeed3921391982e1ea38715ad",
+  "crc32": "5e38e56e",
+  "size": 5454,
+  "format": "PRG",
+  "files": [
+    "pong_mouse.prg"
+  ],
+  "title": "Pong",
+  "year": "2026",
+  "developer": "Proky",
+  "genres": [
+    "Sport",
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Nachbildung des Spielchips AY-3-8500 aus den Telespielen der 1970er-Jahre. Zur Wahl stehen Tennis, Fußball/Hockey, Squash, Übung und die undokumentierte Handicap-Variante, bei der rechts drei Schläger im Spiel sind.\n\nFür den C16 mit 16 KB, PAL und NTSC. Links A und Z, rechts K und M. Die Mausfassung enthält zusätzlich zwei Schießspiele.\n\nCode: Proky",
+  "texts": {
+    "de": "Nachbildung des Spielchips AY-3-8500 aus den Telespielen der 1970er-Jahre. Zur Wahl stehen Tennis, Fußball/Hockey, Squash, Übung und die undokumentierte Handicap-Variante, bei der rechts drei Schläger im Spiel sind.\n\nFür den C16 mit 16 KB, PAL und NTSC. Links A und Z, rechts K und M. Die Mausfassung enthält zusätzlich zwei Schießspiele.\n\nCode: Proky",
+    "en": "A recreation of the AY-3-8500 chip found in the TV games of the 1970s. You can choose between tennis, soccer/hockey, squash, practice and the undocumented handicap mode, in which the right side has three paddles.\n\nFor the C16 with 16 KB, PAL and NTSC. Left: A and Z, right: K and M. The mouse version adds two shooting games.\n\nCode: Proky"
+  },
+  "images": {
+    "ss": "images/66/663f69c155a928b2cd762d9e836e4f8e343add35.png",
+    "sstitle": "images/07/07ccdae110728f13711a422298b49e85f7f4aec5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

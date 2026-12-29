@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2bbe9142337e83f794d6d8f04af0c9b61cd81557",
+  "md5": "23211d94d1a036f11daa4874b9156d2b",
+  "crc32": "e319bc90",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "battlezone_+4.d64"
+  ],
+  "title": "Battlezone +4",
+  "year": "2026",
+  "publisher": "Sean Peck",
+  "developer": "Sean Peck; Original: Atari",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Atari-Automaten: Aus dem Panzer blickt man auf eine Ebene in Liniengrafik, sucht mit dem Radar nach gegnerischen Fahrzeugen und schießt. Wird man getroffen, zerspringt die Sichtscheibe.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Zuerst für den C128 umgesetzt.\n\nUmsetzung: Sean Peck",
+  "texts": {
+    "de": "Umsetzung des Atari-Automaten: Aus dem Panzer blickt man auf eine Ebene in Liniengrafik, sucht mit dem Radar nach gegnerischen Fahrzeugen und schießt. Wird man getroffen, zerspringt die Sichtscheibe.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Zuerst für den C128 umgesetzt.\n\nUmsetzung: Sean Peck",
+    "en": "A conversion of the Atari arcade game: from inside a tank you look across a plain of line graphics, use the radar to look for enemy vehicles and fire. When you are hit, the viewport cracks.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. First converted for the C128.\n\nConversion: Sean Peck"
+  },
+  "images": {
+    "ss": "images/25/25d8a9b460980139399c1483baaf443d740c45a9.png",
+    "sstitle": "images/35/358b8b3f37824adc627d79bd16d1bd67ac0a1a47.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

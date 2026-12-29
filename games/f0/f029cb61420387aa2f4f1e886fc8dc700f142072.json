@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "f029cb61420387aa2f4f1e886fc8dc700f142072",
+  "md5": "c7a40d524b1b8985e8df0723dae1dce4",
+  "crc32": "cb401af3",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "the_demon_jar.d64"
+  ],
+  "title": "The Demon Jar",
+  "year": "2026",
+  "developer": "Alan Pemberton",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure im viktorianischen England: Der junge Oswald Stanley besucht Beesley Manor. Ein mörderischer Geist stört den Abend, und man führt Oswald mit englischen Befehlen durch die Nacht.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte.\n\nEntwurf und Code: Alan Pemberton",
+  "texts": {
+    "de": "Textadventure im viktorianischen England: Der junge Oswald Stanley besucht Beesley Manor. Ein mörderischer Geist stört den Abend, und man führt Oswald mit englischen Befehlen durch die Nacht.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte.\n\nEntwurf und Code: Alan Pemberton",
+    "en": "A text adventure set in Victorian England: young Oswald Stanley is visiting Beesley Manor. A murderous spirit disrupts the evening, and you guide Oswald through the night.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English.\n\nDesign and code: Alan Pemberton"
+  },
+  "images": {
+    "ss": "images/7e/7ea63e9bd87e38cbbae5943851261f213c4fc577.png",
+    "sstitle": "images/b3/b36087a3b25b98befee303ee2d5d1f651ed0bf49.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

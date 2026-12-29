@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f802ab5c13ea77572a106066eeb049d85f1b947c",
+  "md5": "7932b2d3fb3e5c5581688027eb15af7a",
+  "crc32": "9356f6f7",
+  "size": 35176,
+  "format": "PRG",
+  "files": [
+    "Puzzle Shuffle (1990)(Muffbusters)(PD).prg"
+  ],
+  "title": "Puzzle Shuffle",
+  "year": "1990",
+  "publisher": "Muffbusters",
+  "developer": "Mucsi",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Schiebepuzzle: Ein Bild ist in Felder zerlegt und durcheinandergeraten. Über die eine freie Stelle schiebt man die Teile wieder an ihren Platz.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Mucsi",
+  "texts": {
+    "de": "Schiebepuzzle: Ein Bild ist in Felder zerlegt und durcheinandergeraten. Über die eine freie Stelle schiebt man die Teile wieder an ihren Platz.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Mucsi",
+    "en": "A sliding puzzle: a picture has been cut into tiles and mixed up. Using the one empty space you slide the pieces back into place.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nConversion: Mucsi"
+  },
+  "images": {
+    "ss": "images/c3/c324d36d051f9e12018df5e0c759b248d061ab17.png",
+    "sstitle": "images/de/decab30607b8e2c1a3e18aad01a65ac81a7137b7.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

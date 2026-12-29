@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "95861bc1ceb880ad4f1ea6ebfa384b7af810261b",
+  "md5": "34cffc9096b3afc9710db6488d0e3095",
+  "crc32": "91e7eaaa",
+  "size": 15920,
+  "format": "PRG",
+  "files": [
+    "UFO Vadasz (1988)(Novotrade)(hu)[cr CSM].prg"
+  ],
+  "title": "Ufo Vadász",
+  "year": "1988",
+  "publisher": "Novotrade",
+  "developer": "Tamás Medgyesi (Octasoft)",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Raumschiff fliegt man über die Oberfläche eines fremden Planeten, weicht Säulen aus und schießt feindliche Ufos ab.\n\nFür den C16 mit 16 KB, nur PAL. Ungarische Texte; der Titel bedeutet Ufo-Jäger. Läuft nur auf dem C16.\n\nCode: Tamás Medgyesi",
+  "texts": {
+    "de": "Mit einem Raumschiff fliegt man über die Oberfläche eines fremden Planeten, weicht Säulen aus und schießt feindliche Ufos ab.\n\nFür den C16 mit 16 KB, nur PAL. Ungarische Texte; der Titel bedeutet Ufo-Jäger. Läuft nur auf dem C16.\n\nCode: Tamás Medgyesi",
+    "en": "In a spaceship you fly over the surface of an alien planet, weave between columns and shoot down enemy UFOs.\n\nFor the C16 with 16 KB, PAL only. Text in Hungarian; the title means UFO hunter. Runs on the C16 only.\n\nCode: Tamás Medgyesi"
+  },
+  "images": {
+    "ss": "images/a5/a516c677b15d7343b072fd7dc67d1aa33eff8463.png",
+    "sstitle": "images/e6/e6aa83c6610cfe1fc08de3a0d14a8b8f2b0505bc.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

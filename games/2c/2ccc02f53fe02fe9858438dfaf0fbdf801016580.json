@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2ccc02f53fe02fe9858438dfaf0fbdf801016580",
+  "md5": "4b2f729866c1967fdfc23cd4a5e0239d",
+  "crc32": "c17e86a5",
+  "size": 12288,
+  "format": "PRG",
+  "files": [
+    "Moon Buggy (1985)(Anirog)[cr Opi].prg"
+  ],
+  "title": "Moon Buggy",
+  "year": "1985",
+  "publisher": "Anirog",
+  "developer": "Jef",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach dem Vorbild von Moon Patrol: Mit dem Mondfahrzeug fährt man über die Oberfläche, springt über Krater, schießt auf Felsen und wehrt Angriffe von oben ab. Tempo und Sprünge müssen zum Gelände passen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Jef",
+  "texts": {
+    "de": "Spiel nach dem Vorbild von Moon Patrol: Mit dem Mondfahrzeug fährt man über die Oberfläche, springt über Krater, schießt auf Felsen und wehrt Angriffe von oben ab. Tempo und Sprünge müssen zum Gelände passen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Jef",
+    "en": "A game modelled on Moon Patrol: you drive a moon buggy across the surface, jump over craters, shoot rocks and fend off attacks from above. Speed and jumps have to match the terrain.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Jef"
+  },
+  "images": {
+    "ss": "images/ea/ea54cb20e640aa4d43edb2d70d9bae1fd2677525.png",
+    "sstitle": "images/68/68db255de2435863343b892660247d1638505caa.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

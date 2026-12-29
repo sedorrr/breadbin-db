@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3140bb280b6ad65d186cafb3ae0d5e6ee5e599f1",
+  "md5": "5449a559c30b2963619e9e9c73796f01",
+  "crc32": "435c3158",
+  "size": 819200,
+  "format": "D81",
+  "files": [
+    "a_mind_forever_voyaging.d81"
+  ],
+  "title": "A Mind Forever Voyaging",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Steve Meretzky",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1985. Man ist PRISM, ein denkender Computer, der in einer Simulation als Mensch Perry Simm lebt. In der nachgebildeten Kleinstadt Rockvil beobachtet man, wie sich ein politisches Reformprogramm über Jahrzehnte auf den Alltag auswirkt, und zeichnet die Eindrücke auf.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte, läuft mit dem Interpreter Ozmoo. Die Diskette braucht das Laufwerk 1581. Das Titelbild ist für 80 Zeichen je Zeile angelegt und erscheint deshalb versetzt.\n\nText: Steve Meretzky",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1985. Man ist PRISM, ein denkender Computer, der in einer Simulation als Mensch Perry Simm lebt. In der nachgebildeten Kleinstadt Rockvil beobachtet man, wie sich ein politisches Reformprogramm über Jahrzehnte auf den Alltag auswirkt, und zeichnet die Eindrücke auf.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte, läuft mit dem Interpreter Ozmoo. Die Diskette braucht das Laufwerk 1581. Das Titelbild ist für 80 Zeichen je Zeile angelegt und erscheint deshalb versetzt.\n\nText: Steve Meretzky",
+    "en": "A conversion of Infocom's 1985 text adventure. You are PRISM, a sentient computer that lives as the human Perry Simm in a simulation. In the recreated town of Rockvil you observe how a political reform plan affects everyday life over several decades, and record what you see.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in English, runs with the Ozmoo interpreter. The disk needs a 1581 drive. The title screen is laid out for 80 columns and therefore appears out of alignment.\n\nText: Steve Meretzky"
+  },
+  "images": {
+    "ss": "images/1a/1a9210842a8ec50fbb1efb29a18b9c7e76d9c97f.png",
+    "sstitle": "images/e9/e98437eec6bf05cba28751513a45fd137112f388.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

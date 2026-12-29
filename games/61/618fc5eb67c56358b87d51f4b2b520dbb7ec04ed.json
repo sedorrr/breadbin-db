@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "618fc5eb67c56358b87d51f4b2b520dbb7ec04ed",
+  "md5": "ca7118426cdd4dc3908e164483a637e3",
+  "crc32": "70c6aced",
+  "size": 32646,
+  "format": "PRG",
+  "files": [
+    "Double Blocks (1993)(TBC)(PD).prg"
+  ],
+  "title": "Double Blocks",
+  "year": "1993",
+  "publisher": "The Big Corporation",
+  "developer": "siz",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "Tetris für zwei Personen oder gegen den Computer: Jeder füllt seinen Schacht mit fallenden Steinen und versucht, länger durchzuhalten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: siz · Grafik: Hitman",
+  "texts": {
+    "de": "Tetris für zwei Personen oder gegen den Computer: Jeder füllt seinen Schacht mit fallenden Steinen und versucht, länger durchzuhalten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: siz · Grafik: Hitman",
+    "en": "Tetris for two people or against the computer: each side fills its well with falling pieces and tries to last longer.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: siz · Graphics: Hitman"
+  },
+  "images": {
+    "ss": "images/f0/f00d0ac350296d2fdf11bbc435203f43d05d1cde.png",
+    "sstitle": "images/e4/e4bf937872dcec4114197d84543a9f7ef51fe2d3.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

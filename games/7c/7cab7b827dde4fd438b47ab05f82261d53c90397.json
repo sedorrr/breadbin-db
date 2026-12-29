@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7cab7b827dde4fd438b47ab05f82261d53c90397",
+  "md5": "1032858e9ebbfb126838f10dc9c7644b",
+  "crc32": "83b216f8",
+  "size": 9937,
+  "format": "PRG",
+  "files": [
+    "Atlantis (1985)(Anirog)(GB).prg"
+  ],
+  "title": "Atlantis",
+  "year": "1985",
+  "publisher": "Anirog",
+  "developer": "Sam Manthorpe",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Unter Wasser läuft man über mehrere Ebenen, schießt auf Haie und befreit Gefangene aus der Gewalt Neptuns. Eine Übersicht am oberen Rand zeigt die Umgebung, die Luftanzeige unten nimmt stetig ab.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Sam Manthorpe",
+  "texts": {
+    "de": "Unter Wasser läuft man über mehrere Ebenen, schießt auf Haie und befreit Gefangene aus der Gewalt Neptuns. Eine Übersicht am oberen Rand zeigt die Umgebung, die Luftanzeige unten nimmt stetig ab.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Sam Manthorpe",
+    "en": "Underwater you walk across several levels, shoot sharks and free captives from Neptune. A map at the top shows the surroundings, while the air gauge at the bottom keeps falling.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Sam Manthorpe"
+  },
+  "images": {
+    "ss": "images/3a/3a19763fc86b885701440fbe5bbd29fe1a129c09.png",
+    "sstitle": "images/0e/0ece1207f16ec709299098bc92ac533f69271bca.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

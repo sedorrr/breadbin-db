@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3cf7dcaab6e09031f173d7b1eed2e877c00f9004",
+  "md5": "fc43914c60dc971fda9c65e9371a032d",
+  "crc32": "2c181957",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Tapper (19xx)(Braintron).prg"
+  ],
+  "title": "Tapper",
+  "publisher": "Braintron",
+  "developer": "Bohdan R. Rau",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Als Barkeeper wechselt man zwischen den Theken, schiebt den Gästen volle Krüge zu und fängt die leeren wieder auf.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Eigener C16-Nachbau des Automatenspiels.\n\nCode: Bohdan R. Rau",
+  "texts": {
+    "de": "Als Barkeeper wechselt man zwischen den Theken, schiebt den Gästen volle Krüge zu und fängt die leeren wieder auf.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Eigener C16-Nachbau des Automatenspiels.\n\nCode: Bohdan R. Rau",
+    "en": "As a bartender you switch between the bars, slide full mugs to the customers and catch the empty ones.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. A homebrew C16 remake of the arcade game.\n\nCode: Bohdan R. Rau"
+  },
+  "images": {
+    "ss": "images/8e/8e59885ec5897c9dae3da26350fdbed86e49e3b3.png",
+    "sstitle": "images/6f/6f413f1957d7c6a50bee5844ad5d2c792717cfc6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

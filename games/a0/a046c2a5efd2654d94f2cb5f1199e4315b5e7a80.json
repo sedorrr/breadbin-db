@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "a046c2a5efd2654d94f2cb5f1199e4315b5e7a80",
+  "md5": "8e28c18dc2c7a6fed0179f3556f24763",
+  "crc32": "b9858603",
+  "size": 157382,
+  "format": "TAP",
+  "files": [
+    "Phantom (1987)(Thynesoft)(Side A).tap"
+  ],
+  "title": "Phantom",
+  "year": "1987",
+  "publisher": "Tynesoft",
+  "developer": "Julian Jameson",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Actionspiel in der Draufsicht nach dem Vorbild von Gauntlet: Man läuft durch verwinkelte Räume, schießt auf Geister und sammelt Schlüssel und Vorräte.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Julian Jameson · Musik: Ian Waugh",
+  "texts": {
+    "de": "Actionspiel in der Draufsicht nach dem Vorbild von Gauntlet: Man läuft durch verwinkelte Räume, schießt auf Geister und sammelt Schlüssel und Vorräte.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Julian Jameson · Musik: Ian Waugh",
+    "en": "A top-down action game in the style of Gauntlet: you move through winding rooms, shoot at ghosts and collect keys and supplies.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Julian Jameson · Music: Ian Waugh"
+  },
+  "images": {
+    "sstitle": "images/4a/4a12cef59651ac3ebf6eb0cd29c9ce62048a82cc.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c79450ef555c2595c0bf895410e09c2592f46349",
+  "md5": "160fcaef7c273e428e9dd2a88cfe49bf",
+  "crc32": "0c7d26e4",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "seastalker.d64"
+  ],
+  "title": "Seastalker",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Stu Galley, Jim Lawrence",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1984. Die Unterwasserstation Aquadome wird von einem Seeungeheuer angegriffen. Als junger Erfinder macht man sich mit dem Tauchboot Scimitar auf den Weg, um zu helfen. Der eigene Name kommt in der Geschichte vor.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Stu Galley, Jim Lawrence",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1984. Die Unterwasserstation Aquadome wird von einem Seeungeheuer angegriffen. Als junger Erfinder macht man sich mit dem Tauchboot Scimitar auf den Weg, um zu helfen. Der eigene Name kommt in der Geschichte vor.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Stu Galley, Jim Lawrence",
+    "en": "A conversion of Infocom's 1984 text adventure. The underwater station Aquadome is under attack from a sea monster. As a young inventor you set out in the submarine Scimitar to help. Your own name appears in the story.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Stu Galley, Jim Lawrence"
+  },
+  "images": {
+    "ss": "images/8e/8e1b119e68c55f483bbbadd1ddd94549afde692b.png",
+    "sstitle": "images/af/af59142ce35c2859bcfc00226483ef439c16f569.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

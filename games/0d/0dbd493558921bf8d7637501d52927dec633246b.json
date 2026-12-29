@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0dbd493558921bf8d7637501d52927dec633246b",
+  "md5": "697312deb3a1d4ac2f01855c5c18dcd4",
+  "crc32": "16f0adc3",
+  "size": 4649,
+  "format": "PRG",
+  "files": [
+    "mels_disco_bassoon.prg"
+  ],
+  "title": "Mels Disco Bassoon",
+  "year": "2026",
+  "developer": "orac81",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Denkspiel um einen Bandnamen: Der Computer denkt sich einen Namen aus und verstreut die Buchstaben auf dem Bildschirm. Man sammelt sie der Reihe nach ein, darf die eigene Spur aber nicht kreuzen. Fragezeichen ersetzen schwer erreichbare Buchstaben, Blumen bringen Bonuspunkte.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: orac81",
+  "texts": {
+    "de": "Denkspiel um einen Bandnamen: Der Computer denkt sich einen Namen aus und verstreut die Buchstaben auf dem Bildschirm. Man sammelt sie der Reihe nach ein, darf die eigene Spur aber nicht kreuzen. Fragezeichen ersetzen schwer erreichbare Buchstaben, Blumen bringen Bonuspunkte.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: orac81",
+    "en": "A puzzle game about a band name: the computer makes up a name and scatters the letters across the screen. You collect them in order but must not cross your own trail. Question marks replace letters that are hard to reach, flowers give bonus points.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: orac81"
+  },
+  "images": {
+    "ss": "images/af/af78849f4b0c3d5f3af4fa52d867a96bf11a7c62.png",
+    "sstitle": "images/4c/4cbc4dcb059ea931b63ee99b30a01d8c1e3a6ad4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

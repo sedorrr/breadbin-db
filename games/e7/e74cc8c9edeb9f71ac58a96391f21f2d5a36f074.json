@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e74cc8c9edeb9f71ac58a96391f21f2d5a36f074",
+  "md5": "7ff8e4a159ecb39b5bd5f9d214515402",
+  "crc32": "1dbefc8c",
+  "size": 13520,
+  "format": "PRG",
+  "files": [
+    "Indoor Soccer (1986)(Magnificent 7 Software).prg"
+  ],
+  "title": "Indoor Soccer",
+  "year": "1986",
+  "publisher": "Magnificent 7 Software",
+  "developer": "Magnificent 7 Software",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Hallenfußball mit kleinen Mannschaften: Man steuert den Spieler am Ball, spielt ab und schießt aufs Tor, gegen den Computer oder eine zweite Person.\n\nFür den C16 mit 16 KB, nur PAL. Später bei Alternative Software.",
+  "texts": {
+    "de": "Hallenfußball mit kleinen Mannschaften: Man steuert den Spieler am Ball, spielt ab und schießt aufs Tor, gegen den Computer oder eine zweite Person.\n\nFür den C16 mit 16 KB, nur PAL. Später bei Alternative Software.",
+    "en": "Indoor football with small teams: you control the player nearest the ball, pass and shoot at goal, against the computer or a second person.\n\nFor the C16 with 16 KB, PAL only. Later released by Alternative Software."
+  },
+  "images": {
+    "ss": "images/a8/a840e0c9126bf193db2807ed259a91af8ef81066.png",
+    "sstitle": "images/e0/e0157ac00b56629ea3cbcdc9042cb279e93d0616.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

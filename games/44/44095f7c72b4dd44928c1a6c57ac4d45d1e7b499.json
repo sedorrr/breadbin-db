@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "44095f7c72b4dd44928c1a6c57ac4d45d1e7b499",
+  "md5": "b80874f22898f2a46945484a4dd1bc16",
+  "crc32": "6450d87f",
+  "size": 10287,
+  "format": "PRG",
+  "files": [
+    "Pacmania (1985)(Mr. Chip Software).prg"
+  ],
+  "title": "Pacmania",
+  "year": "1985",
+  "publisher": "Mr. Chip Software",
+  "developer": "Shaun Southern",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach dem Vorbild von Pac-Man: Man frisst alle Punkte im Labyrinth und weicht vier Geistern aus. Mit dem isometrischen Spiel gleichen Namens von 1987 hat es nichts zu tun.\n\nFür PAL und NTSC, gesteuert mit Joystick in Anschluss 2. Eine der beiden Dateien ist in der Sammlung als fehlerhaft gekennzeichnet.\n\nCode: Shaun Southern",
+  "texts": {
+    "de": "Spiel nach dem Vorbild von Pac-Man: Man frisst alle Punkte im Labyrinth und weicht vier Geistern aus. Mit dem isometrischen Spiel gleichen Namens von 1987 hat es nichts zu tun.\n\nFür PAL und NTSC, gesteuert mit Joystick in Anschluss 2. Eine der beiden Dateien ist in der Sammlung als fehlerhaft gekennzeichnet.\n\nCode: Shaun Southern",
+    "en": "A game modelled on Pac-Man: you eat all the dots in the maze and avoid four ghosts. It has nothing to do with the isometric game of the same name from 1987.\n\nFor PAL and NTSC, controlled by joystick in port 2. One of the two files is marked as faulty in the collection.\n\nCode: Shaun Southern"
+  },
+  "images": {
+    "ss": "images/0f/0f67123b73d48fa5fc425e2c8f2520a66c0b6cbc.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

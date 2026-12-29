@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f08ebe7bb71e76a2db1ed4e29e158af5e2bf3def",
+  "md5": "eb9ef2f38e708531f18a85048b37b365",
+  "crc32": "5b5c9339",
+  "size": 44853,
+  "format": "PRG",
+  "files": [
+    "Flash Gordon (1990)(TCFS)(PD).prg"
+  ],
+  "title": "Flash Gordon",
+  "year": "1990",
+  "publisher": "TCFS",
+  "developer": "TCFS",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Actionspiel in drei Abschnitten nach der Comicfigur: Flash Gordon kämpft sich durch den Dschungel, tritt im Zweikampf an und rast am Ende auf einem Fluggerät über das Land, um Ming aufzuhalten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+  "texts": {
+    "de": "Actionspiel in drei Abschnitten nach der Comicfigur: Flash Gordon kämpft sich durch den Dschungel, tritt im Zweikampf an und rast am Ende auf einem Fluggerät über das Land, um Ming aufzuhalten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+    "en": "An action game in three stages based on the comic hero: Flash Gordon fights through the jungle, faces an opponent in single combat and finally races across the land on a flying machine to stop Ming.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: TCFS"
+  },
+  "images": {
+    "ss": "images/1c/1c6a6cf48774b45acb15504f872007d8d4eecb4c.png",
+    "sstitle": "images/69/69f6460d6deab9d3fc6e47771cacc3303ac3c610.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

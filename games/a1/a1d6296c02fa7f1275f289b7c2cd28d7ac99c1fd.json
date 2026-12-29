@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "a1d6296c02fa7f1275f289b7c2cd28d7ac99c1fd",
+  "md5": "528053a2602c47de07db54c618cfef7b",
+  "crc32": "1ef59e57",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Shark Attack (1986)(Firebird).prg"
+  ],
+  "title": "Shark Attack",
+  "year": "1986",
+  "publisher": "Firebird",
+  "developer": "Mr. Micro (Greg Duddle)",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Als Taucher bewegt man sich zwischen Wracks durchs Meer und wehrt sich gegen Haie. Die Atemluft wird knapp und muss rechtzeitig aufgefüllt werden.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auf der Hülle heißt das Spiel nur Shark.\n\nCode: Greg Duddle",
+  "texts": {
+    "de": "Als Taucher bewegt man sich zwischen Wracks durchs Meer und wehrt sich gegen Haie. Die Atemluft wird knapp und muss rechtzeitig aufgefüllt werden.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auf der Hülle heißt das Spiel nur Shark.\n\nCode: Greg Duddle",
+    "en": "As a diver you move through the sea between wrecks and defend yourself against sharks. Air runs low and has to be replenished in time.\n\nFor the C16 with 16 KB, PAL and NTSC. The cover simply calls it Shark.\n\nCode: Greg Duddle"
+  },
+  "images": {
+    "ss": "images/a5/a523d32f6af430687a7b4118eefff39a6a1655f0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

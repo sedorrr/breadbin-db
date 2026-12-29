@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "8ac6358cfb79695e84020059eedba8925ce0f674",
+  "md5": "3efb0a50711494d50e077ac89b303681",
+  "crc32": "eef2ab72",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "proky_casual_collection.d64"
+  ],
+  "title": "Proky Casual Collection",
+  "year": "2026",
+  "publisher": "Proky",
+  "developer": "Proky",
+  "genres": [
+    "Sammlung"
+  ],
+  "players": "1",
+  "synopsis": "Diskette mit sieben kleinen Spielen nach dem Vorbild bekannter Handyspiele, darunter Sortier-, Lege- und Geschicklichkeitsspiele.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette. Mehrere der Spiele gibt es auch einzeln.\n\nCode: Proky, siz",
+  "texts": {
+    "de": "Diskette mit sieben kleinen Spielen nach dem Vorbild bekannter Handyspiele, darunter Sortier-, Lege- und Geschicklichkeitsspiele.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette. Mehrere der Spiele gibt es auch einzeln.\n\nCode: Proky, siz",
+    "en": "A disk with seven small games modelled on well-known mobile games, including sorting, tile-matching and skill games.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only, disk only. Several of the games are also available separately.\n\nCode: Proky, siz"
+  },
+  "images": {
+    "sstitle": "images/68/6800cfdf8414ade73e73b8e6d8d302b3a83d8b67.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

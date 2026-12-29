@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a53c1c9165d2abcd48c29f46ea345ba7dbc668b6",
+  "md5": "ca5128005b7fe9a87ef9afa07b5170c1",
+  "crc32": "752e1456",
+  "size": 40112,
+  "format": "PRG",
+  "files": [
+    "Dudaorru Patric (1989)(Novotrade)(hu)[cr Muffbusters][a].prg"
+  ],
+  "title": "Dudaorrú Patric",
+  "year": "1989",
+  "publisher": "Novotrade",
+  "developer": "Batya, Mucsi (Octasoft)",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Patric mit der Hupennase sucht den Weg aus einem Schloss. Man läuft und springt durch 50 Bildschirme und weicht Fallen aus.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: Batya, Mucsi · Grafik: Jeva · Musik: Kabo",
+  "texts": {
+    "de": "Patric mit der Hupennase sucht den Weg aus einem Schloss. Man läuft und springt durch 50 Bildschirme und weicht Fallen aus.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: Batya, Mucsi · Grafik: Jeva · Musik: Kabo",
+    "en": "Horn-nosed Patric looks for the way out of a castle. You run and jump through 50 screens and avoid traps.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian.\n\nCode: Batya, Mucsi · Graphics: Jeva · Music: Kabo"
+  },
+  "images": {
+    "ss": "images/9b/9bda43e871c36458efad3c36f2f62ddda795d35b.png",
+    "sstitle": "images/0f/0fa6f70f463516537e82e2dd797f4518950b6a91.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

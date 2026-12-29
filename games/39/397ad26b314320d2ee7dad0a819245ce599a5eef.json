@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "397ad26b314320d2ee7dad0a819245ce599a5eef",
+  "md5": "62a1beacfc6b6f0af93f92d5f250713a",
+  "crc32": "1a94e482",
+  "size": 24320,
+  "format": "PRG",
+  "files": [
+    "Indoor Sports (198x)(Tynesoft Computer Software)(GB).prg"
+  ],
+  "title": "Indoor Sports",
+  "year": "1988",
+  "publisher": "Tynesoft",
+  "developer": "Ian Davison",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Drei Sportarten für drinnen: Darts, Bowling und Tischtennis.\n\nFür den C16 mit 16 KB, nur PAL. Mehrere Teile auf einer Kassette.\n\nCode: Ian Davison",
+  "texts": {
+    "de": "Drei Sportarten für drinnen: Darts, Bowling und Tischtennis.\n\nFür den C16 mit 16 KB, nur PAL. Mehrere Teile auf einer Kassette.\n\nCode: Ian Davison",
+    "en": "Three indoor sports: darts, bowling and table tennis.\n\nFor the C16 with 16 KB, PAL only. Several parts on one tape.\n\nCode: Ian Davison"
+  },
+  "images": {
+    "ss": "images/98/98c00a5f1316061a9dcae610237ce06323e169e4.png",
+    "sstitle": "images/d5/d5a9bb9239c522b9cff05893e36b142da3f27855.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "959063437422d93e3275d7c413a9338b2f259f43",
+  "md5": "3e45432bb709f5fa03c115970fbd6f61",
+  "crc32": "5b87e4de",
+  "size": 27476,
+  "format": "PRG",
+  "files": [
+    "Block Memory (1997-05-11)(Assassin)(PD).prg"
+  ],
+  "title": "Block Memory",
+  "year": "1997",
+  "publisher": "Assassins",
+  "developer": "Skoro",
+  "genres": [
+    "Denkspiel",
+    "Kartenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Gedächtnisspiel: 48 Karten liegen verdeckt, und man deckt sie auf, um gleiche Bilder zu finden. Eine Leiste zeigt die verbleibende Zeit, dazu werden die Züge gezählt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Tempo und Kartensatz sind einstellbar. Mit SID-Unterstützung.\n\nCode: Skoro · Grafik: EDO, POI",
+  "texts": {
+    "de": "Gedächtnisspiel: 48 Karten liegen verdeckt, und man deckt sie auf, um gleiche Bilder zu finden. Eine Leiste zeigt die verbleibende Zeit, dazu werden die Züge gezählt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Tempo und Kartensatz sind einstellbar. Mit SID-Unterstützung.\n\nCode: Skoro · Grafik: EDO, POI",
+    "en": "A memory game: 48 cards lie face down and you turn them over to find matching pictures. A bar shows the time left and your moves are counted.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Speed and card set can be changed. Supports a SID card.\n\nCode: Skoro · Graphics: EDO, POI"
+  },
+  "images": {
+    "ss": "images/64/641584d202a248991ea5aff0ebde427adb7ea9e2.png",
+    "sstitle": "images/c3/c3fea1675a31f4dc06f5cfdc8acf6f6b4b2643fa.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

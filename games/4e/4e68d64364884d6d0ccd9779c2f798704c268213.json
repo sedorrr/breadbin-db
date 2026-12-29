@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4e68d64364884d6d0ccd9779c2f798704c268213",
+  "md5": "142714681380a26df1a051cb2fb9374d",
+  "crc32": "da04151a",
+  "size": 60568,
+  "format": "PRG",
+  "files": [
+    "alex_new_adventures.prg"
+  ],
+  "title": "Alex' New Adventures",
+  "year": "2026",
+  "publisher": "Vilmos Molnár",
+  "developer": "Vilmos Molnár",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Fortsetzung von Alex Is Back mit 50 Räumen in zehn Welten, darunter Wüste, Tiefsee, Friedhof und ein Reich in den Wolken. Man sammelt alle Edelsteine ein und erreicht die Tür, bevor die Zeit abläuft. In jedem zehnten Raum tritt man gegen Sir Willy an.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Jeder Raum hat einen Code zum Weiterspielen.\n\nGestaltung: Vilmos Molnár",
+  "texts": {
+    "de": "Fortsetzung von Alex Is Back mit 50 Räumen in zehn Welten, darunter Wüste, Tiefsee, Friedhof und ein Reich in den Wolken. Man sammelt alle Edelsteine ein und erreicht die Tür, bevor die Zeit abläuft. In jedem zehnten Raum tritt man gegen Sir Willy an.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Jeder Raum hat einen Code zum Weiterspielen.\n\nGestaltung: Vilmos Molnár",
+    "en": "The follow-up to Alex Is Back with 50 rooms in ten worlds, among them a desert, the deep sea, a graveyard and a kingdom in the clouds. You collect every gem and reach the door before time runs out. In every tenth room you face Sir Willy.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Every room has a code for continuing.\n\nDesign: Vilmos Molnár"
+  },
+  "images": {
+    "ss": "images/f1/f1c57482a354bb0a91fd6d19cb1fbe108cec19dc.png",
+    "sstitle": "images/d1/d15d412581967c2ff08a483ab6f05970d2eb0fa2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

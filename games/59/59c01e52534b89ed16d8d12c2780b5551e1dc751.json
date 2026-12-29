@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "sha1": "59c01e52534b89ed16d8d12c2780b5551e1dc751",
+  "md5": "b0f5c8dae12fe6a865c44764daf31e2f",
+  "crc32": "6352c3bc",
+  "size": 37998,
+  "format": "PRG",
+  "files": [
+    "samantha_fox_strip_poker.prg"
+  ],
+  "title": "Samantha Fox Strip Poker",
+  "year": "2026",
+  "publisher": "Easy Riders",
+  "developer": "Easy Riders; Original: Martech",
+  "genres": [
+    "Kartenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Pokerspiel gegen den Rechner: Man erhält fünf Karten, setzt, tauscht Karten und versucht, der Gegnerin das Geld abzunehmen.\n\nFür C16 und Plus/4. Umsetzung des Spiels von 1986. Richtet sich an Erwachsene.",
+  "texts": {
+    "de": "Pokerspiel gegen den Rechner: Man erhält fünf Karten, setzt, tauscht Karten und versucht, der Gegnerin das Geld abzunehmen.\n\nFür C16 und Plus/4. Umsetzung des Spiels von 1986. Richtet sich an Erwachsene.",
+    "en": "A poker game against the computer: you are dealt five cards, bet, exchange cards and try to win your opponent's money.\n\nFor the C16 and Plus/4. Conversion of the 1986 game. Intended for adults."
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

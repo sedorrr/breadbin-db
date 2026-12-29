@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "61f0b2a6edd0ea2a6e5dc535ea3f59ba30bda108",
+  "md5": "8ed8dcef04f84c4eac7cdd652f9e9a5f",
+  "crc32": "832a8e23",
+  "size": 12288,
+  "format": "PRG",
+  "files": [
+    "Punchy (1984)(CBM).prg"
+  ],
+  "title": "Punchy",
+  "year": "1984",
+  "publisher": "Commodore",
+  "developer": "Mr. Micro (Evan Parton)",
+  "genres": [
+    "Plattform",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Geschicklichkeitsspiel auf der Bühne eines Kasperltheaters: Punchy muss von links nach rechts über die Bühne, um Judy zu retten, und springt dabei über Gruben, Gegenstände und fliegende Geschosse. Jede Szene bringt neue Hindernisse, und die Zeit läuft mit.\n\nEines der ersten Spiele für den C16, für PAL-Geräte. Gesteuert wird mit der Tastatur: < und > zum Laufen, die Commodore-Taste zum Springen. Eine der Dateien enthält einen Trainer (+1) und braucht 32 KB.\n\nCode: Evan Parton",
+  "texts": {
+    "de": "Geschicklichkeitsspiel auf der Bühne eines Kasperltheaters: Punchy muss von links nach rechts über die Bühne, um Judy zu retten, und springt dabei über Gruben, Gegenstände und fliegende Geschosse. Jede Szene bringt neue Hindernisse, und die Zeit läuft mit.\n\nEines der ersten Spiele für den C16, für PAL-Geräte. Gesteuert wird mit der Tastatur: < und > zum Laufen, die Commodore-Taste zum Springen. Eine der Dateien enthält einen Trainer (+1) und braucht 32 KB.\n\nCode: Evan Parton",
+    "en": "A game of skill on the stage of a Punch and Judy show: Punchy has to cross the stage from left to right to rescue Judy, jumping over pits, objects and flying missiles. Every scene brings new obstacles, and time is running.\n\nOne of the first games for the C16, for PAL machines. It is played with the keyboard: < and > to walk, the Commodore key to jump. One of the files includes a trainer (+1) and needs 32 KB.\n\nCode: Evan Parton"
+  },
+  "images": {
+    "ss": "images/c9/c95e6d48c8d96055e0a5514c8cedcfd7faa47dda.png",
+    "sstitle": "images/37/3737aefdafa006d72f469105d3460eb091f900c8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

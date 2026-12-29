@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a0b3ec7c118da1ebc158bb9d1ccd451cc023e947",
+  "md5": "6f1c48798cbf9879dc09af8f809a3d65",
+  "crc32": "2ce6249d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "wishbringer.d64"
+  ],
+  "title": "Wishbringer",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Brian Moriarty",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1985. Als Postangestellter in Festeron soll man einen Brief in den Zauberladen bringen. Dort bittet die Besitzerin um Hilfe bei der Suche nach ihrer schwarzen Katze. Auf dem Rückweg hat sich das Städtchen in das düstere Witchville verwandelt. Der Stein Wishbringer kann Wünsche erfüllen, viele Rätsel lassen sich aber auch ohne ihn lösen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Brian Moriarty",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1985. Als Postangestellter in Festeron soll man einen Brief in den Zauberladen bringen. Dort bittet die Besitzerin um Hilfe bei der Suche nach ihrer schwarzen Katze. Auf dem Rückweg hat sich das Städtchen in das düstere Witchville verwandelt. Der Stein Wishbringer kann Wünsche erfüllen, viele Rätsel lassen sich aber auch ohne ihn lösen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Brian Moriarty",
+    "en": "A conversion of Infocom's 1985 text adventure. As a postal clerk in Festeron you are to deliver a letter to the magic shop. Its owner asks you to help find her black cat. On your way back the little town has turned into gloomy Witchville. The Wishbringer stone can grant wishes, but many puzzles can also be solved without it.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Brian Moriarty"
+  },
+  "images": {
+    "ss": "images/aa/aacfef800a1f3cc39c377055fe0d1774bc16840f.png",
+    "sstitle": "images/ad/ad1009fd81c41d2bb4c76733b798667a1fcd6ce3.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

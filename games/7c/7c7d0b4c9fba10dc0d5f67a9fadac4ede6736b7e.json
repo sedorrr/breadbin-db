@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7c7d0b4c9fba10dc0d5f67a9fadac4ede6736b7e",
+  "md5": "2972882a153db3406d706f90208809ed",
+  "crc32": "8f13a04c",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "ghosts_n_goblins_arcade_version.d64"
+  ],
+  "title": "Ghosts'n Goblins Arcade Version",
+  "year": "2026",
+  "publisher": "TCFS",
+  "developer": "TCFS; Original: Capcom",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ritter Arthur zieht los, um Prinzessin Prin-Prin aus der Gewalt der Dämonen zu befreien. In sieben Leveln läuft, springt und klettert er durch Friedhof, Wald und Burgen und wirft Lanzen und andere Waffen auf Untote. Der erste Treffer kostet die Rüstung, der zweite ein Leben.\n\nUmsetzung des Capcom-Automaten von 1985 für den Plus/4 mit 64 KB, eine Diskette, für PAL und NTSC.\n\nCode: TCFS · Zusätzliche Grafik: Unreal, Chronos · Musik: Csabo",
+  "texts": {
+    "de": "Ritter Arthur zieht los, um Prinzessin Prin-Prin aus der Gewalt der Dämonen zu befreien. In sieben Leveln läuft, springt und klettert er durch Friedhof, Wald und Burgen und wirft Lanzen und andere Waffen auf Untote. Der erste Treffer kostet die Rüstung, der zweite ein Leben.\n\nUmsetzung des Capcom-Automaten von 1985 für den Plus/4 mit 64 KB, eine Diskette, für PAL und NTSC.\n\nCode: TCFS · Zusätzliche Grafik: Unreal, Chronos · Musik: Csabo",
+    "en": "The knight Arthur sets out to free Princess Prin-Prin from the demons. In seven levels he runs, jumps and climbs through a graveyard, a forest and castles, throwing lances and other weapons at the undead. The first hit costs him his armour, the second a life.\n\nConversion of the 1985 Capcom arcade machine for the Plus/4 with 64 KB, one disk, for PAL and NTSC.\n\nCode: TCFS · Additional graphics: Unreal, Chronos · Music: Csabo"
+  },
+  "images": {
+    "ss": "images/a3/a397b9a5b653969a25ba02a00341a58f2c8a7fa3.png",
+    "sstitle": "images/7c/7c82ccf1df43ea98959b550e42ea88f0a8e7f75b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

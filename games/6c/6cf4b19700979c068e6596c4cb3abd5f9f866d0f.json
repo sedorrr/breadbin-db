@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6cf4b19700979c068e6596c4cb3abd5f9f866d0f",
+  "md5": "2665fda04cb0a503e88f083f2cf29df5",
+  "crc32": "b5e08701",
+  "size": 27617,
+  "format": "PRG",
+  "files": [
+    "Two To One (1990)(Kingsoft)[t +1 Obelix].prg"
+  ],
+  "title": "Two to One",
+  "year": "1990",
+  "publisher": "Kingsoft",
+  "developer": "Jörg Dierks",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Man lenkt einen Stab mit zwei verschiedenfarbigen Enden durch den Weltraum und sammelt Uhren ein. Berührt werden darf eine Uhr nur mit dem Ende in ihrer Farbe. In jedem der zwölf Level erscheinen neun Uhren nacheinander, und jede übernimmt die Restzeit der vorigen.\n\nBraucht 32 KB Speicher, nur PAL. Zu zweit lenkt jeder ein Ende des Stabes.\n\nCode: Jörg Dierks",
+  "texts": {
+    "de": "Man lenkt einen Stab mit zwei verschiedenfarbigen Enden durch den Weltraum und sammelt Uhren ein. Berührt werden darf eine Uhr nur mit dem Ende in ihrer Farbe. In jedem der zwölf Level erscheinen neun Uhren nacheinander, und jede übernimmt die Restzeit der vorigen.\n\nBraucht 32 KB Speicher, nur PAL. Zu zweit lenkt jeder ein Ende des Stabes.\n\nCode: Jörg Dierks",
+    "en": "You steer a rod with two differently coloured ends through space and collect clocks. A clock may only be touched with the end of its own colour. In each of the twelve levels nine clocks appear one after another, each inheriting the time left on the previous one.\n\nNeeds 32 KB of memory, PAL only. With two players each controls one end of the rod.\n\nCode: Jörg Dierks"
+  },
+  "images": {
+    "ss": "images/db/db949f57ebf758b22c34527c3555022a6b425172.png",
+    "sstitle": "images/c0/c09b22207906a7867d3ea8b1809e7ea3e0ad87f2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

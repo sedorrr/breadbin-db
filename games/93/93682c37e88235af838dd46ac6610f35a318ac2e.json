@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "93682c37e88235af838dd46ac6610f35a318ac2e",
+  "md5": "991db4f541b3ecd1e92ef86aae59ced0",
+  "crc32": "cd186427",
+  "size": 56511,
+  "format": "PRG",
+  "files": [
+    "ur_finkel.prg"
+  ],
+  "title": "UR Finkel",
+  "year": "2026",
+  "developer": "vonglurt",
+  "genres": [
+    "Brettspiele",
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Königlichen Spiels von Ur, eines rund 4600 Jahre alten Brettspiels, nach den Regeln von Irving Finkel. Man spielt gegen den Computer „Urbot“ oder zu zweit; auf Wunsch wirft man echte Lose und gibt das Ergebnis ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte.\n\nCode: vonglurt",
+  "texts": {
+    "de": "Umsetzung des Königlichen Spiels von Ur, eines rund 4600 Jahre alten Brettspiels, nach den Regeln von Irving Finkel. Man spielt gegen den Computer „Urbot“ oder zu zweit; auf Wunsch wirft man echte Lose und gibt das Ergebnis ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte.\n\nCode: vonglurt",
+    "en": "A version of the Royal Game of Ur, a board game around 4,600 years old, using Irving Finkel's rules. You play against the computer, “Urbot”, or with two players; if you like, you can cast real lots and enter the result.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in English.\n\nCode: vonglurt"
+  },
+  "images": {
+    "ss": "images/a0/a0d4ac575c3596b5298ebc9c9bf900b012d815d0.png",
+    "sstitle": "images/7d/7d9b31ae90c9b565863774d556d3f0a88b73c5e1.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

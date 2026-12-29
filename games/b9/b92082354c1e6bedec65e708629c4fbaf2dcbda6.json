@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b92082354c1e6bedec65e708629c4fbaf2dcbda6",
+  "md5": "1bf0cf7cc975827232137c857cbaf18a",
+  "crc32": "e2042d5c",
+  "size": 580322,
+  "format": "TAP",
+  "files": [
+    "3D Ghost Chase (1987)(MicroValue)(GB).tap"
+  ],
+  "title": "3D Ghost Chase",
+  "year": "1987",
+  "publisher": "Tynesoft",
+  "developer": "Julian Jameson",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Pac-Man aus der Ich-Sicht: Links sieht man die Gänge vor sich, rechts eine Karte des Labyrinths. Man sammelt die Punkte ein und geht den Geistern aus dem Weg.\n\nFür den C16 mit 16 KB, nur PAL. Nur auf einer Sammlung erschienen, dort 3D Maze genannt.\n\nCode: Julian Jameson",
+  "texts": {
+    "de": "Pac-Man aus der Ich-Sicht: Links sieht man die Gänge vor sich, rechts eine Karte des Labyrinths. Man sammelt die Punkte ein und geht den Geistern aus dem Weg.\n\nFür den C16 mit 16 KB, nur PAL. Nur auf einer Sammlung erschienen, dort 3D Maze genannt.\n\nCode: Julian Jameson",
+    "en": "Pac-Man in first-person view: on the left you see the corridors ahead, on the right a map of the maze. You collect the dots and avoid the ghosts.\n\nFor the C16 with 16 KB, PAL only. Only released on a compilation, where it is called 3D Maze.\n\nCode: Julian Jameson"
+  },
+  "images": {
+    "ss": "images/42/426da18a06276f7cd40003080c6e88a78e7aebab.png",
+    "sstitle": "images/e5/e5f130eee648c7e6bdb495475b2724712c1e95cf.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

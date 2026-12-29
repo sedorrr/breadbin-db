@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "6c5e6719f5add313eb9206831707497e6a1174bc",
+  "md5": "8bb90ff554267f3184b846f0f3f83a87",
+  "crc32": "4b542192",
+  "size": 12290,
+  "format": "PRG",
+  "files": [
+    "Battle Star (1987)(Tynesoft Computer Software)(GB).prg"
+  ],
+  "title": "Battle Star",
+  "year": "1987",
+  "publisher": "Tynesoft",
+  "developer": "Ian Davison",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Man fliegt mit einem kleinen Raumschiff über graue Raumstationen und schießt auf deren Anlagen, um die Zielvorgabe herunterzuzählen. Treffer kosten Schildenergie. Zwei Personen können abwechselnd spielen.\n\nFür den C16 mit 16 KB, nur PAL. Nach dem Laden mit SYS 4109 starten.\n\nCode: Ian Davison · Musik: Ian Waugh · Grafik: Ken Blakey",
+  "texts": {
+    "de": "Man fliegt mit einem kleinen Raumschiff über graue Raumstationen und schießt auf deren Anlagen, um die Zielvorgabe herunterzuzählen. Treffer kosten Schildenergie. Zwei Personen können abwechselnd spielen.\n\nFür den C16 mit 16 KB, nur PAL. Nach dem Laden mit SYS 4109 starten.\n\nCode: Ian Davison · Musik: Ian Waugh · Grafik: Ken Blakey",
+    "en": "You fly a small spaceship over grey space stations and shoot at their installations to bring down the target count. Hits cost shield energy. Two people can take turns.\n\nFor the C16 with 16 KB, PAL only. After loading, start it with SYS 4109.\n\nCode: Ian Davison · Music: Ian Waugh · Graphics: Ken Blakey"
+  },
+  "images": {
+    "ss": "images/d4/d443ec4d1b1fc31c0ef4aafeabb19020af903ec4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

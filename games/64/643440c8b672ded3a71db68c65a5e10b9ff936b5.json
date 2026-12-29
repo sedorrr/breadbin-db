@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "643440c8b672ded3a71db68c65a5e10b9ff936b5",
+  "md5": "5861ed29152df27c6bff2c99cc52a718",
+  "crc32": "a78373b7",
+  "size": 27674,
+  "format": "PRG",
+  "files": [
+    "silent_tower.prg"
+  ],
+  "title": "Silent Tower",
+  "year": "2026",
+  "publisher": "Vilmos Molnár",
+  "developer": "Vilmos Molnár",
+  "genres": [
+    "Plattform",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach Art von Impossible Mission: Man fährt mit Aufzügen durch einen Turm, durchsucht Räume, springt über Roboter und sammelt, was man für das letzte Tor braucht.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Vilmos Molnár",
+  "texts": {
+    "de": "Spiel nach Art von Impossible Mission: Man fährt mit Aufzügen durch einen Turm, durchsucht Räume, springt über Roboter und sammelt, was man für das letzte Tor braucht.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Vilmos Molnár",
+    "en": "A game in the style of Impossible Mission: you ride lifts through a tower, search rooms, jump over robots and collect what is needed for the final gate.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Vilmos Molnár"
+  },
+  "images": {
+    "ss": "images/d0/d016a85c0c60712228eac74473aa92817671e781.png",
+    "sstitle": "images/f2/f27bf4b93404e907d49ec9d51f977ae73f0dbdf7.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

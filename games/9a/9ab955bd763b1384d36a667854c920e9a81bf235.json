@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9ab955bd763b1384d36a667854c920e9a81bf235",
+  "md5": "0ade7a65c54b69ad6ff203cd51dcf2fa",
+  "crc32": "36e7a74e",
+  "size": 47520,
+  "format": "PRG",
+  "files": [
+    "Dizzy 4 (1992)(TGMS)[p].prg"
+  ],
+  "title": "Dizzy 4: Magicland Dizzy",
+  "year": "1994",
+  "publisher": "TGMS",
+  "developer": "TGMS; Original: Codemasters",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der Zauberer Zaks hat sechs von Dizzys Freunden verzaubert. Man läuft und springt durch das Zauberland, sammelt Gegenstände und erlöst die Freunde nacheinander.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ohne Geräuscheffekte, laut Vorspann aus Platzgründen. Joystick in beiden Ports oder Tastatur.\n\nUmsetzung: TGMS",
+  "texts": {
+    "de": "Der Zauberer Zaks hat sechs von Dizzys Freunden verzaubert. Man läuft und springt durch das Zauberland, sammelt Gegenstände und erlöst die Freunde nacheinander.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ohne Geräuscheffekte, laut Vorspann aus Platzgründen. Joystick in beiden Ports oder Tastatur.\n\nUmsetzung: TGMS",
+    "en": "The wizard Zaks has put a spell on six of Dizzy's friends. You run and jump through Magicland, collect objects and free the friends one after another.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. No sound effects; according to the intro there was not enough memory. Joystick in either port or keyboard.\n\nConversion: TGMS"
+  },
+  "images": {
+    "ss": "images/1d/1dc742c2b424a034ca4bfa5e2e3b40a0db8cef74.png",
+    "sstitle": "images/28/2827faa19eeacd96b3fc1fffb957a4f84d3a986d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

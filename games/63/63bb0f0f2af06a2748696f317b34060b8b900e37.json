@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "63bb0f0f2af06a2748696f317b34060b8b900e37",
+  "md5": "a97edbfbb84bb9e02c3802cc049c9956",
+  "crc32": "14943785",
+  "size": 27615,
+  "format": "PRG",
+  "files": [
+    "Golden Baton (1998)(Crown)[p].prg"
+  ],
+  "title": "The Golden Baton",
+  "year": "1985",
+  "publisher": "Paxman Promotions",
+  "developer": "Brian Howarth",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Erster Teil der Mysterious Adventures: Der goldene Stab, der dem Reich Frieden brachte, ist gestohlen worden. Man sucht ihn mit kurzen englischen Befehlen in Wald und Burg.\n\nFür den C16 mit 16 KB, nur PAL. Die C16-Fassung hat nur Text; wegen eines Fehlers ist sie nicht bis zum Ende spielbar. Crowns Umsetzung vom C64 zeigt auch Bilder.\n\nCode: Brian Howarth",
+  "texts": {
+    "de": "Erster Teil der Mysterious Adventures: Der goldene Stab, der dem Reich Frieden brachte, ist gestohlen worden. Man sucht ihn mit kurzen englischen Befehlen in Wald und Burg.\n\nFür den C16 mit 16 KB, nur PAL. Die C16-Fassung hat nur Text; wegen eines Fehlers ist sie nicht bis zum Ende spielbar. Crowns Umsetzung vom C64 zeigt auch Bilder.\n\nCode: Brian Howarth",
+    "en": "First part of the Mysterious Adventures: the Golden Baton that brought peace to the land has been stolen. You search for it in forest and castle with short English commands.\n\nFor the C16 with 16 KB, PAL only. The C16 version is text only, and a bug prevents it from being completed. Crown's conversion from the C64 also shows pictures.\n\nCode: Brian Howarth"
+  },
+  "images": {
+    "ss": "images/47/474e5af4855ab73a68100838acd590109db36e07.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

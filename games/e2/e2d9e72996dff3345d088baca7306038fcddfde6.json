@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e2d9e72996dff3345d088baca7306038fcddfde6",
+  "md5": "192232046454a3b15ba4dcf0763a4942",
+  "crc32": "cf64c984",
+  "size": 24188,
+  "format": "PRG",
+  "files": [
+    "snake_puzzle.prg"
+  ],
+  "title": "Snake Puzzle",
+  "year": "2026",
+  "developer": "AnyStone",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Denkspiel mit 300 Leveln: Man bewegt eine Schlange Feld für Feld über Mauern, frisst Äpfel, um länger zu werden, und bringt sie zum Ausgang. Ohne Halt fällt die Schlange herunter.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.\n\nCode: AnyStone · Musik: Csabo · Grafik: pzsolt, Musaic",
+  "texts": {
+    "de": "Denkspiel mit 300 Leveln: Man bewegt eine Schlange Feld für Feld über Mauern, frisst Äpfel, um länger zu werden, und bringt sie zum Ausgang. Ohne Halt fällt die Schlange herunter.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.\n\nCode: AnyStone · Musik: Csabo · Grafik: pzsolt, Musaic",
+    "en": "A puzzle game with 300 levels: you move a snake square by square across walls, eat apples to grow longer and bring it to the exit. Without support, the snake falls down.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC.\n\nCode: AnyStone · Music: Csabo · Graphics: pzsolt, Musaic"
+  },
+  "images": {
+    "ss": "images/8d/8db651c98c255ad62b552a83a0d1136045c2f921.png",
+    "sstitle": "images/2a/2a6b148fc840d3994f0474e7e6de25a6209b3ee8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

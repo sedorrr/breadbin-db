@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "18d389f9358fcb4581bd2f3a39d473961bcd53e5",
+  "md5": "a3b39536d60efa806d8fce190d0d5b9e",
+  "crc32": "8c30df14",
+  "size": 50135,
+  "format": "PRG",
+  "files": [
+    "space_madness.prg"
+  ],
+  "title": "Space Madness",
+  "year": "2026",
+  "publisher": "Inquisitor Software Studio (ISS)",
+  "developer": "Andras",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraumspiel, in dem die Gegner in Wellen zu dritt angreifen. Man weicht ihnen aus und schießt sie ab, bis alle Wellen überstanden sind.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.\n\nCode: Andras",
+  "texts": {
+    "de": "Weltraumspiel, in dem die Gegner in Wellen zu dritt angreifen. Man weicht ihnen aus und schießt sie ab, bis alle Wellen überstanden sind.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.\n\nCode: Andras",
+    "en": "A space shooter in which the enemies attack in waves of three. You dodge and shoot them until all waves have been survived.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC.\n\nCode: Andras"
+  },
+  "images": {
+    "ss": "images/99/99c0a8b77b22c188b39a812c68f03b128b2d714a.png",
+    "sstitle": "images/14/14ba1604465ee6b0776d09998848de020da29ecf.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

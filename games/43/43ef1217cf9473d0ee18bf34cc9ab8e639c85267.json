@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "43ef1217cf9473d0ee18bf34cc9ab8e639c85267",
+  "md5": "9fa5cde73e6004c526182622a40044af",
+  "crc32": "26dec0f8",
+  "size": 14275,
+  "format": "PRG",
+  "files": [
+    "Pyramid Guy (19xx)(Terrorists)(PD).prg"
+  ],
+  "title": "Pyramid Guy",
+  "year": "1988",
+  "publisher": "Computer-Aktiv-Verlag",
+  "developer": "Mark Lünnemann, Michael Sperling",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "In den Kammern einer Pyramide sucht man den Weg zum Ausgang. Man läuft und macht kleine oder große Sprünge; die Zahl der Figuren ist begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Programm zum Abtippen aus der Zeitschrift „Commodore Welt“. Hier in der Fassung von Tarzan (Terrorists).\n\nCode: Mark Lünnemann, Michael Sperling",
+  "texts": {
+    "de": "In den Kammern einer Pyramide sucht man den Weg zum Ausgang. Man läuft und macht kleine oder große Sprünge; die Zahl der Figuren ist begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Programm zum Abtippen aus der Zeitschrift „Commodore Welt“. Hier in der Fassung von Tarzan (Terrorists).\n\nCode: Mark Lünnemann, Michael Sperling",
+    "en": "You look for the way to the exit in the chambers of a pyramid. You walk and make small or big jumps; the number of guys is limited.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. A type-in program from the German magazine “Commodore Welt”. This is the version by Tarzan (Terrorists).\n\nCode: Mark Lünnemann, Michael Sperling"
+  },
+  "images": {
+    "ss": "images/3e/3eb4536830450b1c642e3e1b96b5447f187f6e86.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

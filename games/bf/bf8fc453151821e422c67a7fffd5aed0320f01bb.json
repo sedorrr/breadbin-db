@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "bf8fc453151821e422c67a7fffd5aed0320f01bb",
+  "md5": "e3ec2f23eb222c0eb13ba40169e55683",
+  "crc32": "836d0c03",
+  "size": 155256,
+  "format": "TAP",
+  "files": [
+    "Powerball (19xx)(Mastertronic).tap"
+  ],
+  "title": "Power Ball",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Patrick Strassen",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Man lenkt einen hüpfenden Ball durch acht scrollende Level, weicht spitzen Gegenständen aus und darf nicht in die Lücken fallen. Die Zeit ist begrenzt.\n\nFür den C16 mit 16 KB, nur PAL. Auf der Hülle Powerball geschrieben. Joystick in Port 2.\n\nCode: Patrick Strassen",
+  "texts": {
+    "de": "Man lenkt einen hüpfenden Ball durch acht scrollende Level, weicht spitzen Gegenständen aus und darf nicht in die Lücken fallen. Die Zeit ist begrenzt.\n\nFür den C16 mit 16 KB, nur PAL. Auf der Hülle Powerball geschrieben. Joystick in Port 2.\n\nCode: Patrick Strassen",
+    "en": "You guide a bouncing ball through eight scrolling levels, avoid sharp objects and must not fall into the gaps. Time is limited.\n\nFor the C16 with 16 KB, PAL only. Spelled Powerball on the cover. Joystick in port 2.\n\nCode: Patrick Strassen"
+  },
+  "images": {
+    "sstitle": "images/26/26032154db8f73d66521a911bf795f4d18949ecb.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

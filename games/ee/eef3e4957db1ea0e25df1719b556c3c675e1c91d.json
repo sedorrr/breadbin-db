@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "eef3e4957db1ea0e25df1719b556c3c675e1c91d",
+  "md5": "6a772c64f370fb06130a174f50fc6fc7",
+  "crc32": "74ff78f5",
+  "size": 24013,
+  "format": "PRG",
+  "files": [
+    "battlezone.prg"
+  ],
+  "title": "Battlezone (KiCHY)",
+  "year": "2026",
+  "publisher": "KiCHY",
+  "developer": "KiCHY; Original: Atari",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Atari-Automaten nach der C64-Fassung: Im Panzer fährt man über eine Ebene aus Liniengrafik, spürt mit dem Radar gegnerische Panzer auf und schießt sie ab, bevor sie selbst treffen. Pyramiden und Blöcke geben Deckung.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Die Datei enthält eine Anleitung zum Blättern; ESC startet das Spiel.\n\nUmsetzung: KiCHY",
+  "texts": {
+    "de": "Umsetzung des Atari-Automaten nach der C64-Fassung: Im Panzer fährt man über eine Ebene aus Liniengrafik, spürt mit dem Radar gegnerische Panzer auf und schießt sie ab, bevor sie selbst treffen. Pyramiden und Blöcke geben Deckung.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Die Datei enthält eine Anleitung zum Blättern; ESC startet das Spiel.\n\nUmsetzung: KiCHY",
+    "en": "A conversion of the Atari arcade game based on the C64 version: in a tank you drive across a plain of line graphics, use the radar to track down enemy tanks and shoot them before they hit you. Pyramids and blocks provide cover.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. The file includes a paged manual; ESC starts the game.\n\nConversion: KiCHY"
+  },
+  "images": {
+    "ss": "images/73/736c8d6efd9ff9ee8a8a5afcd8d20250427197ca.png",
+    "sstitle": "images/45/455f49cb05ac8a927e13796739d7ccd730511e9e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

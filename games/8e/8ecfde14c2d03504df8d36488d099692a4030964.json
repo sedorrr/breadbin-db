@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "8ecfde14c2d03504df8d36488d099692a4030964",
+  "md5": "db3fb4492697e05dd4ac8f4f182c967d",
+  "crc32": "cc3110f5",
+  "size": 33875,
+  "format": "PRG",
+  "files": [
+    "Dangerous Mission (1992)(Moldi)(PD).prg"
+  ],
+  "title": "Dangerous Mission",
+  "year": "1992",
+  "publisher": "Moldi",
+  "developer": "Moldi",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Hubschrauber fliegt man durch ein verwinkeltes Höhlensystem in Schwarz-Weiß und darf nirgends anstoßen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Moldi",
+  "texts": {
+    "de": "Mit einem Hubschrauber fliegt man durch ein verwinkeltes Höhlensystem in Schwarz-Weiß und darf nirgends anstoßen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Moldi",
+    "en": "You fly a helicopter through a winding cave system in black and white without touching anything.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Moldi"
+  },
+  "images": {
+    "sstitle": "images/b0/b0419cfee952da7668d746d62de4d8aa0f155393.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

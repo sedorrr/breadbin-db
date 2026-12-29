@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f38461a01e042da3fd02aa5371d46cdc00e9b09e",
+  "md5": "2139227a6ead084dfa099a4efc7b4230",
+  "crc32": "2cb6245f",
+  "size": 25855,
+  "format": "PRG",
+  "files": [
+    "Soccer Boss (1990)(HOT)(Plus4)[p].prg"
+  ],
+  "title": "Soccer Boss",
+  "year": "1990",
+  "publisher": "Heroes of Time",
+  "developer": "New Century; Original: Alternative Software",
+  "genres": [
+    "Sport",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Fußballmanager: Man führt einen englischen Verein, stellt die Mannschaft auf, kauft und verkauft Spieler und will bis in die höchste Liga aufsteigen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. BASIC-Umsetzung der C64-Fassung.\n\nUmsetzung: New Century",
+  "texts": {
+    "de": "Fußballmanager: Man führt einen englischen Verein, stellt die Mannschaft auf, kauft und verkauft Spieler und will bis in die höchste Liga aufsteigen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. BASIC-Umsetzung der C64-Fassung.\n\nUmsetzung: New Century",
+    "en": "A football management game: you run an English club, pick the team, buy and sell players and aim to climb to the top division.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. A BASIC conversion of the C64 version.\n\nConversion: New Century"
+  },
+  "images": {
+    "ss": "images/d8/d877ef039d741571b4282bd958b78948702d8409.png",
+    "sstitle": "images/7e/7e692c883b885699afab13f0a7c6325ffc751a0e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

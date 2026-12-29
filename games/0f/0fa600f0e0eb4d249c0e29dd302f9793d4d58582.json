@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "0fa600f0e0eb4d249c0e29dd302f9793d4d58582",
+  "md5": "98aeb60d27b5e90f3a5909d7deabadde",
+  "crc32": "c80dd76b",
+  "size": 32880,
+  "format": "PRG",
+  "files": [
+    "Ball (1996)(Scorpions)(PD).prg"
+  ],
+  "title": "Ball",
+  "year": "1996",
+  "publisher": "Scorpions",
+  "developer": "Skoro",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Breakout-Spiel: Mit den Pfeiltasten links und rechts bewegt man den Schläger, die Leertaste schickt den Ball los. Über Passwörter steigt man in spätere Level ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Mit SID-Unterstützung.\n\nCode: Skoro · Grafik: Reddi",
+  "texts": {
+    "de": "Breakout-Spiel: Mit den Pfeiltasten links und rechts bewegt man den Schläger, die Leertaste schickt den Ball los. Über Passwörter steigt man in spätere Level ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Mit SID-Unterstützung.\n\nCode: Skoro · Grafik: Reddi",
+    "en": "A Breakout game: the left and right cursor keys move the bat, the space bar launches the ball. Passwords let you enter later levels.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Supports a SID card.\n\nCode: Skoro · Graphics: Reddi"
+  },
+  "images": {
+    "sstitle": "images/a7/a7777b7c1e7a446562325e0f3aca933b1e16ebcb.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

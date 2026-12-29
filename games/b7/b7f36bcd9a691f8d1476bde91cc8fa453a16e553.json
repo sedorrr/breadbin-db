@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b7f36bcd9a691f8d1476bde91cc8fa453a16e553",
+  "md5": "64b3ef4657d46928e0a7c66c44ffcbf0",
+  "crc32": "b1b4a547",
+  "size": 28702,
+  "format": "PRG",
+  "files": [
+    "Boogie-Woogie Spiders (1986)(Braintron).prg"
+  ],
+  "title": "Boogie-Woogie Spiders",
+  "year": "1986",
+  "publisher": "Braintron",
+  "developer": "Bohdan R. Rau",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Labyrinthspiel nach Art von Pac-Man: Man läuft durch die Gänge, sammelt alle Punkte ein und weicht den Spinnen aus. Die Zeitprämie sinkt dabei stetig.\n\nFür den C16 mit 16 KB, PAL und NTSC. Aus Polen.\n\nCode: Bohdan R. Rau",
+  "texts": {
+    "de": "Labyrinthspiel nach Art von Pac-Man: Man läuft durch die Gänge, sammelt alle Punkte ein und weicht den Spinnen aus. Die Zeitprämie sinkt dabei stetig.\n\nFür den C16 mit 16 KB, PAL und NTSC. Aus Polen.\n\nCode: Bohdan R. Rau",
+    "en": "A maze game in the style of Pac-Man: you run through the corridors, collect all the dots and avoid the spiders while the bonus keeps falling.\n\nFor the C16 with 16 KB, PAL and NTSC. From Poland.\n\nCode: Bohdan R. Rau"
+  },
+  "images": {
+    "ss": "images/e5/e59f99ce0cd852b38259a9ba79de25cfacfa3415.png",
+    "sstitle": "images/ce/ceddc547030a8c7bd302c8636bce1797929e7c8e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

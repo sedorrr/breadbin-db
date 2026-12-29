@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "cb70b9f56f965dec8fcd9ec9fa6cd2d615f2fa73",
+  "md5": "831f1083e9411fc09e9e53210c119f7b",
+  "crc32": "de2b272d",
+  "size": 16157,
+  "format": "PRG",
+  "files": [
+    "Paperboy (1986)(Elite).prg"
+  ],
+  "title": "Paperboy",
+  "year": "1986",
+  "publisher": "Elite Systems",
+  "developer": "Kingsoft (Jörg Dierks); Original: Atari Games",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf dem Fahrrad fährt der Zeitungsjunge eine Straße entlang und wirft den Abonnenten ihre Zeitung in den Briefkasten oder vor die Tür. Hindernisse wie Autos, Hunde und Passanten bringen ihn zu Fall; wer keine Zeitung bekommt, kündigt.\n\nUmsetzung des Atari-Automaten für den C16 mit 16 KB, für PAL-Geräte.\n\nCode: Jörg Dierks",
+  "texts": {
+    "de": "Auf dem Fahrrad fährt der Zeitungsjunge eine Straße entlang und wirft den Abonnenten ihre Zeitung in den Briefkasten oder vor die Tür. Hindernisse wie Autos, Hunde und Passanten bringen ihn zu Fall; wer keine Zeitung bekommt, kündigt.\n\nUmsetzung des Atari-Automaten für den C16 mit 16 KB, für PAL-Geräte.\n\nCode: Jörg Dierks",
+    "en": "The paperboy rides his bicycle along a street and throws newspapers into subscribers' mailboxes or onto their doorsteps. Obstacles such as cars, dogs and passers-by knock him off; anyone who gets no paper cancels.\n\nConversion of the Atari arcade machine for the C16 with 16 KB, for PAL machines.\n\nCode: Jörg Dierks"
+  },
+  "images": {
+    "ss": "images/e8/e8bafd05c0ecadb6309222c78d6b9e777fa3ded5.png",
+    "sstitle": "images/08/08494aa86333ebd38d61a6d89794dd10524a7c13.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

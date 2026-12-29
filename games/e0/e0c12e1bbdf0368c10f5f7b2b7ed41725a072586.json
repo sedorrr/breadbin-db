@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e0c12e1bbdf0368c10f5f7b2b7ed41725a072586",
+  "md5": "9891abb42200402ff1476b9c377e087f",
+  "crc32": "a83918df",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "mozaik_2.d64"
+  ],
+  "title": "Mozaik 2",
+  "year": "1989",
+  "publisher": "N.S.C.",
+  "developer": "N.S.C.",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Schiebepuzzle: 17 verschiedene Bilder sind in Felder zerlegt. Man wählt im Menü ein Motiv, das Programm mischt es, und man verschiebt die Teile, bis das Bild wieder stimmt. Die Zeit läuft mit, die besten Ergebnisse kommen in eine Liste.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. BASIC-Programm mit ungarischen Texten, zweiter Teil einer Reihe. Laden mit LOAD\"*\",8 ohne „,1“ und dann RUN.\n\nCode: N.S.C.",
+  "texts": {
+    "de": "Schiebepuzzle: 17 verschiedene Bilder sind in Felder zerlegt. Man wählt im Menü ein Motiv, das Programm mischt es, und man verschiebt die Teile, bis das Bild wieder stimmt. Die Zeit läuft mit, die besten Ergebnisse kommen in eine Liste.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. BASIC-Programm mit ungarischen Texten, zweiter Teil einer Reihe. Laden mit LOAD\"*\",8 ohne „,1“ und dann RUN.\n\nCode: N.S.C.",
+    "en": "A sliding puzzle: 17 different pictures are cut into tiles. You pick a motif from the menu, the program scrambles it and you slide the pieces until the picture is complete again. The clock is running, and the best results are kept in a table.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. A BASIC program with Hungarian text, the second part of a series. Load it with LOAD\"*\",8 without “,1”, then RUN.\n\nCode: N.S.C."
+  },
+  "images": {
+    "ss": "images/70/7007f9597652a850a15535312d28d759d599595d.png",
+    "sstitle": "images/ed/edc88db0d05beb018eceb9302871a36e35d697a3.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

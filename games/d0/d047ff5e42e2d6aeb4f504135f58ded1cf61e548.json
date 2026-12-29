@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "d047ff5e42e2d6aeb4f504135f58ded1cf61e548",
+  "md5": "865c336415e93a95b834c86edf4898b2",
+  "crc32": "12d1489e",
+  "size": 6887,
+  "format": "PRG",
+  "files": [
+    "c16_crunch.prg"
+  ],
+  "title": "C16 Crunch",
+  "year": "2026",
+  "developer": "Christopher Bush",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1-2",
+  "synopsis": "In einem zufällig erzeugten Labyrinth sammelt man alle Münzen ein und weicht Monstern aus, die sich unterschiedlich verhalten. Für jedes Monster, das am Ende noch lebt, gibt es Bonuspunkte. Zwei können gleichzeitig miteinander spielen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Geht auf ein Spiel für den Taschenrechner TI-85 von 1996 zurück.\n\nCode: Christopher Bush",
+  "texts": {
+    "de": "In einem zufällig erzeugten Labyrinth sammelt man alle Münzen ein und weicht Monstern aus, die sich unterschiedlich verhalten. Für jedes Monster, das am Ende noch lebt, gibt es Bonuspunkte. Zwei können gleichzeitig miteinander spielen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Geht auf ein Spiel für den Taschenrechner TI-85 von 1996 zurück.\n\nCode: Christopher Bush",
+    "en": "In a randomly generated maze you collect all the coins and avoid monsters that behave in different ways. Every monster still alive at the end gives bonus points. Two people can play together at the same time.\n\nFor the C16 with 16 KB, PAL and NTSC. Based on a 1996 game for the TI-85 calculator.\n\nCode: Christopher Bush"
+  },
+  "images": {
+    "ss": "images/ed/ed8bf1fb41c370170e04c660d477947367f5b760.png",
+    "sstitle": "images/e9/e99695e9f60e95cd8b69beb1fda3bd6176abf9ab.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

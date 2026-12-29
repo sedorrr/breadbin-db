@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6d88e980499fd98b6b8dd83d8420d04e612387f0",
+  "md5": "74cb406607aac6b557f4e4ba90c6f31a",
+  "crc32": "7161770c",
+  "size": 534036,
+  "format": "TAP",
+  "files": [
+    "Dizzy Dice (1987)(Players)(Side B).tap"
+  ],
+  "title": "Dizzy Dice",
+  "year": "1987",
+  "publisher": "Players",
+  "developer": "Andrew Challis; Original: Paul van der Meer",
+  "genres": [
+    "Gelegenheitsspiel"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung eines Spielautomaten: Man dreht die Walzen mit Früchten, hält einzelne fest oder schiebt sie weiter und würfelt in einem Zusatzspiel um höhere Gewinne.\n\nFür den C16 mit 16 KB, nur PAL. Nach dem Spectrum-Spiel von Paul van der Meer. Eine der Fassungen stammt von Emdesoft (Carsten Emde).\n\nCode: Andrew Challis",
+  "texts": {
+    "de": "Umsetzung eines Spielautomaten: Man dreht die Walzen mit Früchten, hält einzelne fest oder schiebt sie weiter und würfelt in einem Zusatzspiel um höhere Gewinne.\n\nFür den C16 mit 16 KB, nur PAL. Nach dem Spectrum-Spiel von Paul van der Meer. Eine der Fassungen stammt von Emdesoft (Carsten Emde).\n\nCode: Andrew Challis",
+    "en": "A fruit machine simulation: you spin the reels, hold or nudge some of them and roll the dice in a bonus game for higher winnings.\n\nFor the C16 with 16 KB, PAL only. Based on Paul van der Meer's Spectrum game. One of the versions is by Emdesoft (Carsten Emde).\n\nCode: Andrew Challis"
+  },
+  "images": {
+    "ss": "images/8a/8a7a25bcb45111bb620aae60985125aea2316e7d.png",
+    "sstitle": "images/23/239da8890b61340917c5c75c36b192691da3cebe.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7eae89b0e3bd7c48770febf16f86d35cdb6fff2e",
+  "md5": "fd1d4fc7e5dd84baf5fd03fc856a1860",
+  "crc32": "a4d4c474",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Climb It (1984)(Tynesoft Computer Software)(GB).prg"
+  ],
+  "title": "Climb It",
+  "year": "1984",
+  "publisher": "Tynesoft",
+  "developer": "Tynesoft",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Über schräge Stockwerke und Leitern klettert man nach oben, springt über heranrollende Fässer und versucht, vor Ablauf der Zeit die Spitze zu erreichen.\n\nFür den C16 mit 16 KB, nur PAL. In Deutschland von Quelle unter dem Titel Aufwärts zur Rettung verkauft.",
+  "texts": {
+    "de": "Über schräge Stockwerke und Leitern klettert man nach oben, springt über heranrollende Fässer und versucht, vor Ablauf der Zeit die Spitze zu erreichen.\n\nFür den C16 mit 16 KB, nur PAL. In Deutschland von Quelle unter dem Titel Aufwärts zur Rettung verkauft.",
+    "en": "You climb upwards over floors and ladders, jump over rolling barrels and try to reach the top before time runs out.\n\nFor the C16 with 16 KB, PAL only. Sold in Germany by Quelle under the title Aufwärts zur Rettung."
+  },
+  "images": {
+    "ss": "images/c0/c08084bbe452b321c6c2ed1f2c80a3271f0f5f01.png",
+    "sstitle": "images/1b/1ba5c741c4b07a3e0d52ef15964e05a9c0238e44.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

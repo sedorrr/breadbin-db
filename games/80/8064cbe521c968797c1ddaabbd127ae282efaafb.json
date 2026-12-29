@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8064cbe521c968797c1ddaabbd127ae282efaafb",
+  "md5": "e8c2b48c976f4b3dc90ce4356790e779",
+  "crc32": "db0a5ab5",
+  "size": 32045,
+  "format": "PRG",
+  "files": [
+    "space_battles.prg"
+  ],
+  "title": "Space Battles",
+  "year": "2026",
+  "publisher": "Chris Garrett",
+  "developer": "Chris Garrett; Original: Mike Mayfield",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Fassung des klassischen Star-Trek-Spiels: Man fliegt mit seinem Raumschiff von Quadrant zu Quadrant, sucht feindliche Schiffe und bekämpft sie mit Strahlenwaffen und Torpedos, bevor die Zeit abläuft. An Sternenbasen tankt man auf.\n\nBraucht 32 KB Speicher, PAL und NTSC. Mit crustyBASIC erstellt.\n\nCode: Chris Garrett",
+  "texts": {
+    "de": "Fassung des klassischen Star-Trek-Spiels: Man fliegt mit seinem Raumschiff von Quadrant zu Quadrant, sucht feindliche Schiffe und bekämpft sie mit Strahlenwaffen und Torpedos, bevor die Zeit abläuft. An Sternenbasen tankt man auf.\n\nBraucht 32 KB Speicher, PAL und NTSC. Mit crustyBASIC erstellt.\n\nCode: Chris Garrett",
+    "en": "A version of the classic Star Trek game: you fly your spaceship from quadrant to quadrant, look for enemy ships and fight them with beam weapons and torpedoes before time runs out. Starbases replenish your supplies.\n\nNeeds 32 KB of memory, PAL and NTSC. Built with crustyBASIC.\n\nCode: Chris Garrett"
+  },
+  "images": {
+    "ss": "images/12/12c706db7c02c1695fa9a97120178bc692a10b07.png",
+    "sstitle": "images/36/361d54777fb90d0316cae0121a1673e74ea6f69d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

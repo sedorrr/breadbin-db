@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "0ecc50caee78b81738207c2ffc7f0a762d893450",
+  "md5": "ac500a83ae35e041f8f76408bd39e00f",
+  "crc32": "e77848d7",
+  "size": 45731,
+  "format": "PRG",
+  "files": [
+    "Uj Vadnyugat (1990)(SF)(Plus4)(hu)[p].prg"
+  ],
+  "title": "Új Vadnyugat (mit Bildern)",
+  "year": "1990",
+  "developer": "SF (Umsetzung); Original: István Rátkai",
+  "genres": [
+    "Abenteuer / Text",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Ungarisches Textabenteuer mit Bildern: In naher Zukunft gelten auf dem Mond Gesetze und Sitten wie im Wilden Westen, und dort hat man eine Aufgabe zu lösen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. Der Titel bedeutet Neuer Wilder Westen. Eine Fassung ohne Bilder erschien schon 1989.\n\nUmsetzung: SF",
+  "texts": {
+    "de": "Ungarisches Textabenteuer mit Bildern: In naher Zukunft gelten auf dem Mond Gesetze und Sitten wie im Wilden Westen, und dort hat man eine Aufgabe zu lösen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. Der Titel bedeutet Neuer Wilder Westen. Eine Fassung ohne Bilder erschien schon 1989.\n\nUmsetzung: SF",
+    "en": "A Hungarian text adventure with pictures: in the near future the laws and customs on the moon are like those of the Wild West, and you have a task to solve there.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian. The title means New Wild West. A version without pictures was released back in 1989.\n\nConversion: SF"
+  },
+  "images": {
+    "ss": "images/ea/eab37cb1167c7f888ba669025a8e14af035932b3.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

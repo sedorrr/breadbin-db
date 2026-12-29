@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5317a9af7969d495a6d667948492dbe382451029",
+  "md5": "247948dda7d84a894c01b5195cc73dc0",
+  "crc32": "c1f79360",
+  "size": 28595,
+  "format": "PRG",
+  "files": [
+    "Treasure Island (1985)(CBM).prg"
+  ],
+  "title": "Treasure Island",
+  "year": "1985",
+  "publisher": "Commodore",
+  "developer": "Mr. Micro (Greg Duddle)",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Nach dem Roman „Die Schatzinsel“ von Robert Louis Stevenson: Als Jim erkundet man die Insel Bild für Bild und weicht den Piraten aus, die Säbel werfen. Liegengebliebene Säbel darf man aufheben und selbst werfen. Der Fortschritt wird in Prozent angezeigt.\n\nFür PAL und NTSC. Gegenüber den Fassungen für C64 und ZX Spectrum fehlen einige Unterspiele.\n\nCode: Greg Duddle · Musik: David Whittaker",
+  "texts": {
+    "de": "Nach dem Roman „Die Schatzinsel“ von Robert Louis Stevenson: Als Jim erkundet man die Insel Bild für Bild und weicht den Piraten aus, die Säbel werfen. Liegengebliebene Säbel darf man aufheben und selbst werfen. Der Fortschritt wird in Prozent angezeigt.\n\nFür PAL und NTSC. Gegenüber den Fassungen für C64 und ZX Spectrum fehlen einige Unterspiele.\n\nCode: Greg Duddle · Musik: David Whittaker",
+    "en": "Based on Robert Louis Stevenson's novel: as Jim you explore the island screen by screen and dodge the pirates, who throw cutlasses. Cutlasses left lying around can be picked up and thrown back. Progress is shown as a percentage.\n\nFor PAL and NTSC. Some of the subgames found in the C64 and ZX Spectrum versions are missing.\n\nCode: Greg Duddle · Music: David Whittaker"
+  },
+  "images": {
+    "ss": "images/f7/f702541bb198d9d1ef133e60dde8ec3733d1791d.png",
+    "sstitle": "images/1d/1d630494ca31ad8f485ebc06ae3971a6c18d7e29.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

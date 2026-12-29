@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1eba1b92e8d5b135a09e1051100ea6d0de548e20",
+  "md5": "e964de17e5ce6843e5d9fe5a194fb012",
+  "crc32": "973f6579",
+  "size": 37938,
+  "format": "PRG",
+  "files": [
+    "captain_nemo_and_the_sunken_city.prg"
+  ],
+  "title": "Captain Nemo and the Sunken City",
+  "year": "2026",
+  "publisher": "Vilmos Molnár",
+  "developer": "Vilmos Molnár",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach Art von Scramble mit Motiven aus den Romanen von Jules Verne: Mit Kapitän Nemos U-Boot fährt man durch sieben Zonen zur versunkenen Stadt. Feuer schießt einen Torpedo und wirft zugleich eine Wasserbombe. Der Luftvorrat sinkt und lässt sich mit Kanistern auffüllen; Minen steigen auf, wenn man ihnen zu nahe kommt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nGestaltung: Vilmos Molnár",
+  "texts": {
+    "de": "Spiel nach Art von Scramble mit Motiven aus den Romanen von Jules Verne: Mit Kapitän Nemos U-Boot fährt man durch sieben Zonen zur versunkenen Stadt. Feuer schießt einen Torpedo und wirft zugleich eine Wasserbombe. Der Luftvorrat sinkt und lässt sich mit Kanistern auffüllen; Minen steigen auf, wenn man ihnen zu nahe kommt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nGestaltung: Vilmos Molnár",
+    "en": "A game in the style of Scramble with motifs from the novels of Jules Verne: you steer Captain Nemo's submarine through seven zones to the sunken city. Fire launches a torpedo and drops a depth charge at the same time. The air supply runs down and is refilled with canisters; mines rise when you come too close.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nDesign: Vilmos Molnár"
+  },
+  "images": {
+    "ss": "images/48/4874be2e57ab8cd1cb6625a7b6a6596fe601d306.png",
+    "sstitle": "images/26/268066effc342de26b3c471e58255ad48558f1a2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

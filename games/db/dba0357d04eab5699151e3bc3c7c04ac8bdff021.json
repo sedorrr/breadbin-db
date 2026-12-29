@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "dba0357d04eab5699151e3bc3c7c04ac8bdff021",
+  "md5": "5c6814400f0737a074556aad243075ed",
+  "crc32": "4f6593f3",
+  "size": 11842,
+  "format": "PRG",
+  "files": [
+    "c16_minigolf.prg"
+  ],
+  "title": "C16 Minigolf",
+  "year": "2026",
+  "publisher": "Patrick Hausser",
+  "developer": "Patrick Hausser",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Minigolf in der Draufsicht: Man stellt Richtung und Stärke des Schlags ein und bringt den Ball an Hindernissen vorbei ins Loch.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Patrick Hausser",
+  "texts": {
+    "de": "Minigolf in der Draufsicht: Man stellt Richtung und Stärke des Schlags ein und bringt den Ball an Hindernissen vorbei ins Loch.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Patrick Hausser",
+    "en": "Minigolf seen from above: you set the direction and strength of the shot and get the ball past obstacles into the hole.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Patrick Hausser"
+  },
+  "images": {
+    "ss": "images/03/03f1e91c5e1ac3ff2c7ae76c827455afb7c2cf35.png",
+    "sstitle": "images/69/69d4f004e21e374eead47b9632791ebdb08cc086.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

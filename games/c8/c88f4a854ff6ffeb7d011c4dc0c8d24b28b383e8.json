@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c88f4a854ff6ffeb7d011c4dc0c8d24b28b383e8",
+  "md5": "f502a20d7e8fe0d77c7c68edccc0cbc7",
+  "crc32": "3d4208da",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "hollywood_hijinx.d64"
+  ],
+  "title": "Hollywood Hijinx",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Dave Anderson, Liz Cyr-Jones",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1986. Tante Hildegarde vererbt ihr Haus, aber nur unter einer Bedingung: In einer einzigen Nacht muss man zehn Schätze finden, die sie dort versteckt hat. Es sind Requisiten aus den B-Filmen von Onkel Buddy.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Dave Anderson, Liz Cyr-Jones",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1986. Tante Hildegarde vererbt ihr Haus, aber nur unter einer Bedingung: In einer einzigen Nacht muss man zehn Schätze finden, die sie dort versteckt hat. Es sind Requisiten aus den B-Filmen von Onkel Buddy.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Dave Anderson, Liz Cyr-Jones",
+    "en": "A conversion of Infocom's 1986 text adventure. Aunt Hildegarde leaves you her house, but on one condition: in a single night you have to find ten treasures she has hidden there. They are props from Uncle Buddy's B-movies.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Dave Anderson, Liz Cyr-Jones"
+  },
+  "images": {
+    "ss": "images/36/365f9aa604d51f13bb968b26a38f308188338886.png",
+    "sstitle": "images/69/69d68a25655a040cb14140c6ebf5f66914c2085a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

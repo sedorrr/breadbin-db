@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f068c0ce3bece48376c5a402bfec07a94c913cb1",
+  "md5": "084a652088f9419dfcd439f701a3d6c8",
+  "crc32": "7d78024f",
+  "size": 12297,
+  "format": "PRG",
+  "files": [
+    "Room Ten (1987)(CRL Group)[SYS16330].prg"
+  ],
+  "title": "Room Ten",
+  "year": "1987",
+  "publisher": "CRL Group",
+  "developer": "Pirx, Peter Cooke",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Ballspiel in einem Raum im All: Beide Seiten stehen sich gegenüber und schlagen den Ball mit einem Schläger zurück, der auch von den Wänden abprallt. Der Bildschirm zeigt beide Blickwinkel.\n\nFür den C16 mit 16 KB, nur PAL. Tempo und Stärke des Computers sind einstellbar.\n\nGestaltung: Peter Cooke · Code: Pirx",
+  "texts": {
+    "de": "Ballspiel in einem Raum im All: Beide Seiten stehen sich gegenüber und schlagen den Ball mit einem Schläger zurück, der auch von den Wänden abprallt. Der Bildschirm zeigt beide Blickwinkel.\n\nFür den C16 mit 16 KB, nur PAL. Tempo und Stärke des Computers sind einstellbar.\n\nGestaltung: Peter Cooke · Code: Pirx",
+    "en": "A ball game in a room in space: two sides face each other and hit the ball back with a bat while it bounces off the walls. The screen shows both points of view.\n\nFor the C16 with 16 KB, PAL only. Speed and computer skill can be set.\n\nDesign: Peter Cooke · Code: Pirx"
+  },
+  "images": {
+    "ss": "images/5f/5f6b7b74e00f82468f199b71f08b54af2769d5b4.png",
+    "sstitle": "images/52/52da37a029060ae25bfe5774067833b510fe31c6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

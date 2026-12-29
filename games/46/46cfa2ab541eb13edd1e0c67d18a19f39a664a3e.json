@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "46cfa2ab541eb13edd1e0c67d18a19f39a664a3e",
+  "md5": "24f48854dd05bef0bee5937cdb9d1b16",
+  "crc32": "c067c3bf",
+  "size": 171763,
+  "format": "TAP",
+  "files": [
+    "Dirty Den (1986)(Probe).tap"
+  ],
+  "title": "Dirty Den",
+  "year": "1986",
+  "publisher": "Probe Software",
+  "developer": "Vakis Paraskeva",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Dirty Den muss durch zwölf Räume bis zur gefangenen Maid. In jedem Raum läuft und springt er über Plattformen, sammelt alle Pralinen ein und weicht Gegnern und Hindernissen aus.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Vakis Paraskeva",
+  "texts": {
+    "de": "Dirty Den muss durch zwölf Räume bis zur gefangenen Maid. In jedem Raum läuft und springt er über Plattformen, sammelt alle Pralinen ein und weicht Gegnern und Hindernissen aus.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Vakis Paraskeva",
+    "en": "Dirty Den has to get through twelve rooms to the captive maiden. In each room he runs and jumps across platforms, collects all the chocolates and avoids enemies and hazards.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Vakis Paraskeva"
+  },
+  "images": {
+    "ss": "images/f6/f6feec60d6746bbc1b94cd98f6fa36557652f8a0.png",
+    "sstitle": "images/24/243222c849f106609a0fb968622560960fc27517.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

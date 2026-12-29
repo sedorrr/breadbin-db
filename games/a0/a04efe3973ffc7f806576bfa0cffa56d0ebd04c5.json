@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a04efe3973ffc7f806576bfa0cffa56d0ebd04c5",
+  "md5": "633efd41bbb10338f15127cf9e0eb222",
+  "crc32": "39c1000d",
+  "size": 25611,
+  "format": "PRG",
+  "files": [
+    "Master-Dame (1989)(Wirbelauer, Peter)(de).prg"
+  ],
+  "title": "Master-Dame",
+  "year": "1989",
+  "publisher": "Tronic-Verlag",
+  "developer": "Peter Wirbelauer",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Das Brettspiel Dame gegen den Computer. Man wählt Start- und Zielfeld mit dem Joystick und kann auch Mehrfachsprünge eingeben.\n\nBraucht 32 KB Speicher, nur PAL. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Deutsche Texte.\n\nCode: Peter Wirbelauer",
+  "texts": {
+    "de": "Das Brettspiel Dame gegen den Computer. Man wählt Start- und Zielfeld mit dem Joystick und kann auch Mehrfachsprünge eingeben.\n\nBraucht 32 KB Speicher, nur PAL. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Deutsche Texte.\n\nCode: Peter Wirbelauer",
+    "en": "The board game draughts against the computer. You choose the start and target squares with the joystick and can also enter multiple jumps.\n\nNeeds 32 KB of memory, PAL only. A type-in program from the German magazine “Compute mit”. Text in German.\n\nCode: Peter Wirbelauer"
+  },
+  "images": {
+    "ss": "images/e7/e79d42009bfb354649ad29acf30392f495329fd0.png",
+    "sstitle": "images/bb/bbd6ad996826a7854858961dc1f95679d706d98e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

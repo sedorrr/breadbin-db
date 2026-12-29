@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "5c5896a8a78062354b21437b651731f611fcb56a",
+  "md5": "d5183811fcc536e6ae9405fb2b43b847",
+  "crc32": "d1151fea",
+  "size": 8937,
+  "format": "PRG",
+  "files": [
+    "007 (1987-02)(Commodore Welt)(DE).prg"
+  ],
+  "title": "007",
+  "year": "1987",
+  "publisher": "Computer-Aktiv-Verlag",
+  "developer": "Mulisoft",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Als Geheimagent sucht man zwischen den Häusern einer Stadt nach einem Schlüssel, einem Paket und einer Dose. Zwei Tore sind mit Codes gesichert, und erst mit allen drei Fundstücken kommt man heil an den Koffer.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Commodore Welt“. Deutsche Texte; auf dem C16 mit DLOAD laden.\n\nCode: Mulisoft",
+  "texts": {
+    "de": "Als Geheimagent sucht man zwischen den Häusern einer Stadt nach einem Schlüssel, einem Paket und einer Dose. Zwei Tore sind mit Codes gesichert, und erst mit allen drei Fundstücken kommt man heil an den Koffer.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Commodore Welt“. Deutsche Texte; auf dem C16 mit DLOAD laden.\n\nCode: Mulisoft",
+    "en": "As a secret agent you search the houses of a town for a key, a package and a can. Two gates are secured with codes, and only with all three items can you reach the briefcase unharmed.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the German magazine “Commodore Welt”. Text in German; on a C16 load it with DLOAD.\n\nCode: Mulisoft"
+  },
+  "images": {
+    "ss": "images/bb/bb289caa3942c46471b428c08ebd4f064173a18f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

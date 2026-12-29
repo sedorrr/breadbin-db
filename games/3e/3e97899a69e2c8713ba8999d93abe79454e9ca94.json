@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3e97899a69e2c8713ba8999d93abe79454e9ca94",
+  "md5": "b4dbcc5070732e396690372f62494a9d",
+  "crc32": "e3fc0ec1",
+  "size": 175531,
+  "format": "D64",
+  "files": [
+    "Atomino (1993)(Little Big Man)(HU)(en)(FW)[f SID+1551 Chicken].d64"
+  ],
+  "title": "Atomino",
+  "year": "1993",
+  "publisher": "Dunkers",
+  "developer": "LBM; Original: Psygnosis",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Denkspiel mit Atomen: Man setzt Atome mit ein bis vier Bindungen so auf ein Feld, dass geschlossene Moleküle ohne offene Bindungen entstehen. In jedem Level ist eine bestimmte Zahl an Molekülen verlangt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette. 32 Level. Eine der beiden Disketten enthält die Fassung mit SID-Ton, die auch mit dem Laufwerk 1551 läuft.\n\nCode: LBM, Chicken · Grafik: Sharp",
+  "texts": {
+    "de": "Denkspiel mit Atomen: Man setzt Atome mit ein bis vier Bindungen so auf ein Feld, dass geschlossene Moleküle ohne offene Bindungen entstehen. In jedem Level ist eine bestimmte Zahl an Molekülen verlangt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette. 32 Level. Eine der beiden Disketten enthält die Fassung mit SID-Ton, die auch mit dem Laufwerk 1551 läuft.\n\nCode: LBM, Chicken · Grafik: Sharp",
+    "en": "A puzzle game with atoms: you place atoms with one to four bonds on a board so that closed molecules without open bonds are formed. Each level requires a certain number of molecules.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only, disk only. 32 levels. One of the two disks holds the version with SID sound that also works with a 1551 drive.\n\nCode: LBM, Chicken · Graphics: Sharp"
+  },
+  "images": {
+    "sstitle": "images/9f/9f61f79b2bfeb528df076b79ded9172f63f48e5d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "45f6033342e226ec2df0835908997582fd229940",
+  "md5": "a5bfe7d23870952b9bb6e4229a5566a2",
+  "crc32": "8d10ba40",
+  "size": 20483,
+  "format": "PRG",
+  "files": [
+    "Mad Maze (1986)(Axel Computing).prg"
+  ],
+  "title": "Mad Maze",
+  "year": "1986",
+  "publisher": "Tronic-Verlag",
+  "developer": "Axel Computing",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Man sucht den Weg durch ein Labyrinth, das aus der Ich-Sicht mit räumlichen Gängen gezeigt wird. Unterwegs sammelt man Schätze ein, während die Zeit abläuft; ein Kompass zeigt die Blickrichtung.\n\nBraucht 32 KB Speicher, nur PAL. Programm zum Abtippen aus der Zeitschrift „Compute mit“.\n\nCode: Axel Borchmann (Axel Computing) · Grafik: Robodata",
+  "texts": {
+    "de": "Man sucht den Weg durch ein Labyrinth, das aus der Ich-Sicht mit räumlichen Gängen gezeigt wird. Unterwegs sammelt man Schätze ein, während die Zeit abläuft; ein Kompass zeigt die Blickrichtung.\n\nBraucht 32 KB Speicher, nur PAL. Programm zum Abtippen aus der Zeitschrift „Compute mit“.\n\nCode: Axel Borchmann (Axel Computing) · Grafik: Robodata",
+    "en": "You look for the way through a maze shown in first-person view with corridors in perspective. Along the way you collect treasures while the clock runs down; a compass shows the direction you are facing.\n\nNeeds 32 KB of memory, PAL only. A type-in program from the German magazine “Compute mit”.\n\nCode: Axel Borchmann (Axel Computing) · Graphics: Robodata"
+  },
+  "images": {
+    "ss": "images/9c/9ca9bd3e7db3a5911640a4dc8d7939cc9804616d.png",
+    "sstitle": "images/67/6775d252c47db5264d2d864cb11f6584e2019872.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

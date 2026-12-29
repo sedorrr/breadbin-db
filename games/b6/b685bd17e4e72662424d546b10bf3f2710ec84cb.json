@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b685bd17e4e72662424d546b10bf3f2710ec84cb",
+  "md5": "5b1002d55247a25c7c93a5516adc10e5",
+  "crc32": "f9d5e849",
+  "size": 148544,
+  "format": "TAP",
+  "files": [
+    "Galaxy (1984)(Anirog).tap"
+  ],
+  "title": "Galaxy",
+  "year": "1985",
+  "publisher": "Anirog",
+  "developer": "Thomas und Markus Landgraf",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Weltraumspiel, in dem man sein Schiff am unteren Rand steuert und mehrere unterschiedliche Angriffswellen abwehrt. Treibstoff und Zeit sind begrenzt.\n\nFür den C16 mit 16 KB, PAL und NTSC. Überarbeitete Fassung von Pulsar, in Deutschland bei Kingsoft.\n\nCode: Thomas Landgraf, Markus Landgraf",
+  "texts": {
+    "de": "Weltraumspiel, in dem man sein Schiff am unteren Rand steuert und mehrere unterschiedliche Angriffswellen abwehrt. Treibstoff und Zeit sind begrenzt.\n\nFür den C16 mit 16 KB, PAL und NTSC. Überarbeitete Fassung von Pulsar, in Deutschland bei Kingsoft.\n\nCode: Thomas Landgraf, Markus Landgraf",
+    "en": "A space shooter in which you steer your ship along the bottom of the screen and fend off several different waves of attackers. Fuel and time are limited.\n\nFor the C16 with 16 KB, PAL and NTSC. A revised version of Pulsar, released in Germany by Kingsoft.\n\nCode: Thomas Landgraf, Markus Landgraf"
+  },
+  "images": {
+    "ss": "images/fd/fda01997b3f59498b5cac72e5af48595936af2c7.png",
+    "sstitle": "images/b4/b45db270c3f363eadb6c19b954fef7682e937026.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "238301efa1a16b4e5849e11e7fd1698726fde847",
+  "md5": "85ee39bbd53086c43cb9e8be7a0818a9",
+  "crc32": "d90350d3",
+  "size": 37878,
+  "format": "PRG",
+  "files": [
+    "Total Eclipse (19xx)(-)[p].prg"
+  ],
+  "title": "Total Eclipse",
+  "year": "1990",
+  "publisher": "SF",
+  "developer": "SF; Original: Incentive",
+  "genres": [
+    "Abenteuer",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Freescape-Spiel in Ägypten: Eine Sonnenfinsternis droht den Mond zu zerstören. In dreidimensionaler Flächengrafik sucht man in einer Pyramide den Weg zur obersten Kammer, ehe die Zeit abläuft. Wasser und Herzschlag muss man im Blick behalten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: SF",
+  "texts": {
+    "de": "Freescape-Spiel in Ägypten: Eine Sonnenfinsternis droht den Mond zu zerstören. In dreidimensionaler Flächengrafik sucht man in einer Pyramide den Weg zur obersten Kammer, ehe die Zeit abläuft. Wasser und Herzschlag muss man im Blick behalten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: SF",
+    "en": "A Freescape game set in Egypt: a solar eclipse threatens to destroy the moon. In solid three-dimensional graphics you look for the way to the topmost chamber of a pyramid before time runs out, keeping an eye on water and heartbeat.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nConversion: SF"
+  },
+  "images": {
+    "ss": "images/d1/d1f5a8b961035b470948aed58fa25554dda76d4a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

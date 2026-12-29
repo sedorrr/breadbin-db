@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "990a3068b15f19e6233d9e5261d2e2ccd8f2d39a",
+  "md5": "52aebfd78cb3c5dec92a968059000da6",
+  "crc32": "8598b4d0",
+  "size": 171569,
+  "format": "TAP",
+  "files": [
+    "Cops N' Robbers (1988)(Atlantis).tap"
+  ],
+  "title": "Cops 'n' Robbers",
+  "year": "1986",
+  "publisher": "Atlantis Software",
+  "developer": "Simon Leck",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Als Einbrecher läuft man durch die Straßen einer Stadt, sammelt Beute und bringt sie in Sicherheit. Polizisten verfolgen den Dieb; wer erwischt wird, verliert eine Figur.\n\nFür den C16 mit 16 KB, nur PAL.\n\nEntwurf und Code: Simon Leck",
+  "texts": {
+    "de": "Als Einbrecher läuft man durch die Straßen einer Stadt, sammelt Beute und bringt sie in Sicherheit. Polizisten verfolgen den Dieb; wer erwischt wird, verliert eine Figur.\n\nFür den C16 mit 16 KB, nur PAL.\n\nEntwurf und Code: Simon Leck",
+    "en": "As a burglar you run through the streets of a town, collect loot and bring it to safety. Police officers chase the thief, and getting caught costs a life.\n\nFor the C16 with 16 KB, PAL only.\n\nDesign and code: Simon Leck"
+  },
+  "images": {
+    "ss": "images/65/65f090cbdfbe95bf8b38e8158561c738063d15ec.png",
+    "sstitle": "images/27/27014811fc98c4bc7b2ca4a7903ca7d43276d813.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

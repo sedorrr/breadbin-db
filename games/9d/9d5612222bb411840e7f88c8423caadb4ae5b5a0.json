@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "9d5612222bb411840e7f88c8423caadb4ae5b5a0",
+  "md5": "249ef93bf512fc2b8ff6a4d7244e302b",
+  "crc32": "900b6262",
+  "size": 16384,
+  "format": "CRT",
+  "files": [
+    "demon_attack_hi.crt"
+  ],
+  "title": "Demon Attack",
+  "year": "2026",
+  "developer": "q4z1",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Atari-2600-Spiels von 1982: Von der Planetenoberfläche aus schießt man auf Dämonen, die sich in der Luft zusammensetzen, sich nach Treffern teilen und dann herabstürzen. Zehn Spielvarianten, auch für zwei.\n\nBraucht 32 KB Speicher, PAL und NTSC. Das Modul läuft auch auf dem C16 mit 16 KB. F1 startet, F2 wählt die Variante.\n\nCode: q4z1",
+  "texts": {
+    "de": "Umsetzung des Atari-2600-Spiels von 1982: Von der Planetenoberfläche aus schießt man auf Dämonen, die sich in der Luft zusammensetzen, sich nach Treffern teilen und dann herabstürzen. Zehn Spielvarianten, auch für zwei.\n\nBraucht 32 KB Speicher, PAL und NTSC. Das Modul läuft auch auf dem C16 mit 16 KB. F1 startet, F2 wählt die Variante.\n\nCode: q4z1",
+    "en": "A conversion of the 1982 Atari 2600 game: from the surface of a planet you shoot at demons that form in mid-air, split when hit and then dive at you. Ten game variations, some of them for two players.\n\nNeeds 32 KB of memory, PAL and NTSC. The cartridge also runs on a C16 with 16 KB. F1 starts, F2 selects the variation.\n\nCode: q4z1"
+  },
+  "images": {
+    "ss": "images/c0/c0a8bed6d09a4e5e3eecd089779ab30f162c1003.png",
+    "sstitle": "images/67/672277ac7feba77e1ec09a51804874dc01c16785.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

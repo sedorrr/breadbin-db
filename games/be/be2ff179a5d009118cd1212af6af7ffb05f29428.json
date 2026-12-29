@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "be2ff179a5d009118cd1212af6af7ffb05f29428",
+  "md5": "7176a5d29c8364d5e9d2bdf3b1a40725",
+  "crc32": "ec4a4af6",
+  "size": 49248,
+  "format": "PRG",
+  "files": [
+    "Robin of Sherwood (1989)(Pigmy)[p].prg"
+  ],
+  "title": "Robin of Sherwood: The Touchstones of Rhiannon",
+  "year": "1989",
+  "publisher": "Pigmy",
+  "developer": "Pigmy; Original: Adventure International",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure mit Bildern nach der Fernsehserie: Robin flieht aus dem Kerker von Nottingham, sammelt seine Gefährten und sucht die Steine von Rhiannon.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung, Eingabe auf Englisch.\n\nUmsetzung: Pigmy",
+  "texts": {
+    "de": "Textadventure mit Bildern nach der Fernsehserie: Robin flieht aus dem Kerker von Nottingham, sammelt seine Gefährten und sucht die Steine von Rhiannon.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung, Eingabe auf Englisch.\n\nUmsetzung: Pigmy",
+    "en": "A text adventure with pictures based on the television series: Robin escapes from the dungeon at Nottingham, gathers his companions and looks for the Touchstones of Rhiannon.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion of the C64 version, input in English.\n\nConversion: Pigmy"
+  },
+  "images": {
+    "sstitle": "images/3f/3f73251a3f3058536e2771bca4f116b8503ad572.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

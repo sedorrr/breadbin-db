@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "828590ae3d3231d9dc15ad0902161bc7d21f3235",
+  "md5": "fd209c7320aa06db7286bc316e03e3bb",
+  "crc32": "73269557",
+  "size": 39141,
+  "format": "PRG",
+  "files": [
+    "Idoregesz (1989)(Muffbusters)(Plus4)(hu)(PD).prg"
+  ],
+  "title": "Időrégész",
+  "year": "1989",
+  "publisher": "Muffbusters",
+  "developer": "Mucsi; Original: Rátkai István",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure mit Eingabe auf Ungarisch: Im Jahr 2546 schickt die Gesellschaft für Zeitarchäologie ihren Agenten ins Mittelalter. Für einen reichen Sammler soll er ein Ei des sagenhaften Greifen holen, ohne Hilfe moderner Technik.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung ohne Bilder; der Titel bedeutet Zeitarchäologe.\n\nUmsetzung: Mucsi",
+  "texts": {
+    "de": "Textadventure mit Eingabe auf Ungarisch: Im Jahr 2546 schickt die Gesellschaft für Zeitarchäologie ihren Agenten ins Mittelalter. Für einen reichen Sammler soll er ein Ei des sagenhaften Greifen holen, ohne Hilfe moderner Technik.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung ohne Bilder; der Titel bedeutet Zeitarchäologe.\n\nUmsetzung: Mucsi",
+    "en": "A text adventure with input in Hungarian: in the year 2546 the Time Archaeology Society sends its agent to the Middle Ages. For a wealthy collector he is to fetch an egg of the legendary griffin without the help of modern technology.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion without pictures; the title means time archaeologist.\n\nConversion: Mucsi"
+  },
+  "images": {
+    "sstitle": "images/92/92fcb9e95ec53a487631ab4ab6ea385b35c177b5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

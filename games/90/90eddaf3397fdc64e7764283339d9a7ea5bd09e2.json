@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "90eddaf3397fdc64e7764283339d9a7ea5bd09e2",
+  "md5": "a94d4ecc320c273771a515150cdfbdd8",
+  "crc32": "1ecbcc76",
+  "size": 10400,
+  "format": "PRG",
+  "files": [
+    "Tube Runner (1988)(Gremlin Graphics).prg"
+  ],
+  "title": "Tube Runner",
+  "year": "1988",
+  "publisher": "Gremlin Graphics",
+  "developer": "Mark Rogers",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "In einem Röhrensystem fliegt man in alle Richtungen, schießt auf Gegner und sammelt Gegenstände: Batterien geben Schusskraft, Patronen verstärken das Feuer, Schlüssel öffnen Türen.\n\nFür den C16 mit 16 KB, nur PAL. Letztes C16-Spiel von Gremlin Graphics.\n\nCode: Mark Rogers · Grafik: Marcos",
+  "texts": {
+    "de": "In einem Röhrensystem fliegt man in alle Richtungen, schießt auf Gegner und sammelt Gegenstände: Batterien geben Schusskraft, Patronen verstärken das Feuer, Schlüssel öffnen Türen.\n\nFür den C16 mit 16 KB, nur PAL. Letztes C16-Spiel von Gremlin Graphics.\n\nCode: Mark Rogers · Grafik: Marcos",
+    "en": "In a system of tubes you fly in all directions, shoot at enemies and collect items: batteries give you the power to fire, bullets increase fire power and keys open doors.\n\nFor the C16 with 16 KB, PAL only. The last C16 game by Gremlin Graphics.\n\nCode: Mark Rogers · Graphics: Marcos"
+  },
+  "images": {
+    "ss": "images/4a/4acbbeb6f6a9924dd1c964d9ffc151127012e136.png",
+    "sstitle": "images/38/3893af57820852c2d615b23e0f34b36a7d58bdbb.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

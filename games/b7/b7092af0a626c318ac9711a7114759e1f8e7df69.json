@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "b7092af0a626c318ac9711a7114759e1f8e7df69",
+  "md5": "32da7910cf061fceb0dc593948be3754",
+  "crc32": "7e10298e",
+  "size": 8872,
+  "format": "PRG",
+  "files": [
+    "Asteroid (1987-09-15)(Many Clever Boys)(HU).prg"
+  ],
+  "title": "Asteroid",
+  "year": "1987",
+  "publisher": "Many Clever Boys",
+  "developer": "Ákos Nausch",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Die Bande Black Star hat den Planeten Plox überfallen. Auf der Verfolgung muss man sich mit dem Raumschiff am unteren Bildrand durch einen dichten Schwarm von Asteroiden schlängeln.\n\nFür den C16 mit 16 KB, PAL und NTSC. Ungarische Texte.\n\nCode: Ákos Nausch · Musik: ern0",
+  "texts": {
+    "de": "Die Bande Black Star hat den Planeten Plox überfallen. Auf der Verfolgung muss man sich mit dem Raumschiff am unteren Bildrand durch einen dichten Schwarm von Asteroiden schlängeln.\n\nFür den C16 mit 16 KB, PAL und NTSC. Ungarische Texte.\n\nCode: Ákos Nausch · Musik: ern0",
+    "en": "The Black Star gang has raided the planet Plox. In pursuit you have to weave your spaceship at the bottom of the screen through a dense swarm of asteroids.\n\nFor the C16 with 16 KB, PAL and NTSC. Text in Hungarian.\n\nCode: Ákos Nausch · Music: ern0"
+  },
+  "images": {
+    "ss": "images/2c/2c8bf3d5cc4f47645589a36bf8b0e6bf1a344a94.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

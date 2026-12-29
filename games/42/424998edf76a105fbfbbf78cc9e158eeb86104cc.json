@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "424998edf76a105fbfbbf78cc9e158eeb86104cc",
+  "md5": "bd64ce3dfa3074aacf80b4c733d18993",
+  "crc32": "059b8279",
+  "size": 230409,
+  "format": "TAP",
+  "files": [
+    "Bmx Simulator (1986)(Codemasters).tap"
+  ],
+  "title": "BMX Simulator",
+  "year": "1987",
+  "publisher": "Codemasters",
+  "developer": "Gary Ellis (Umsetzung); Original: Richard Darling",
+  "genres": [
+    "Rennen",
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "BMX-Rennen auf Strecken, die man vollständig von oben sieht. Zwei Fahrer treten über drei Runden gegeneinander und gegen die Zeit an, gesteuert von einem oder zwei Spielern. Sieben Strecken stehen zur Verfügung.\n\nFür den C16 mit 16 KB, PAL-Geräte. Eine der Dateien ist von der Gruppe N.I.K.S. gecrackt.\n\nUmsetzung: Gary Ellis",
+  "texts": {
+    "de": "BMX-Rennen auf Strecken, die man vollständig von oben sieht. Zwei Fahrer treten über drei Runden gegeneinander und gegen die Zeit an, gesteuert von einem oder zwei Spielern. Sieben Strecken stehen zur Verfügung.\n\nFür den C16 mit 16 KB, PAL-Geräte. Eine der Dateien ist von der Gruppe N.I.K.S. gecrackt.\n\nUmsetzung: Gary Ellis",
+    "en": "BMX racing on courses shown entirely from above. Two riders race over three laps against each other and the clock, controlled by one or two players. Seven courses are available.\n\nFor the C16 with 16 KB, PAL machines. One of the files was cracked by the group N.I.K.S.\n\nConversion: Gary Ellis"
+  },
+  "images": {
+    "ss": "images/6c/6c52745af4a4558ab290e7b5b9ae5eac67c8cd1e.png",
+    "sstitle": "images/40/40fadf4912b7a105e769b62f01036b51b7636732.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

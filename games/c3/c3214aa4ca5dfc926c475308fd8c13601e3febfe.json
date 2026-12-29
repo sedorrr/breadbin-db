@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c3214aa4ca5dfc926c475308fd8c13601e3febfe",
+  "md5": "5a2102086f9df4aa39e1d0011284bb2f",
+  "crc32": "c62d6773",
+  "size": 171788,
+  "format": "TAP",
+  "files": [
+    "Auf Wiedersehen Monty (1987)(Gremlin Graphics)(GB).tap"
+  ],
+  "title": "Auf Wiedersehen Monty",
+  "year": "1987",
+  "publisher": "Gremlin Graphics",
+  "developer": "Jason Perkins",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Der Maulwurf Monty reist quer durch Europa, beginnend in Gibraltar. In jedem Bild klettert er an Seilen, springt über Plattformen und sammelt Gegenstände, während Gegner feste Bahnen ziehen. Es ist der letzte Teil der Reihe um Monty Mole.\n\nFür PAL-Geräte, gesteuert mit Joystick oder Tastatur. Die gecrackten Fassungen brauchen mindestens 32 KB, eine enthält zusätzlich einen Trainer.\n\nCode: Jason Perkins · Grafik: Terry Lloyd",
+  "texts": {
+    "de": "Der Maulwurf Monty reist quer durch Europa, beginnend in Gibraltar. In jedem Bild klettert er an Seilen, springt über Plattformen und sammelt Gegenstände, während Gegner feste Bahnen ziehen. Es ist der letzte Teil der Reihe um Monty Mole.\n\nFür PAL-Geräte, gesteuert mit Joystick oder Tastatur. Die gecrackten Fassungen brauchen mindestens 32 KB, eine enthält zusätzlich einen Trainer.\n\nCode: Jason Perkins · Grafik: Terry Lloyd",
+    "en": "Monty the mole travels across Europe, starting in Gibraltar. On every screen he climbs ropes, jumps between platforms and collects items while enemies follow fixed paths. It is the last part of the Monty Mole series.\n\nFor PAL machines, controlled by joystick or keyboard. The cracked versions need at least 32 KB, and one of them adds a trainer.\n\nCode: Jason Perkins · Graphics: Terry Lloyd"
+  },
+  "images": {
+    "ss": "images/ba/ba96651364b371f4283b31f171e891d22ff134d7.png",
+    "sstitle": "images/2c/2c9d32da89f23dab730bee02567eb763339cb628.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

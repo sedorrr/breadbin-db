@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "f0ab1031c930fca2f58e3fd15da42b12b22c52c4",
+  "md5": "037239de96b3d7956cdbafd7dc1891df",
+  "crc32": "b6742856",
+  "size": 4875,
+  "format": "PRG",
+  "files": [
+    "cuthbert_in_the_cooler.prg"
+  ],
+  "title": "Cuthbert in the Cooler",
+  "year": "1985",
+  "publisher": "Microdeal",
+  "developer": "Microdeal",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Cuthbert sitzt im Gefängnis: Man läuft durch die Räume, sammelt alle Gegenstände ein und weicht den Wachen aus, um auf den nächsten Bildschirm zu kommen.\n\nFür den C16 mit 16 KB, nur PAL. Als PRG- und Kassettenfassung, dazu ein Crack von Bostjan Virc.",
+  "texts": {
+    "de": "Cuthbert sitzt im Gefängnis: Man läuft durch die Räume, sammelt alle Gegenstände ein und weicht den Wachen aus, um auf den nächsten Bildschirm zu kommen.\n\nFür den C16 mit 16 KB, nur PAL. Als PRG- und Kassettenfassung, dazu ein Crack von Bostjan Virc.",
+    "en": "Cuthbert is in jail: you walk through the rooms, collect every item and avoid the guards to reach the next screen.\n\nFor the C16 with 16 KB, PAL only. Available as PRG and cassette versions, plus a crack by Bostjan Virc."
+  },
+  "images": {
+    "ss": "images/73/73bfe25d5ca9be5c37f60a125d217fcc667a5339.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

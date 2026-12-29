@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "02beea6654c8a517175e38fd13b8abddd115ac42",
+  "md5": "4073535bbb665524ebca81b7c2205e18",
+  "crc32": "a9c9bfe8",
+  "size": 37360,
+  "format": "PRG",
+  "files": [
+    "Acid Flipper (1991)(Electronic Disaster Crew)(HU)(en)(FW).prg"
+  ],
+  "title": "Acid Flipper",
+  "year": "1991",
+  "publisher": "Electronic Disaster Crew",
+  "developer": "MC",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein lachendes Acid-Gesicht springt durch ein Feld mit offenen Rändern. Man sorgt dafür, dass es das Feld nicht verlässt und die Zahlen berührt, bis die Zeit abgelaufen ist. Der Schwierigkeitsgrad lässt sich im Titelbild einstellen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Joystick in Port 2 oder Tastatur.\n\nCode: MC",
+  "texts": {
+    "de": "Ein lachendes Acid-Gesicht springt durch ein Feld mit offenen Rändern. Man sorgt dafür, dass es das Feld nicht verlässt und die Zahlen berührt, bis die Zeit abgelaufen ist. Der Schwierigkeitsgrad lässt sich im Titelbild einstellen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Joystick in Port 2 oder Tastatur.\n\nCode: MC",
+    "en": "A smiling acid face bounces around a field with open edges. You make sure it does not leave the field and that it touches the numbers until time is up. The difficulty can be set on the title screen.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Joystick in port 2 or keyboard.\n\nCode: MC"
+  },
+  "images": {
+    "ss": "images/a4/a4f7b501fc7be90f960a49c34df7615c0723e813.png",
+    "sstitle": "images/17/17bb79fa226759931eb19bc3cd79d123eb1cc809.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

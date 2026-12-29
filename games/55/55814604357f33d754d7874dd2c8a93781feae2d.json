@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "55814604357f33d754d7874dd2c8a93781feae2d",
+  "md5": "b86a41d12dad2e4c6e6702a4f1c38c3b",
+  "crc32": "f5ba82e1",
+  "size": 24424,
+  "format": "PRG",
+  "files": [
+    "Circus (1998)(Crown)[p].prg"
+  ],
+  "title": "Circus",
+  "year": "1985",
+  "publisher": "Adventure International",
+  "developer": "Brian Howarth",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Teil der Mysterious Adventures: Dem Auto geht auf einer einsamen Straße das Benzin aus, und in der Nähe steht ein Zirkuszelt, in dem etwas nicht stimmt. Man untersucht es mit kurzen englischen Befehlen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Die C16-Fassung hat nur Text; Crowns Umsetzung vom C64 zeigt auch Bilder.\n\nCode: Brian Howarth",
+  "texts": {
+    "de": "Teil der Mysterious Adventures: Dem Auto geht auf einer einsamen Straße das Benzin aus, und in der Nähe steht ein Zirkuszelt, in dem etwas nicht stimmt. Man untersucht es mit kurzen englischen Befehlen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Die C16-Fassung hat nur Text; Crowns Umsetzung vom C64 zeigt auch Bilder.\n\nCode: Brian Howarth",
+    "en": "Part of the Mysterious Adventures: your car runs out of petrol on a lonely road, and nearby stands a circus tent where something is wrong. You investigate it with short commands in English.\n\nFor the C16 with 16 KB, PAL and NTSC. The C16 version is text only; Crown's conversion from the C64 also shows pictures.\n\nCode: Brian Howarth"
+  },
+  "images": {
+    "ss": "images/29/29db78fd7f8b997b4e2a968f6e718e58e3e62283.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "5eb6a99646324613e9a8a58cb8a8afda76f41a22",
+  "md5": "0049312fea239d8a0d9c71d9716cc5d4",
+  "crc32": "79a44fa2",
+  "size": 45462,
+  "format": "PRG",
+  "files": [
+    "pengo_fixed.prg"
+  ],
+  "title": "Pengo",
+  "year": "1996",
+  "publisher": "Absence",
+  "developer": "Moldi; Original: Sega",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten von 1982: Der rote Pinguin Pengo schiebt Eisblöcke durch ein Labyrinth und zerquetscht damit die Gegner. Drei Diamanten in einer Reihe bringen einen großen Bonus.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Die zweite Datei behebt die stumme SID-Musik im Vorspann.\n\nCode: Moldi · Grafik: Chronos",
+  "texts": {
+    "de": "Umsetzung des Automaten von 1982: Der rote Pinguin Pengo schiebt Eisblöcke durch ein Labyrinth und zerquetscht damit die Gegner. Drei Diamanten in einer Reihe bringen einen großen Bonus.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Die zweite Datei behebt die stumme SID-Musik im Vorspann.\n\nCode: Moldi · Grafik: Chronos",
+    "en": "A conversion of the 1982 arcade game: the red penguin Pengo pushes ice blocks through a maze to crush the enemies. Three diamonds in a row bring a large bonus.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. The second file fixes the silent SID music in the intro.\n\nCode: Moldi · Graphics: Chronos"
+  },
+  "images": {
+    "sstitle": "images/0c/0c0f32f6d9d20b1a3ed0a9eb926a1dba571a42db.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

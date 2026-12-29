@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "fef378eb70325f0d780db71dade6f6ef0bb6cc8d",
+  "md5": "196c9c8ea70c22c60cfc2737afea13a7",
+  "crc32": "3d60aa6e",
+  "size": 26993,
+  "format": "PRG",
+  "files": [
+    "Alien Invasion (1988)(Kingsoft)(DE)(en)[t +1 BEK].prg"
+  ],
+  "title": "Alien Invasion",
+  "year": "1988",
+  "publisher": "Kingsoft",
+  "developer": "Jörg Dierks",
+  "genres": [
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Umgestaltete Fassung von Bridgehead mit anderen Gegnern und Hintergründen: Man läuft durch eine seitlich scrollende Küstenlandschaft, klettert über Leitern und schießt auf Außerirdische.\n\nBraucht 32 KB Speicher, nur PAL. Nur auf einer Sammlung erschienen.\n\nCode: Jörg Dierks · Musik: Martina Förster",
+  "texts": {
+    "de": "Umgestaltete Fassung von Bridgehead mit anderen Gegnern und Hintergründen: Man läuft durch eine seitlich scrollende Küstenlandschaft, klettert über Leitern und schießt auf Außerirdische.\n\nBraucht 32 KB Speicher, nur PAL. Nur auf einer Sammlung erschienen.\n\nCode: Jörg Dierks · Musik: Martina Förster",
+    "en": "A redesigned version of Bridgehead with different enemies and backgrounds: you run through a side-scrolling coastal landscape, climb ladders and shoot at aliens.\n\nNeeds 32 KB of memory, PAL only. Only released on a compilation.\n\nCode: Jörg Dierks · Music: Martina Förster"
+  },
+  "images": {
+    "ss": "images/60/60b9a088900793183a166383a81f50122ecdc00c.png",
+    "sstitle": "images/42/429582c963351311dc24330f88d1c4a082a3c353.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

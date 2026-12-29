@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "c4c0f02a16aac380eab1bf51673ede15e27a216f",
+  "md5": "580831827b40793212dd56ba1682a4cd",
+  "crc32": "9ea5a9cf",
+  "size": 22982,
+  "format": "PRG",
+  "files": [
+    "Demonsdom (1991)(CSM)(PD).prg"
+  ],
+  "title": "Demonsdom",
+  "year": "1991",
+  "developer": "CSM",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Man läuft und springt durch die Räume eines Gemäuers, in dem Dämonen umherschweben. Seile und Vorsprünge helfen weiter; jede Berührung kostet eines der Leben.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Hier in einer Fassung mit Trainer von MC.\n\nCode: CSM",
+  "texts": {
+    "de": "Man läuft und springt durch die Räume eines Gemäuers, in dem Dämonen umherschweben. Seile und Vorsprünge helfen weiter; jede Berührung kostet eines der Leben.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Hier in einer Fassung mit Trainer von MC.\n\nCode: CSM",
+    "en": "You run and jump through the rooms of an old building where demons float about. Ropes and ledges help you along; every touch costs a life.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. This is a version with a trainer by MC.\n\nCode: CSM"
+  },
+  "images": {
+    "ss": "images/d2/d2abf5655c9ae3e27e703f7dd4359fd7dc45b6fe.png",
+    "sstitle": "images/aa/aa7194bb3c1254f6c18601a34072da84d7cfecbc.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

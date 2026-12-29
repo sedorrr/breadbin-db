@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e49df4c6355f26b7937c11965a31b51757ea56bc",
+  "md5": "1b2e02b66b140e6beab8614813390752",
+  "crc32": "5729edc0",
+  "size": 48060,
+  "format": "PRG",
+  "files": [
+    "Barbarian (1990)(Muffbusters)(Plus4)[p].prg"
+  ],
+  "title": "Barbarian",
+  "year": "1990",
+  "publisher": "Muffbusters",
+  "developer": "Mucsi (Umsetzung); Original: Palace Software",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Zwei Barbaren kämpfen mit dem Schwert gegeneinander, bis einer keine Kraft mehr hat; ein gezielter Rundumschlag kann den Kampf sofort beenden. Man tritt gegen immer stärkere Gegner an.\n\nUmsetzung der C64-Fassung für PAL-Geräte mit 64 KB, nur für einen Spieler, mit Musik und Geräuschen. Nach dem Sieg in Level 7 stürzt das Programm ab. Dabei ist auch eine Fassung von SF.\n\nUmsetzung: Mucsi · Zusätzliche Grafik: Jeva",
+  "texts": {
+    "de": "Zwei Barbaren kämpfen mit dem Schwert gegeneinander, bis einer keine Kraft mehr hat; ein gezielter Rundumschlag kann den Kampf sofort beenden. Man tritt gegen immer stärkere Gegner an.\n\nUmsetzung der C64-Fassung für PAL-Geräte mit 64 KB, nur für einen Spieler, mit Musik und Geräuschen. Nach dem Sieg in Level 7 stürzt das Programm ab. Dabei ist auch eine Fassung von SF.\n\nUmsetzung: Mucsi · Zusätzliche Grafik: Jeva",
+    "en": "Two barbarians fight each other with swords until one has no strength left; a well-aimed spinning blow can end the fight at once. You face ever stronger opponents.\n\nConversion of the C64 version for PAL machines with 64 KB, for one player only, with music and sound effects. The program crashes after the win in level 7. A version by SF is included as well.\n\nConversion: Mucsi · Additional graphics: Jeva"
+  },
+  "images": {
+    "ss": "images/ba/baf01176bed542111de2f493eee848439f29368c.png",
+    "sstitle": "images/d0/d086c772ea95eaa449ca0406333690962e19d5ce.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

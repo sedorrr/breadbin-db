@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ae01a3d955a48ab4b8071f2efc59dcaf957c22b6",
+  "md5": "4a8e8d39d82828901064d24f9378f5de",
+  "crc32": "fb3ec4df",
+  "size": 55288,
+  "format": "PRG",
+  "files": [
+    "auf_wiedersehen_monty_+4.prg"
+  ],
+  "title": "Auf Wiedersehen Monty +4",
+  "year": "2026",
+  "publisher": "Gaia",
+  "developer": "Gaia (Umsetzung); Original: Gremlin Graphics",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Der Maulwurf Monty reist durch Europa, um genug Geld für eine griechische Insel zu verdienen. In jedem Land läuft und springt er durch Räume voller Gegner, sammelt Geldscheine und Flugtickets und fliegt damit zum nächsten Flughafen.\n\nAusgebaute Fassung für PAL-Geräte mit 64 KB, die sich an die C64- und Spectrum-Fassung hält und auf dem C16-Spiel von 1987 aufbaut. Mit einer SID-Karte spielt sie die Musik des C64, sonst die des C16.\n\nCode: Gaia · Level: KiCHY",
+  "texts": {
+    "de": "Der Maulwurf Monty reist durch Europa, um genug Geld für eine griechische Insel zu verdienen. In jedem Land läuft und springt er durch Räume voller Gegner, sammelt Geldscheine und Flugtickets und fliegt damit zum nächsten Flughafen.\n\nAusgebaute Fassung für PAL-Geräte mit 64 KB, die sich an die C64- und Spectrum-Fassung hält und auf dem C16-Spiel von 1987 aufbaut. Mit einer SID-Karte spielt sie die Musik des C64, sonst die des C16.\n\nCode: Gaia · Level: KiCHY",
+    "en": "Monty the mole travels through Europe to earn enough money for a Greek island. In every country he runs and jumps through rooms full of enemies, collects banknotes and air tickets and flies on to the next airport.\n\nExtended version for PAL machines with 64 KB that follows the C64 and Spectrum versions and builds on the C16 game of 1987. With a SID card it plays the C64 music, otherwise the C16 tune.\n\nCode: Gaia · Levels: KiCHY"
+  },
+  "images": {
+    "ss": "images/bb/bb456d79310ec0d8520969eaee3daffb65acada4.png",
+    "sstitle": "images/52/5211718c4cc96a742cae662b75aff2663e2a6090.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

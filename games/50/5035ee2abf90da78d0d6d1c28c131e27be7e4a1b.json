@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "5035ee2abf90da78d0d6d1c28c131e27be7e4a1b",
+  "md5": "ee686eab5a42c66b645a74440959bced",
+  "crc32": "3f72ae5b",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Arena 3000 (1985)(Microdeal)(GB)[SYS9708].prg"
+  ],
+  "title": "Arena 3000",
+  "year": "1985",
+  "publisher": "Microdeal",
+  "developer": "Rita Jay",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Vereinfachte Umsetzung der Idee von Robotron: 2084: Man steht in einer rechteckigen Arena, wird von allen Seiten angegriffen und muss ausweichen und schießen, bis der Raum leer ist.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Rita Jay",
+  "texts": {
+    "de": "Vereinfachte Umsetzung der Idee von Robotron: 2084: Man steht in einer rechteckigen Arena, wird von allen Seiten angegriffen und muss ausweichen und schießen, bis der Raum leer ist.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Rita Jay",
+    "en": "A simplified take on Robotron: 2084: you stand in a rectangular arena, are attacked from all sides and have to dodge and shoot until the room is clear.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: Rita Jay"
+  },
+  "images": {
+    "ss": "images/3e/3ea27c339f0fda76d6d8cae062c045dea471b696.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

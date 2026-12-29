@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "f8b66f53ca72d74cd6aacd341161be061b9cde6e",
+  "md5": "f69ab37102d677a05dad1df7d365ce06",
+  "crc32": "07320e49",
+  "size": 1704,
+  "format": "PRG",
+  "files": [
+    "2D Maze (1984)(Melbourne House)(GB)[b].prg"
+  ],
+  "title": "2D Maze",
+  "year": "1984",
+  "publisher": "Melbourne House",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Man sucht den Ausgang aus einem Labyrinth, das aus der Ich-Sicht gezeichnet wird. Mit I und P dreht man sich, mit der Leertaste geht man vorwärts.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auch als Listing in einem englischen Buch mit C16-Spielen abgedruckt.",
+  "texts": {
+    "de": "Man sucht den Ausgang aus einem Labyrinth, das aus der Ich-Sicht gezeichnet wird. Mit I und P dreht man sich, mit der Leertaste geht man vorwärts.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auch als Listing in einem englischen Buch mit C16-Spielen abgedruckt.",
+    "en": "You look for the way out of a maze drawn in first-person view. I and P turn you around, the space bar moves you forward.\n\nFor the C16 with 16 KB, PAL and NTSC. Also printed as a listing in an English book of C16 games."
+  },
+  "images": {
+    "ss": "images/0b/0b6d17b306e686746d703166b85fa9fe7d5c43ab.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

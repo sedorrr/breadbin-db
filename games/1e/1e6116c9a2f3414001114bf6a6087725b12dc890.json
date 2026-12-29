@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1e6116c9a2f3414001114bf6a6087725b12dc890",
+  "md5": "c27525033b30f4ec31ba74f27f404b23",
+  "crc32": "53040ec0",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "enchanter.d64"
+  ],
+  "title": "Enchanter",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Marc Blank, Dave Lebling",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1983. Ein Zauberlehrling wird ausgeschickt, um den Hexenmeister Krill aufzuhalten, denn einen mächtigen Zauberer würde Krill sofort bemerken. In seinem Schloss und dessen Umgebung sammelt man Zaubersprüche, schreibt sie ins Zauberbuch und lernt sie vor dem Gebrauch.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Marc Blank, Dave Lebling",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1983. Ein Zauberlehrling wird ausgeschickt, um den Hexenmeister Krill aufzuhalten, denn einen mächtigen Zauberer würde Krill sofort bemerken. In seinem Schloss und dessen Umgebung sammelt man Zaubersprüche, schreibt sie ins Zauberbuch und lernt sie vor dem Gebrauch.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Marc Blank, Dave Lebling",
+    "en": "A conversion of Infocom's 1983 text adventure. A novice enchanter is sent to stop the warlock Krill, because Krill would notice a powerful wizard at once. In and around his castle you collect spells, copy them into your spell book and memorise them before use.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Marc Blank, Dave Lebling"
+  },
+  "images": {
+    "ss": "images/d5/d5987afd9bcd990808d542c7c0017cf9d324524f.png",
+    "sstitle": "images/6c/6cbbc374329027427bca2188fdef8ddd2282ad1b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

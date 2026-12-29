@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "cd4cf5512ae006369c4c3e6bd0fbe27c0f1df658",
+  "md5": "ceb201679e46b59842058f12b5d94f2a",
+  "crc32": "33b195c4",
+  "size": 31200,
+  "format": "PRG",
+  "files": [
+    "Puzzlenoid (1991)(TGH)(PD).prg"
+  ],
+  "title": "Puzzlenoid",
+  "year": "1991",
+  "publisher": "TGH",
+  "developer": "TGH",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Rechts ist ein Muster vorgegeben. Man verschiebt die Blöcke auf dem Feld einzeln, bis das Muster nachgebaut ist; die Zahl der Züge ist begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: TGH",
+  "texts": {
+    "de": "Rechts ist ein Muster vorgegeben. Man verschiebt die Blöcke auf dem Feld einzeln, bis das Muster nachgebaut ist; die Zahl der Züge ist begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: TGH",
+    "en": "A pattern is shown on the right. You move the blocks on the board one at a time until the pattern is matched; the number of moves is limited.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nConversion: TGH"
+  },
+  "images": {
+    "ss": "images/e6/e69544b34add16df6143f6cedaf32d098399cc73.png",
+    "sstitle": "images/30/301ef523e3883ddb630bdf12bc16eebbe35b7792.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8697ed7507f47960d926ddc7dc8796fe8144bc8a",
+  "md5": "e18562b03a2b85eb603d9671652317d1",
+  "crc32": "23ac9b03",
+  "size": 251206,
+  "format": "TAP",
+  "files": [
+    "Spy Vs Spy (19xx)(Tynesoft Computer Software)(GB).tap"
+  ],
+  "title": "Spy vs. Spy",
+  "year": "1987",
+  "publisher": "Tynesoft",
+  "developer": "Julian Jameson; Original: First Star Software",
+  "genres": [
+    "Action / Abenteuer",
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Zwei Spione, einer schwarz, einer weiß, durchsuchen eine Botschaft nach Geheimunterlagen. Man stellt einander Fallen, prügelt sich und muss mit allem im Koffer rechtzeitig zum Flughafen.\n\nFür den C16 mit 16 KB, nur PAL. Nach den Comics von Antonio Prohías; der Bildschirm ist für beide Seiten geteilt.\n\nUmsetzung: Julian Jameson",
+  "texts": {
+    "de": "Zwei Spione, einer schwarz, einer weiß, durchsuchen eine Botschaft nach Geheimunterlagen. Man stellt einander Fallen, prügelt sich und muss mit allem im Koffer rechtzeitig zum Flughafen.\n\nFür den C16 mit 16 KB, nur PAL. Nach den Comics von Antonio Prohías; der Bildschirm ist für beide Seiten geteilt.\n\nUmsetzung: Julian Jameson",
+    "en": "Two spies, one black and one white, search an embassy for secret documents. They set traps for each other, fight and have to reach the airport in time with everything in the briefcase.\n\nFor the C16 with 16 KB, PAL only. Based on the comics by Antonio Prohías; the screen is split for both sides.\n\nConversion: Julian Jameson"
+  },
+  "images": {
+    "sstitle": "images/71/7104a3212556f57c7e6686ceb1b99e267889234b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

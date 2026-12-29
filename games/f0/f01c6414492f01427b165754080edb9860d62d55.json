@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "f01c6414492f01427b165754080edb9860d62d55",
+  "md5": "1eeaef15a1db1e543ebb210af590476f",
+  "crc32": "3c182dd7",
+  "size": 12290,
+  "format": "PRG",
+  "files": [
+    "Grand Master (1982)(Kingsoft).prg"
+  ],
+  "title": "Grand Master",
+  "year": "1985",
+  "publisher": "Kingsoft",
+  "developer": "Fritz Schäfer",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Schachprogramm mit mehreren Spielstufen. Man spielt gegen den Computer, kann Stellungen aufbauen und Partien nachvollziehen.\n\nFür den C16 mit 16 KB, nur PAL. Das Programm entstand zuerst für die Rechner der Reihe CBM 8032.\n\nCode: Fritz Schäfer",
+  "texts": {
+    "de": "Schachprogramm mit mehreren Spielstufen. Man spielt gegen den Computer, kann Stellungen aufbauen und Partien nachvollziehen.\n\nFür den C16 mit 16 KB, nur PAL. Das Programm entstand zuerst für die Rechner der Reihe CBM 8032.\n\nCode: Fritz Schäfer",
+    "en": "A chess program with several playing levels. You play against the computer, can set up positions and replay games.\n\nFor the C16 with 16 KB, PAL only. The program was first written for the CBM 8032 series.\n\nCode: Fritz Schäfer"
+  },
+  "images": {
+    "ss": "images/ba/bad480f6defdcd3d9ac2e0b1d7ef410824a91680.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

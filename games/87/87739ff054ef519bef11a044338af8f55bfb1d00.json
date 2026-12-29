@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "87739ff054ef519bef11a044338af8f55bfb1d00",
+  "md5": "8e2e9daf0f4b04d449101f8330103b97",
+  "crc32": "3d091311",
+  "size": 938040,
+  "format": "TAP",
+  "files": [
+    "uchotos.tap"
+  ],
+  "title": "Uchotos",
+  "year": "2026",
+  "developer": "Inufuto",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Plattformspiel mit acht Leveln: Man klettert über Leitern, sammelt alle Sterne ein und betäubt Gegner mit Schüssen. Über getroffene Gegner kann man hinweglaufen; ein zweiter Treffer lässt sie verschwinden.\n\nBraucht 32 KB Speicher, PAL und NTSC. Die Kassettenfassung mit LOAD\"\",1,1 laden und mit SYS 6144 starten.\n\nCode: Inufuto",
+  "texts": {
+    "de": "Plattformspiel mit acht Leveln: Man klettert über Leitern, sammelt alle Sterne ein und betäubt Gegner mit Schüssen. Über getroffene Gegner kann man hinweglaufen; ein zweiter Treffer lässt sie verschwinden.\n\nBraucht 32 KB Speicher, PAL und NTSC. Die Kassettenfassung mit LOAD\"\",1,1 laden und mit SYS 6144 starten.\n\nCode: Inufuto",
+    "en": "A platform game with eight levels: you climb ladders, collect all the stars and stun enemies with shots. You can walk across enemies that have been hit; a second hit makes them disappear.\n\nNeeds 32 KB of memory, PAL and NTSC. Load the tape version with LOAD\"\",1,1 and start it with SYS 6144.\n\nCode: Inufuto"
+  },
+  "images": {
+    "ss": "images/eb/eb4d5d85acc9c7eb7dfa65c7e1b1f580f70e3a18.png",
+    "sstitle": "images/fe/fe05f04543d39a5b347db53e1ce569aa96d491fd.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "08765df45232aeb816c215c0442ba9d2317d18cc",
+  "md5": "f090a293a943363d3d724cb6434334fe",
+  "crc32": "5767cb9a",
+  "size": 10263,
+  "format": "PRG",
+  "files": [
+    "Auto Zone (1987)(Players)(GB)[t +1].prg"
+  ],
+  "title": "Auto Zone",
+  "year": "1987",
+  "publisher": "Players",
+  "developer": "Howlin MAD",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Weltraumspiel mit seitlich scrollender Landschaft aus Metall: Man fliegt durch wechselnde Zonen, weicht Säulen und Toren aus und schießt auf Gegner.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Howlin MAD",
+  "texts": {
+    "de": "Weltraumspiel mit seitlich scrollender Landschaft aus Metall: Man fliegt durch wechselnde Zonen, weicht Säulen und Toren aus und schießt auf Gegner.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Howlin MAD",
+    "en": "A space shooter with a side-scrolling metallic landscape: you fly through changing zones, avoid pillars and gates and shoot at enemies.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Howlin MAD"
+  },
+  "images": {
+    "sstitle": "images/74/749fc79d0714985e67f261fcc36e6c0b94d0d9c0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

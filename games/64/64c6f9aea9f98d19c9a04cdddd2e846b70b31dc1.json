@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "64c6f9aea9f98d19c9a04cdddd2e846b70b31dc1",
+  "md5": "849ff72b83705870e905185b376916bf",
+  "crc32": "151e3715",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Hos Lovag, A (1986)(Tihor, Miklos)[f TomHX].prg"
+  ],
+  "title": "A Hős Lovag",
+  "year": "1986",
+  "publisher": "Novotrade",
+  "developer": "Miklós Tihor",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Ungarisches Textabenteuer: Als Ritter bricht man aus seiner Hütte auf, trifft einen armen Mann, Riesen und verschlossene Türme und soll die Königstochter retten.\n\nFür den C16 mit 16 KB, PAL und NTSC. Ungarische Texte. Der Titel bedeutet der heldenhafte Ritter.\n\nCode: Miklós Tihor · Bearbeitung: Brazil",
+  "texts": {
+    "de": "Ungarisches Textabenteuer: Als Ritter bricht man aus seiner Hütte auf, trifft einen armen Mann, Riesen und verschlossene Türme und soll die Königstochter retten.\n\nFür den C16 mit 16 KB, PAL und NTSC. Ungarische Texte. Der Titel bedeutet der heldenhafte Ritter.\n\nCode: Miklós Tihor · Bearbeitung: Brazil",
+    "en": "A Hungarian text adventure: as a knight you set out from your hut, meet a poor man, giants and locked towers and are to rescue the princess.\n\nFor the C16 with 16 KB, PAL and NTSC. Text in Hungarian. The title means the heroic knight.\n\nCode: Miklós Tihor · Edited by: Brazil"
+  },
+  "images": {
+    "ss": "images/95/9577fadbb022d86ee85e23c673172bf414529a50.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

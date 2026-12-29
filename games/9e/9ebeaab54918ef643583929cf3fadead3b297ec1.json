@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "9ebeaab54918ef643583929cf3fadead3b297ec1",
+  "md5": "f8a19952f1e4e0f1b5731c3cbb5f5eb9",
+  "crc32": "882b8ddb",
+  "size": 15285,
+  "format": "PRG",
+  "files": [
+    "the_pit_arcade_64k.prg"
+  ],
+  "title": "The Pit (Arcade)",
+  "year": "2026",
+  "developer": "Epy, IstvanV",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automatenspiels „The Pit“ von 1982. Man gräbt sich durch die unterirdischen Gänge eines fremden Planeten, sammelt Edelsteine und weicht herabfallenden Steinen und Robotern aus. Mindestens ein großer Diamant muss zum Raumschiff zurück, bevor der Panzer an der Oberfläche den Berg abgetragen hat. Es gibt sechs Level.\n\nFür den C16 mit 16 KB, nur PAL, nur auf Diskette. Die Diskette läuft auf dem C16 mit 16 KB, das PRG braucht 64 KB.\n\nCode: Epy, IstvanV",
+  "texts": {
+    "de": "Umsetzung des Automatenspiels „The Pit“ von 1982. Man gräbt sich durch die unterirdischen Gänge eines fremden Planeten, sammelt Edelsteine und weicht herabfallenden Steinen und Robotern aus. Mindestens ein großer Diamant muss zum Raumschiff zurück, bevor der Panzer an der Oberfläche den Berg abgetragen hat. Es gibt sechs Level.\n\nFür den C16 mit 16 KB, nur PAL, nur auf Diskette. Die Diskette läuft auf dem C16 mit 16 KB, das PRG braucht 64 KB.\n\nCode: Epy, IstvanV",
+    "en": "A conversion of the 1982 arcade game “The Pit”. You dig through the underground tunnels of an alien planet, collect gems and avoid falling rocks and robots. At least one large diamond has to be brought back to the spaceship before the tank on the surface has shot away the mountain. There are six levels.\n\nFor the C16 with 16 KB, PAL only, disk only. The disk runs on a C16 with 16 KB, the PRG needs 64 KB.\n\nCode: Epy, IstvanV"
+  },
+  "images": {
+    "sstitle": "images/12/122f112589e1006beae36fe6f9b1398db205c7f7.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

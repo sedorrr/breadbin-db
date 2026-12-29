@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f31571bb11175e2b8c4ffd48f00f213d8a7fcc7b",
+  "md5": "ee4066ce9a3dfc474955e6c1f1a3da84",
+  "crc32": "c67dfc47",
+  "size": 43361,
+  "format": "PRG",
+  "files": [
+    "Hobbit, The (1989)(Pigmy)[p].prg"
+  ],
+  "title": "The Hobbit",
+  "year": "1989",
+  "publisher": "Pigmy",
+  "developer": "Pigmy; Original: Beam Software (Melbourne House)",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure mit Bildern nach dem Buch von J. R. R. Tolkien: Als Bilbo Beutlin zieht man mit Gandalf und Thorin los, um den Schatz des Drachen Smaug zu holen. Die anderen Figuren handeln selbstständig, man kann mit ihnen reden und ihnen Anweisungen geben.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung, Eingabe auf Englisch.\n\nUmsetzung: Pigmy",
+  "texts": {
+    "de": "Textadventure mit Bildern nach dem Buch von J. R. R. Tolkien: Als Bilbo Beutlin zieht man mit Gandalf und Thorin los, um den Schatz des Drachen Smaug zu holen. Die anderen Figuren handeln selbstständig, man kann mit ihnen reden und ihnen Anweisungen geben.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung, Eingabe auf Englisch.\n\nUmsetzung: Pigmy",
+    "en": "A text adventure with pictures based on the book by J. R. R. Tolkien: as Bilbo Baggins you set out with Gandalf and Thorin to recover the treasure of the dragon Smaug. The other characters act on their own; you can talk to them and give them instructions.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion of the C64 version, input in English.\n\nConversion: Pigmy"
+  },
+  "images": {
+    "ss": "images/98/98c6cc17a9f89ae0df4c89d9d28d16bd6c2a6d20.png",
+    "sstitle": "images/9d/9d57215e3daec01e842652ab65ee98d5de131a93.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

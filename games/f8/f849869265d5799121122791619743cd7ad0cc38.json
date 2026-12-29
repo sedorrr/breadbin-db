@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "f849869265d5799121122791619743cd7ad0cc38",
+  "md5": "f14f66602a27741209b7f68049c759bf",
+  "crc32": "77f57630",
+  "size": 6729,
+  "format": "PRG",
+  "files": [
+    "go_fish!.prg"
+  ],
+  "title": "Go Fish!",
+  "year": "2026",
+  "developer": "Fishhack",
+  "genres": [
+    "Kartenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Kartenspiel gegen den Computer nach den Regeln von „Go Fish“: Man fragt nach einem Kartenwert, den man selbst auf der Hand hat. Hat der Computer keine passende Karte, wird vom Stapel gezogen. Ziel ist es, vollständige Sätze zu sammeln.\n\nFür den C16 mit 16 KB, PAL und NTSC. Englische Texte.\n\nCode: Fishhack",
+  "texts": {
+    "de": "Kartenspiel gegen den Computer nach den Regeln von „Go Fish“: Man fragt nach einem Kartenwert, den man selbst auf der Hand hat. Hat der Computer keine passende Karte, wird vom Stapel gezogen. Ziel ist es, vollständige Sätze zu sammeln.\n\nFür den C16 mit 16 KB, PAL und NTSC. Englische Texte.\n\nCode: Fishhack",
+    "en": "A card game against the computer following the rules of “Go Fish”: you ask for a card value that you hold yourself. If the computer has no matching card, you draw from the pile. The aim is to collect complete sets.\n\nFor the C16 with 16 KB, PAL and NTSC. Text in English.\n\nCode: Fishhack"
+  },
+  "images": {
+    "ss": "images/ac/acaed70b6a43259a1c400149d733e0e3714d6079.png",
+    "sstitle": "images/40/4003ba4c5a4e36638ea58e964ea58d661a1ac6e8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

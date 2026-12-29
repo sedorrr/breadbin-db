@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "a30fa51552a505dbeb5d3d6db221f725b673461a",
+  "md5": "4031fdb1756c4b1188a569baf63e63d0",
+  "crc32": "08128bad",
+  "size": 40720,
+  "format": "PRG",
+  "files": [
+    "Matrix (1995)(Moldi)(PD).prg"
+  ],
+  "title": "Matrix +4",
+  "year": "1995",
+  "developer": "Moldi",
+  "genres": [
+    "Denkspiel",
+    "Brettspiele"
+  ],
+  "players": "2",
+  "synopsis": "Weiterentwicklung von Fünf in einer Reihe für zwei Personen: Man schiebt vom Rand aus einen Stein ins Feld und bewegt damit eine ganze Zeile oder Spalte. Wer zuerst vier gleiche Zeichen in einer Reihe hat, gewinnt. Hindernisse sind einstellbar.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Englische und ungarische Texte.\n\nCode: Moldi · Grafik: Chronos, Mac",
+  "texts": {
+    "de": "Weiterentwicklung von Fünf in einer Reihe für zwei Personen: Man schiebt vom Rand aus einen Stein ins Feld und bewegt damit eine ganze Zeile oder Spalte. Wer zuerst vier gleiche Zeichen in einer Reihe hat, gewinnt. Hindernisse sind einstellbar.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Englische und ungarische Texte.\n\nCode: Moldi · Grafik: Chronos, Mac",
+    "en": "A development of five in a row for two players: you push a tile in from the edge, which moves a whole row or column. The first to line up four matching symbols wins. Obstacles can be set.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in English and Hungarian.\n\nCode: Moldi · Graphics: Chronos, Mac"
+  },
+  "images": {
+    "sstitle": "images/a5/a5c8f767631cf5b828cf163f465688a004782b7b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

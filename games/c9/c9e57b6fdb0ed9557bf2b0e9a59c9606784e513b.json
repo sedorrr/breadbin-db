@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c9e57b6fdb0ed9557bf2b0e9a59c9606784e513b",
+  "md5": "5415bb47fc68bc85e9ce4d9fd4ce1f7d",
+  "crc32": "a9736669",
+  "size": 176723,
+  "format": "TAP",
+  "files": [
+    "Speed King (1986)(Mr Chip).tap"
+  ],
+  "title": "Speed King",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Mr. Chip Software (Shaun Southern)",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Motorradrennen aus der Sicht hinter der Maschine. Man wählt eine Strecke, darunter Monza, Paul Ricard, Hockenheim und Silverstone, schaltet die Gänge selbst und arbeitet sich vom letzten Platz nach vorn. Die besten Rundenzeiten je Strecke werden angezeigt.\n\nFür PAL-Geräte, gesteuert mit Joystick.\n\nCode: Shaun Southern",
+  "texts": {
+    "de": "Motorradrennen aus der Sicht hinter der Maschine. Man wählt eine Strecke, darunter Monza, Paul Ricard, Hockenheim und Silverstone, schaltet die Gänge selbst und arbeitet sich vom letzten Platz nach vorn. Die besten Rundenzeiten je Strecke werden angezeigt.\n\nFür PAL-Geräte, gesteuert mit Joystick.\n\nCode: Shaun Southern",
+    "en": "Motorcycle racing seen from behind the bike. You choose a circuit, among them Monza, Paul Ricard, Hockenheim and Silverstone, change gears yourself and work your way up from last place. The best lap times for each circuit are displayed.\n\nFor PAL machines, controlled by joystick.\n\nCode: Shaun Southern"
+  },
+  "images": {
+    "ss": "images/40/4074b77b5ef3360a54e008d972a6287b39f6fe6b.png",
+    "sstitle": "images/3e/3e1c024232240604cc44387e1b92fab668c937c5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

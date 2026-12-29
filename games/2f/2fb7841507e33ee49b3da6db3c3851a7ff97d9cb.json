@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2fb7841507e33ee49b3da6db3c3851a7ff97d9cb",
+  "md5": "debcba45efd4a85ba41545ef54402369",
+  "crc32": "904ec576",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Space Fiends (1985)(Magnificent 7 Software).prg"
+  ],
+  "title": "Space Fiends",
+  "year": "1985",
+  "publisher": "Magnificent 7 Software",
+  "developer": "Jef",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraumspiel, in dem man über einer Mondlandschaft Schwärme fliegender Wesen abwehrt.\n\nFür den C16 mit 16 KB, nur PAL. Später bei Alternative Software als Fiends.\n\nCode: Jef",
+  "texts": {
+    "de": "Weltraumspiel, in dem man über einer Mondlandschaft Schwärme fliegender Wesen abwehrt.\n\nFür den C16 mit 16 KB, nur PAL. Später bei Alternative Software als Fiends.\n\nCode: Jef",
+    "en": "A space shooter in which you fend off swarms of flying creatures above a lunar landscape.\n\nFor the C16 with 16 KB, PAL only. Later released by Alternative Software as Fiends.\n\nCode: Jef"
+  },
+  "images": {
+    "ss": "images/28/28c133aeb64a74f4e0529188215a4102b9c9ea54.png",
+    "sstitle": "images/00/00a8e2d73635997306e041cd9619dadbe2d3bcc4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

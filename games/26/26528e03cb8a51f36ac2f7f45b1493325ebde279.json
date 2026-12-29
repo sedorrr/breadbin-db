@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "26528e03cb8a51f36ac2f7f45b1493325ebde279",
+  "md5": "926ae9b115a3ecb1e6000f7921995fe5",
+  "crc32": "34abc532",
+  "size": 11040,
+  "format": "PRG",
+  "files": [
+    "Video Poker (1986)(Mastertronic).prg"
+  ],
+  "title": "Video Poker",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Robert Henderson",
+  "genres": [
+    "Kartenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Pokerautomat: Man setzt, bekommt fünf Karten, hält die guten und tauscht die übrigen. Ausgezahlt wird nach dem Wert des Blatts.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Robert Henderson",
+  "texts": {
+    "de": "Pokerautomat: Man setzt, bekommt fünf Karten, hält die guten und tauscht die übrigen. Ausgezahlt wird nach dem Wert des Blatts.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Robert Henderson",
+    "en": "A poker machine: you place a bet, are dealt five cards, hold the good ones and exchange the rest. Payouts depend on the value of the hand.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: Robert Henderson"
+  },
+  "images": {
+    "ss": "images/76/764b1c29c861ad8c6800642d4d12b1ab1e5b97f4.png"
+  },
+  "platform": "c16",
+  "model": "plus4",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

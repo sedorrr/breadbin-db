@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "0b6b38199af2d8f174eabb0cd899e54cac28540a",
+  "md5": "d8ce78145b5a75adb3ace054876c9593",
+  "crc32": "f4cda4fa",
+  "size": 40961,
+  "format": "PRG",
+  "files": [
+    "Super Pipeline (1993)(Coroners)[p].prg"
+  ],
+  "title": "Super Pipeline",
+  "year": "1993",
+  "publisher": "Coroners",
+  "developer": "TLC; Original: Taskset",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Man bewacht eine verschlungene Leitung, durch die Wasser in Fässer läuft. Angreifer stopfen Löcher hinein; man wehrt sie ab und führt Arbeiter zu den undichten Stellen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: TLC",
+  "texts": {
+    "de": "Man bewacht eine verschlungene Leitung, durch die Wasser in Fässer läuft. Angreifer stopfen Löcher hinein; man wehrt sie ab und führt Arbeiter zu den undichten Stellen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: TLC",
+    "en": "You guard a winding pipeline carrying water into barrels. Attackers block or damage it; you fend them off and lead workmen to the leaks.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nConversion: TLC"
+  },
+  "images": {
+    "sstitle": "images/97/97d663d78ad884ea24603aa7871936591dc391a4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

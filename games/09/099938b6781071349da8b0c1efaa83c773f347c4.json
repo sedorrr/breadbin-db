@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "099938b6781071349da8b0c1efaa83c773f347c4",
+  "md5": "e063a540f16501e3504def9b8da68a54",
+  "crc32": "b6cc2ea3",
+  "size": 12288,
+  "format": "PRG",
+  "files": [
+    "Major Blink (1985)(CRL Group).prg"
+  ],
+  "title": "Major Blink",
+  "year": "1985",
+  "publisher": "CRL Group",
+  "developer": "Jon Williams",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der zweite Teil der Berks-Reihe: Major Blink läuft durch ein Raster aus nummerierten Feldern und füllt sie, während Drohnen und Bären ihn verfolgen. Vor jeder Runde zeigt eine Tafel, wie viele Gegner kommen und wie viele Punkte es für das Füllen und Betäuben gibt.\n\nFür PAL und NTSC, auch als „Berks 2“ bekannt. Eine der Dateien enthält einen Trainer (+2).\n\nCode: Jon Williams",
+  "texts": {
+    "de": "Der zweite Teil der Berks-Reihe: Major Blink läuft durch ein Raster aus nummerierten Feldern und füllt sie, während Drohnen und Bären ihn verfolgen. Vor jeder Runde zeigt eine Tafel, wie viele Gegner kommen und wie viele Punkte es für das Füllen und Betäuben gibt.\n\nFür PAL und NTSC, auch als „Berks 2“ bekannt. Eine der Dateien enthält einen Trainer (+2).\n\nCode: Jon Williams",
+    "en": "The second part of the Berks series: Major Blink runs through a grid of numbered boxes and fills them while drones and bears chase him. Before each round a panel shows how many enemies are coming and the points for filling and stunning.\n\nFor PAL and NTSC, also known as \"Berks 2\". One of the files includes a trainer (+2).\n\nCode: Jon Williams"
+  },
+  "images": {
+    "ss": "images/aa/aa7d6bd7565d9b92135a718aab4e470e5816ecc7.png",
+    "sstitle": "images/b6/b615af512075aa568f6ed147b88c7ca01b50b631.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

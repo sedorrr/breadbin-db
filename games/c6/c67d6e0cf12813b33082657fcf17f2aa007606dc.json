@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "c67d6e0cf12813b33082657fcf17f2aa007606dc",
+  "md5": "4db1ec341a5cfdaed5aee003824ad7f1",
+  "crc32": "c573a478",
+  "size": 13120,
+  "format": "PRG",
+  "files": [
+    "3D Pool (1991)(Pigmy)(HU)(en)(FW)[a].prg"
+  ],
+  "title": "3D Pool",
+  "year": "1991",
+  "publisher": "Pigmy",
+  "developer": "Pigmy; Original: Aardvark (Firebird)",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Billard in räumlicher Darstellung: Man dreht den Tisch frei um die weiße Kugel, wählt Stärke und Effet und spielt gegen eine zweite Person oder im Turnier gegen Computergegner bis zu Maltese Joe.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Pigmy",
+  "texts": {
+    "de": "Billard in räumlicher Darstellung: Man dreht den Tisch frei um die weiße Kugel, wählt Stärke und Effet und spielt gegen eine zweite Person oder im Turnier gegen Computergegner bis zu Maltese Joe.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Pigmy",
+    "en": "Pool in three dimensions: you rotate the table freely around the cue ball, choose strength and spin and play against a second person or against computer opponents in a tournament leading up to Maltese Joe.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nConversion: Pigmy"
+  },
+  "images": {
+    "sstitle": "images/f6/f6c302306a6b13c0b0c9303de7bfbab1362e7275.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

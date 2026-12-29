@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "214f5a5e52bf8a3b82da13b4fff321ee66ba9fae",
+  "md5": "3bf943d48c360d43452de41a0d40c9e4",
+  "crc32": "74372965",
+  "size": 171175,
+  "format": "TAP",
+  "files": [
+    "Steve Davis Snooker (19xx)(CDS)[Green Table].tap"
+  ],
+  "title": "Steve Davis Snooker",
+  "year": "1985",
+  "publisher": "CDS Software",
+  "developer": "CDS Software",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Snooker in der Draufsicht: Man zielt mit einem Fadenkreuz, stellt Stärke und Effet ein und spielt gegen den Computer oder eine zweite Person.\n\nFür den C16 mit 16 KB, nur PAL. Es gibt Fassungen mit grünem und mit schwarzem Tisch.",
+  "texts": {
+    "de": "Snooker in der Draufsicht: Man zielt mit einem Fadenkreuz, stellt Stärke und Effet ein und spielt gegen den Computer oder eine zweite Person.\n\nFür den C16 mit 16 KB, nur PAL. Es gibt Fassungen mit grünem und mit schwarzem Tisch.",
+    "en": "Snooker seen from above: you aim with a crosshair, set strength and spin and play against the computer or a second person.\n\nFor the C16 with 16 KB, PAL only. There are versions with a green and a black table."
+  },
+  "images": {
+    "ss": "images/45/4528aa535181af1321433417d1993c9b74286188.png",
+    "sstitle": "images/4a/4a33f29b0f78c98cad67994cfb142c1e29e6966d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

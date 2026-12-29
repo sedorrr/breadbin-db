@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "547b045d021a3925a06deb39dce9b0fd78585216",
+  "md5": "6611471d977aad4eb7303b59547f7f8d",
+  "crc32": "c4292436",
+  "size": 38462,
+  "format": "PRG",
+  "files": [
+    "skool_daze.prg"
+  ],
+  "title": "Skool Daze",
+  "year": "2026",
+  "developer": "Proky",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Spiels von Microsphere (1984): Der Schüler Eric will sein Zeugnis aus dem Tresor im Lehrerzimmer holen. Dafür muss er im laufenden Schulbetrieb mehrere Aufgaben erledigen, während Lehrkräfte Strafarbeiten verteilen und Mitschüler wie Einstein und Angelface stören.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Steuerung mit O, P, Q, A oder Joystick; H schlägt, F schießt die Schleuder ab, S setzt sich.\n\nCode: Proky · Musik: Csabo",
+  "texts": {
+    "de": "Umsetzung des Spiels von Microsphere (1984): Der Schüler Eric will sein Zeugnis aus dem Tresor im Lehrerzimmer holen. Dafür muss er im laufenden Schulbetrieb mehrere Aufgaben erledigen, während Lehrkräfte Strafarbeiten verteilen und Mitschüler wie Einstein und Angelface stören.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Steuerung mit O, P, Q, A oder Joystick; H schlägt, F schießt die Schleuder ab, S setzt sich.\n\nCode: Proky · Musik: Csabo",
+    "en": "A conversion of the game by Microsphere (1984): the schoolboy Eric wants to get his report card out of the staff room safe. To do so he has to complete several tasks during the school day while teachers hand out lines and pupils such as Einstein and Angelface get in the way.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Controls: O, P, Q, A or joystick; H hits, F fires the catapult, S sits down.\n\nCode: Proky · Music: Csabo"
+  },
+  "images": {
+    "ss": "images/94/94e80614ac67c139804d103960ac28820333e878.png",
+    "sstitle": "images/c6/c6b082c0e14a395008e4bdcc3a1d4de938dc0925.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

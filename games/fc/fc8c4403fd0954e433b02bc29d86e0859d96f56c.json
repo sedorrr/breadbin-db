@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "fc8c4403fd0954e433b02bc29d86e0859d96f56c",
+  "md5": "243bd1f867d52512227759f8c8b81f8b",
+  "crc32": "31cfbf63",
+  "size": 13849,
+  "format": "PRG",
+  "files": [
+    "Stonepuzzle (1991)(FYC)[t Skoro].prg"
+  ],
+  "title": "Stonepuzzle",
+  "year": "1991",
+  "publisher": "Fine Young Cannibals",
+  "developer": "SJP",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Links liegt das Spielfeld, rechts das Muster, das entstehen soll. Man bewegt ein rundes Gesicht und schiebt Steine, bis beide Felder gleich aussehen. Zeit und Leben sind begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Die vorhandene Datei enthält eine Fassung mit Trainer von Skoro.\n\nCode: SJP · Grafik: Proky, TYB",
+  "texts": {
+    "de": "Links liegt das Spielfeld, rechts das Muster, das entstehen soll. Man bewegt ein rundes Gesicht und schiebt Steine, bis beide Felder gleich aussehen. Zeit und Leben sind begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Die vorhandene Datei enthält eine Fassung mit Trainer von Skoro.\n\nCode: SJP · Grafik: Proky, TYB",
+    "en": "The playing field is on the left, the pattern to be made on the right. You move a round face and push stones until both sides look the same. Time and lives are limited.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. The file available contains a version with a trainer by Skoro.\n\nCode: SJP · Graphics: Proky, TYB"
+  },
+  "images": {
+    "ss": "images/85/8576946653ab92654760ab6257c88f0c5d585ccd.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

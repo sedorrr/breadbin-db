@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "82966584050d5d1358361339f187f9cd3b4c3b5b",
+  "md5": "b08dc5272d808a406fc8b368024d3350",
+  "crc32": "ad0257c3",
+  "size": 10381,
+  "format": "PRG",
+  "files": [
+    "Raid Over Russia (1985)(Scarabaeus)[cr Dr. Mabuse].prg"
+  ],
+  "title": "Raid Over Russia",
+  "year": "1985",
+  "developer": "Scarabaeus",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Flugsimulation mit Cockpit und Anzeigen: Man fliegt mit acht Bomben an Bord von Stadt zu Stadt durch die Sowjetunion und steuert Zielzonen an. Danach setzt man trotz Seitenwind und möglicher Triebwerksbrände sanft auf der Landebahn auf.\n\nFür den C16 mit 16 KB, PAL und NTSC. Bearbeitung von Flight Path 737; hier in der Fassung von Dr. Mabuse.",
+  "texts": {
+    "de": "Flugsimulation mit Cockpit und Anzeigen: Man fliegt mit acht Bomben an Bord von Stadt zu Stadt durch die Sowjetunion und steuert Zielzonen an. Danach setzt man trotz Seitenwind und möglicher Triebwerksbrände sanft auf der Landebahn auf.\n\nFür den C16 mit 16 KB, PAL und NTSC. Bearbeitung von Flight Path 737; hier in der Fassung von Dr. Mabuse.",
+    "en": "A flight simulation with cockpit and instruments: with eight bombs on board you fly from city to city across the Soviet Union and head for target zones. Afterwards you have to touch down gently on the runway despite crosswinds and possible engine fires.\n\nFor the C16 with 16 KB, PAL and NTSC. A reworked version of Flight Path 737; this is the version by Dr. Mabuse."
+  },
+  "images": {
+    "ss": "images/c6/c6d7aad321ea468aeef7a9234e177a335e747ba2.png",
+    "sstitle": "images/ea/eab251c6c9e1c89f721b9b1603462c213526b67f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

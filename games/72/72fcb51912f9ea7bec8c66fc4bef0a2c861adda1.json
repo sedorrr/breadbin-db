@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "72fcb51912f9ea7bec8c66fc4bef0a2c861adda1",
+  "md5": "afaa3556753647978f5f1bc603a8d56d",
+  "crc32": "23a22bda",
+  "size": 155311,
+  "format": "TAP",
+  "files": [
+    "Prospector Pete (1986)(British Soft).tap"
+  ],
+  "title": "Prospector Pete",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Doug Turner (British Software)",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Pete gräbt sich durch ein Bergwerk, holt Schätze ans Licht und weicht Gegnern aus. Mit Dynamit sprengt er sich den Weg frei.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Doug Turner",
+  "texts": {
+    "de": "Pete gräbt sich durch ein Bergwerk, holt Schätze ans Licht und weicht Gegnern aus. Mit Dynamit sprengt er sich den Weg frei.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Doug Turner",
+    "en": "Pete digs through a mine, brings treasure to the surface and avoids enemies. He uses dynamite to clear the way.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Doug Turner"
+  },
+  "images": {
+    "ss": "images/1a/1ae9c6310194a7aa7ccd8e26ec0b411f327ed04c.png",
+    "sstitle": "images/f3/f37dafb2126757c3f2e3e3db61b039451813aceb.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

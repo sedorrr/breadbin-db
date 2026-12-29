@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5da5af72d8a775c0752711582812e716935b9388",
+  "md5": "dbec2f48f1ca35cd48f7b7a6255dcf7e",
+  "crc32": "c25c872a",
+  "size": 10146,
+  "format": "PRG",
+  "files": [
+    "Auriga (1986)(Players)(GB)[tr it].prg"
+  ],
+  "title": "Auriga",
+  "year": "1986",
+  "publisher": "Players",
+  "developer": "Howlin' Mad",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Weltraumspiel für ein oder zwei Kadetten: Man steuert sein Schiff am unteren Bildrand nach links und rechts und schießt auf die Gegner, die in jedem Abschnitt („Vortex“) angreifen.\n\nFür den C16 mit 16 KB, nur PAL. F1 wählt die Spielerzahl, F2 startet; gespielt wird mit G, J und der Umschalttaste.\n\nCode: Howlin' Mad",
+  "texts": {
+    "de": "Weltraumspiel für ein oder zwei Kadetten: Man steuert sein Schiff am unteren Bildrand nach links und rechts und schießt auf die Gegner, die in jedem Abschnitt („Vortex“) angreifen.\n\nFür den C16 mit 16 KB, nur PAL. F1 wählt die Spielerzahl, F2 startet; gespielt wird mit G, J und der Umschalttaste.\n\nCode: Howlin' Mad",
+    "en": "A space shooter for one or two cadets: you steer your ship left and right at the bottom of the screen and shoot at the enemies attacking in each section, or “vortex”.\n\nFor the C16 with 16 KB, PAL only. F1 selects the number of players, F2 starts; the game is played with G, J and Shift.\n\nCode: Howlin' Mad"
+  },
+  "images": {
+    "ss": "images/5e/5ee3f000e4bc06447b3c11e22d87abaa06676b1d.png",
+    "sstitle": "images/28/2887d17163dbcc3d64fdf90fdbdabd88f9d6242f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

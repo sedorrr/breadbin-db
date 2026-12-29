@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "30b546c3e2b4b62c665602dd2a571a18f0d48264",
+  "md5": "797a73b044de403759fa24f816793979",
+  "crc32": "1bcd6733",
+  "size": 175820,
+  "format": "TAP",
+  "files": [
+    "Myraid (19xx)(Marcel Wargowski).tap"
+  ],
+  "title": "Myriad",
+  "year": "1986",
+  "publisher": "Atlantis Software",
+  "developer": "Simon Leck",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Schießspiel in Wellen: Immer neue Arten von Angreifern schwirren über das Bild. Man bewegt das Raumschiff am unteren Rand, feuert und schützt sich mit einer begrenzten Zahl von Schilden.\n\nFür den C16 mit 16 KB, nur PAL. Das Original schrieb Steve Clark für den VC 20.\n\nCode: Simon Leck",
+  "texts": {
+    "de": "Schießspiel in Wellen: Immer neue Arten von Angreifern schwirren über das Bild. Man bewegt das Raumschiff am unteren Rand, feuert und schützt sich mit einer begrenzten Zahl von Schilden.\n\nFür den C16 mit 16 KB, nur PAL. Das Original schrieb Steve Clark für den VC 20.\n\nCode: Simon Leck",
+    "en": "A shooter in waves: ever new kinds of attackers buzz across the screen. You move the spaceship at the bottom, fire and protect yourself with a limited number of shields.\n\nFor the C16 with 16 KB, PAL only. The original was written by Steve Clark for the VIC 20.\n\nCode: Simon Leck"
+  },
+  "images": {
+    "ss": "images/ce/ce0558712cff6d25b005ca322187b7e1d798e65f.png",
+    "sstitle": "images/f5/f5834a6017c8d6608b403b58e902cfaab8610ebd.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

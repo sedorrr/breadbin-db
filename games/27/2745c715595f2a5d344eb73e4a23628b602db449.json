@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2745c715595f2a5d344eb73e4a23628b602db449",
+  "md5": "51d8e23732984efdc13403d384e75f36",
+  "crc32": "9293304d",
+  "size": 44747,
+  "format": "PRG",
+  "files": [
+    "Castle Master (1992)(TGMS)[p][b].prg"
+  ],
+  "title": "Castle Master",
+  "year": "1992",
+  "publisher": "TGMS",
+  "developer": "TGMS; Original: Incentive",
+  "genres": [
+    "Abenteuer",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Freescape-Spiel: In dreidimensionaler Flächengrafik erkundet man die Burg Eternity, in der ein Angehöriger gefangen ist. Man sucht Schlüssel, liest Hinweise, vertreibt Geister und will am Ende den Herrn der Burg besiegen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Eine der Dateien beginnt mit einer Anleitung auf Ungarisch und Englisch.\n\nUmsetzung: TGMS · Code: St.GLS",
+  "texts": {
+    "de": "Freescape-Spiel: In dreidimensionaler Flächengrafik erkundet man die Burg Eternity, in der ein Angehöriger gefangen ist. Man sucht Schlüssel, liest Hinweise, vertreibt Geister und will am Ende den Herrn der Burg besiegen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Eine der Dateien beginnt mit einer Anleitung auf Ungarisch und Englisch.\n\nUmsetzung: TGMS · Code: St.GLS",
+    "en": "A Freescape game: in solid three-dimensional graphics you explore Castle Eternity, where a relative is held captive. You look for keys, read clues, drive away spirits and finally have to defeat the castle's master.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. One of the files starts with instructions in Hungarian and English.\n\nConversion: TGMS · Code: St.GLS"
+  },
+  "images": {
+    "sstitle": "images/c9/c912701560c6606371690eb3b79963941605d84b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

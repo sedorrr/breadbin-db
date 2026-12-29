@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f05f311eb699b39b84703d97cc9968c112d73d91",
+  "md5": "e12495cac3586a9f2015dfdadc6f3631",
+  "crc32": "8fb867b9",
+  "size": 32782,
+  "format": "PRG",
+  "files": [
+    "Brians Soccer (1987)(CDS)(Plus4).prg"
+  ],
+  "title": "Brian Clough's Football Fortunes",
+  "year": "1987",
+  "publisher": "CDS Software",
+  "developer": "Nik Sen (Cirrus Software)",
+  "genres": [
+    "Strategie",
+    "Sport"
+  ],
+  "players": "2-5",
+  "synopsis": "Das Programm zum gleichnamigen Brettspiel: Zwei bis fünf Manager führen je einen englischen Verein durch die Saison, kaufen und verkaufen Spieler und lassen den Computer Spiele, Tabelle und Glückskarten auswerten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Zum Spielen gehören Spielbrett und Karten aus der Packung.\n\nUmsetzung: Nik Sen",
+  "texts": {
+    "de": "Das Programm zum gleichnamigen Brettspiel: Zwei bis fünf Manager führen je einen englischen Verein durch die Saison, kaufen und verkaufen Spieler und lassen den Computer Spiele, Tabelle und Glückskarten auswerten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Zum Spielen gehören Spielbrett und Karten aus der Packung.\n\nUmsetzung: Nik Sen",
+    "en": "The program for the board game of the same name: two to five managers each take an English club through the season, buy and sell players and let the computer work out matches, league table and luck cards.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. The board and cards from the box are needed to play.\n\nConversion: Nik Sen"
+  },
+  "images": {
+    "ss": "images/18/188a4e80c03863c12abd7b38fbd5a8f8fbfb476f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5ec29ff1920453ff095b81787f4249995e318ac1",
+  "md5": "e384db14507248d1cb51ec5acda65fd7",
+  "crc32": "76377edc",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "sidelsa_b.d64"
+  ],
+  "title": "Sidelsa B",
+  "year": "2024",
+  "publisher": "javierglez",
+  "developer": "javierglez",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Man bewegt eine Figur frei über das Spielfeld und räumt in jedem der fünf Level alle Steine und Preise ab; geschossen wird von selbst, sobald ein Ziel in der Nähe ist. Berührungen kosten Gesundheit. Danach beginnt es mit höherer Schwierigkeit von vorn.\n\nFür den C16 mit 16 KB, nur PAL, nur auf Diskette. Angelehnt an den Automaten Draco (1981), Texte auf Spanisch. Erweiterte Fassung von Sidelsa.\n\nCode: javierglez",
+  "texts": {
+    "de": "Man bewegt eine Figur frei über das Spielfeld und räumt in jedem der fünf Level alle Steine und Preise ab; geschossen wird von selbst, sobald ein Ziel in der Nähe ist. Berührungen kosten Gesundheit. Danach beginnt es mit höherer Schwierigkeit von vorn.\n\nFür den C16 mit 16 KB, nur PAL, nur auf Diskette. Angelehnt an den Automaten Draco (1981), Texte auf Spanisch. Erweiterte Fassung von Sidelsa.\n\nCode: javierglez",
+    "en": "You move a character freely across the playfield and clear all bricks and prizes in each of the five levels; shots are fired automatically when a target is near. Contact costs health. Afterwards it starts again with increased difficulty.\n\nFor the C16 with 16 KB, PAL only, disk only. A tribute to the 1981 arcade game Draco, with Spanish text. Extended version of Sidelsa.\n\nCode: javierglez"
+  },
+  "images": {
+    "ss": "images/e2/e247c408d29330c57ca57629fa619aaf3060cb2b.png",
+    "sstitle": "images/70/70abaec12a7a7ce187ec6ddddd980f7147b3a73e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

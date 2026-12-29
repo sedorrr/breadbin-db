@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ebfd5f370af1e2b39f130737e9b5c9c71082494f",
+  "md5": "3abc8c75bddf5ce0bfdd8604fd8ba5b7",
+  "crc32": "58578048",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Bongo (1986)(Anco).prg"
+  ],
+  "title": "Bongo",
+  "year": "1986",
+  "publisher": "Anco",
+  "developer": "Kingsoft (Udo Gertz)",
+  "genres": [
+    "Plattform",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Eine Maus läuft über Plattformen, Leitern, Rutschen und Trampoline und sammelt Diamanten ein, um die Prinzessin zu gewinnen. Gegner verfolgen sie durch die Bildschirme.\n\nFür den C16 mit 16 KB, PAL-Geräte, auf Diskette oder Kassette. Dazu gehört ein Baukasten für eigene Bilder.\n\nCode: Udo Gertz · Musik: Brigitte Gertz",
+  "texts": {
+    "de": "Eine Maus läuft über Plattformen, Leitern, Rutschen und Trampoline und sammelt Diamanten ein, um die Prinzessin zu gewinnen. Gegner verfolgen sie durch die Bildschirme.\n\nFür den C16 mit 16 KB, PAL-Geräte, auf Diskette oder Kassette. Dazu gehört ein Baukasten für eigene Bilder.\n\nCode: Udo Gertz · Musik: Brigitte Gertz",
+    "en": "A mouse runs across platforms, ladders, slides and trampolines and collects diamonds to win the princess. Enemies chase it through the screens.\n\nFor the C16 with 16 KB, PAL machines, on disk or cassette. A construction set for your own screens goes with it.\n\nCode: Udo Gertz · Music: Brigitte Gertz"
+  },
+  "images": {
+    "ss": "images/66/660a4ce9713762200fafe490feeb1e8bfa66f892.png",
+    "sstitle": "images/2f/2fa01ea7c002ed9c64e497473016630e4777f099.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

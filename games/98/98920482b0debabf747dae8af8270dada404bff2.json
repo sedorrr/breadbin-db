@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "98920482b0debabf747dae8af8270dada404bff2",
+  "md5": "9a05d37b7c7dcb4805f43614a48d0b37",
+  "crc32": "99e2198d",
+  "size": 11840,
+  "format": "PRG",
+  "files": [
+    "Voidrunner (1986)(Llamasoft)(PD).prg"
+  ],
+  "title": "Voidrunner",
+  "year": "1987",
+  "publisher": "Ariolasoft",
+  "developer": "Llamasoft (Jeff Minter)",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Dritter Teil der Reihe nach Gridrunner und Matrix: Auf einem Feld schießt man auf Ketten von Gegnern, die sich beim Treffer teilen, ähnlich wie bei Centipede. Das eigene Schiff wird von weiteren begleitet, die mitfeuern und sich in jeder Runde anders bewegen.\n\nFür den C16 mit 16 KB, PAL-Geräte.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Dritter Teil der Reihe nach Gridrunner und Matrix: Auf einem Feld schießt man auf Ketten von Gegnern, die sich beim Treffer teilen, ähnlich wie bei Centipede. Das eigene Schiff wird von weiteren begleitet, die mitfeuern und sich in jeder Runde anders bewegen.\n\nFür den C16 mit 16 KB, PAL-Geräte.\n\nCode: Jeff Minter",
+    "en": "Third part of the series after Gridrunner and Matrix: you shoot at chains of enemies that split when hit, much like in Centipede. Your ship is accompanied by others that fire along and move differently in every round.\n\nFor the C16 with 16 KB, PAL machines.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/46/46e92ed573381f48cede03beb0d2af807f4006a9.png",
+    "sstitle": "images/ae/ae96a1082020fd5913e346d76957e3596ddde70f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

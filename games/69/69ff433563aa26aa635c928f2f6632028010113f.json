@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "69ff433563aa26aa635c928f2f6632028010113f",
+  "md5": "50153d96414b04a0e8aa431d482fb331",
+  "crc32": "0f87ebc9",
+  "size": 13811,
+  "format": "PRG",
+  "files": [
+    "Professional Amoeba (1991)(TCFS)(PD).prg"
+  ],
+  "title": "Professional Amoeba",
+  "year": "1991",
+  "publisher": "Chain",
+  "developer": "TCFS",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Fünf in eine Reihe gegen den Computer: Abwechselnd setzt man Steine auf das karierte Feld und versucht, als Erster fünf nebeneinander zu bekommen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+  "texts": {
+    "de": "Fünf in eine Reihe gegen den Computer: Abwechselnd setzt man Steine auf das karierte Feld und versucht, als Erster fünf nebeneinander zu bekommen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+    "en": "Five in a row against the computer: you take turns placing pieces on the grid and try to be the first to line up five.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: TCFS"
+  },
+  "images": {
+    "ss": "images/03/037541624c4d02d74a38d37cd86a4411fe5eec1c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

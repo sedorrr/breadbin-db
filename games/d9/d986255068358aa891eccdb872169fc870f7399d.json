@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "d986255068358aa891eccdb872169fc870f7399d",
+  "md5": "79e9a7de6c6d37ea58954f480f822d5c",
+  "crc32": "920e5634",
+  "size": 26378,
+  "format": "PRG",
+  "files": [
+    "Firm Base (1990)(CSM)(Plus4)(PD)[cr Skoro][t +1 Skoro].prg"
+  ],
+  "title": "Firm Base",
+  "year": "1990",
+  "publisher": "CSM",
+  "developer": "CSM",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Hubschrauber fliegt man durch 144 Bildschirme einer Festung, weicht Hindernissen aus und schießt auf Gegner.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: CSM",
+  "texts": {
+    "de": "Mit einem Hubschrauber fliegt man durch 144 Bildschirme einer Festung, weicht Hindernissen aus und schießt auf Gegner.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: CSM",
+    "en": "You fly a helicopter through the 144 screens of a base, avoid obstacles and shoot at enemies.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: CSM"
+  },
+  "images": {
+    "ss": "images/d7/d7c4bd5c21891b6ff66054fe8c6fc94784650839.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

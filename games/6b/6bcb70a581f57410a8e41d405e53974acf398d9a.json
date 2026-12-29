@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6bcb70a581f57410a8e41d405e53974acf398d9a",
+  "md5": "5ba76680efd0911aabaebf9307d86497",
+  "crc32": "320616cc",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Gunlaw (1987)(Mastertronic).prg"
+  ],
+  "title": "Gunlaw",
+  "year": "1987",
+  "publisher": "Mastertronic",
+  "developer": "Richard Clark",
+  "genres": [
+    "Shooter",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein einzelner Kämpfer läuft durch eine von oben gezeigte Landschaft mit Palmen und Felsen und schießt auf Gegner, die aus mehreren Richtungen kommen. Er rückt dabei Abschnitt für Abschnitt nach oben vor.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Richard Clark",
+  "texts": {
+    "de": "Ein einzelner Kämpfer läuft durch eine von oben gezeigte Landschaft mit Palmen und Felsen und schießt auf Gegner, die aus mehreren Richtungen kommen. Er rückt dabei Abschnitt für Abschnitt nach oben vor.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Richard Clark",
+    "en": "A lone fighter walks through a landscape of palms and rocks seen from above and shoots at enemies coming from several directions, advancing up the screen section by section.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: Richard Clark"
+  },
+  "images": {
+    "ss": "images/9e/9ed13ec4b08c2d43c8ea24baca1784bac69f89b7.png",
+    "sstitle": "images/1b/1b1beaf6aed665d3ed3739b6bef26698361668f0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

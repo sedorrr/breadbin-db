@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "403f34a92a3195b52dcd9dfc9b055d673bfba714",
+  "md5": "9d1923c11e56f6c9e659b1c673493a3a",
+  "crc32": "ecbe359f",
+  "size": 12288,
+  "format": "PRG",
+  "files": [
+    "World Cup (1985)(Artic Computing)[SYS14100].prg"
+  ],
+  "title": "World Cup",
+  "year": "1985",
+  "publisher": "Artic Computing",
+  "developer": "Derek Reynolds",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Fußballspiel mit seitlich scrollendem Feld: Man steuert den Spieler am Ball, dribbelt, passt und schießt aufs Tor, allein gegen den Rechner oder zu zweit.\n\nFür den C16 mit 16 KB, nur PAL. Derselbe Code steckt in World Cup Carnival und European Soccer Finals.\n\nCode: Derek Reynolds",
+  "texts": {
+    "de": "Fußballspiel mit seitlich scrollendem Feld: Man steuert den Spieler am Ball, dribbelt, passt und schießt aufs Tor, allein gegen den Rechner oder zu zweit.\n\nFür den C16 mit 16 KB, nur PAL. Derselbe Code steckt in World Cup Carnival und European Soccer Finals.\n\nCode: Derek Reynolds",
+    "en": "A football game with a side-scrolling pitch: you control the player on the ball, dribble, pass and shoot at goal, alone against the computer or with two players.\n\nFor the C16 with 16 KB, PAL only. The same code was used in World Cup Carnival and European Soccer Finals.\n\nCode: Derek Reynolds"
+  },
+  "images": {
+    "ss": "images/b2/b29f391b1296f9833e1a2219a3886a39ab2a7edf.png",
+    "sstitle": "images/cf/cf29432a3d1df5a73846f666073a05be056e66a0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

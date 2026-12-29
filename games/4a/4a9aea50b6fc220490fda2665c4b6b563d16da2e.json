@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4a9aea50b6fc220490fda2665c4b6b563d16da2e",
+  "md5": "a476790a363e240ce6a8e9f553bc05d9",
+  "crc32": "fe3308c3",
+  "size": 12095,
+  "format": "PRG",
+  "files": [
+    "Bombjack II (1986)(Elite).prg"
+  ],
+  "title": "Bomb Jack II",
+  "year": "1986",
+  "publisher": "Elite Systems",
+  "developer": "K. McIntosh",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Fortsetzung von Bomb Jack: Man springt von Plattform zu Plattform, sammelt Säcke ein und weicht Gegnern aus. Anders als im ersten Teil fliegt man nicht frei, sondern springt gezielt auf die nächste Fläche.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: K. McIntosh",
+  "texts": {
+    "de": "Fortsetzung von Bomb Jack: Man springt von Plattform zu Plattform, sammelt Säcke ein und weicht Gegnern aus. Anders als im ersten Teil fliegt man nicht frei, sondern springt gezielt auf die nächste Fläche.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: K. McIntosh",
+    "en": "The sequel to Bomb Jack: you jump from platform to platform, collect sacks and avoid enemies. Unlike in the first game you do not glide freely but jump to the next ledge.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: K. McIntosh"
+  },
+  "images": {
+    "ss": "images/a8/a8f464e14d16a8f205e77334ea4a603e9ad02490.png",
+    "sstitle": "images/3d/3d4893c96b4f9dd6aa9b7f103dadd15646c0b0dd.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

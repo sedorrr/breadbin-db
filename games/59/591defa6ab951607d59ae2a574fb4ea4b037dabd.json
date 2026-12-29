@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "591defa6ab951607d59ae2a574fb4ea4b037dabd",
+  "md5": "535b3905eeab0abbb380a36d9b64a6ee",
+  "crc32": "56a86c7f",
+  "size": 37600,
+  "format": "PRG",
+  "files": [
+    "Kenny Dalglish Soccer Manager (1990)(TGMS)(Plus4)[p].prg"
+  ],
+  "title": "Kenny Dalglish Soccer Manager",
+  "year": "1990",
+  "publisher": "TGMS",
+  "developer": "TGMS; Original: Cognito",
+  "genres": [
+    "Strategie",
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Fußballmanager: Man übernimmt einen Verein, stellt die Mannschaft auf, kauft und verkauft Spieler, verwaltet das Geld und begleitet die Spiele der Saison.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung mit ungarischen Texten.\n\nUmsetzung: TGMS",
+  "texts": {
+    "de": "Fußballmanager: Man übernimmt einen Verein, stellt die Mannschaft auf, kauft und verkauft Spieler, verwaltet das Geld und begleitet die Spiele der Saison.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung mit ungarischen Texten.\n\nUmsetzung: TGMS",
+    "en": "A football management game: you take over a club, pick the team, buy and sell players, look after the money and follow the matches of the season.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion with Hungarian text.\n\nConversion: TGMS"
+  },
+  "images": {
+    "ss": "images/da/da70192afedab4c4e52c0b0e49c12dc195ea22d9.png",
+    "sstitle": "images/47/476525a161af3bd3de78a1c73c86015d802996cb.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

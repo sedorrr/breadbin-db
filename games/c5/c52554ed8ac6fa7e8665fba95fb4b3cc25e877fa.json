@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c52554ed8ac6fa7e8665fba95fb4b3cc25e877fa",
+  "md5": "28dfe771aa8e6eb11157c0c003304ee9",
+  "crc32": "51e27d59",
+  "size": 12288,
+  "format": "PRG",
+  "files": [
+    "Wolf Pack (1985)(Illusion Software).prg"
+  ],
+  "title": "Wolf Pack",
+  "year": "1985",
+  "publisher": "Illusion Software",
+  "developer": "C. Rigby, G. Rigby",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Schiff an der Wasseroberfläche jagt man U-Boote mit Wasserbomben. Geworfen wird nach links oder rechts, und am Himmel ist ein Fluggerät unterwegs.\n\nFür den C16 mit 16 KB, nur PAL. F1 startet das Spiel.\n\nCode: C. Rigby, G. Rigby",
+  "texts": {
+    "de": "Mit einem Schiff an der Wasseroberfläche jagt man U-Boote mit Wasserbomben. Geworfen wird nach links oder rechts, und am Himmel ist ein Fluggerät unterwegs.\n\nFür den C16 mit 16 KB, nur PAL. F1 startet das Spiel.\n\nCode: C. Rigby, G. Rigby",
+    "en": "From a ship on the surface you hunt submarines with depth charges. You can throw them to the left or to the right, and an aircraft crosses the sky.\n\nFor the C16 with 16 KB, PAL only. F1 starts the game.\n\nCode: C. Rigby, G. Rigby"
+  },
+  "images": {
+    "ss": "images/15/15c069701b123e01bc78eab3e5ce87ebd44d2d2a.png",
+    "sstitle": "images/98/98a35207b85f590a758fa879534c38639dae4e59.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "779c5938f85527bcf7d44e2bbfd2bb0e50542595",
+  "md5": "30cf5ab7cf85614ca7bddf218c0da0cc",
+  "crc32": "941cb6f1",
+  "size": 18383,
+  "format": "PRG",
+  "files": [
+    "Avontuur (1984)(Courbois, Hans)(NL)(FW).prg"
+  ],
+  "title": "Avontuur",
+  "year": "1984",
+  "developer": "Hans Courbois; Original: Wim Couwenberg",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Niederländisches Textabenteuer: Man sucht in einem Haus und seiner Umgebung nach einem Schatz. Befehle wie gehen, öffnen, nehmen und ablegen tippt man ein, bis zu fünf Dinge lassen sich tragen.\n\nBraucht 32 KB Speicher, PAL und NTSC. Niederländische Texte. Das Original entstand um 1980 für den Commodore PET.\n\nUmsetzung: Hans Courbois · Original: Wim Couwenberg",
+  "texts": {
+    "de": "Niederländisches Textabenteuer: Man sucht in einem Haus und seiner Umgebung nach einem Schatz. Befehle wie gehen, öffnen, nehmen und ablegen tippt man ein, bis zu fünf Dinge lassen sich tragen.\n\nBraucht 32 KB Speicher, PAL und NTSC. Niederländische Texte. Das Original entstand um 1980 für den Commodore PET.\n\nUmsetzung: Hans Courbois · Original: Wim Couwenberg",
+    "en": "A Dutch text adventure: you look for a treasure in a house and its surroundings. You type commands such as go, open, take and drop and can carry up to five things.\n\nNeeds 32 KB of memory, PAL and NTSC. Text in Dutch. The original was written around 1980 for the Commodore PET.\n\nConversion: Hans Courbois · Original: Wim Couwenberg"
+  },
+  "images": {
+    "ss": "images/56/56b2843875d98104ea0e4491447daa4b40921f99.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

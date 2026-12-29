@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "c5f468d116d8c47f8bda5eee6449f9b6e48a902f",
+  "md5": "a4765978f41de44129041f7ed7d0755e",
+  "crc32": "204215b5",
+  "size": 180053,
+  "format": "TAP",
+  "files": [
+    "Oblido (19xx)(-).tap"
+  ],
+  "title": "Oblido",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Probe Software",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Man schiebt farbige Blöcke durch ein Labyrinth an ihre Plätze und geht dabei Gegnern aus dem Weg. Mit Blöcken lassen sich Gegner auch zerdrücken.\n\nFür den C16 mit 16 KB, PAL und NTSC. Vier Level, der letzte enthält einen Fehler.",
+  "texts": {
+    "de": "Man schiebt farbige Blöcke durch ein Labyrinth an ihre Plätze und geht dabei Gegnern aus dem Weg. Mit Blöcken lassen sich Gegner auch zerdrücken.\n\nFür den C16 mit 16 KB, PAL und NTSC. Vier Level, der letzte enthält einen Fehler.",
+    "en": "You push coloured blocks through a maze to their places while avoiding enemies, which can also be crushed with blocks.\n\nFor the C16 with 16 KB, PAL and NTSC. Four levels, the last of which has a bug."
+  },
+  "images": {
+    "ss": "images/17/1712246c5651312d91c501e5aae2e298e08eb0d7.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

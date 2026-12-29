@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4f71140943084f80f4d0c6edcd8c4cf00ac3627f",
+  "md5": "4c6ec7c99b009d38c4515ea1c6195dbe",
+  "crc32": "b6c24f50",
+  "size": 34400,
+  "format": "PRG",
+  "files": [
+    "Stellar 7 (1990)(Bubi)[p].prg"
+  ],
+  "title": "Stellar 7",
+  "year": "1990",
+  "publisher": "Bubi",
+  "developer": "Bubi; Original: Damon Slye (Penguin Software)",
+  "genres": [
+    "Simulation",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Aus der Sicht eines Panzerfahrers kämpft man in Drahtgittergrafik gegen Panzer und Fluggeräte. In sieben Sonnensystemen sucht man jeweils das Tor zum nächsten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Bubi",
+  "texts": {
+    "de": "Aus der Sicht eines Panzerfahrers kämpft man in Drahtgittergrafik gegen Panzer und Fluggeräte. In sieben Sonnensystemen sucht man jeweils das Tor zum nächsten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Bubi",
+    "en": "Seen from inside a tank, you fight tanks and aircraft in wireframe graphics. In each of seven star systems you look for the gate to the next.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nConversion: Bubi"
+  },
+  "images": {
+    "sstitle": "images/37/376e4803e73aa99f1c7c210f405f6381d52b0cf2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

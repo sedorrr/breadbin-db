@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "650f6a24fe0aa58fbd1d4e3b88d4eca68f09ee7b",
+  "md5": "db9f1fc8514df47a63836cf3723f5971",
+  "crc32": "d2827ef6",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Galaxians (1984)(Solar Software).prg"
+  ],
+  "title": "Galaxions",
+  "year": "1984",
+  "publisher": "Solar Software",
+  "developer": "John P. Shay",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraumspiel nach dem Vorbild von Galaxian: Man bewegt sein Schiff am unteren Rand und schießt mit der Plasmawaffe auf Flotten außerirdischer Angreifer, die aus der Formation herabstoßen. Drei Schiffe stehen bereit.\n\nFür den C16 mit 16 KB, PAL und NTSC. Erstes C16-Spiel von Solar Software, oft als Galaxians geführt.\n\nCode: John P. Shay",
+  "texts": {
+    "de": "Weltraumspiel nach dem Vorbild von Galaxian: Man bewegt sein Schiff am unteren Rand und schießt mit der Plasmawaffe auf Flotten außerirdischer Angreifer, die aus der Formation herabstoßen. Drei Schiffe stehen bereit.\n\nFür den C16 mit 16 KB, PAL und NTSC. Erstes C16-Spiel von Solar Software, oft als Galaxians geführt.\n\nCode: John P. Shay",
+    "en": "A space game modelled on Galaxian: you move your ship along the bottom and fire a plasma weapon at fleets of alien attackers swooping down from their formation. Three ships are available.\n\nFor the C16 with 16 KB, PAL and NTSC. The first C16 game by Solar Software, often listed as Galaxians.\n\nCode: John P. Shay"
+  },
+  "images": {
+    "sstitle": "images/bb/bb06896f75fdae183f18fe94f9cf599e011875c2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

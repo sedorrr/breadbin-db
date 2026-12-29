@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1e97de81722c7b71581c8184158e0fb3d8f7c459",
+  "md5": "259e66cf7c8315fb0e6943cc41f4c49d",
+  "crc32": "77dbedab",
+  "size": 11727,
+  "format": "PRG",
+  "files": [
+    "Death Race (1985)(Atlantis Software).prg"
+  ],
+  "title": "Death Race 16",
+  "year": "1985",
+  "publisher": "Atlantis",
+  "developer": "Simon Leck",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Autorennen in der Draufsicht nach einer Idee des Automaten Turbo: Man überholt andere Wagen, während sich die Landschaft am Straßenrand ändert, und versucht, möglichst viele Punkte zu holen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Simon Leck",
+  "texts": {
+    "de": "Autorennen in der Draufsicht nach einer Idee des Automaten Turbo: Man überholt andere Wagen, während sich die Landschaft am Straßenrand ändert, und versucht, möglichst viele Punkte zu holen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Simon Leck",
+    "en": "A car race based on an idea from the arcade game Turbo: you overtake other cars while the scenery at the roadside changes and try to score as many points as possible.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Simon Leck"
+  },
+  "images": {
+    "ss": "images/26/26c898f2c4f2a934c237256b581549850e98f7d4.png",
+    "sstitle": "images/f7/f7fac500ddd1d66b26145e8ec58dcf7f09833257.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

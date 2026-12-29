@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "323d362dd20ebadad7e86fb23533e95bdf9bb55c",
+  "md5": "a5a589bebf46dbbd4f020744dcef1964",
+  "crc32": "e87b7e73",
+  "size": 3796368,
+  "format": "TAP",
+  "files": [
+    "Kikstart (1986)(Mr Chip).tap"
+  ],
+  "title": "Kikstart",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Mr. Chip Software (Shaun Southern)",
+  "genres": [
+    "Rennen",
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Motorrad-Trial auf seitlich scrollenden Strecken mit Rampen, Hügeln und geparkten Fahrzeugen, über die man springen muss. Tempo und Sprungweite müssen zu jedem Hindernis passen, sonst stürzt der Fahrer; die Zeit läuft mit, und die Zahl der Motorräder ist begrenzt.\n\nFür den C16 mit 16 KB, PAL-Geräte. Unter den Dateien sind Fassungen auf Kassette und als Programmdatei.\n\nCode: Shaun Southern · Zusätzliche Grafik: Andrew Morris",
+  "texts": {
+    "de": "Motorrad-Trial auf seitlich scrollenden Strecken mit Rampen, Hügeln und geparkten Fahrzeugen, über die man springen muss. Tempo und Sprungweite müssen zu jedem Hindernis passen, sonst stürzt der Fahrer; die Zeit läuft mit, und die Zahl der Motorräder ist begrenzt.\n\nFür den C16 mit 16 KB, PAL-Geräte. Unter den Dateien sind Fassungen auf Kassette und als Programmdatei.\n\nCode: Shaun Southern · Zusätzliche Grafik: Andrew Morris",
+    "en": "Motorcycle trials on side-scrolling courses with ramps, hills and parked vehicles to jump over. Speed and jump length have to suit each obstacle, otherwise the rider falls; the clock is running, and the number of motorcycles is limited.\n\nFor the C16 with 16 KB, PAL machines. The files include cassette versions and program files.\n\nCode: Shaun Southern · Additional graphics: Andrew Morris"
+  },
+  "images": {
+    "ss": "images/6e/6e14aca6b711cec640ad475236e028419725fd3b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

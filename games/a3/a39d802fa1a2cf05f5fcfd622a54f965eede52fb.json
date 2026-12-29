@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a39d802fa1a2cf05f5fcfd622a54f965eede52fb",
+  "md5": "72b17cf00fa6d870a6524f4743101799",
+  "crc32": "3bcfc50d",
+  "size": 49581,
+  "format": "PRG",
+  "files": [
+    "Motor Mania (1990)(Muffbusters)(PD).prg"
+  ],
+  "title": "Motormania",
+  "year": "1990",
+  "publisher": "Muffbusters",
+  "developer": "Mucsi",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Motorradrennen mit Blick von hinten: Man fährt über eine Strecke mit Tunneln, Kurven und Hügeln, schaltet zwischen zwei Gängen und muss die Runden in der vorgegebenen Zeit schaffen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Die Strecke stammt aus der C64-Fassung von Power Drift.\n\nCode: Mucsi · Grafik: Jeva",
+  "texts": {
+    "de": "Motorradrennen mit Blick von hinten: Man fährt über eine Strecke mit Tunneln, Kurven und Hügeln, schaltet zwischen zwei Gängen und muss die Runden in der vorgegebenen Zeit schaffen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Die Strecke stammt aus der C64-Fassung von Power Drift.\n\nCode: Mucsi · Grafik: Jeva",
+    "en": "A motorcycle race seen from behind: you ride a track with tunnels, bends and hills, switch between two gears and have to complete the laps within the time limit.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. The track comes from the C64 version of Power Drift.\n\nCode: Mucsi · Graphics: Jeva"
+  },
+  "images": {
+    "ss": "images/8c/8c2c1f90e5bde0d9c7c1477b37a2d1df47f67694.png",
+    "sstitle": "images/fe/fe4aa0eb237a1f1a83799acf591700e043c19a4e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "28453f0364ebd2c38b43cb65a777bf9ee6b0ef22",
+  "md5": "b56a9c1760f2f056251b316888136435",
+  "crc32": "2122e757",
+  "size": 34550,
+  "format": "PRG",
+  "files": [
+    "paradroid.prg"
+  ],
+  "title": "Paradroid",
+  "year": "2026",
+  "publisher": "q4z1",
+  "developer": "q4z1 (Umsetzung); Original: Andrew Braybrook",
+  "genres": [
+    "Shooter",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Auf Raumfrachtern sind die Roboter außer Kontrolle geraten. Man steuert ein Einflussgerät, das Roboter abschießt oder übernimmt: Beim Übernehmen entscheidet ein kurzes Schaltkreisspiel, wer die Oberhand behält. Je höher die Nummer eines Roboters, desto stärker ist er, aber auch desto kürzer lässt er sich beherrschen.\n\nUmsetzung des C64-Spiels von 1985 für den Plus/4 mit 64 KB, für PAL und NTSC: acht Frachter mit je 20 Decks.",
+  "texts": {
+    "de": "Auf Raumfrachtern sind die Roboter außer Kontrolle geraten. Man steuert ein Einflussgerät, das Roboter abschießt oder übernimmt: Beim Übernehmen entscheidet ein kurzes Schaltkreisspiel, wer die Oberhand behält. Je höher die Nummer eines Roboters, desto stärker ist er, aber auch desto kürzer lässt er sich beherrschen.\n\nUmsetzung des C64-Spiels von 1985 für den Plus/4 mit 64 KB, für PAL und NTSC: acht Frachter mit je 20 Decks.",
+    "en": "The robots aboard space freighters have run out of control. You steer an influence device that shoots robots or takes them over: a short circuit game decides who gains the upper hand. The higher a robot's number, the stronger it is, but the shorter it can be controlled.\n\nConversion of the 1985 C64 game for the Plus/4 with 64 KB, for PAL and NTSC: eight freighters with 20 decks each."
+  },
+  "images": {
+    "ss": "images/05/05b261f7331ff5bd9d533f668b531967db3d8d60.png",
+    "sstitle": "images/05/0572926ecac37719802843d9858e199e2bc4cbfe.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

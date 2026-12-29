@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "795bc78ffa8789aa02ec161b133e43a83c59cac7",
+  "md5": "81a8c8261970c1725aeddd54c67fdec2",
+  "crc32": "27ac5d29",
+  "size": 155339,
+  "format": "TAP",
+  "files": [
+    "Rescue From Zylon (1985)(Mark J. Moore).tap"
+  ],
+  "title": "Rescue from Zylon",
+  "year": "1985",
+  "publisher": "Gremlin Graphics",
+  "developer": "Mark J. Moore",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Luftschiff schwebt man durch enge Höhlen und rettet 28 Wissenschaftler aus den Bergwerken von Zylon. Berührungen mit den Wänden beschädigen das Schiff. Acht Level.\n\nFür den C16 mit 16 KB, nur PAL. Startlevel und Empfindlichkeit der Steuerung sind wählbar. Später bei Top30.\n\nCode: Mark J. Moore",
+  "texts": {
+    "de": "Mit einem Luftschiff schwebt man durch enge Höhlen und rettet 28 Wissenschaftler aus den Bergwerken von Zylon. Berührungen mit den Wänden beschädigen das Schiff. Acht Level.\n\nFür den C16 mit 16 KB, nur PAL. Startlevel und Empfindlichkeit der Steuerung sind wählbar. Später bei Top30.\n\nCode: Mark J. Moore",
+    "en": "You float an airship through narrow caves and rescue 28 scientists from the mines of Zylon. Touching the walls damages the ship. Eight levels.\n\nFor the C16 with 16 KB, PAL only. Starting level and control sensitivity can be chosen. Later released by Top30.\n\nCode: Mark J. Moore"
+  },
+  "images": {
+    "ss": "images/1f/1f3472eca37464f84954cf4ff7b812f6f7ec81ff.png",
+    "sstitle": "images/27/272ab17fcc0d67afc9db5752c8ea460f759f5af5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

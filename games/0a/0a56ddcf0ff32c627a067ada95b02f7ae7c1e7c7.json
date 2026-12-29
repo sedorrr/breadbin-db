@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "0a56ddcf0ff32c627a067ada95b02f7ae7c1e7c7",
+  "md5": "8569d5d71251cebadc3fa3c1a060e272",
+  "crc32": "59feebba",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "vegas_jackpot_anry-soft.prg"
+  ],
+  "title": "Vegas Jackpot",
+  "year": "1985",
+  "publisher": "Mastertronic",
+  "developer": "Shaun Southern (Mr. Chip)",
+  "genres": [
+    "Gelegenheitsspiel"
+  ],
+  "players": "1",
+  "synopsis": "Spielautomat für den Bildschirm: Man wirft Münzen ein, dreht die Walzen, hält Symbole fest oder schiebt sie weiter und hofft auf passende Reihen.\n\nFür den C16 mit 16 KB, nur PAL. Eine der Fassungen ist ein Crack von Anry-Soft; sie läuft nur auf einem C16 mit 16 KB richtig.\n\nCode: Shaun Southern",
+  "texts": {
+    "de": "Spielautomat für den Bildschirm: Man wirft Münzen ein, dreht die Walzen, hält Symbole fest oder schiebt sie weiter und hofft auf passende Reihen.\n\nFür den C16 mit 16 KB, nur PAL. Eine der Fassungen ist ein Crack von Anry-Soft; sie läuft nur auf einem C16 mit 16 KB richtig.\n\nCode: Shaun Southern",
+    "en": "A fruit machine on screen: you insert coins, spin the reels, hold or nudge symbols and hope for matching lines.\n\nFor the C16 with 16 KB, PAL only. One of the versions is a crack by Anry-Soft; it only runs correctly on a C16 with 16 KB.\n\nCode: Shaun Southern"
+  },
+  "images": {
+    "ss": "images/39/39cbe9b52bf226b023d79e1afda48d580c10a31f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

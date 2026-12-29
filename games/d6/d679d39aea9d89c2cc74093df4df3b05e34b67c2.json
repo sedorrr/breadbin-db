@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "d679d39aea9d89c2cc74093df4df3b05e34b67c2",
+  "md5": "5c6e0787082ead7a20fd4d55a8024d43",
+  "crc32": "b33675e4",
+  "size": 24797,
+  "format": "PRG",
+  "files": [
+    "Rakontakota (1988)(Riszpong Tilogramma Software)(hu).prg"
+  ],
+  "title": "Rakontakota",
+  "year": "1988",
+  "publisher": "RTS",
+  "developer": "RTS",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Fahrzeug fährt man durch drei Gebiete vom Laden bis nach Hause und weicht unterwegs Hindernissen aus.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: RTS · Musik: CMS",
+  "texts": {
+    "de": "Mit einem Fahrzeug fährt man durch drei Gebiete vom Laden bis nach Hause und weicht unterwegs Hindernissen aus.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: RTS · Musik: CMS",
+    "en": "You drive a vehicle through three areas from the shop to your home, avoiding obstacles on the way.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: RTS · Music: CMS"
+  },
+  "images": {
+    "ss": "images/4c/4cecb700467c56f535fefb62ef8ab5b883c67d34.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

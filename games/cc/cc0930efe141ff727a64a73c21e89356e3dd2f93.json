@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "cc0930efe141ff727a64a73c21e89356e3dd2f93",
+  "md5": "412e068ebb8fe7e5f3cca5e616fdc322",
+  "crc32": "a4b6b985",
+  "size": 48083,
+  "format": "PRG",
+  "files": [
+    "picquiz_band_2_schauspieler.prg"
+  ],
+  "title": "PicQuiz Band 2: Schauspieler",
+  "year": "2026",
+  "publisher": "Omega-Productions",
+  "developer": "Omega-Productions",
+  "genres": [
+    "Quiz"
+  ],
+  "players": "1",
+  "synopsis": "Bilderquiz: Auf acht Bildern aus 40 mal 25 groben Bildpunkten sind bekannte Schauspielerinnen und Schauspieler zu erkennen. Zu jedem Bild wählt man den Namen aus einer Liste mit 16 Möglichkeiten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Deutsche Texte.\n\nCode: Omega-Productions",
+  "texts": {
+    "de": "Bilderquiz: Auf acht Bildern aus 40 mal 25 groben Bildpunkten sind bekannte Schauspielerinnen und Schauspieler zu erkennen. Zu jedem Bild wählt man den Namen aus einer Liste mit 16 Möglichkeiten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Deutsche Texte.\n\nCode: Omega-Productions",
+    "en": "A picture quiz: eight pictures made of 40 by 25 coarse pixels show well-known actors and actresses. For each picture you choose the name from a list of 16 options.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in German.\n\nCode: Omega-Productions"
+  },
+  "images": {
+    "ss": "images/d7/d758475bfc810196c0840c88e5e9254b3251b88b.png",
+    "sstitle": "images/10/103d4e1c187afae0f19a8770a540023ac3a03f50.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

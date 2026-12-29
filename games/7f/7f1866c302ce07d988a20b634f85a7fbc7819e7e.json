@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7f1866c302ce07d988a20b634f85a7fbc7819e7e",
+  "md5": "4e6980fed9f0f8f6a074bf23746c5f08",
+  "crc32": "5ea8fc60",
+  "size": 22658,
+  "format": "PRG",
+  "files": [
+    "Commando (1992)(TCFS)(Plus4)[p].prg"
+  ],
+  "title": "Commando +4",
+  "year": "1992",
+  "developer": "TCFS",
+  "genres": [
+    "Shooter",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein Soldat läuft allein durch acht Gebiete und schießt sich den Weg frei. Grafik und Musik stammen aus der C64-Fassung, der Spielablauf ist aber neu. Die Munition ist begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+  "texts": {
+    "de": "Ein Soldat läuft allein durch acht Gebiete und schießt sich den Weg frei. Grafik und Musik stammen aus der C64-Fassung, der Spielablauf ist aber neu. Die Munition ist begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+    "en": "A lone soldier runs through eight areas and shoots his way clear. The graphics and music come from the C64 version, but the gameplay is new. Ammunition is limited.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: TCFS"
+  },
+  "images": {
+    "ss": "images/8b/8b04b5f5ca95b03c053a1348428f9144065abfa4.png",
+    "sstitle": "images/2e/2e1dff2a41d593885a7403dcd32c22e2b1be87ba.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5c4699e5ff28eb63893eefdd999f6cc373d3d4ea",
+  "md5": "2bc819845fc11c268847dd837ec5722c",
+  "crc32": "270192c4",
+  "size": 40329,
+  "format": "PRG",
+  "files": [
+    "Atomix (1990-07-22)(VHS Team)(HU)(en)(FW)[m SID].prg"
+  ],
+  "title": "Atomix",
+  "year": "1990",
+  "publisher": "VHS Team",
+  "developer": "HRH, SDI; Original: Softtouch (Thalion)",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Denkspiel, in dem man verstreute Atome zu einem vorgegebenen Molekül zusammenfügt. Ein angestoßenes Atom gleitet, bis es auf ein Hindernis trifft; das macht die Reihenfolge der Züge wichtig. Die Zeit ist begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.\n\nUmsetzung: HRH, SDI",
+  "texts": {
+    "de": "Denkspiel, in dem man verstreute Atome zu einem vorgegebenen Molekül zusammenfügt. Ein angestoßenes Atom gleitet, bis es auf ein Hindernis trifft; das macht die Reihenfolge der Züge wichtig. Die Zeit ist begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.\n\nUmsetzung: HRH, SDI",
+    "en": "A puzzle game in which you assemble scattered atoms into a given molecule. An atom you push slides until it hits an obstacle, so the order of moves matters. Time is limited.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion of the C64 version.\n\nConversion: HRH, SDI"
+  },
+  "images": {
+    "ss": "images/08/086448f597e59a5450202c6f5a88f36a40062c91.png",
+    "sstitle": "images/f6/f6cfcdfc12060217337775bb20932b4f252d5490.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

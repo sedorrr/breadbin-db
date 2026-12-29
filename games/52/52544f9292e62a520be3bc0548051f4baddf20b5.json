@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "52544f9292e62a520be3bc0548051f4baddf20b5",
+  "md5": "2adeaa76a34a4048f648135af4ae7596",
+  "crc32": "098f963e",
+  "size": 35440,
+  "format": "PRG",
+  "files": [
+    "DecStone (1992)(TGH)(PD).prg"
+  ],
+  "title": "Decstone",
+  "year": "1992",
+  "publisher": "TGH",
+  "developer": "TGH",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Auf jedem Stein steht eine Zahl: So oft muss man über ihn laufen, bis er verschwindet. Ziel ist es, das ganze Feld ohne Sackgasse abzuräumen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Einzelne Level lassen sich laden und speichern.\n\nUmsetzung: TGH",
+  "texts": {
+    "de": "Auf jedem Stein steht eine Zahl: So oft muss man über ihn laufen, bis er verschwindet. Ziel ist es, das ganze Feld ohne Sackgasse abzuräumen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Einzelne Level lassen sich laden und speichern.\n\nUmsetzung: TGH",
+    "en": "Each tile shows a number: that is how often you have to step on it before it disappears. The goal is to clear the whole field without getting stuck.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Single levels can be loaded and saved.\n\nConversion: TGH"
+  },
+  "images": {
+    "ss": "images/5b/5baaea2c83c813ef1b93d0599c2803f5311ccfde.png",
+    "sstitle": "images/ec/ecdfd9937c43fb3e95df8c945bb192e4506b169d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

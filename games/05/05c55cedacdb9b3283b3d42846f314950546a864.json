@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "05c55cedacdb9b3283b3d42846f314950546a864",
+  "md5": "89030fd62633be949f6c2fc6b9004204",
+  "crc32": "09417861",
+  "size": 38099,
+  "format": "PRG",
+  "files": [
+    "stunt_car_racer.prg"
+  ],
+  "title": "Stunt Car Racer",
+  "year": "2023",
+  "publisher": "cobbpg",
+  "developer": "cobbpg (Umsetzung); Original: Geoff Crammond",
+  "genres": [
+    "Rennen",
+    "Simulation"
+  ],
+  "players": "1-8",
+  "synopsis": "Autorennen in ausgefüllter 3D-Grafik auf erhöhten Bahnen mit Rampen, Lücken und Steilkurven. Man fährt gegen einen Gegner, sammelt Punkte in einer Liga und muss die Geschwindigkeit so wählen, dass der Wagen nach Sprüngen wieder auf der Bahn landet. Stürze und harte Landungen beschädigen das Fahrzeug, der Turbo ist begrenzt.\n\nUmsetzung des Spiels von 1989 für den Plus/4 mit 64 KB, für PAL und NTSC, in einer einzigen Datei. Neben der Liga für einen Spieler gibt es einen Mehrspielermodus.\n\nUmsetzung: cobbpg · Zusätzliche Grafik: Unreal",
+  "texts": {
+    "de": "Autorennen in ausgefüllter 3D-Grafik auf erhöhten Bahnen mit Rampen, Lücken und Steilkurven. Man fährt gegen einen Gegner, sammelt Punkte in einer Liga und muss die Geschwindigkeit so wählen, dass der Wagen nach Sprüngen wieder auf der Bahn landet. Stürze und harte Landungen beschädigen das Fahrzeug, der Turbo ist begrenzt.\n\nUmsetzung des Spiels von 1989 für den Plus/4 mit 64 KB, für PAL und NTSC, in einer einzigen Datei. Neben der Liga für einen Spieler gibt es einen Mehrspielermodus.\n\nUmsetzung: cobbpg · Zusätzliche Grafik: Unreal",
+    "en": "Car racing in solid 3D graphics on raised tracks with ramps, gaps and steep curves. You race one opponent, collect points in a league and have to pick your speed so that the car lands back on the track after jumps. Falls and hard landings damage the car, and the turbo is limited.\n\nConversion of the 1989 game for the Plus/4 with 64 KB, for PAL and NTSC, in a single file. Besides the single-player league there is a multiplayer mode.\n\nConversion: cobbpg · Additional graphics: Unreal"
+  },
+  "images": {
+    "ss": "images/2f/2ffe136adcd6eb0b898175c90715ed4cfe4e47a7.png",
+    "sstitle": "images/fc/fcac1502c01408c69038f7eb31e58b97f9f8e43b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "78aa1581cc3ef35e4ace09ed64fc7ff1e448e2d4",
+  "md5": "f91afdaf02f7d3bdf667a4f761471a3b",
+  "crc32": "55e9405d",
+  "size": 11360,
+  "format": "PRG",
+  "files": [
+    "Arthur Noid (1988)(Alternative Software)(GB).prg"
+  ],
+  "title": "Arthur Noid",
+  "year": "1988",
+  "publisher": "Alternative Software",
+  "developer": "Mr. Chip Software (Sout)",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Breakout-Spiel nach dem Vorbild von Arkanoid: Mit dem Schläger hält man den Ball im Spiel und räumt Steine ab. Herabfallende Extras bringen unter anderem drei Bälle zugleich; dazu kommen Bonusrunden.\n\nFür den C16 mit 16 KB, nur PAL. Laut Plus/4 World 23 Level und 9 Bonusrunden.\n\nCode: Sout",
+  "texts": {
+    "de": "Breakout-Spiel nach dem Vorbild von Arkanoid: Mit dem Schläger hält man den Ball im Spiel und räumt Steine ab. Herabfallende Extras bringen unter anderem drei Bälle zugleich; dazu kommen Bonusrunden.\n\nFür den C16 mit 16 KB, nur PAL. Laut Plus/4 World 23 Level und 9 Bonusrunden.\n\nCode: Sout",
+    "en": "A breakout game modelled on Arkanoid: you keep the ball in play with the bat and clear the bricks. Falling extras include three balls at once, and there are bonus stages.\n\nFor the C16 with 16 KB, PAL only. According to Plus/4 World it has 23 levels and 9 bonus stages.\n\nCode: Sout"
+  },
+  "images": {
+    "ss": "images/59/59b7729ecf71b2d5da0054d55ef10c26e1b876e0.png",
+    "sstitle": "images/57/57e8a0046d88825a05ff8db5b65f73276713e0b4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

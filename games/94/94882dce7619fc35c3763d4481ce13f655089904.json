@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "94882dce7619fc35c3763d4481ce13f655089904",
+  "md5": "4797b4c2d899356abc829b8d591127ce",
+  "crc32": "6b18f397",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Dixi a Megmento (1987)(Kosir, Attila)(hu)(PD).prg"
+  ],
+  "title": "Dixi a Megmentő",
+  "year": "1987",
+  "developer": "Attila Kosir",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Schießspiel: Unten bewegt man ein kleines Schiff, oben schwebt ein großes Raumschiff mit seinem Piloten. Dazwischen fliegen Gegner, denen man ausweicht oder die man abschießt, solange die Energie reicht.\n\nFür den C16 mit 16 KB, nur PAL. Ungarische Texte. Der Titel bedeutet „Dixi, der Retter“.",
+  "texts": {
+    "de": "Schießspiel: Unten bewegt man ein kleines Schiff, oben schwebt ein großes Raumschiff mit seinem Piloten. Dazwischen fliegen Gegner, denen man ausweicht oder die man abschießt, solange die Energie reicht.\n\nFür den C16 mit 16 KB, nur PAL. Ungarische Texte. Der Titel bedeutet „Dixi, der Retter“.",
+    "en": "A shooter: you move a small ship along the bottom while a large spaceship with its pilot hovers at the top. In between fly enemies that you dodge or shoot for as long as your energy lasts.\n\nFor the C16 with 16 KB, PAL only. Text in Hungarian. The title means “Dixi the Saviour”."
+  },
+  "images": {
+    "ss": "images/dd/dd4e6b537ed1e1d8b118b3f1b1b887538568424f.png",
+    "sstitle": "images/ef/efab5370a12ac0527d58186541b883b62201d444.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "954d56f90b600885a29baa02a19c2b5ea4564545",
+  "md5": "421ef60e5adfbb96dce1428017f67e58",
+  "crc32": "83c6e3b5",
+  "size": 16140,
+  "format": "PRG",
+  "files": [
+    "miner_-_eight_caverns_of_peril.prg"
+  ],
+  "title": "Miner - Eight Caverns Of Peril",
+  "year": "2026",
+  "developer": "Ian McDowell",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Plattformspiel nach Art von „Manic Miner“: In acht Höhlen sammelt man alle Gegenstände ein, springt über Gegner und erreicht den Ausgang, bevor die Luft ausgeht. Die Starthöhle ist frei wählbar.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Steuerung mit O, P und Leertaste oder Joystick.",
+  "texts": {
+    "de": "Plattformspiel nach Art von „Manic Miner“: In acht Höhlen sammelt man alle Gegenstände ein, springt über Gegner und erreicht den Ausgang, bevor die Luft ausgeht. Die Starthöhle ist frei wählbar.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Steuerung mit O, P und Leertaste oder Joystick.",
+    "en": "A platform game in the style of “Manic Miner”: in eight caverns you collect all the items, jump over enemies and reach the exit before the air runs out. You can choose the cavern to start in.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Controls: O, P and SPACE or joystick."
+  },
+  "images": {
+    "ss": "images/d2/d2d2ec1ddb500143b6ab756f0b6819de13c55f04.png",
+    "sstitle": "images/78/78326243eaf30d6297c6998e6b7fb2f69b85b0c9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

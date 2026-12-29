@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "00be3bf33a216e9948fffc583f1eac9bd2de8ace",
+  "md5": "bc9b6d016030f6b92ac591f269d9bbd4",
+  "crc32": "7a475b05",
+  "size": 8429,
+  "format": "PRG",
+  "files": [
+    "Avventura nei Feudi (1985)(Mantra Software)(IT).prg"
+  ],
+  "title": "Avventura nei Feudi",
+  "year": "1985",
+  "publisher": "Mantra Software",
+  "developer": "Pegnana Software",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "synopsis": "Wirtschaftsspiel im Mittelalter: Ab dem Jahr 900 verwaltet man ein Lehen, kauft und verkauft Getreide, ernährt die Leibeigenen und investiert in Mühlen und Handel. Jahr für Jahr kommen Ereignisse wie Pest, Hochwasser oder Überfälle dazwischen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Die Texte sind in einem altertümlich klingenden Italienisch geschrieben.\n\nCode: Pegnana Software",
+  "texts": {
+    "de": "Wirtschaftsspiel im Mittelalter: Ab dem Jahr 900 verwaltet man ein Lehen, kauft und verkauft Getreide, ernährt die Leibeigenen und investiert in Mühlen und Handel. Jahr für Jahr kommen Ereignisse wie Pest, Hochwasser oder Überfälle dazwischen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Die Texte sind in einem altertümlich klingenden Italienisch geschrieben.\n\nCode: Pegnana Software",
+    "en": "A management game set in the Middle Ages: from the year 900 you run a fief, buy and sell grain, feed the serfs and invest in mills and trade. Year after year events such as plague, floods or raids get in the way.\n\nFor the C16 with 16 KB, PAL and NTSC. The text is written in mock medieval Italian.\n\nCode: Pegnana Software"
+  },
+  "images": {
+    "ss": "images/bc/bc7660f909dbe5dcd77d4a2761d830cebd9b36b3.png",
+    "sstitle": "images/0e/0e50997ec36c4f8412b5922b14f33b638a947b39.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

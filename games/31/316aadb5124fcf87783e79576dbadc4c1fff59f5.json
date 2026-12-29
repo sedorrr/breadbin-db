@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "316aadb5124fcf87783e79576dbadc4c1fff59f5",
+  "md5": "8faa579a7d92ea705572ba900af6cd9f",
+  "crc32": "278323d1",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Killapede (1986)(Players).prg"
+  ],
+  "title": "Killapede",
+  "year": "1986",
+  "publisher": "Players",
+  "developer": "Andrew Challis",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach dem Vorbild von Centipede: Ein Tausendfüßler schlängelt sich von oben durch ein Pilzfeld nach unten. Man schießt ihn Stück für Stück ab und trifft nebenbei Spinnen und anderes Ungeziefer.\n\nFür den C16 mit 16 KB, PAL und NTSC. Die Tasten lassen sich mit ESC neu belegen.\n\nCode: Andrew Challis",
+  "texts": {
+    "de": "Spiel nach dem Vorbild von Centipede: Ein Tausendfüßler schlängelt sich von oben durch ein Pilzfeld nach unten. Man schießt ihn Stück für Stück ab und trifft nebenbei Spinnen und anderes Ungeziefer.\n\nFür den C16 mit 16 KB, PAL und NTSC. Die Tasten lassen sich mit ESC neu belegen.\n\nCode: Andrew Challis",
+    "en": "A game modelled on Centipede: a centipede winds its way down through a field of mushrooms. You shoot it piece by piece and also hit spiders and other pests.\n\nFor the C16 with 16 KB, PAL and NTSC. The keys can be redefined with ESC.\n\nCode: Andrew Challis"
+  },
+  "images": {
+    "sstitle": "images/19/194323769d9c9a757e0f5f73387209171ce0f877.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

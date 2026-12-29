@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "5924ea97201c86a004254b236c3d29e5a998277d",
+  "md5": "b0917b890c9427a79e8885841f3dadb0",
+  "crc32": "20449c8b",
+  "size": 28720,
+  "format": "PRG",
+  "files": [
+    "Nuclear Ball (1991)(TGH)(PD).prg"
+  ],
+  "title": "Nuclear Ball",
+  "year": "1991",
+  "publisher": "TGH",
+  "developer": "TGH",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Breakout mit zehn Leveln.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TGH",
+  "texts": {
+    "de": "Breakout mit zehn Leveln.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TGH",
+    "en": "Breakout with ten levels.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: TGH"
+  },
+  "images": {
+    "sstitle": "images/5d/5d3f4fb6aff828df5c191fa3a9082551d36f9c9f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

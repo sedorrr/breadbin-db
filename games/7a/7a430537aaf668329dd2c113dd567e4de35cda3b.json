@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "7a430537aaf668329dd2c113dd567e4de35cda3b",
+  "md5": "490e302b144994f742a07e7f3064e8ff",
+  "crc32": "4210ac22",
+  "size": 25690,
+  "format": "PRG",
+  "files": [
+    "Ponk (1995)(MUFF)(PD).prg"
+  ],
+  "title": "Ponk",
+  "year": "1995",
+  "publisher": "Proky",
+  "developer": "Proky",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Legespiel nach dem Vorbild des C64-Spiels Magic Tile: Man legt Plättchen so aneinander, dass Farbe oder Bild zum Nachbarn passen. Je mehr Übereinstimmungen, desto mehr Punkte.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Proky, Pigmy",
+  "texts": {
+    "de": "Legespiel nach dem Vorbild des C64-Spiels Magic Tile: Man legt Plättchen so aneinander, dass Farbe oder Bild zum Nachbarn passen. Je mehr Übereinstimmungen, desto mehr Punkte.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Proky, Pigmy",
+    "en": "A tile-laying game modelled on the C64 game Magic Tile: you place tiles so that colour or picture match the neighbours. The more matches, the more points.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Proky, Pigmy"
+  },
+  "images": {
+    "sstitle": "images/ad/ad168a0f77a0294a77c71b64119e5ee4931d946e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

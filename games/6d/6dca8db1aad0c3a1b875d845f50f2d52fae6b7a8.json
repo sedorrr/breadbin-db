@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6dca8db1aad0c3a1b875d845f50f2d52fae6b7a8",
+  "md5": "f8315a460b773af6dbdcf06170ddfb91",
+  "crc32": "874bf25f",
+  "size": 335346,
+  "format": "TAP",
+  "files": [
+    "Legionnaire (1986)(Kingsoft).tap"
+  ],
+  "title": "Legionnaire",
+  "year": "1986",
+  "publisher": "Anco / Kingsoft",
+  "developer": "Jörg Dierks",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Als Fremdenlegionär steht man in einer Wüstenlandschaft mit Palmen und Mauern, schießt auf anrückende Soldaten und kämpft sich nach oben vor. Vorbild ist der Automat Commando.\n\nFür den C16 mit 16 KB, nur PAL. Joystick in Port 2.\n\nCode: Jörg Dierks",
+  "texts": {
+    "de": "Als Fremdenlegionär steht man in einer Wüstenlandschaft mit Palmen und Mauern, schießt auf anrückende Soldaten und kämpft sich nach oben vor. Vorbild ist der Automat Commando.\n\nFür den C16 mit 16 KB, nur PAL. Joystick in Port 2.\n\nCode: Jörg Dierks",
+    "en": "As a foreign legionnaire you stand in a desert landscape with palms and walls, shoot at advancing soldiers and fight your way upwards. The model is the arcade game Commando.\n\nFor the C16 with 16 KB, PAL only. Joystick in port 2.\n\nCode: Jörg Dierks"
+  },
+  "images": {
+    "ss": "images/ae/ae613752370bba72fc4543512769212ceac7fe4b.png",
+    "sstitle": "images/fd/fdc6bd0905a6a11bf4a6ff422233c0374f4d84e5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

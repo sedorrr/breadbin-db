@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e0b92f3c46dbc7b6791db55ecb85909a3730e0ab",
+  "md5": "150fc5350c5e6a9443b184df5fe7c9a4",
+  "crc32": "a86baec4",
+  "size": 14837,
+  "format": "PRG",
+  "files": [
+    "nebula_lance.prg"
+  ],
+  "title": "Nebula Lance",
+  "year": "2026",
+  "publisher": "Ignazio Pillitteri",
+  "developer": "Ignazio Pillitteri",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Weltraumspiel nach Art von R-Type: Auf fünf seitlich scrollenden Strecken schießt man auf Angreifer und weicht Decke und Boden aus. Hält man Feuer gedrückt, lädt sich ein Strahl auf; Kapseln verbessern Waffe, Tempo und Schild.\n\nBraucht 32 KB Speicher, PAL und NTSC.",
+  "texts": {
+    "de": "Weltraumspiel nach Art von R-Type: Auf fünf seitlich scrollenden Strecken schießt man auf Angreifer und weicht Decke und Boden aus. Hält man Feuer gedrückt, lädt sich ein Strahl auf; Kapseln verbessern Waffe, Tempo und Schild.\n\nBraucht 32 KB Speicher, PAL und NTSC.",
+    "en": "A space shooter in the style of R-Type: on five side-scrolling stages you shoot at attackers and avoid ceiling and floor. Holding fire charges a beam; capsules improve weapon, speed and shield.\n\nNeeds 32 KB of memory, PAL and NTSC."
+  },
+  "images": {
+    "ss": "images/dd/dd33d4da9658f8c046209e8b986e4dd88d7e5edd.png",
+    "sstitle": "images/ce/ce775d7920ac496b934d5c38a00fbbbd22542613.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

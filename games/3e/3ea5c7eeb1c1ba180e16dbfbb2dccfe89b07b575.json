@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3ea5c7eeb1c1ba180e16dbfbb2dccfe89b07b575",
+  "md5": "472c5bd90e9051143426a1190f04bb2a",
+  "crc32": "65aff136",
+  "size": 155142,
+  "format": "TAP",
+  "files": [
+    "Fire Ant (19xx)(-).tap"
+  ],
+  "title": "Fire Ant",
+  "year": "1984",
+  "publisher": "Commodore",
+  "developer": "Mogul Communications (David H. Bolton)",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Skorpione sind in den Ameisenbau eingedrungen. Als Ameise läuft man durch die Kammern, weicht den Skorpionen aus, sammelt Schlüssel und öffnet damit den Weg zur nächsten Kammer, um am Ende die Königin zu befreien.\n\nFür PAL und NTSC. Zu Beginn wählt man mit K oder J zwischen Tastatur und Joystick (Anschluss 2). Eine der Dateien ist ein reiner Speicherauszug, der nach dem Laden mit SYS 6915 gestartet wird.\n\nCode: David H. Bolton · Umsetzung: Choice Software",
+  "texts": {
+    "de": "Skorpione sind in den Ameisenbau eingedrungen. Als Ameise läuft man durch die Kammern, weicht den Skorpionen aus, sammelt Schlüssel und öffnet damit den Weg zur nächsten Kammer, um am Ende die Königin zu befreien.\n\nFür PAL und NTSC. Zu Beginn wählt man mit K oder J zwischen Tastatur und Joystick (Anschluss 2). Eine der Dateien ist ein reiner Speicherauszug, der nach dem Laden mit SYS 6915 gestartet wird.\n\nCode: David H. Bolton · Umsetzung: Choice Software",
+    "en": "Scorpions have invaded the ants' nest. As an ant you run through the chambers, dodge the scorpions and collect keys that open the way to the next chamber, finally rescuing the queen.\n\nFor PAL and NTSC. At the start you choose keyboard or joystick (port 2) with K or J. One of the files is a plain memory dump that has to be started with SYS 6915 after loading.\n\nCode: David H. Bolton · Conversion: Choice Software"
+  },
+  "images": {
+    "ss": "images/c2/c2f76fde9a8d4ba843257a2526b123dcca2a0b6c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

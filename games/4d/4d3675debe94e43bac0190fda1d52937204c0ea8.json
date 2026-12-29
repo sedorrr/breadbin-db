@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4d3675debe94e43bac0190fda1d52937204c0ea8",
+  "md5": "1cf2da3a8ceefb844c576805a29f0267",
+  "crc32": "71188f9f",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "turbo_outrun.d64"
+  ],
+  "title": "Turbo OutRun",
+  "year": "2024",
+  "publisher": "TCFS",
+  "developer": "TCFS; Original: Sega",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Im Sportwagen geht es in 16 Etappen quer durch die USA, von New York nach Los Angeles. Man überholt Verkehr und Gegner, weicht der Polizei aus und muss jede Etappe in der vorgegebenen Zeit schaffen. Der Turbo beschleunigt kurzzeitig, überhitzt aber den Motor; an Haltepunkten lässt sich der Wagen verbessern.\n\nUmsetzung des Sega-Automaten für den Plus/4 mit 64 KB, eine Diskette, für PAL und NTSC.\n\nCode: TCFS · Grafik: Unreal · Musik: Csabo",
+  "texts": {
+    "de": "Im Sportwagen geht es in 16 Etappen quer durch die USA, von New York nach Los Angeles. Man überholt Verkehr und Gegner, weicht der Polizei aus und muss jede Etappe in der vorgegebenen Zeit schaffen. Der Turbo beschleunigt kurzzeitig, überhitzt aber den Motor; an Haltepunkten lässt sich der Wagen verbessern.\n\nUmsetzung des Sega-Automaten für den Plus/4 mit 64 KB, eine Diskette, für PAL und NTSC.\n\nCode: TCFS · Grafik: Unreal · Musik: Csabo",
+    "en": "A sports car race across the USA in 16 stages, from New York to Los Angeles. You overtake traffic and rivals, dodge the police and have to finish each stage within the time limit. The turbo gives a short burst of speed but overheats the engine; the car can be upgraded at checkpoints.\n\nConversion of the Sega arcade machine for the Plus/4 with 64 KB, one disk, for PAL and NTSC.\n\nCode: TCFS · Graphics: Unreal · Music: Csabo"
+  },
+  "images": {
+    "ss": "images/b8/b85c3f73eeb6410b726b50b101b5959a261a1f3f.png",
+    "sstitle": "images/e3/e3bd7071731de02f6d185a5313a489928aa2baa8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

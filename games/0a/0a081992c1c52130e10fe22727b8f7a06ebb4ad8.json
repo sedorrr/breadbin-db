@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0a081992c1c52130e10fe22727b8f7a06ebb4ad8",
+  "md5": "185a27929066c607672b2e5f58e18f0b",
+  "crc32": "caf65407",
+  "size": 5640,
+  "format": "PRG",
+  "files": [
+    "Crazy Golf (1984)(CBM).prg"
+  ],
+  "title": "Crazy Golf",
+  "year": "1984",
+  "publisher": "Commodore",
+  "developer": "Evan Parton (Mr. Micro)",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Minigolf in der Draufsicht: Auf jeder Bahn stehen Mauern und Hindernisse im Weg. Man wählt Richtung und Stärke des Schlags und versucht, mit möglichst wenigen Schlägen einzulochen.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Evan Parton",
+  "texts": {
+    "de": "Minigolf in der Draufsicht: Auf jeder Bahn stehen Mauern und Hindernisse im Weg. Man wählt Richtung und Stärke des Schlags und versucht, mit möglichst wenigen Schlägen einzulochen.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Evan Parton",
+    "en": "Crazy golf seen from above: walls and obstacles block the way on every hole. You choose the direction and strength of each shot and try to hole the ball in as few strokes as possible.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: Evan Parton"
+  },
+  "images": {
+    "ss": "images/da/da2aced8872419c0fa37fe6473aa35ebaebcea06.png",
+    "sstitle": "images/bc/bc14e526afcc6a37381720e2a73fd51825aa96d4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

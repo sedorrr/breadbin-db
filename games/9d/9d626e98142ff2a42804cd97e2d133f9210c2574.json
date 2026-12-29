@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9d626e98142ff2a42804cd97e2d133f9210c2574",
+  "md5": "222cb480ba0d767cdce32b8bc8a7e423",
+  "crc32": "9f706e8b",
+  "size": 16656,
+  "format": "PRG",
+  "files": [
+    "gdsnake.prg"
+  ],
+  "title": "GDSnake",
+  "year": "2026",
+  "publisher": "GADGET Design",
+  "developer": "Gabesz",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Rundenbasiertes Denkspiel mit einer starren Schlange, die der Schwerkraft folgt. Sie wächst durch Äpfel und kommt so über Kanten bis zum Ausgang. Enthalten sind sechs Übungslevel und 20 Hauptlevel; weitere Levelpakete lassen sich von Diskette laden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Gabesz",
+  "texts": {
+    "de": "Rundenbasiertes Denkspiel mit einer starren Schlange, die der Schwerkraft folgt. Sie wächst durch Äpfel und kommt so über Kanten bis zum Ausgang. Enthalten sind sechs Übungslevel und 20 Hauptlevel; weitere Levelpakete lassen sich von Diskette laden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Gabesz",
+    "en": "A turn-based puzzle game with a rigid snake that is subject to gravity. It grows by eating apples and so gets over ledges to reach the exit. There are six tutorial levels and 20 main levels; further level packs can be loaded from disk.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Gabesz"
+  },
+  "images": {
+    "ss": "images/f6/f67caa242063e30691b02304e65bd1e3ba711ab5.png",
+    "sstitle": "images/ff/ff18c7be489b2b5b658e5a4af082be245be0d696.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

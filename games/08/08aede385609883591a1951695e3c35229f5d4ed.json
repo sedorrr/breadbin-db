@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "08aede385609883591a1951695e3c35229f5d4ed",
+  "md5": "22e36c4c66e7280c50a4815812e3887e",
+  "crc32": "838d2934",
+  "size": 172363,
+  "format": "TAP",
+  "files": [
+    "Coconut Swamp (19xx)(-).tap"
+  ],
+  "title": "Coconut Swamp",
+  "year": "1986",
+  "publisher": "Robtek",
+  "developer": "Robtek",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Affen pflückt man in einem Sumpf möglichst viele Kokosnüsse von den Palmen. Man springt mit den Tasten 1 bis 9 unterschiedlich weit, hütet sich vor den Krokodilen und achtet darauf, dass der Sumpf nicht austrocknet.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm; nur auf Sammlungen erschienen.",
+  "texts": {
+    "de": "Mit einem Affen pflückt man in einem Sumpf möglichst viele Kokosnüsse von den Palmen. Man springt mit den Tasten 1 bis 9 unterschiedlich weit, hütet sich vor den Krokodilen und achtet darauf, dass der Sumpf nicht austrocknet.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm; nur auf Sammlungen erschienen.",
+    "en": "As an ape you pick as many coconuts as possible from the palm trees in a swamp. You jump different distances with the keys 1 to 9, beware of the crocodiles and make sure the swamp does not dry up.\n\nFor the C16 with 16 KB, PAL and NTSC. A BASIC program, only released on compilations."
+  },
+  "images": {
+    "ss": "images/3f/3fa29f05554923746ded53a57c153c93c1fb4b14.png",
+    "sstitle": "images/92/929fe6db85e8ad133d1e243ef1f80a8776e0a786.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

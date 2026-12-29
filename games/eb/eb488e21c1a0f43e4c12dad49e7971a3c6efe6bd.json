@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "eb488e21c1a0f43e4c12dad49e7971a3c6efe6bd",
+  "md5": "87a260abd545d5234bdaf3d3cbdaa0a5",
+  "crc32": "3f59883f",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "lurking_horror.d64"
+  ],
+  "title": "The Lurking Horror",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Dave Lebling",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1987. Während eines Schneesturms sitzt man nachts in der technischen Hochschule G.U.E. Tech an einer Hausarbeit, als der Computer seltsame Texte zeigt. Unter den Gebäuden stößt man auf Gänge und auf etwas Unheimliches, das dort lauert.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Dave Lebling",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1987. Während eines Schneesturms sitzt man nachts in der technischen Hochschule G.U.E. Tech an einer Hausarbeit, als der Computer seltsame Texte zeigt. Unter den Gebäuden stößt man auf Gänge und auf etwas Unheimliches, das dort lauert.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Dave Lebling",
+    "en": "A conversion of Infocom's 1987 text adventure. During a snowstorm you are working on a term paper at night at the technical university G.U.E. Tech when the computer shows strange texts. Beneath the buildings you find tunnels and something sinister lurking there.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Dave Lebling"
+  },
+  "images": {
+    "ss": "images/f5/f5a78d791928c190f8e2bc175bbba3a699f97682.png",
+    "sstitle": "images/a0/a0fdbab01132548b76b5e506546fb1bd99a24d94.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

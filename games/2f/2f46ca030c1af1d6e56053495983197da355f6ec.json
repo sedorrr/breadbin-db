@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2f46ca030c1af1d6e56053495983197da355f6ec",
+  "md5": "cd145a08116564477a980de049f9febf",
+  "crc32": "42964cc5",
+  "size": 35356,
+  "format": "PRG",
+  "files": [
+    "into_the_eagles_nest_deluxe.prg"
+  ],
+  "title": "Into the Eagle's Nest Deluxe",
+  "year": "2023",
+  "publisher": "Legion of Doom",
+  "developer": "Csabo; Original: Pandora",
+  "genres": [
+    "Action / Labyrinth",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Ein einzelner Soldat dringt in eine feindliche Burg ein, die man von oben sieht. In vier Aufträgen befreit er Gefangene und sprengt das Gebäude; Munition, Schlüssel und Verpflegung findet er in den Räumen. Schüsse auf Sprengstoff beenden das Spiel sofort.\n\nErweiterte Umsetzung des Spiels von 1987 für den Plus/4 mit 64 KB, für PAL und NTSC.\n\nCode: Csabo",
+  "texts": {
+    "de": "Ein einzelner Soldat dringt in eine feindliche Burg ein, die man von oben sieht. In vier Aufträgen befreit er Gefangene und sprengt das Gebäude; Munition, Schlüssel und Verpflegung findet er in den Räumen. Schüsse auf Sprengstoff beenden das Spiel sofort.\n\nErweiterte Umsetzung des Spiels von 1987 für den Plus/4 mit 64 KB, für PAL und NTSC.\n\nCode: Csabo",
+    "en": "A lone soldier enters an enemy castle seen from above. In four missions he frees prisoners and blows up the building; he finds ammunition, keys and food in the rooms. Shooting explosives ends the game at once.\n\nExtended conversion of the 1987 game for the Plus/4 with 64 KB, for PAL and NTSC.\n\nCode: Csabo"
+  },
+  "images": {
+    "ss": "images/3d/3d864b803be7ffd8a1ecc429a2cad8022aa1ddb8.png",
+    "sstitle": "images/53/5323ac55e61fa87d4accff8890702c5d77347317.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

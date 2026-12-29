@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "ee0ce6670530876d81b87151a901e37f48038faa",
+  "md5": "6beb599da8ade3280d343033be6cd66b",
+  "crc32": "0f0a805e",
+  "size": 5388,
+  "format": "PRG",
+  "files": [
+    "Ultimate Tron II (1990)(Kosir, Attila)(PD).prg"
+  ],
+  "title": "Ultimate Tron II",
+  "year": "1990",
+  "publisher": "TGMS",
+  "developer": "Attila Tanács; Original: Oliver Stiller (Masters' Design Group)",
+  "genres": [
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Nach den Lichtrennern aus dem Film Tron: Jeder zieht eine Mauer hinter sich her und versucht, den Gegner einzusperren, ohne selbst irgendwo anzustoßen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: TGMS",
+  "texts": {
+    "de": "Nach den Lichtrennern aus dem Film Tron: Jeder zieht eine Mauer hinter sich her und versucht, den Gegner einzusperren, ohne selbst irgendwo anzustoßen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: TGMS",
+    "en": "Based on the light cycles from the film Tron: everyone leaves a wall behind and tries to box in the opponent without crashing.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nConversion: TGMS"
+  },
+  "images": {
+    "sstitle": "images/62/621bf8597871292701a5b9f2d807229cf400fd75.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

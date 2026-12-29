@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "72ad698862a869384bf8016c8b62d38d866928fa",
+  "md5": "e66212bbb83c852f49397f3ac7391a7d",
+  "crc32": "2a06ff15",
+  "size": 15194,
+  "format": "PRG",
+  "files": [
+    "Attack of the Mutant Camels (2007-03-16)(FIRE)(IT)(en)(FW)[enhanced version].prg"
+  ],
+  "title": "Attack of the Mutant Camels",
+  "year": "2007",
+  "publisher": "FIRE",
+  "developer": "Ulrich Hecht; Original: Jeff Minter (Llamasoft)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "US-Ausgabe von Matrix, dem Nachfolger von Gridrunner: Auf einem Gitter bewegt man sein Schiff und schießt auf Ketten von Gegnern, während seitliche Geschütze quer über das Feld feuern.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Der Startlevel ist wählbar.\n\nUmsetzung: Ulrich Hecht · Code: Luca · Grafik: Coyote",
+  "texts": {
+    "de": "US-Ausgabe von Matrix, dem Nachfolger von Gridrunner: Auf einem Gitter bewegt man sein Schiff und schießt auf Ketten von Gegnern, während seitliche Geschütze quer über das Feld feuern.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Der Startlevel ist wählbar.\n\nUmsetzung: Ulrich Hecht · Code: Luca · Grafik: Coyote",
+    "en": "The US edition of Matrix, the sequel to Gridrunner: you move your ship on a grid and shoot at chains of enemies while guns at the edges fire across the field.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. The starting level can be selected.\n\nConversion: Ulrich Hecht · Code: Luca · Graphics: Coyote"
+  },
+  "images": {
+    "ss": "images/02/02a5e364be5ef11b534dfdfc3711d2958e423bed.png",
+    "sstitle": "images/c5/c5bb925b2d9937a6689a789571d494f9477e0162.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

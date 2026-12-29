@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "568feb230f5d2c9542953eb19968d07bb87ea57b",
+  "md5": "29f94bb151e723d14d0c13ac26d148e1",
+  "crc32": "15fe0e43",
+  "size": 29161,
+  "format": "PRG",
+  "files": [
+    "Erik The Viking (1990)(Pigmy)[p].prg"
+  ],
+  "title": "Erik the Viking",
+  "year": "1990",
+  "publisher": "Pigmy",
+  "developer": "Pigmy; Original: Level 9 (Mosaic)",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure mit Bildern nach dem Kinderbuch von Terry Jones: Der Wikinger Erik sucht seine Familie, die von den Hundekämpfern verschleppt wurde. Man rüstet das Schiff aus, segelt über das Meer und gibt Befehle auf Englisch ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.\n\nUmsetzung: Pigmy",
+  "texts": {
+    "de": "Textadventure mit Bildern nach dem Kinderbuch von Terry Jones: Der Wikinger Erik sucht seine Familie, die von den Hundekämpfern verschleppt wurde. Man rüstet das Schiff aus, segelt über das Meer und gibt Befehle auf Englisch ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.\n\nUmsetzung: Pigmy",
+    "en": "A text adventure with pictures based on the children's book by Terry Jones: Erik the Viking looks for his family, carried off by the Dogfighters. You fit out the ship, sail across the sea and type commands in English.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion of the C64 version.\n\nConversion: Pigmy"
+  },
+  "images": {
+    "ss": "images/a4/a43cc09b9bb8bc1a18defcdcba51b37206214921.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5dea26851aa44e94fe9e680e56a4fec4ede4242a",
+  "md5": "b4c1c5d3747df0091601d755ec6f872e",
+  "crc32": "5c865972",
+  "size": 10184,
+  "format": "PRG",
+  "files": [
+    "Bounder (1986)(Gremlin Graphics)[tr it].prg"
+  ],
+  "title": "Bounder",
+  "year": "1986",
+  "publisher": "Gremlin Graphics",
+  "developer": "Gremlin Graphics",
+  "genres": [
+    "Geschicklichkeit",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein Tennisball hüpft von oben gesehen über eine nach unten scrollende Landschaft. Bei jedem Aufprall muss er auf einer Platte landen, sonst stürzt er in die Tiefe; Pfeilplatten geben ihm weite Sprünge, Fragezeichen bringen Überraschungen, und Gegner müssen umgangen werden.\n\nFür den C16 mit 16 KB, PAL-Geräte; erschien dort nur in einer Spielesammlung. Die Datei enthält einen Trainer mit italienischem Text.",
+  "texts": {
+    "de": "Ein Tennisball hüpft von oben gesehen über eine nach unten scrollende Landschaft. Bei jedem Aufprall muss er auf einer Platte landen, sonst stürzt er in die Tiefe; Pfeilplatten geben ihm weite Sprünge, Fragezeichen bringen Überraschungen, und Gegner müssen umgangen werden.\n\nFür den C16 mit 16 KB, PAL-Geräte; erschien dort nur in einer Spielesammlung. Die Datei enthält einen Trainer mit italienischem Text.",
+    "en": "A tennis ball, seen from above, bounces across a landscape scrolling down the screen. With every bounce it has to land on a slab, otherwise it falls into the depths; arrow slabs give it long jumps, question marks hold surprises, and enemies have to be avoided.\n\nFor the C16 with 16 KB, PAL machines, where it was only released in a compilation. The file includes a trainer with Italian text."
+  },
+  "images": {
+    "ss": "images/9e/9e01fd59dccb0794107d67cce84d71aa228623c9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

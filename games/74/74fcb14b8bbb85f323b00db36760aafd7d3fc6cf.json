@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "74fcb14b8bbb85f323b00db36760aafd7d3fc6cf",
+  "md5": "25d98721067020fdbf1692dc7ccb6dff",
+  "crc32": "d708c7f1",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Skyhawk (1986)(Bug-Byte).prg"
+  ],
+  "title": "Skyhawk",
+  "year": "1986",
+  "publisher": "Bug-Byte",
+  "developer": "D. Muir-Rolfe (Bitterne Software); Original: Steve Lee",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung von Falcon Patrol: Mit einem Senkrechtstarter verteidigt man Städte gegen Flugzeuge. Treibstoff und Raketen sind knapp; zum Nachladen landet man auf den Plattformen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nUmsetzung: D. Muir-Rolfe",
+  "texts": {
+    "de": "Umsetzung von Falcon Patrol: Mit einem Senkrechtstarter verteidigt man Städte gegen Flugzeuge. Treibstoff und Raketen sind knapp; zum Nachladen landet man auf den Plattformen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nUmsetzung: D. Muir-Rolfe",
+    "en": "A conversion of Falcon Patrol: you defend towns against aircraft with a vertical take-off jet. Fuel and missiles are scarce; you land on the pads to reload.\n\nFor the C16 with 16 KB, PAL only.\n\nConversion: D. Muir-Rolfe"
+  },
+  "images": {
+    "ss": "images/5b/5b28178e4b0c88754ce771c4bece3f1e950f1465.png",
+    "sstitle": "images/6a/6a24ab969f10a09570897145501876ac4e17be0b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b4deb290215f3186b17c49fcecc34c646e289262",
+  "md5": "dcc06892120c2d6c1cf70374e332eae0",
+  "crc32": "77864af5",
+  "size": 10441,
+  "format": "PRG",
+  "files": [
+    "Alpha Jet (1986)(Valentine Soft)(DE)(en).prg"
+  ],
+  "title": "Alpha Jet",
+  "year": "1986",
+  "publisher": "Valentine Soft",
+  "developer": "Michael Sandrock, Andreas Biewer",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Instrumentenflug mit einem Alpha Jet: Man startet, beobachtet Höhe, Geschwindigkeit und Sinkrate, bedient Klappen und Fahrwerk und landet nach den Anzeigen.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm mit deutschen Texten.\n\nCode: Michael Sandrock, Andreas Biewer",
+  "texts": {
+    "de": "Instrumentenflug mit einem Alpha Jet: Man startet, beobachtet Höhe, Geschwindigkeit und Sinkrate, bedient Klappen und Fahrwerk und landet nach den Anzeigen.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm mit deutschen Texten.\n\nCode: Michael Sandrock, Andreas Biewer",
+    "en": "Instrument flying in an Alpha Jet: you take off, watch altitude, speed and rate of descent, operate flaps and landing gear and land by the instruments.\n\nFor the C16 with 16 KB, PAL and NTSC. A BASIC program with German text.\n\nCode: Michael Sandrock, Andreas Biewer"
+  },
+  "images": {
+    "ss": "images/41/41ef565770df7d684071f407b3d045ef1df9bc5a.png",
+    "sstitle": "images/bb/bbf5ff05ff65c8dcd27b674be3e6d154822d0fc3.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

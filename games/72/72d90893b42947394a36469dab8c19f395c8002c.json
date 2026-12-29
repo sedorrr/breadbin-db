@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "72d90893b42947394a36469dab8c19f395c8002c",
+  "md5": "d17d9b41e5b4ac466611c6e63003fc02",
+  "crc32": "246665ea",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "moonmist.d64"
+  ],
+  "title": "Moonmist",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Stu Galley, Jim Lawrence",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1986. In einem Schloss in Cornwall soll es spuken, und eine Freundin bittet um Hilfe. Man klärt auf, wer hinter dem Gespenst steckt, und findet einen versteckten Schatz. Es gibt vier Varianten der Geschichte; welche man spielt, hängt von der Lieblingsfarbe ab, die man am Anfang nennt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Stu Galley, Jim Lawrence",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1986. In einem Schloss in Cornwall soll es spuken, und eine Freundin bittet um Hilfe. Man klärt auf, wer hinter dem Gespenst steckt, und findet einen versteckten Schatz. Es gibt vier Varianten der Geschichte; welche man spielt, hängt von der Lieblingsfarbe ab, die man am Anfang nennt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Stu Galley, Jim Lawrence",
+    "en": "A conversion of Infocom's 1986 text adventure. A castle in Cornwall is said to be haunted, and a friend asks for your help. You find out who is behind the ghost and discover a hidden treasure. There are four variations of the story; which one you play depends on the favourite colour you name at the start.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Stu Galley, Jim Lawrence"
+  },
+  "images": {
+    "ss": "images/3f/3fa8c40f1c61b12677c8ed29de998f930d53ab10.png",
+    "sstitle": "images/e7/e789847e4cdfac1a8cf5b147af28d28211ef4a5f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

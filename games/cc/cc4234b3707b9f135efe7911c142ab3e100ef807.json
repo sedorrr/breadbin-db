@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "cc4234b3707b9f135efe7911c142ab3e100ef807",
+  "md5": "25fbee2221023fc17a60b8d24697eeb2",
+  "crc32": "e40fd12b",
+  "size": 12320,
+  "format": "PRG",
+  "files": [
+    "Harvey Headbanger (1986)(Firebird).prg"
+  ],
+  "title": "Harvey Headbanger",
+  "year": "1986",
+  "publisher": "Firebird",
+  "developer": "Kevin A. Moughtin; Original: Richard Hughes",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Zwei Figuren schwingen sich über eine Fläche aus Feldern und färben sie in ihrer Farbe ein. Wer den Gegner einkreist oder mit dem Kopf rammt, gewinnt die Oberhand; gespielt wird gegen den Rechner oder zu zweit.\n\nFür den C16 mit 16 KB, nur PAL. Umsetzung des Spiels von Richard Hughes für den Amstrad CPC.\n\nCode: Kevin A. Moughtin",
+  "texts": {
+    "de": "Zwei Figuren schwingen sich über eine Fläche aus Feldern und färben sie in ihrer Farbe ein. Wer den Gegner einkreist oder mit dem Kopf rammt, gewinnt die Oberhand; gespielt wird gegen den Rechner oder zu zweit.\n\nFür den C16 mit 16 KB, nur PAL. Umsetzung des Spiels von Richard Hughes für den Amstrad CPC.\n\nCode: Kevin A. Moughtin",
+    "en": "Two characters swing across a board of tiles and turn them to their own colour. Surrounding or headbutting the opponent gives you the upper hand; you play against the computer or a second player.\n\nFor the C16 with 16 KB, PAL only. Conversion of Richard Hughes' Amstrad CPC game.\n\nCode: Kevin A. Moughtin"
+  },
+  "images": {
+    "ss": "images/e3/e340b0aa5006e052f9a7ebd187799c709b0901bf.png",
+    "sstitle": "images/c7/c73e6cc4045026c4a0f9f156dc3a12a3f47cf2ec.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

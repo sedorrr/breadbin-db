@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "68e8a1775abdc2ff5139e31cd3a9090927fab3e6",
+  "md5": "0aaf0d834423b0921beefe2c76c2bfab",
+  "crc32": "c786a5e9",
+  "size": 8733,
+  "format": "PRG",
+  "files": [
+    "Convoy (1987)(Colossus-Soft).prg"
+  ],
+  "title": "Convoy",
+  "year": "1987",
+  "publisher": "Tronic-Verlag",
+  "developer": "Colossus-Soft",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Kriegsschiff am unteren Bildrand feuert man auf die Schiffe eines Geleitzugs, die vor der Küste vorbeiziehen, und weicht ihren Geschossen aus.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“.\n\nCode: Colossus-Soft",
+  "texts": {
+    "de": "Mit einem Kriegsschiff am unteren Bildrand feuert man auf die Schiffe eines Geleitzugs, die vor der Küste vorbeiziehen, und weicht ihren Geschossen aus.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“.\n\nCode: Colossus-Soft",
+    "en": "From a warship at the bottom of the screen you fire at the ships of a convoy passing off the coast and dodge their shots.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the German magazine “Compute mit”.\n\nCode: Colossus-Soft"
+  },
+  "images": {
+    "ss": "images/b3/b3bd3d2097c148f21b5caed2f6000425ecb6ce71.png",
+    "sstitle": "images/75/75c2f1284cc4dd402725545956378203684560de.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

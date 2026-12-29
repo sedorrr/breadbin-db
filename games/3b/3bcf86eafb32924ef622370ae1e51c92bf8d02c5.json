@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3bcf86eafb32924ef622370ae1e51c92bf8d02c5",
+  "md5": "5cb373726938fba1034b30156450270e",
+  "crc32": "9520bd80",
+  "size": 18516,
+  "format": "PRG",
+  "files": [
+    "Sun Star (1987)(CRL Group)[cr Bitsoft].prg"
+  ],
+  "title": "Sun Star",
+  "year": "1987",
+  "publisher": "CRL Group",
+  "developer": "Gregory Seniuta",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Man fliegt in räumlicher Darstellung über ein Gitter im All, sammelt Energiekristalle ein und weicht Gegnern aus, bis genug Energie für das Tor zum nächsten Sektor da ist.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Gregory Seniuta",
+  "texts": {
+    "de": "Man fliegt in räumlicher Darstellung über ein Gitter im All, sammelt Energiekristalle ein und weicht Gegnern aus, bis genug Energie für das Tor zum nächsten Sektor da ist.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Gregory Seniuta",
+    "en": "You fly over a grid in space shown in perspective, collect energy crystals and avoid enemies until there is enough energy for the gate to the next sector.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Gregory Seniuta"
+  },
+  "images": {
+    "ss": "images/0d/0dcb2d2551ab2d87158af9a4fb1a919bbea3e4fc.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

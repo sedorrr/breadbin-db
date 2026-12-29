@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "6f731c37457a00c2ef0f6627fdbce25c9c8b70b3",
+  "md5": "7bb9a11d8981ba18a6e2181a2a6dce2c",
+  "crc32": "2450c7df",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "laser_squad.d64"
+  ],
+  "title": "Laser Squad",
+  "year": "1991",
+  "publisher": "TGMS",
+  "developer": "TGMS (Umsetzung); Original: Julian Gollop",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Rundenbasiertes Taktikspiel: Man rüstet einen kleinen Trupp mit Waffen aus und führt ihn Zug um Zug durch eine von oben gezeigte Karte. Jede Bewegung und jeder Schuss kostet Aktionspunkte; Gegner sieht man erst, wenn sie im Blickfeld eines Soldaten stehen.\n\nUmsetzung der C64-Fassung für PAL-Geräte mit 64 KB. Die Diskette enthält fünf Einsätze, darunter „Cyber Hordes“ und „Paradise Valley“ aus der Erweiterung des Originals.",
+  "texts": {
+    "de": "Rundenbasiertes Taktikspiel: Man rüstet einen kleinen Trupp mit Waffen aus und führt ihn Zug um Zug durch eine von oben gezeigte Karte. Jede Bewegung und jeder Schuss kostet Aktionspunkte; Gegner sieht man erst, wenn sie im Blickfeld eines Soldaten stehen.\n\nUmsetzung der C64-Fassung für PAL-Geräte mit 64 KB. Die Diskette enthält fünf Einsätze, darunter „Cyber Hordes“ und „Paradise Valley“ aus der Erweiterung des Originals.",
+    "en": "A turn-based tactics game: you equip a small squad with weapons and lead it turn by turn across a map seen from above. Every move and every shot costs action points; enemies are only visible when they are in a soldier's line of sight.\n\nConversion of the C64 version for PAL machines with 64 KB. The disk contains five missions, including \"Cyber Hordes\" and \"Paradise Valley\" from the original's expansion kit."
+  },
+  "images": {
+    "sstitle": "images/34/34916ed488cc3af786c12783a5f3beda341c3716.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

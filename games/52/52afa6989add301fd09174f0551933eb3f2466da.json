@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "52afa6989add301fd09174f0551933eb3f2466da",
+  "md5": "9ff9af752a2c9e110de2eabeb43190e2",
+  "crc32": "29ebae16",
+  "size": 21992,
+  "format": "PRG",
+  "files": [
+    "Admiral (1987-08)(Compute Mit)(DE)[h KLC].prg"
+  ],
+  "title": "Admiral",
+  "year": "1987",
+  "publisher": "Tronic-Verlag",
+  "developer": "Hamaro Games",
+  "genres": [
+    "Action",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Auf einer Seekarte führt man eine kleine Flotte zwischen Inseln und feindlichen Schiffen hindurch. Kommt es zum Gefecht, wechselt das Bild auf das Deck, und man richtet die Kanonen auf die Festung oder das gegnerische Schiff.\n\nBraucht 32 KB Speicher, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Die PRG-Datei startet nach dem Laden mit SYS 4032.\n\nCode: Hamaro Games",
+  "texts": {
+    "de": "Auf einer Seekarte führt man eine kleine Flotte zwischen Inseln und feindlichen Schiffen hindurch. Kommt es zum Gefecht, wechselt das Bild auf das Deck, und man richtet die Kanonen auf die Festung oder das gegnerische Schiff.\n\nBraucht 32 KB Speicher, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Die PRG-Datei startet nach dem Laden mit SYS 4032.\n\nCode: Hamaro Games",
+    "en": "On a sea chart you lead a small fleet past islands and enemy ships. When a battle begins the view switches to the deck and you aim the cannons at the fortress or the enemy ship.\n\nNeeds 32 KB of memory, PAL and NTSC. A type-in program from the German magazine “Compute mit”. The PRG file is started with SYS 4032 after loading.\n\nCode: Hamaro Games"
+  },
+  "images": {
+    "ss": "images/86/86bb5c3fc9b0ca5f29a0bcdde4d9a00f99867dcc.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

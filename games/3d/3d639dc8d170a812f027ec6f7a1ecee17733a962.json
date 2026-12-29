@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3d639dc8d170a812f027ec6f7a1ecee17733a962",
+  "md5": "fdba115eeb02dddedb60717fdb88840c",
+  "crc32": "afd39e14",
+  "size": 166217,
+  "format": "TAP",
+  "files": [
+    "Solitaire (19xx)(-).tap"
+  ],
+  "title": "Solitaire",
+  "year": "1987",
+  "publisher": "Tronic-Verlag",
+  "developer": "Ingo Becker",
+  "genres": [
+    "Brettspiele",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Das Steckspiel für eine Person: Man überspringt mit einem Stein einen anderen, der dann vom Brett kommt, bis möglichst nur noch einer übrig ist. Schräge Sprünge sind nicht erlaubt.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“.\n\nCode: Ingo Becker",
+  "texts": {
+    "de": "Das Steckspiel für eine Person: Man überspringt mit einem Stein einen anderen, der dann vom Brett kommt, bis möglichst nur noch einer übrig ist. Schräge Sprünge sind nicht erlaubt.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“.\n\nCode: Ingo Becker",
+    "en": "The peg game for one person: you jump one peg over another, which is then removed, until ideally only one is left. Diagonal jumps are not allowed.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the German magazine “Compute mit”.\n\nCode: Ingo Becker"
+  },
+  "images": {
+    "ss": "images/74/7458e579936fa6a82d7683a3f587def6f9773f4c.png",
+    "sstitle": "images/58/58f94905bc37a9a03c00bf55eee1c8aa495edcff.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

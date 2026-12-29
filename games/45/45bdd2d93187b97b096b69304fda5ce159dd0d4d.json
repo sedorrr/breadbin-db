@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "45bdd2d93187b97b096b69304fda5ce159dd0d4d",
+  "md5": "142bc7d83d55e82061ddbbd0a2fb399d",
+  "crc32": "8ca54ce2",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Alfred (1987-11)(Compute Mit)(DE).d64"
+  ],
+  "title": "Alfred",
+  "year": "1987",
+  "publisher": "Tronic-Verlag",
+  "developer": "Bernd Wiedle",
+  "genres": [
+    "Plattform"
+  ],
+  "synopsis": "Plattformspiel, in dem man Alfred über Stufen und Absätze zum Ziel des jeweiligen Bildes führt und dabei Hindernissen ausweicht.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Programm zum Abtippen aus der Zeitschrift „Compute mit“.\n\nCode: Bernd Wiedle",
+  "texts": {
+    "de": "Plattformspiel, in dem man Alfred über Stufen und Absätze zum Ziel des jeweiligen Bildes führt und dabei Hindernissen ausweicht.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Programm zum Abtippen aus der Zeitschrift „Compute mit“.\n\nCode: Bernd Wiedle",
+    "en": "A platform game in which you guide Alfred over steps and ledges to the goal of each screen while avoiding obstacles.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. A type-in program from the German magazine “Compute mit”.\n\nCode: Bernd Wiedle"
+  },
+  "images": {
+    "sstitle": "images/95/9592de5a82d29590da9bcb57838b9fe0350805c6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

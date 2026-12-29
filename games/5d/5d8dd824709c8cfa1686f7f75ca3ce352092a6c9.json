@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5d8dd824709c8cfa1686f7f75ca3ce352092a6c9",
+  "md5": "7829af5e0ccb8078e6732897dd8dc4e6",
+  "crc32": "9e655776",
+  "size": 13089,
+  "format": "PRG",
+  "files": [
+    "Gridrunner (1989)(Muffbusters)[p].prg"
+  ],
+  "title": "Gridrunner",
+  "year": "1989",
+  "publisher": "Muffbusters",
+  "developer": "Mucsi; Original: Jeff Minter (Llamasoft)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem Gitter bewegt man sein Schiff und schießt auf lange Droidenketten, die sich nach unten schlängeln. Seitliche Geschütze feuern quer über das Feld und hinterlassen Kapseln, die zu Bomben werden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Nur mit Tastatur spielbar; F1 ändert den Startlevel.\n\nUmsetzung: Mucsi",
+  "texts": {
+    "de": "Auf einem Gitter bewegt man sein Schiff und schießt auf lange Droidenketten, die sich nach unten schlängeln. Seitliche Geschütze feuern quer über das Feld und hinterlassen Kapseln, die zu Bomben werden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Nur mit Tastatur spielbar; F1 ändert den Startlevel.\n\nUmsetzung: Mucsi",
+    "en": "You move your ship on a grid and shoot at long chains of droids winding their way down. Guns at the edges fire across the field and leave pods that turn into bombs.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Keyboard only; F1 changes the starting level.\n\nConversion: Mucsi"
+  },
+  "images": {
+    "ss": "images/d2/d23ebf21f5aeecc120b529ac598218c50fee6ac7.png",
+    "sstitle": "images/be/be58d21f61cc844fb1a5111cdb43ad31e18f6ac6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

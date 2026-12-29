@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b6a7cba3bac4861322c4cd4d2d861295bbb1e867",
+  "md5": "425d3b7a0bfa5999d915a7be34e1f790",
+  "crc32": "d664aa8c",
+  "size": 18423,
+  "format": "PRG",
+  "files": [
+    "ponk_reload_2026.prg"
+  ],
+  "title": "Ponk Reload 2026",
+  "year": "2026",
+  "developer": "Proky",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Neufassung des Denkspiels „Ponk“ von 1995: Auf ein Spielfeld werden Steine mit Symbolen in verschiedenen Farben so gelegt, dass sie zu ihren Nachbarn passen. Eine Uhr läuft mit.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Mit Tastatur, Joystick oder Maus spielbar.\n\nCode: Proky, TLC",
+  "texts": {
+    "de": "Neufassung des Denkspiels „Ponk“ von 1995: Auf ein Spielfeld werden Steine mit Symbolen in verschiedenen Farben so gelegt, dass sie zu ihren Nachbarn passen. Eine Uhr läuft mit.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Mit Tastatur, Joystick oder Maus spielbar.\n\nCode: Proky, TLC",
+    "en": "A remake of the 1995 puzzle game “Ponk”: tiles with symbols in various colours are placed on a board so that they match their neighbours. A clock is running.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Playable with keyboard, joystick or mouse.\n\nCode: Proky, TLC"
+  },
+  "images": {
+    "ss": "images/33/337a2afd177648bff32e5cd3acf093e20cb14057.png",
+    "sstitle": "images/77/77f5b05902883b9a401d5c51b38072dd9c088240.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

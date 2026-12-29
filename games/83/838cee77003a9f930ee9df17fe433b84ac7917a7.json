@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "838cee77003a9f930ee9df17fe433b84ac7917a7",
+  "md5": "c8a3fabb5f4380e4d24420b6feddecd8",
+  "crc32": "dda6d7a5",
+  "size": 12288,
+  "format": "PRG",
+  "files": [
+    "Wimbledon (1986)(Gremlin Graphics).prg"
+  ],
+  "title": "A Centenary of Wimbledon",
+  "year": "1986",
+  "publisher": "Gremlin Graphics",
+  "developer": "Jason Perkins, Robert J. Toone",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Tennis für eine oder zwei Personen: Man läuft auf dem Platz zum Ball, schlägt auf und spielt nach den üblichen Regeln um Spiele und Sätze.\n\nFür den C16 mit 16 KB, PAL und NTSC. Meist kurz Wimbledon genannt.\n\nCode: Jason Perkins · Entwurf: Robert J. Toone · Grafik: Terry Lloyd",
+  "texts": {
+    "de": "Tennis für eine oder zwei Personen: Man läuft auf dem Platz zum Ball, schlägt auf und spielt nach den üblichen Regeln um Spiele und Sätze.\n\nFür den C16 mit 16 KB, PAL und NTSC. Meist kurz Wimbledon genannt.\n\nCode: Jason Perkins · Entwurf: Robert J. Toone · Grafik: Terry Lloyd",
+    "en": "Tennis for one or two players: you run to the ball on the court, serve and play for games and sets by the usual rules.\n\nFor the C16 with 16 KB, PAL and NTSC. Usually just called Wimbledon.\n\nCode: Jason Perkins · Design: Robert J. Toone · Graphics: Terry Lloyd"
+  },
+  "images": {
+    "ss": "images/4d/4d8dbafa7668881643c57f3afc5665f31d08a715.png",
+    "sstitle": "images/c6/c674360de2e45bdb4ad3d214ff86af444fc734c3.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

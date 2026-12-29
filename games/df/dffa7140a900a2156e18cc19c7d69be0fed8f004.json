@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "dffa7140a900a2156e18cc19c7d69be0fed8f004",
+  "md5": "f7f7b9e76361e667a367bb1aad7be47f",
+  "crc32": "cfa2c1d5",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Kane (1986)(Mastertronic)[SYS15868].prg"
+  ],
+  "title": "Kane",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Mastertronic",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Als Sheriff will man Frieden mit den Indianern schließen und besteht dazu mehrere Aufgaben im Wilden Westen: Zuerst schießt man mit Pfeil und Bogen Vögel, danach folgen ein Ritt und Schießereien in der Stadt.\n\nFür den C16 mit 16 KB, nur PAL.",
+  "texts": {
+    "de": "Als Sheriff will man Frieden mit den Indianern schließen und besteht dazu mehrere Aufgaben im Wilden Westen: Zuerst schießt man mit Pfeil und Bogen Vögel, danach folgen ein Ritt und Schießereien in der Stadt.\n\nFür den C16 mit 16 KB, nur PAL.",
+    "en": "As sheriff you want to make peace with the Indians and have to complete several tasks in the Wild West: first you shoot birds with bow and arrow, then follow a ride and shoot-outs in town.\n\nFor the C16 with 16 KB, PAL only."
+  },
+  "images": {
+    "ss": "images/28/28ece45b8957d930774f8338e22fbb49b6457b9e.png",
+    "sstitle": "images/a7/a7a8e57cee46fa5e10aaea36aff63cb02029f557.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

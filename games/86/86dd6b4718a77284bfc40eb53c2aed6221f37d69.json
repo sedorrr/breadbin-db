@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "86dd6b4718a77284bfc40eb53c2aed6221f37d69",
+  "md5": "61c7cabd29adef970158d9100ffe2650",
+  "crc32": "99c30eac",
+  "size": 11541,
+  "format": "PRG",
+  "files": [
+    "Paratroopers (1989)(Muffbusters)(Plus4)[p].prg"
+  ],
+  "title": "Paratroopers",
+  "year": "1992",
+  "publisher": "Fine Young Cannibals",
+  "developer": "Ratt; Original: Rabbit Software",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Geschütz am Boden schießt man auf Hubschrauber und abspringende Fallschirmjäger. Landen zu viele, ist das Geschütz verloren.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Ratt",
+  "texts": {
+    "de": "Mit einem Geschütz am Boden schießt man auf Hubschrauber und abspringende Fallschirmjäger. Landen zu viele, ist das Geschütz verloren.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Ratt",
+    "en": "With a gun on the ground you shoot at helicopters and paratroopers. If too many land, the gun is lost.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nConversion: Ratt"
+  },
+  "images": {
+    "sstitle": "images/fb/fbb28f17d2beb3fb8860af5df778b3d5a4583eea.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

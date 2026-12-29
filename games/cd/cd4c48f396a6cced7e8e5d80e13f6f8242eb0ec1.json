@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "cd4c48f396a6cced7e8e5d80e13f6f8242eb0ec1",
+  "md5": "f38fb55af90d0a141c80d909e40f1994",
+  "crc32": "136b02f1",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "warlock_der_ketzer.d64"
+  ],
+  "title": "Warlock: Der Ketzer",
+  "year": "2026",
+  "publisher": "Haplo",
+  "developer": "Haplo",
+  "genres": [
+    "Shooter",
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Als Zauberer kämpft man sich aus der Ich-Sicht durch 25 Level. Fünf Waffen stehen nach und nach zur Wahl, Schlüssel und Hebel öffnen den Weg, und ein Code setzt das Spiel später fort.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. 1 bis 5 wählt die Waffe, R startet den Level neu.\n\nCode: Haplo · Musik: Csabo · Grafik: Marukpa",
+  "texts": {
+    "de": "Als Zauberer kämpft man sich aus der Ich-Sicht durch 25 Level. Fünf Waffen stehen nach und nach zur Wahl, Schlüssel und Hebel öffnen den Weg, und ein Code setzt das Spiel später fort.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. 1 bis 5 wählt die Waffe, R startet den Level neu.\n\nCode: Haplo · Musik: Csabo · Grafik: Marukpa",
+    "en": "As a warlock you fight your way through 25 levels in first-person view. Five weapons become available over time, keys and levers open the way, and a code lets you continue later.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. 1 to 5 select the weapon, R restarts the level.\n\nCode: Haplo · Music: Csabo · Graphics: Marukpa"
+  },
+  "images": {
+    "sstitle": "images/7f/7fc88e14ad4a10f2e695a81f9c662a643544be1b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

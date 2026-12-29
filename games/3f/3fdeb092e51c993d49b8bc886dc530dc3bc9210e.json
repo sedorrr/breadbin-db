@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3fdeb092e51c993d49b8bc886dc530dc3bc9210e",
+  "md5": "b3680284867a3349a0df50e59c963a32",
+  "crc32": "8771ad0f",
+  "size": 47098,
+  "format": "PRG",
+  "files": [
+    "sky_fuse.prg"
+  ],
+  "title": "Sky Fuse",
+  "year": "2026",
+  "publisher": "Ian McDowell (boghead)",
+  "developer": "Ian McDowell",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach dem Vorbild von Bomb Jack: Man springt und gleitet zwischen Plattformen und sammelt in jeder Runde 24 Bomben ein; brennende bringen mehr Punkte. Eine P-Kugel macht die Gegner für kurze Zeit angreifbar.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Version 5 vom 22. November 2026.",
+  "texts": {
+    "de": "Spiel nach dem Vorbild von Bomb Jack: Man springt und gleitet zwischen Plattformen und sammelt in jeder Runde 24 Bomben ein; brennende bringen mehr Punkte. Eine P-Kugel macht die Gegner für kurze Zeit angreifbar.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Version 5 vom 22. November 2026.",
+    "en": "A game modelled on Bomb Jack: you jump and glide between platforms and collect 24 bombs per round; lit ones score more. A P orb makes the enemies vulnerable for a short time.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Version 5 of 22 November 2026."
+  },
+  "images": {
+    "ss": "images/a8/a89be9d7d1b448b8db929beed37b5e1e09e77395.png",
+    "sstitle": "images/88/88c8b25aae708c9bb36f745799c53a64a3eb7082.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

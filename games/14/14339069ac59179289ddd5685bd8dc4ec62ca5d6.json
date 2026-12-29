@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "14339069ac59179289ddd5685bd8dc4ec62ca5d6",
+  "md5": "10a6ff9ef9606010480c17f4639f9e4f",
+  "crc32": "2567ce0a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "plague_on_the_discovery.d64"
+  ],
+  "title": "Plague on the Discovery",
+  "year": "2026",
+  "publisher": "The BDB Project",
+  "developer": "Gianluca Girelli, Garry Francis; Original: Bonaventura Di Bello",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure im Weltraum: Das vermisste Forschungsschiff Discovery treibt beim Asteroidengürtel. Kaum ist man an Bord, eröffnen Sicherheitsroboter das Feuer. Aus dem Versteck im Hangar heraus versucht man herauszufinden, was geschehen ist.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Erweiterte englische Fassung des italienischen „Morgan Tyler: Star Plague“. Läuft mit dem Interpreter Ozmoo.\n\nText: Gianluca Girelli, Garry Francis",
+  "texts": {
+    "de": "Textadventure im Weltraum: Das vermisste Forschungsschiff Discovery treibt beim Asteroidengürtel. Kaum ist man an Bord, eröffnen Sicherheitsroboter das Feuer. Aus dem Versteck im Hangar heraus versucht man herauszufinden, was geschehen ist.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Erweiterte englische Fassung des italienischen „Morgan Tyler: Star Plague“. Läuft mit dem Interpreter Ozmoo.\n\nText: Gianluca Girelli, Garry Francis",
+    "en": "A text adventure in space: the missing exploration ship Discovery is drifting near the asteroid belt. As soon as you are on board, security droids open fire. From your hiding place in the docking bay you try to find out what has happened.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. An expanded English version of the Italian “Morgan Tyler: Star Plague”. Runs with the Ozmoo interpreter.\n\nText: Gianluca Girelli, Garry Francis"
+  },
+  "images": {
+    "ss": "images/dc/dc0ad56a11ba28e51d1360981dddc714cb434484.png",
+    "sstitle": "images/d8/d8b96f62ecadc4202eff0622c71ab92c67a48903.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

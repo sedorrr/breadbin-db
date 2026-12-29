@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2449678aa333379c3630c46703430011f3ac2490",
+  "md5": "746caeb624d94fb5c43c2eae53a9b6c1",
+  "crc32": "4d1fb289",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "infocom_sampler_1.d64"
+  ],
+  "title": "Infocom Sampler #1",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Infocom",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung der Infocom-Probediskette von 1985. Sie enthält eine Einführung, kurze Ausschnitte aus den Textadventures „Zork I“, „Infidel“ und „Planetfall“ und den Mitschnitt einer Spielsitzung aus „The Witness“. Den Ausschnitt wählt man in einem Menü.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Infocom",
+  "texts": {
+    "de": "Umsetzung der Infocom-Probediskette von 1985. Sie enthält eine Einführung, kurze Ausschnitte aus den Textadventures „Zork I“, „Infidel“ und „Planetfall“ und den Mitschnitt einer Spielsitzung aus „The Witness“. Den Ausschnitt wählt man in einem Menü.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Infocom",
+    "en": "A conversion of Infocom's 1985 sampler disk. It contains a tutorial, short excerpts from the text adventures “Zork I”, “Infidel” and “Planetfall”, and a transcript of a session of “The Witness”. You choose the excerpt from a menu.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Infocom"
+  },
+  "images": {
+    "ss": "images/ce/ced2920261e9a269633b95e43e57cdbd5dd529d8.png",
+    "sstitle": "images/ad/adf0ec466eba0bd732a64a8294d9c63829ad73a0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "48916f1d23813a184c1598d8f44cc9cf9300b7fc",
+  "md5": "a93501f31d601d2a9bbde307bf842c2d",
+  "crc32": "c7ffd60a",
+  "size": 287228,
+  "format": "TAP",
+  "files": [
+    "Airwolf 2 (1987)(Elite)(GB).tap"
+  ],
+  "title": "Airwolf II",
+  "year": "1987",
+  "publisher": "Elite Systems",
+  "developer": "Kevin M. Lawrence",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Mit dem Hubschrauber Airwolf fliegt man durch waagerecht scrollende Abschnitte und schießt auf anfliegende Gegner. Über die Leiste am unteren Rand schaltet man Verbesserungen frei: Smart, Zoom, Laser, Doppelschuss und Schild.\n\nFür den C16 mit 16 KB, nur PAL. Zuerst auf der Sammlung „Best of Elite Vol. 2“ erschienen, später einzeln bei Encore.\n\nCode: Kevin M. Lawrence",
+  "texts": {
+    "de": "Mit dem Hubschrauber Airwolf fliegt man durch waagerecht scrollende Abschnitte und schießt auf anfliegende Gegner. Über die Leiste am unteren Rand schaltet man Verbesserungen frei: Smart, Zoom, Laser, Doppelschuss und Schild.\n\nFür den C16 mit 16 KB, nur PAL. Zuerst auf der Sammlung „Best of Elite Vol. 2“ erschienen, später einzeln bei Encore.\n\nCode: Kevin M. Lawrence",
+    "en": "Flying the helicopter Airwolf, you travel through horizontally scrolling sections and shoot at approaching enemies. The bar at the bottom unlocks upgrades: Smart, Zoom, Lasers, Double and Shield.\n\nFor the C16 with 16 KB, PAL only. First released on the compilation “Best of Elite Vol. 2”, later on its own by Encore.\n\nCode: Kevin M. Lawrence"
+  },
+  "images": {
+    "ss": "images/6e/6e5f6b1560d7e0a302b1b66e8b27fb1a9d50d220.png",
+    "sstitle": "images/64/64168cb07fea53f5eae4c386e7c01a84dfe37bec.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

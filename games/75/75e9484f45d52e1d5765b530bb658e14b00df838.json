@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "75e9484f45d52e1d5765b530bb658e14b00df838",
+  "md5": "6c120dcbbe32b090f5c22b347a9735b9",
+  "crc32": "a19aa5b7",
+  "size": 147711,
+  "format": "TAP",
+  "files": [
+    "Ghost Town (1985)(Kingsoft).tap"
+  ],
+  "title": "Ghost Town",
+  "year": "1985",
+  "publisher": "Kingsoft",
+  "developer": "Udo Gertz",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "In einer Geisterstadt sucht man einen Schatz und muss den Zauberer Belegro besiegen. Man läuft durch 19 Räume, sammelt Gegenstände und muss herausfinden, wo sie weiterhelfen; viele falsche Schritte enden tödlich.\n\nFür den C16 mit 16 KB, PAL-Geräte. Deutsch bei Kingsoft, englisch bei Anirog erschienen; hier eine Kassettenfassung mit englischen Texten.\n\nCode: Udo Gertz · Entwurf: Peter Hartmann",
+  "texts": {
+    "de": "In einer Geisterstadt sucht man einen Schatz und muss den Zauberer Belegro besiegen. Man läuft durch 19 Räume, sammelt Gegenstände und muss herausfinden, wo sie weiterhelfen; viele falsche Schritte enden tödlich.\n\nFür den C16 mit 16 KB, PAL-Geräte. Deutsch bei Kingsoft, englisch bei Anirog erschienen; hier eine Kassettenfassung mit englischen Texten.\n\nCode: Udo Gertz · Entwurf: Peter Hartmann",
+    "en": "In a ghost town you look for a treasure and have to defeat the wizard Belegro. You walk through 19 rooms, collect items and have to find out where they help; many wrong steps are fatal.\n\nFor the C16 with 16 KB, PAL machines. Released in German by Kingsoft and in English by Anirog; this is a cassette version with English texts.\n\nCode: Udo Gertz · Design: Peter Hartmann"
+  },
+  "images": {
+    "ss": "images/7d/7df417e7e827fe8797b6c30ea6521769dcaedb8c.png",
+    "sstitle": "images/6d/6dff6eb469a573030f10bc6a0ea3768c1a184044.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

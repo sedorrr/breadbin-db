@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "0b37906609fe08c09a90151dbe880c602b847782",
+  "md5": "f43a03be5f08fee368ad20e4e277e607",
+  "crc32": "823c40b1",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "moria8.d64"
+  ],
+  "title": "Moria8",
+  "year": "2026",
+  "publisher": "Chad Gibbons",
+  "developer": "Chad Gibbons",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Rollenspiels The Dungeons of Moria: Man erschafft eine Figur, kauft in der Stadt Ausrüstung und steigt in die Verliese hinab, wo man rundenweise kämpft, Schätze findet und am Ende den Balrog besiegen soll.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Hier Version 2.0.0 als Diskette und als Modul.\n\nCode: Chad Gibbons",
+  "texts": {
+    "de": "Umsetzung des Rollenspiels The Dungeons of Moria: Man erschafft eine Figur, kauft in der Stadt Ausrüstung und steigt in die Verliese hinab, wo man rundenweise kämpft, Schätze findet und am Ende den Balrog besiegen soll.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Hier Version 2.0.0 als Diskette und als Modul.\n\nCode: Chad Gibbons",
+    "en": "A version of the role-playing game The Dungeons of Moria: you create a character, buy equipment in town and descend into the dungeons, where you fight in turns, find treasure and finally have to defeat the Balrog.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. This is version 2.0.0, as a disk and as a cartridge.\n\nCode: Chad Gibbons"
+  },
+  "images": {
+    "sstitle": "images/69/690206f0ea5d6bbde1d93fc959353ca9d963a293.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

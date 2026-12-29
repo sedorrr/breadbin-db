@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "34806a42805f28c007656abb558cdf9d33a11a90",
+  "md5": "02bc82b36cbd8d7381b10dae1ebd3a97",
+  "crc32": "b5fa6ae9",
+  "size": 46790,
+  "format": "PRG",
+  "files": [
+    "Demonok Birodalma (1989)(Novotrade)(hu)[cr DDT][t +1 DDT].prg"
+  ],
+  "title": "Démonok Birodalma",
+  "year": "1989",
+  "publisher": "Novotrade",
+  "developer": "Octasoft, TMPS",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Man dringt in das Reich der Dämonen ein, das aus vielen zusammenhängenden Räumen besteht, bekämpft oder umgeht seine Bewohner und sucht die Gegenstände, die weitere Wege öffnen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. Der Titel bedeutet Reich der Dämonen. Hier in der Fassung von DDT mit Trainer.\n\nCode: Tosca, Mister · Musik: Pitecus · Grafik: Steve",
+  "texts": {
+    "de": "Man dringt in das Reich der Dämonen ein, das aus vielen zusammenhängenden Räumen besteht, bekämpft oder umgeht seine Bewohner und sucht die Gegenstände, die weitere Wege öffnen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. Der Titel bedeutet Reich der Dämonen. Hier in der Fassung von DDT mit Trainer.\n\nCode: Tosca, Mister · Musik: Pitecus · Grafik: Steve",
+    "en": "You enter the realm of demons, made up of many connected rooms, fight or avoid its inhabitants and look for the items that open further paths.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian. The title means realm of demons. This is the version by DDT with a trainer.\n\nCode: Tosca, Mister · Music: Pitecus · Graphics: Steve"
+  },
+  "images": {
+    "sstitle": "images/35/35dc46926095eee6444005e9e51c57a118032138.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

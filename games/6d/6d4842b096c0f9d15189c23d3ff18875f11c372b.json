@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "6d4842b096c0f9d15189c23d3ff18875f11c372b",
+  "md5": "74345f42b99e030629af7379303e34e4",
+  "crc32": "9cf54630",
+  "size": 27280,
+  "format": "PRG",
+  "files": [
+    "Headhunters (1992)(Kuni)(PD).prg"
+  ],
+  "title": "Headhunters",
+  "year": "1992",
+  "publisher": "Kuni",
+  "developer": "Kuni",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "2",
+  "synopsis": "Duell für zwei Personen: Oben und unten bewegt sich je ein Schiff. Beide versuchen, einander abzuschießen, während dazwischen Hindernisse und Schilde wandern. Die Spielzeit ist einstellbar.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Kuni",
+  "texts": {
+    "de": "Duell für zwei Personen: Oben und unten bewegt sich je ein Schiff. Beide versuchen, einander abzuschießen, während dazwischen Hindernisse und Schilde wandern. Die Spielzeit ist einstellbar.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Kuni",
+    "en": "A duel for two people: one ship moves at the top and one at the bottom. Both try to shoot each other while obstacles and shields drift in between. The playing time can be set.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Kuni"
+  },
+  "images": {
+    "sstitle": "images/a4/a4701c73d93bc67c0e58213bb637ca8c3e0898de.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

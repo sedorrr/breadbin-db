@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b669266b4d31f50925b638bbf10b7d8685308955",
+  "md5": "c86c83cc387ec4c2343f53f00ae30133",
+  "crc32": "ba50acf1",
+  "size": 48861,
+  "format": "PRG",
+  "files": [
+    "crazy_thing_called_life.prg"
+  ],
+  "title": "A Crazy Thing Called Life",
+  "year": "2026",
+  "publisher": "Cronosoft",
+  "developer": "Chris",
+  "genres": [
+    "Simulation",
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Lebenssimulation als Text: Man begleitet eine Figur von der Geburt bis ins hohe Alter, trifft Entscheidungen zu Schule, Beruf und Beziehungen und erlebt ihre Folgen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. BASIC-Programm. Die Kaufausgabe von Cronosoft enthält zusätzliche Inhalte.\n\nCode: Chris",
+  "texts": {
+    "de": "Lebenssimulation als Text: Man begleitet eine Figur von der Geburt bis ins hohe Alter, trifft Entscheidungen zu Schule, Beruf und Beziehungen und erlebt ihre Folgen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. BASIC-Programm. Die Kaufausgabe von Cronosoft enthält zusätzliche Inhalte.\n\nCode: Chris",
+    "en": "A life simulation in text: you follow a character from birth to old age, make decisions about school, work and relationships and live with the consequences.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. A BASIC program. The commercial edition from Cronosoft has additional content.\n\nCode: Chris"
+  },
+  "images": {
+    "ss": "images/ee/ee9d6929392b7298da223e350ec976f2acea1ae8.png",
+    "sstitle": "images/2f/2ffdec8a47b47c8edd975f26b0a5c1a1a9362c7f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

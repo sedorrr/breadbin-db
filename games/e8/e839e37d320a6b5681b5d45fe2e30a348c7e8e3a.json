@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e839e37d320a6b5681b5d45fe2e30a348c7e8e3a",
+  "md5": "8e20da40eb5890daad36452c7bbc93ff",
+  "crc32": "422e63e7",
+  "size": 23363,
+  "format": "PRG",
+  "files": [
+    "Punk Puzzle (1992)(FYC)(PD).prg"
+  ],
+  "title": "Punk Puzzle",
+  "year": "1992",
+  "publisher": "Fine Young Cannibals",
+  "developer": "HCH",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Man steuert einen Punk durch verwinkelte Räume und verschiebt dort die Teile eines Bildes, bis es richtig zusammengesetzt ist. Die Zeit läuft mit.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: HCH · Logo: Zoltán Csanyi",
+  "texts": {
+    "de": "Man steuert einen Punk durch verwinkelte Räume und verschiebt dort die Teile eines Bildes, bis es richtig zusammengesetzt ist. Die Zeit läuft mit.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: HCH · Logo: Zoltán Csanyi",
+    "en": "You steer a punk through awkward rooms and push the pieces of a picture around until it is put together correctly. The clock is running.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: HCH · Logo: Zoltán Csanyi"
+  },
+  "images": {
+    "ss": "images/07/07d98f4107831568ec17548fdfef20712f3fc1d0.png",
+    "sstitle": "images/a8/a898b963a41f9f5c08daf62bb9fb5eb588421180.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

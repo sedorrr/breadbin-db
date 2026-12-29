@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "1859a79a37627922f5b412dcaab21ac7f27cab70",
+  "md5": "a6ec730be9c25004d9b9d081a0321006",
+  "crc32": "3e09c35f",
+  "size": 12287,
+  "format": "PRG",
+  "files": [
+    "Starfight II (1987)(Kosir, Attila)(hu).prg"
+  ],
+  "title": "Starfight II",
+  "year": "1987",
+  "developer": "Attila Kosir (The Mad)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraum-Schießspiel: Vor einem Sternenhimmel schweben Angreifer herab und schießen. Man bewegt das Raumschiff am unteren Rand und schießt sie ab.\n\nFür den C16 mit 16 KB, nur PAL. Ungarische Texte.\n\nCode: Attila Kosir (The Mad)",
+  "texts": {
+    "de": "Weltraum-Schießspiel: Vor einem Sternenhimmel schweben Angreifer herab und schießen. Man bewegt das Raumschiff am unteren Rand und schießt sie ab.\n\nFür den C16 mit 16 KB, nur PAL. Ungarische Texte.\n\nCode: Attila Kosir (The Mad)",
+    "en": "A space shooter: attackers float down against a starry sky and shoot. You move the spaceship at the bottom and shoot them down.\n\nFor the C16 with 16 KB, PAL only. Text in Hungarian.\n\nCode: Attila Kosir (The Mad)"
+  },
+  "images": {
+    "ss": "images/dc/dc40ce8626e567495025556969de8bb98ed5b012.png",
+    "sstitle": "images/81/81f9d9226e1d314b6c8825d15f977c28853caa53.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

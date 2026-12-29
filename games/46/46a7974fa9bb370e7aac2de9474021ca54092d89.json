@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "46a7974fa9bb370e7aac2de9474021ca54092d89",
+  "md5": "625ea2ed13153a66ee0b9f6f2c90a33e",
+  "crc32": "6b0b949f",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "super_labyrinth.prg"
+  ],
+  "title": "Super Labyrinth",
+  "year": "1986",
+  "publisher": "Elephantsoft",
+  "developer": "Elephantsoft",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Das Programm baut ein Labyrinth in wählbarer Größe auf, das man aus der Sicht der Spielfigur durchquert. Mit wenigen Tasten geht man vorwärts, dreht sich und sieht sich den Plan an.\n\nBraucht 32 KB Speicher, PAL und NTSC. BASIC-Programm mit ungarischen Texten.\n\nCode: Elephantsoft",
+  "texts": {
+    "de": "Das Programm baut ein Labyrinth in wählbarer Größe auf, das man aus der Sicht der Spielfigur durchquert. Mit wenigen Tasten geht man vorwärts, dreht sich und sieht sich den Plan an.\n\nBraucht 32 KB Speicher, PAL und NTSC. BASIC-Programm mit ungarischen Texten.\n\nCode: Elephantsoft",
+    "en": "The program builds a maze of selectable size, which you cross from the character's point of view. A few keys move you forward, turn you around and show the map.\n\nNeeds 32 KB of memory, PAL and NTSC. A BASIC program with Hungarian text.\n\nCode: Elephantsoft"
+  },
+  "images": {
+    "ss": "images/11/1166ba02f50d49fdd32802d258b2d4459c1e480c.png",
+    "sstitle": "images/f1/f174c4e2e145ecce0d90adc1c6aa2bc355af2e59.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

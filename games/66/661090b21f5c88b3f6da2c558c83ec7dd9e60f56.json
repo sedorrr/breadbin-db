@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "661090b21f5c88b3f6da2c558c83ec7dd9e60f56",
+  "md5": "639ad459e622352f78d827c8472bccf6",
+  "crc32": "40a12149",
+  "size": 47237,
+  "format": "PRG",
+  "files": [
+    "batman.prg"
+  ],
+  "title": "Batman",
+  "year": "2026",
+  "publisher": "Absence, Exceed",
+  "developer": "Chronos, Murphy; Original: Jon Ritman, Bernie Drummond",
+  "genres": [
+    "Action / Abenteuer",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Robin ist entführt, und das Batcraft liegt in sieben Teilen in der Bathöhle verstreut. Batman sucht sie in schräg von oben gezeigten Räumen, weicht Gegnern aus und schiebt Gegenstände, um höhere Stellen zu erreichen. Zuerst muss er seine Ausrüstung finden, ohne die er weder springen noch tragen kann.\n\nUmsetzung des Spectrum-Spiels von 1986 für den Plus/4 mit 64 KB, für PAL und NTSC, mit Trainer (+8); auch für den C64 erschienen.\n\nCode: Chronos, Murphy · Musik im Vorspann: JCH",
+  "texts": {
+    "de": "Robin ist entführt, und das Batcraft liegt in sieben Teilen in der Bathöhle verstreut. Batman sucht sie in schräg von oben gezeigten Räumen, weicht Gegnern aus und schiebt Gegenstände, um höhere Stellen zu erreichen. Zuerst muss er seine Ausrüstung finden, ohne die er weder springen noch tragen kann.\n\nUmsetzung des Spectrum-Spiels von 1986 für den Plus/4 mit 64 KB, für PAL und NTSC, mit Trainer (+8); auch für den C64 erschienen.\n\nCode: Chronos, Murphy · Musik im Vorspann: JCH",
+    "en": "Robin has been kidnapped, and the Batcraft lies scattered around the Batcave in seven parts. Batman looks for them in rooms seen diagonally from above, avoids enemies and pushes objects to reach higher places. First he has to find his equipment, without which he can neither jump nor carry.\n\nConversion of the 1986 Spectrum game for the Plus/4 with 64 KB, for PAL and NTSC, with a trainer (+8); also released for the C64.\n\nCode: Chronos, Murphy · Intro music: JCH"
+  },
+  "images": {
+    "ss": "images/a9/a9e56909ecc16b128f2c8c652c2b32492926e205.png",
+    "sstitle": "images/56/56040a2fb772d2928e23e6c45bb1093fd701aaf6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

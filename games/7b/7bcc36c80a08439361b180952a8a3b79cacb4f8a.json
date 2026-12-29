@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7bcc36c80a08439361b180952a8a3b79cacb4f8a",
+  "md5": "31e4e0b0fcee18e3fc85e5eba6b13b38",
+  "crc32": "155f2590",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "warp_junction.d64"
+  ],
+  "title": "Warp Junction",
+  "year": "2026",
+  "publisher": "Teletype Games",
+  "developer": "rastasi",
+  "genres": [
+    "Puzzle",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Verkehrsspiel im Weltraum nach dem Vorbild des C64-Spiels Traffic: Man schaltet Sprungtore um, damit sich die Raumschiffe nicht stauen, und lässt Kuriere durch. Die Kampagne führt durch vier Sternsysteme.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.",
+  "texts": {
+    "de": "Verkehrsspiel im Weltraum nach dem Vorbild des C64-Spiels Traffic: Man schaltet Sprungtore um, damit sich die Raumschiffe nicht stauen, und lässt Kuriere durch. Die Kampagne führt durch vier Sternsysteme.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.",
+    "en": "A traffic game in space modelled on the C64 game Traffic: you switch jump gates so that the spaceships do not queue up, and let couriers through. The campaign leads through four star systems.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only."
+  },
+  "images": {
+    "ss": "images/87/87e504dcbc20b4773451dcae5578bb363420ca67.png",
+    "sstitle": "images/d0/d0a75df6b3385fb8094badf01bbad428a1e7b531.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

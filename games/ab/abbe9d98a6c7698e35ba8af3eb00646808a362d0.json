@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "abbe9d98a6c7698e35ba8af3eb00646808a362d0",
+  "md5": "18c64f2a0cb55f79c60c613a8952d28f",
+  "crc32": "2a484304",
+  "size": 5606,
+  "format": "PRG",
+  "files": [
+    "0 and X (19xx)(-)(FW).prg"
+  ],
+  "title": "0 and X",
+  "year": "1986",
+  "publisher": "Robtek",
+  "genres": [
+    "Brettspiele",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Tic-Tac-Toe in drei Dimensionen: Gespielt wird gegen den Computer auf vier Brettern mit je vier mal vier Feldern. Wer zuerst vier Zeichen in einer Reihe hat, waagerecht, senkrecht, schräg oder durch die Ebenen, gewinnt.\n\nFür den C16 mit 16 KB, PAL und NTSC.",
+  "texts": {
+    "de": "Tic-Tac-Toe in drei Dimensionen: Gespielt wird gegen den Computer auf vier Brettern mit je vier mal vier Feldern. Wer zuerst vier Zeichen in einer Reihe hat, waagerecht, senkrecht, schräg oder durch die Ebenen, gewinnt.\n\nFür den C16 mit 16 KB, PAL und NTSC.",
+    "en": "Noughts and crosses in three dimensions: you play the computer on four boards of four by four squares. The first to line up four marks, across, down, diagonally or through the levels, wins.\n\nFor the C16 with 16 KB, PAL and NTSC."
+  },
+  "images": {
+    "ss": "images/91/91d8ce4db3353b6b35732e4993b58d626e1574f5.png",
+    "sstitle": "images/b5/b52e7037c8af4033e51d2a2898a6954ab48a38b4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

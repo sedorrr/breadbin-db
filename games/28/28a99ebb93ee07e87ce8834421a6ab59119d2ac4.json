@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "28a99ebb93ee07e87ce8834421a6ab59119d2ac4",
+  "md5": "02b819dde2190a68f735ca98e6fe2e44",
+  "crc32": "6bc9742e",
+  "size": 24720,
+  "format": "PRG",
+  "files": [
+    "Duotris (1992)(TYCB)(Plus4)(PD).prg"
+  ],
+  "title": "Duotris",
+  "year": "1992",
+  "publisher": "TYCB",
+  "developer": "TYCB",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "Tetris für eine oder zwei Personen: Man spielt allein, gegeneinander oder gemeinsam.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TYCB",
+  "texts": {
+    "de": "Tetris für eine oder zwei Personen: Man spielt allein, gegeneinander oder gemeinsam.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TYCB",
+    "en": "Tetris for one or two people: you play alone, against each other or as a team.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: TYCB"
+  },
+  "images": {
+    "ss": "images/6c/6cfe9fc1dbe420ef40d1c1b0eeb3fec264501cfa.png",
+    "sstitle": "images/17/1745a513223316be0b77affd22a0d2596555cbc0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

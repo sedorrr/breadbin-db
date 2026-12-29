@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "404ed637c30831c12a92a95c0caf886e5b6f93d7",
+  "md5": "64db2018ed59d3eaf5be6ea897ecc1b5",
+  "crc32": "3d901210",
+  "size": 8080,
+  "format": "PRG",
+  "files": [
+    "Prisoner (1991)(-)(PD).prg"
+  ],
+  "title": "Prisoner",
+  "year": "1991",
+  "publisher": "Győző Décsi",
+  "developer": "Győző Décsi; Original: Jim Bates",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Schiebepuzzle: Ein Gefangener sitzt hinter Gittern, und mehrere unterschiedlich große Platten versperren den Weg. Man verschiebt sie auf engem Raum, bis die Zelle den Ausgang erreicht.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm mit englischer Anleitung.",
+  "texts": {
+    "de": "Schiebepuzzle: Ein Gefangener sitzt hinter Gittern, und mehrere unterschiedlich große Platten versperren den Weg. Man verschiebt sie auf engem Raum, bis die Zelle den Ausgang erreicht.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm mit englischer Anleitung.",
+    "en": "A sliding puzzle: a prisoner sits behind bars and several blocks of different sizes are in the way. You move them around in the tight space until the cell reaches the exit.\n\nFor the C16 with 16 KB, PAL and NTSC. A BASIC program with instructions in English."
+  },
+  "images": {
+    "ss": "images/56/560ad88c8bc6244da30ee01d8bf46c94c2e670fa.png",
+    "sstitle": "images/68/68ff497e96a3c4eae78cd5ac577f925350c3c9d1.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

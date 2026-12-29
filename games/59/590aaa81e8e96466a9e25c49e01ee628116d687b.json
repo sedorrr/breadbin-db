@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "590aaa81e8e96466a9e25c49e01ee628116d687b",
+  "md5": "5e89114d7fad77ea492247c728d2568a",
+  "crc32": "af79d8db",
+  "size": 5959,
+  "format": "PRG",
+  "files": [
+    "ufo_invasion.prg"
+  ],
+  "title": "UFO Invasion",
+  "year": "2026",
+  "developer": "8-Bit Basic (Sydney) (Umsetzung)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraum-Schießspiel in BASIC: Aus dem Cockpit steuert man das Fadenkreuz auf anfliegende UFOs und schießt sie ab.\n\nFür den C16 mit 16 KB, PAL und NTSC. Umsetzung eines Amiga-BASIC-Listings aus der Zeitschrift „Compute!“ (Juni 1986). Steuerung mit W, A, S, D und Leertaste.",
+  "texts": {
+    "de": "Weltraum-Schießspiel in BASIC: Aus dem Cockpit steuert man das Fadenkreuz auf anfliegende UFOs und schießt sie ab.\n\nFür den C16 mit 16 KB, PAL und NTSC. Umsetzung eines Amiga-BASIC-Listings aus der Zeitschrift „Compute!“ (Juni 1986). Steuerung mit W, A, S, D und Leertaste.",
+    "en": "A space shooter in BASIC: from the cockpit you steer the crosshairs onto approaching UFOs and shoot them down.\n\nFor the C16 with 16 KB, PAL and NTSC. Converted from an Amiga BASIC listing in the magazine “Compute!” (June 1986). Controls: W, A, S, D and SPACE."
+  },
+  "images": {
+    "ss": "images/d6/d65bf05882e36a3821747087bbe4a3cf89f5fc08.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

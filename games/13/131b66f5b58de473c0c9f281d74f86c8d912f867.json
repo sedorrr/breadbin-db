@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "131b66f5b58de473c0c9f281d74f86c8d912f867",
+  "md5": "9f816605bf5be78548980549a4fb6819",
+  "crc32": "f2555652",
+  "size": 41099,
+  "format": "PRG",
+  "files": [
+    "topo_dracula_enhanced_version.prg"
+  ],
+  "title": "Topo Dracula",
+  "year": "2026",
+  "developer": "Time Traveler 79",
+  "genres": [
+    "Geschicklichkeit",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Eine Vampirmaus fängt auf dem Friedhof herabfallende Süßigkeiten, Tränke und Herzen auf und weicht Kürbissen, Schädeln und Fledermäusen aus. Alle fünf Level wartet ein Endgegner, auf den man mit der Leertaste schießt.\n\nBraucht 32 KB Speicher, PAL und NTSC. Italienische Texte. Steuerung mit Z und X oder den Pfeiltasten. Zweite Datei: erweiterte Fassung vom 19. Oktober 2026.",
+  "texts": {
+    "de": "Eine Vampirmaus fängt auf dem Friedhof herabfallende Süßigkeiten, Tränke und Herzen auf und weicht Kürbissen, Schädeln und Fledermäusen aus. Alle fünf Level wartet ein Endgegner, auf den man mit der Leertaste schießt.\n\nBraucht 32 KB Speicher, PAL und NTSC. Italienische Texte. Steuerung mit Z und X oder den Pfeiltasten. Zweite Datei: erweiterte Fassung vom 19. Oktober 2026.",
+    "en": "In a graveyard, a vampire mouse catches falling sweets, potions and hearts and avoids pumpkins, skulls and bats. A boss waits every five levels, and you shoot at it with SPACE.\n\nNeeds 32 KB of memory, PAL and NTSC. Text in Italian. Controls: Z and X or the cursor keys. Second file: enhanced version of 19 October 2026."
+  },
+  "images": {
+    "ss": "images/c7/c7bf84c57b852cd4ce2cb8519db2617a4e539e8e.png",
+    "sstitle": "images/9f/9f0e95521d4bd95d038a71fee5c1d64c7b851328.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

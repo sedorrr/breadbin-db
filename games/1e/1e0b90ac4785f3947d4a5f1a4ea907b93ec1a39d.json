@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1e0b90ac4785f3947d4a5f1a4ea907b93ec1a39d",
+  "md5": "ef98c63447b716aab75a3c10163485ec",
+  "crc32": "e9cdf3d4",
+  "size": 155359,
+  "format": "TAP",
+  "files": [
+    "Quick Draw (1985)(JP Shaw).tap"
+  ],
+  "title": "Quick Draw",
+  "year": "1985",
+  "publisher": "Solar Software",
+  "developer": "John P. Shay",
+  "genres": [
+    "Action"
+  ],
+  "players": "2",
+  "synopsis": "Duell für zwei Personen: Zwei Revolverhelden stehen einander gegenüber, suchen Deckung hinter Kakteen und versuchen, den anderen zuerst zu treffen.\n\nFür den C16 mit 16 KB, nur PAL. Erschien zuerst als Gun Fight für den VC-20. Beide spielen an der Tastatur.\n\nCode: John P. Shay",
+  "texts": {
+    "de": "Duell für zwei Personen: Zwei Revolverhelden stehen einander gegenüber, suchen Deckung hinter Kakteen und versuchen, den anderen zuerst zu treffen.\n\nFür den C16 mit 16 KB, nur PAL. Erschien zuerst als Gun Fight für den VC-20. Beide spielen an der Tastatur.\n\nCode: John P. Shay",
+    "en": "A duel for two people: two gunslingers face each other, take cover behind cacti and try to hit the other one first.\n\nFor the C16 with 16 KB, PAL only. First released as Gun Fight for the VIC-20. Both play on the keyboard.\n\nCode: John P. Shay"
+  },
+  "images": {
+    "ss": "images/62/62db78d752d6028400334698532197aef2885b83.png",
+    "sstitle": "images/ba/baa245fe945f894da2c7c5a1e49f348ab7301eb1.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

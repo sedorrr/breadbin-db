@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e7537acd91d409aa76891f1f25addc8384299021",
+  "md5": "dcee0786254c3866265d83e95995953b",
+  "crc32": "d90ebc6e",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "shipwreck_on_guyoth_iv.d64"
+  ],
+  "title": "Shipwreck on Guyoth IV",
+  "year": "2026",
+  "publisher": "The BDB Project",
+  "developer": "Gianluca Girelli, Garry Francis; Original: Bonaventura Di Bello",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure im Weltraum: Ein Blitz trifft die Landefähre, und man hängt mit dem Fallschirm in den Baumkronen des Planeten Guyoth IV. Man muss herunterkommen, Virusproben für einen Impfstoff sammeln und zum Schiff zurückfinden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Überarbeitete englische Fassung des italienischen Adventures Morgan Tyler: Naufragio su Guyoth.",
+  "texts": {
+    "de": "Textadventure im Weltraum: Ein Blitz trifft die Landefähre, und man hängt mit dem Fallschirm in den Baumkronen des Planeten Guyoth IV. Man muss herunterkommen, Virusproben für einen Impfstoff sammeln und zum Schiff zurückfinden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Überarbeitete englische Fassung des italienischen Adventures Morgan Tyler: Naufragio su Guyoth.",
+    "en": "A text adventure in space: lightning strikes the shuttle and you end up hanging by your parachute in the treetops of the planet Guyoth IV. You have to get down, collect virus samples for a vaccine and find your way back to the ship.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Enhanced English version of the Italian adventure Morgan Tyler: Naufragio su Guyoth."
+  },
+  "images": {
+    "ss": "images/c9/c9c07ce4d610bc79bdfac77649c18123fdf15282.png",
+    "sstitle": "images/07/07ecd1360fc414c78a41404e5a2f2f07270f0b2b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

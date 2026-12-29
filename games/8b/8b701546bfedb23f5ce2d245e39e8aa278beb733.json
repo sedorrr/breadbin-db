@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8b701546bfedb23f5ce2d245e39e8aa278beb733",
+  "md5": "7de16ff5c4e8f0d6a61379acd7279a82",
+  "crc32": "792c6930",
+  "size": 8537,
+  "format": "PRG",
+  "files": [
+    "Roller Kong (1985)(Melbourne House).prg"
+  ],
+  "title": "Roller Kong",
+  "year": "1985",
+  "publisher": "Melbourne House",
+  "developer": "Andrew Lacey",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach Art von Donkey Kong: Über Plattformen und Leitern steigt man nach oben und weicht dem aus, was der Affe herabrollen lässt.\n\nFür den C16 mit 16 KB, PAL und NTSC. F1 schaltet zwischen Joystick und Tastatur um, die Leertaste startet.\n\nCode: Andrew Lacey",
+  "texts": {
+    "de": "Spiel nach Art von Donkey Kong: Über Plattformen und Leitern steigt man nach oben und weicht dem aus, was der Affe herabrollen lässt.\n\nFür den C16 mit 16 KB, PAL und NTSC. F1 schaltet zwischen Joystick und Tastatur um, die Leertaste startet.\n\nCode: Andrew Lacey",
+    "en": "A game in the style of Donkey Kong: you climb platforms and ladders and avoid whatever the ape rolls down.\n\nFor the C16 with 16 KB, PAL and NTSC. F1 switches between joystick and keyboard, Space starts.\n\nCode: Andrew Lacey"
+  },
+  "images": {
+    "ss": "images/e0/e06c0707719bd5789db034cc617eaf73d247e02f.png",
+    "sstitle": "images/b2/b2fbbd9df8e18e5de46860c85c96b9a606faafc6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

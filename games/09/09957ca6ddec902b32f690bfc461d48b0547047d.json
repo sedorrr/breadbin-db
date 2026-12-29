@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "09957ca6ddec902b32f690bfc461d48b0547047d",
+  "md5": "a438d928528c539b6afa3c1072da553b",
+  "crc32": "6c5a9b61",
+  "size": 39938,
+  "format": "PRG",
+  "files": [
+    "Super Cobra (1987)(Novotrade)(hu)[cr Supy].prg"
+  ],
+  "title": "Super Cobra",
+  "year": "1987",
+  "publisher": "Novotrade",
+  "developer": "András Adamov, Imre Zölley (Octasoft)",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automatenspiels: Mit dem Hubschrauber fliegt man über Gelände und durch enge Höhlen, bombardiert Stellungen und Treibstofftanks und erreicht am Ende die Beute.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: András Adamov, szollosigy",
+  "texts": {
+    "de": "Umsetzung des Automatenspiels: Mit dem Hubschrauber fliegt man über Gelände und durch enge Höhlen, bombardiert Stellungen und Treibstofftanks und erreicht am Ende die Beute.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: András Adamov, szollosigy",
+    "en": "A conversion of the arcade game: you fly a helicopter over terrain and through narrow caves, bomb positions and fuel tanks and finally reach the booty.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian.\n\nCode: András Adamov, szollosigy"
+  },
+  "images": {
+    "sstitle": "images/d9/d9a99c4be28fe47684afa5296ee3a1642351feef.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

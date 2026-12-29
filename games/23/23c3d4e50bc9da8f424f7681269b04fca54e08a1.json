@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "23c3d4e50bc9da8f424f7681269b04fca54e08a1",
+  "md5": "4b6ddf5e1df529b50c0d830a1ee7da94",
+  "crc32": "89c3a3fb",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "slipstream16.d64"
+  ],
+  "title": "Slipstream",
+  "year": "2017",
+  "publisher": "Bauknecht",
+  "developer": "Mad",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ballerspiel mit Blick von hinten auf das eigene Raumschiff: Man fliegt in den Bildschirm hinein, weicht Hindernissen aus und schießt auf entgegenkommende Gegner.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC, eine Diskette. Dies ist die freie Fassung; die spätere Verkaufsfassung von Psytronik hat ein Level mehr und erschien auch für den C64.\n\nCode: Mad · Musik: Degauss, 5tarbuck · Zusätzliche Grafik: nero",
+  "texts": {
+    "de": "Ballerspiel mit Blick von hinten auf das eigene Raumschiff: Man fliegt in den Bildschirm hinein, weicht Hindernissen aus und schießt auf entgegenkommende Gegner.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC, eine Diskette. Dies ist die freie Fassung; die spätere Verkaufsfassung von Psytronik hat ein Level mehr und erschien auch für den C64.\n\nCode: Mad · Musik: Degauss, 5tarbuck · Zusätzliche Grafik: nero",
+    "en": "A shooter with a view from behind your own spaceship: you fly into the screen, avoid obstacles and shoot at oncoming enemies.\n\nFor the Plus/4 with 64 KB, PAL and NTSC, one disk. This is the free version; the later commercial version by Psytronik has one more level and was also released for the C64.\n\nCode: Mad · Music: Degauss, 5tarbuck · Additional graphics: nero"
+  },
+  "images": {
+    "sstitle": "images/21/21411d8a2728097a3488aa9d59732cb73c6e1ced.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

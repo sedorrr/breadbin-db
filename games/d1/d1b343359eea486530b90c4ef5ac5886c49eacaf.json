@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d1b343359eea486530b90c4ef5ac5886c49eacaf",
+  "md5": "3f481d629e2f58dec0eecacce4d45318",
+  "crc32": "03f21023",
+  "size": 8623,
+  "format": "PRG",
+  "files": [
+    "Bubble Trouble (1986)(Players)[a].prg"
+  ],
+  "title": "Bubble Trouble",
+  "year": "1986",
+  "publisher": "Players",
+  "developer": "Howlin' Mad",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Schauplatz ist eine Badewanne, die sich aus dem tropfenden Hahn langsam mit Wasser füllt. Unter dem Spielfeld zeigen lachende Gesichter die verbleibenden Versuche, oben steht der Tagesrekord.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Howlin' Mad",
+  "texts": {
+    "de": "Schauplatz ist eine Badewanne, die sich aus dem tropfenden Hahn langsam mit Wasser füllt. Unter dem Spielfeld zeigen lachende Gesichter die verbleibenden Versuche, oben steht der Tagesrekord.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Howlin' Mad",
+    "en": "The setting is a bathtub that slowly fills with water from the running tap. Smiling faces below the playfield show the remaining attempts, and the day's best score is shown at the top.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Howlin' Mad"
+  },
+  "images": {
+    "ss": "images/a6/a6442e636bbd8d6be590e0d3219c354d51cc2458.png",
+    "sstitle": "images/f5/f579e528d84cb5cc572862ee64ea1de850840f77.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

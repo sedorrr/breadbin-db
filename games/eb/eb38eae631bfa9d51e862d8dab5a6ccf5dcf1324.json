@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "eb38eae631bfa9d51e862d8dab5a6ccf5dcf1324",
+  "md5": "93568bf3f8cd362f71e5c6f1e1d7fbd5",
+  "crc32": "29e6e203",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "stationfall.d64"
+  ],
+  "title": "Stationfall",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Steve Meretzky",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1987, der Fortsetzung von „Planetfall“. Ein Routineauftrag führt zu einer Raumstation, von der man Formulare abholen soll. Die Station ist verlassen, und zusammen mit dem Roboter Floyd geht man der Ursache nach, während sich die Maschinen immer feindseliger verhalten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Steve Meretzky",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1987, der Fortsetzung von „Planetfall“. Ein Routineauftrag führt zu einer Raumstation, von der man Formulare abholen soll. Die Station ist verlassen, und zusammen mit dem Roboter Floyd geht man der Ursache nach, während sich die Maschinen immer feindseliger verhalten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Steve Meretzky",
+    "en": "A conversion of Infocom's 1987 text adventure, the sequel to “Planetfall”. A routine assignment takes you to a space station to collect some forms. The station is deserted, and together with the robot Floyd you look into the cause while the machines become more and more hostile.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Steve Meretzky"
+  },
+  "images": {
+    "ss": "images/ce/ce96ecd40e0eaea68f9a8ed417ffcd74361466ce.png",
+    "sstitle": "images/bd/bdf81506882680cf023cc18ff4a7ba402d6f58b4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0fca1b5aba5c487cbfac98f76c36f7645ef67bbc",
+  "md5": "a28d74c6b39ead9575d3f39fd0957b59",
+  "crc32": "f3cf3334",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "prince_of_persia.d64"
+  ],
+  "title": "Prince of Persia",
+  "year": "2024",
+  "publisher": "TCFS",
+  "developer": "TCFS; Original: Jordan Mechner",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der Großwesir Jaffar hält die Prinzessin gefangen und lässt ihr eine Stunde Bedenkzeit. Der Held läuft, springt und klettert durch die Verliese des Palasts, weicht Stacheln und Fallgittern aus und kämpft mit dem Säbel gegen Wachen. Die Bewegungen sind weich animiert, und viele Türen öffnen sich nur über Druckplatten.\n\nUmsetzung des Spiels von 1989 für den Plus/4 mit 64 KB, für PAL und NTSC. Das Spiel belegt zwei Disketten.\n\nCode: TCFS · Grafik: Unreal · Musik: Csabo",
+  "texts": {
+    "de": "Der Großwesir Jaffar hält die Prinzessin gefangen und lässt ihr eine Stunde Bedenkzeit. Der Held läuft, springt und klettert durch die Verliese des Palasts, weicht Stacheln und Fallgittern aus und kämpft mit dem Säbel gegen Wachen. Die Bewegungen sind weich animiert, und viele Türen öffnen sich nur über Druckplatten.\n\nUmsetzung des Spiels von 1989 für den Plus/4 mit 64 KB, für PAL und NTSC. Das Spiel belegt zwei Disketten.\n\nCode: TCFS · Grafik: Unreal · Musik: Csabo",
+    "en": "The Grand Vizier Jaffar holds the princess captive and has given her one hour to decide. The hero runs, jumps and climbs through the palace dungeons, avoids spikes and gates and fights guards with his sword. Movements are smoothly animated, and many doors open only by pressure plates.\n\nConversion of the 1989 game for the Plus/4 with 64 KB, for PAL and NTSC. The game comes on two disks.\n\nCode: TCFS · Graphics: Unreal · Music: Csabo"
+  },
+  "images": {
+    "ss": "images/6c/6c3743ffdb3f8a543eb8ac1e0570f357262270a0.png",
+    "sstitle": "images/8a/8a1f826c6ab5d724d3d73ea7cb5afa458b01d307.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

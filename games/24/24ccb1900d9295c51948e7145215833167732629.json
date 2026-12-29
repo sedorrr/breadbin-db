@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "24ccb1900d9295c51948e7145215833167732629",
+  "md5": "07ac57a12ac846aab3b507fc33e35953",
+  "crc32": "6043c373",
+  "size": 60340,
+  "format": "PRG",
+  "files": [
+    "berzerk.prg"
+  ],
+  "title": "Berzerk",
+  "year": "2026",
+  "publisher": "Inquisitor Software Studio",
+  "developer": "Andras",
+  "genres": [
+    "Shooter",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach dem Automaten von Stern: Man läuft durch Räume mit gefährlichen Wänden, schießt auf Roboter und verlässt den Raum durch einen der Ausgänge, bevor man zu lange gezögert hat.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Andras",
+  "texts": {
+    "de": "Spiel nach dem Automaten von Stern: Man läuft durch Räume mit gefährlichen Wänden, schießt auf Roboter und verlässt den Raum durch einen der Ausgänge, bevor man zu lange gezögert hat.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Andras",
+    "en": "A game based on the arcade machine by Stern: you move through rooms with deadly walls, shoot at robots and leave by one of the exits before you have lingered too long.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Andras"
+  },
+  "images": {
+    "ss": "images/16/1699a601d506de100e6bbd168b3a7dbc221b04f8.png",
+    "sstitle": "images/d5/d56206342c2523953fa9578b078446ac3741170d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

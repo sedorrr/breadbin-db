@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "c911acb39e5d53ea730bf3fa43a8ca0f23e77a4d",
+  "md5": "61f031d859310e4361b1070d16365fc0",
+  "crc32": "caa79c35",
+  "size": 60666,
+  "format": "PRG",
+  "files": [
+    "nebulus.prg"
+  ],
+  "title": "Nebulus",
+  "year": "2026",
+  "developer": "Original: John M. Phillips",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Spiels von 1987: Man klettert auf Türme, die im Meer stehen, und bringt an der Spitze eine Bombe an, um sie zu zerstören. Der Turm dreht sich beim Laufen mit; Türen, Aufzüge und Gegner bestimmen den Weg nach oben. Insgesamt sind es acht Türme.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Joystick in einem der beiden Anschlüsse oder Tastatur, Start mit der Leertaste. Das Original hieß in den USA Tower Toppler.",
+  "texts": {
+    "de": "Umsetzung des Spiels von 1987: Man klettert auf Türme, die im Meer stehen, und bringt an der Spitze eine Bombe an, um sie zu zerstören. Der Turm dreht sich beim Laufen mit; Türen, Aufzüge und Gegner bestimmen den Weg nach oben. Insgesamt sind es acht Türme.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Joystick in einem der beiden Anschlüsse oder Tastatur, Start mit der Leertaste. Das Original hieß in den USA Tower Toppler.",
+    "en": "A conversion of the 1987 game: you climb towers standing in the sea and place a bomb at the top to destroy them. The tower turns as you walk; doors, lifts and enemies determine the way up. There are eight towers in all.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Joystick in either port or keyboard, started with space. The original was called Tower Toppler in the USA."
+  },
+  "images": {
+    "ss": "images/ee/eedd1f306ae0f3681ba00dba09f773710e649018.png",
+    "sstitle": "images/55/557b17af3ae5e4dd07dff84a16bfe28ac220f8fa.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

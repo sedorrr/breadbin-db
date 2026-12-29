@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8e0209ee68e863b7cf592eab6e4728d641e24473",
+  "md5": "3f6f95a24279bf639eb94c4cc8f81d80",
+  "crc32": "89cdb317",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Pin Point (1986)(Anco).prg"
+  ],
+  "title": "Pin Point",
+  "year": "1986",
+  "publisher": "Anco",
+  "developer": "Darren Clarke",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Eine Kugel rollt über schräg von oben gezeigte Bahnen aus Rampen und Stufen. Man lenkt sie, ohne abzustürzen, vor Ablauf der Zeit ins Ziel.\n\nFür den C16 mit 16 KB, nur PAL. In der Originalfassung lässt sich Level 8 wegen eines Fehlers nicht lösen.\n\nCode: Darren Clarke",
+  "texts": {
+    "de": "Eine Kugel rollt über schräg von oben gezeigte Bahnen aus Rampen und Stufen. Man lenkt sie, ohne abzustürzen, vor Ablauf der Zeit ins Ziel.\n\nFür den C16 mit 16 KB, nur PAL. In der Originalfassung lässt sich Level 8 wegen eines Fehlers nicht lösen.\n\nCode: Darren Clarke",
+    "en": "A ball rolls along courses of ramps and steps shown at an angle from above. You guide it to the goal without falling off before time runs out.\n\nFor the C16 with 16 KB, PAL only. In the original release level 8 cannot be solved because of a bug.\n\nCode: Darren Clarke"
+  },
+  "images": {
+    "ss": "images/7d/7da086500ec2614c89bbc33eefe8203f876fe883.png",
+    "sstitle": "images/ec/ec9a0a6125a82b0669c54ee583da499999ff8448.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

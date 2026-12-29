@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6cbe2756296c51960abbc29ea7594a1458dc2903",
+  "md5": "3641f88e9f07ec18e69b3a2da557a160",
+  "crc32": "c4dbc131",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "stardew_pond.d64"
+  ],
+  "title": "Stardew Pond",
+  "year": "2026",
+  "developer": "q4z1",
+  "genres": [
+    "Simulation",
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Bauernhofspiel nach dem Vorbild von „Stardew Valley“: Ein Jahr lang bestellt man die Felder eines verwilderten Hofs, gießt, erntet und verkauft. Dazu kommen ein Dorf mit Laden, Schmied und drei Bewohnern sowie ein Bergwerk mit 30 Ebenen voller Erz und Monster.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte.\n\nCode: q4z1 · Musik: Erik Satie, q4z1",
+  "texts": {
+    "de": "Bauernhofspiel nach dem Vorbild von „Stardew Valley“: Ein Jahr lang bestellt man die Felder eines verwilderten Hofs, gießt, erntet und verkauft. Dazu kommen ein Dorf mit Laden, Schmied und drei Bewohnern sowie ein Bergwerk mit 30 Ebenen voller Erz und Monster.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte.\n\nCode: q4z1 · Musik: Erik Satie, q4z1",
+    "en": "A farming game modelled on “Stardew Valley”: for one year you tend the fields of a neglected farm, watering, harvesting and selling. There is also a village with a shop, a blacksmith and three villagers, and a mine with 30 floors of ore and monsters.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English.\n\nCode: q4z1 · Music: Erik Satie, q4z1"
+  },
+  "images": {
+    "ss": "images/42/42e992f6dd7411d2b3c77d4189d9a6f33dba3241.png",
+    "sstitle": "images/58/58db3188e5ad9f0439975ae8991b352a8d459147.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

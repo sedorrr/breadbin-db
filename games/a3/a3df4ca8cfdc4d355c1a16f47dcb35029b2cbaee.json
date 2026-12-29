@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a3df4ca8cfdc4d355c1a16f47dcb35029b2cbaee",
+  "md5": "b2552a225e3cfc431f8f6c36ec733310",
+  "crc32": "49c02517",
+  "size": 352685,
+  "format": "TAP",
+  "files": [
+    "Footballer of The Year (1986)(Gremlin)[t +4].tap"
+  ],
+  "title": "Footballer of the Year",
+  "year": "1986",
+  "publisher": "Gremlin Graphics",
+  "developer": "Chris Shrigley",
+  "genres": [
+    "Sport",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Als junger Fußballprofi beginnt man mit wenig Geld in einer unteren Liga und will Fußballer des Jahres werden. Man kauft Torkarten für die Spiele, schießt in kurzen Szenen aufs Tor, wechselt den Verein und zieht Ereigniskarten.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auf der Kassette liegt zusätzlich eine eigene Plus/4-Fassung.\n\nCode: Chris Shrigley, Jason Perkins · Grafik: Terry Lloyd",
+  "texts": {
+    "de": "Als junger Fußballprofi beginnt man mit wenig Geld in einer unteren Liga und will Fußballer des Jahres werden. Man kauft Torkarten für die Spiele, schießt in kurzen Szenen aufs Tor, wechselt den Verein und zieht Ereigniskarten.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auf der Kassette liegt zusätzlich eine eigene Plus/4-Fassung.\n\nCode: Chris Shrigley, Jason Perkins · Grafik: Terry Lloyd",
+    "en": "As a young professional footballer you start in a low division with little money and aim to become Footballer of the Year. You buy goal cards for matches, shoot at goal in short scenes, transfer to other clubs and draw incident cards.\n\nFor the C16 with 16 KB, PAL and NTSC. The tape also holds a separate Plus/4 version.\n\nCode: Chris Shrigley, Jason Perkins · Graphics: Terry Lloyd"
+  },
+  "images": {
+    "sstitle": "images/3f/3fab68cfff442bfc3a20596da7cb685c5b71aa2c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

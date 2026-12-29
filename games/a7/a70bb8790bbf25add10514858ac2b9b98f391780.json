@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "a70bb8790bbf25add10514858ac2b9b98f391780",
+  "md5": "e6022223f0fa524fcb9f336c699bf382",
+  "crc32": "534c899f",
+  "size": 8993,
+  "format": "PRG",
+  "files": [
+    "tramontana.prg"
+  ],
+  "title": "Tramontana",
+  "year": "2026",
+  "developer": "Fabrizio Fiorucci",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Räumliches Schießspiel: Mit einem roten Wasserflugzeug fliegt man einen gewundenen Fluss entlang, vom Morgen bis in die Nacht. Man schießt auf Ballons, Doppeldecker und Kanonenboote; am Ende jedes der fünf Abschnitte wartet ein Luftschiff. Dicht über dem Wasser zählen Treffer doppelt.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nEntwurf und Code: Fabrizio Fiorucci",
+  "texts": {
+    "de": "Räumliches Schießspiel: Mit einem roten Wasserflugzeug fliegt man einen gewundenen Fluss entlang, vom Morgen bis in die Nacht. Man schießt auf Ballons, Doppeldecker und Kanonenboote; am Ende jedes der fünf Abschnitte wartet ein Luftschiff. Dicht über dem Wasser zählen Treffer doppelt.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nEntwurf und Code: Fabrizio Fiorucci",
+    "en": "A 3D shooter: in a red seaplane you fly along a winding river, from morning into the night. You shoot at balloons, biplanes and gunboats; an airship waits at the end of each of the five stages. Hits count double when you skim the water.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nDesign and code: Fabrizio Fiorucci"
+  },
+  "images": {
+    "ss": "images/7d/7d4d957e71359f72968e2ecfa69c254bcc5471ba.png",
+    "sstitle": "images/96/96fabe721d82cb1863b2705545e470bc9f204a9b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

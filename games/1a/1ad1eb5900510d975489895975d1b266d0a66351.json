@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1ad1eb5900510d975489895975d1b266d0a66351",
+  "md5": "8b75b2be6eb2c08025764efe52a8ec02",
+  "crc32": "afc633ce",
+  "size": 155330,
+  "format": "TAP",
+  "files": [
+    "monkey_magic_monkey.tap"
+  ],
+  "title": "Monkey Magic",
+  "year": "1985",
+  "publisher": "Solar Software",
+  "developer": "John P. Shay",
+  "genres": [
+    "Shooter",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Monkey soll heilige Schriften holen und fliegt dazu auf seiner Zauberwolke über eine Berglandschaft. Unterwegs kommen ihm Gegner entgegen, denen er ausweichen oder die er abwehren muss. Grundlage ist die Fernsehserie „Monkey“.\n\nFür PAL und NTSC, Start mit Umschalttaste oder Feuer. Es gibt mehrere Kassettenfassungen, darunter die Wiederveröffentlichung von Micro Design (1987) und die aus den Sammlungen C16 Classics II und Triple Decker 2. Eine der PRG-Dateien muss nach dem Laden mit einem SYS-Befehl gestartet werden; der Crack von G. T. braucht mindestens 32 KB. Der angekündigte zweite Teil erschien nicht.\n\nCode: John P. Shay",
+  "texts": {
+    "de": "Monkey soll heilige Schriften holen und fliegt dazu auf seiner Zauberwolke über eine Berglandschaft. Unterwegs kommen ihm Gegner entgegen, denen er ausweichen oder die er abwehren muss. Grundlage ist die Fernsehserie „Monkey“.\n\nFür PAL und NTSC, Start mit Umschalttaste oder Feuer. Es gibt mehrere Kassettenfassungen, darunter die Wiederveröffentlichung von Micro Design (1987) und die aus den Sammlungen C16 Classics II und Triple Decker 2. Eine der PRG-Dateien muss nach dem Laden mit einem SYS-Befehl gestartet werden; der Crack von G. T. braucht mindestens 32 KB. Der angekündigte zweite Teil erschien nicht.\n\nCode: John P. Shay",
+    "en": "Monkey is sent to fetch holy scriptures and flies over a mountain landscape on his magic cloud. Enemies come towards him on the way and must be dodged or fought off. It is based on the TV series \"Monkey\".\n\nFor PAL and NTSC, started with shift or fire. There are several cassette versions, including the 1987 re-release by Micro Design and those from the compilations C16 Classics II and Triple Decker 2. One of the PRG files has to be started with a SYS command after loading; the crack by G. T. needs at least 32 KB. The second part that was announced never appeared.\n\nCode: John P. Shay"
+  },
+  "images": {
+    "ss": "images/25/2593dcdb561b702d2f69f2f07db2825df98c9b89.png",
+    "sstitle": "images/9d/9d08bd3023de04c9e15307b12e59655036da6341.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

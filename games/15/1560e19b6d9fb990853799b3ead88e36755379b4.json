@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "1560e19b6d9fb990853799b3ead88e36755379b4",
+  "md5": "5b5132a44c8cc91a43804eb0b4713775",
+  "crc32": "6aa43627",
+  "size": 32769,
+  "format": "PRG",
+  "files": [
+    "islands.prg"
+  ],
+  "title": "Islands",
+  "year": "2026",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Rollenspiel nach Art von Rogue: Man sucht in einer mittelalterlichen Fantasywelt das Ankh und bringt es lebend zu Lady Lara zurück. Unterwegs kämpft man, sammelt Ausrüstung und erkundet Inseln.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.",
+  "texts": {
+    "de": "Rollenspiel nach Art von Rogue: Man sucht in einer mittelalterlichen Fantasywelt das Ankh und bringt es lebend zu Lady Lara zurück. Unterwegs kämpft man, sammelt Ausrüstung und erkundet Inseln.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.",
+    "en": "A role-playing game in the style of Rogue: in a medieval fantasy world you search for the Ankh and bring it back alive to Lady Lara. On the way you fight, collect equipment and explore islands.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only."
+  },
+  "images": {
+    "ss": "images/2d/2dd4bc27fa56f11f3dd5b47a9d753f16eb925e0b.png",
+    "sstitle": "images/82/824a61d2e37273580011e896d8a26401a7a8019c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

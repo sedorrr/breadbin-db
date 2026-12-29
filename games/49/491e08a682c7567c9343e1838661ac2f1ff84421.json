@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "491e08a682c7567c9343e1838661ac2f1ff84421",
+  "md5": "b0e17d450a780173eb9d64d9b8e4fdfa",
+  "crc32": "a1ea28f0",
+  "size": 24664,
+  "format": "PRG",
+  "files": [
+    "alex_enhanced.prg"
+  ],
+  "title": "Alex Enhanced",
+  "year": "2026",
+  "publisher": "Vilmos Molnár",
+  "developer": "Vilmos Molnár",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Überarbeitete Fassung von Alex aus dem Jahr 1988: Sir Willy hat die Königstochter entführt, und Alex sucht sie in 25 Räumen auf fünf Stockwerken. Schüsse und Sprünge sind begrenzt. Hat man genug Monster erledigt, bevor die Zeit abläuft, öffnet sich die Tür; am Ende jedes Stockwerks wartet ein Endgegner.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Texte wahlweise englisch oder ungarisch, Passwörter zum Weiterspielen.\n\nGestaltung: Vilmos Molnár",
+  "texts": {
+    "de": "Überarbeitete Fassung von Alex aus dem Jahr 1988: Sir Willy hat die Königstochter entführt, und Alex sucht sie in 25 Räumen auf fünf Stockwerken. Schüsse und Sprünge sind begrenzt. Hat man genug Monster erledigt, bevor die Zeit abläuft, öffnet sich die Tür; am Ende jedes Stockwerks wartet ein Endgegner.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Texte wahlweise englisch oder ungarisch, Passwörter zum Weiterspielen.\n\nGestaltung: Vilmos Molnár",
+    "en": "A reworked version of Alex from 1988: Sir Willy has abducted the king's daughter, and Alex looks for her in 25 rooms on five floors. Shots and jumps are limited. The door opens once enough monsters have been dealt with before time runs out; a boss waits at the end of each floor.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in English or Hungarian, passwords for continuing.\n\nDesign: Vilmos Molnár"
+  },
+  "images": {
+    "ss": "images/d2/d2c8d691812c53eb2d4e7f49ebf98970174cd2ae.png",
+    "sstitle": "images/20/209daa587adf69e69c8806d91620284f1af63d02.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

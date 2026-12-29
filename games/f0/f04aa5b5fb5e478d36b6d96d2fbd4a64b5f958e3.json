@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f04aa5b5fb5e478d36b6d96d2fbd4a64b5f958e3",
+  "md5": "e5fc820f2ebf88a8f817bf81af58b767",
+  "crc32": "116763fd",
+  "size": 571990,
+  "format": "TAP",
+  "files": [
+    "Hustler (1985)(Bubble Bus Software).tap"
+  ],
+  "title": "Hustler",
+  "year": "1985",
+  "publisher": "Bubble Bus",
+  "developer": "Damien Cavanagh",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Poolbillard in der Draufsicht: Man setzt ein Zielkreuz, wählt Stärke und Drall und versenkt die Kugeln. Sechs Spielarten stehen zur Wahl, drei für eine Person und drei für zwei.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Damien Cavanagh",
+  "texts": {
+    "de": "Poolbillard in der Draufsicht: Man setzt ein Zielkreuz, wählt Stärke und Drall und versenkt die Kugeln. Sechs Spielarten stehen zur Wahl, drei für eine Person und drei für zwei.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Damien Cavanagh",
+    "en": "Pool seen from above: you place a cursor, choose strength and spin and pot the balls. Six variants are available, three for one player and three for two.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Damien Cavanagh"
+  },
+  "images": {
+    "ss": "images/32/32d9118376c4a164c4ee94caae1f4414af6ba080.png",
+    "sstitle": "images/fd/fd9f1e64a3963fbf3e0ec085a941ca686c58a4a3.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

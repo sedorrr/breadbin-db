@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7bec1dc252b2597d1b520674253df9473f07be84",
+  "md5": "567b37fbc7ecff07de1dd2c28e6baa1a",
+  "crc32": "6e157708",
+  "size": 9199,
+  "format": "PRG",
+  "files": [
+    "Blaze (1985)(Romik Software).prg"
+  ],
+  "title": "Blaze",
+  "year": "1985",
+  "publisher": "Romik Software",
+  "developer": "Craig J. S. Douglas",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraumspiel, in dem man sein Schiff am unteren Rand bewegt und auf Gegner schießt, die in wechselnden Schwärmen herabstoßen.\n\nFür den C16 mit 16 KB, nur PAL. Erschien zusammen mit der C64-Fassung auf einer Kassette.\n\nCode: Craig J. S. Douglas",
+  "texts": {
+    "de": "Weltraumspiel, in dem man sein Schiff am unteren Rand bewegt und auf Gegner schießt, die in wechselnden Schwärmen herabstoßen.\n\nFür den C16 mit 16 KB, nur PAL. Erschien zusammen mit der C64-Fassung auf einer Kassette.\n\nCode: Craig J. S. Douglas",
+    "en": "A space shooter in which you move your ship along the bottom and fire at enemies swooping down in changing swarms.\n\nFor the C16 with 16 KB, PAL only. Released together with the C64 version on one tape.\n\nCode: Craig J. S. Douglas"
+  },
+  "images": {
+    "ss": "images/77/7700d74ef91e161b895dceb135a0ecb8e4192f1f.png",
+    "sstitle": "images/38/387a3f0e88ebe36083555d260fe0f37533f952c8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e17bba7039f7c2d49cf31a8d824e5e37ef4adaee",
+  "md5": "ef9a49298e7d92494b6e0cff465714fa",
+  "crc32": "2ede8121",
+  "size": 16000,
+  "format": "PRG",
+  "files": [
+    "Finders Keepers (1986)(Mastertronic)[h Micro Maniac].prg"
+  ],
+  "title": "Finders Keepers",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Adrian Sheppard (Umsetzung)",
+  "genres": [
+    "Action / Abenteuer",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Der Magic Knight soll für den König ein besonderes Geschenk finden. Über einen Teleporter im Palast gelangt er in die Räume des Schlosses, sammelt Gegenstände, tauscht und verkauft sie und achtet auf seine Kräfte. Neben Räumen mit Plattformen gibt es Labyrinthe.\n\nFür PAL-Geräte. Die Datei der Sammlung ist eine von Micro Maniac veränderte Fassung.",
+  "texts": {
+    "de": "Der Magic Knight soll für den König ein besonderes Geschenk finden. Über einen Teleporter im Palast gelangt er in die Räume des Schlosses, sammelt Gegenstände, tauscht und verkauft sie und achtet auf seine Kräfte. Neben Räumen mit Plattformen gibt es Labyrinthe.\n\nFür PAL-Geräte. Die Datei der Sammlung ist eine von Micro Maniac veränderte Fassung.",
+    "en": "The Magic Knight is to find a special present for the king. A teleporter in the palace takes him to the rooms of the castle, where he collects, trades and sells objects and keeps an eye on his strength. Besides platform rooms there are mazes.\n\nFor PAL machines. The file in this collection is a version modified by Micro Maniac."
+  },
+  "images": {
+    "ss": "images/57/57538ef5ad9c591fc9e46e507627d919677571f8.png",
+    "sstitle": "images/1f/1f26e4f86c3420fcda308027448d8d1235338e8a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

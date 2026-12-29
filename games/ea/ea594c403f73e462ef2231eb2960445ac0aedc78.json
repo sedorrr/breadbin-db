@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ea594c403f73e462ef2231eb2960445ac0aedc78",
+  "md5": "fd3def422eb42d0edc57a535548a91ed",
+  "crc32": "e8c64ab0",
+  "size": 37368,
+  "format": "PRG",
+  "files": [
+    "Nibbly '92 (19xx)(Pussycats)[p].prg"
+  ],
+  "title": "Nibbly '92",
+  "year": "1992",
+  "publisher": "Fine Young Cannibals",
+  "developer": "Ratt",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Schlangenspiel: Ein Wurm kriecht durch ein Labyrinth, frisst alle Punkte und wird dabei länger. Er darf nicht mit sich selbst zusammenstoßen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung einer C64-Trainerfassung.\n\nUmsetzung: Ratt",
+  "texts": {
+    "de": "Schlangenspiel: Ein Wurm kriecht durch ein Labyrinth, frisst alle Punkte und wird dabei länger. Er darf nicht mit sich selbst zusammenstoßen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung einer C64-Trainerfassung.\n\nUmsetzung: Ratt",
+    "en": "A snake game: a worm crawls through a maze, eats all the dots and grows longer. It must not run into itself.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion of a C64 trainer version.\n\nConversion: Ratt"
+  },
+  "images": {
+    "ss": "images/ec/ec60e9740fabc7653f057a7c6898390ee5c51cf1.png",
+    "sstitle": "images/cd/cd6b70e28aa6654554df0aedf15266e98c8bb7fb.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

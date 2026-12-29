@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4dcb62c09abbc0c2a3cd666f07c66a60670a5aaf",
+  "md5": "9316246cac783762c1e052aa46be9f25",
+  "crc32": "b93da5b7",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "ballyhoo.d64"
+  ],
+  "title": "Ballyhoo",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Jeff O'Neill",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1986. Nach der Vorstellung bleibt man auf dem Zirkusgelände zurück und erfährt, dass die Tochter des Zirkusbesitzers entführt wurde. Zwischen Wohnwagen, Raubtieren und Artisten sucht man nach Spuren.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Jeff O'Neill",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1986. Nach der Vorstellung bleibt man auf dem Zirkusgelände zurück und erfährt, dass die Tochter des Zirkusbesitzers entführt wurde. Zwischen Wohnwagen, Raubtieren und Artisten sucht man nach Spuren.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Jeff O'Neill",
+    "en": "A conversion of Infocom's 1986 text adventure. After the show you stay behind at the circus and learn that the owner's daughter has been kidnapped. You look for clues among the caravans, wild animals and performers.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Jeff O'Neill"
+  },
+  "images": {
+    "ss": "images/31/318755377528cf57c0414b6fea609ef2a9bb57bf.png",
+    "sstitle": "images/40/409e7a158f30e1f8344bea8a56bad26bff3aa897.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

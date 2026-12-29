@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2b899e9e7ba4625f05b39f14834ef3feea6bb818",
+  "md5": "cec706fec8a8c099a768d0b68abf5560",
+  "crc32": "eee0d518",
+  "size": 12288,
+  "format": "PRG",
+  "files": [
+    "Locomotion (1985)(CBM).prg"
+  ],
+  "title": "Locomotion",
+  "year": "1985",
+  "publisher": "Commodore",
+  "developer": "Multi Soft",
+  "genres": [
+    "Action",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Man stellt Weichen auf einem Gleisnetz und lenkt Züge zu den richtigen Bahnhöfen, um Fracht abzuholen. Zusammenstöße sind zu vermeiden. Die ersten Level sind als Abenteuer, die weiteren als Arcade-Spiel bezeichnet.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auch unter dem Namen Lok verbreitet.",
+  "texts": {
+    "de": "Man stellt Weichen auf einem Gleisnetz und lenkt Züge zu den richtigen Bahnhöfen, um Fracht abzuholen. Zusammenstöße sind zu vermeiden. Die ersten Level sind als Abenteuer, die weiteren als Arcade-Spiel bezeichnet.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auch unter dem Namen Lok verbreitet.",
+    "en": "You set points on a railway network and guide trains to the right stations to pick up cargo while avoiding collisions. The first levels are labelled adventure, the others arcade.\n\nFor the C16 with 16 KB, PAL and NTSC. Also circulated under the name Lok."
+  },
+  "images": {
+    "ss": "images/5e/5e5c83947a10437269d81fd3e29502fd700cbf51.png",
+    "sstitle": "images/0e/0e031fea36bc96034373eff8151d28c666fda395.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

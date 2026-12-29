@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "11d3bfcc6b11c13def176ee53dff0910985a5f46",
+  "md5": "e064afd4cf0ccf9b10af14c80adbdcde",
+  "crc32": "21149e6f",
+  "size": 31014,
+  "format": "PRG",
+  "files": [
+    "arkanoid_+4.prg"
+  ],
+  "title": "Arkanoid +4",
+  "year": "2021",
+  "publisher": "Assassins, Legion of Doom",
+  "developer": "KiCHY; Original: Taito",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Mit dem Schläger Vaus hält man einen Ball im Spiel und räumt Wände aus farbigen Steinen ab. Manche Steine geben Kapseln frei, die den Schläger verbreitern, mit Lasern ausrüsten oder den Ball teilen. In den Feldern treiben Gegner, die den Ball ablenken.\n\nUmsetzung des Taito-Automaten von 1986 für den Plus/4 mit 64 KB, für PAL und NTSC.\n\nCode: KiCHY · Musik: Csabo",
+  "texts": {
+    "de": "Mit dem Schläger Vaus hält man einen Ball im Spiel und räumt Wände aus farbigen Steinen ab. Manche Steine geben Kapseln frei, die den Schläger verbreitern, mit Lasern ausrüsten oder den Ball teilen. In den Feldern treiben Gegner, die den Ball ablenken.\n\nUmsetzung des Taito-Automaten von 1986 für den Plus/4 mit 64 KB, für PAL und NTSC.\n\nCode: KiCHY · Musik: Csabo",
+    "en": "With the Vaus paddle you keep a ball in play and clear walls of coloured bricks. Some bricks release capsules that widen the paddle, arm it with lasers or split the ball. Enemies drift around the field and deflect the ball.\n\nConversion of the 1986 Taito arcade machine for the Plus/4 with 64 KB, for PAL and NTSC.\n\nCode: KiCHY · Music: Csabo"
+  },
+  "images": {
+    "ss": "images/54/547fd0cc74e27787008d7c811b21968b1c68d827.png",
+    "sstitle": "images/88/88022988aab817e63a3e9e98097e30074da81c18.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "af61148b03c327f966df4d9d86c0362a73f50c6a",
+  "md5": "c0fdffa1586e7093f40e663957670cc8",
+  "crc32": "c937d1e4",
+  "size": 32504,
+  "format": "PRG",
+  "files": [
+    "Krakout (1992)(Sasvari, Thomas)(PD)[t +4 TCFS].prg"
+  ],
+  "title": "Krakout",
+  "year": "1991",
+  "publisher": "Vortex",
+  "developer": "TCFS; Original: Gremlin Graphics",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Seitlich gedrehtes Breakout: Der Schläger steht am Rand und bewegt sich auf und ab, der Ball räumt die Steine weg. Fallengelassene Extras geben zum Beispiel einen Schuss oder einen zweiten Ball, Gegner lenken ab.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Endet bei Level 49. Eine spätere Fassung des Autors hat einen Trainer.\n\nCode: TCFS",
+  "texts": {
+    "de": "Seitlich gedrehtes Breakout: Der Schläger steht am Rand und bewegt sich auf und ab, der Ball räumt die Steine weg. Fallengelassene Extras geben zum Beispiel einen Schuss oder einen zweiten Ball, Gegner lenken ab.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Endet bei Level 49. Eine spätere Fassung des Autors hat einen Trainer.\n\nCode: TCFS",
+    "en": "Breakout turned on its side: the bat stands at the edge and moves up and down while the ball clears the bricks. Extras provide a shot or a second ball, and enemies get in the way.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Ends at level 49. A later version by the author has a trainer.\n\nCode: TCFS"
+  },
+  "images": {
+    "ss": "images/83/839443e7d9c693cfc17c91fed191da8ad609993a.png",
+    "sstitle": "images/05/053d8c894e6a11a4939ac7ee395856330fb299f7.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

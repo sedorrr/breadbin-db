@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3fbde393adafe4b7afe07e9c542a7d0ed353333a",
+  "md5": "34dac51112e374a2644598eecb0266c1",
+  "crc32": "46245f03",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Loco Co-Co (1986)(Illusion Software)[SYS5389].prg"
+  ],
+  "title": "Loco Co-Co",
+  "year": "1986",
+  "publisher": "Illusion Software",
+  "developer": "Don Rigby",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Auf den Dächern eines fahrenden Zuges geht es über 14 Waggons nach vorn. Man läuft, springt über die Lücken und duckt sich unter Hindernissen hinweg, während die Zeit läuft.\n\nFür den C16 mit 16 KB, nur PAL. Nach dem Laden mit SYS 4864 starten.\n\nCode: Don Rigby",
+  "texts": {
+    "de": "Auf den Dächern eines fahrenden Zuges geht es über 14 Waggons nach vorn. Man läuft, springt über die Lücken und duckt sich unter Hindernissen hinweg, während die Zeit läuft.\n\nFür den C16 mit 16 KB, nur PAL. Nach dem Laden mit SYS 4864 starten.\n\nCode: Don Rigby",
+    "en": "You make your way along the roofs of a moving train, across 14 coaches. You run, jump the gaps and duck under obstacles while the clock ticks down.\n\nFor the C16 with 16 KB, PAL only. After loading, start it with SYS 4864.\n\nCode: Don Rigby"
+  },
+  "images": {
+    "ss": "images/a2/a2158e45eb312087922f6130c0a6d7196fc36c12.png",
+    "sstitle": "images/48/485bc8ce608879b94986c0d4b0ab30aeb049309c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

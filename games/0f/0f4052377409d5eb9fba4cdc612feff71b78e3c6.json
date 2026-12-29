@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0f4052377409d5eb9fba4cdc612feff71b78e3c6",
+  "md5": "d981be0519e00d112bce3741281a0873",
+  "crc32": "813b99c2",
+  "size": 26206,
+  "format": "PRG",
+  "files": [
+    "Leaper (1986)(Bug-Byte).prg"
+  ],
+  "title": "Leaper",
+  "year": "1986",
+  "publisher": "Bug-Byte",
+  "developer": "Martin J. Gannon",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Die Spielfigur steht am unteren Rand und muss durch Lücken, die über die Ebenen wandern, bis ganz nach oben springen. Wer danebenspringt oder in eine Lücke gerät, verliert Energie oder fällt wieder hinunter; in höheren Leveln kommen Gegner dazu. Das Prinzip gleicht „Jumping Jack“ auf dem ZX Spectrum.\n\nFür PAL-Geräte. Nach dem Ladebild führt ein Menü zu Anleitung und Spielstart, danach wählt man Tastatur oder Joystick (Anschluss 2).\n\nCode: Martin J. Gannon · Zusätzliche Grafik: Mike Donnelly",
+  "texts": {
+    "de": "Die Spielfigur steht am unteren Rand und muss durch Lücken, die über die Ebenen wandern, bis ganz nach oben springen. Wer danebenspringt oder in eine Lücke gerät, verliert Energie oder fällt wieder hinunter; in höheren Leveln kommen Gegner dazu. Das Prinzip gleicht „Jumping Jack“ auf dem ZX Spectrum.\n\nFür PAL-Geräte. Nach dem Ladebild führt ein Menü zu Anleitung und Spielstart, danach wählt man Tastatur oder Joystick (Anschluss 2).\n\nCode: Martin J. Gannon · Zusätzliche Grafik: Mike Donnelly",
+    "en": "Your character stands at the bottom and has to jump to the top through gaps that travel along the floors. A missed jump or a gap underfoot costs energy or sends you back down, and enemies join in on higher levels. The idea is the same as in \"Jumping Jack\" on the ZX Spectrum.\n\nFor PAL machines. After the loading picture a menu leads to instructions and the game, then you choose keyboard or joystick (port 2).\n\nCode: Martin J. Gannon · Additional graphics: Mike Donnelly"
+  },
+  "images": {
+    "ss": "images/fa/fa8085bc818d8c6bc92b36420fbacbec48449dfa.png",
+    "sstitle": "images/1b/1b242b1cd57dd65bf7c7a07b6204baa16066277e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

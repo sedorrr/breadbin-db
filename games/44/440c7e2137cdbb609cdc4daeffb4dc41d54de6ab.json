@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "440c7e2137cdbb609cdc4daeffb4dc41d54de6ab",
+  "md5": "9459c9791745aec5c153179eb9b70180",
+  "crc32": "43788593",
+  "size": 11550,
+  "format": "PRG",
+  "files": [
+    "Adventure 16 (1986)(TGS)(HU)(FW).prg"
+  ],
+  "title": "Adventure-16",
+  "year": "1986",
+  "publisher": "TGS",
+  "developer": "TGS",
+  "genres": [
+    "Abenteuer / Text",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Kleines Textabenteuer mit Bildern aus Zeichensatzgrafik: Der König bittet einen Ritter um Hilfe, denn ein Drache hält seine Tochter fest. Für das Gold aus dem Bergwerk besorgt man eine Diskette und tauscht sie beim Drachen gegen die Königstochter ein.\n\nFür den C16 mit 16 KB, PAL und NTSC. Ungarische Texte.\n\nCode: TGS",
+  "texts": {
+    "de": "Kleines Textabenteuer mit Bildern aus Zeichensatzgrafik: Der König bittet einen Ritter um Hilfe, denn ein Drache hält seine Tochter fest. Für das Gold aus dem Bergwerk besorgt man eine Diskette und tauscht sie beim Drachen gegen die Königstochter ein.\n\nFür den C16 mit 16 KB, PAL und NTSC. Ungarische Texte.\n\nCode: TGS",
+    "en": "A small text adventure with pictures made of character graphics: the king asks a knight for help because a dragon is holding his daughter. With gold from the mine you get hold of a floppy disk and trade it to the dragon for the princess.\n\nFor the C16 with 16 KB, PAL and NTSC. Text in Hungarian.\n\nCode: TGS"
+  },
+  "images": {
+    "ss": "images/3d/3d7c8c7f81e4169378aa8a77b4aa8ed6815470cf.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

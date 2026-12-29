@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "bb2b7a6e68ee4a28d3c80219c7c86d088104524b",
+  "md5": "33b130af49c7de83f935905a90232f20",
+  "crc32": "09eda205",
+  "size": 8332,
+  "format": "PRG",
+  "files": [
+    "Assault of the Cosmic Nipplezipps (1986)(Computronic)(DE).prg"
+  ],
+  "title": "Assault of the Cosmic Nippelzipps",
+  "year": "1987",
+  "publisher": "Tronic-Verlag",
+  "developer": "Dillingersoft",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Kosmische Nippelzipps greifen die Erde an. Man verschiebt das Geschütz am Boden und schießt sie ab, ehe sie landen; mit jeder Runde werden es mehr.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Computronic“. 1986 geschrieben.\n\nCode: Robert Dillinger",
+  "texts": {
+    "de": "Kosmische Nippelzipps greifen die Erde an. Man verschiebt das Geschütz am Boden und schießt sie ab, ehe sie landen; mit jeder Runde werden es mehr.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Computronic“. 1986 geschrieben.\n\nCode: Robert Dillinger",
+    "en": "Cosmic Nippelzipps are attacking the earth. You move the gun on the ground and shoot them down before they land; with every round there are more of them.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the German magazine “Computronic”. Written in 1986.\n\nCode: Robert Dillinger"
+  },
+  "images": {
+    "ss": "images/31/31271befc820a601187bec09fe9820a51657e8d8.png",
+    "sstitle": "images/93/93fcd85e9204c791a7405b0f6c03f459dc18f418.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

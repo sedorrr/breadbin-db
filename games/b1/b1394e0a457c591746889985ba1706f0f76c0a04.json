@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b1394e0a457c591746889985ba1706f0f76c0a04",
+  "md5": "9e7317693bdaa6e95e5f9e90854fa290",
+  "crc32": "210a3aaf",
+  "size": 12290,
+  "format": "PRG",
+  "files": [
+    "Danger Diamonds (1986)(ComputerSoft Jonigk).prg"
+  ],
+  "title": "Danger Diamonds",
+  "year": "1986",
+  "publisher": "Computersoft Jonigk",
+  "developer": "Tom Fresen",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach Art von Boulder Dash: Man gräbt sich durch Erde, sammelt Diamanten und achtet auf herabfallende Steine.\n\nFür den C16 mit 16 KB, nur PAL. Nur auf einer Sammlung erschienen.\n\nCode: Tom Fresen",
+  "texts": {
+    "de": "Spiel nach Art von Boulder Dash: Man gräbt sich durch Erde, sammelt Diamanten und achtet auf herabfallende Steine.\n\nFür den C16 mit 16 KB, nur PAL. Nur auf einer Sammlung erschienen.\n\nCode: Tom Fresen",
+    "en": "A game in the style of Boulder Dash: you dig through earth, collect diamonds and watch out for falling rocks.\n\nFor the C16 with 16 KB, PAL only. Only released on a compilation.\n\nCode: Tom Fresen"
+  },
+  "images": {
+    "ss": "images/b7/b701662b7b91ae857e2087ddd2a509f8c142fefe.png",
+    "sstitle": "images/05/0577abc74013183ac8b94cd69d6cde79bbb62050.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

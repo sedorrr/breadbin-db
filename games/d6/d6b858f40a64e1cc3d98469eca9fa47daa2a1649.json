@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "d6b858f40a64e1cc3d98469eca9fa47daa2a1649",
+  "md5": "ff625383963ee6618cc1470485dae2d6",
+  "crc32": "f7d033fb",
+  "size": 29041,
+  "format": "PRG",
+  "files": [
+    "Uveggolyo (1989)(TCFS)(Plus4)(hu)(PD).prg"
+  ],
+  "title": "Üveggolyó",
+  "year": "1990",
+  "publisher": "TCFS",
+  "developer": "TCFS",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Man rollt eine Glasmurmel durch ein Labyrinth und sammelt Datenteile ein. Sind alle beisammen, setzt man sie in der Datenbank zu einem Puzzle zusammen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte; der Titel bedeutet Glasmurmel.\n\nCode: TCFS",
+  "texts": {
+    "de": "Man rollt eine Glasmurmel durch ein Labyrinth und sammelt Datenteile ein. Sind alle beisammen, setzt man sie in der Datenbank zu einem Puzzle zusammen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte; der Titel bedeutet Glasmurmel.\n\nCode: TCFS",
+    "en": "You roll a glass marble through a maze and collect pieces of data. Once you have them all, you put them together as a puzzle at the data bank.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian; the title means glass marble.\n\nCode: TCFS"
+  },
+  "images": {
+    "ss": "images/17/178cdfedcd98e881da7311225a7237cd784244b8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

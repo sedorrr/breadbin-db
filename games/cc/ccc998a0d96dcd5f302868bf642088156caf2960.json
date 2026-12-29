@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ccc998a0d96dcd5f302868bf642088156caf2960",
+  "md5": "a6e41b63f062719424e1ac041921453b",
+  "crc32": "5b3c2544",
+  "size": 155126,
+  "format": "TAP",
+  "files": [
+    "Harbour Attack (1984)(Mr Micro).tap"
+  ],
+  "title": "Harbour Attack",
+  "year": "1984",
+  "publisher": "Commodore",
+  "developer": "Greg Duddle (Mr. Micro)",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem U-Boot dringt man in einen feindlichen Hafen ein. Man taucht unter Hindernissen hindurch, weicht Minen aus und greift Schiffe an.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Greg Duddle",
+  "texts": {
+    "de": "Mit einem U-Boot dringt man in einen feindlichen Hafen ein. Man taucht unter Hindernissen hindurch, weicht Minen aus und greift Schiffe an.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Greg Duddle",
+    "en": "With a submarine you make your way into an enemy harbour. You dive beneath obstacles, avoid mines and attack ships.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: Greg Duddle"
+  },
+  "images": {
+    "ss": "images/92/9267f349c58ef6d91dc6deb76deb4153c7fd8c7a.png",
+    "sstitle": "images/46/460526f13e9522abbfb82be9435a925fa6b9ffc9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

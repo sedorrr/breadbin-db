@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "aa4253d43064ee71ee0210c16455a5f7aa547474",
+  "md5": "9cf2b502a0debf0ca914377dc80bd27b",
+  "crc32": "d25befe7",
+  "size": 24666,
+  "format": "PRG",
+  "files": [
+    "Blue Angel (1991)(Vortex)(PD).prg"
+  ],
+  "title": "Blue Angel",
+  "year": "1991",
+  "publisher": "Vortex",
+  "developer": "CSM",
+  "genres": [
+    "Brettspiele",
+    "Denkspiel"
+  ],
+  "players": "2",
+  "synopsis": "Brettspiel für zwei: Das Feld aus acht mal acht Kästchen ist mit Zahlen gefüllt, die abwechselnd genommen und den eigenen Punkten zugerechnet werden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: CSM",
+  "texts": {
+    "de": "Brettspiel für zwei: Das Feld aus acht mal acht Kästchen ist mit Zahlen gefüllt, die abwechselnd genommen und den eigenen Punkten zugerechnet werden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: CSM",
+    "en": "A board game for two: the eight by eight board is filled with numbers that the players take in turn and add to their scores.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: CSM"
+  },
+  "images": {
+    "ss": "images/a4/a4f5741fcd7de456e176fe0db6ed9fcec6da9955.png",
+    "sstitle": "images/12/121c5198b2a61b6f1e31d8a6fd64a6581ef0fffe.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e1c57474fdf342b0abf4c1cd49da278022e7bda3",
+  "md5": "1276cd6695d31f798b7d1075e7524a9b",
+  "crc32": "f741e4cf",
+  "size": 27393,
+  "format": "PRG",
+  "files": [
+    "Boulder Dash II (1985)(First Star Software).prg"
+  ],
+  "title": "Boulder Dash II",
+  "year": "1985",
+  "publisher": "First Star Software",
+  "developer": "unbekannt; Original: Peter Liepa",
+  "genres": [
+    "Action / Labyrinth",
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "Rockford gräbt sich durch neue Höhlen, sammelt Diamanten und bringt sich vor rollenden Felsen in Sicherheit. Sind genug Diamanten beisammen, öffnet sich der Ausgang. Höhle und Schwierigkeitsgrad sind zu Beginn wählbar.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.",
+  "texts": {
+    "de": "Rockford gräbt sich durch neue Höhlen, sammelt Diamanten und bringt sich vor rollenden Felsen in Sicherheit. Sind genug Diamanten beisammen, öffnet sich der Ausgang. Höhle und Schwierigkeitsgrad sind zu Beginn wählbar.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.",
+    "en": "Rockford digs his way through new caves, collects diamonds and keeps clear of rolling boulders. Once he has enough diamonds the exit opens. The starting cave and level can be chosen.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Converted from the C64 version."
+  },
+  "images": {
+    "ss": "images/67/67acefaab5938a5cb28bb5f2c8e166c43c72a6c1.png",
+    "sstitle": "images/a4/a430b67d8fc3603f487b2173cf742ef6986bbc5e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

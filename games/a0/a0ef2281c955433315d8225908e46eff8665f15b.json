@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a0ef2281c955433315d8225908e46eff8665f15b",
+  "md5": "7c15abdd11f2660442502b97248e7c01",
+  "crc32": "f348cf21",
+  "size": 16385,
+  "format": "PRG",
+  "files": [
+    "Bombjack (1986)(Elite)(Side A).prg"
+  ],
+  "title": "Bomb Jack",
+  "year": "1986",
+  "publisher": "Elite Systems",
+  "developer": "The Conversion Company",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Jack springt und schwebt durch das Bild und sammelt alle Bomben ein, während Gegner ihn verfolgen. Plattformen helfen beim Hochkommen, in der Luft lässt sich der Flug steuern. Vorlage ist der Spielautomat von Tehkan.\n\nDie beiden Kassettenseiten enthalten Fassungen mit unterschiedlichen Hintergründen, hier als zwei Dateien. Für PAL-Geräte; zu Beginn wählt man mit 0 die Tastatur oder mit 1 den Joystick.",
+  "texts": {
+    "de": "Jack springt und schwebt durch das Bild und sammelt alle Bomben ein, während Gegner ihn verfolgen. Plattformen helfen beim Hochkommen, in der Luft lässt sich der Flug steuern. Vorlage ist der Spielautomat von Tehkan.\n\nDie beiden Kassettenseiten enthalten Fassungen mit unterschiedlichen Hintergründen, hier als zwei Dateien. Für PAL-Geräte; zu Beginn wählt man mit 0 die Tastatur oder mit 1 den Joystick.",
+    "en": "Jack leaps and glides across the screen collecting every bomb while enemies chase him. Platforms help him climb, and his flight can be steered in mid-air. It is based on the Tehkan arcade game.\n\nThe two sides of the cassette hold versions with different backgrounds, present here as two files. For PAL machines; at the start you choose keyboard with 0 or joystick with 1."
+  },
+  "images": {
+    "ss": "images/0c/0c946281e26e0accbf5b9961cdaa06c161e05e58.png",
+    "sstitle": "images/b2/b23b7ebd3456bcd0189b986c4c29c792c6fd07e5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

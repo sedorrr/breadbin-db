@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9e0b621d8c9f9b6be3a26a8b4b078712ed9f483a",
+  "md5": "8795a51e590757d158f874fa1aafccfc",
+  "crc32": "9dea0a00",
+  "size": 5659,
+  "format": "PRG",
+  "files": [
+    "master_mind_y.r.sova.prg"
+  ],
+  "title": "Master Mind",
+  "year": "2026",
+  "publisher": "Y. R. Sova",
+  "developer": "Y. R. Sova",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Das bekannte Kombinationsspiel: Der Rechner denkt sich eine Folge aus vier Farben aus, die man mit möglichst wenigen Versuchen errät. Nach jedem Versuch zeigen Stifte, wie viel stimmt; ob Farben doppelt vorkommen dürfen, wählt man am Anfang.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm.\n\nCode: Y. R. Sova",
+  "texts": {
+    "de": "Das bekannte Kombinationsspiel: Der Rechner denkt sich eine Folge aus vier Farben aus, die man mit möglichst wenigen Versuchen errät. Nach jedem Versuch zeigen Stifte, wie viel stimmt; ob Farben doppelt vorkommen dürfen, wählt man am Anfang.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm.\n\nCode: Y. R. Sova",
+    "en": "The well-known code-breaking game: the computer picks a sequence of four colours, which you have to guess in as few attempts as possible. After each guess, pegs show how much is right; you choose at the start whether colours may repeat.\n\nFor the C16 with 16 KB, PAL and NTSC. A BASIC program.\n\nCode: Y. R. Sova"
+  },
+  "images": {
+    "ss": "images/15/1514961937fc97a74e0d07c21536b05b50e85ea5.png",
+    "sstitle": "images/31/31c319223d8d7f9543b74734844da476814b6170.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

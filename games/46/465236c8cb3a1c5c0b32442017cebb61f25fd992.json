@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "465236c8cb3a1c5c0b32442017cebb61f25fd992",
+  "md5": "53d09a49605d7cfad910178a5b5ec19c",
+  "crc32": "984edc36",
+  "size": 1494,
+  "format": "PRG",
+  "files": [
+    "Cannon (1986)(-).prg"
+  ],
+  "title": "Cannon",
+  "year": "1986",
+  "publisher": "Markt & Technik",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Artilleriespiel: Zwischen Geschütz und Ziel steht ein Berg. Man gibt Schusswinkel und Geschwindigkeit ein und berücksichtigt dabei den Wind.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auf einer Programmsammlung für C16 und C116 erschienen.",
+  "texts": {
+    "de": "Artilleriespiel: Zwischen Geschütz und Ziel steht ein Berg. Man gibt Schusswinkel und Geschwindigkeit ein und berücksichtigt dabei den Wind.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auf einer Programmsammlung für C16 und C116 erschienen.",
+    "en": "An artillery game: a mountain stands between your gun and the target. You enter firing angle and speed and have to allow for the wind.\n\nFor the C16 with 16 KB, PAL and NTSC. Released on a collection of programs for the C16 and C116."
+  },
+  "images": {
+    "ss": "images/41/41630534cb38232fed4ec55480b9e1d8caa93f00.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

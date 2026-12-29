@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "31b9888507a3a247e6789edc20bf71f700c92760",
+  "md5": "0491710a0633d00d7047a2ace9654835",
+  "crc32": "2de1570f",
+  "size": 15184,
+  "format": "PRG",
+  "files": [
+    "Cave Guennie (1990)(A-System)(PD).prg"
+  ],
+  "title": "Cave-Guennie",
+  "year": "1990",
+  "publisher": "A-System",
+  "developer": "Pit",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Höhlenspiel nach Art von Boulder Dash: Man gräbt sich durch bewachsene Räume voller Steine, sammelt ein, was gefordert ist, und erreicht den Ausgang.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Hier in einer Fassung mit Trainer von HCH.\n\nUmsetzung: Pit",
+  "texts": {
+    "de": "Höhlenspiel nach Art von Boulder Dash: Man gräbt sich durch bewachsene Räume voller Steine, sammelt ein, was gefordert ist, und erreicht den Ausgang.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Hier in einer Fassung mit Trainer von HCH.\n\nUmsetzung: Pit",
+    "en": "A cave game in the style of Boulder Dash: you dig through overgrown rooms full of stones, collect what is required and reach the exit.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. This is a version with a trainer by HCH.\n\nConversion: Pit"
+  },
+  "images": {
+    "ss": "images/94/94be97af15a65e1646da0f6867c14cd006b75f77.png",
+    "sstitle": "images/12/12384b3ce2ac5732fe5cc8009e878f2e65e10807.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

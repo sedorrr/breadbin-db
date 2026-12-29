@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "34e5c4fe7309d3cd6d0aa20d9d2b53ecde8e492d",
+  "md5": "4a46643a29dd24fcfcf14c1a43c63620",
+  "crc32": "356d4413",
+  "size": 21990,
+  "format": "PRG",
+  "files": [
+    "dr_margo.prg"
+  ],
+  "title": "Dr. Margo",
+  "year": "2026",
+  "publisher": "Csabo",
+  "developer": "Csabo",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "In einem Glas sitzen farbige Viren, von oben fallen zweifarbige Kapseln. Man dreht und verschiebt die Kapseln so, dass mindestens vier gleiche Farben in einer Reihe oder Spalte liegen; dann verschwinden sie samt den Viren. Ein Level ist geschafft, wenn alle Viren beseitigt sind.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC.\n\nCode: Csabo · Grafik: KiCHY",
+  "texts": {
+    "de": "In einem Glas sitzen farbige Viren, von oben fallen zweifarbige Kapseln. Man dreht und verschiebt die Kapseln so, dass mindestens vier gleiche Farben in einer Reihe oder Spalte liegen; dann verschwinden sie samt den Viren. Ein Level ist geschafft, wenn alle Viren beseitigt sind.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC.\n\nCode: Csabo · Grafik: KiCHY",
+    "en": "Coloured viruses sit in a jar while two-coloured capsules fall from above. You turn and move the capsules so that at least four of the same colour form a row or column; they then disappear together with the viruses. A level is complete when all viruses are gone.\n\nFor the Plus/4 with 64 KB, PAL and NTSC.\n\nCode: Csabo · Graphics: KiCHY"
+  },
+  "images": {
+    "ss": "images/d4/d4606fca22cfa15dce3d62fbea306cdf80376b3d.png",
+    "sstitle": "images/f5/f5849c68f3fa42142a5e85356f26075fd323d623.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

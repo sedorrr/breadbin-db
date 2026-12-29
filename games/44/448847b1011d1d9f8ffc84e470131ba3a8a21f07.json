@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "448847b1011d1d9f8ffc84e470131ba3a8a21f07",
+  "md5": "8b7e7e2ba2af88bc66f5ea13c17c0599",
+  "crc32": "1138e459",
+  "size": 7772,
+  "format": "PRG",
+  "files": [
+    "Airfox (19xx)(-)(FW).prg"
+  ],
+  "title": "Airfox",
+  "year": "1987",
+  "publisher": "CW-Publikationen",
+  "developer": "Dieter Kuhlmann",
+  "genres": [
+    "Simulation",
+    "Fahren"
+  ],
+  "players": "1",
+  "synopsis": "Hubschrauberflug: Man fliegt bis zum Ziel, tankt unterwegs an Depots nach und wehrt Angreifer mit Bordwaffe und Raketen ab. Anzeigen für Drehzahl, Höhe und Temperatur wollen im Blick behalten werden. Vier Schwierigkeitsstufen.\n\nFür den C16 mit 16 KB, PAL und NTSC, nur auf Diskette. Programm zum Abtippen aus der Zeitschrift „RUN“. Englische Texte.\n\nCode: Dieter Kuhlmann",
+  "texts": {
+    "de": "Hubschrauberflug: Man fliegt bis zum Ziel, tankt unterwegs an Depots nach und wehrt Angreifer mit Bordwaffe und Raketen ab. Anzeigen für Drehzahl, Höhe und Temperatur wollen im Blick behalten werden. Vier Schwierigkeitsstufen.\n\nFür den C16 mit 16 KB, PAL und NTSC, nur auf Diskette. Programm zum Abtippen aus der Zeitschrift „RUN“. Englische Texte.\n\nCode: Dieter Kuhlmann",
+    "en": "A helicopter flight: you fly to your destination, refuel at depots along the way and fend off attackers with guns and missiles. Engine speed, altitude and temperature have to be watched. There are four levels.\n\nFor the C16 with 16 KB, PAL and NTSC, disk only. A type-in program from the German magazine “RUN”. Text in English.\n\nCode: Dieter Kuhlmann"
+  },
+  "images": {
+    "ss": "images/3c/3cd65b1b951ffcd26e4c001904317146744de674.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

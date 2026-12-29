@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "15e98d91169c7658073cb0bc932f6b727295af92",
+  "md5": "74e1e7982439ea595a16daaa4bbd9bee",
+  "crc32": "1083a5db",
+  "size": 12287,
+  "format": "PRG",
+  "files": [
+    "Timeslip (1985)(English Software)[cr Floppy Robby].prg"
+  ],
+  "title": "Timeslip",
+  "year": "1985",
+  "publisher": "English Software",
+  "developer": "Jon Williams",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Drei Landschaften laufen gleichzeitig übereinander: Luft, Untergrund und Wasser. In jeder steuert man ein eigenes Fahrzeug, aber immer nur eines ist aktiv, während die anderen warten. In jeder Zone sind zwölf Kugeln zu finden und die Zonenzeit auf null zu bringen.\n\nFür PAL-Geräte. Der Schwierigkeitsgrad wird im Titelbild mit dem Joystick gewählt. Die PRG-Datei ist eine Fassung von Floppy Robby, die TAP-Datei die Kassette.\n\nCode: Jon Williams",
+  "texts": {
+    "de": "Drei Landschaften laufen gleichzeitig übereinander: Luft, Untergrund und Wasser. In jeder steuert man ein eigenes Fahrzeug, aber immer nur eines ist aktiv, während die anderen warten. In jeder Zone sind zwölf Kugeln zu finden und die Zonenzeit auf null zu bringen.\n\nFür PAL-Geräte. Der Schwierigkeitsgrad wird im Titelbild mit dem Joystick gewählt. Die PRG-Datei ist eine Fassung von Floppy Robby, die TAP-Datei die Kassette.\n\nCode: Jon Williams",
+    "en": "Three landscapes run at the same time, one above the other: air, underground and water. You steer a separate craft in each, but only one is active while the others wait. In every zone twelve orbs have to be found and the zone time brought down to zero.\n\nFor PAL machines. The skill level is chosen on the title screen with the joystick. The PRG file is a version by Floppy Robby, the TAP file is the cassette.\n\nCode: Jon Williams"
+  },
+  "images": {
+    "ss": "images/7a/7ab74d1c4fde2b60c2110da12fd676b187cbe411.png",
+    "sstitle": "images/39/39f94e09ee226d63aa08de0c10476cc81ffb725e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

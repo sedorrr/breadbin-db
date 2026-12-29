@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "dd673e9bae48261aac96449306f28f79ccfe4329",
+  "md5": "31d92b39e064191ab232f983aae1c819",
+  "crc32": "61f7491a",
+  "size": 151210,
+  "format": "TAP",
+  "files": [
+    "Street Olympics (1986)(Mastertronic).tap"
+  ],
+  "title": "Street Olympics",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Patrick Strassen",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Leichtathletik auf der Straße vor einer Häuserzeile: Sprint, Lauf, Sprung und Wurf. Durch schnelles Hin und Her nimmt man Tempo auf und versucht, die Rekorde zu unterbieten oder zu übertreffen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Patrick Strassen",
+  "texts": {
+    "de": "Leichtathletik auf der Straße vor einer Häuserzeile: Sprint, Lauf, Sprung und Wurf. Durch schnelles Hin und Her nimmt man Tempo auf und versucht, die Rekorde zu unterbieten oder zu übertreffen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Patrick Strassen",
+    "en": "Athletics in the street in front of a row of houses: sprint, jog, jump and throw. Rapid left-right movement builds up speed as you try to beat the records.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Patrick Strassen"
+  },
+  "images": {
+    "sstitle": "images/ef/eff00a285de80f2d7366dec8c33aa7f43627f405.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

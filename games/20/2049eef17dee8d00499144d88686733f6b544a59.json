@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "2049eef17dee8d00499144d88686733f6b544a59",
+  "md5": "067f437f68da00e783ad1114fedc25fb",
+  "crc32": "7e6e3243",
+  "size": 155286,
+  "format": "TAP",
+  "files": [
+    "Xcellor 8 (1986)(Gremlin).tap"
+  ],
+  "title": "XCellor 8",
+  "year": "1986",
+  "publisher": "Gremlin Graphics",
+  "developer": "Patrick Strassen",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem schnellen Gleiter fliegt man durch die Gänge einer Anlage, sammelt Geld ein, rettet Unschuldige und handelt unterwegs mit Ausrüstung. Schilde, Waffenladung und Treibstoff sind begrenzt.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Patrick Strassen",
+  "texts": {
+    "de": "Mit einem schnellen Gleiter fliegt man durch die Gänge einer Anlage, sammelt Geld ein, rettet Unschuldige und handelt unterwegs mit Ausrüstung. Schilde, Waffenladung und Treibstoff sind begrenzt.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Patrick Strassen",
+    "en": "In a fast glider you fly through the passages of an installation, collect money, rescue innocents and trade equipment along the way. Shields, weapon charge and fuel are limited.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Patrick Strassen"
+  },
+  "images": {
+    "sstitle": "images/6c/6c8ac304c7a8c4e8e2876acb1d37abc735137426.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "7d766fce4abd1b2b770178bb3189562dc622525d",
+  "md5": "8aad4c6faf77a39ca790aae95dec0a83",
+  "crc32": "0ea32bc8",
+  "size": 12288,
+  "format": "PRG",
+  "files": [
+    "Amoba (1986)(City Software)(HU).prg"
+  ],
+  "title": "Amőba (City Software)",
+  "year": "1986",
+  "publisher": "City Software",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Tic-Tac-Toe gegen den Computer auf einem Feld aus drei mal drei Kästchen. Man wählt X oder O und setzt sein Zeichen über die Nummern der Felder; X beginnt.\n\nFür den C16 mit 16 KB, PAL und NTSC. Ungarische Texte.",
+  "texts": {
+    "de": "Tic-Tac-Toe gegen den Computer auf einem Feld aus drei mal drei Kästchen. Man wählt X oder O und setzt sein Zeichen über die Nummern der Felder; X beginnt.\n\nFür den C16 mit 16 KB, PAL und NTSC. Ungarische Texte.",
+    "en": "Noughts and crosses against the computer on a three by three board. You choose X or O and place your mark by entering the number of a square; X goes first.\n\nFor the C16 with 16 KB, PAL and NTSC. Text in Hungarian."
+  },
+  "images": {
+    "ss": "images/e8/e8cfada60b60292783c161be5b6dfbd940501b9a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

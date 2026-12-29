@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "be9ef475e05a6a105ba706b4a3a2351926661e14",
+  "md5": "c73dcec3fe78bd96bbbae88b13efac79",
+  "crc32": "0386228e",
+  "size": 23115,
+  "format": "PRG",
+  "files": [
+    "tetris_2k21_v1.2.prg"
+  ],
+  "title": "Tetris 2K21",
+  "year": "2021",
+  "publisher": "Legion of Doom",
+  "developer": "Csabo",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Steine aus je vier Quadraten fallen in einen Schacht und werden gedreht und verschoben, bis sie lückenlos liegen. Volle Reihen verschwinden, und mit jedem Level fallen die Steine schneller. Die Regeln folgen der NES-Fassung von Tetris.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC. Die Datei ist die Version 1.2 von 2023; daneben gibt es eine Fassung für den C16.\n\nCode: Csabo · Zusätzliche Grafik: KiCHY",
+  "texts": {
+    "de": "Steine aus je vier Quadraten fallen in einen Schacht und werden gedreht und verschoben, bis sie lückenlos liegen. Volle Reihen verschwinden, und mit jedem Level fallen die Steine schneller. Die Regeln folgen der NES-Fassung von Tetris.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC. Die Datei ist die Version 1.2 von 2023; daneben gibt es eine Fassung für den C16.\n\nCode: Csabo · Zusätzliche Grafik: KiCHY",
+    "en": "Pieces made of four squares fall into a well and are turned and moved until they fit without gaps. Complete rows disappear, and the pieces fall faster with every level. The rules follow the NES version of Tetris.\n\nFor the Plus/4 with 64 KB, PAL and NTSC. The file is version 1.2 from 2023; there is also a version for the C16.\n\nCode: Csabo · Additional graphics: KiCHY"
+  },
+  "images": {
+    "ss": "images/13/13c39e5df2ce3a32af470ff293d064d2adb717c8.png",
+    "sstitle": "images/a7/a7b22cffaa83da84508a1b5649c864c54c4daa30.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4af08368413c67b0065ebe4221ff8dd87e907054",
+  "md5": "e8bd423a1cb1a89246af3894fc59ee43",
+  "crc32": "8c8bf818",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Corman (1985)(CBM)[a].prg"
+  ],
+  "title": "Corman",
+  "year": "1985",
+  "publisher": "Commodore",
+  "developer": "Pierre Morel-Fourrier, Camille Saint-Saens",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Corman läuft über Stockwerke und Leitern, sammelt Gegenstände ein und hält sich Verfolger vom Leib.\n\nFür den C16 mit 16 KB, PAL und NTSC. Startlevel und Geschwindigkeit sind einstellbar.\n\nCode: Pierre Morel-Fourrier, Camille Saint-Saens",
+  "texts": {
+    "de": "Corman läuft über Stockwerke und Leitern, sammelt Gegenstände ein und hält sich Verfolger vom Leib.\n\nFür den C16 mit 16 KB, PAL und NTSC. Startlevel und Geschwindigkeit sind einstellbar.\n\nCode: Pierre Morel-Fourrier, Camille Saint-Saens",
+    "en": "Corman runs across floors and ladders, collects objects and keeps his pursuers at bay.\n\nFor the C16 with 16 KB, PAL and NTSC. Starting level and speed can be set.\n\nCode: Pierre Morel-Fourrier, Camille Saint-Saens"
+  },
+  "images": {
+    "ss": "images/17/175a4e5ce6624f4d60413b548a2b554b6a7b897f.png",
+    "sstitle": "images/82/82b9567e686413b3194a4fcacebd1836f17ddf08.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

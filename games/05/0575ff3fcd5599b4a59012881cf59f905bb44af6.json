@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0575ff3fcd5599b4a59012881cf59f905bb44af6",
+  "md5": "cbdb1796d002b865ba9ab724953252a7",
+  "crc32": "145f091d",
+  "size": 12113,
+  "format": "PRG",
+  "files": [
+    "Pac Man (1993)(Charon)(PD).prg"
+  ],
+  "title": "Pac Man",
+  "year": "1989",
+  "publisher": "Tronic-Verlag",
+  "developer": "Apos (Charon)",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Labyrinthspiel nach dem bekannten Vorbild: Man frisst alle Punkte und flieht vor den Geistern. Auf manchen Feldern liegen Fragezeichen und Bonusmarken.\n\nFür den C16 mit 16 KB, nur PAL. Programm zum Abtippen aus der Zeitschrift „Compute mit“.\n\nCode: Christian Prieth (Apos)",
+  "texts": {
+    "de": "Labyrinthspiel nach dem bekannten Vorbild: Man frisst alle Punkte und flieht vor den Geistern. Auf manchen Feldern liegen Fragezeichen und Bonusmarken.\n\nFür den C16 mit 16 KB, nur PAL. Programm zum Abtippen aus der Zeitschrift „Compute mit“.\n\nCode: Christian Prieth (Apos)",
+    "en": "A maze game after the well-known model: you eat all the dots and run from the ghosts. Some squares hold question marks and bonus markers.\n\nFor the C16 with 16 KB, PAL only. A type-in program from the German magazine “Compute mit”.\n\nCode: Christian Prieth (Apos)"
+  },
+  "images": {
+    "ss": "images/0d/0d09e7e3111b3fd894d8d1563399bd23fceaadc3.png",
+    "sstitle": "images/31/312427bb7391b78d8059ecb56d0706ac7670da37.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

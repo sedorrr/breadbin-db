@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "fe93ef46da15bb1fcbfd8631bcebd965d322e462",
+  "md5": "f34570564c4dcdc280273cd9bbf716c6",
+  "crc32": "22156bb6",
+  "size": 25750,
+  "format": "PRG",
+  "files": [
+    "cuthbert_in_castle_wolfenstein.prg"
+  ],
+  "title": "Cuthbert in Castle Wolfenstein",
+  "year": "2026",
+  "developer": "Proky, Csabo",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Cuthbert sucht 1943 Schätze unter Burg Wolfenstein. Der Anfang zeigt einen Schacht von der Seite, danach geht es in der Ich-Perspektive durch zehn Level. Man sammelt alle Truhen ein und kämpft mit Pistole, Schrotflinte und Maschinenpistole gegen Monster, die aus Eiern schlüpfen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Proky, Csabo",
+  "texts": {
+    "de": "Cuthbert sucht 1943 Schätze unter Burg Wolfenstein. Der Anfang zeigt einen Schacht von der Seite, danach geht es in der Ich-Perspektive durch zehn Level. Man sammelt alle Truhen ein und kämpft mit Pistole, Schrotflinte und Maschinenpistole gegen Monster, die aus Eiern schlüpfen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Proky, Csabo",
+    "en": "In 1943 Cuthbert goes looking for treasure beneath Castle Wolfenstein. The opening shows a shaft from the side, after which you move through ten levels in first person. You collect all the chests and fight monsters that hatch from eggs with a pistol, a shotgun and a submachine gun.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Proky, Csabo"
+  },
+  "images": {
+    "ss": "images/b0/b064f353341c37a387e4b3a0260b06b6cf7d833e.png",
+    "sstitle": "images/44/44f8a4db35e3af043c672e62538bf65a71d4192a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

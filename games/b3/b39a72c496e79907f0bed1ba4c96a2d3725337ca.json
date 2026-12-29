@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b39a72c496e79907f0bed1ba4c96a2d3725337ca",
+  "md5": "f87f76234c0e764d5df324cf6f8972d7",
+  "crc32": "5871386b",
+  "size": 48392,
+  "format": "PRG",
+  "files": [
+    "Elite (1989)(Pigmy)(Plus4)[p].prg"
+  ],
+  "title": "Elite",
+  "year": "1989",
+  "publisher": "Pigmy",
+  "developer": "Gimpy (Umsetzung); Original: David Braben, Ian Bell",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Als Kommandant Jameson startet man mit einem kleinen Raumschiff und 100 Credits im System Lave. Man handelt mit Waren zwischen den Planeten, rüstet das Schiff auf und verteidigt sich im dreidimensionalen Drahtgitter-Weltraum gegen Piraten. Ein festes Ziel gibt es nicht; der eigene Rang steigt mit den Abschüssen.\n\nDie Umsetzung für den Plus/4 entstand nach der C64-Fassung und braucht 64 KB Speicher. Vor dem Spiel läuft ein kurzes Intro der Gruppe Pigmy.",
+  "texts": {
+    "de": "Als Kommandant Jameson startet man mit einem kleinen Raumschiff und 100 Credits im System Lave. Man handelt mit Waren zwischen den Planeten, rüstet das Schiff auf und verteidigt sich im dreidimensionalen Drahtgitter-Weltraum gegen Piraten. Ein festes Ziel gibt es nicht; der eigene Rang steigt mit den Abschüssen.\n\nDie Umsetzung für den Plus/4 entstand nach der C64-Fassung und braucht 64 KB Speicher. Vor dem Spiel läuft ein kurzes Intro der Gruppe Pigmy.",
+    "en": "As Commander Jameson you start with a small ship and 100 credits in the Lave system. You trade goods between planets, upgrade the ship and defend yourself against pirates in three-dimensional wireframe space. There is no fixed goal; your rank rises with your kills.\n\nThis Plus/4 conversion was made from the C64 version and needs 64 KB of memory. A short intro by the group Pigmy runs before the game."
+  },
+  "images": {
+    "ss": "images/94/941c3c4aeb7c5029266d64232ab73617743043ee.png",
+    "sstitle": "images/51/510a690a85ad00a5dee9b70e7886a3c848cabee1.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

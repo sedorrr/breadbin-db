@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f17b97d7dce1966698a3e39f8a868b1c92f980d4",
+  "md5": "21f3f320a1506b720ff7688b6dbcee50",
+  "crc32": "b86fb35a",
+  "size": 8305,
+  "format": "PRG",
+  "files": [
+    "cut_the_crap!.prg"
+  ],
+  "title": "Cut the Crap!",
+  "year": "2026",
+  "developer": "Proky, Csabo",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Mit der Maus zieht man bei gedrückter Taste Schnitte durch hochgeworfenen Müll; mehrere Treffer hintereinander zählen als Kombination. Wertvolle Gegenstände und Farbdosen lässt man in Ruhe, eine getroffene Bombe beendet das Spiel.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Braucht eine Maus (seriell oder 1351).\n\nCode: Proky, Csabo",
+  "texts": {
+    "de": "Mit der Maus zieht man bei gedrückter Taste Schnitte durch hochgeworfenen Müll; mehrere Treffer hintereinander zählen als Kombination. Wertvolle Gegenstände und Farbdosen lässt man in Ruhe, eine getroffene Bombe beendet das Spiel.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Braucht eine Maus (seriell oder 1351).\n\nCode: Proky, Csabo",
+    "en": "Holding down the mouse button, you slice through junk that is thrown into the air; several hits in a row count as a combo. Valuable items and paint cans are to be left alone, and hitting a bomb ends the game.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Needs a mouse (serial or 1351).\n\nCode: Proky, Csabo"
+  },
+  "images": {
+    "ss": "images/ef/ef45c9276979ff9525e49774889b50945bf8af2e.png",
+    "sstitle": "images/50/50f95e4346c71dfed535fa59951375d503cd1031.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

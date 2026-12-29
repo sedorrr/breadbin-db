@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "822dbb335bf53ab1844f31e81cda75d3c58a1a0e",
+  "md5": "c604b4af9f3cbbdf4dc67f11022f23d1",
+  "crc32": "ca10eaa1",
+  "size": 36423,
+  "format": "PRG",
+  "files": [
+    "the_pit.prg"
+  ],
+  "title": "The Pit",
+  "year": "2020",
+  "publisher": "Doug",
+  "developer": "Doug",
+  "genres": [
+    "Action / Labyrinth",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Grabspiel nach Art von Boulder Dash: Man gräbt sich durch Höhlen voller Erde, sammelt die verlangte Zahl von Schätzen und erreicht den Ausgang. Felsen, denen man die Unterlage nimmt, fallen herab und können Gegner erschlagen, aber auch einen selbst.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC.\n\nCode: Doug · Musik: Luca, MIK",
+  "texts": {
+    "de": "Grabspiel nach Art von Boulder Dash: Man gräbt sich durch Höhlen voller Erde, sammelt die verlangte Zahl von Schätzen und erreicht den Ausgang. Felsen, denen man die Unterlage nimmt, fallen herab und können Gegner erschlagen, aber auch einen selbst.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC.\n\nCode: Doug · Musik: Luca, MIK",
+    "en": "A digging game in the style of Boulder Dash: you dig through caves full of earth, collect the required number of treasures and reach the exit. Rocks whose support is removed fall and can crush enemies, but also you.\n\nFor the Plus/4 with 64 KB, PAL and NTSC.\n\nCode: Doug · Music: Luca, MIK"
+  },
+  "images": {
+    "ss": "images/67/67701751fb1aa7bfe117fb6084d34c842b054aec.png",
+    "sstitle": "images/c9/c9d85420cb00ae15473b0c9219a3821edc30cb46.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

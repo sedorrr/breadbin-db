@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6edfe7c8822e272e238bccca5be5a17ace68216b",
+  "md5": "a3248c166a3b74c4502b233bc688cac5",
+  "crc32": "48f34ebb",
+  "size": 21681,
+  "format": "PRG",
+  "files": [
+    "Choplifter (1990)(Muffbusters)[p].prg"
+  ],
+  "title": "Choplifter",
+  "year": "1990",
+  "publisher": "Muffbusters",
+  "developer": "Mucsi (Umsetzung); Original: Dan Gorlin",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Hubschrauber holt man Geiseln aus feindlichem Gebiet. Man schießt die Baracken auf, landet vorsichtig neben den Gefangenen und fliegt sie zur eigenen Basis; Panzer, Jets und Luftminen greifen an. An Bord ist nur für eine begrenzte Zahl Platz.\n\nUmsetzung der C64-Fassung für PAL-Geräte mit 64 KB.\n\nUmsetzung: Mucsi",
+  "texts": {
+    "de": "Mit einem Hubschrauber holt man Geiseln aus feindlichem Gebiet. Man schießt die Baracken auf, landet vorsichtig neben den Gefangenen und fliegt sie zur eigenen Basis; Panzer, Jets und Luftminen greifen an. An Bord ist nur für eine begrenzte Zahl Platz.\n\nUmsetzung der C64-Fassung für PAL-Geräte mit 64 KB.\n\nUmsetzung: Mucsi",
+    "en": "You fly a helicopter to bring hostages out of enemy territory. You shoot open the barracks, land carefully beside the prisoners and fly them to your own base; tanks, jets and air mines attack. There is only room for a limited number on board.\n\nConversion of the C64 version for PAL machines with 64 KB.\n\nConversion: Mucsi"
+  },
+  "images": {
+    "ss": "images/53/5354579effac4a281234404fdd5cb7339e9d4102.png",
+    "sstitle": "images/42/42c0d177e1209c248c0ae21ad49d44f597a4acae.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

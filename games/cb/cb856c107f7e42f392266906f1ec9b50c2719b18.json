@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "cb856c107f7e42f392266906f1ec9b50c2719b18",
+  "md5": "df9c57543cc6aca30ec2bacf79434366",
+  "crc32": "f89531ff",
+  "size": 41831,
+  "format": "PRG",
+  "files": [
+    "dizzy_ii_-_treasure_island_dizzy.prg"
+  ],
+  "title": "Treasure Island Dizzy",
+  "year": "2020",
+  "publisher": "Ulysses777",
+  "developer": "Ulysses777 (Umsetzung); Original: The Oliver Twins",
+  "genres": [
+    "Action / Abenteuer",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Das Ei Dizzy ist auf einer Schatzinsel gestrandet und sucht einen Weg nach Hause. Es läuft und springt durch die Bildschirme, sammelt Gegenstände und setzt sie an der passenden Stelle ein. Dizzy hat nur ein Leben und kann höchstens drei Gegenstände tragen.\n\nZweiter Teil der Reihe, Umsetzung für den Plus/4 mit 64 KB, für PAL und NTSC.",
+  "texts": {
+    "de": "Das Ei Dizzy ist auf einer Schatzinsel gestrandet und sucht einen Weg nach Hause. Es läuft und springt durch die Bildschirme, sammelt Gegenstände und setzt sie an der passenden Stelle ein. Dizzy hat nur ein Leben und kann höchstens drei Gegenstände tragen.\n\nZweiter Teil der Reihe, Umsetzung für den Plus/4 mit 64 KB, für PAL und NTSC.",
+    "en": "Dizzy the egg is stranded on a treasure island and looks for a way home. He runs and jumps through the screens, collects items and uses them in the right place. Dizzy has only one life and can carry no more than three items.\n\nSecond part of the series, converted for the Plus/4 with 64 KB, for PAL and NTSC."
+  },
+  "images": {
+    "ss": "images/db/db4318cf260c9641076fe0107344741241b5d18c.png",
+    "sstitle": "images/12/12471df13e8a30855dc91902a42de6bd2e41a51b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

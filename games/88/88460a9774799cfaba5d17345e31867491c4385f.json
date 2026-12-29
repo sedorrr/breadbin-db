@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "88460a9774799cfaba5d17345e31867491c4385f",
+  "md5": "75255d2f9ea3a06e574d039259e98945",
+  "crc32": "4709ea36",
+  "size": 29360,
+  "format": "PRG",
+  "files": [
+    "Space Warrior (1992)(Kuni)(PD).prg"
+  ],
+  "title": "Space Warrior",
+  "year": "1992",
+  "publisher": "Kuni",
+  "developer": "Kuni",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "In vier Leveln schießt man gegnerische Raumschiffe ab und weicht ihrem Feuer aus.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Kuni",
+  "texts": {
+    "de": "In vier Leveln schießt man gegnerische Raumschiffe ab und weicht ihrem Feuer aus.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Kuni",
+    "en": "In four levels you shoot down enemy spaceships and dodge their fire.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Kuni"
+  },
+  "images": {
+    "sstitle": "images/1e/1e839e0780d447841673d5a05aea17cf896bb67d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

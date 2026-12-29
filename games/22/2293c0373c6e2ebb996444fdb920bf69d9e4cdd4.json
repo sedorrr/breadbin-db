@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "2293c0373c6e2ebb996444fdb920bf69d9e4cdd4",
+  "md5": "be1d8dc2ee8ae0594284c9c1d219d595",
+  "crc32": "3b215f1f",
+  "size": 12018,
+  "format": "PRG",
+  "files": [
+    "astro_fighter.prg"
+  ],
+  "title": "Astro Fighter",
+  "year": "2026",
+  "developer": "unbekannt; Original: Data East",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten von 1979: Am unteren Rand steuert man sein Schiff und schießt nacheinander auf mehrere Formationen von Angreifern, bis am Ende das Mutterschiff wartet. Verfehlt man zu viele, geht der Treibstoff aus.\n\nFür den C16 mit 16 KB, nur PAL. F1 wechselt die Steuerung, F2 startet.",
+  "texts": {
+    "de": "Umsetzung des Automaten von 1979: Am unteren Rand steuert man sein Schiff und schießt nacheinander auf mehrere Formationen von Angreifern, bis am Ende das Mutterschiff wartet. Verfehlt man zu viele, geht der Treibstoff aus.\n\nFür den C16 mit 16 KB, nur PAL. F1 wechselt die Steuerung, F2 startet.",
+    "en": "A conversion of the 1979 arcade game: you steer your ship along the bottom and shoot at several formations of attackers in turn until the mother ship appears. Fuel is limited.\n\nFor the C16 with 16 KB, PAL only. F1 changes the controls, F2 starts."
+  },
+  "images": {
+    "ss": "images/af/aff423108b54d05cf5e7abf5fdaec6861748c612.png",
+    "sstitle": "images/ae/ae436a73886f549860668ac617aced2b694a8b4f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "fc7f479afa8992978e085de0d3f89303eaf89fa2",
+  "md5": "356a14c3feecf2e75fe748c630b46bd8",
+  "crc32": "0fca8fec",
+  "size": 45569,
+  "format": "PRG",
+  "files": [
+    "European Games (1987)(Tynesoft Computer Software)(GB)[cr CMS].prg"
+  ],
+  "title": "European Games",
+  "year": "1987",
+  "publisher": "Tynesoft",
+  "developer": "Ian Davison",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-4",
+  "synopsis": "Sportspiel mit fünf Disziplinen: Weitsprung, Schwimmen, Gewichtheben, Hammerwurf und Rudern. Bis zu vier Personen treten nacheinander an.\n\nFür den C16 mit 16 KB, nur PAL. Sollte ursprünglich Commonwealth Games heißen.\n\nCode: Ian Davison · Grafik: Dave Croft, Kevin Blake",
+  "texts": {
+    "de": "Sportspiel mit fünf Disziplinen: Weitsprung, Schwimmen, Gewichtheben, Hammerwurf und Rudern. Bis zu vier Personen treten nacheinander an.\n\nFür den C16 mit 16 KB, nur PAL. Sollte ursprünglich Commonwealth Games heißen.\n\nCode: Ian Davison · Grafik: Dave Croft, Kevin Blake",
+    "en": "A sports game with five events: long jump, swimming, weight lifting, hammer throw and rowing. Up to four people compete in turn.\n\nFor the C16 with 16 KB, PAL only. Originally planned as Commonwealth Games.\n\nCode: Ian Davison · Graphics: Dave Croft, Kevin Blake"
+  },
+  "images": {
+    "sstitle": "images/f4/f4bdb4881b926f832a4a435be7dcbec5dfd4c57b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

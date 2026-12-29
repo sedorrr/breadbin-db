@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5bcf087c3f91f0fe45af7e3a091814a87e87eb50",
+  "md5": "02297cfb0260126556470856c62fac7e",
+  "crc32": "b53658a9",
+  "size": 9526,
+  "format": "PRG",
+  "files": [
+    "Domingo (1989)(Wolfsoft Supertronic)(de).prg"
+  ],
+  "title": "Domingo",
+  "year": "1989",
+  "publisher": "Wolfsoft Supertronic",
+  "developer": "Bernd Wolf",
+  "genres": [
+    "Brettspiele",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Legespiel gegen den Computer: Beide erhalten drei zufällige Steinkombinationen und legen sie abwechselnd so an, dass mindestens drei gleiche Steine in einer Reihe liegen. Schräge Reihen zählen doppelt.\n\nFür den C16 mit 16 KB, PAL und NTSC. Deutsche Texte.\n\nCode: Bernd Wolf",
+  "texts": {
+    "de": "Legespiel gegen den Computer: Beide erhalten drei zufällige Steinkombinationen und legen sie abwechselnd so an, dass mindestens drei gleiche Steine in einer Reihe liegen. Schräge Reihen zählen doppelt.\n\nFür den C16 mit 16 KB, PAL und NTSC. Deutsche Texte.\n\nCode: Bernd Wolf",
+    "en": "A tile-laying game against the computer: both sides receive three random combinations of tiles and take turns placing them so that at least three equal tiles form a line. Diagonal lines count double.\n\nFor the C16 with 16 KB, PAL and NTSC. Text in German.\n\nCode: Bernd Wolf"
+  },
+  "images": {
+    "ss": "images/a3/a3229ee4a45efb551012a38075cd998f13c465bd.png",
+    "sstitle": "images/78/7835fc8fd792d9a79323904b8d616b2474e34267.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

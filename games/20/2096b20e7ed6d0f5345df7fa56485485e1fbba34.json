@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2096b20e7ed6d0f5345df7fa56485485e1fbba34",
+  "md5": "5c122c013d5762601746de61c411d648",
+  "crc32": "811fe138",
+  "size": 39450,
+  "format": "PRG",
+  "files": [
+    "dynamite_dan_+4.prg"
+  ],
+  "title": "Dynamite Dan +4",
+  "year": "2026",
+  "publisher": "KiCHY",
+  "developer": "KiCHY; Original: Rod Bowkett (Mirrorsoft)",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung von Dynamite Dan: Im Versteck von Dr. Blitzen sucht man acht Dynamitstangen, sprengt damit den Tresor und flieht mit den Plänen zum Luftschiff. Essen hält die Energie hoch, der Fluss beendet das Spiel sofort.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Die Datei enthält eine Anleitung zum Blättern; ESC startet das Spiel.\n\nUmsetzung: KiCHY",
+  "texts": {
+    "de": "Umsetzung von Dynamite Dan: Im Versteck von Dr. Blitzen sucht man acht Dynamitstangen, sprengt damit den Tresor und flieht mit den Plänen zum Luftschiff. Essen hält die Energie hoch, der Fluss beendet das Spiel sofort.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Die Datei enthält eine Anleitung zum Blättern; ESC startet das Spiel.\n\nUmsetzung: KiCHY",
+    "en": "A conversion of Dynamite Dan: in Dr Blitzen's hideout you look for eight sticks of dynamite, blow the safe with them and escape to the airship with the plans. Food keeps your energy up, and falling into the river ends the game at once.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. The file includes a paged manual; ESC starts the game.\n\nConversion: KiCHY"
+  },
+  "images": {
+    "ss": "images/8c/8c4cb3a60adfcd99e94aed2177c140ab05d93c4d.png",
+    "sstitle": "images/fd/fdf7e49c4a63ef9a4f7a6df8ba75598fcf7c9c8a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

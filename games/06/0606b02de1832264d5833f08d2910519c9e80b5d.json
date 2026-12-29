@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0606b02de1832264d5833f08d2910519c9e80b5d",
+  "md5": "9b9419989bf26063ac49a0ea1c604bfa",
+  "crc32": "5526049a",
+  "size": 2913,
+  "format": "PRG",
+  "files": [
+    "Assedio (1985-05-17)(Papersoft)(IT)[p].prg"
+  ],
+  "title": "Assedio",
+  "year": "1985",
+  "publisher": "J.soft",
+  "developer": "Franco Sarcina",
+  "genres": [
+    "Strategie",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Zwei Burgen, zwei Katapulte und eine Mauer dazwischen: Man stellt die Wurfweite ein, verschiebt das Katapult und schleudert Steine auf die Burg des Computers, der zurückwirft.\n\nFür den C16 mit 16 KB, PAL und NTSC. Italienische Texte; zuerst im Magazin Papersoft abgedruckt. Der Titel bedeutet Belagerung.\n\nCode: Franco Sarcina",
+  "texts": {
+    "de": "Zwei Burgen, zwei Katapulte und eine Mauer dazwischen: Man stellt die Wurfweite ein, verschiebt das Katapult und schleudert Steine auf die Burg des Computers, der zurückwirft.\n\nFür den C16 mit 16 KB, PAL und NTSC. Italienische Texte; zuerst im Magazin Papersoft abgedruckt. Der Titel bedeutet Belagerung.\n\nCode: Franco Sarcina",
+    "en": "Two castles, two catapults and a wall in between: you set the range, move the catapult and hurl rocks at the castle of the computer, which throws back.\n\nFor the C16 with 16 KB, PAL and NTSC. Text in Italian; first printed in the magazine Papersoft. The title means siege.\n\nCode: Franco Sarcina"
+  },
+  "images": {
+    "ss": "images/08/08c145be34fa82a6f20b2fb81f93d4ec4923c7f1.png",
+    "sstitle": "images/81/81f7ec26a7f9d05632fb5a1691f7ced6c2c71ff9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

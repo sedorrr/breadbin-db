@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "66927b2ba6035e877d4e549ed995a0ac5348590f",
+  "md5": "5839c7147be13f60f6b4bbefd497a509",
+  "crc32": "f8503839",
+  "size": 819200,
+  "format": "D81",
+  "files": [
+    "sherlock_the_riddle_of_the_crown_jewels.d81"
+  ],
+  "title": "Sherlock: The Riddle of the Crown Jewels",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Bob Bates (Challenge)",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1987. Aus dem Tower von London sind die Kronjuwelen verschwunden, und bis zum Jubiläum der Königin bleiben nur 48 Stunden. Man spielt Dr. Watson, dem Sherlock Holmes diesmal die Leitung der Ermittlungen überlässt, und folgt den gereimten Hinweisen des Diebes durch das London von 1887.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte, läuft mit dem Interpreter Ozmoo. Die Diskette braucht das Laufwerk 1581.\n\nText: Bob Bates (Challenge)",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1987. Aus dem Tower von London sind die Kronjuwelen verschwunden, und bis zum Jubiläum der Königin bleiben nur 48 Stunden. Man spielt Dr. Watson, dem Sherlock Holmes diesmal die Leitung der Ermittlungen überlässt, und folgt den gereimten Hinweisen des Diebes durch das London von 1887.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte, läuft mit dem Interpreter Ozmoo. Die Diskette braucht das Laufwerk 1581.\n\nText: Bob Bates (Challenge)",
+    "en": "A conversion of Infocom's 1987 text adventure. The crown jewels have vanished from the Tower of London, and only 48 hours are left until the Queen's jubilee. You play Dr Watson, whom Sherlock Holmes puts in charge of the investigation this time, and follow the thief's rhyming clues through the London of 1887.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in English, runs with the Ozmoo interpreter. The disk needs a 1581 drive.\n\nText: Bob Bates (Challenge)"
+  },
+  "images": {
+    "ss": "images/ac/ac3d53b9fc7c202e5cb2e43d9a149e295fbaa8b6.png",
+    "sstitle": "images/1c/1c9acb40df335dda054b05976be11d63c647467d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

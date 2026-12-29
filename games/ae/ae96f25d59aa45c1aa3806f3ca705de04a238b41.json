@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ae96f25d59aa45c1aa3806f3ca705de04a238b41",
+  "md5": "5acf9d827a53fb2d201c487842c60694",
+  "crc32": "48138b87",
+  "size": 22004,
+  "format": "PRG",
+  "files": [
+    "pub_team_manager.prg"
+  ],
+  "title": "Pub Team Manager",
+  "year": "2026",
+  "publisher": "8BitSquad",
+  "developer": "Daz Edwards",
+  "genres": [
+    "Strategie",
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Fußballmanager für eine Kneipenmannschaft: Man stellt die Elf auf, hält die Finanzen zusammen und führt das Team durch die Saison.\n\nBraucht 32 KB Speicher, PAL und NTSC, nur auf Diskette. Fassung für 32 KB; für den C16 gibt es Pub Team Manager 16.\n\nCode und Musik: Daz Edwards · Titelbild: John Henderson",
+  "texts": {
+    "de": "Fußballmanager für eine Kneipenmannschaft: Man stellt die Elf auf, hält die Finanzen zusammen und führt das Team durch die Saison.\n\nBraucht 32 KB Speicher, PAL und NTSC, nur auf Diskette. Fassung für 32 KB; für den C16 gibt es Pub Team Manager 16.\n\nCode und Musik: Daz Edwards · Titelbild: John Henderson",
+    "en": "A football management game for a pub team: you pick the side, manage the finances and guide the team through the season.\n\nNeeds 32 KB of memory, PAL and NTSC, disk only. Version for 32 KB; for the C16 there is Pub Team Manager 16.\n\nCode and Music: Daz Edwards · Titelbild: John Henderson"
+  },
+  "images": {
+    "sstitle": "images/91/91ae2a44365fb9255525c4bb7de7271260c2def1.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c2345b5a6453a00da6691f219a41c0771aa8c06f",
+  "md5": "2c67a7a929d0e004723f649423aae1be",
+  "crc32": "fc481415",
+  "size": 19600,
+  "format": "PRG",
+  "files": [
+    "Hell 2, The (19xx)(Scorpions)(PD).prg"
+  ],
+  "title": "The Hell 2",
+  "year": "1993",
+  "publisher": "Scorpions",
+  "developer": "Reddi",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Zweiter Teil: Wieder steuert man einen Hubschrauber durch ein Höhlenlabyrinth und weicht Gegnern, Felsen und Wänden aus. Jede Berührung kostet Energie, es gibt drei Leben.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Reddi · Grafik: KiCHY · Level: Unreal",
+  "texts": {
+    "de": "Zweiter Teil: Wieder steuert man einen Hubschrauber durch ein Höhlenlabyrinth und weicht Gegnern, Felsen und Wänden aus. Jede Berührung kostet Energie, es gibt drei Leben.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Reddi · Grafik: KiCHY · Level: Unreal",
+    "en": "The second part: again you fly a helicopter through a cave labyrinth and avoid enemies, rocks and walls. Every touch costs energy, and there are three lives.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Reddi · Graphics: KiCHY · Level: Unreal"
+  },
+  "images": {
+    "ss": "images/2a/2a54575df79d4bdbf10bd03cbaec787e8f27699a.png",
+    "sstitle": "images/ab/ab7938c2026d71d2190b2e7d7e429983e5c9f6da.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

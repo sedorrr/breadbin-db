@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "be8d3ad20e6d958d6a37753532447bbb8bac2cb7",
+  "md5": "7db6a6450f00015ebe921adbd0f58f4e",
+  "crc32": "fd6041e9",
+  "size": 261206,
+  "format": "TAP",
+  "files": [
+    "Icicle Works (1985)(Commodore).tap"
+  ],
+  "title": "Icicle Works",
+  "year": "1985",
+  "publisher": "Commodore",
+  "developer": "Doug Turner",
+  "genres": [
+    "Action / Labyrinth",
+    "Puzzle"
+  ],
+  "players": "1-2",
+  "synopsis": "Grabespiel nach Art von Boulder Dash in winterlicher Umgebung: Man gräbt sich durch den Schnee, lässt Eisbrocken fallen und sammelt in jedem Raum eine bestimmte Zahl von Geschenken, bevor die Zeit abläuft. Es gibt 16 Räume.\n\nFür PAL und NTSC. Im Titelbild lassen sich Steuerung, Musik und Spielerzahl einstellen; die Leertaste startet das Spiel.\n\nCode: Doug Turner",
+  "texts": {
+    "de": "Grabespiel nach Art von Boulder Dash in winterlicher Umgebung: Man gräbt sich durch den Schnee, lässt Eisbrocken fallen und sammelt in jedem Raum eine bestimmte Zahl von Geschenken, bevor die Zeit abläuft. Es gibt 16 Räume.\n\nFür PAL und NTSC. Im Titelbild lassen sich Steuerung, Musik und Spielerzahl einstellen; die Leertaste startet das Spiel.\n\nCode: Doug Turner",
+    "en": "A digging game in the style of Boulder Dash in a wintry setting: you tunnel through the snow, make lumps of ice fall and collect a set number of presents in every room before time runs out. There are 16 rooms.\n\nFor PAL and NTSC. Controls, music and number of players are set on the title screen; the space bar starts the game.\n\nCode: Doug Turner"
+  },
+  "images": {
+    "ss": "images/72/72f645618e54c8730298bea98399ef08a3b8cbe5.png",
+    "sstitle": "images/51/518d082164f9eac4bb7f25f7fa9dc4e89a32849e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

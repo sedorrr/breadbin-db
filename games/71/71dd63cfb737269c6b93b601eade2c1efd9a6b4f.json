@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "71dd63cfb737269c6b93b601eade2c1efd9a6b4f",
+  "md5": "d5fc29912e76f826a32c601d2d489667",
+  "crc32": "331f9830",
+  "size": 184887,
+  "format": "TAP",
+  "files": [
+    "Death Ships (1993)(Kuni).tap"
+  ],
+  "title": "Deathships",
+  "year": "1993",
+  "developer": "Kuni",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "2",
+  "synopsis": "Schiffe versenken für zwei Personen: Jeder verteilt seine Flotte auf dem eigenen Plan, danach schießt man abwechselnd auf die Felder des anderen, bis alle Schiffe gesunken sind.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Kuni",
+  "texts": {
+    "de": "Schiffe versenken für zwei Personen: Jeder verteilt seine Flotte auf dem eigenen Plan, danach schießt man abwechselnd auf die Felder des anderen, bis alle Schiffe gesunken sind.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Kuni",
+    "en": "Battleships for two people: each player places a fleet on their own grid, then both take turns firing at the other's squares until all ships are sunk.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Kuni"
+  },
+  "images": {
+    "sstitle": "images/0e/0ea7836066f208284b713b9722be89ef5d96adef.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

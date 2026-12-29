@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1f1ab92c3d13ba15349d001ee1e4acb65df2b8ee",
+  "md5": "0e82727aa986471ed16499c7cc1caa1b",
+  "crc32": "e43676ed",
+  "size": 584435,
+  "format": "TAP",
+  "files": [
+    "Airwolf (1985)(Elite)(GB)[a].tap"
+  ],
+  "title": "Airwolf",
+  "year": "1985",
+  "publisher": "Elite Systems",
+  "developer": "Richard Ikin",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Mit dem Hubschrauber aus der Fernsehserie fliegt man durch ein enges Höhlensystem, um Gefangene zu retten und zur Basis zu bringen. Wände und Gegner kosten Leben, ein Bonuszähler läuft rückwärts. Die Höhlen bestehen aus einzelnen Bildschirmen ohne Scrolling.\n\nFür PAL und NTSC, im Spiel als „Airwolf 16“ bezeichnet. Eine der Dateien enthält einen Trainer (+1).\n\nCode: Richard Ikin",
+  "texts": {
+    "de": "Mit dem Hubschrauber aus der Fernsehserie fliegt man durch ein enges Höhlensystem, um Gefangene zu retten und zur Basis zu bringen. Wände und Gegner kosten Leben, ein Bonuszähler läuft rückwärts. Die Höhlen bestehen aus einzelnen Bildschirmen ohne Scrolling.\n\nFür PAL und NTSC, im Spiel als „Airwolf 16“ bezeichnet. Eine der Dateien enthält einen Trainer (+1).\n\nCode: Richard Ikin",
+    "en": "In the helicopter from the TV series you fly through a narrow cave system to rescue prisoners and bring them back to base. Walls and enemies cost lives, and a bonus counter runs down. The caves are made up of single screens without scrolling.\n\nFor PAL and NTSC, called \"Airwolf 16\" in the game. One of the files includes a trainer (+1).\n\nCode: Richard Ikin"
+  },
+  "images": {
+    "ss": "images/56/56777812cd0d1bcaafcfc95c0195c57e762a152f.png",
+    "sstitle": "images/09/09d5a2abb329e3074da85cadfcb89188aeb6e5fb.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

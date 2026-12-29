@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ae5966469c9cc39d8170b62ffa0c82a430cc135e",
+  "md5": "ed08aeed60b37dd2c5144cf5d7abb297",
+  "crc32": "92235780",
+  "size": 12288,
+  "format": "PRG",
+  "files": [
+    "Pancho (1985)(CBM).prg"
+  ],
+  "title": "Pancho",
+  "year": "1985",
+  "publisher": "Commodore",
+  "developer": "Olivier Barthelemy",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Pancho hüpft auf einem Hang aus Würfeln und färbt jedes Feld um, auf dem er landet. Gegner jagen ihn oder färben zurück. Zwölf Level.\n\nFür den C16 mit 16 KB, nur PAL. Gespielt wird mit schrägen Joystickbewegungen in Port 2 oder mit den Cursortasten.\n\nCode: Olivier Barthelemy",
+  "texts": {
+    "de": "Pancho hüpft auf einem Hang aus Würfeln und färbt jedes Feld um, auf dem er landet. Gegner jagen ihn oder färben zurück. Zwölf Level.\n\nFür den C16 mit 16 KB, nur PAL. Gespielt wird mit schrägen Joystickbewegungen in Port 2 oder mit den Cursortasten.\n\nCode: Olivier Barthelemy",
+    "en": "Pancho hops on a slope of cubes and changes the colour of every square he lands on. Enemies chase him or change the colours back. Twelve levels.\n\nFor the C16 with 16 KB, PAL only. Played with diagonal joystick moves in port 2 or the cursor keys.\n\nCode: Olivier Barthelemy"
+  },
+  "images": {
+    "ss": "images/e0/e0d41920017c8d24789d4b21658e8c5a33a90b73.png",
+    "sstitle": "images/1e/1e69c7d5288902fc5c6efa2ad6807c2946a472a9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

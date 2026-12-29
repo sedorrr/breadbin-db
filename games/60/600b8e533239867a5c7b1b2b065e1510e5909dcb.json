@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "600b8e533239867a5c7b1b2b065e1510e5909dcb",
+  "md5": "e868a17b5b4c97e19a6be90b5b00b895",
+  "crc32": "96c23be1",
+  "size": 9217,
+  "format": "PRG",
+  "files": [
+    "Ramazuri (1988)(Muffbusters)(Plus4)(hu)(PD).prg"
+  ],
+  "title": "Ramazuri",
+  "year": "1988",
+  "publisher": "Muffbusters",
+  "developer": "Muffbusters",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Es ist der 23. Dezember, und man hat noch kein Geschenk: Für Vater, Mutter und Bruder sollen Krawatte, Hauskleid und eine kleine Eisenbahn her. Man steht früh auf, verdient Geld und sucht die richtigen Geschäfte.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Ungarische Texte.\n\nUmsetzung: Muffbusters",
+  "texts": {
+    "de": "Es ist der 23. Dezember, und man hat noch kein Geschenk: Für Vater, Mutter und Bruder sollen Krawatte, Hauskleid und eine kleine Eisenbahn her. Man steht früh auf, verdient Geld und sucht die richtigen Geschäfte.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Ungarische Texte.\n\nUmsetzung: Muffbusters",
+    "en": "It is 23 December and you have no presents yet: a tie, a housecoat and a toy train are needed for father, mother and brother. You get up early, earn money and look for the right shops.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in Hungarian.\n\nConversion: Muffbusters"
+  },
+  "images": {
+    "ss": "images/f7/f70fb11861c4d51ee551f13fd08bf903307fb2c3.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

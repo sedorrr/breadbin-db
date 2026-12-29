@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6ff8fad586c0c50cb154a0551d37c67943d047bf",
+  "md5": "2f32476b3b7c214e3cbf0ab77728329f",
+  "crc32": "bd6ed230",
+  "size": 45651,
+  "format": "PRG",
+  "files": [
+    "wizard_of_wor_classic_fixed.prg"
+  ],
+  "title": "Wizard of Wor Classic",
+  "year": "2023",
+  "publisher": "TCFS",
+  "developer": "TCFS; Original: Midway",
+  "genres": [
+    "Action / Labyrinth",
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "In einem Labyrinth schießen ein oder zwei Spieler auf Monster, die teils unsichtbar werden und nur auf dem Radar zu sehen sind. Sind alle erledigt, erscheinen manchmal der Worluk und der Zauberer selbst. Zu zweit kann man sich gegenseitig treffen.\n\nUmsetzung der C64-Fassung für den Plus/4 mit 64 KB, für PAL und NTSC. Die Datei ist die korrigierte Fassung; später erschien auch eine Netzwerkfassung.\n\nCode: TCFS · Zusätzliche Grafik: Unreal, Chronos · Musik: Csabo",
+  "texts": {
+    "de": "In einem Labyrinth schießen ein oder zwei Spieler auf Monster, die teils unsichtbar werden und nur auf dem Radar zu sehen sind. Sind alle erledigt, erscheinen manchmal der Worluk und der Zauberer selbst. Zu zweit kann man sich gegenseitig treffen.\n\nUmsetzung der C64-Fassung für den Plus/4 mit 64 KB, für PAL und NTSC. Die Datei ist die korrigierte Fassung; später erschien auch eine Netzwerkfassung.\n\nCode: TCFS · Zusätzliche Grafik: Unreal, Chronos · Musik: Csabo",
+    "en": "In a maze, one or two players shoot at monsters, some of which turn invisible and can only be seen on the radar. When all are gone, the Worluk and the wizard himself sometimes appear. Two players can hit each other.\n\nConversion of the C64 version for the Plus/4 with 64 KB, for PAL and NTSC. The file is the corrected version; a network version followed later.\n\nCode: TCFS · Additional graphics: Unreal, Chronos · Music: Csabo"
+  },
+  "images": {
+    "ss": "images/be/bebaeccefd7aebf7ad57c2e2bb604c44775c3bb4.png",
+    "sstitle": "images/fe/fe6fa55f7af20bb1b315f811155719a6f17d3fe5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

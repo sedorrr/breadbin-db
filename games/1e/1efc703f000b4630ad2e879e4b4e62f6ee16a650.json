@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "1efc703f000b4630ad2e879e4b4e62f6ee16a650",
+  "md5": "ee143998f8d9d095ca0bbebadd506761",
+  "crc32": "e959d6d9",
+  "size": 12320,
+  "format": "PRG",
+  "files": [
+    "Pheenix (1986)(Alternative Software).prg"
+  ],
+  "title": "Pheenix",
+  "year": "1986",
+  "publisher": "Alternative Software",
+  "developer": "Ultra Soft",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung der Idee des Automaten Phoenix: Man wehrt Schwärme von Vögeln ab, die in Bögen herabstoßen, und kann sich kurz mit einem Schild schützen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nUmsetzung: Ultra Soft",
+  "texts": {
+    "de": "Umsetzung der Idee des Automaten Phoenix: Man wehrt Schwärme von Vögeln ab, die in Bögen herabstoßen, und kann sich kurz mit einem Schild schützen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nUmsetzung: Ultra Soft",
+    "en": "A take on the arcade game Phoenix: you fend off flocks of birds swooping down in arcs and can protect yourself briefly with a shield.\n\nFor the C16 with 16 KB, PAL only.\n\nConversion: Ultra Soft"
+  },
+  "images": {
+    "sstitle": "images/5b/5bf0d825204743e8bfbe2568a83cc8614874eb2d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

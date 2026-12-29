@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "49a309a07e2b21bb59be8f36b8622b6df5f72001",
+  "md5": "651a412f8737a525411bf087a5f8d371",
+  "crc32": "76d098c0",
+  "size": 12919,
+  "format": "PRG",
+  "files": [
+    "Matrix (1986)(Llamasoft)[t +2 TTC].prg"
+  ],
+  "title": "Matrix",
+  "year": "1986",
+  "publisher": "Llamasoft",
+  "developer": "Aaron Liddiment; Original: Jeff Minter",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Fortsetzung von Gridrunner: Auf einem Gitter steuert man sein Schiff am unteren Rand und schießt auf Ketten von Droiden, die sich nach unten bewegen. Getroffene Teile bleiben als Hindernisse stehen, dazu kommen Strahlen vom Rand.\n\nFür den C16 mit 16 KB, nur PAL. Auf dem C16 nur als Teil einer Sammlung erschienen.\n\nUmsetzung: Aaron Liddiment",
+  "texts": {
+    "de": "Fortsetzung von Gridrunner: Auf einem Gitter steuert man sein Schiff am unteren Rand und schießt auf Ketten von Droiden, die sich nach unten bewegen. Getroffene Teile bleiben als Hindernisse stehen, dazu kommen Strahlen vom Rand.\n\nFür den C16 mit 16 KB, nur PAL. Auf dem C16 nur als Teil einer Sammlung erschienen.\n\nUmsetzung: Aaron Liddiment",
+    "en": "The sequel to Gridrunner: on a grid you steer your ship at the bottom and shoot at chains of droids moving down. Parts you hit remain as obstacles, and beams are fired from the edges.\n\nFor the C16 with 16 KB, PAL only. Released on the C16 only as part of a compilation.\n\nConversion: Aaron Liddiment"
+  },
+  "images": {
+    "ss": "images/4c/4c28a54daa91fd4723f31801dbf986f793932d30.png",
+    "sstitle": "images/d6/d672591640622d871b574b4d1045c1754c9da416.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

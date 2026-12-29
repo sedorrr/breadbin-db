@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "9179998fa57f410d939506522d77e57fd89dab85",
+  "md5": "2f12ed103ea28665cea31ce9f0e14b3b",
+  "crc32": "f81859ac",
+  "size": 6323,
+  "format": "PRG",
+  "files": [
+    "kinkey_dong_8-bit_basic.prg"
+  ],
+  "title": "Kinkey Dong (8-Bit Basic)",
+  "year": "2026",
+  "developer": "8-Bit Basic (Sydney) (Bearbeitung)",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Plattformspiel in BASIC nach Art von „Donkey Kong“: Man läuft über Träger und Leitern nach oben zum Affen und weicht den Fässern aus, die er herunterrollen lässt.\n\nFür den C16 mit 16 KB, PAL und NTSC. Bearbeitung des älteren Spiels „Kinkey Dong“.",
+  "texts": {
+    "de": "Plattformspiel in BASIC nach Art von „Donkey Kong“: Man läuft über Träger und Leitern nach oben zum Affen und weicht den Fässern aus, die er herunterrollen lässt.\n\nFür den C16 mit 16 KB, PAL und NTSC. Bearbeitung des älteren Spiels „Kinkey Dong“.",
+    "en": "A platform game in BASIC in the style of “Donkey Kong”: you make your way up girders and ladders towards the ape and avoid the barrels it rolls down.\n\nFor the C16 with 16 KB, PAL and NTSC. An edited version of the older game “Kinkey Dong”."
+  },
+  "images": {
+    "ss": "images/1d/1dd08735e1eb11e7dca15cb1d3333b9999733b45.png",
+    "sstitle": "images/d4/d454fe5d754b4488967fe643f8ca883e442fb43e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

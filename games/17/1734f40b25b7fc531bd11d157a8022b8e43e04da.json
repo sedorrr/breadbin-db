@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1734f40b25b7fc531bd11d157a8022b8e43e04da",
+  "md5": "0beb38077a246a3fcaaab8fc4f209f0c",
+  "crc32": "fa08b5d7",
+  "size": 27910,
+  "format": "PRG",
+  "files": [
+    "Bridgehead - Legionnaire 2 (1986)(Anco).prg"
+  ],
+  "title": "Bridgehead",
+  "year": "1986",
+  "publisher": "Kingsoft / Anco",
+  "developer": "Jörg Dierks",
+  "genres": [
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Fortsetzung von Legionnaire: Als Soldat landet man an einer Küste mit Palmen, läuft durch die seitlich scrollende Landschaft, klettert über Leitern und kämpft sich durch die gegnerischen Stellungen.\n\nBraucht 32 KB Speicher, nur PAL. Untertitel: Legionnaire 2. Für 16 KB gab es eine eigene Fassung, Bridgehead C16.\n\nCode: Jörg Dierks · Musik: Martina Förster",
+  "texts": {
+    "de": "Fortsetzung von Legionnaire: Als Soldat landet man an einer Küste mit Palmen, läuft durch die seitlich scrollende Landschaft, klettert über Leitern und kämpft sich durch die gegnerischen Stellungen.\n\nBraucht 32 KB Speicher, nur PAL. Untertitel: Legionnaire 2. Für 16 KB gab es eine eigene Fassung, Bridgehead C16.\n\nCode: Jörg Dierks · Musik: Martina Förster",
+    "en": "Sequel to Legionnaire: as a soldier you land on a palm-lined coast, run through the side-scrolling landscape, climb ladders and fight your way through the enemy positions.\n\nNeeds 32 KB of memory, PAL only. Subtitle: Legionnaire 2. A separate 16 KB version was released as Bridgehead C16.\n\nCode: Jörg Dierks · Music: Martina Förster"
+  },
+  "images": {
+    "ss": "images/ec/ec9a65335c8c839e9e99045c3c76b368390cf521.png",
+    "sstitle": "images/14/14394ae6329adb70611762ac625b254f79d7db80.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

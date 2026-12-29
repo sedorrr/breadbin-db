@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b937afa678d732ee458764fbed7e56795ab80eb0",
+  "md5": "d1042cabf6e746a39e30d60091a1a23b",
+  "crc32": "ce3cbc70",
+  "size": 37714,
+  "format": "PRG",
+  "files": [
+    "sidelsa_c_pal.prg"
+  ],
+  "title": "Sidelsa C",
+  "year": "2026",
+  "publisher": "javierglez",
+  "developer": "javierglez",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Fassung von Sidelsa B mit aufwändigerer Grafik: Man bewegt eine Figur frei über das Spielfeld, räumt alle Steine und Preise ab und meidet Berührungen mit den Außerirdischen. Geschossen wird von selbst, sobald ein Ziel in der Nähe ist.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Je eine Datei für PAL und NTSC, Texte auf Spanisch.\n\nCode: javierglez",
+  "texts": {
+    "de": "Fassung von Sidelsa B mit aufwändigerer Grafik: Man bewegt eine Figur frei über das Spielfeld, räumt alle Steine und Preise ab und meidet Berührungen mit den Außerirdischen. Geschossen wird von selbst, sobald ein Ziel in der Nähe ist.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Je eine Datei für PAL und NTSC, Texte auf Spanisch.\n\nCode: javierglez",
+    "en": "A version of Sidelsa B with enhanced graphics: you move a character freely across the playfield, clear all bricks and prizes and avoid contact with the aliens. Shots are fired automatically when a target is near.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Separate files for PAL and NTSC, Spanish text.\n\nCode: javierglez"
+  },
+  "images": {
+    "ss": "images/2b/2be895c89b6159c3595a9078551aa6a4685356db.png",
+    "sstitle": "images/5c/5c0ee04df936c03a6bcdc01203ba6b7fc75caffd.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ae1f6bd3845d9300c0bb8af5f7e26bf1c88eaf31",
+  "md5": "5996174a68e7c92590a616f4943b944a",
+  "crc32": "8868829e",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Booty (1986)(Firebird)[SYS4120].prg"
+  ],
+  "title": "Booty",
+  "year": "1986",
+  "publisher": "Firebird",
+  "developer": "Kevin A. Moughtin",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Schiffsjunge Jim schleicht durch die Räume eines Piratenschiffs und sammelt die Beute ein. Nummerierte Türen öffnen sich nur mit dem passenden Schlüssel, von dem er immer nur einen tragen kann. Piraten, Ratten und Papageien kosten ihn ein Leben.\n\nFür den C16 mit 16 KB, PAL-Geräte.\n\nCode: Kevin A. Moughtin",
+  "texts": {
+    "de": "Schiffsjunge Jim schleicht durch die Räume eines Piratenschiffs und sammelt die Beute ein. Nummerierte Türen öffnen sich nur mit dem passenden Schlüssel, von dem er immer nur einen tragen kann. Piraten, Ratten und Papageien kosten ihn ein Leben.\n\nFür den C16 mit 16 KB, PAL-Geräte.\n\nCode: Kevin A. Moughtin",
+    "en": "Jim the cabin boy creeps through the rooms of a pirate ship and collects the booty. Numbered doors only open with the matching key, and he can carry just one at a time. Pirates, rats and parrots cost him a life.\n\nFor the C16 with 16 KB, PAL machines.\n\nCode: Kevin A. Moughtin"
+  },
+  "images": {
+    "ss": "images/b5/b59242b671ce1db7d115f6f0d1dc3465a8b44cd2.png",
+    "sstitle": "images/12/1239c219a8bdcbe8521a590906b0b1e12f30c5c6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

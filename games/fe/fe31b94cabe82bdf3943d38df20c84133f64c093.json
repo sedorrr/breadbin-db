@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "fe31b94cabe82bdf3943d38df20c84133f64c093",
+  "md5": "17ace3f92881c93678264a8d209f93ac",
+  "crc32": "3dd8b9c9",
+  "size": 11025,
+  "format": "PRG",
+  "files": [
+    "Commando (1986)(Elite).prg"
+  ],
+  "title": "Commando",
+  "year": "1986",
+  "publisher": "Elite Systems",
+  "developer": "Richard Ikin, Ray Tredoux",
+  "genres": [
+    "Shooter",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein einzelner Soldat kämpft sich durch feindliches Gelände. Gegner schießen aus Schützengräben, die man umlaufen oder freiräumen muss. Nach fünf Abschnitten ist das Spiel geschafft. Vorlage ist der Spielautomat von Capcom.\n\nIm Unterschied zum Automaten scrollt das Bild nicht, die Abschnitte bestehen aus einzelnen Bildschirmen. Für PAL-Geräte.\n\nCode: Richard Ikin, Ray Tredoux",
+  "texts": {
+    "de": "Ein einzelner Soldat kämpft sich durch feindliches Gelände. Gegner schießen aus Schützengräben, die man umlaufen oder freiräumen muss. Nach fünf Abschnitten ist das Spiel geschafft. Vorlage ist der Spielautomat von Capcom.\n\nIm Unterschied zum Automaten scrollt das Bild nicht, die Abschnitte bestehen aus einzelnen Bildschirmen. Für PAL-Geräte.\n\nCode: Richard Ikin, Ray Tredoux",
+    "en": "A lone soldier fights his way through enemy territory. Enemies fire from trenches that have to be bypassed or cleared. The game is won after five areas. It is based on the Capcom arcade game.\n\nUnlike the arcade original the picture does not scroll; the areas are made up of single screens. For PAL machines.\n\nCode: Richard Ikin, Ray Tredoux"
+  },
+  "images": {
+    "ss": "images/ee/ee03e3a372968910cf48a383589d35690b1462db.png",
+    "sstitle": "images/d2/d2bb490c4373a668607e0e32e470bb99caead210.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

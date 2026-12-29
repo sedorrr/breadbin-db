@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "578052b927f1d8b598bf905912d471943cc360fc",
+  "md5": "28e85e55ffba086c0da726b61ddbb06c",
+  "crc32": "76e84682",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Appel-Man (1987-03)(Compute Mit)(DE).d64"
+  ],
+  "title": "Appel-Man",
+  "year": "1987",
+  "publisher": "Tronic-Verlag",
+  "developer": "Peter Wirbelauer",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Labyrinthspiel nach Art von Pac-Man: Man frisst in einem Irrgarten aus Hecken die Früchte, weicht den umherziehenden Gegnern aus und muss vor Ablauf der Zeit fertig sein.\n\nBraucht 32 KB Speicher, nur PAL. Programm zum Abtippen aus der Zeitschrift „Compute mit“.\n\nCode: Peter Wirbelauer",
+  "texts": {
+    "de": "Labyrinthspiel nach Art von Pac-Man: Man frisst in einem Irrgarten aus Hecken die Früchte, weicht den umherziehenden Gegnern aus und muss vor Ablauf der Zeit fertig sein.\n\nBraucht 32 KB Speicher, nur PAL. Programm zum Abtippen aus der Zeitschrift „Compute mit“.\n\nCode: Peter Wirbelauer",
+    "en": "A maze game in the style of Pac-Man: you eat the fruit in a hedge maze, dodge the roaming enemies and have to finish before time runs out.\n\nNeeds 32 KB of memory, PAL only. A type-in program from the German magazine “Compute mit”.\n\nCode: Peter Wirbelauer"
+  },
+  "images": {
+    "ss": "images/6e/6eb480f08c62458d00926fdc711a30eb68f7cd8f.png",
+    "sstitle": "images/dd/dd2d657b3981093b9214ebabcf3c5435bd09597d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

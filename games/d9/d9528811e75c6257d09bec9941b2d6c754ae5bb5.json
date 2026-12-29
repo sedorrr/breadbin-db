@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d9528811e75c6257d09bec9941b2d6c754ae5bb5",
+  "md5": "d11c24d62c4f73c4629b53ee3402818a",
+  "crc32": "ce15bf68",
+  "size": 28673,
+  "format": "PRG",
+  "files": [
+    "lunar_lander_2026.prg"
+  ],
+  "title": "Lunar Lander 2026",
+  "year": "2026",
+  "developer": "Volker Dirr",
+  "genres": [
+    "Simulation",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Mondlandung in zwölf Leveln mit steigender Schwierigkeit: Man regelt den Schub mit den Zifferntasten und muss mit wenig Treibstoff sanft aufsetzen. Ein akustischer Höhenmesser zeigt den Abstand zum Boden an.\n\nBraucht 32 KB Speicher, PAL und NTSC. Englische Texte.\n\nCode: Volker Dirr",
+  "texts": {
+    "de": "Mondlandung in zwölf Leveln mit steigender Schwierigkeit: Man regelt den Schub mit den Zifferntasten und muss mit wenig Treibstoff sanft aufsetzen. Ein akustischer Höhenmesser zeigt den Abstand zum Boden an.\n\nBraucht 32 KB Speicher, PAL und NTSC. Englische Texte.\n\nCode: Volker Dirr",
+    "en": "A moon landing in twelve levels of increasing difficulty: you set the thrust with the number keys and have to touch down gently on little fuel. An audible altimeter tells you how close the ground is.\n\nNeeds 32 KB of memory, PAL and NTSC. Text in English.\n\nCode: Volker Dirr"
+  },
+  "images": {
+    "ss": "images/54/54dc5a916d12e6581d83e79314b858874f753c93.png",
+    "sstitle": "images/13/13f025a0164e8529055a347b2f307b60e910124a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

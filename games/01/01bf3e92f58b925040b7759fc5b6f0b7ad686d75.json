@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "01bf3e92f58b925040b7759fc5b6f0b7ad686d75",
+  "md5": "cc989983e6e62a4ef85c3a40943b37a3",
+  "crc32": "26f16266",
+  "size": 196608,
+  "format": "D64",
+  "files": [
+    "alpharay.d64"
+  ],
+  "title": "Alpharay",
+  "year": "2019",
+  "publisher": "Psytronik Software",
+  "developer": "Mad",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Horizontal scrollendes Weltraum-Ballerspiel: Man steuert ein Raumschiff durch verschiedene Umgebungen, weicht Hindernissen aus und schießt Gegnerformationen ab. Am Ende der Abschnitte warten große Endgegner.\n\nFür PAL-Geräte mit 64 KB, eine Diskette mit 40 Spuren für 1541 oder 1551. Unter dem Label Puls4r entstanden und von Psytronik Software herausgegeben.\n\nCode: Mad · Grafik: KiCHY · Musik: 5tarbuck",
+  "texts": {
+    "de": "Horizontal scrollendes Weltraum-Ballerspiel: Man steuert ein Raumschiff durch verschiedene Umgebungen, weicht Hindernissen aus und schießt Gegnerformationen ab. Am Ende der Abschnitte warten große Endgegner.\n\nFür PAL-Geräte mit 64 KB, eine Diskette mit 40 Spuren für 1541 oder 1551. Unter dem Label Puls4r entstanden und von Psytronik Software herausgegeben.\n\nCode: Mad · Grafik: KiCHY · Musik: 5tarbuck",
+    "en": "A horizontally scrolling space shooter: you steer a ship through various environments, avoid obstacles and shoot down enemy formations. Large end-of-level enemies wait at the end of the sections.\n\nFor PAL machines with 64 KB, one 40-track disk for the 1541 or 1551. Made under the Puls4r label and published by Psytronik Software.\n\nCode: Mad · Graphics: KiCHY · Music: 5tarbuck"
+  },
+  "images": {
+    "ss": "images/f2/f20e5021e26bf3da72ac58496fed3ab1eb60d153.png",
+    "sstitle": "images/6e/6eee0e67385245654c217a35e39dbcb0b30295df.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

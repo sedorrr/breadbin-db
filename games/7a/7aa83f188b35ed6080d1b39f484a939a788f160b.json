@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "7aa83f188b35ed6080d1b39f484a939a788f160b",
+  "md5": "a2e031641ea6fad16336985b79fb1375",
+  "crc32": "9852cac0",
+  "size": 9066,
+  "format": "PRG",
+  "files": [
+    "Aladin (1987-04-01)(Commodore Welt)(DE).prg"
+  ],
+  "title": "Aladin",
+  "year": "1987",
+  "publisher": "Computer-Aktiv-Verlag",
+  "developer": "Markus Spohr",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Man wird in drei Höhlen voller Mauerstücke geschickt und sammelt dort die verstreuten Gegenstände ein. Nach kurzer Zeit wird es dunkel, und man muss sich den Weg gemerkt haben, während die Zeit abläuft.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Commodore Welt“.\n\nCode: Markus Spohr",
+  "texts": {
+    "de": "Man wird in drei Höhlen voller Mauerstücke geschickt und sammelt dort die verstreuten Gegenstände ein. Nach kurzer Zeit wird es dunkel, und man muss sich den Weg gemerkt haben, während die Zeit abläuft.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Commodore Welt“.\n\nCode: Markus Spohr",
+    "en": "You are sent into three caves full of wall segments to collect the items scattered there. After a moment everything goes dark and you have to remember the way while the clock is running.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the German magazine “Commodore Welt”.\n\nCode: Markus Spohr"
+  },
+  "images": {
+    "ss": "images/4b/4bc068f5d4ffa3164a7940a1f5ff99b7ec4a7188.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

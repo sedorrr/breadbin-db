@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a9c1704cafda88e242469b64ed2f28b2563736bd",
+  "md5": "36467326a0f4d83b247f406e0f131064",
+  "crc32": "75e2c439",
+  "size": 41286,
+  "format": "PRG",
+  "files": [
+    "Into the Eagles Nest (1990)(Muffbusters)[p].prg"
+  ],
+  "title": "Into the Eagle's Nest",
+  "year": "1990",
+  "publisher": "Muffbusters",
+  "developer": "Mucsi; Original: Pandora",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Als Agent schleicht man in der Draufsicht durch eine besetzte Burg, befreit Gefangene und sprengt am Ende das Gebäude. Munition, Schlüssel und Verbandszeug muss man unterwegs finden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Wegen eines Fehlers lässt sich diese Umsetzung nicht zu Ende spielen; später erschien Into the Eagle's Nest Deluxe.\n\nUmsetzung: Mucsi · Grafik: Jeva",
+  "texts": {
+    "de": "Als Agent schleicht man in der Draufsicht durch eine besetzte Burg, befreit Gefangene und sprengt am Ende das Gebäude. Munition, Schlüssel und Verbandszeug muss man unterwegs finden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Wegen eines Fehlers lässt sich diese Umsetzung nicht zu Ende spielen; später erschien Into the Eagle's Nest Deluxe.\n\nUmsetzung: Mucsi · Grafik: Jeva",
+    "en": "As an agent you sneak through an occupied castle seen from above, free prisoners and finally blow up the building. Ammunition, keys and first aid have to be found on the way.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Because of a bug this conversion cannot be completed; Into the Eagle's Nest Deluxe appeared later.\n\nConversion: Mucsi · Graphics: Jeva"
+  },
+  "images": {
+    "ss": "images/6d/6d14b7697dcc8fdeeb438be1d7d30d4f3937b0ad.png",
+    "sstitle": "images/60/6033052a41304d5a367b0f5a385f4024c7e0e4a0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

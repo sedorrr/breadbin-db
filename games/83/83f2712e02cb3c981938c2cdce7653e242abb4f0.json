@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "83f2712e02cb3c981938c2cdce7653e242abb4f0",
+  "md5": "189ab4b58cb4d6512195d17bf7a32f68",
+  "crc32": "8ec37ab9",
+  "size": 42819,
+  "format": "PRG",
+  "files": [
+    "Elvarazsolt Kastely (1987)(Novotrade)(hu).prg"
+  ],
+  "title": "Elvarázsolt kastély",
+  "year": "1987",
+  "publisher": "Novotrade",
+  "developer": "Gábor Kiss, Dénes Szabó (Vages Software)",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Im verwunschenen Schloss läuft und springt man durch 40 Räume, weicht allen Gegnern aus und sammelt 80 blinkende Gegenstände. Danach geht es zurück zum Anfang.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte; der Titel bedeutet verzaubertes Schloss.\n\nCode: Gábor Kiss, Dénes Szabó",
+  "texts": {
+    "de": "Im verwunschenen Schloss läuft und springt man durch 40 Räume, weicht allen Gegnern aus und sammelt 80 blinkende Gegenstände. Danach geht es zurück zum Anfang.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte; der Titel bedeutet verzaubertes Schloss.\n\nCode: Gábor Kiss, Dénes Szabó",
+    "en": "In the enchanted castle you run and jump through 40 rooms, avoid all enemies and collect 80 flashing objects before returning to the start.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian; the title means enchanted castle.\n\nCode: Gábor Kiss, Dénes Szabó"
+  },
+  "images": {
+    "ss": "images/6e/6e2181138d1deaed5c7d14955e686bf57d2daa6b.png",
+    "sstitle": "images/1b/1b451e2c1e522ed6661aa35bbec8a62958f325f5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

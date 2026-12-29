@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "80715149b593bdbcc6cab79f7525884db1e269b5",
+  "md5": "0a26c1d5393853176d06afe3e9a40328",
+  "crc32": "65337f3a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "castle_quest.d64"
+  ],
+  "title": "Castle Quest",
+  "year": "2026",
+  "publisher": "Binary Legends",
+  "developer": "Richard J. Derocher",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure: Ein böser Herzog hat die Tochter des Königs entführt. In der Rolle eines armen Bauern macht man sich auf den Weg zur Burg, um sie zu befreien und die Belohnung zu bekommen. Englische Befehle wie „use“, „get“ und „look“ genügen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Erweiterte Fassung des VC20-Spiels „Tiny Quest“.\n\nEntwurf und Code: Richard J. Derocher",
+  "texts": {
+    "de": "Textadventure: Ein böser Herzog hat die Tochter des Königs entführt. In der Rolle eines armen Bauern macht man sich auf den Weg zur Burg, um sie zu befreien und die Belohnung zu bekommen. Englische Befehle wie „use“, „get“ und „look“ genügen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Erweiterte Fassung des VC20-Spiels „Tiny Quest“.\n\nEntwurf und Code: Richard J. Derocher",
+    "en": "A text adventure: an evil duke has captured the king's daughter. Playing a poor peasant, you set out for the castle to free her and earn the reward. Simple commands such as “use”, “get” and “look” are enough.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. An expanded version of the VIC-20 game “Tiny Quest”.\n\nDesign and code: Richard J. Derocher"
+  },
+  "images": {
+    "ss": "images/bf/bfaf22ee9759ca2743501db0412b6ae9df8aa96f.png",
+    "sstitle": "images/ca/cac2fc69a9bcc16502da74e17040479e27672b18.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4f37ab3a697a05c8f596d4ac5db2006a53293b66",
+  "md5": "d181b9a9b54b26e34ff898c2942dcf36",
+  "crc32": "40f14d47",
+  "size": 8160,
+  "format": "PRG",
+  "files": [
+    "P.O.D. - Proof Of Destruction (1986)(Mastertronic).prg"
+  ],
+  "title": "POD",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Sout",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Schießspiel auf einem Gitter: Man bewegt sein Schiff über die Linien, weicht den Gegnern aus, die das Netz durchstreifen, und schießt sie ab, bis die Welle vorbei ist.\n\nFür den C16 mit 16 KB, nur PAL. Der volle Titel lautet Proof Of Destruction.\n\nCode: Sout",
+  "texts": {
+    "de": "Schießspiel auf einem Gitter: Man bewegt sein Schiff über die Linien, weicht den Gegnern aus, die das Netz durchstreifen, und schießt sie ab, bis die Welle vorbei ist.\n\nFür den C16 mit 16 KB, nur PAL. Der volle Titel lautet Proof Of Destruction.\n\nCode: Sout",
+    "en": "A shooter on a grid: you move your ship along the lines, dodge the enemies roaming the net and shoot them until the wave is over.\n\nFor the C16 with 16 KB, PAL only. The full title is Proof Of Destruction.\n\nCode: Sout"
+  },
+  "images": {
+    "ss": "images/03/03498afdfcd6fd386d3fe199220e9d0c68873360.png",
+    "sstitle": "images/9a/9acbed9e3d067203410df4e12df978b7d1a66f87.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

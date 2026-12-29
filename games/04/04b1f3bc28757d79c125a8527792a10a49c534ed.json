@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "04b1f3bc28757d79c125a8527792a10a49c534ed",
+  "md5": "018edad8f6abc619631e6e1a5d027030",
+  "crc32": "e53a0e4f",
+  "size": 196608,
+  "format": "D64",
+  "files": [
+    "lykia_disk2.d64"
+  ],
+  "title": "Lykia: The Lost Island",
+  "year": "2022",
+  "publisher": "Psytronik Software",
+  "developer": "Puls4r (Stefan Mader)",
+  "genres": [
+    "Rollenspiele",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Nora erkundet eine Insel, spricht mit ihren Bewohnern und löst Aufträge, um in der Geschichte voranzukommen. Gefundene Gegenstände wählt man im Inventar aus und benutzt sie an Personen und Orten; unterwegs gibt es Gegner, Höhlen und Verliese. Nach dem ersten Auftrag begleitet Gomez die Heldin und speichert den Spielstand.\n\nVier Disketten mit 40 Spuren, für PAL und NTSC, Laufwerk 1541 oder 1551; es darf nur ein Laufwerk angeschlossen sein. Joystick in Port 1 oder 2 oder Cursortasten, die Leertaste öffnet das Inventar, F8 gibt einen Hinweis. Auch für den C64 erschienen; hier die vom Autor frei angebotene Fassung vom November 2023.\n\nCode: Mad · Grafik: KiCHY · Musik: 5tarbuck",
+  "texts": {
+    "de": "Nora erkundet eine Insel, spricht mit ihren Bewohnern und löst Aufträge, um in der Geschichte voranzukommen. Gefundene Gegenstände wählt man im Inventar aus und benutzt sie an Personen und Orten; unterwegs gibt es Gegner, Höhlen und Verliese. Nach dem ersten Auftrag begleitet Gomez die Heldin und speichert den Spielstand.\n\nVier Disketten mit 40 Spuren, für PAL und NTSC, Laufwerk 1541 oder 1551; es darf nur ein Laufwerk angeschlossen sein. Joystick in Port 1 oder 2 oder Cursortasten, die Leertaste öffnet das Inventar, F8 gibt einen Hinweis. Auch für den C64 erschienen; hier die vom Autor frei angebotene Fassung vom November 2023.\n\nCode: Mad · Grafik: KiCHY · Musik: 5tarbuck",
+    "en": "Nora explores an island, talks to its inhabitants and solves quests to move the story forward. Items she finds are selected in the inventory and used on people and places; there are enemies, caves and dungeons along the way. After the first quest Gomez follows the heroine and saves the game.\n\nFour 40-track disks for PAL and NTSC, 1541 or 1551 drive; only one drive may be connected. Joystick in port 1 or 2 or cursor keys, the space bar opens the inventory, F8 gives a hint. Also released for the C64; this is the version of November 2023 offered free by the author.\n\nCode: Mad · Graphics: KiCHY · Music: 5tarbuck"
+  },
+  "images": {
+    "sstitle": "images/7d/7dcafb1128dff844078c206f2faf5bafb424c5c8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "01f3f08a873778152738a2b41e1cd30096117a8e",
+  "md5": "a508a774c5624a9b68ff733270d7c32d",
+  "crc32": "ce5d9e35",
+  "size": 13425,
+  "format": "PRG",
+  "files": [
+    "Auf Wiedersehen Monty (1987)(Gremlin Graphics)(GB)[t +2 The Pink Panther Cracker].prg"
+  ],
+  "title": "Auf Wiedersehen Monty",
+  "year": "1987",
+  "publisher": "Gremlin Graphics",
+  "developer": "Jason Perkins",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Der Maulwurf Monty reist quer durch Europa, beginnend in Gibraltar. In jedem Bild klettert er an Seilen, springt über Plattformen und sammelt Gegenstände, während Gegner feste Bahnen ziehen. Es ist der letzte Teil der Reihe um Monty Mole.\n\nFür PAL-Geräte, gesteuert mit Joystick oder Tastatur. Die gecrackten Fassungen brauchen mindestens 32 KB, eine enthält zusätzlich einen Trainer.\n\nCode: Jason Perkins · Grafik: Terry Lloyd",
+  "texts": {
+    "de": "Der Maulwurf Monty reist quer durch Europa, beginnend in Gibraltar. In jedem Bild klettert er an Seilen, springt über Plattformen und sammelt Gegenstände, während Gegner feste Bahnen ziehen. Es ist der letzte Teil der Reihe um Monty Mole.\n\nFür PAL-Geräte, gesteuert mit Joystick oder Tastatur. Die gecrackten Fassungen brauchen mindestens 32 KB, eine enthält zusätzlich einen Trainer.\n\nCode: Jason Perkins · Grafik: Terry Lloyd",
+    "en": "Monty the mole travels across Europe, starting in Gibraltar. On every screen he climbs ropes, jumps between platforms and collects items while enemies follow fixed paths. It is the last part of the Monty Mole series.\n\nFor PAL machines, controlled by joystick or keyboard. The cracked versions need at least 32 KB, and one of them adds a trainer.\n\nCode: Jason Perkins · Graphics: Terry Lloyd"
+  },
+  "images": {
+    "ss": "images/ba/ba96651364b371f4283b31f171e891d22ff134d7.png",
+    "sstitle": "images/2c/2c9d32da89f23dab730bee02567eb763339cb628.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

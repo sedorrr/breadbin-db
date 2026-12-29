@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "bbd106eeb207a64bd04be12a02b135225f6a44bb",
+  "md5": "fa21ccb07fee5ad8f87cf4a98a53f40b",
+  "crc32": "0b81225a",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Jet Set Willy (1986)(Tynesoft Computer Software)(GB).prg"
+  ],
+  "title": "Jet Set Willy",
+  "year": "1986",
+  "publisher": "Tynesoft",
+  "developer": "Ian Davison (Umsetzung); Original: Matthew Smith",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Nach einer langen Feier darf Willy erst ins Bett, wenn im ganzen Haus aufgeräumt ist. Er läuft und springt durch die Räume seiner Villa, sammelt herumliegende Dinge ein und weicht dabei seltsamen Bewohnern aus. Das Spiel beginnt im Badezimmer.\n\nLizenzierte Umsetzung des Spiels von Software Projects für PAL und NTSC. Auf der Kassette befand sich zusätzlich eine erweiterte Fassung für den Plus/4.\n\nCode: Ian Davison",
+  "texts": {
+    "de": "Nach einer langen Feier darf Willy erst ins Bett, wenn im ganzen Haus aufgeräumt ist. Er läuft und springt durch die Räume seiner Villa, sammelt herumliegende Dinge ein und weicht dabei seltsamen Bewohnern aus. Das Spiel beginnt im Badezimmer.\n\nLizenzierte Umsetzung des Spiels von Software Projects für PAL und NTSC. Auf der Kassette befand sich zusätzlich eine erweiterte Fassung für den Plus/4.\n\nCode: Ian Davison",
+    "en": "After a long party Willy may not go to bed until the whole house has been tidied. He runs and jumps through the rooms of his mansion, collects the things lying about and avoids its strange inhabitants. The game begins in the bathroom.\n\nLicensed conversion of the Software Projects game for PAL and NTSC. The cassette also carried an enhanced version for the Plus/4.\n\nCode: Ian Davison"
+  },
+  "images": {
+    "ss": "images/b5/b504722846fecb8c9036d5e7433671a852f6a3ae.png",
+    "sstitle": "images/06/0695f24ed08e4eeb4bf9fb168d3b10aefc738f70.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

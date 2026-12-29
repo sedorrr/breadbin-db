@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "cb0fded3219c94d850614533b74be69745a94b4d",
+  "md5": "2a22bbb61409f888479a15d07f9bbd14",
+  "crc32": "945fc57b",
+  "size": 3966,
+  "format": "PRG",
+  "files": [
+    "Knight's Move (1986)(Livewire Software).prg"
+  ],
+  "title": "Knight's Move",
+  "year": "1986",
+  "publisher": "Livewire Software",
+  "genres": [
+    "Brettspiele",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Springerproblem auf dem Schachbrett: Man setzt den Springer mit den Tasten 1 bis 8 so über das Brett, dass er jedes Feld genau einmal besucht.\n\nFür den C16 mit 16 KB, PAL und NTSC. Nur auf einer Sammlung erschienen.",
+  "texts": {
+    "de": "Springerproblem auf dem Schachbrett: Man setzt den Springer mit den Tasten 1 bis 8 so über das Brett, dass er jedes Feld genau einmal besucht.\n\nFür den C16 mit 16 KB, PAL und NTSC. Nur auf einer Sammlung erschienen.",
+    "en": "The knight's tour on a chessboard: using the keys 1 to 8 you move the knight across the board so that it visits every square exactly once.\n\nFor the C16 with 16 KB, PAL and NTSC. Only released on a compilation."
+  },
+  "images": {
+    "ss": "images/f5/f54ea446db93d37391117e29c14a594d2edab014.png",
+    "sstitle": "images/a1/a1f73531ea486ed68f053d4917468f1450cdfd45.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

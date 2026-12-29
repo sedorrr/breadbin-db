@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "189abfb951a38168ca51940089da924c47efad9e",
+  "md5": "3a4c181c6a56de5ea74f67f7dbe9e904",
+  "crc32": "fabb6169",
+  "size": 6493,
+  "format": "PRG",
+  "files": [
+    "Apollo Mission (1985)(Tynesoft Computer Software)(GB).prg"
+  ],
+  "title": "Apollo Mission",
+  "year": "1985",
+  "publisher": "Tynesoft",
+  "developer": "Derek Reynolds",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Als Astronaut läuft und springt man über Felsstufen auf einem fremden Himmelskörper und geht dabei Gegnern aus dem Weg. Das Spiel besteht aus zwei Teilen.\n\nFür den C16 mit 16 KB, nur PAL. Auf der Hülle heißt es Apollo Rescue.\n\nCode: Derek Reynolds",
+  "texts": {
+    "de": "Als Astronaut läuft und springt man über Felsstufen auf einem fremden Himmelskörper und geht dabei Gegnern aus dem Weg. Das Spiel besteht aus zwei Teilen.\n\nFür den C16 mit 16 KB, nur PAL. Auf der Hülle heißt es Apollo Rescue.\n\nCode: Derek Reynolds",
+    "en": "As an astronaut you walk and jump across rock ledges on an alien world while avoiding enemies. The game has two parts.\n\nFor the C16 with 16 KB, PAL only. The cover calls it Apollo Rescue.\n\nCode: Derek Reynolds"
+  },
+  "images": {
+    "ss": "images/63/63f8fdd7d8a07e9595c80991b55a8c77ff1d75ba.png",
+    "sstitle": "images/44/44390409552a5c2fafa9fdfb6a86f4c8f9590806.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a6bce44a45a36f30272d04159e226e20b806438d",
+  "md5": "9d81847191e8d3fff4bb01f5419299de",
+  "crc32": "324e23a0",
+  "size": 8780,
+  "format": "PRG",
+  "files": [
+    "Kazik and the Ghosts (1986)(Braintron).prg"
+  ],
+  "title": "Kazik and the Ghosts",
+  "year": "1986",
+  "publisher": "Braintron",
+  "developer": "Bohdan R. Rau, Tadeusz Mucha",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Kazik irrt durch ein großes, verzweigtes Labyrinth aus Mauern und Leitern. Geister zehren an seiner Lebenskraft, die unten als Balken steht; ist sie aufgebraucht, bevor er den Ausgang findet, beginnt man von vorn.\n\nFür den C16 mit 16 KB, nur PAL. Aus Polen; in Deutschland bei Markt & Technik als Listing.\n\nCode: Bohdan R. Rau, Tadeusz Mucha",
+  "texts": {
+    "de": "Kazik irrt durch ein großes, verzweigtes Labyrinth aus Mauern und Leitern. Geister zehren an seiner Lebenskraft, die unten als Balken steht; ist sie aufgebraucht, bevor er den Ausgang findet, beginnt man von vorn.\n\nFür den C16 mit 16 KB, nur PAL. Aus Polen; in Deutschland bei Markt & Technik als Listing.\n\nCode: Bohdan R. Rau, Tadeusz Mucha",
+    "en": "Kazik wanders through a large, branching maze of walls and ladders. Ghosts drain his life energy, shown as a bar at the bottom; if it runs out before he finds the exit you start again.\n\nFor the C16 with 16 KB, PAL only. From Poland; published in Germany by Markt & Technik as a listing.\n\nCode: Bohdan R. Rau, Tadeusz Mucha"
+  },
+  "images": {
+    "ss": "images/ba/ba063125aeb327c3aaa7e88c6f1e32b838871928.png",
+    "sstitle": "images/29/291e4eebfc1a1618b1714c225eaa9d3d34499746.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

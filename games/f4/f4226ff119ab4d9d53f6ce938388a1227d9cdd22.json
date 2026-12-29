@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f4226ff119ab4d9d53f6ce938388a1227d9cdd22",
+  "md5": "0ab4fce1bcbcb147189b8979da641748",
+  "crc32": "f718c9e3",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "izolacio.d64"
+  ],
+  "title": "Izoláció (Isolation)",
+  "year": "2026",
+  "publisher": "G&M Software",
+  "developer": "János Gilján",
+  "genres": [
+    "Action / Labyrinth",
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Düsteres Abenteuer aus der Ich-Sicht: In Liniengrafik läuft man durch die Gänge einer abgeriegelten Anlage, öffnet Türen, fährt Lift, liest Notizen, spricht mit anderen und untersucht Gegenstände. Vier Enden sind möglich.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur für das Laufwerk 1551. Je eine Diskette auf Ungarisch und Englisch. Joystick in Port 1.\n\nCode: János Gilján",
+  "texts": {
+    "de": "Düsteres Abenteuer aus der Ich-Sicht: In Liniengrafik läuft man durch die Gänge einer abgeriegelten Anlage, öffnet Türen, fährt Lift, liest Notizen, spricht mit anderen und untersucht Gegenstände. Vier Enden sind möglich.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur für das Laufwerk 1551. Je eine Diskette auf Ungarisch und Englisch. Joystick in Port 1.\n\nCode: János Gilján",
+    "en": "A dark first-person adventure: in line graphics you walk through the corridors of a sealed facility, open doors, ride lifts, read notes, talk to others and examine objects. Four endings are possible.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, 1551 drive only. Separate disks in Hungarian and English. Joystick in port 1.\n\nCode: János Gilján"
+  },
+  "images": {
+    "ss": "images/9a/9a415851ff1bfb073fd52721861dde4033d97fa9.png",
+    "sstitle": "images/77/779495c71821b3af7f7c8478e53dfd04b43568dd.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

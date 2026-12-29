@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c3dadc0a12cd75b599061cacdfb7bb34a8387287",
+  "md5": "09499a44f9751faa4b065bc274dc7bfc",
+  "crc32": "2933f99d",
+  "size": 15933,
+  "format": "PRG",
+  "files": [
+    "Tom Thumb (1986)(Anirog)[b][a].prg"
+  ],
+  "title": "Tom Thumb",
+  "year": "1985",
+  "publisher": "Anirog",
+  "developer": "Udo Gertz",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Tom sucht in einer Pyramide mit 178 Bildschirmen nach Manilos Schatz. Er läuft und springt durch enge Gänge voller Stacheln, Fledermäuse und anderer Hindernisse und sammelt Schlüssel, die weitere Bereiche öffnen. Mit Anlauf springt er unterschiedlich weit.\n\nDas Spiel entstand bei Kingsoft und meldet sich auch als „Tom“ oder „Tom 16“. Es läuft mit 16 KB auf PAL-Geräten; eine eingerastete Umschalttaste lässt Tom dauernd rennen.\n\nCode: Udo Gertz",
+  "texts": {
+    "de": "Tom sucht in einer Pyramide mit 178 Bildschirmen nach Manilos Schatz. Er läuft und springt durch enge Gänge voller Stacheln, Fledermäuse und anderer Hindernisse und sammelt Schlüssel, die weitere Bereiche öffnen. Mit Anlauf springt er unterschiedlich weit.\n\nDas Spiel entstand bei Kingsoft und meldet sich auch als „Tom“ oder „Tom 16“. Es läuft mit 16 KB auf PAL-Geräten; eine eingerastete Umschalttaste lässt Tom dauernd rennen.\n\nCode: Udo Gertz",
+    "en": "Tom searches a pyramid of 178 screens for Manilo's treasure. He runs and jumps through narrow passages full of spikes, bats and other hazards, and collects keys that open further areas. With a run-up he has jumps of different length.\n\nThe game was produced by Kingsoft and also calls itself \"Tom\" or \"Tom 16\". It runs in 16 KB on PAL machines; engaging shift lock keeps Tom running.\n\nCode: Udo Gertz"
+  },
+  "images": {
+    "ss": "images/c1/c10d47fbb468c1a1498935a5d3719a824bd18bee.png",
+    "sstitle": "images/bd/bd52f66f4d99ba71761fe2699ddfe73273991869.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

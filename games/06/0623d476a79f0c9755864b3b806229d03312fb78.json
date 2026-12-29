@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0623d476a79f0c9755864b3b806229d03312fb78",
+  "md5": "2f9d9ad4054b663c57a1a59f6815224b",
+  "crc32": "0f30fdef",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "King of Kings, The (1989)(Ott, Hartmut).prg"
+  ],
+  "title": "King of Kings",
+  "year": "1986",
+  "publisher": "Tronic-Verlag",
+  "developer": "Hartmut Ott, Tiger-Soft",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "In neun Bildern läuft und springt man über Etagen voller Lücken, weicht rollenden und laufenden Gegnern aus und erreicht den Schlüssel. Ziel ist es, den Planeten Galactica vom verrückten König zu befreien.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen des Tronic-Verlags.\n\nCode: Hartmut Ott",
+  "texts": {
+    "de": "In neun Bildern läuft und springt man über Etagen voller Lücken, weicht rollenden und laufenden Gegnern aus und erreicht den Schlüssel. Ziel ist es, den Planeten Galactica vom verrückten König zu befreien.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen des Tronic-Verlags.\n\nCode: Hartmut Ott",
+    "en": "In nine screens you run and jump across floors full of gaps, dodge rolling and walking enemies and reach the key. The aim is to free the planet Galactica from the Mad King.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the publisher Tronic-Verlag.\n\nCode: Hartmut Ott"
+  },
+  "images": {
+    "ss": "images/0e/0e69459bb14efd006b7ed0c3df5a406cb781d31d.png",
+    "sstitle": "images/c0/c008bee495ce8526b7794f95baf051613d1c1225.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

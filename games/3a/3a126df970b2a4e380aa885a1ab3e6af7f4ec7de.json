@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3a126df970b2a4e380aa885a1ab3e6af7f4ec7de",
+  "md5": "1053c505850abb40d69652b923375e64",
+  "crc32": "ae553ce7",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "tricky_tetris.d64"
+  ],
+  "title": "Tricky Tetris",
+  "year": "2026",
+  "developer": "Zsolt Tarczali",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Variante von „Tetris“ mit Streichen: Für kurze Zeit steht das Spielfeld kopf oder schräg, Tasten vertauschen ihre Aufgabe, oder die Steine fallen schneller. Solange ein Streich dauert, zählen die Punkte fünffach.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. A und D bewegen, W dreht, Leertaste lässt fallen, C legt einen Stein beiseite.\n\nCode: Zsolt Tarczali",
+  "texts": {
+    "de": "Variante von „Tetris“ mit Streichen: Für kurze Zeit steht das Spielfeld kopf oder schräg, Tasten vertauschen ihre Aufgabe, oder die Steine fallen schneller. Solange ein Streich dauert, zählen die Punkte fünffach.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. A und D bewegen, W dreht, Leertaste lässt fallen, C legt einen Stein beiseite.\n\nCode: Zsolt Tarczali",
+    "en": "A variation on “Tetris” with pranks: for a short time the playfield is upside down or tilted, keys swap their functions or the pieces fall faster. While a prank lasts, points count five times.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. A and D move, W rotates, SPACE drops, C holds a piece.\n\nCode: Zsolt Tarczali"
+  },
+  "images": {
+    "ss": "images/6b/6b096245c479b385601825933e95679bde2175c8.png",
+    "sstitle": "images/b9/b92e33101b149e16cbd23ac57bfeda50d7e2886c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

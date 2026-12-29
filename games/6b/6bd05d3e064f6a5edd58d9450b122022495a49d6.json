@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6bd05d3e064f6a5edd58d9450b122022495a49d6",
+  "md5": "56a6b773031a9ce10d50018d7e503c8d",
+  "crc32": "a0a95790",
+  "size": 12290,
+  "format": "PRG",
+  "files": [
+    "Diamond Mine (1986)(Blue Ribbon Software).prg"
+  ],
+  "title": "Diamond Mine",
+  "year": "1986",
+  "publisher": "Blue Ribbon",
+  "developer": "Blue Ribbon",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Rohr, das immer länger wird, tastet man sich durch die Gänge eines Bergwerks und saugt Diamanten auf. Die Wände dürfen nicht berührt werden, und kleine Gegner fressen das Rohr an.\n\nFür den C16 mit 16 KB, nur PAL. Ab Level 3 wechselt das Bild.",
+  "texts": {
+    "de": "Mit einem Rohr, das immer länger wird, tastet man sich durch die Gänge eines Bergwerks und saugt Diamanten auf. Die Wände dürfen nicht berührt werden, und kleine Gegner fressen das Rohr an.\n\nFür den C16 mit 16 KB, nur PAL. Ab Level 3 wechselt das Bild.",
+    "en": "With a pipe that keeps getting longer you feel your way through the tunnels of a mine and suck up diamonds. The walls must not be touched, and small creatures eat away at the pipe.\n\nFor the C16 with 16 KB, PAL only. The screen changes at level 3."
+  },
+  "images": {
+    "ss": "images/d0/d0c0940b780dfd170131e1f2febdb4ea8372ea6a.png",
+    "sstitle": "images/d6/d66b68944d9a698132972d64d030803d2682853b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

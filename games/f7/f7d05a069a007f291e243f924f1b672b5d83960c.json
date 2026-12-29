@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "f7d05a069a007f291e243f924f1b672b5d83960c",
+  "md5": "33a3aa99aaa6bdd0362a413009eb1c9b",
+  "crc32": "f817957a",
+  "size": 190039,
+  "format": "TAP",
+  "files": [
+    "Bandits At Zero (1986)(Mr Chip).tap"
+  ],
+  "title": "Bandits at Zero",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Mr. Chip Software (Shaun Southern)",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Kampfflugzeug fliegt man über das Meer, um einen feindlichen Flugzeugträger zu versenken. Vorher sind Wellen von Jägern abzuwehren, die sich auf dem Radar ankündigen; Zusammenstöße kosten Schutzschilde. Der Treibstoff wird bei Tankflugzeugen aufgefüllt, und auf den Tag folgt die Nacht.\n\nFür PAL-Geräte; erstes Spiel der Reihe M.A.D. von Mastertronic für den C16.\n\nCode: Shaun Southern",
+  "texts": {
+    "de": "Mit einem Kampfflugzeug fliegt man über das Meer, um einen feindlichen Flugzeugträger zu versenken. Vorher sind Wellen von Jägern abzuwehren, die sich auf dem Radar ankündigen; Zusammenstöße kosten Schutzschilde. Der Treibstoff wird bei Tankflugzeugen aufgefüllt, und auf den Tag folgt die Nacht.\n\nFür PAL-Geräte; erstes Spiel der Reihe M.A.D. von Mastertronic für den C16.\n\nCode: Shaun Southern",
+    "en": "You fly a fighter aircraft over the sea to sink an enemy aircraft carrier. First come waves of fighters announced on the radar; collisions cost shields. Fuel is topped up from tanker planes, and day is followed by night.\n\nFor PAL machines; the first game of Mastertronic's M.A.D. range for the C16.\n\nCode: Shaun Southern"
+  },
+  "images": {
+    "sstitle": "images/a6/a6e3ee109f2abee41b523b207bcbb2666497d724.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

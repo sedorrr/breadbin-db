@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "436298ce267628365e8732a1f21a7f5ebf725082",
+  "md5": "e63d6977293fa7d71d3eff270be01e91",
+  "crc32": "0db4a7f6",
+  "size": 27200,
+  "format": "PRG",
+  "files": [
+    "Hell, The (19xx)(Assassin)(PD)[b].prg"
+  ],
+  "title": "The Hell",
+  "year": "1991",
+  "publisher": "Assassins",
+  "developer": "KiCHY",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Hubschrauber sucht man den Weg aus dem Labyrinth der Hölle. Monster versperren die Gänge, und jede Berührung mit ihnen oder den Wänden kostet Energie. Ist sie aufgebraucht, explodiert der Hubschrauber, und man beginnt von vorn.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: KiCHY",
+  "texts": {
+    "de": "Mit einem Hubschrauber sucht man den Weg aus dem Labyrinth der Hölle. Monster versperren die Gänge, und jede Berührung mit ihnen oder den Wänden kostet Energie. Ist sie aufgebraucht, explodiert der Hubschrauber, und man beginnt von vorn.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: KiCHY",
+    "en": "Flying a helicopter you look for the way out of the labyrinth of hell. Monsters block the passages, and touching them or the walls costs energy. When it runs out the helicopter explodes and you start again.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian.\n\nCode: KiCHY"
+  },
+  "images": {
+    "sstitle": "images/74/742a251cea8d1042f0aa4d653dd9a32baefa61b9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "889981dbd03c261df0f68615f09ad09e091d4ac6",
+  "md5": "a169d110b4e4e2543f3ef692cf4ed277",
+  "crc32": "19a1d3ff",
+  "size": 26640,
+  "format": "PRG",
+  "files": [
+    "Gibson Game '92 v1.1 (19xx)(Coroners).prg"
+  ],
+  "title": "Gibson",
+  "year": "1992",
+  "publisher": "Coroners",
+  "developer": "CBS",
+  "genres": [
+    "Action"
+  ],
+  "players": "2",
+  "synopsis": "Duell für zwei an einer Tastatur: Beide drehen und bewegen ihre Figur und schießen aufeinander. Wer den anderen zuerst dreißigmal trifft, gewinnt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische und englische Texte.\n\nCode: CBS · Grafik: Jeva",
+  "texts": {
+    "de": "Duell für zwei an einer Tastatur: Beide drehen und bewegen ihre Figur und schießen aufeinander. Wer den anderen zuerst dreißigmal trifft, gewinnt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische und englische Texte.\n\nCode: CBS · Grafik: Jeva",
+    "en": "A duel for two at one keyboard: both players turn and move their figure and shoot at each other. The first to hit the other thirty times wins.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian and English.\n\nCode: CBS · Graphics: Jeva"
+  },
+  "images": {
+    "sstitle": "images/70/70b3fdd47425dd1e39f7584e0e55a34810487473.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

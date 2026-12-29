@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e5122910f1b892a6ae8d3e94ae8b235500c9b213",
+  "md5": "c8926fe95a1574bd5e49f7a29ea4bae7",
+  "crc32": "7e532499",
+  "size": 819200,
+  "format": "D81",
+  "files": [
+    "border_zone.d81"
+  ],
+  "title": "Border Zone",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Marc Blank",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1987. Die Agentengeschichte aus dem Kalten Krieg spielt an der Grenze zwischen den erfundenen Ländern Frobnia und Litzenburg. In drei Kapiteln erlebt man die Ereignisse um ein geplantes Attentat aus der Sicht dreier verschiedener Personen. Die Uhr läuft beim Eintippen weiter.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte, läuft mit dem Interpreter Ozmoo. Die Diskette braucht das Laufwerk 1581.\n\nText: Marc Blank",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1987. Die Agentengeschichte aus dem Kalten Krieg spielt an der Grenze zwischen den erfundenen Ländern Frobnia und Litzenburg. In drei Kapiteln erlebt man die Ereignisse um ein geplantes Attentat aus der Sicht dreier verschiedener Personen. Die Uhr läuft beim Eintippen weiter.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte, läuft mit dem Interpreter Ozmoo. Die Diskette braucht das Laufwerk 1581.\n\nText: Marc Blank",
+    "en": "A conversion of Infocom's 1987 text adventure. This Cold War spy story is set on the border between the fictional countries of Frobnia and Litzenburg. In three chapters you follow the events around a planned assassination from the viewpoint of three different people. The clock keeps running while you type.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in English, runs with the Ozmoo interpreter. The disk needs a 1581 drive.\n\nText: Marc Blank"
+  },
+  "images": {
+    "ss": "images/44/443979a5a7bc54a218b33bd9aba2f69a32c8aec2.png",
+    "sstitle": "images/1e/1ece4873d93ead01581c2a006102d053563b6fcc.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

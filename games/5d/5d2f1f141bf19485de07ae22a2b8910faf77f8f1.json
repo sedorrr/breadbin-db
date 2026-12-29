@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5d2f1f141bf19485de07ae22a2b8910faf77f8f1",
+  "md5": "2c4899ab401210b7d4a9c5dbb16b6d61",
+  "crc32": "2e65f2a9",
+  "size": 28636,
+  "format": "PRG",
+  "files": [
+    "Twin-down (19xx)(Argus Designs).prg"
+  ],
+  "title": "Twin-Down",
+  "year": "1994",
+  "publisher": "Argus Designs",
+  "developer": "Bag",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1-2",
+  "synopsis": "Spiel nach Art von Columns für eine Person oder zwei gleichzeitig: Säulen aus drei Symbolen fallen in den Schacht. Man tauscht ihre Reihenfolge und legt drei gleiche nebeneinander.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Bag",
+  "texts": {
+    "de": "Spiel nach Art von Columns für eine Person oder zwei gleichzeitig: Säulen aus drei Symbolen fallen in den Schacht. Man tauscht ihre Reihenfolge und legt drei gleiche nebeneinander.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Bag",
+    "en": "A game in the style of Columns for one player or two at once: columns of three symbols fall into the shaft. You change their order and line up three of a kind.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nConversion: Bag"
+  },
+  "images": {
+    "ss": "images/a1/a161cedbd6865dc5a65c13a15af77546bc916814.png",
+    "sstitle": "images/98/98f8e1ffd52da5c04e426384d84389177e1b533d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

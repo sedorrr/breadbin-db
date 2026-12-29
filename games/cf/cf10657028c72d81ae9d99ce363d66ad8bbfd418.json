@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "cf10657028c72d81ae9d99ce363d66ad8bbfd418",
+  "md5": "cbae305bb4a4f73a56fdaad0f0b06cbc",
+  "crc32": "8366e6aa",
+  "size": 12292,
+  "format": "PRG",
+  "files": [
+    "G-Man (1986)(Codemasters).prg"
+  ],
+  "title": "G-Man",
+  "year": "1986",
+  "publisher": "Codemasters",
+  "developer": "Mike Clark",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Mit dem Raketenrucksack fliegt G-Man über eine seitlich scrollende Landschaft. Man beschleunigt, bremst und steigt, weicht Hindernissen aus und landet, um Treibstoff aufzunehmen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Tasten: Umschalttaste beschleunigt, Commodore-Taste bremst, Leertaste fliegt.\n\nCode: Mike Clark · Grafik: John Palmer · Musik: David Whittaker",
+  "texts": {
+    "de": "Mit dem Raketenrucksack fliegt G-Man über eine seitlich scrollende Landschaft. Man beschleunigt, bremst und steigt, weicht Hindernissen aus und landet, um Treibstoff aufzunehmen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Tasten: Umschalttaste beschleunigt, Commodore-Taste bremst, Leertaste fliegt.\n\nCode: Mike Clark · Grafik: John Palmer · Musik: David Whittaker",
+    "en": "With his jetpack, G-Man flies over a side-scrolling landscape. You accelerate, brake and climb, avoid obstacles and land to take on fuel.\n\nFor the C16 with 16 KB, PAL and NTSC. Keys: Shift accelerates, the Commodore key slows down, Space flies.\n\nCode: Mike Clark · Graphics: John Palmer · Music: David Whittaker"
+  },
+  "images": {
+    "ss": "images/67/67509f27ca34e989d57a63e212ace423d017694e.png",
+    "sstitle": "images/7d/7d3f683a513bb5e3cd62acdf4dd4583837772f91.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

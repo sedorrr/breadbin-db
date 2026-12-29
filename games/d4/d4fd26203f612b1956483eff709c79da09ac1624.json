@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d4fd26203f612b1956483eff709c79da09ac1624",
+  "md5": "c724f36807803c38d577984e45b6864d",
+  "crc32": "afbb089c",
+  "size": 36189,
+  "format": "PRG",
+  "files": [
+    "Ball-X (1991)(TCFS)(PD).prg"
+  ],
+  "title": "Ball-X",
+  "year": "1991",
+  "publisher": "TCFS",
+  "developer": "TCFS",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Sportspiel der Zukunft, dem Tennis verwandt: Zwei Seiten schlagen sich im Stadion einen Ball zu, gegen den Computer oder zu zweit. Regeln und Werte lassen sich einstellen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS · Grafik: Cop",
+  "texts": {
+    "de": "Sportspiel der Zukunft, dem Tennis verwandt: Zwei Seiten schlagen sich im Stadion einen Ball zu, gegen den Computer oder zu zweit. Regeln und Werte lassen sich einstellen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS · Grafik: Cop",
+    "en": "A sport of the future related to tennis: two sides hit a ball to each other in a stadium, against the computer or with two players. Rules and values can be adjusted.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: TCFS · Graphics: Cop"
+  },
+  "images": {
+    "ss": "images/65/653ecbb366e9f7fa9ad58bf8c1298953366b03c1.png",
+    "sstitle": "images/a6/a64e6b618e3fb7fa15be0a4edd5da89ef656b3b0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

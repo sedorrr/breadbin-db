@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a3820a0a3504a886586325b54d2ccafea6d78fc8",
+  "md5": "03629fb53a7c9525348de116ee8090ef",
+  "crc32": "41efd710",
+  "size": 46214,
+  "format": "PRG",
+  "files": [
+    "Arcade Video Classic (1990)(The Creative Fantasy System)(HU)(en)(FW).prg"
+  ],
+  "title": "Arcade Video Classic",
+  "year": "1990",
+  "publisher": "TCFS",
+  "developer": "TCFS",
+  "genres": [
+    "Sammlung",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Zwei Spiele unter einer Oberfläche, die der Workbench des Amiga nachempfunden ist: In Space Invaders wehrt man Reihen von Außerirdischen ab, in Snakes steuert man eine wachsende Schlange. Gestartet wird über die beiden Symbole oben rechts.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+  "texts": {
+    "de": "Zwei Spiele unter einer Oberfläche, die der Workbench des Amiga nachempfunden ist: In Space Invaders wehrt man Reihen von Außerirdischen ab, in Snakes steuert man eine wachsende Schlange. Gestartet wird über die beiden Symbole oben rechts.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+    "en": "Two games behind an interface modelled on the Amiga Workbench: in Space Invaders you fend off rows of aliens, in Snakes you steer a growing snake. You start them with the two icons at the top right.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: TCFS"
+  },
+  "images": {
+    "ss": "images/be/beb88f9affd2d710761f1dbcbdae55e97c8a0a97.png",
+    "sstitle": "images/d5/d5511c5bc6e1c33cf82d41fea943fdd801acd6d5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "da846cc06bda2c0f6975eaf120b123e84070e564",
+  "md5": "37e2e12cdd3b999f77f328b3105776a2",
+  "crc32": "abb79819",
+  "size": 27647,
+  "format": "PRG",
+  "files": [
+    "popp!.prg"
+  ],
+  "title": "Popp!",
+  "year": "2026",
+  "publisher": "Csabo",
+  "developer": "Csabo",
+  "genres": [
+    "Puzzle",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Am oberen Rand hängen farbige Blasen, die nach und nach tiefer rücken. Man schießt von unten weitere Blasen hinein; berühren sich drei oder mehr der gleichen Farbe, platzen sie. Ein Level ist geschafft, wenn das Feld leer ist, bevor die Blasen die untere Linie erreichen.\n\n30 Level, für den Plus/4 mit 64 KB, PAL und NTSC.\n\nCode: Csabo · Grafik: KiCHY",
+  "texts": {
+    "de": "Am oberen Rand hängen farbige Blasen, die nach und nach tiefer rücken. Man schießt von unten weitere Blasen hinein; berühren sich drei oder mehr der gleichen Farbe, platzen sie. Ein Level ist geschafft, wenn das Feld leer ist, bevor die Blasen die untere Linie erreichen.\n\n30 Level, für den Plus/4 mit 64 KB, PAL und NTSC.\n\nCode: Csabo · Grafik: KiCHY",
+    "en": "Coloured bubbles hang from the top of the screen and gradually move down. You shoot more bubbles up from below; when three or more of the same colour touch, they pop. A level is complete when the field is empty before the bubbles reach the bottom line.\n\n30 levels, for the Plus/4 with 64 KB, PAL and NTSC.\n\nCode: Csabo · Graphics: KiCHY"
+  },
+  "images": {
+    "ss": "images/09/09ca07b93152b2455afec2a3fd336530315e8ffd.png",
+    "sstitle": "images/c6/c65a483514a895579b65c19824e9b17691c393a2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "05d33c11d859cb2f02eb55a946788b07e98dcee6",
+  "md5": "8455bf5143874638ddd32d023cb067b7",
+  "crc32": "06f09ca2",
+  "size": 20880,
+  "format": "PRG",
+  "files": [
+    "Karate King (1986)(Kingsoft).prg"
+  ],
+  "title": "Karate King",
+  "year": "1986",
+  "publisher": "Kingsoft",
+  "developer": "Jörg Dierks",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Karate-Zweikampf vor wechselnden Hintergründen: Mit dem Joystick löst man Tritte, Schläge und Sprünge aus, ein Schiedsrichter vergibt die Punkte. Gespielt wird gegen den Rechner oder zu zweit.\n\nBraucht 32 KB Speicher, nur PAL.\n\nCode: Jörg Dierks",
+  "texts": {
+    "de": "Karate-Zweikampf vor wechselnden Hintergründen: Mit dem Joystick löst man Tritte, Schläge und Sprünge aus, ein Schiedsrichter vergibt die Punkte. Gespielt wird gegen den Rechner oder zu zweit.\n\nBraucht 32 KB Speicher, nur PAL.\n\nCode: Jörg Dierks",
+    "en": "One-on-one karate in front of changing backgrounds: the joystick triggers kicks, punches and jumps, and a referee awards the points. You play against the computer or a second player.\n\nNeeds 32 KB of memory, PAL only.\n\nCode: Jörg Dierks"
+  },
+  "images": {
+    "ss": "images/de/deffa9f3df85d68caecc98555edb18434cbd3848.png",
+    "sstitle": "images/e0/e0c992980583efbc536752207661ea9587dd70be.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

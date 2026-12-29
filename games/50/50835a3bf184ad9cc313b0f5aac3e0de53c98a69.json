@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "50835a3bf184ad9cc313b0f5aac3e0de53c98a69",
+  "md5": "e3f84de26c7ad8740d55302d2b8d7933",
+  "crc32": "1b054a86",
+  "size": 4957,
+  "format": "PRG",
+  "files": [
+    "Aztek (1986-11-21)(Feszthammer, Andras)(HU)(FW).prg"
+  ],
+  "title": "Aztek",
+  "year": "1986",
+  "publisher": "Kripton Soft",
+  "developer": "András Feszthammer",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Man sucht den Schatz der Azteken in einem Labyrinth und weicht dabei Pfeilfallen aus.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm mit ungarischen Texten.\n\nCode: András Feszthammer",
+  "texts": {
+    "de": "Man sucht den Schatz der Azteken in einem Labyrinth und weicht dabei Pfeilfallen aus.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm mit ungarischen Texten.\n\nCode: András Feszthammer",
+    "en": "You look for the treasure of the Aztecs in a maze and avoid arrow traps on the way.\n\nFor the C16 with 16 KB, PAL and NTSC. A BASIC program with Hungarian text.\n\nCode: András Feszthammer"
+  },
+  "images": {
+    "ss": "images/15/15e181bd8220f6219ef0aac85818ae8fcde6a2de.png",
+    "sstitle": "images/98/986aefeb6c24ed6956f6bef1890399096848547b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

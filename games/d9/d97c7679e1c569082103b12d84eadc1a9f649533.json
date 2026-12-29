@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "d97c7679e1c569082103b12d84eadc1a9f649533",
+  "md5": "34badd96d4282167f7dea3133b067557",
+  "crc32": "2d52da8a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Recall Collection 104 (1997)(Dailly, Mike)(Side B).d64"
+  ],
+  "title": "The Hitchhiker's Guide to the Galaxy",
+  "year": "1984",
+  "publisher": "Infocom",
+  "developer": "Douglas Adams, Steve Meretzky",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textabenteuer nach „Per Anhalter durch die Galaxis“: Als Arthur Dent wacht man mit Kopfschmerzen auf, kurz bevor das eigene Haus und danach die Erde abgerissen werden. Befehle gibt man in ganzen englischen Sätzen ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Fassung 47 mit der Seriennummer 840914, vertrieben von Commodore.\n\nText: Douglas Adams, Steve Meretzky",
+  "texts": {
+    "de": "Textabenteuer nach „Per Anhalter durch die Galaxis“: Als Arthur Dent wacht man mit Kopfschmerzen auf, kurz bevor das eigene Haus und danach die Erde abgerissen werden. Befehle gibt man in ganzen englischen Sätzen ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Fassung 47 mit der Seriennummer 840914, vertrieben von Commodore.\n\nText: Douglas Adams, Steve Meretzky",
+    "en": "A text adventure based on The Hitchhiker's Guide to the Galaxy: as Arthur Dent you wake up with a headache shortly before your house and then the Earth are demolished. You type commands in full English sentences.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Release 47, serial number 840914, distributed by Commodore.\n\nText: Douglas Adams, Steve Meretzky"
+  },
+  "images": {
+    "ss": "images/78/78650327c9f49a9010c39e141c3a816b8ea7fba8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

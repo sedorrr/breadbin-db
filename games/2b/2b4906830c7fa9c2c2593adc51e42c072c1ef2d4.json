@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2b4906830c7fa9c2c2593adc51e42c072c1ef2d4",
+  "md5": "702588bc6ee3104ed7c6688800951303",
+  "crc32": "91923add",
+  "size": 33440,
+  "format": "PRG",
+  "files": [
+    "Road Warrior (19xx)(TYCB).prg"
+  ],
+  "title": "Road Warrior",
+  "year": "1991",
+  "developer": "TYCB",
+  "genres": [
+    "Action",
+    "Fahren"
+  ],
+  "players": "1",
+  "synopsis": "Auf sechs Autobahnen kämpft man sich mit einem bewaffneten Wagen zum eigenen Stützpunkt durch. Man schießt eine festgelegte Zahl von Motorradfahrern ab und tankt rechtzeitig nach.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TYCB",
+  "texts": {
+    "de": "Auf sechs Autobahnen kämpft man sich mit einem bewaffneten Wagen zum eigenen Stützpunkt durch. Man schießt eine festgelegte Zahl von Motorradfahrern ab und tankt rechtzeitig nach.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TYCB",
+    "en": "On six motorways you fight your way back to base in an armed car. You shoot a fixed number of bikers and refuel in time.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: TYCB"
+  },
+  "images": {
+    "ss": "images/3f/3fa8a6c689635a9f53822b50445fc5948079a8ae.png",
+    "sstitle": "images/3d/3df2c7f1abec6fdc0c0959ab2382d77261baa5e0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

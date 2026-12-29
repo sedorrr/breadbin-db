@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "95d5132f1ff05e0d99e725da65ea6cfd44911a44",
+  "md5": "fa177efcc3be5c0dc7400caf8ea2ecd3",
+  "crc32": "235dc087",
+  "size": 23680,
+  "format": "PRG",
+  "files": [
+    "Amoba (1995-12-01)(Scorpions)(HU)(en)(FW).prg"
+  ],
+  "title": "Amoba (SCN)",
+  "year": "1995",
+  "publisher": "Scorpions",
+  "developer": "Skoro",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "2",
+  "synopsis": "Fünf in einer Reihe für zwei Personen: Man gibt beide Namen ein und setzt abwechselnd seine Zeichen auf das Gitter, bis jemand eine Reihe geschlossen hat.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Mit SID-Unterstützung. Der Nachfolger Amoba 2 hat auch einen Computergegner.\n\nCode: Skoro",
+  "texts": {
+    "de": "Fünf in einer Reihe für zwei Personen: Man gibt beide Namen ein und setzt abwechselnd seine Zeichen auf das Gitter, bis jemand eine Reihe geschlossen hat.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Mit SID-Unterstützung. Der Nachfolger Amoba 2 hat auch einen Computergegner.\n\nCode: Skoro",
+    "en": "Five in a row for two players: you enter both names and take turns placing marks on the grid until someone completes a line.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Supports a SID card. The sequel Amoba 2 also offers a computer opponent.\n\nCode: Skoro"
+  },
+  "images": {
+    "sstitle": "images/26/2686ddd250dd8d145e1930be4b19b02a455fdc66.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

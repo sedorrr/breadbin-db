@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "07fce3bed82e7523b9d76333f94db0c7e6a24ed2",
+  "md5": "7130eb4204e09fcf56d69b0881e81552",
+  "crc32": "75baadfc",
+  "size": 10000,
+  "format": "PRG",
+  "files": [
+    "Purple Turtles (1984)(CBM)[h][tr it].prg"
+  ],
+  "title": "Purple Turtles",
+  "year": "1984",
+  "publisher": "Commodore / Quicksilva",
+  "developer": "Richard Moore",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Man überquert einen Fluss auf den Rücken von Schildkröten, die immer wieder abtauchen, und trägt je Level fünf Früchte von einem Ufer zum anderen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Richard Moore",
+  "texts": {
+    "de": "Man überquert einen Fluss auf den Rücken von Schildkröten, die immer wieder abtauchen, und trägt je Level fünf Früchte von einem Ufer zum anderen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Richard Moore",
+    "en": "You cross a river on the backs of turtles that keep diving under and carry five fruits per level from one bank to the other.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Richard Moore"
+  },
+  "images": {
+    "ss": "images/ad/ad5db2239dadae7e104e58be03755ede4b50cb6c.png",
+    "sstitle": "images/90/90f6739386c16e2a25aa046415bdc377076360e6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

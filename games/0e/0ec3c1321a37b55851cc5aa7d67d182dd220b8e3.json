@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0ec3c1321a37b55851cc5aa7d67d182dd220b8e3",
+  "md5": "f40a49da5ada08622ca765fcce37a93e",
+  "crc32": "12f9a797",
+  "size": 53542,
+  "format": "PRG",
+  "files": [
+    "Csavargas A Gombak Birodalmaban (1988)(Novotrade)(hu).prg"
+  ],
+  "title": "Csavargás a Gombák Birodalmában",
+  "year": "1988",
+  "publisher": "Novotrade",
+  "developer": "Greensoft, Octasoft",
+  "genres": [
+    "Simulation",
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Pilze sammeln im Wald: Man wählt Monat und Wetter, streift durch die Gegend und legt nur essbare Pilze in den Korb. Zu den Arten zeigt das Programm Beschreibungen, denn manche sind tödlich giftig.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. Der Titel bedeutet Streifzug durch das Reich der Pilze.\n\nCode: Brazil",
+  "texts": {
+    "de": "Pilze sammeln im Wald: Man wählt Monat und Wetter, streift durch die Gegend und legt nur essbare Pilze in den Korb. Zu den Arten zeigt das Programm Beschreibungen, denn manche sind tödlich giftig.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. Der Titel bedeutet Streifzug durch das Reich der Pilze.\n\nCode: Brazil",
+    "en": "Picking mushrooms in the woods: you choose month and weather, roam the countryside and put only edible mushrooms in your basket. The program describes the species, for some are deadly.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian. The title means stroll in the realm of mushrooms.\n\nCode: Brazil"
+  },
+  "images": {
+    "sstitle": "images/9b/9b16a8fc7f6a486488389d4fba2ba414ed13bc1a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "b3e0caad027caa0acbf699e2cfe0a8a9406e1ac7",
+  "md5": "69cd370115bbd069dcef65f14566fc7c",
+  "crc32": "3094ee29",
+  "size": 4757,
+  "format": "PRG",
+  "files": [
+    "Alligator Swamp (2008-10-05)(Unlimited)(DE)(FW).prg"
+  ],
+  "title": "Alligator Swamp",
+  "year": "2008",
+  "publisher": "Unlimited",
+  "developer": "Erich; Original: N. Webster",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Mit fünf Wurfgeschossen holt man möglichst viele Kokosnüsse von zwei Palmen, um den Alligator darunter zu füttern. Den Flug lenkt man mit den Zifferntasten nach links oder rechts.\n\nFür den C16 mit 16 KB, PAL und NTSC. Deutsche Fassung des Programms Alligator Moeras.\n\nUmsetzung: Erich",
+  "texts": {
+    "de": "Mit fünf Wurfgeschossen holt man möglichst viele Kokosnüsse von zwei Palmen, um den Alligator darunter zu füttern. Den Flug lenkt man mit den Zifferntasten nach links oder rechts.\n\nFür den C16 mit 16 KB, PAL und NTSC. Deutsche Fassung des Programms Alligator Moeras.\n\nUmsetzung: Erich",
+    "en": "With five missiles you knock as many coconuts as you can off two palm trees to feed the alligator below. The number keys steer the flight to the left or right.\n\nFor the C16 with 16 KB, PAL and NTSC. German version of the program Alligator Moeras.\n\nConversion: Erich"
+  },
+  "images": {
+    "ss": "images/b9/b970998f23141df65addd909e8ea2bef37465036.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

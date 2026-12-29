@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8dce13403e96b30d878e785690a07638f0ea744b",
+  "md5": "e21d735fafba8db7353b50784b084e61",
+  "crc32": "599c1ad2",
+  "size": 34491,
+  "format": "PRG",
+  "files": [
+    "Way To Running (1994)(Synergy)(PD).prg"
+  ],
+  "title": "Way to Running",
+  "year": "1994",
+  "publisher": "Synergy",
+  "developer": "Skoro",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Labyrinthspiel nach dem Vorbild von Pac-Man: Man frisst alle Punkte, bevor die Zeit abläuft, und weicht den Geistern aus. Im Labyrinth liegen außerdem Fragezeichen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Englische und ungarische Texte.\n\nCode: Skoro · Grafik: Kain, KiCHY",
+  "texts": {
+    "de": "Labyrinthspiel nach dem Vorbild von Pac-Man: Man frisst alle Punkte, bevor die Zeit abläuft, und weicht den Geistern aus. Im Labyrinth liegen außerdem Fragezeichen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Englische und ungarische Texte.\n\nCode: Skoro · Grafik: Kain, KiCHY",
+    "en": "A maze game modelled on Pac-Man: you eat all the dots before time runs out and avoid the ghosts. There are also question marks in the maze.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in English and Hungarian.\n\nCode: Skoro · Graphics: Kain, KiCHY"
+  },
+  "images": {
+    "ss": "images/87/8718ee462696b49b3e30892a41aa0b33f0c08f64.png",
+    "sstitle": "images/67/67dded1fdb24a26acfac4d904a40ad503b65bd53.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

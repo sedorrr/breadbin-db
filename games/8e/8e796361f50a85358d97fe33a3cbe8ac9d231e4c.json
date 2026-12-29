@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "8e796361f50a85358d97fe33a3cbe8ac9d231e4c",
+  "md5": "f80c423651c3af268abc2137111483d0",
+  "crc32": "b5caec06",
+  "size": 155130,
+  "format": "TAP",
+  "files": [
+    "Petals of Doom (19xx)(Micro Projects).tap"
+  ],
+  "title": "Petals of Doom",
+  "year": "1985",
+  "publisher": "Gremlin Graphics",
+  "developer": "Jason Perkins",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "In einer Höhle im All ist man gefangen. Nur wenn die Blumen einer Pflanzung ausgewachsen sind, führt ein Weg nach Hause; bis dahin schützt man sie vor Schädlingen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Jason Perkins",
+  "texts": {
+    "de": "In einer Höhle im All ist man gefangen. Nur wenn die Blumen einer Pflanzung ausgewachsen sind, führt ein Weg nach Hause; bis dahin schützt man sie vor Schädlingen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Jason Perkins",
+    "en": "You are trapped in a cavern in space. The way home only opens once the flowers of a plantation are fully grown; until then you protect them from pests.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Jason Perkins"
+  },
+  "images": {
+    "ss": "images/96/965ebb0f7d8b11bcae397364ac9095c5bd1dcf93.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

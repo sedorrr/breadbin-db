@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "8727b8f8d8e34fdb03a96e1692131b11c75c0bbd",
+  "md5": "ffbfc14e34ce2a1bfba52c0d01830793",
+  "crc32": "21d6e44b",
+  "size": 165150,
+  "format": "TAP",
+  "files": [
+    "Backgammon (19xx)(-).tap"
+  ],
+  "title": "Backgammon",
+  "year": "1986",
+  "publisher": "Robtek",
+  "developer": "Robtek",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Backgammon gegen den Computer: Man würfelt, zieht seine Steine um das Brett und versucht, sie vor dem Gegner hinauszuspielen.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm mit Anleitung.",
+  "texts": {
+    "de": "Backgammon gegen den Computer: Man würfelt, zieht seine Steine um das Brett und versucht, sie vor dem Gegner hinauszuspielen.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm mit Anleitung.",
+    "en": "Backgammon against the computer: you roll the dice, move your pieces around the board and try to bear them off before your opponent.\n\nFor the C16 with 16 KB, PAL and NTSC. A BASIC program with instructions."
+  },
+  "images": {
+    "ss": "images/64/64f4109c4b29e33e475b4a188d0fb55f56a16411.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1dd5bf9395dbe0ec21bb91be510d3a6fa7b28b03",
+  "md5": "41b0b3bbb625adc3a3bbcfe877337f9e",
+  "crc32": "8ea1b13e",
+  "size": 38960,
+  "format": "PRG",
+  "files": [
+    "Magnet-X (19xx)(EVS)[p].prg"
+  ],
+  "title": "Magnet-X",
+  "year": "1991",
+  "publisher": "Electronic Vision Software",
+  "developer": "Oscar",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Man lenkt einen Stab mit zwei verschiedenfarbigen Enden zwischen Felsen durch den Weltraum und sammelt Uhren ein. Es zählt nur das Ende, dessen Farbe zur Uhr passt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Allein oder zu zweit als Mannschaft spielbar. Umsetzung vom C64.\n\nUmsetzung: Oscar · Code: Hawk · Grafik: Omega",
+  "texts": {
+    "de": "Man lenkt einen Stab mit zwei verschiedenfarbigen Enden zwischen Felsen durch den Weltraum und sammelt Uhren ein. Es zählt nur das Ende, dessen Farbe zur Uhr passt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Allein oder zu zweit als Mannschaft spielbar. Umsetzung vom C64.\n\nUmsetzung: Oscar · Code: Hawk · Grafik: Omega",
+    "en": "You steer a rod with two differently coloured ends between rocks in space and collect clocks. Only the end whose colour matches the clock counts.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Can be played alone or by two as a team. Conversion from the C64.\n\nConversion: Oscar · Code: Hawk · Graphics: Omega"
+  },
+  "images": {
+    "ss": "images/59/59bffc877067b75ae248ffae06c08b1e28966d79.png",
+    "sstitle": "images/c0/c099943bcfff2827f480e6062c8cd55bef1373d1.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

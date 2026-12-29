@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "818ac0959a0f76524dd5b1c6c846b9ecd0713171",
+  "md5": "a3d9c6ecbf9e36812cef895b2843cc18",
+  "crc32": "e8de7553",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Planet Search (1986)(Gremlin Graphics).prg"
+  ],
+  "title": "Planet Search",
+  "year": "1986",
+  "publisher": "Gremlin Graphics",
+  "developer": "Simon Pick",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Im Tiefflug geht es seitlich über eine Planetenoberfläche. Man schießt auf angreifende Schiffe und hält sich vom Gelände fern; oben zeigt ein Radar die Umgebung.\n\nFür den C16 mit 16 KB, nur PAL. Nur auf einer Sammlung erschienen.\n\nCode: Simon Pick",
+  "texts": {
+    "de": "Im Tiefflug geht es seitlich über eine Planetenoberfläche. Man schießt auf angreifende Schiffe und hält sich vom Gelände fern; oben zeigt ein Radar die Umgebung.\n\nFür den C16 mit 16 KB, nur PAL. Nur auf einer Sammlung erschienen.\n\nCode: Simon Pick",
+    "en": "You fly low and sideways over the surface of a planet, shoot at attacking ships and stay clear of the ground; a radar at the top shows the surroundings.\n\nFor the C16 with 16 KB, PAL only. Only released on a compilation.\n\nCode: Simon Pick"
+  },
+  "images": {
+    "ss": "images/73/73830e4feb1e22ff495b960b0222a6c10544844b.png",
+    "sstitle": "images/c7/c7e807770ef08e54328038309339b0181ae7a012.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

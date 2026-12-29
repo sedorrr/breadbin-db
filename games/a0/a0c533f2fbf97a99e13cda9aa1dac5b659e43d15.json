@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a0c533f2fbf97a99e13cda9aa1dac5b659e43d15",
+  "md5": "96d57280452ca83908a9af9fbde88c1b",
+  "crc32": "48022ca2",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Invaders (1984)(CBM).prg"
+  ],
+  "title": "Invaders",
+  "year": "1984",
+  "publisher": "Commodore",
+  "developer": "Kevin A. Moughtin",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung der Idee von Space Invaders: Reihen von Außerirdischen rücken näher, und man schießt sie aus der Deckung heraus ab.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auf einer Kassette zusammen mit Space Sweep. Nur mit Joystick.\n\nCode: Kevin A. Moughtin",
+  "texts": {
+    "de": "Umsetzung der Idee von Space Invaders: Reihen von Außerirdischen rücken näher, und man schießt sie aus der Deckung heraus ab.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auf einer Kassette zusammen mit Space Sweep. Nur mit Joystick.\n\nCode: Kevin A. Moughtin",
+    "en": "A take on Space Invaders: rows of aliens move closer and you shoot them from behind cover.\n\nFor the C16 with 16 KB, PAL and NTSC. On one tape together with Space Sweep. Joystick only.\n\nCode: Kevin A. Moughtin"
+  },
+  "images": {
+    "ss": "images/b7/b75d35b3fc7fb37c0c70179a3b2ae54a10e937e4.png",
+    "sstitle": "images/f4/f42abc7ab57f6c44a0816e14ef441da7e598c5bc.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

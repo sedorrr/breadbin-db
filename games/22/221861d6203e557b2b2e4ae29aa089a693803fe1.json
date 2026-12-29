@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "221861d6203e557b2b2e4ae29aa089a693803fe1",
+  "md5": "f15150d0ea30e7cc4c64ffb82944bee3",
+  "crc32": "196797ab",
+  "size": 30160,
+  "format": "PRG",
+  "files": [
+    "Pipe Mania (1992)(TCFS)[p].prg"
+  ],
+  "title": "Pipe Mania",
+  "year": "1992",
+  "publisher": "TCFS",
+  "developer": "TCFS; Original: The Assembly Line",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Man setzt Rohrstücke, die in fester Reihenfolge erscheinen, so auf ein Raster, dass eine lange Leitung entsteht. Nach kurzer Zeit fließt die Flüssigkeit los und muss eine Mindeststrecke schaffen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+  "texts": {
+    "de": "Man setzt Rohrstücke, die in fester Reihenfolge erscheinen, so auf ein Raster, dass eine lange Leitung entsteht. Nach kurzer Zeit fließt die Flüssigkeit los und muss eine Mindeststrecke schaffen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+    "en": "You place pieces of pipe, which appear in a fixed order, on a grid to build a long pipeline. After a short while the liquid starts to flow and has to cover a minimum distance.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: TCFS"
+  },
+  "images": {
+    "ss": "images/ef/efa6034f4dbf6b61c88e5470f331e5eb3b495599.png",
+    "sstitle": "images/4b/4b6dfeb8a84eae15d8db656145edd3c94fa92ae7.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

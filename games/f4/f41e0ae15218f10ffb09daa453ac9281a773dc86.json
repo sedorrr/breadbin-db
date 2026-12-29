@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f41e0ae15218f10ffb09daa453ac9281a773dc86",
+  "md5": "b25d56234fc4cdeb2ce82a7e60bb3d25",
+  "crc32": "121de203",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "lost_renascence_chadsmoor_plus4.d64"
+  ],
+  "title": "Lost Renascence: Chadsmoor",
+  "year": "2026",
+  "publisher": "8BitSquad",
+  "developer": "Daz Edwards",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure: Nach einer Nacht, in der man mit einem Fremden getrunken hat, wacht man frierend und mit Kopfschmerzen in einer Gasse auf, eine schwarze Katze sieht einen an. Mit englischen Befehlen erkundet man den Ort und findet heraus, was geschehen ist.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Erstes Abenteuer der Reihe. Je eine Diskette für C16 und Plus/4.\n\nGeschichte und Spiel: Daz Edwards",
+  "texts": {
+    "de": "Textadventure: Nach einer Nacht, in der man mit einem Fremden getrunken hat, wacht man frierend und mit Kopfschmerzen in einer Gasse auf, eine schwarze Katze sieht einen an. Mit englischen Befehlen erkundet man den Ort und findet heraus, was geschehen ist.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Erstes Abenteuer der Reihe. Je eine Diskette für C16 und Plus/4.\n\nGeschichte und Spiel: Daz Edwards",
+    "en": "A text adventure: after a night of drinking with a stranger you wake up cold and with a headache in an alley, watched by a black cat. With typed English commands you explore the place and find out what happened.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. First adventure of the series. Separate disks for the C16 and the Plus/4.\n\nStory and game: Daz Edwards"
+  },
+  "images": {
+    "ss": "images/ee/eea4ced6f6370de0cb21ff9e27a0526b2eedf4a9.png",
+    "sstitle": "images/9d/9db3ba8c10054bc0b1bd9e5a46b6b7fd870f66ff.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

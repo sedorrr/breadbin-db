@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7dd39997cd297e21266212cd74b316bd2910fbc1",
+  "md5": "c913223a40df839d08033403f9f32fef",
+  "crc32": "10439e15",
+  "size": 196066,
+  "format": "TAP",
+  "files": [
+    "Number Chaser (1985)(Commodore).tap"
+  ],
+  "title": "Number Chaser",
+  "year": "1985",
+  "publisher": "Commodore",
+  "developer": "A.S.K.",
+  "genres": [
+    "Lernspiel",
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Rechenspiel als Autorennen: Unten steht eine Aufgabe, davor liegen vier Fahrspuren mit je einem Ergebnis. Man schätzt das richtige und lenkt den Wagen rechtzeitig auf dessen Spur.\n\nBraucht 32 KB Speicher, nur PAL. Auf anderen Rechnern hieß es auch Estimator Racer.",
+  "texts": {
+    "de": "Rechenspiel als Autorennen: Unten steht eine Aufgabe, davor liegen vier Fahrspuren mit je einem Ergebnis. Man schätzt das richtige und lenkt den Wagen rechtzeitig auf dessen Spur.\n\nBraucht 32 KB Speicher, nur PAL. Auf anderen Rechnern hieß es auch Estimator Racer.",
+    "en": "An arithmetic game in the form of a car race: a sum is shown at the bottom and four lanes carry one answer each. You estimate the right one and steer the car into its lane in time.\n\nNeeds 32 KB of memory, PAL only. On some other computers it was called Estimator Racer."
+  },
+  "images": {
+    "ss": "images/0f/0f225ffa12707cd7936d0afa477983dc8e1a79f4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

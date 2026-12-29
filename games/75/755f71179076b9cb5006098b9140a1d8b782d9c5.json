@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "755f71179076b9cb5006098b9140a1d8b782d9c5",
+  "md5": "83e85fc6a5e5b31a48ab7954bc8d0044",
+  "crc32": "a75d2b10",
+  "size": 155299,
+  "format": "TAP",
+  "files": [
+    "Big Mac (1985)(Mastertronic).tap"
+  ],
+  "title": "Big Mac",
+  "year": "1985",
+  "publisher": "Mastertronic",
+  "developer": "Mr. Chip Software (Tony Kelly)",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Der Wartungsmann Mac muss in jedem Raum die Schalter umlegen, um die Anlagen abzuschalten. Er springt über Lücken, benutzt Förderbänder und Plattformen und weicht Gegnern aus.\n\nFür den C16 mit 16 KB, PAL und NTSC. Vollständiger Titel auf der Hülle: More Adventures of Big Mac the Mad Maintenance Man.\n\nCode: Tony Kelly",
+  "texts": {
+    "de": "Der Wartungsmann Mac muss in jedem Raum die Schalter umlegen, um die Anlagen abzuschalten. Er springt über Lücken, benutzt Förderbänder und Plattformen und weicht Gegnern aus.\n\nFür den C16 mit 16 KB, PAL und NTSC. Vollständiger Titel auf der Hülle: More Adventures of Big Mac the Mad Maintenance Man.\n\nCode: Tony Kelly",
+    "en": "Mac the maintenance man has to throw the switches in every room to shut the plant down. He jumps across gaps, uses conveyor belts and platforms and avoids enemies.\n\nFor the C16 with 16 KB, PAL and NTSC. Full title on the cover: More Adventures of Big Mac the Mad Maintenance Man.\n\nCode: Tony Kelly"
+  },
+  "images": {
+    "sstitle": "images/e3/e30994983ef4bbff0515cc2092dcf3cc217f28be.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

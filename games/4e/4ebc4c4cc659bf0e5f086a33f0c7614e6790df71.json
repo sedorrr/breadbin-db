@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "4ebc4c4cc659bf0e5f086a33f0c7614e6790df71",
+  "md5": "a7e1eaafee23fb202509ca39d938bca4",
+  "crc32": "7b89682f",
+  "size": 36882,
+  "format": "PRG",
+  "files": [
+    "Nucleon (1990)(TCFS)(PD).prg"
+  ],
+  "title": "Nucleon",
+  "year": "1990",
+  "publisher": "TCFS",
+  "developer": "TCFS",
+  "genres": [
+    "Sport"
+  ],
+  "players": "2",
+  "synopsis": "Ballspiel für zwei Personen: Jeder versucht, den Ball so schnell wie möglich durch die Öffnung auf der Gegenseite zu bringen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+  "texts": {
+    "de": "Ballspiel für zwei Personen: Jeder versucht, den Ball so schnell wie möglich durch die Öffnung auf der Gegenseite zu bringen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: TCFS",
+    "en": "A ball game for two people: each tries to get the ball through the opening on the opposite side as quickly as possible.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: TCFS"
+  },
+  "images": {
+    "sstitle": "images/b2/b2c12b097fff5ff85a7993579219a6cde325d2d8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

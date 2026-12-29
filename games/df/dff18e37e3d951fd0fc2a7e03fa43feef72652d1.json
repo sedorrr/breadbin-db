@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "dff18e37e3d951fd0fc2a7e03fa43feef72652d1",
+  "md5": "bf204b1b96d013a32bbadddab8a96989",
+  "crc32": "9618d1ac",
+  "size": 25040,
+  "format": "PRG",
+  "files": [
+    "Jack Attack (1984)(CBM).prg"
+  ],
+  "title": "Jack Attack",
+  "year": "1984",
+  "publisher": "Commodore",
+  "developer": "Kevin Kieller, John Traynor",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1-2",
+  "synopsis": "Jack hüpft zwischen gestapelten Blöcken umher und wird von springenden Köpfen verfolgt. Er besiegt sie, indem er von oben auf sie springt oder Blöcke auf sie schiebt. Ist ein Bild leer, folgt das nächste mit einem anderen Aufbau.\n\nFür PAL und NTSC. Vor dem Spiel wählt man einen oder zwei Spieler und das Anfangslevel von 1 bis 9. Das Titelbild nennt 1983, das Jahr der C64-Fassung.\n\nCode: Kevin Kieller, John Traynor",
+  "texts": {
+    "de": "Jack hüpft zwischen gestapelten Blöcken umher und wird von springenden Köpfen verfolgt. Er besiegt sie, indem er von oben auf sie springt oder Blöcke auf sie schiebt. Ist ein Bild leer, folgt das nächste mit einem anderen Aufbau.\n\nFür PAL und NTSC. Vor dem Spiel wählt man einen oder zwei Spieler und das Anfangslevel von 1 bis 9. Das Titelbild nennt 1983, das Jahr der C64-Fassung.\n\nCode: Kevin Kieller, John Traynor",
+    "en": "Jack hops around stacked blocks, chased by bouncing heads. He defeats them by jumping on them from above or pushing blocks onto them. When a screen is cleared, the next one follows with a different layout.\n\nFor PAL and NTSC. Before the game you choose one or two players and a starting level from 1 to 9. The title screen says 1983, the year of the C64 version.\n\nCode: Kevin Kieller, John Traynor"
+  },
+  "images": {
+    "ss": "images/4f/4fe703de63746cd4c5a59771e4b9aacc60a82358.png",
+    "sstitle": "images/18/1882312b23fe61d240f0bb2390fd2369d5916e83.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

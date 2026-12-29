@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2bfb4454f26c00120553eeee6c207665b3294d28",
+  "md5": "c1a99f8f078c08da8f26adcf2d2abe97",
+  "crc32": "42994f13",
+  "size": 9753,
+  "format": "PRG",
+  "files": [
+    "Laza! (1986)(Mr. Chip Software)[cr Section 9].prg"
+  ],
+  "title": "Laza!",
+  "year": "1988",
+  "publisher": "Mr. Chip Software",
+  "developer": "Mr. Chip Software (Sout)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Man dreht seine Kanone nach links und rechts und schießt auf Gegner, die aus allen Richtungen herankommen.\n\nFür den C16 mit 16 KB, nur PAL. Nur auf Sammlungen erschienen. Joystick in Port 1 oder die Tasten 3, 4 und T.\n\nCode: Sout · Entwurf: PK Petriv",
+  "texts": {
+    "de": "Man dreht seine Kanone nach links und rechts und schießt auf Gegner, die aus allen Richtungen herankommen.\n\nFür den C16 mit 16 KB, nur PAL. Nur auf Sammlungen erschienen. Joystick in Port 1 oder die Tasten 3, 4 und T.\n\nCode: Sout · Entwurf: PK Petriv",
+    "en": "You rotate your cannon left and right and shoot at enemies approaching from all directions.\n\nFor the C16 with 16 KB, PAL only. Only released on compilations. Joystick in port 1 or keys 3, 4 and T.\n\nCode: Sout · Design: PK Petriv"
+  },
+  "images": {
+    "ss": "images/29/29ab46bb2e207d18bbbb82ae084505b19d60d8b7.png",
+    "sstitle": "images/1a/1aa2b185b11c137256825acc0fd089022ed11bff.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "779792da1e9f14c311a5d254c2f8d757f286aedf",
+  "md5": "a6b04a449bc36a93c9afdc827fb455d4",
+  "crc32": "1c637196",
+  "size": 9264,
+  "format": "PRG",
+  "files": [
+    "Balloon Shoot (1986)(Markert, Wolfgang)[b].prg"
+  ],
+  "title": "Balloon Shoot",
+  "year": "1986",
+  "publisher": "Tronic-Verlag",
+  "developer": "Wolfgang Markert",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Vor den Hochhäusern steigen Ballons auf, und man schießt sie mit begrenzter Munition aus der Luft ab. Sind die Schüsse verbraucht, ist das Spiel zu Ende.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Deutsche Texte.\n\nCode: Wolfgang Markert",
+  "texts": {
+    "de": "Vor den Hochhäusern steigen Ballons auf, und man schießt sie mit begrenzter Munition aus der Luft ab. Sind die Schüsse verbraucht, ist das Spiel zu Ende.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Deutsche Texte.\n\nCode: Wolfgang Markert",
+    "en": "Balloons rise in front of the tower blocks and you shoot them out of the sky with limited ammunition. When the shots are used up, the game is over.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the German magazine “Compute mit”. Text in German.\n\nCode: Wolfgang Markert"
+  },
+  "images": {
+    "ss": "images/f4/f4f85ba073d715a404f3189e7cdabfd1edb580a5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

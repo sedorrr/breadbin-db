@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "de85a390332882f235f6a345061d0be2de53fd48",
+  "md5": "dd49b8b12798c294f09016a0079b6744",
+  "crc32": "65e965a8",
+  "size": 155313,
+  "format": "TAP",
+  "files": [
+    "3D Quasars (1986)(Solar Software)(GB).tap"
+  ],
+  "title": "3D Quasars",
+  "year": "1986",
+  "publisher": "Solar Software",
+  "developer": "John P. Shay",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraumspiel mit räumlicher Darstellung: Von hinten blickt man über eine gestreifte Ebene, bewegt sein Schiff nach links und rechts und schießt auf Gegner, die aus der Ferne näher kommen.\n\nFür den C16 mit 16 KB, nur PAL. Joystick in Port 2 oder Tastatur.\n\nCode: John P. Shay",
+  "texts": {
+    "de": "Weltraumspiel mit räumlicher Darstellung: Von hinten blickt man über eine gestreifte Ebene, bewegt sein Schiff nach links und rechts und schießt auf Gegner, die aus der Ferne näher kommen.\n\nFür den C16 mit 16 KB, nur PAL. Joystick in Port 2 oder Tastatur.\n\nCode: John P. Shay",
+    "en": "A space shooter with a sense of depth: looking across a striped plain from behind, you move your ship left and right and shoot at enemies approaching from the distance.\n\nFor the C16 with 16 KB, PAL only. Joystick in port 2 or keyboard.\n\nCode: John P. Shay"
+  },
+  "images": {
+    "ss": "images/b3/b33c0233f7bd0ec6480c24e5a8054dfc0216759e.png",
+    "sstitle": "images/d3/d39af6dc304738ff0a0cf78a527d2ca56b3d6ea9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

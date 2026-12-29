@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "42fa87fbb49f6f82d1df5508c1f319f61fe1e5cd",
+  "md5": "e3a095289e77905ec2e94bc40e9e7ad7",
+  "crc32": "67dbf9fb",
+  "size": 38096,
+  "format": "PRG",
+  "files": [
+    "Simple Puzzle (1992)(Moldi)(PD).prg"
+  ],
+  "title": "Simple Puzzle",
+  "year": "1992",
+  "developer": "Moldi",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Rechts schiebt man mit einer Figur Kugeln umher, bis sie so liegen, wie es das Muster auf der linken Seite zeigt. Es gibt 20 Stufen; hat man sich verbaut, lässt sich der Versuch neu beginnen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische und englische Texte.\n\nCode: Moldi",
+  "texts": {
+    "de": "Rechts schiebt man mit einer Figur Kugeln umher, bis sie so liegen, wie es das Muster auf der linken Seite zeigt. Es gibt 20 Stufen; hat man sich verbaut, lässt sich der Versuch neu beginnen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische und englische Texte.\n\nCode: Moldi",
+    "en": "On the right you use a figure to push balls around until they lie as shown by the pattern on the left. There are 20 levels; if you get stuck you can restart the attempt.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian and English.\n\nCode: Moldi"
+  },
+  "images": {
+    "sstitle": "images/26/26cc869b42021dd0404220e8ae101f92747b0b7b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

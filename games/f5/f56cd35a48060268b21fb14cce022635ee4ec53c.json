@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f56cd35a48060268b21fb14cce022635ee4ec53c",
+  "md5": "f4118ad7ff9e3bd9bdec5c7155b45e40",
+  "crc32": "6ef89548",
+  "size": 5572,
+  "format": "PRG",
+  "files": [
+    "Cowboy Duell (1986)(-)(de).prg"
+  ],
+  "title": "Cowboy Duell",
+  "year": "1986",
+  "publisher": "Tronic-Verlag",
+  "developer": "Jan-Peter Guzik",
+  "genres": [
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Zwei Cowboys stehen sich gegenüber und schießen aufeinander. Zwischen Kakteen bewegt man sich auf und ab und versucht, den anderen zu treffen, ehe die eigenen drei Leben verbraucht sind – gegen den Computer oder zu zweit.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen des Tronic-Verlags, 1985 geschrieben. Deutsche Texte.\n\nCode: Jan-Peter Guzik",
+  "texts": {
+    "de": "Zwei Cowboys stehen sich gegenüber und schießen aufeinander. Zwischen Kakteen bewegt man sich auf und ab und versucht, den anderen zu treffen, ehe die eigenen drei Leben verbraucht sind – gegen den Computer oder zu zweit.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen des Tronic-Verlags, 1985 geschrieben. Deutsche Texte.\n\nCode: Jan-Peter Guzik",
+    "en": "Two cowboys face each other and shoot. You move up and down among cacti and try to hit the other before your own three lives are gone – against the computer or a second player.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the publisher Tronic-Verlag, written in 1985. Text in German.\n\nCode: Jan-Peter Guzik"
+  },
+  "images": {
+    "ss": "images/33/33066dbfd9583041c32f08348d801b5bf700ce49.png",
+    "sstitle": "images/46/4669470b53605284e1fb9448a77903e71edabf13.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

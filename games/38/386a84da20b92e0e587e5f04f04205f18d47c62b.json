@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "386a84da20b92e0e587e5f04f04205f18d47c62b",
+  "md5": "210987e1aa843acd977a1f1b05a91f8b",
+  "crc32": "24c658fb",
+  "size": 11846,
+  "format": "PRG",
+  "files": [
+    "Aliens (1987)(Electric Dreams)(GB).prg"
+  ],
+  "title": "Aliens",
+  "year": "1987",
+  "publisher": "Electric Dreams",
+  "developer": "Mr. Micro (Greg Duddle)",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Nach dem Film: Vom Einsatzwagen aus führt man Ripley, Gorman, Bishop und Hicks über ihre Helmkameras durch die Kolonie. Man schaltet zwischen den vier um, schickt sie von Raum zu Raum, schießt auf Aliens und den Befall an den Wänden und muss bis zum Raum der Königin vordringen.\n\nFür den C16 mit 16 KB, nur PAL. R, G, B und H wählen die Figur, eine Zahl mit Himmelsrichtung schickt sie weiter.\n\nCode: Greg Duddle · Grafik: John F. White",
+  "texts": {
+    "de": "Nach dem Film: Vom Einsatzwagen aus führt man Ripley, Gorman, Bishop und Hicks über ihre Helmkameras durch die Kolonie. Man schaltet zwischen den vier um, schickt sie von Raum zu Raum, schießt auf Aliens und den Befall an den Wänden und muss bis zum Raum der Königin vordringen.\n\nFür den C16 mit 16 KB, nur PAL. R, G, B und H wählen die Figur, eine Zahl mit Himmelsrichtung schickt sie weiter.\n\nCode: Greg Duddle · Grafik: John F. White",
+    "en": "Based on the film: from the command vehicle you guide Ripley, Gorman, Bishop and Hicks through the colony via their helmet cameras. You switch between the four, send them from room to room, shoot aliens and the growth on the walls and have to reach the queen's chamber.\n\nFor the C16 with 16 KB, PAL only. R, G, B and H select the character, a number plus a compass direction sends them on.\n\nCode: Greg Duddle · Graphics: John F. White"
+  },
+  "images": {
+    "ss": "images/e2/e2888053d8446a46c76436537bb9bf2c9a884005.png",
+    "sstitle": "images/20/201b795efdef537ec71d619d7381dcce3c83aeeb.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ce85fd62653d36ab0d8b62e310455e35dc33bcb4",
+  "md5": "25cc25f0d93fb65dc07fa405ea72fbc6",
+  "crc32": "eb7d2ed5",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "international_karate_plus_4.d64"
+  ],
+  "title": "International Karate (Plus/4)",
+  "year": "2026",
+  "publisher": "Ati",
+  "developer": "Ati; Original: System 3",
+  "genres": [
+    "Beat'em Up",
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Karate-Turnier für einen oder zwei Spieler: Vor bekannten Schauplätzen aus aller Welt tauscht man Schläge und Tritte aus, saubere Treffer bringen halbe oder ganze Punkte. Wer gewinnt, steigt bis zum schwarzen Gürtel auf.\n\nUmsetzung des Spiels von System 3 für PAL-Geräte mit 64 KB, eine Diskette. Vorher war eine Vorschau erschienen.\n\nCode: Ati · Musik: Csabo",
+  "texts": {
+    "de": "Karate-Turnier für einen oder zwei Spieler: Vor bekannten Schauplätzen aus aller Welt tauscht man Schläge und Tritte aus, saubere Treffer bringen halbe oder ganze Punkte. Wer gewinnt, steigt bis zum schwarzen Gürtel auf.\n\nUmsetzung des Spiels von System 3 für PAL-Geräte mit 64 KB, eine Diskette. Vorher war eine Vorschau erschienen.\n\nCode: Ati · Musik: Csabo",
+    "en": "A karate tournament for one or two players: in front of famous places around the world you trade punches and kicks, and clean hits score half or full points. The winner rises to the black belt.\n\nConversion of the System 3 game for PAL machines with 64 KB, one disk. A preview had been released earlier.\n\nCode: Ati · Music: Csabo"
+  },
+  "images": {
+    "ss": "images/9f/9f2c588339063155719c69d4db5b20848c4c7b67.png",
+    "sstitle": "images/83/83a8c6b82c0f0e37319db86e4d7adaf57fb2391d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

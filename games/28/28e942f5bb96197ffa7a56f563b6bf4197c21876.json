@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "28e942f5bb96197ffa7a56f563b6bf4197c21876",
+  "md5": "7ab1747352c98a885c501574b1117265",
+  "crc32": "edd33065",
+  "size": 12257,
+  "format": "PRG",
+  "files": [
+    "buckaroo_banzai_16_rework.prg"
+  ],
+  "title": "Buckaroo Banzai 16 Rework",
+  "year": "2026",
+  "developer": "MCG (Bearbeitung); Original: Scott Adams, Phillip Case",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure um den Physiker, Neurochirurgen, Testpiloten und Rockstar Buckaroo Banzai: Man muss ein Auto mit Düsenantrieb startklar machen sowie eine Bombe finden und entschärfen. Befehle gibt man als Verb und Hauptwort auf Englisch ein.\n\nFür den C16 mit 16 KB, nur PAL. Überarbeitete Fassung des C16-Spiels mit behobenen Fehlern und Speichern auf Diskette.\n\nBearbeitung: MCG",
+  "texts": {
+    "de": "Textadventure um den Physiker, Neurochirurgen, Testpiloten und Rockstar Buckaroo Banzai: Man muss ein Auto mit Düsenantrieb startklar machen sowie eine Bombe finden und entschärfen. Befehle gibt man als Verb und Hauptwort auf Englisch ein.\n\nFür den C16 mit 16 KB, nur PAL. Überarbeitete Fassung des C16-Spiels mit behobenen Fehlern und Speichern auf Diskette.\n\nBearbeitung: MCG",
+    "en": "A text adventure about Buckaroo Banzai, physicist, neurosurgeon, test pilot and rock star: you have to get a jet car running and find and defuse a bomb. Commands are entered as a verb and a noun.\n\nFor the C16 with 16 KB, PAL only. A reworked version of the C16 game with bug fixes and saving to disk.\n\nEdited by: MCG"
+  },
+  "images": {
+    "ss": "images/a9/a9d9492b7a60b702784a32f071debcb66406969c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

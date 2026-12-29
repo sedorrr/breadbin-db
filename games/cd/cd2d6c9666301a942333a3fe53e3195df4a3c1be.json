@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "cd2d6c9666301a942333a3fe53e3195df4a3c1be",
+  "md5": "62f565e0e5576b41d5b9de2d851ad8be",
+  "crc32": "9110f059",
+  "size": 16683,
+  "format": "PRG",
+  "files": [
+    "Petch (1985)(Anirog).prg"
+  ],
+  "title": "Petch",
+  "year": "1985",
+  "publisher": "Anirog",
+  "developer": "Colosoftware",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1-2",
+  "synopsis": "Spiel nach dem Vorbild von Pengo: In einem Labyrinth aus Eisblöcken schiebt man Blöcke an und zerquetscht damit die Gegner. Wer die Diamanten in eine Reihe bringt, erhält Zusatzpunkte.\n\nFür den C16 mit 16 KB, nur PAL. Später als Panic Penguin wieder veröffentlicht. Joystick hoch startet für eine Person, runter für zwei.",
+  "texts": {
+    "de": "Spiel nach dem Vorbild von Pengo: In einem Labyrinth aus Eisblöcken schiebt man Blöcke an und zerquetscht damit die Gegner. Wer die Diamanten in eine Reihe bringt, erhält Zusatzpunkte.\n\nFür den C16 mit 16 KB, nur PAL. Später als Panic Penguin wieder veröffentlicht. Joystick hoch startet für eine Person, runter für zwei.",
+    "en": "A game modelled on Pengo: in a maze of ice blocks you push blocks to crush the enemies. Lining up the diamonds earns bonus points.\n\nFor the C16 with 16 KB, PAL only. Later re-released as Panic Penguin. Joystick up starts a one-player game, down a two-player game."
+  },
+  "images": {
+    "ss": "images/e7/e78e6ece4e8b1dc7658db75e09e8e2b62ec51ae9.png",
+    "sstitle": "images/06/06cb9b45cb0ddd6fe6566113dbbc1fb09ef2c164.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

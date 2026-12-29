@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6f923a328b640b9baf15b40bb329a204c1cc720c",
+  "md5": "a1ed2c582ec60647b6f21eca214526dc",
+  "crc32": "0b3ac9f8",
+  "size": 15185,
+  "format": "PRG",
+  "files": [
+    "hexium.prg"
+  ],
+  "title": "Hexium",
+  "year": "2026",
+  "publisher": "Teletype Games",
+  "developer": "rastasi",
+  "genres": [
+    "Brettspiele",
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Brettspiel nach Art von Hexxagon auf sechseckigen Feldern: Man verdoppelt einen Stein auf ein Nachbarfeld oder springt zwei Felder weit. Gegnerische Steine neben dem Zielfeld wechseln zur eigenen Farbe. Gespielt wird gegen den Computer oder zu zweit.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.",
+  "texts": {
+    "de": "Brettspiel nach Art von Hexxagon auf sechseckigen Feldern: Man verdoppelt einen Stein auf ein Nachbarfeld oder springt zwei Felder weit. Gegnerische Steine neben dem Zielfeld wechseln zur eigenen Farbe. Gespielt wird gegen den Computer oder zu zweit.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.",
+    "en": "A board game in the style of Hexxagon on hexagonal cells: you clone a piece into the next cell or jump two cells. Enemy pieces next to the target cell change to your colour. You play against the computer or a second player.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only."
+  },
+  "images": {
+    "ss": "images/76/76145537ba7457eeee7226bd7547e0b4d08e0531.png",
+    "sstitle": "images/2c/2c8281dbeb186652ac3bb377408be67edc5440d4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

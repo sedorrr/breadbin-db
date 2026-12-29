@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0cbe2a444c1228ac5eb6c03ea0e1be3d32ea5d02",
+  "md5": "73b06b2f6b0313d21e70b7a2fcfd882e",
+  "crc32": "917d1052",
+  "size": 578220,
+  "format": "TAP",
+  "files": [
+    "Guzzler (1986)(Players)(Side B).tap"
+  ],
+  "title": "Guzzler",
+  "year": "1986",
+  "publisher": "Players",
+  "developer": "Andrew Challis",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Labyrinthspiel: Man läuft durch die Gänge, frisst Kirschen, sammelt Schlüssel und weicht Verfolgern aus, gegen die man Bomben legen kann.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Andrew Challis",
+  "texts": {
+    "de": "Labyrinthspiel: Man läuft durch die Gänge, frisst Kirschen, sammelt Schlüssel und weicht Verfolgern aus, gegen die man Bomben legen kann.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Andrew Challis",
+    "en": "A maze game: you run through the corridors, eat cherries, collect keys and avoid pursuers, against whom you can drop bombs.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Andrew Challis"
+  },
+  "images": {
+    "ss": "images/70/706f8c4c81abbbb2716ebf8163adc703cf534b4c.png",
+    "sstitle": "images/f3/f3d84bcfa60b36bd7f6a0d918d0b8163a883fc6d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

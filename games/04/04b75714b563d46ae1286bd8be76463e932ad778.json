@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "04b75714b563d46ae1286bd8be76463e932ad778",
+  "md5": "0ff4c2c503745c51c3037d24bed031ad",
+  "crc32": "0808f065",
+  "size": 24640,
+  "format": "PRG",
+  "files": [
+    "Puzzle 3 (1995)(Scorpions)(PD).prg"
+  ],
+  "title": "Puzzle 3",
+  "year": "1995",
+  "publisher": "Scorpions",
+  "developer": "Skoro",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Schiebepuzzle mit Kugeln: Man bringt sie durch einen verwinkelten Raum auf die dunklen Felder, ehe Zeit und Leben aufgebraucht sind.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Skoro · Grafik: Reddi, Sharp",
+  "texts": {
+    "de": "Schiebepuzzle mit Kugeln: Man bringt sie durch einen verwinkelten Raum auf die dunklen Felder, ehe Zeit und Leben aufgebraucht sind.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Skoro · Grafik: Reddi, Sharp",
+    "en": "A sliding puzzle with balls: you move them through an awkward room onto the dark squares before time and lives run out.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Skoro · Graphics: Reddi, Sharp"
+  },
+  "images": {
+    "ss": "images/d2/d291a6d2009f3fd34047cdb863c78973040db838.png",
+    "sstitle": "images/89/894626bc387a54ac72334d1058c9d98653916353.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

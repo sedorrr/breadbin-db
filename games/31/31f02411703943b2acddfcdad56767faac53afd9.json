@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "31f02411703943b2acddfcdad56767faac53afd9",
+  "md5": "83450655cebb90d8d165d3237fa61662",
+  "crc32": "bd4b07c1",
+  "size": 155307,
+  "format": "TAP",
+  "files": [
+    "Alien Attack (1985)(Solar Software)(GB).tap"
+  ],
+  "title": "Alien Attack",
+  "year": "1985",
+  "publisher": "Solar Software",
+  "developer": "John P. Shay",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraumspiel nach Art von Space Invaders und Galaxian: Am unteren Bildrand bewegt man sein Raumschiff nach links und rechts und schießt auf die Schiffe der Außerirdischen. Drei Jäger stehen je Spiel zur Verfügung.\n\nFür den C16 mit 16 KB, nur PAL. Umsetzung des VC-20-Spiels Galaxions desselben Autors.\n\nCode: John P. Shay",
+  "texts": {
+    "de": "Weltraumspiel nach Art von Space Invaders und Galaxian: Am unteren Bildrand bewegt man sein Raumschiff nach links und rechts und schießt auf die Schiffe der Außerirdischen. Drei Jäger stehen je Spiel zur Verfügung.\n\nFür den C16 mit 16 KB, nur PAL. Umsetzung des VC-20-Spiels Galaxions desselben Autors.\n\nCode: John P. Shay",
+    "en": "A space game in the style of Space Invaders and Galaxian: you move your ship left and right along the bottom of the screen and shoot at the alien ships. Three fighters are available per game.\n\nFor the C16 with 16 KB, PAL only. Conversion of the same author's VIC-20 game Galaxions.\n\nCode: John P. Shay"
+  },
+  "images": {
+    "ss": "images/4b/4b601fe6db0e75840b049912f79e3ff84e17a763.png",
+    "sstitle": "images/03/03e789102f08633e200a2a04298fdecca1900908.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

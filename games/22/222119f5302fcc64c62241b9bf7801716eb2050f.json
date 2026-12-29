@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "222119f5302fcc64c62241b9bf7801716eb2050f",
+  "md5": "7ffa65693a46b8e7ce3a9efda91e930f",
+  "crc32": "571e558c",
+  "size": 25120,
+  "format": "PRG",
+  "files": [
+    "Amoba (1992-01-27)(Electronic Dissaster Crew)(HU)(en)(FW)[a].prg"
+  ],
+  "title": "Amoba (EDC)",
+  "year": "1992",
+  "publisher": "Electronic Disaster Crew",
+  "developer": "Jimy, Maugli",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "2",
+  "synopsis": "Fünf in einer Reihe für zwei Personen: Abwechselnd setzt man seine Zeichen auf das Gitter und versucht, zuerst eine Reihe zu schließen. Farben, Bedenkzeit und Zahl der Runden sind einstellbar.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Englische und ungarische Texte.\n\nCode: Jimy, Maugli",
+  "texts": {
+    "de": "Fünf in einer Reihe für zwei Personen: Abwechselnd setzt man seine Zeichen auf das Gitter und versucht, zuerst eine Reihe zu schließen. Farben, Bedenkzeit und Zahl der Runden sind einstellbar.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Englische und ungarische Texte.\n\nCode: Jimy, Maugli",
+    "en": "Five in a row for two players: you take turns placing your marks on the grid and try to complete a line first. Colours, time limit and number of rounds can be set.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in English and Hungarian.\n\nCode: Jimy, Maugli"
+  },
+  "images": {
+    "ss": "images/0d/0da842b8c9ec34abb67204f3656072815b1a0c2d.png",
+    "sstitle": "images/b7/b7158bb9710e91945edf68d8d257a448cef68ece.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

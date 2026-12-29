@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "50454312ac7e3bfcf56b5d140f796ed34725bd50",
+  "md5": "6361699c17075180489fc42296819dbb",
+  "crc32": "72a86192",
+  "size": 39998,
+  "format": "PRG",
+  "files": [
+    "Die Seefahrt (1989)(Kingsoft)[cr Obelix].prg"
+  ],
+  "title": "Die Seefahrt",
+  "year": "1989",
+  "publisher": "Kingsoft",
+  "developer": "Ulrich Knipprath",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "2-4",
+  "synopsis": "Handelsspiel für zwei bis vier Kapitäne: Man kauft in englischen Hafenstädten Waren ein, verkauft sie anderswo teurer und rüstet sein Schiff aus. Unterwegs drohen Riffe, Diebe und Piraten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Deutsche Texte.\n\nCode: Ulrich Knipprath",
+  "texts": {
+    "de": "Handelsspiel für zwei bis vier Kapitäne: Man kauft in englischen Hafenstädten Waren ein, verkauft sie anderswo teurer und rüstet sein Schiff aus. Unterwegs drohen Riffe, Diebe und Piraten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Deutsche Texte.\n\nCode: Ulrich Knipprath",
+    "en": "A trading game for two to four captains: you buy goods in English ports, sell them elsewhere at a profit and equip your ship. Reefs, thieves and pirates lie in wait along the way.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in German.\n\nCode: Ulrich Knipprath"
+  },
+  "images": {
+    "ss": "images/8a/8ad570153c346f3decc7eaa9abeb57da3851d6cd.png",
+    "sstitle": "images/ee/ee5187e177a308d9c9aec3b3f745dc14db92daf1.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

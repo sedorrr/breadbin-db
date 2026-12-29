@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d29a0189eb229bd688e5221119005b59c367b47e",
+  "md5": "11f39257318185174544bc02f77ee046",
+  "crc32": "b299e9dc",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "death_sector.d64"
+  ],
+  "title": "Death Sector",
+  "year": "2025",
+  "publisher": "Plus/4 World",
+  "developer": "Csabo",
+  "genres": [
+    "Action / Abenteuer",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem kleinen Raumschiff sucht man den Weg aus dem Todessektor, einem Höhlensystem mit vielen Bildschirmen, und hat dafür nur begrenzte Zeit. Berührungen und Treffer zehren an den Schutzschilden, und unterwegs sind Rätsel zu lösen. Der Schwierigkeitsgrad ist wählbar.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC, auf Diskette oder Kassette erschienen (Bestellnummer P4W-001).\n\nCode: Csabo · Grafik: KiCHY, Unreal",
+  "texts": {
+    "de": "Mit einem kleinen Raumschiff sucht man den Weg aus dem Todessektor, einem Höhlensystem mit vielen Bildschirmen, und hat dafür nur begrenzte Zeit. Berührungen und Treffer zehren an den Schutzschilden, und unterwegs sind Rätsel zu lösen. Der Schwierigkeitsgrad ist wählbar.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC, auf Diskette oder Kassette erschienen (Bestellnummer P4W-001).\n\nCode: Csabo · Grafik: KiCHY, Unreal",
+    "en": "In a small spaceship you look for the way out of the Death Sector, a cave system of many screens, with only limited time. Collisions and hits drain the shields, and there are puzzles to solve on the way. The difficulty can be chosen.\n\nFor the Plus/4 with 64 KB, PAL and NTSC, released on disk or cassette (product code P4W-001).\n\nCode: Csabo · Graphics: KiCHY, Unreal"
+  },
+  "images": {
+    "ss": "images/1a/1a6c9ec671b1fdd9abe66931da87a910ef6d84df.png",
+    "sstitle": "images/40/400633b3e4dc94f7bc256545cf621d4b3df6cc7e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

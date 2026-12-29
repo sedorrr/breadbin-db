@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ad6cf141b27deb535ebfbe3391b05ce525f037bd",
+  "md5": "60067ca4939264a28d7269c1dff9d4ab",
+  "crc32": "1ac2e9b3",
+  "size": 19760,
+  "format": "PRG",
+  "files": [
+    "Time Cristal (1994)(Scorpions)(PD).prg"
+  ],
+  "title": "Time Cristal",
+  "year": "1994",
+  "publisher": "Scorpions",
+  "developer": "KiCHY",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem von Rattenmenschen beherrschten Planeten fliegt man durch Höhlen, weicht Würmern und fliegenden Wesen aus und schießt sich den Weg frei. Der Auftrag lautet, den Planeten zu zerstören.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: KiCHY, Reddi",
+  "texts": {
+    "de": "Auf einem von Rattenmenschen beherrschten Planeten fliegt man durch Höhlen, weicht Würmern und fliegenden Wesen aus und schießt sich den Weg frei. Der Auftrag lautet, den Planeten zu zerstören.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: KiCHY, Reddi",
+    "en": "On a planet ruled by ratmen you fly through caves, dodge worms and flying creatures and shoot your way through. The mission is to destroy the planet.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: KiCHY, Reddi"
+  },
+  "images": {
+    "ss": "images/86/86a43ad8e3e4a41203ec3428ed6b75f9cedfcbce.png",
+    "sstitle": "images/4d/4d51d8a007667df6c3d38ba4194146561e6faa7e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

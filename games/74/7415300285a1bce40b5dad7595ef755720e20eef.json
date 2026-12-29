@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7415300285a1bce40b5dad7595ef755720e20eef",
+  "md5": "a16e5fa87fbc978d8385d313b4e9878a",
+  "crc32": "a9484252",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "still_loading.d64"
+  ],
+  "title": "Still Loading",
+  "year": "2026",
+  "publisher": "Teletype Games",
+  "developer": "Teletype Games",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Wirtschaftsspiel über das Sammeln alter Computer: Man kauft Geräte auf Flohmärkten und bei Auktionen, repariert, tauscht und verkauft sie und stellt sie auf Messen aus. Das Hobby muss sich selbst tragen, und auch Familie und Freunde wollen Zeit. Gespielt wird eines der Jahre 1987, 1994, 2027 oder 2038; der Kalender springt von Termin zu Termin.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Nur auf Diskette, Texte wahlweise englisch oder ungarisch, Spielstand speicherbar. Umsetzung des gleichnamigen C64-Spiels.",
+  "texts": {
+    "de": "Wirtschaftsspiel über das Sammeln alter Computer: Man kauft Geräte auf Flohmärkten und bei Auktionen, repariert, tauscht und verkauft sie und stellt sie auf Messen aus. Das Hobby muss sich selbst tragen, und auch Familie und Freunde wollen Zeit. Gespielt wird eines der Jahre 1987, 1994, 2027 oder 2038; der Kalender springt von Termin zu Termin.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Nur auf Diskette, Texte wahlweise englisch oder ungarisch, Spielstand speicherbar. Umsetzung des gleichnamigen C64-Spiels.",
+    "en": "A business game about collecting old computers: you buy machines at flea markets and auctions, repair, trade and sell them and show them at expos. The hobby has to pay for itself, and family and friends want their share of time too. You play one of the years 1987, 1994, 2027 or 2038; the calendar jumps from event to event.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Disk only, text in English or Hungarian, games can be saved. A conversion of the C64 game of the same name."
+  },
+  "images": {
+    "ss": "images/4b/4b85152ade3ef7a14b13728a63d84eb16afa6fc2.png",
+    "sstitle": "images/37/37beb248c692be129222c58a2d2a50c1464c18e6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

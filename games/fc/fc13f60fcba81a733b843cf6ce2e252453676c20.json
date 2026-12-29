@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "fc13f60fcba81a733b843cf6ce2e252453676c20",
+  "md5": "9dbfad4b0c9372c0306a5aad48d1c74c",
+  "crc32": "b998c8cc",
+  "size": 35115,
+  "format": "PRG",
+  "files": [
+    "One on One (1989)(Crown)[p].prg"
+  ],
+  "title": "One on One",
+  "year": "1989",
+  "publisher": "Crown",
+  "developer": "Crown; Original: Eric Hammond (Electronic Arts)",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Basketball Mann gegen Mann: Julius Erving und Larry Bird treten auf einem halben Feld an. Man dribbelt, wirft, holt Abpraller und achtet auf die Ausdauer.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.\n\nUmsetzung: Crown",
+  "texts": {
+    "de": "Basketball Mann gegen Mann: Julius Erving und Larry Bird treten auf einem halben Feld an. Man dribbelt, wirft, holt Abpraller und achtet auf die Ausdauer.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.\n\nUmsetzung: Crown",
+    "en": "One-against-one basketball: Julius Erving and Larry Bird meet on a half court. You dribble, shoot, grab rebounds and watch your stamina.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion of the C64 version.\n\nConversion: Crown"
+  },
+  "images": {
+    "ss": "images/c6/c676f4fab4df45889b771f7dc0558771c121782f.png",
+    "sstitle": "images/38/38ce077ffd41c6756e6188f37eb28ffe3e0e9fab.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "69edeaa3a765706c6c6522dbdccc8424a1a9210f",
+  "md5": "6d510fc959538ac4f8b951e5f5f7ac62",
+  "crc32": "6d76fd05",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Alien (19xx)(Gameworx Software)(AU).d64"
+  ],
+  "title": "Alien",
+  "year": "1984",
+  "publisher": "Gameworx",
+  "developer": "Darryll Reynolds",
+  "genres": [
+    "Abenteuer / Text",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Ein Milliardär bietet eine Million Dollar für ein Stück von einem Ufo. Als Astronom Jason Stargazzer fährt man deshalb nachts durch die Wüste von Arizona, sucht den Landeplatz und muss an bewachten Toren und Zäunen vorbei.\n\nFür den C16 mit 16 KB, PAL und NTSC. Aus Australien; Teile werden nachgeladen.\n\nCode: Darryll Reynolds",
+  "texts": {
+    "de": "Ein Milliardär bietet eine Million Dollar für ein Stück von einem Ufo. Als Astronom Jason Stargazzer fährt man deshalb nachts durch die Wüste von Arizona, sucht den Landeplatz und muss an bewachten Toren und Zäunen vorbei.\n\nFür den C16 mit 16 KB, PAL und NTSC. Aus Australien; Teile werden nachgeladen.\n\nCode: Darryll Reynolds",
+    "en": "A billionaire offers one million dollars for a piece of a UFO. As the astronomer Jason Stargazzer you therefore drive through the Arizona desert at night, look for the landing site and have to get past guarded gates and fences.\n\nFor the C16 with 16 KB, PAL and NTSC. From Australia; parts are loaded during the game.\n\nCode: Darryll Reynolds"
+  },
+  "images": {
+    "ss": "images/f0/f02a97de431b3bd9b923f3a03ed853bfd8a92188.png",
+    "sstitle": "images/ed/ed11a10b7aa3300b5c4d06eb7103adbfb691438a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

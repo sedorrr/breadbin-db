@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "530593440cbb6dfb86ead6a6400728667b50f473",
+  "md5": "ef022f1291f24e9187d4ad258b4f7bcf",
+  "crc32": "65ee674a",
+  "size": 10320,
+  "format": "PRG",
+  "files": [
+    "Snooker (1987)(Anco).prg"
+  ],
+  "title": "Snooker & Pool",
+  "year": "1987",
+  "publisher": "Gremlin Graphics",
+  "developer": "Branko Špoljarić",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Billard in zwei Spielarten, von oben gesehen: Beim Snooker wechselt man zwischen roten und farbigen Kugeln ab, beim Poolbillard räumt man den Tisch. Man bestimmt Richtung und Stärke des Stoßes.\n\nFür den C16 mit 16 KB, nur PAL. Hier in der Fassung von Obelix.\n\nCode: Branko Špoljarić",
+  "texts": {
+    "de": "Billard in zwei Spielarten, von oben gesehen: Beim Snooker wechselt man zwischen roten und farbigen Kugeln ab, beim Poolbillard räumt man den Tisch. Man bestimmt Richtung und Stärke des Stoßes.\n\nFür den C16 mit 16 KB, nur PAL. Hier in der Fassung von Obelix.\n\nCode: Branko Špoljarić",
+    "en": "Billiards in two variants, seen from above: in snooker you alternate between red and coloured balls, in pool you clear the table. You set the direction and strength of the shot.\n\nFor the C16 with 16 KB, PAL only. This is the version by Obelix.\n\nCode: Branko Špoljarić"
+  },
+  "images": {
+    "ss": "images/f0/f0c10723d04663928ce3bcbdd7707e2c84811d4d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

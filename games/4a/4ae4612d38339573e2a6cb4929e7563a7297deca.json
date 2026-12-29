@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4ae4612d38339573e2a6cb4929e7563a7297deca",
+  "md5": "42e9fdac5d528bcc612802b7a9572c96",
+  "crc32": "bcd4fb81",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Diagon (1984)(Bug-Byte).prg"
+  ],
+  "title": "Diagon",
+  "year": "1984",
+  "publisher": "Bug-Byte",
+  "developer": "Steve R. Kellett",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Man bewegt sich am Rand eines Gitters entlang und schießt senkrecht und schräg über das Feld auf Gegner, die durch die Gassen kommen.\n\nFür den C16 mit 16 KB, nur PAL. Der Startlevel ist wählbar.\n\nCode: Steve R. Kellett",
+  "texts": {
+    "de": "Man bewegt sich am Rand eines Gitters entlang und schießt senkrecht und schräg über das Feld auf Gegner, die durch die Gassen kommen.\n\nFür den C16 mit 16 KB, nur PAL. Der Startlevel ist wählbar.\n\nCode: Steve R. Kellett",
+    "en": "You move along the edge of a grid and fire straight and diagonally across the field at enemies coming through the lanes.\n\nFor the C16 with 16 KB, PAL only. The starting level can be selected.\n\nCode: Steve R. Kellett"
+  },
+  "images": {
+    "ss": "images/7e/7e048ed4d4da20f3d9f9d7b97238ce00093fb8cf.png",
+    "sstitle": "images/4a/4a76daf4b4c8e8080d35d4e59194de91003aa7d2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

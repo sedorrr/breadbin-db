@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "8bc2a7b9e2cc8fd9064e422efea9b69368628361",
+  "md5": "fd78f4c5ac8921f5b74b89c84f986de4",
+  "crc32": "8df88ba6",
+  "size": 33466,
+  "format": "PRG",
+  "files": [
+    "Tramp Kid (1991)(EDC)(PD).prg"
+  ],
+  "title": "Tramp Kid",
+  "year": "1991",
+  "publisher": "Electronic Disaster Crew",
+  "developer": "Maugli, Worty",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Man führt den kleinen Tramp durch ein Labyrinth, sammelt drei Schlüssel und erreicht den Ausgang, bevor die Zeit um ist. Neun Level.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Maugli, Worty · Grafik: Jimy, Fred",
+  "texts": {
+    "de": "Man führt den kleinen Tramp durch ein Labyrinth, sammelt drei Schlüssel und erreicht den Ausgang, bevor die Zeit um ist. Neun Level.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Maugli, Worty · Grafik: Jimy, Fred",
+    "en": "You guide the little tramp through a maze, collect three keys and reach the exit before time runs out. Nine levels.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Maugli, Worty · Graphics: Jimy, Fred"
+  },
+  "images": {
+    "sstitle": "images/41/41863bd3b7ecf78d6cff0862e865e25c6b3b7590.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

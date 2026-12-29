@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ded25661312e59c991d1d6ba65b6884d11bf0d0a",
+  "md5": "2d16e369b1394e78f5412868bafc49a4",
+  "crc32": "0096ab84",
+  "size": 11302,
+  "format": "PRG",
+  "files": [
+    "Magician's Curse, The (1986)(Gremlin Graphics).prg"
+  ],
+  "title": "The Magician's Curse",
+  "year": "1986",
+  "publisher": "Gremlin Graphics",
+  "developer": "Mark J. Moore",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Ein Zauberer hat einen Fluch ausgesprochen. Nachts läuft man durch eine Landschaft mit Bäumen, sammelt Talismane und achtet auf die eigene Kraft, die unten als Balken steht.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Mark J. Moore",
+  "texts": {
+    "de": "Ein Zauberer hat einen Fluch ausgesprochen. Nachts läuft man durch eine Landschaft mit Bäumen, sammelt Talismane und achtet auf die eigene Kraft, die unten als Balken steht.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Mark J. Moore",
+    "en": "A magician has cast a curse. At night you walk through a landscape with trees, collect talismans and watch your strength, shown as a bar at the bottom.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Mark J. Moore"
+  },
+  "images": {
+    "ss": "images/f7/f78d85155bb424454abf7fd62f4bf06cfaa33657.png",
+    "sstitle": "images/64/64dfa314518bbd65063fb57b45d18dcc753b6ae3.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

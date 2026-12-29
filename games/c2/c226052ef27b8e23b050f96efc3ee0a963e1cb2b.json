@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c226052ef27b8e23b050f96efc3ee0a963e1cb2b",
+  "md5": "9cc23f3f2875bc8552701a2bbdbd0100",
+  "crc32": "c7de044e",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "spellbreaker.d64"
+  ],
+  "title": "Spellbreaker",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Dave Lebling",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1985, des dritten Teils nach „Enchanter“ und „Sorcerer“. Die Magie versagt immer häufiger, und bei einer Versammlung der Zünfte werden die Anwesenden in Tiere verwandelt. Man verfolgt eine geheimnisvolle Gestalt und sammelt magische Würfel, die an andere Orte führen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Dave Lebling",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1985, des dritten Teils nach „Enchanter“ und „Sorcerer“. Die Magie versagt immer häufiger, und bei einer Versammlung der Zünfte werden die Anwesenden in Tiere verwandelt. Man verfolgt eine geheimnisvolle Gestalt und sammelt magische Würfel, die an andere Orte führen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Dave Lebling",
+    "en": "A conversion of Infocom's 1985 text adventure, the third part after “Enchanter” and “Sorcerer”. Magic is failing more and more often, and at a meeting of the guilds those present are turned into animals. You pursue a mysterious figure and collect magic cubes that lead to other places.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Dave Lebling"
+  },
+  "images": {
+    "ss": "images/75/75f04e47e8ca5f085c5243c70911f644b157e079.png",
+    "sstitle": "images/4b/4bc3e860173a6e5c3782d3265a5ff73ba28b3f6d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

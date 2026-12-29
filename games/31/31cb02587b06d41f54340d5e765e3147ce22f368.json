@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "31cb02587b06d41f54340d5e765e3147ce22f368",
+  "md5": "31951ab2e988b9345d49b6ea0cfb90f2",
+  "crc32": "35823faa",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Trailblazer (1986)(Gremlin Graphics).prg"
+  ],
+  "title": "Trailblazer",
+  "year": "1986",
+  "publisher": "Gremlin Graphics",
+  "developer": "Mr. Chip Software (Shaun Southern)",
+  "genres": [
+    "Rennen",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Ball rollt über eine schmale Bahn aus farbigen Feldern im Weltraum. Man muss Löchern ausweichen oder darüberspringen, und die Farben der Felder wirken auf den Ball: Blau lässt ihn springen, andere bremsen, beschleunigen oder kehren die Steuerung um. Jeder Abschnitt ist gegen die Uhr zu schaffen; für spätere Abschnitte gibt es Passwörter.\n\nDie Fassung für C16 und Plus/4 war laut Plus/4 World die erste überhaupt, die Umsetzungen für andere Rechner folgten. Für PAL-Geräte.\n\nCode: Shaun Southern",
+  "texts": {
+    "de": "Ein Ball rollt über eine schmale Bahn aus farbigen Feldern im Weltraum. Man muss Löchern ausweichen oder darüberspringen, und die Farben der Felder wirken auf den Ball: Blau lässt ihn springen, andere bremsen, beschleunigen oder kehren die Steuerung um. Jeder Abschnitt ist gegen die Uhr zu schaffen; für spätere Abschnitte gibt es Passwörter.\n\nDie Fassung für C16 und Plus/4 war laut Plus/4 World die erste überhaupt, die Umsetzungen für andere Rechner folgten. Für PAL-Geräte.\n\nCode: Shaun Southern",
+    "en": "A ball rolls along a narrow track of coloured tiles in space. You have to steer around holes or jump over them, and the tile colours affect the ball: blue makes it bounce, others slow it down, speed it up or reverse the controls. Every section is played against the clock, and later sections have passwords.\n\nAccording to Plus/4 World the C16 and Plus/4 version was the very first one, with conversions for other computers following. For PAL machines.\n\nCode: Shaun Southern"
+  },
+  "images": {
+    "ss": "images/b3/b3179cf509655586190079ad700e77aad878fc57.png",
+    "sstitle": "images/38/38e52a41119ea96b489a862dcbc92a8fe471bf6a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

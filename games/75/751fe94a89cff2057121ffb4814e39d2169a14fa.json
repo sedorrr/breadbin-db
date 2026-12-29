@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "751fe94a89cff2057121ffb4814e39d2169a14fa",
+  "md5": "eb9c826dd2491f1850933091ce47803d",
+  "crc32": "1491040d",
+  "size": 10290,
+  "format": "PRG",
+  "files": [
+    "Big Apple (1988)(Berger, Guido).prg"
+  ],
+  "title": "Big Apple",
+  "year": "1988",
+  "publisher": "Tronic-Verlag",
+  "developer": "Guido Berger",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "In einem Irrgarten sammelt man Äpfel ein und geht den Verfolgern aus dem Weg. Der Ausgang liegt am linken Rand.\n\nFür den C16 mit 16 KB, nur PAL. Programm zum Abtippen aus der Zeitschrift „Compute mit“.\n\nCode: Guido Berger",
+  "texts": {
+    "de": "In einem Irrgarten sammelt man Äpfel ein und geht den Verfolgern aus dem Weg. Der Ausgang liegt am linken Rand.\n\nFür den C16 mit 16 KB, nur PAL. Programm zum Abtippen aus der Zeitschrift „Compute mit“.\n\nCode: Guido Berger",
+    "en": "You collect apples in a maze and stay out of the way of your pursuers. The exit is on the left-hand edge.\n\nFor the C16 with 16 KB, PAL only. A type-in program from the German magazine “Compute mit”.\n\nCode: Guido Berger"
+  },
+  "images": {
+    "ss": "images/e9/e96517b251057a39a999184da7a37a79d95ad15e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

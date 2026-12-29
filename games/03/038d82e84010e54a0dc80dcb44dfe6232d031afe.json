@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "038d82e84010e54a0dc80dcb44dfe6232d031afe",
+  "md5": "a30343a3523fdeca38db42a365ee45db",
+  "crc32": "8e092b68",
+  "size": 819200,
+  "format": "D81",
+  "files": [
+    "trinity.d81"
+  ],
+  "title": "Trinity",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Brian Moriarty",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Infocom-Textadventures von 1986. Ein Urlaubstag in den Kensington Gardens in London endet mit dem Ausbruch eines Atomkriegs. Durch eine Tür entkommt man in eine Welt außerhalb der Zeit, von der aus Wege zu Schauplätzen der Geschichte der Atomwaffen führen, bis hin zum Trinity-Test von 1945 in New Mexico.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte, läuft mit dem Interpreter Ozmoo. Die Diskette braucht das Laufwerk 1581.\n\nText: Brian Moriarty",
+  "texts": {
+    "de": "Umsetzung des Infocom-Textadventures von 1986. Ein Urlaubstag in den Kensington Gardens in London endet mit dem Ausbruch eines Atomkriegs. Durch eine Tür entkommt man in eine Welt außerhalb der Zeit, von der aus Wege zu Schauplätzen der Geschichte der Atomwaffen führen, bis hin zum Trinity-Test von 1945 in New Mexico.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Englische Texte, läuft mit dem Interpreter Ozmoo. Die Diskette braucht das Laufwerk 1581.\n\nText: Brian Moriarty",
+    "en": "A conversion of Infocom's 1986 text adventure. A day's holiday in Kensington Gardens in London ends with the outbreak of nuclear war. You escape through a door into a world outside time, from which paths lead to places in the history of nuclear weapons, right up to the Trinity test of 1945 in New Mexico.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in English, runs with the Ozmoo interpreter. The disk needs a 1581 drive.\n\nText: Brian Moriarty"
+  },
+  "images": {
+    "ss": "images/44/44b8247a3a6cd480094323ef756206fc5e23ecc7.png",
+    "sstitle": "images/f4/f41f987287f6c8f1a5d7c8b4af621f53c12e1bf9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

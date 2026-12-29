@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "16043c24bc10c7e388fcd3a19b344f640033d038",
+  "md5": "6a34df65748aa298e54302b4ba7056ad",
+  "crc32": "4f3ae334",
+  "size": 24845,
+  "format": "PRG",
+  "files": [
+    "Soko-ban (1988)(Kocka)(hu).prg"
+  ],
+  "title": "Soko-ban",
+  "year": "1988",
+  "publisher": "Kocka",
+  "developer": "Kocka; Original: Thinking Rabbit",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Arbeit im Lagerhaus: Man schiebt Kisten auf die markierten Plätze, kann sie aber nicht ziehen. 50 Level.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Ungarische Texte.\n\nUmsetzung: Kocka",
+  "texts": {
+    "de": "Arbeit im Lagerhaus: Man schiebt Kisten auf die markierten Plätze, kann sie aber nicht ziehen. 50 Level.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Ungarische Texte.\n\nUmsetzung: Kocka",
+    "en": "The warehouse puzzle: you push crates onto the marked places but cannot pull them. 50 levels.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in Hungarian.\n\nConversion: Kocka"
+  },
+  "images": {
+    "ss": "images/2f/2ff18f2d6c88b8d0c1638416538d069c3d04e920.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "843c255b6648e5e611c173db80b5808d21d3109b",
+  "md5": "3c9b65f2b542ad27276e47955b152e57",
+  "crc32": "9ca7ad6c",
+  "size": 155294,
+  "format": "TAP",
+  "files": [
+    "Survivors, The (19xx)(Atlantis).tap"
+  ],
+  "title": "The Survivors",
+  "year": "1987",
+  "publisher": "Atlantis Software",
+  "developer": "Glynn Carey",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach Art von Boulder Dash mit drei Robotern, zwischen denen man wechselt: Jeder von ihnen beherrscht eine andere Fähigkeit, und nur gemeinsam kommen sie durch die Gänge voller Felsen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Glynn Carey",
+  "texts": {
+    "de": "Spiel nach Art von Boulder Dash mit drei Robotern, zwischen denen man wechselt: Jeder von ihnen beherrscht eine andere Fähigkeit, und nur gemeinsam kommen sie durch die Gänge voller Felsen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Glynn Carey",
+    "en": "A game in the style of Boulder Dash with three robots you switch between: each of them has a different skill, and only together do they get through the passages full of rocks.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Glynn Carey"
+  },
+  "images": {
+    "sstitle": "images/e8/e81ac77a9f98ba0073d26b956ae7569a5222da3b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

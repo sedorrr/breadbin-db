@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4e6b00c3c75ae55213e262a9da530c2e5897b93a",
+  "md5": "26fe4aa46d2ff557a7f3111379d51b8a",
+  "crc32": "2fa39c4e",
+  "size": 7117,
+  "format": "PRG",
+  "files": [
+    "Airwolf (1985)(Angel-Soft).prg"
+  ],
+  "title": "Airwolf Basic",
+  "year": "1985",
+  "publisher": "Angel-Soft",
+  "developer": "Oliver Dangel",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Hubschrauber fliegt man in eine unterirdische Anlage und sammelt dort Punkte ein, während der Treibstoff sinkt. Tore versperren den Weg, und im Schacht lässt sich nachtanken.\n\nFür den C16 mit 16 KB, PAL und NTSC. F1 wählt den Level.\n\nCode: Oliver Dangel",
+  "texts": {
+    "de": "Mit einem Hubschrauber fliegt man in eine unterirdische Anlage und sammelt dort Punkte ein, während der Treibstoff sinkt. Tore versperren den Weg, und im Schacht lässt sich nachtanken.\n\nFür den C16 mit 16 KB, PAL und NTSC. F1 wählt den Level.\n\nCode: Oliver Dangel",
+    "en": "You fly a helicopter into an underground complex and collect points while your fuel runs down. Gates block the way, and you can refuel in the shaft.\n\nFor the C16 with 16 KB, PAL and NTSC. F1 selects the level.\n\nCode: Oliver Dangel"
+  },
+  "images": {
+    "ss": "images/af/afd0b502111b5c88aee7ffe8851a8b9ca67e6488.png",
+    "sstitle": "images/23/2318e5290f4e90b7c57c3307f978c1f11c5b348f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

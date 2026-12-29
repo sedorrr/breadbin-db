@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d2668514a1a693d38a3712fe2895c0d2c44efdf8",
+  "md5": "26e9e201e3459ddd546cf2bf38617698",
+  "crc32": "2b7ce5a9",
+  "size": 13906,
+  "format": "PRG",
+  "files": [
+    "Molecule Man (1987)(Mastertronic)(Plus4)[cr Ko-Ko - Boomby].prg"
+  ],
+  "title": "Molecule Man",
+  "year": "1987",
+  "publisher": "Mastertronic",
+  "developer": "Icon Design (Umsetzung); Original: Robin Thompson",
+  "genres": [
+    "Action / Abenteuer",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "In einem schräg von oben gezeigten Labyrinth sucht Molecule Man die Teile eines Teleporters, um der Strahlung zu entkommen. Die Strahlung verbraucht ständig Lebenspillen; mit gefundenen Münzen kauft man an Automaten neue Pillen und Bomben, die den Weg freisprengen.\n\nUmsetzung des Spiels vom ZX Spectrum für PAL-Geräte, gesteuert mit Joystick in Anschluss 2. Die PRG-Datei ist eine Plus/4-Fassung von Ko-Ko und Boomby, die TAP-Datei die Kassette.",
+  "texts": {
+    "de": "In einem schräg von oben gezeigten Labyrinth sucht Molecule Man die Teile eines Teleporters, um der Strahlung zu entkommen. Die Strahlung verbraucht ständig Lebenspillen; mit gefundenen Münzen kauft man an Automaten neue Pillen und Bomben, die den Weg freisprengen.\n\nUmsetzung des Spiels vom ZX Spectrum für PAL-Geräte, gesteuert mit Joystick in Anschluss 2. Die PRG-Datei ist eine Plus/4-Fassung von Ko-Ko und Boomby, die TAP-Datei die Kassette.",
+    "en": "In a maze shown at an angle from above, Molecule Man looks for the parts of a teleporter to escape the radiation. The radiation constantly uses up life pills; coins found on the way buy new pills and bombs from machines, and the bombs clear the path.\n\nConversion of the ZX Spectrum game for PAL machines, controlled by joystick in port 2. The PRG file is a Plus/4 version by Ko-Ko and Boomby, the TAP file is the cassette."
+  },
+  "images": {
+    "ss": "images/03/0309664c5ac2586af1a0b9f0534ac2de25dca75c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

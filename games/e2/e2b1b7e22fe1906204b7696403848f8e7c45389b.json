@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e2b1b7e22fe1906204b7696403848f8e7c45389b",
+  "md5": "3966f0d43a1cda0284cbeb3ccf92a27b",
+  "crc32": "65272dbe",
+  "size": 50053,
+  "format": "PRG",
+  "files": [
+    "Gremlins (1989)(Pigmy)(Plus4)[p].prg"
+  ],
+  "title": "Gremlins: The Adventure",
+  "year": "1985",
+  "publisher": "Adventure International",
+  "developer": "Brian Howarth",
+  "genres": [
+    "Abenteuer / Text",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure zum Kinofilm: In der Kleinstadt Kingston Falls treiben Gremlins ihr Unwesen. Als Billy Peltzer hält man sie mit Haushaltsgeräten und Einfallsreichtum auf, Eingabe auf Englisch.\n\nFür den C16 mit 16 KB, PAL und NTSC. Die C16-Fassung hat nur Text; Pigmys Umsetzung für den Plus/4 zeigt auch Bilder.\n\nCode: Brian Howarth",
+  "texts": {
+    "de": "Textadventure zum Kinofilm: In der Kleinstadt Kingston Falls treiben Gremlins ihr Unwesen. Als Billy Peltzer hält man sie mit Haushaltsgeräten und Einfallsreichtum auf, Eingabe auf Englisch.\n\nFür den C16 mit 16 KB, PAL und NTSC. Die C16-Fassung hat nur Text; Pigmys Umsetzung für den Plus/4 zeigt auch Bilder.\n\nCode: Brian Howarth",
+    "en": "A text adventure based on the film: Gremlins are on the loose in the small town of Kingston Falls. As Billy Peltzer you stop them with household appliances and ingenuity, typing commands in English.\n\nFor the C16 with 16 KB, PAL and NTSC. The C16 version is text only; Pigmy's conversion for the Plus/4 also shows pictures.\n\nCode: Brian Howarth"
+  },
+  "images": {
+    "ss": "images/f7/f75d5a5b1538402ad28db0c464f54c4ec1b6001d.png",
+    "sstitle": "images/76/76f38f6fead6888184c52902276a3055aa19ea0f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

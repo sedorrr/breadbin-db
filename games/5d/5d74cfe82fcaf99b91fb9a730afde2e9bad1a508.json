@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5d74cfe82fcaf99b91fb9a730afde2e9bad1a508",
+  "md5": "a40db483871285ace7dc0ca5a6c2142a",
+  "crc32": "eb8891f2",
+  "size": 40720,
+  "format": "PRG",
+  "files": [
+    "Elite Squad (1991)(EVS)[p].prg"
+  ],
+  "title": "Elite Squad",
+  "year": "1991",
+  "publisher": "Electronic Vision Software",
+  "developer": "Hawk, Oscar",
+  "genres": [
+    "Denkspiel",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Man rollt mit einer Kugel über ein Feld aus blauen und grünen Kacheln. Meldungen am unteren Rand sagen, auf welche Farbe Jagd gemacht wird; eine Anzeige am Rand zeigt den Zustand des Systems.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung vom C64, nach dem zweiten Teil der Reihe.\n\nUmsetzung: Hawk · Code: Oscar · Grafik: Omega",
+  "texts": {
+    "de": "Man rollt mit einer Kugel über ein Feld aus blauen und grünen Kacheln. Meldungen am unteren Rand sagen, auf welche Farbe Jagd gemacht wird; eine Anzeige am Rand zeigt den Zustand des Systems.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung vom C64, nach dem zweiten Teil der Reihe.\n\nUmsetzung: Hawk · Code: Oscar · Grafik: Omega",
+    "en": "You roll a ball across a field of blue and green tiles. Messages at the bottom tell you which colour to hunt for, and a gauge at the side shows the state of the system.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Converted from the C64, based on the second part of the series.\n\nConversion: Hawk · Code: Oscar · Graphics: Omega"
+  },
+  "images": {
+    "ss": "images/93/93739dc9f3bf38b5919e4bce41b5456f62ee882e.png",
+    "sstitle": "images/7d/7d32768a9ffd4b870f15717de7a3670a2d76d007.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

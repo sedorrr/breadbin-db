@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "b750b37019d1f6296d4d15dd322be122b800230c",
+  "md5": "a8bbcecad3ef918f3bd5051666cbefc9",
+  "crc32": "aea38043",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Chopper War (1986)(Illusion Software).prg"
+  ],
+  "title": "Chopper War",
+  "year": "1986",
+  "publisher": "Illusion Software",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Vom Deck eines Flugzeugträgers startet man mit einem Hubschrauber und schießt anfliegende Gegner ab, ehe die Zeit abläuft. Übrige Bomben geben am Ende der Stufe Bonuspunkte.\n\nFür den C16 mit 16 KB, nur PAL.",
+  "texts": {
+    "de": "Vom Deck eines Flugzeugträgers startet man mit einem Hubschrauber und schießt anfliegende Gegner ab, ehe die Zeit abläuft. Übrige Bomben geben am Ende der Stufe Bonuspunkte.\n\nFür den C16 mit 16 KB, nur PAL.",
+    "en": "You take off in a helicopter from the deck of an aircraft carrier and shoot down approaching enemies before time runs out. Bombs left over earn a bonus at the end of the stage.\n\nFor the C16 with 16 KB, PAL only."
+  },
+  "images": {
+    "ss": "images/59/59085499cc08cf12c0f077b0720fd89fc1f4bfde.png",
+    "sstitle": "images/f2/f2a43be80b1de1b60951f99fd304b741ebd50a00.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4e7ce072a161988f7b95e20d562937c2cd446691",
+  "md5": "95a3b95872372ccac7e9b032b7fb1515",
+  "crc32": "f80672b8",
+  "size": 15362,
+  "format": "PRG",
+  "files": [
+    "Diamond Mine II (1986)(Blue Ribbon Software)[cr Great Byte Ltd.].prg"
+  ],
+  "title": "Diamond Mine II",
+  "year": "1986",
+  "publisher": "Blue Ribbon",
+  "developer": "Wayne Alan Maw (Wise Owl Software)",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Fortsetzung mit neuer Grafik: Vom oberen Rand aus lässt man ein Rohr durch die Gänge des Bergwerks wachsen, holt Diamanten herauf und zieht es rechtzeitig zurück, bevor ein Gegner es trifft oder die Energie ausgeht.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Wayne Alan Maw",
+  "texts": {
+    "de": "Fortsetzung mit neuer Grafik: Vom oberen Rand aus lässt man ein Rohr durch die Gänge des Bergwerks wachsen, holt Diamanten herauf und zieht es rechtzeitig zurück, bevor ein Gegner es trifft oder die Energie ausgeht.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Wayne Alan Maw",
+    "en": "The sequel with new graphics: from the top of the screen you let a pipe grow through the tunnels of the mine, bring up diamonds and pull it back before an enemy hits it or the energy runs out.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Wayne Alan Maw"
+  },
+  "images": {
+    "ss": "images/1c/1c4e2918e0080cea32263ac7c43aaf50a87c2ae3.png",
+    "sstitle": "images/d2/d22f1546146a58a10a43274e7f0d1cbc2d394660.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

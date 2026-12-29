@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9df417e3a04c62f3294bd320e73f6ca68e3211ce",
+  "md5": "c35b1c7cb7a324467869e9cc7dfd19fc",
+  "crc32": "d72bddc1",
+  "size": 25677,
+  "format": "PRG",
+  "files": [
+    "mahjunk.prg"
+  ],
+  "title": "Mahjunk",
+  "year": "2026",
+  "publisher": "Proky",
+  "developer": "Proky",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Mischung aus Mahjong-Solitär und Shisen-Sho: Man nimmt paarweise gleiche Steine vom Brett, bis es leer ist. Zwölf Bretter sind zu lösen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Spielbar mit Maus, Joystick oder Tastatur.\n\nCode: Proky",
+  "texts": {
+    "de": "Mischung aus Mahjong-Solitär und Shisen-Sho: Man nimmt paarweise gleiche Steine vom Brett, bis es leer ist. Zwölf Bretter sind zu lösen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Spielbar mit Maus, Joystick oder Tastatur.\n\nCode: Proky",
+    "en": "A mix of mahjong solitaire and Shisen-Sho: you remove matching tiles in pairs until the board is empty. There are twelve boards to solve.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Playable with mouse, joystick or keyboard.\n\nCode: Proky"
+  },
+  "images": {
+    "ss": "images/a7/a7cceb2246e9c06affd2054c0bd6f7a5e28952be.png",
+    "sstitle": "images/5a/5ac409506e87415d20258be52f3fc60d697cfccc.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

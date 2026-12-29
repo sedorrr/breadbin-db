@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "7d2b5f37577937786a13a97d634ffab92f162c60",
+  "md5": "9f87423d6492ed560c915a8047f4fc46",
+  "crc32": "8a1c898f",
+  "size": 22409,
+  "format": "PRG",
+  "files": [
+    "the_longest_automobile_race_1908.prg"
+  ],
+  "title": "The Longest Automobile Race, 1908",
+  "year": "2026",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Textsimulation des Autorennens von New York nach Paris im Jahr 1908: Man plant Vorräte und Etappen, entscheidet bei Pannen und Unwetter und versucht, das Ziel zu erreichen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. BASIC-Programm nach einem Listing für den Commodore PET.",
+  "texts": {
+    "de": "Textsimulation des Autorennens von New York nach Paris im Jahr 1908: Man plant Vorräte und Etappen, entscheidet bei Pannen und Unwetter und versucht, das Ziel zu erreichen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. BASIC-Programm nach einem Listing für den Commodore PET.",
+    "en": "A text simulation of the 1908 New York to Paris motor race: you plan supplies and stages, make decisions about breakdowns and bad weather and try to reach the finish.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. A BASIC program based on a listing for the Commodore PET."
+  },
+  "images": {
+    "ss": "images/35/35189ff81a737d3d4fb0cd6480f0eff563c3140b.png",
+    "sstitle": "images/b9/b97e44c931e6b8832e4ab2d2b54dc045ddbdd27a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

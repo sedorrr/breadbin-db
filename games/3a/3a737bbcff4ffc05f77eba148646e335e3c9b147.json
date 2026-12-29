@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3a737bbcff4ffc05f77eba148646e335e3c9b147",
+  "md5": "2e126422853810d61125f0859066469a",
+  "crc32": "af61987b",
+  "size": 36058,
+  "format": "PRG",
+  "files": [
+    "raid_over_moscow.prg"
+  ],
+  "title": "Raid over Moscow",
+  "year": "2022",
+  "publisher": "TCFS",
+  "developer": "TCFS; Original: Access Software (Bruce Carver)",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Sowjetische Raketen sind auf dem Weg nach Nordamerika. Man startet mit Raumgleitern aus einer Station im All, fliegt im Tiefflug zu den Abschussbasen und zerstört sie, bevor die Raketen einschlagen. Danach folgen der Angriff auf das Verteidigungszentrum in Moskau und der Kampf im Reaktorraum.\n\nUmsetzung des C64-Spiels von 1984 für den Plus/4 mit 64 KB, für PAL und NTSC. Daneben gibt es eine Fassung nur für Tastatur.\n\nCode: TCFS · Zusätzliche Grafik: Unreal · Musik: Csabo",
+  "texts": {
+    "de": "Sowjetische Raketen sind auf dem Weg nach Nordamerika. Man startet mit Raumgleitern aus einer Station im All, fliegt im Tiefflug zu den Abschussbasen und zerstört sie, bevor die Raketen einschlagen. Danach folgen der Angriff auf das Verteidigungszentrum in Moskau und der Kampf im Reaktorraum.\n\nUmsetzung des C64-Spiels von 1984 für den Plus/4 mit 64 KB, für PAL und NTSC. Daneben gibt es eine Fassung nur für Tastatur.\n\nCode: TCFS · Zusätzliche Grafik: Unreal · Musik: Csabo",
+    "en": "Soviet missiles are on their way to North America. You launch shuttles from a space station, fly low to the launch sites and destroy them before the missiles hit. The attack on the defence centre in Moscow and the fight in the reactor room follow.\n\nConversion of the 1984 C64 game for the Plus/4 with 64 KB, for PAL and NTSC. There is also a keyboard-only version.\n\nCode: TCFS · Additional graphics: Unreal · Music: Csabo"
+  },
+  "images": {
+    "ss": "images/e0/e07d2c28ca8a2d0343a1e2795febe6364e11fb62.png",
+    "sstitle": "images/4e/4ef1e44402cbcb2f21b958602eb048a3d5e6fb73.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

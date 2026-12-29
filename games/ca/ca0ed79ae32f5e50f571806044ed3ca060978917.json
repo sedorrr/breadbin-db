@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "ca0ed79ae32f5e50f571806044ed3ca060978917",
+  "md5": "0eb5fbbab55446102ef8942c689ddcfd",
+  "crc32": "b28d3d76",
+  "size": 570,
+  "format": "PRG",
+  "files": [
+    "2048-9l.prg"
+  ],
+  "title": "2048-9L",
+  "year": "2020",
+  "publisher": "Legion of Doom",
+  "developer": "Csabo",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Zahlenpuzzle auf einem Feld mit 4 × 4 Kästchen: Jeder Zug schiebt alle Steine in eine Richtung, gleiche Zahlen verschmelzen zu ihrer Summe. Nach jedem Zug kommt ein neuer Stein dazu. Ziel ist der Stein mit der Zahl 2048.\n\nDas Programm besteht aus nur neun Zeilen BASIC und läuft schon auf dem C16 mit 16 KB, für PAL und NTSC.\n\nCode: Csabo",
+  "texts": {
+    "de": "Zahlenpuzzle auf einem Feld mit 4 × 4 Kästchen: Jeder Zug schiebt alle Steine in eine Richtung, gleiche Zahlen verschmelzen zu ihrer Summe. Nach jedem Zug kommt ein neuer Stein dazu. Ziel ist der Stein mit der Zahl 2048.\n\nDas Programm besteht aus nur neun Zeilen BASIC und läuft schon auf dem C16 mit 16 KB, für PAL und NTSC.\n\nCode: Csabo",
+    "en": "A number puzzle on a 4 × 4 grid: each move slides all tiles in one direction, and equal numbers merge into their sum. A new tile appears after every move. The goal is the tile with the number 2048.\n\nThe program consists of only nine lines of BASIC and runs on a C16 with 16 KB, for PAL and NTSC.\n\nCode: Csabo"
+  },
+  "images": {
+    "ss": "images/6b/6b89a5004e99ba0e72ffb1db6905fb00ebcf0cfa.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

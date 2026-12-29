@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "d78491e17ffd859fe7af12149fada28cbcdf362d",
+  "md5": "8886345124f0029b1e03e8ccf6b68aa2",
+  "crc32": "cce4fcb5",
+  "size": 11345,
+  "format": "PRG",
+  "files": [
+    "golden_baton_16_rework.prg"
+  ],
+  "title": "Golden Baton 16 Rework",
+  "year": "2026",
+  "developer": "MCG (Bearbeitung); Original: Brian Howarth",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Erstes Spiel der „Mysterious Adventures“: Man soll den Goldenen Stab zurückholen, ein unschätzbares Kunstwerk. Die Suche beginnt in einem unheimlichen Wald. Befehle gibt man als Verb und Hauptwort auf Englisch ein.\n\nFür den C16 mit 16 KB, PAL und NTSC. Überarbeitete Fassung des C16-Spiels mit behobenen Fehlern und Speichern auf Diskette.\n\nBearbeitung: MCG",
+  "texts": {
+    "de": "Erstes Spiel der „Mysterious Adventures“: Man soll den Goldenen Stab zurückholen, ein unschätzbares Kunstwerk. Die Suche beginnt in einem unheimlichen Wald. Befehle gibt man als Verb und Hauptwort auf Englisch ein.\n\nFür den C16 mit 16 KB, PAL und NTSC. Überarbeitete Fassung des C16-Spiels mit behobenen Fehlern und Speichern auf Diskette.\n\nBearbeitung: MCG",
+    "en": "The first of the “Mysterious Adventures”: you have to recover the Golden Baton, a priceless artefact. The search begins in a spooky forest. Commands are entered as a verb and a noun.\n\nFor the C16 with 16 KB, PAL and NTSC. A reworked version of the C16 game with bug fixes and saving to disk.\n\nEdited by: MCG"
+  },
+  "images": {
+    "ss": "images/89/89f0c895cab49450e1dfefc4fc2e6e7028c2f237.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

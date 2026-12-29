@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6b0ac78a1317e6e08399d92fed83e1b865eb2d1c",
+  "md5": "1d8126473fe0e3dc97020859b9fb3e2e",
+  "crc32": "fd00c494",
+  "size": 48571,
+  "format": "PRG",
+  "files": [
+    "picquiz_band_1_elektronik.prg"
+  ],
+  "title": "PicQuiz Band 1: Elektronik",
+  "year": "2026",
+  "publisher": "Omega-Productions",
+  "developer": "Omega-Productions",
+  "genres": [
+    "Quiz"
+  ],
+  "players": "1",
+  "synopsis": "Bilderquiz: Auf acht Bildern aus 40 mal 25 groben Bildpunkten sind Elektronikbauteile zu erkennen. Zu jedem Bild wählt man die Antwort aus einer Liste mit 16 Möglichkeiten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Deutsche Texte.\n\nCode: Omega-Productions",
+  "texts": {
+    "de": "Bilderquiz: Auf acht Bildern aus 40 mal 25 groben Bildpunkten sind Elektronikbauteile zu erkennen. Zu jedem Bild wählt man die Antwort aus einer Liste mit 16 Möglichkeiten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Deutsche Texte.\n\nCode: Omega-Productions",
+    "en": "A picture quiz: eight pictures made of 40 by 25 coarse pixels show electronic components. For each picture you choose the answer from a list of 16 options.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in German.\n\nCode: Omega-Productions"
+  },
+  "images": {
+    "ss": "images/1a/1a345d333de4e8190249650790f232737bd91cd3.png",
+    "sstitle": "images/55/55a9fcd8578fd238d6b875beb36374e13e458667.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

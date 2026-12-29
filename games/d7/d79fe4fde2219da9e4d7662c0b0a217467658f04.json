@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d79fe4fde2219da9e4d7662c0b0a217467658f04",
+  "md5": "12d9289973fa774a598d1237b112d5dc",
+  "crc32": "97611bc2",
+  "size": 11360,
+  "format": "PRG",
+  "files": [
+    "Starforce Nova (1987)(Mastertronic).prg"
+  ],
+  "title": "Starforce Nova",
+  "year": "1987",
+  "publisher": "Mastertronic",
+  "developer": "Ray Tredoux",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Man fliegt über große Raumstationen, zerstört Anlagen auf ihrer Oberfläche und weicht hohen Aufbauten aus. Mit Kennwörtern lassen sich spätere Level direkt ansteuern.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Ray Tredoux",
+  "texts": {
+    "de": "Man fliegt über große Raumstationen, zerstört Anlagen auf ihrer Oberfläche und weicht hohen Aufbauten aus. Mit Kennwörtern lassen sich spätere Level direkt ansteuern.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Ray Tredoux",
+    "en": "You fly over large space stations, destroy installations on their surface and avoid tall structures. Passwords give direct access to later levels.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Ray Tredoux"
+  },
+  "images": {
+    "ss": "images/7f/7f84bad9584b9c0664ecc63e48f163a7b65c2848.png",
+    "sstitle": "images/40/40fc8b991e0a8b1e23debad6c804b249a5d382c1.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

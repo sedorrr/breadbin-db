@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "1b153b6a93e32a624d2a92eabbb9b923cd14df7a",
+  "md5": "869da9b3174b431ea946004005ad16d0",
+  "crc32": "a4b56a95",
+  "size": 311934,
+  "format": "TAP",
+  "files": [
+    "marea.tap"
+  ],
+  "title": "Marea",
+  "year": "2026",
+  "developer": "Fabrizio Fiorucci",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Fallende Fracht wird im Hafen gestapelt. Volle Reihen verschwinden nicht sofort, sondern werden zu Gold und bleiben liegen, bis die Flut hoch genug steigt und sie fortspült. Es gibt acht Häfen mit eigenem Tempo und eigener Tide.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nEntwurf und Code: Fabrizio Fiorucci",
+  "texts": {
+    "de": "Fallende Fracht wird im Hafen gestapelt. Volle Reihen verschwinden nicht sofort, sondern werden zu Gold und bleiben liegen, bis die Flut hoch genug steigt und sie fortspült. Es gibt acht Häfen mit eigenem Tempo und eigener Tide.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nEntwurf und Code: Fabrizio Fiorucci",
+    "en": "Falling cargo is stacked by the quay. Full rows do not disappear at once: they turn to gold and stay until the tide rises high enough to wash them away. There are eight harbours, each with its own speed and tide.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nDesign and code: Fabrizio Fiorucci"
+  },
+  "images": {
+    "ss": "images/63/63196f365f695a90f147801520899207abb94e88.png",
+    "sstitle": "images/92/92d4574a3d0ab87138cc95dcbd3a7266f8cc167b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

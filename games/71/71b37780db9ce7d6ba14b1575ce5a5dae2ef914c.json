@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "71b37780db9ce7d6ba14b1575ce5a5dae2ef914c",
+  "md5": "731104058b7c6945799bacee4bc0b635",
+  "crc32": "384128dd",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "nibbler.prg"
+  ],
+  "title": "Nibbler",
+  "year": "2026",
+  "developer": "Original: Rock-Ola",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automatenspiels von 1982: Man lenkt eine Schlange durch ein Labyrinth und frisst alle Punkte, bevor die Zeit abläuft. Mit jedem Bissen wird die Schlange länger, und sie darf sich nicht selbst beißen. An Ecken bleibt sie nicht stehen; frisst sie nichts, läuft die Zeit schneller ab.\n\nFür den C16 mit 16 KB, nur PAL. F1 wechselt zwischen Tastatur und Joystick, F2 zwischen einem und zwei Spielern. Alle vier Runden gibt es eine zusätzliche Schlange.",
+  "texts": {
+    "de": "Umsetzung des Automatenspiels von 1982: Man lenkt eine Schlange durch ein Labyrinth und frisst alle Punkte, bevor die Zeit abläuft. Mit jedem Bissen wird die Schlange länger, und sie darf sich nicht selbst beißen. An Ecken bleibt sie nicht stehen; frisst sie nichts, läuft die Zeit schneller ab.\n\nFür den C16 mit 16 KB, nur PAL. F1 wechselt zwischen Tastatur und Joystick, F2 zwischen einem und zwei Spielern. Alle vier Runden gibt es eine zusätzliche Schlange.",
+    "en": "A conversion of the 1982 arcade game: you steer a snake through a maze and eat all the dots before time runs out. The snake grows with every bite and must not bite itself. It does not stop at corners, and time runs down faster while it is not eating.\n\nFor the C16 with 16 KB, PAL only. F1 switches between keyboard and joystick, F2 between one and two players. There is an extra snake every four waves."
+  },
+  "images": {
+    "ss": "images/81/810cf0c8b21158eec78a2d88b070c3aa54b77e09.png",
+    "sstitle": "images/1e/1ea1d1737702b69b8c10575b5e0f5125f799a5ff.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

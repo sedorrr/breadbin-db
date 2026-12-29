@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f403a6ce322b99854a35fcc28084b1952ba4cd38",
+  "md5": "6e2304d7f203bcd277f28b2bc6e525ab",
+  "crc32": "eace1f08",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Tomb of Tarrabash, The (1986)(Audiogenic).prg"
+  ],
+  "title": "Tomb of Tarrabash",
+  "year": "1985",
+  "publisher": "Audiogenic",
+  "developer": "Mark Sibly (Commodore New Zealand)",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "In der Grabstätte von Tarrabash läuft man durch viele Kammern, sammelt Schlüssel und Schätze und weicht Fallen und Wächtern aus.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Mark Sibly",
+  "texts": {
+    "de": "In der Grabstätte von Tarrabash läuft man durch viele Kammern, sammelt Schlüssel und Schätze und weicht Fallen und Wächtern aus.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Mark Sibly",
+    "en": "In the tomb of Tarrabash you walk through many chambers, collect keys and treasure and avoid traps and guardians.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Mark Sibly"
+  },
+  "images": {
+    "ss": "images/e2/e2167acd2bcf0e10d769522d45bd97ae91c78048.png",
+    "sstitle": "images/dc/dc1e9111955889fc9f6813e8500eea91edda3826.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

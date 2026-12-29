@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6733680392d371b46217ec7057df67e35511b51d",
+  "md5": "8be7483ac3043c40c5806a95dcc5d9ff",
+  "crc32": "8de0669d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Airwolf C16 (1987-06)(Compute Mit)(DE)(en).d64"
+  ],
+  "title": "Airwolf C16",
+  "year": "1986",
+  "publisher": "Tronic-Verlag",
+  "developer": "A. Jonske",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Mit dem Hubschrauber Airwolf fliegt man durch enge Höhlen, ohne die Wände zu berühren, und muss dabei mit dem Treibstoff haushalten.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus einer deutschen Zeitschrift.\n\nCode: A. Jonske",
+  "texts": {
+    "de": "Mit dem Hubschrauber Airwolf fliegt man durch enge Höhlen, ohne die Wände zu berühren, und muss dabei mit dem Treibstoff haushalten.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus einer deutschen Zeitschrift.\n\nCode: A. Jonske",
+    "en": "You fly the helicopter Airwolf through narrow caves without touching the walls and have to make the fuel last.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from a German magazine.\n\nCode: A. Jonske"
+  },
+  "images": {
+    "ss": "images/96/9616a1fb9dc6e38a96686998a9e7e38cd737fb29.png",
+    "sstitle": "images/49/499b5818f377cce0afa854b890cdf5cd1a362eaf.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

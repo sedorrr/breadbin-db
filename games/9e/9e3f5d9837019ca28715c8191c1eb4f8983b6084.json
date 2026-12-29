@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9e3f5d9837019ca28715c8191c1eb4f8983b6084",
+  "md5": "69a0e616a867a3c5fd799d629580f8b5",
+  "crc32": "5e4d0d0f",
+  "size": 54558,
+  "format": "PRG",
+  "files": [
+    "antiriad.prg"
+  ],
+  "title": "Antiriad",
+  "year": "2026",
+  "publisher": "Dj n-Ice",
+  "developer": "Dj n-Ice; Original: Palace Software",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung von The Sacred Armour of Antiriad: Der Held Tal lebt in einer Zeit nach dem Untergang der Zivilisation. Er sucht Teile einer alten Kampfrüstung, mit der er fliegen und sich wehren kann, und will damit einen Vulkan mit den Herrschern des Landes zerstören.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Das Original von 1986 hieß in den USA Rad Warrior.\n\nUmsetzung: Dj n-Ice",
+  "texts": {
+    "de": "Umsetzung von The Sacred Armour of Antiriad: Der Held Tal lebt in einer Zeit nach dem Untergang der Zivilisation. Er sucht Teile einer alten Kampfrüstung, mit der er fliegen und sich wehren kann, und will damit einen Vulkan mit den Herrschern des Landes zerstören.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Das Original von 1986 hieß in den USA Rad Warrior.\n\nUmsetzung: Dj n-Ice",
+    "en": "A conversion of The Sacred Armour of Antiriad: the hero Tal lives in an age after the fall of civilisation. He looks for the parts of an ancient suit of battle armour that lets him fly and defend himself, and wants to use it to destroy the volcano of the land's rulers.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. The 1986 original was called Rad Warrior in the USA.\n\nConversion: Dj n-Ice"
+  },
+  "images": {
+    "ss": "images/d5/d563b8822d49b1e823931b172c7d0e7e2f62cc50.png",
+    "sstitle": "images/8c/8c9eddb157b8e6fef3253eca2000f84e8fa2c107.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

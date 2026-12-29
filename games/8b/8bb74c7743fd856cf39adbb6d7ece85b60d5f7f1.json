@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8bb74c7743fd856cf39adbb6d7ece85b60d5f7f1",
+  "md5": "9688c3ca447935db8239657c3baf117a",
+  "crc32": "5bd86d69",
+  "size": 45017,
+  "format": "PRG",
+  "files": [
+    "bramblewood.prg"
+  ],
+  "title": "Bramblewood",
+  "year": "2026",
+  "publisher": "Ian McDowell",
+  "developer": "Ian McDowell",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Ein Eichhörnchen läuft und springt durch einen seitlich scrollenden Wald, sammelt Eicheln und weicht Bienen und Igeln aus. Tageszeit und Wetter ändern das Aussehen und auch das Laufverhalten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nGestaltung: Ian McDowell",
+  "texts": {
+    "de": "Ein Eichhörnchen läuft und springt durch einen seitlich scrollenden Wald, sammelt Eicheln und weicht Bienen und Igeln aus. Tageszeit und Wetter ändern das Aussehen und auch das Laufverhalten.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nGestaltung: Ian McDowell",
+    "en": "A squirrel runs and jumps through a side-scrolling forest, collects acorns and avoids bees and hedgehogs. Time of day and weather change the look and also the way it moves.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nDesign: Ian McDowell"
+  },
+  "images": {
+    "ss": "images/f6/f6b3b20a99fb6b89c3853fc8fc507fe434308a01.png",
+    "sstitle": "images/18/18f537f7fff11ca9fdbb5f65479451f32226539c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

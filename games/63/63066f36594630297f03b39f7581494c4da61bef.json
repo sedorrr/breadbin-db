@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "63066f36594630297f03b39f7581494c4da61bef",
+  "md5": "b0fbc6624b471141d786ea057f3e5927",
+  "crc32": "7f122861",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Mr. Puniverse (1986)(Mastertronic).prg"
+  ],
+  "title": "Mr. Puniverse",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Mr. Chip Software (Tony Kelly)",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-2",
+  "synopsis": "Der schmächtige Mr. Puniverse sucht in 25 Räumen nach Vitaminen, die ihn am Leben halten. In jedem Bild muss er über Blöcke und an beweglichen Hindernissen vorbei zum Vitamin gelangen; dabei laufen Zeit und Energie. Das Spiel ist der Nachfolger von „Big Mac“.\n\nFür PAL und NTSC. Vor dem Start wählt man mit den Funktionstasten einen oder zwei Spieler und Joystick oder Tastatur.\n\nCode: Tony Kelly",
+  "texts": {
+    "de": "Der schmächtige Mr. Puniverse sucht in 25 Räumen nach Vitaminen, die ihn am Leben halten. In jedem Bild muss er über Blöcke und an beweglichen Hindernissen vorbei zum Vitamin gelangen; dabei laufen Zeit und Energie. Das Spiel ist der Nachfolger von „Big Mac“.\n\nFür PAL und NTSC. Vor dem Start wählt man mit den Funktionstasten einen oder zwei Spieler und Joystick oder Tastatur.\n\nCode: Tony Kelly",
+    "en": "The puny Mr. Puniverse searches 25 rooms for the vitamins that keep him alive. On every screen he has to get across blocks and past moving obstacles to the vitamin while time and energy run. The game is the follow-up to \"Big Mac\".\n\nFor PAL and NTSC. Before starting, the function keys select one or two players and joystick or keyboard.\n\nCode: Tony Kelly"
+  },
+  "images": {
+    "ss": "images/1f/1f9e39aab5268b04dc40641d228667e0f585a283.png",
+    "sstitle": "images/a4/a490c07b9e110acdaff98c71d73f79563f687e67.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

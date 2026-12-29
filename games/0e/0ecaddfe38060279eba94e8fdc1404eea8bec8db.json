@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "0ecaddfe38060279eba94e8fdc1404eea8bec8db",
+  "md5": "5c1a3ce64ec4da9f0210c8b2ff6d309b",
+  "crc32": "aa5511e7",
+  "size": 420013,
+  "format": "TAP",
+  "files": [
+    "Storm (1986)(Mastertronic)[a].tap"
+  ],
+  "title": "Storm",
+  "year": "1987",
+  "publisher": "Mastertronic",
+  "developer": "The Firm; Umsetzung: Jim Baguley (Binary Design)",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1-2",
+  "synopsis": "Der Zauberer Una Cum hat Corrine, die Frau von Prinz Storm, in seinem unterirdischen Versteck eingesperrt. Storm und der Zauberer Agravain Undead kämpfen sich in der Draufsicht durch die Räume, allein oder zu zweit, und sammeln Nahrung, Amulette, Schriftrollen und Rüstungen.\n\nFür den C16 mit 16 KB, nur PAL. Nur als Kassettenabbild.\n\nUmsetzung: Jim Baguley",
+  "texts": {
+    "de": "Der Zauberer Una Cum hat Corrine, die Frau von Prinz Storm, in seinem unterirdischen Versteck eingesperrt. Storm und der Zauberer Agravain Undead kämpfen sich in der Draufsicht durch die Räume, allein oder zu zweit, und sammeln Nahrung, Amulette, Schriftrollen und Rüstungen.\n\nFür den C16 mit 16 KB, nur PAL. Nur als Kassettenabbild.\n\nUmsetzung: Jim Baguley",
+    "en": "The wizard Una Cum has imprisoned Corrine, wife of Prince Storm, in his underground lair. Seen from above, Storm and the wizard Agravain Undead fight their way through the rooms, alone or with two players, and collect food, amulets, scrolls and armour.\n\nFor the C16 with 16 KB, PAL only. Tape images only.\n\nConversion: Jim Baguley"
+  },
+  "images": {
+    "sstitle": "images/3b/3bf7f4bd4f5970ab578a6cb2f51d51f840957e52.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

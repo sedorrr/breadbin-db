@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "1150a1e7118f82d866f18c023e8d2603fad5a872",
+  "md5": "208c7a402d7d77af08a5b10ef83ee04b",
+  "crc32": "34018b32",
+  "size": 4364,
+  "format": "PRG",
+  "files": [
+    "tfreax.prg"
+  ],
+  "title": "TFreax",
+  "year": "2026",
+  "developer": "orac81",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Schießspiel nach Art von „Space Invaders“: Reihen von Außerirdischen ziehen je nach Level in anderen Richtungen und Mustern über den Bildschirm und werden immer schneller. Violette Gegner brauchen zwei Treffer, ein blauer bringt Bonuspunkte.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: orac81",
+  "texts": {
+    "de": "Schießspiel nach Art von „Space Invaders“: Reihen von Außerirdischen ziehen je nach Level in anderen Richtungen und Mustern über den Bildschirm und werden immer schneller. Violette Gegner brauchen zwei Treffer, ein blauer bringt Bonuspunkte.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: orac81",
+    "en": "A shooter in the style of “Space Invaders”: rows of aliens move across the screen in different directions and patterns depending on the level, getting faster and faster. Purple aliens take two hits, a blue one gives bonus points.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: orac81"
+  },
+  "images": {
+    "ss": "images/d7/d719c19c05e879b54cc622d6960cbc3f1f4aa201.png",
+    "sstitle": "images/21/21d31c6374a9b9b43b9986c5694e699607c25ec2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "53612aafd2ef0d6ec2834158abef5ec91dc82be5",
+  "md5": "586f471a8e10d9021976816af7473157",
+  "crc32": "4f28bee6",
+  "size": 40590,
+  "format": "PRG",
+  "files": [
+    "Laser Squad II (1992)(TGMS)[p].prg"
+  ],
+  "title": "Laser Squad II",
+  "year": "1992",
+  "publisher": "TGMS",
+  "developer": "TGMS (Umsetzung); Original: Target Games",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Rundenbasiertes Taktikspiel: Vor dem Einsatz verteilt man ein Budget auf Rüstungen und Waffen für jeden Soldaten, danach führt man den Trupp Zug für Zug über die Karte. Gespielt wird gegen den Computer oder gegen einen zweiten Spieler.\n\nDiese Datei enthält den Einsatz „Laser Platoon“ aus der zweiten Erweiterung des C64-Originals. Sie braucht einen Plus/4 mit 64 KB und fragt am Anfang nach Joystick oder Tastatur, Spielerzahl und Schwierigkeitsgrad.",
+  "texts": {
+    "de": "Rundenbasiertes Taktikspiel: Vor dem Einsatz verteilt man ein Budget auf Rüstungen und Waffen für jeden Soldaten, danach führt man den Trupp Zug für Zug über die Karte. Gespielt wird gegen den Computer oder gegen einen zweiten Spieler.\n\nDiese Datei enthält den Einsatz „Laser Platoon“ aus der zweiten Erweiterung des C64-Originals. Sie braucht einen Plus/4 mit 64 KB und fragt am Anfang nach Joystick oder Tastatur, Spielerzahl und Schwierigkeitsgrad.",
+    "en": "Turn-based tactics: before the mission you spend a budget on armour and weapons for each soldier, then lead the squad across the map turn by turn. You play against the computer or a second player.\n\nThis file contains the mission \"Laser Platoon\" from the C64 original's second expansion. It needs a Plus/4 with 64 KB and first asks for joystick or keyboard, number of players and difficulty level."
+  },
+  "images": {
+    "ss": "images/9c/9c7f87585e81e1b331112888840d895efc44738e.png",
+    "sstitle": "images/d1/d11eb0000eba416943dd30f35d2164e9ac43bddd.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

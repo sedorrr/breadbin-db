@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "308519c5c5e626d1148c5438f67a6a1288a85469",
+  "md5": "dc3f4bf63170903bb2c74c9e87279b90",
+  "crc32": "1618d01e",
+  "size": 169419,
+  "format": "TAP",
+  "files": [
+    "Return of Rockman (1986)(Mastertronic).tap"
+  ],
+  "title": "Return of Rockman",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "David Kivlin",
+  "genres": [
+    "Puzzle",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Fortsetzung von Rockman nach Art von Boulder Dash: Man führt Boris durch Höhlen, sammelt Diamanten und sucht den blinkenden Ausgang. Löcher verschlingen ihn, Schleifen sind gefährlich, können aber in höheren Leveln retten, und radioaktiver Abfall hilft, wenn man schnell ist.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: David Kivlin",
+  "texts": {
+    "de": "Fortsetzung von Rockman nach Art von Boulder Dash: Man führt Boris durch Höhlen, sammelt Diamanten und sucht den blinkenden Ausgang. Löcher verschlingen ihn, Schleifen sind gefährlich, können aber in höheren Leveln retten, und radioaktiver Abfall hilft, wenn man schnell ist.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: David Kivlin",
+    "en": "The sequel to Rockman in the style of Boulder Dash: you guide Boris through caverns, collect diamonds and look for the flashing exit. Holes devour him, bows are dangerous but can save you on higher levels, and radioactive waste helps if used quickly.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: David Kivlin"
+  },
+  "images": {
+    "ss": "images/60/60f4ab24ac43c18453222e82f2a7f150337f3661.png",
+    "sstitle": "images/78/782a46769fce4a35428eb46d734a94cec83e57bc.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

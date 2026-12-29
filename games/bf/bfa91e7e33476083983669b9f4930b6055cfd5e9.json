@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "bfa91e7e33476083983669b9f4930b6055cfd5e9",
+  "md5": "5ec1f796e72315d6e306c67f8fb87b89",
+  "crc32": "b83ef251",
+  "size": 16400,
+  "format": "PRG",
+  "files": [
+    "Carnage (1994)(Scorpions)(PD).prg"
+  ],
+  "title": "Carnage",
+  "year": "1994",
+  "publisher": "Scorpions",
+  "developer": "Reddi",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Schießspiel mit waagerechtem Flug durch einen Gang: Man weicht den Gegnern aus, die sich zwischen Decke und Boden bewegen, und schießt sie für Punkte ab.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Beruht auf dem Programmgerüst von Earth Invaders.\n\nCode: Reddi · Grafik: Sharp, Unreal",
+  "texts": {
+    "de": "Schießspiel mit waagerechtem Flug durch einen Gang: Man weicht den Gegnern aus, die sich zwischen Decke und Boden bewegen, und schießt sie für Punkte ab.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Beruht auf dem Programmgerüst von Earth Invaders.\n\nCode: Reddi · Grafik: Sharp, Unreal",
+    "en": "A horizontal shooter set in a corridor: you dodge the enemies moving between ceiling and floor and shoot them for points.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Based on the game engine of Earth Invaders.\n\nCode: Reddi · Graphics: Sharp, Unreal"
+  },
+  "images": {
+    "ss": "images/92/923d7528e865464bbd15e7c25fa01630a4e47e79.png",
+    "sstitle": "images/7c/7c27d3d465d6130ae463f8c733cc36e3c1ba1e38.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

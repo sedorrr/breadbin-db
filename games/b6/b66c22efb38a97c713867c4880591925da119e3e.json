@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b66c22efb38a97c713867c4880591925da119e3e",
+  "md5": "16b7cc5cac568aa4e06f8d35b95cf80d",
+  "crc32": "fb4cdfcb",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "stab_n_dash.d64"
+  ],
+  "title": "Stab 'n Dash",
+  "year": "2025",
+  "publisher": "Csabo",
+  "developer": "Csabo",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein einzelner Kämpfer rennt durch vier seitlich gezeigte Abschnitte, sticht Gegner nieder und weicht ihren Angriffen aus, um am Ende die Gefangenen zu befreien.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC, eine Diskette.\n\nCode: Csabo · Grafik: KiCHY · Titelbild: The Sarge",
+  "texts": {
+    "de": "Ein einzelner Kämpfer rennt durch vier seitlich gezeigte Abschnitte, sticht Gegner nieder und weicht ihren Angriffen aus, um am Ende die Gefangenen zu befreien.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC, eine Diskette.\n\nCode: Csabo · Grafik: KiCHY · Titelbild: The Sarge",
+    "en": "A lone fighter runs through four stages seen from the side, stabs enemies and dodges their attacks to free the prisoners at the end.\n\nFor the Plus/4 with 64 KB, PAL and NTSC, one disk.\n\nCode: Csabo · Graphics: KiCHY · Title picture: The Sarge"
+  },
+  "images": {
+    "ss": "images/89/89bb58a85e73ffc0798d2488daa36912b681a451.png",
+    "sstitle": "images/ad/ad398efd2b30e82d0d4ade94edc34d845fa9c8b0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

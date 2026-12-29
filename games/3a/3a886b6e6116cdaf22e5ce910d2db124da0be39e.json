@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "3a886b6e6116cdaf22e5ce910d2db124da0be39e",
+  "md5": "72c1c914de75169c37d1b452d49654d1",
+  "crc32": "24513ef0",
+  "size": 21200,
+  "format": "PRG",
+  "files": [
+    "Boomber II (1993)(Delta System)(hu)(PD).prg"
+  ],
+  "title": "Boomber II",
+  "year": "1993",
+  "publisher": "Delta System",
+  "developer": "St.GLS",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Man fliegt mit einem Bomber über eine Stadt und wirft Bomben ab, um die Häuser einzuebnen, ehe das Flugzeug zu tief sinkt. Die Geschwindigkeit lässt sich mit Plus und Minus ändern.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: St.GLS",
+  "texts": {
+    "de": "Man fliegt mit einem Bomber über eine Stadt und wirft Bomben ab, um die Häuser einzuebnen, ehe das Flugzeug zu tief sinkt. Die Geschwindigkeit lässt sich mit Plus und Minus ändern.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: St.GLS",
+    "en": "You fly a bomber over a city and drop bombs to level the buildings before the aircraft sinks too low. Plus and minus change the speed.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian.\n\nCode: St.GLS"
+  },
+  "images": {
+    "sstitle": "images/bf/bf687d9f3da691b2681e16cbc903fffa50b5322b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

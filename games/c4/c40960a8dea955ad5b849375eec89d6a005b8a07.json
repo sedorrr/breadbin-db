@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c40960a8dea955ad5b849375eec89d6a005b8a07",
+  "md5": "ee9a2effe29f12cca997eaa1c13161d4",
+  "crc32": "73460a10",
+  "size": 42345,
+  "format": "PRG",
+  "files": [
+    "greenwave.prg"
+  ],
+  "title": "Greenwave",
+  "year": "2026",
+  "publisher": "Inquisitor Software Studio (ISS)",
+  "developer": "Andras",
+  "genres": [
+    "Puzzle",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Verkehrsspiel nach dem C64-Spiel Traffic: Man schaltet die Ampeln einer Innenstadt so um, dass sich die Autos nicht stauen. Die Kreuzungen wählt man mit dem Joystick oder mit den Tasten 1 bis 9.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.\n\nCode: Andras",
+  "texts": {
+    "de": "Verkehrsspiel nach dem C64-Spiel Traffic: Man schaltet die Ampeln einer Innenstadt so um, dass sich die Autos nicht stauen. Die Kreuzungen wählt man mit dem Joystick oder mit den Tasten 1 bis 9.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.\n\nCode: Andras",
+    "en": "A traffic game based on the C64 game Traffic: you switch the traffic lights of a city centre so that the cars do not jam. Junctions are selected with the joystick or with keys 1 to 9.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC.\n\nCode: Andras"
+  },
+  "images": {
+    "ss": "images/73/7364c465a4b541a6e7525e3089ca4de565fb7cbb.png",
+    "sstitle": "images/f8/f85258f44658c7359a8a8e61d489541f53aa9598.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

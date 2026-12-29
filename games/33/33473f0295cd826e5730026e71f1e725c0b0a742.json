@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "33473f0295cd826e5730026e71f1e725c0b0a742",
+  "md5": "baa845db16424f6443c77af22868392a",
+  "crc32": "9ee21755",
+  "size": 4995,
+  "format": "PRG",
+  "files": [
+    "Astral Attack (1986)(Condor Soft)(IT)(en)(FW).prg"
+  ],
+  "title": "Astral Attack",
+  "year": "1986",
+  "publisher": "Condor Soft",
+  "developer": "Michele Orsini",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraum-Schießspiel in BASIC: Man schießt auf Gegner, die über den Sternenhimmel fliegen, bis der Zähler des Bildschirms erfüllt ist. Für geschaffte Bildschirme gibt es Punkte und ein weiteres Leben.\n\nFür den C16 mit 16 KB, PAL und NTSC. Englische und italienische Texte.\n\nCode: Michele Orsini",
+  "texts": {
+    "de": "Weltraum-Schießspiel in BASIC: Man schießt auf Gegner, die über den Sternenhimmel fliegen, bis der Zähler des Bildschirms erfüllt ist. Für geschaffte Bildschirme gibt es Punkte und ein weiteres Leben.\n\nFür den C16 mit 16 KB, PAL und NTSC. Englische und italienische Texte.\n\nCode: Michele Orsini",
+    "en": "A space shooter in BASIC: you fire at enemies crossing the starry sky until the counter for the screen is met. Completed screens are rewarded with points and an extra life.\n\nFor the C16 with 16 KB, PAL and NTSC. Text in English and Italian.\n\nCode: Michele Orsini"
+  },
+  "images": {
+    "ss": "images/bb/bbdf8d58c5f38d6d654821502647f357c7fa2a36.png",
+    "sstitle": "images/03/0382056259d31277c452c99682c9d4696bf1dbed.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

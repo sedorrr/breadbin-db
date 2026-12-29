@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8cdbd4417aa93ac0dcddaa3aa092acf42906b8f0",
+  "md5": "88fb90f48ad74b32e10040939b88ac48",
+  "crc32": "46b3da05",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Pulsar (1984)(Kingsoft)[SYS16304].prg"
+  ],
+  "title": "Pulsar",
+  "year": "1984",
+  "publisher": "Kingsoft",
+  "developer": "Thomas und Markus Landgraf",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Frühe Fassung von Galaxy: Man steuert ein Raumschiff am unteren Rand und schießt auf wechselnde Angriffswellen, solange Treibstoff und Zeit reichen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Das Original ist vermutlich eine Entwicklerfassung.\n\nCode: Thomas Landgraf, Markus Landgraf",
+  "texts": {
+    "de": "Frühe Fassung von Galaxy: Man steuert ein Raumschiff am unteren Rand und schießt auf wechselnde Angriffswellen, solange Treibstoff und Zeit reichen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Das Original ist vermutlich eine Entwicklerfassung.\n\nCode: Thomas Landgraf, Markus Landgraf",
+    "en": "The early version of Galaxy: you steer a spaceship along the bottom and shoot at changing waves of attackers for as long as fuel and time last.\n\nFor the C16 with 16 KB, PAL and NTSC. Presumably a developer's version.\n\nCode: Thomas Landgraf, Markus Landgraf"
+  },
+  "images": {
+    "ss": "images/a3/a38bc72d4802c482bb385b5683d840e30963644b.png",
+    "sstitle": "images/80/80951b657fd43f73d2d96045fa3b6d550b7275a0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

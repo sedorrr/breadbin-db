@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e4f5d98d934a85bba396740a8e06c337a63c9a03",
+  "md5": "599b06783f9029e0a19ef4863fdd869e",
+  "crc32": "1d78b8e5",
+  "size": 12288,
+  "format": "PRG",
+  "files": [
+    "Spectipede (1985)(Mastertronic).prg"
+  ],
+  "title": "Spectipede",
+  "year": "1985",
+  "publisher": "Mastertronic",
+  "developer": "Tony Kelly",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach dem Vorbild von Centipede: Man schießt auf einen Tausendfüßler, der sich durch ein Feld von Pilzen nach unten schlängelt, und auf weitere Krabbeltiere, die je nach Art bis zu 1000 Punkte bringen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Joystick in Port 1 oder Tastatur.\n\nCode: Tony Kelly",
+  "texts": {
+    "de": "Spiel nach dem Vorbild von Centipede: Man schießt auf einen Tausendfüßler, der sich durch ein Feld von Pilzen nach unten schlängelt, und auf weitere Krabbeltiere, die je nach Art bis zu 1000 Punkte bringen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Joystick in Port 1 oder Tastatur.\n\nCode: Tony Kelly",
+    "en": "A game modelled on Centipede: you shoot at a centipede winding down through a field of mushrooms and at other creatures worth up to 1000 points.\n\nFor the C16 with 16 KB, PAL and NTSC. Joystick in port 1 or keyboard.\n\nCode: Tony Kelly"
+  },
+  "images": {
+    "ss": "images/ba/ba744497338601ab52791d03de6327dc12507924.png",
+    "sstitle": "images/f7/f7d3282ebbc4d945faa4f294e892bd61bcc9781d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

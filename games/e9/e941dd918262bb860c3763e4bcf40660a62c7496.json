@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "sha1": "e941dd918262bb860c3763e4bcf40660a62c7496",
+  "md5": "1fac085511e8b8c8e47a30cc37932f41",
+  "crc32": "85300351",
+  "size": 1495,
+  "format": "PRG",
+  "files": [
+    "Action Blob (1985-05-01)(Commodore Horizons)(GB).prg"
+  ],
+  "title": "Action Blob",
+  "year": "1985",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Kleines Geschicklichkeitsspiel mit Zeitlimit: Man steuert ein Kästchen durch acht senkrechte Punktreihen, in denen je eine Lücke zufällig verteilt ist. Mit Q und Z geht es auf und ab, mit P auf Höhe der Lücke einen Schritt weiter nach rechts.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus einer englischen Zeitschrift.",
+  "texts": {
+    "de": "Kleines Geschicklichkeitsspiel mit Zeitlimit: Man steuert ein Kästchen durch acht senkrechte Punktreihen, in denen je eine Lücke zufällig verteilt ist. Mit Q und Z geht es auf und ab, mit P auf Höhe der Lücke einen Schritt weiter nach rechts.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus einer englischen Zeitschrift.",
+    "en": "A small skill game with a time limit: you steer a block through eight vertical rows of dots, each with one randomly placed gap. Q and Z move up and down, P moves one step to the right when you are level with the gap.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from a British magazine."
+  },
+  "images": {
+    "ss": "images/14/14e9ba8ca33aa213518e77c9d708173f85083dd0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

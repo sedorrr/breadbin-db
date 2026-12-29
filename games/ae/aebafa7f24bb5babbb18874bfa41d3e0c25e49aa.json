@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "aebafa7f24bb5babbb18874bfa41d3e0c25e49aa",
+  "md5": "3649173b6a9ce9eacb1383be66746ddc",
+  "crc32": "635b998c",
+  "size": 13520,
+  "format": "PRG",
+  "files": [
+    "Ikari Warriors (1987)(Elite).prg"
+  ],
+  "title": "Ikari Warriors",
+  "year": "1987",
+  "publisher": "Elite Systems",
+  "developer": "Chris Bannock; Original: SNK",
+  "genres": [
+    "Shooter",
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein oder zwei Soldaten kämpfen sich von unten nach oben durch feindliches Gelände. Sie schießen auf Truppen, werfen Granaten und steigen in Panzer; dafür hält man den Feuerknopf gedrückt.\n\nUmsetzung des SNK-Automaten von 1986 für den C16 mit 16 KB, für PAL-Geräte.\n\nCode: Chris Bannock",
+  "texts": {
+    "de": "Ein oder zwei Soldaten kämpfen sich von unten nach oben durch feindliches Gelände. Sie schießen auf Truppen, werfen Granaten und steigen in Panzer; dafür hält man den Feuerknopf gedrückt.\n\nUmsetzung des SNK-Automaten von 1986 für den C16 mit 16 KB, für PAL-Geräte.\n\nCode: Chris Bannock",
+    "en": "One or two soldiers fight their way up the screen through enemy territory. They shoot at troops, throw grenades and climb into tanks, which is done by holding down the fire button.\n\nConversion of the 1986 SNK arcade machine for the C16 with 16 KB, for PAL machines.\n\nCode: Chris Bannock"
+  },
+  "images": {
+    "ss": "images/57/57312e0b30635ca902eccd5e1c742fc9d1f853ea.png",
+    "sstitle": "images/01/0148eb3d68663f4d80312df33f4eb770cfee1df6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "dc2e761a92f2fdb8e65f60ff294a94808e8a00e1",
+  "md5": "ffa9b57f29cb4756dbbf55437c9f6bb5",
+  "crc32": "1fb01b1e",
+  "size": 22735,
+  "format": "PRG",
+  "files": [
+    "automania.prg"
+  ],
+  "title": "Automania",
+  "year": "2026",
+  "publisher": "Proky",
+  "developer": "Proky; Original: Mikro-Gen",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Erster Auftritt von Wally Week: In einer Autofabrik holt er Bauteile aus dem Lager, klettert über Leitern und Regale und setzt nach und nach ganze Autos zusammen. Herumrollende Gegenstände sollte er meiden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung des ZX-Spectrum-Spiels.\n\nUmsetzung: Proky",
+  "texts": {
+    "de": "Erster Auftritt von Wally Week: In einer Autofabrik holt er Bauteile aus dem Lager, klettert über Leitern und Regale und setzt nach und nach ganze Autos zusammen. Herumrollende Gegenstände sollte er meiden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung des ZX-Spectrum-Spiels.\n\nUmsetzung: Proky",
+    "en": "The first appearance of Wally Week: in a car factory he fetches parts from the store, climbs ladders and shelves and bit by bit assembles whole cars. Objects rolling around are best avoided.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Conversion of the ZX Spectrum game.\n\nConversion: Proky"
+  },
+  "images": {
+    "sstitle": "images/5a/5aaadb090b9ec5e0fdac3135c4f5b663e4fc3e41.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

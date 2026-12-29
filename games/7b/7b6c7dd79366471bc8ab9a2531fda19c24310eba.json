@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7b6c7dd79366471bc8ab9a2531fda19c24310eba",
+  "md5": "be9aa3861812ba7d4adc8248cd294ecc",
+  "crc32": "379b1430",
+  "size": 19682,
+  "format": "PRG",
+  "files": [
+    "star_raiders.prg"
+  ],
+  "title": "Star Raiders",
+  "year": "2026",
+  "publisher": "James Diffendaffer",
+  "developer": "James Diffendaffer; Original: Doug Neubauer (Atari)",
+  "genres": [
+    "Simulation",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Atari-Klassikers: Aus dem Cockpit verteidigt man die Sternenbasen gegen die Zylonen. Auf der Galaxiskarte wählt man das Ziel, springt durch den Hyperraum und kämpft in Echtzeit; Schilde, Zielcomputer und Energie wollen verwaltet werden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. F und A wechseln die Sicht, G zeigt die Karte, H springt, 0 bis 9 regelt das Tempo.",
+  "texts": {
+    "de": "Umsetzung des Atari-Klassikers: Aus dem Cockpit verteidigt man die Sternenbasen gegen die Zylonen. Auf der Galaxiskarte wählt man das Ziel, springt durch den Hyperraum und kämpft in Echtzeit; Schilde, Zielcomputer und Energie wollen verwaltet werden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. F und A wechseln die Sicht, G zeigt die Karte, H springt, 0 bis 9 regelt das Tempo.",
+    "en": "A conversion of the Atari classic: from the cockpit you defend the starbases against the Zylons. You pick a destination on the galactic chart, jump through hyperspace and fight in real time while managing shields, attack computer and energy.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. F and A change the view, G shows the chart, H jumps, 0 to 9 set the speed."
+  },
+  "images": {
+    "ss": "images/7a/7af847a8d035463cc5e1f01e00ec35d752a729d8.png",
+    "sstitle": "images/3e/3ea53cef4b016cb233feb219e8ed6f017f53e50a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

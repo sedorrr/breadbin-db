@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "43e3354c16b211e1ffb33a11083d71a70984b6dc",
+  "md5": "6cc0dca635f6b621f6e4ad13f9a0d91a",
+  "crc32": "db108fc3",
+  "size": 35087,
+  "format": "PRG",
+  "files": [
+    "digiloi.prg"
+  ],
+  "title": "Digiloi",
+  "year": "2018",
+  "publisher": "Dr. TerrorZ",
+  "developer": "Dr. TerrorZ",
+  "genres": [
+    "Action / Abenteuer",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Action-Abenteuer in seitlich gezeigten Räumen: Man läuft und springt durch eine weitläufige Welt, sammelt Gegenstände und schießt auf Gegner.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC; auch für den C64 erschienen. Damit sich beide Fassungen gleich spielen, läuft die für den Plus/4 um ein Drittel gebremst.",
+  "texts": {
+    "de": "Action-Abenteuer in seitlich gezeigten Räumen: Man läuft und springt durch eine weitläufige Welt, sammelt Gegenstände und schießt auf Gegner.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC; auch für den C64 erschienen. Damit sich beide Fassungen gleich spielen, läuft die für den Plus/4 um ein Drittel gebremst.",
+    "en": "An action adventure in rooms seen from the side: you run and jump through a large world, collect items and shoot at enemies.\n\nFor the Plus/4 with 64 KB, PAL and NTSC; also released for the C64. To make both versions play alike, the Plus/4 one is slowed down by a third."
+  },
+  "images": {
+    "ss": "images/4c/4ccb3c6589d30b9115f31dfaf9c19fe5dff8573a.png",
+    "sstitle": "images/1c/1cd05a56366a63d2dadfb7d1574118a9e42c1bee.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

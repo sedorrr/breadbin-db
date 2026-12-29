@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "dc09a98a25c6583a0b04e5bd218b0e031760afa6",
+  "md5": "dcf2f814b51bc9cefeccaf7eb5048aa2",
+  "crc32": "4d412798",
+  "size": 42000,
+  "format": "PRG",
+  "files": [
+    "Dizzy 3 (1992)(TGMS)[p].prg"
+  ],
+  "title": "Dizzy 3: Fantasy World Dizzy",
+  "year": "1992",
+  "publisher": "TGMS",
+  "developer": "TGMS; Original: Codemasters",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Dizzy will Daisy aus dem Schloss des Zauberers befreien. Der Weg führt durch Kerker, Burg und Baumdorf; unterwegs trägt man Gegenstände umher, löst damit Aufgaben und spricht mit anderen Yolkfolk.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Das Einleitungsbild nennt eine reparierte Fassung vom Juli 1992.\n\nUmsetzung: TGMS",
+  "texts": {
+    "de": "Dizzy will Daisy aus dem Schloss des Zauberers befreien. Der Weg führt durch Kerker, Burg und Baumdorf; unterwegs trägt man Gegenstände umher, löst damit Aufgaben und spricht mit anderen Yolkfolk.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Das Einleitungsbild nennt eine reparierte Fassung vom Juli 1992.\n\nUmsetzung: TGMS",
+    "en": "Dizzy wants to free Daisy from the wizard's castle. The way leads through dungeon, castle and tree village; you carry objects around, use them to solve tasks and talk to other Yolkfolk.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. The intro mentions a repaired version from July 1992.\n\nConversion: TGMS"
+  },
+  "images": {
+    "ss": "images/3c/3ca43262a8c38d82b43a71a5c15797e2d19d4eef.png",
+    "sstitle": "images/fd/fd5f2bd8e473f84d77dc2390550234e1de523ed2.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c4f13188732a087c0240bc3c644d8f7cd9f735fa",
+  "md5": "68b603efebd36a49c0babf0c30fc9281",
+  "crc32": "eb9c984f",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Sword Of Destiny (1985)(Gremlin Graphics).prg"
+  ],
+  "title": "Sword of Destiny",
+  "year": "1985",
+  "publisher": "Gremlin Graphics",
+  "developer": "Micro Projects (Jason Perkins)",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Auf der Suche nach dem Schwert steigt man immer tiefer in ein unterirdisches Reich hinab, kämpft gegen dessen Bewohner und achtet auf seine Astralkraft.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Jason Perkins",
+  "texts": {
+    "de": "Auf der Suche nach dem Schwert steigt man immer tiefer in ein unterirdisches Reich hinab, kämpft gegen dessen Bewohner und achtet auf seine Astralkraft.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Jason Perkins",
+    "en": "In search of the sword you descend ever deeper into an underground realm, fight its inhabitants and keep an eye on your astral power.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Jason Perkins"
+  },
+  "images": {
+    "ss": "images/6d/6de61f9234d833c139220334423556ce5c813824.png",
+    "sstitle": "images/48/48df5ea67148b08247c658b6a419d227939a90ad.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

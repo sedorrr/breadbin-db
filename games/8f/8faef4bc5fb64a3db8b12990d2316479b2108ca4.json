@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8faef4bc5fb64a3db8b12990d2316479b2108ca4",
+  "md5": "c3ebb0c768b71e4d620c87523381fa3b",
+  "crc32": "38973611",
+  "size": 27040,
+  "format": "PRG",
+  "files": [
+    "Hexaeder (1989)(Boszik, Istvan)(hu).prg"
+  ],
+  "title": "Hexaéder",
+  "year": "1989",
+  "publisher": "István Bozsik",
+  "developer": "István Bozsik",
+  "genres": [
+    "Action / Labyrinth",
+    "Shooter"
+  ],
+  "players": "2",
+  "synopsis": "Zwei Personen jagen einander in einem räumlich dargestellten Labyrinth; jede hat ihr eigenes Bild. Dazu gibt es mehrstimmige Musik.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. 1991 für den Amiga umgesetzt.\n\nCode: István Bozsik",
+  "texts": {
+    "de": "Zwei Personen jagen einander in einem räumlich dargestellten Labyrinth; jede hat ihr eigenes Bild. Dazu gibt es mehrstimmige Musik.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. 1991 für den Amiga umgesetzt.\n\nCode: István Bozsik",
+    "en": "Two people hunt each other in a maze shown in three dimensions; each has a separate view. There is also multi-voice music.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian. Converted to the Amiga in 1991.\n\nCode: István Bozsik"
+  },
+  "images": {
+    "ss": "images/80/8099a33ebcba1def6ec1819e2cf92c6929febad9.png",
+    "sstitle": "images/49/49d022f4dfe6ae87b3510f4427bd6a0a3b9787bf.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

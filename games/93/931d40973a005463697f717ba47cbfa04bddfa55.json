@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "931d40973a005463697f717ba47cbfa04bddfa55",
+  "md5": "a1f670a1f609833f7e04688d493896ab",
+  "crc32": "5e38f147",
+  "size": 14465,
+  "format": "PRG",
+  "files": [
+    "Mitoszok Gyemantja (1991)(Lavina)(hu)[b].prg"
+  ],
+  "title": "Mítoszok Gyémántja",
+  "year": "1991",
+  "developer": "Lavina",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Ungarisches Textabenteuer nach einer alten Legende: Man sucht einen Diamanten mit Zauberkraft, spricht mit allen, denen man begegnet, und tauscht Gegenstände. Eine Hilfe ist eingebaut.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Ungarische Texte; eine englische Fassung heißt Mystic Crystal.\n\nCode: Lavina · Musik: Impy",
+  "texts": {
+    "de": "Ungarisches Textabenteuer nach einer alten Legende: Man sucht einen Diamanten mit Zauberkraft, spricht mit allen, denen man begegnet, und tauscht Gegenstände. Eine Hilfe ist eingebaut.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. Ungarische Texte; eine englische Fassung heißt Mystic Crystal.\n\nCode: Lavina · Musik: Impy",
+    "en": "A Hungarian text adventure based on an old legend: you look for a diamond with magic powers, talk to everyone you meet and trade items. A help function is built in.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. Text in Hungarian; an English version is called Mystic Crystal.\n\nCode: Lavina · Music: Impy"
+  },
+  "images": {
+    "ss": "images/0e/0e33284df38d876d00e7a42e4a9fd7f0661bb652.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8fc2d7dfce6a8d7c90bf498c8832a387829ddb0b",
+  "md5": "ce42dec339558b789ef2c1cb7ea1f261",
+  "crc32": "29685fa6",
+  "size": 48081,
+  "format": "PRG",
+  "files": [
+    "Head Over Heels (1990)(Muffbusters)[p].prg"
+  ],
+  "title": "Head Over Heels",
+  "year": "1990",
+  "publisher": "Muffbusters",
+  "developer": "Mucsi (Umsetzung); Original: Jon Ritman, Bernie Drummond",
+  "genres": [
+    "Action / Abenteuer",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Zwei Figuren mit unterschiedlichen Fähigkeiten sind getrennt gefangen: Head springt hoch und kann schießen, Heels läuft schnell und trägt Gegenstände. Beide suchen in schräg von oben gezeigten Räumen nach Ausgängen, lösen Rätsel und müssen zueinander finden, um das Blacktooth-Reich zu befreien.\n\nUmsetzung der C64-Fassung für den Plus/4 mit 64 KB. Vor dem Start lässt sich ein eingebauter Trainer mit unbegrenzten Leben wählen. Musik gibt es in dieser Fassung nicht.",
+  "texts": {
+    "de": "Zwei Figuren mit unterschiedlichen Fähigkeiten sind getrennt gefangen: Head springt hoch und kann schießen, Heels läuft schnell und trägt Gegenstände. Beide suchen in schräg von oben gezeigten Räumen nach Ausgängen, lösen Rätsel und müssen zueinander finden, um das Blacktooth-Reich zu befreien.\n\nUmsetzung der C64-Fassung für den Plus/4 mit 64 KB. Vor dem Start lässt sich ein eingebauter Trainer mit unbegrenzten Leben wählen. Musik gibt es in dieser Fassung nicht.",
+    "en": "Two characters with different skills are held captive separately: Head jumps high and can shoot, Heels runs fast and carries objects. In rooms shown at an angle from above they look for exits, solve puzzles and must find each other to free the Blacktooth Empire.\n\nConversion of the C64 version for the Plus/4 with 64 KB. Before starting you can choose a built-in trainer with unlimited lives. This version has no music."
+  },
+  "images": {
+    "ss": "images/0a/0aa9d2024652480028c29a6c551ad61035e40bf1.png",
+    "sstitle": "images/2a/2a3746f9f916f996890484acb5105aab89ba47fb.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

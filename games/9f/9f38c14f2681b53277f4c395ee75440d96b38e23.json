@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9f38c14f2681b53277f4c395ee75440d96b38e23",
+  "md5": "4647d0b0aa9b348bab44358008f72d81",
+  "crc32": "71bcb178",
+  "size": 12608,
+  "format": "PRG",
+  "files": [
+    "Thrust (1987)(Firebird).prg"
+  ],
+  "title": "Thrust",
+  "year": "1987",
+  "publisher": "Firebird",
+  "developer": "Lynsoft (Matthew F. Young); Original: Jeremy Smith",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem kleinen Raumschiff fliegt man gegen Schwerkraft und Trägheit in die Höhlen fremder Planeten, hängt eine schwere Kugel an und schleppt sie hinaus. Geschütze am Boden schießen, Treibstoff lässt sich mit dem Traktorstrahl aufnehmen, und der Reaktor kann gesprengt werden.\n\nFür den C16 mit 16 KB, PAL-Geräte.\n\nCode: Matthew F. Young · Grafik: Chris Young",
+  "texts": {
+    "de": "Mit einem kleinen Raumschiff fliegt man gegen Schwerkraft und Trägheit in die Höhlen fremder Planeten, hängt eine schwere Kugel an und schleppt sie hinaus. Geschütze am Boden schießen, Treibstoff lässt sich mit dem Traktorstrahl aufnehmen, und der Reaktor kann gesprengt werden.\n\nFür den C16 mit 16 KB, PAL-Geräte.\n\nCode: Matthew F. Young · Grafik: Chris Young",
+    "en": "In a small spaceship you fly against gravity and inertia into the caves of alien planets, attach a heavy pod and haul it out. Guns on the ground open fire, fuel can be picked up with the tractor beam, and the reactor can be blown up.\n\nFor the C16 with 16 KB, PAL machines.\n\nCode: Matthew F. Young · Graphics: Chris Young"
+  },
+  "images": {
+    "ss": "images/85/856ce78ade902ce0ed5e4361756f60e4d333c21d.png",
+    "sstitle": "images/35/35812d63853e2a97162b4503025e09cf79cbb584.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

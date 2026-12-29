@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e437433bd8c0197989415cce3d123d31f4774c62",
+  "md5": "0603000eef2be194203afb5a98d02728",
+  "crc32": "e038facf",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "olympus_rising.d64"
+  ],
+  "title": "Olympus Rising",
+  "year": "2026",
+  "publisher": "Ian McDowell (boghead)",
+  "developer": "Ian McDowell",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Angelehnt an den Automaten Altered Beast: Auf drei Strecken läuft man nach rechts, schlägt auf Untote ein und sammelt Geistkugeln. Drei Kugeln verwandeln den Kämpfer in ein Tier.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette. Tasten: Z und X laufen, P springt, L duckt, Leertaste schlägt.",
+  "texts": {
+    "de": "Angelehnt an den Automaten Altered Beast: Auf drei Strecken läuft man nach rechts, schlägt auf Untote ein und sammelt Geistkugeln. Drei Kugeln verwandeln den Kämpfer in ein Tier.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette. Tasten: Z und X laufen, P springt, L duckt, Leertaste schlägt.",
+    "en": "Inspired by the arcade game Altered Beast: on three stages you walk to the right, punch the undead and gather spirit orbs. Three orbs turn the fighter into a beast.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only, disk only. Keys: Z and X walk, P jumps, L ducks, Space punches."
+  },
+  "images": {
+    "ss": "images/32/3217ecbf91ad62378d7193408f83c92325c0c702.png",
+    "sstitle": "images/c0/c038856245c64090165013fb8bd8476b49b1cc24.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

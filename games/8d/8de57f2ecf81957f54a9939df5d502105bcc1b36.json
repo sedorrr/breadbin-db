@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "8de57f2ecf81957f54a9939df5d502105bcc1b36",
+  "md5": "a012fd564dfc270f6879ac78326b06a6",
+  "crc32": "795a0056",
+  "size": 10150,
+  "format": "PRG",
+  "files": [
+    "DizasterBlaster (1987)(Americana Software).prg"
+  ],
+  "title": "Dizasterblaster",
+  "year": "1987",
+  "publisher": "Americana",
+  "developer": "Shaun Southern (Mr. Chip)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Raumschiffspiel mit 64 Leveln: Man fliegt durch einen von bunten Blöcken eingefassten Raum, schießt auf Angriffswellen und achtet auf die verbleibende Zeit.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Shaun Southern",
+  "texts": {
+    "de": "Raumschiffspiel mit 64 Leveln: Man fliegt durch einen von bunten Blöcken eingefassten Raum, schießt auf Angriffswellen und achtet auf die verbleibende Zeit.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Shaun Southern",
+    "en": "A spaceship game with 64 levels: you fly through a space framed by coloured blocks, shoot at waves of attackers and keep an eye on the remaining time.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Shaun Southern"
+  },
+  "images": {
+    "sstitle": "images/3d/3ddc935525b31b021c8ec47f4017dbed4149e67b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

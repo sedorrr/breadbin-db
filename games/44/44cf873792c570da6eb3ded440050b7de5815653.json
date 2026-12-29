@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "44cf873792c570da6eb3ded440050b7de5815653",
+  "md5": "01bc1d817c1fd81dcf0f36aac0608c55",
+  "crc32": "fdcae5f5",
+  "size": 38403,
+  "format": "PRG",
+  "files": [
+    "Maniax (1988)(Kingsoft)[cr Men Of Science].prg"
+  ],
+  "title": "Maniax",
+  "year": "1988",
+  "publisher": "Kingsoft",
+  "developer": "Jörg Dierks",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach Art von Qix: Man zieht Linien und grenzt den größten Teil der Fläche ab, wodurch ein Bild zum Vorschein kommt. Gegner dürfen die offene Linie nicht berühren.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Jörg Dierks · Musik: Oliver Kläwer",
+  "texts": {
+    "de": "Spiel nach Art von Qix: Man zieht Linien und grenzt den größten Teil der Fläche ab, wodurch ein Bild zum Vorschein kommt. Gegner dürfen die offene Linie nicht berühren.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Jörg Dierks · Musik: Oliver Kläwer",
+    "en": "A game in the style of Qix: you draw lines and fence off most of the area, revealing a picture. Enemies must not touch the open line.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Jörg Dierks · Music: Oliver Kläwer"
+  },
+  "images": {
+    "ss": "images/ed/ed62649c689da36d126afb21fc1e77189c85b6b5.png",
+    "sstitle": "images/75/756e24d573b4e3bbc30f08945248c94b4854ade5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

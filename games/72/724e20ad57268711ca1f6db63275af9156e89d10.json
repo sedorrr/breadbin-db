@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "724e20ad57268711ca1f6db63275af9156e89d10",
+  "md5": "9119f4b074344ac835097df3cae50946",
+  "crc32": "9070ef01",
+  "size": 11864,
+  "format": "PRG",
+  "files": [
+    "Cuthbert in Space (1985)(Microdeal).prg"
+  ],
+  "title": "Cuthbert in Space",
+  "year": "1985",
+  "publisher": "Microdeal",
+  "developer": "Steve Bak",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Cuthbert baut seine Rakete zusammen und betankt sie: Mit dem Raketenrucksack fliegt er über den Bildschirm, holt Treibstoff und Gegenstände und weicht umherfliegenden Objekten aus, bis das Schiff starten kann.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Steve Bak",
+  "texts": {
+    "de": "Cuthbert baut seine Rakete zusammen und betankt sie: Mit dem Raketenrucksack fliegt er über den Bildschirm, holt Treibstoff und Gegenstände und weicht umherfliegenden Objekten aus, bis das Schiff starten kann.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Steve Bak",
+    "en": "Cuthbert gets his rocket ready and refuels it: with his jetpack he flies across the screen, fetches fuel and items and avoids the objects flying around until the ship can take off.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: Steve Bak"
+  },
+  "images": {
+    "ss": "images/c1/c1d8d4487371dd34d625087cf663903a6d8de964.png",
+    "sstitle": "images/66/668fc02e778198088f19864c8075cde485bccd6f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

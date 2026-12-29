@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "37ebb2f3d2d8adc42946f113593020e277a8aff5",
+  "md5": "c63094a922d977af88112194b3c8e642",
+  "crc32": "308feaab",
+  "size": 24240,
+  "format": "PRG",
+  "files": [
+    "Snowball (1992)(TGMS).prg"
+  ],
+  "title": "Snowball",
+  "year": "1992",
+  "publisher": "TGMS",
+  "developer": "TGMS; Original: Level 9",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure im All: Kim Kimberly erwacht vorzeitig aus dem Kälteschlaf an Bord des Siedlerschiffs Snowball 9 und muss herausfinden, wer es sabotiert. Eingabe auf Englisch.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Erster Teil der Silicon-Dreams-Reihe.\n\nUmsetzung: TGMS",
+  "texts": {
+    "de": "Textadventure im All: Kim Kimberly erwacht vorzeitig aus dem Kälteschlaf an Bord des Siedlerschiffs Snowball 9 und muss herausfinden, wer es sabotiert. Eingabe auf Englisch.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Erster Teil der Silicon-Dreams-Reihe.\n\nUmsetzung: TGMS",
+    "en": "A text adventure in space: Kim Kimberly wakes too early from cold sleep aboard the colony ship Snowball 9 and has to find out who is sabotaging it. Input is in English.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. First part of the Silicon Dreams series.\n\nConversion: TGMS"
+  },
+  "images": {
+    "ss": "images/9e/9ef65a520a98d168721e1c182ad64c5d717c9054.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

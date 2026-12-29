@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "d57fbe70d186d2e743efa3f902925fca78dd8d89",
+  "md5": "d5ce174971dcada402dadea96c7ab830",
+  "crc32": "ac0d06aa",
+  "size": 21280,
+  "format": "PRG",
+  "files": [
+    "Mine Sweeper (1995)(Ati)(Plus4)(PD).prg"
+  ],
+  "title": "Mine-Sweeper",
+  "year": "1991",
+  "publisher": "TNT",
+  "developer": "Bobby",
+  "genres": [
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Minensuchspiel: Man deckt Felder auf, erschließt aus den Zahlen, wo Minen liegen, und markiert sie. Gesteuert wird mit den Cursortasten, B markiert und N deckt auf.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm.\n\nCode: Bobby",
+  "texts": {
+    "de": "Minensuchspiel: Man deckt Felder auf, erschließt aus den Zahlen, wo Minen liegen, und markiert sie. Gesteuert wird mit den Cursortasten, B markiert und N deckt auf.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm.\n\nCode: Bobby",
+    "en": "A minesweeper game: you uncover squares, work out from the numbers where the mines are and mark them. The cursor keys move the selection, B marks and N uncovers.\n\nFor the C16 with 16 KB, PAL and NTSC. A BASIC program.\n\nCode: Bobby"
+  },
+  "images": {
+    "ss": "images/0c/0cd6c9edee0d57f0aed7831f0a063fdc552cece6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

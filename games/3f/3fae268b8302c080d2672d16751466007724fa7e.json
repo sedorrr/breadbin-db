@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3fae268b8302c080d2672d16751466007724fa7e",
+  "md5": "69e844cb65582f0ee6219dd958ee3bdf",
+  "crc32": "94ff916e",
+  "size": 26247,
+  "format": "PRG",
+  "files": [
+    "Meno Jeno (1988)(Novotrade)(hu).prg"
+  ],
+  "title": "Menő Jenő",
+  "year": "1988",
+  "publisher": "Novotrade",
+  "developer": "DELTASoft",
+  "genres": [
+    "Plattform",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Jenő repariert in einem Haus voller Leitern und Rohre die undichten Stellen. Er sammelt Werkzeug ein, weicht den Gegnern aus und muss fertig sein, ehe seine Kraft aufgebraucht ist.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. Nach dem Vorbild von Astro Plumber.\n\nCode: László Körber (Boomby), Zoltán Paulus (Supy)",
+  "texts": {
+    "de": "Jenő repariert in einem Haus voller Leitern und Rohre die undichten Stellen. Er sammelt Werkzeug ein, weicht den Gegnern aus und muss fertig sein, ehe seine Kraft aufgebraucht ist.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. Nach dem Vorbild von Astro Plumber.\n\nCode: László Körber (Boomby), Zoltán Paulus (Supy)",
+    "en": "Jenő repairs the leaks in a building full of ladders and pipes. He collects tools, dodges the enemies and has to finish before his strength is used up.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian. Modelled on Astro Plumber.\n\nCode: László Körber (Boomby), Zoltán Paulus (Supy)"
+  },
+  "images": {
+    "ss": "images/c8/c80a83138d722116008ab411e0512de057c0da39.png",
+    "sstitle": "images/14/143ed207a4afde3c94be1daef485c7702972d1e6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "4db01a936e4fe029ef9f8ab4d98b14d8682a6284",
+  "md5": "67b5e6396eef54329565214e070025d4",
+  "crc32": "7568ccbf",
+  "size": 22479,
+  "format": "PRG",
+  "files": [
+    "galaxy_invasion.prg"
+  ],
+  "title": "Galaxy Invasion",
+  "year": "2026",
+  "publisher": "Gaia",
+  "developer": "Gaia; Original: Big Five Software",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des TRS-80-Spiels nach dem Vorbild von Galaxian: Außerirdische stehen in Formation, lösen sich einzeln und stürzen feuernd herab.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Gaia",
+  "texts": {
+    "de": "Umsetzung des TRS-80-Spiels nach dem Vorbild von Galaxian: Außerirdische stehen in Formation, lösen sich einzeln und stürzen feuernd herab.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Gaia",
+    "en": "A conversion of the TRS-80 game in the style of Galaxian: aliens wait in formation, break away one by one and dive down firing.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nConversion: Gaia"
+  },
+  "images": {
+    "sstitle": "images/1e/1e408688a4d0aa00e39f81cbf773435a36e70ee0.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

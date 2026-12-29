@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "757d4b4e8f1de0b6414495dc6d1c5e4e11cd2747",
+  "md5": "6d070b0a620c5a741a3dd29d8c885aa3",
+  "crc32": "87fe0f5a",
+  "size": 9520,
+  "format": "PRG",
+  "files": [
+    "Maniac Garden, The (1989)(New Multisoft).prg"
+  ],
+  "title": "Maniac Garden",
+  "year": "1989",
+  "publisher": "New Multisoft",
+  "developer": "HJD",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Schießspiel nach Art von Centipede: Ein langes Insekt windet sich durch den Garten herab, und man schießt es von unten Glied für Glied ab. Bei 10000 Punkten gibt es ein weiteres Leben.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: HJD",
+  "texts": {
+    "de": "Schießspiel nach Art von Centipede: Ein langes Insekt windet sich durch den Garten herab, und man schießt es von unten Glied für Glied ab. Bei 10000 Punkten gibt es ein weiteres Leben.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: HJD",
+    "en": "A shooter in the style of Centipede: a long insect winds its way down through the garden and you shoot it from below segment by segment. You get an extra life at 10,000 points.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: HJD"
+  },
+  "images": {
+    "sstitle": "images/a0/a0d6a7de58ca4822257c9067a9842a931b67ddaf.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

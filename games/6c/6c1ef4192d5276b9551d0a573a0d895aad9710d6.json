@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "6c1ef4192d5276b9551d0a573a0d895aad9710d6",
+  "md5": "2bb0376c54bc84ab20c351ffc817d06b",
+  "crc32": "0a739b6d",
+  "size": 10160,
+  "format": "PRG",
+  "files": [
+    "Formula 1 Simulator (1985)(Mastertronic).prg"
+  ],
+  "title": "Formula 1 Simulator",
+  "year": "1985",
+  "publisher": "Mastertronic",
+  "developer": "Mr. Chip Software (Sout)",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Rennspiel mit Blick von hinten auf den Wagen: Man fährt gegen die Uhr, bleibt zwischen den Begrenzungen und überholt andere Wagen. Am Horizont ziehen Brücken, Berge und eine Stadt vorbei, geschaltet wird mit zwei Gängen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Sout",
+  "texts": {
+    "de": "Rennspiel mit Blick von hinten auf den Wagen: Man fährt gegen die Uhr, bleibt zwischen den Begrenzungen und überholt andere Wagen. Am Horizont ziehen Brücken, Berge und eine Stadt vorbei, geschaltet wird mit zwei Gängen.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Sout",
+    "en": "A racing game seen from behind the car: you drive against the clock, stay between the markers and overtake other cars. Bridges, mountains and a city pass by on the horizon, and there are two gears.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Sout"
+  },
+  "images": {
+    "ss": "images/ed/edb80e43c26864f3651997e5080ea5e358917f55.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

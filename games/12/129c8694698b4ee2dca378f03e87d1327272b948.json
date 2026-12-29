@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "129c8694698b4ee2dca378f03e87d1327272b948",
+  "md5": "08bff096ebc1734ed90b71f21887c39b",
+  "crc32": "17c8dba5",
+  "size": 16674,
+  "format": "PRG",
+  "files": [
+    "Xargon's Revenge (1985)(Gremlin Graphics)[cr Opi].prg"
+  ],
+  "title": "Xargon's Revenge",
+  "year": "1985",
+  "publisher": "Gremlin Graphics",
+  "developer": "Micro Projects (Anthony J. Clarke)",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Fortsetzung von Xargon Wars: Man befreit fünf Planeten und übersteht auf jedem 16 Angriffswellen. Das Schiff fliegt waagerecht zwischen Decke und Boden, der Treibstoff nimmt stetig ab.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Anthony J. Clarke · Grafik: Matthew Clarke",
+  "texts": {
+    "de": "Fortsetzung von Xargon Wars: Man befreit fünf Planeten und übersteht auf jedem 16 Angriffswellen. Das Schiff fliegt waagerecht zwischen Decke und Boden, der Treibstoff nimmt stetig ab.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Anthony J. Clarke · Grafik: Matthew Clarke",
+    "en": "The sequel to Xargon Wars: you free five planets and survive 16 attack waves on each. The ship flies horizontally between ceiling and floor while the fuel keeps falling.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: Anthony J. Clarke · Graphics: Matthew Clarke"
+  },
+  "images": {
+    "ss": "images/d8/d8f4a3b972d841fabdc18cd32fc86ebf9aa62822.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

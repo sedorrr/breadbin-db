@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6b67e18d14bbd8253554d2d112b729be495c5bf6",
+  "md5": "ce80c3bc6aee176ca2e2a08979a23d6f",
+  "crc32": "9c6b3417",
+  "size": 29752,
+  "format": "PRG",
+  "files": [
+    "Puzzle 2 (1994)(Synergy)(PD).prg"
+  ],
+  "title": "Puzzle 2",
+  "year": "1994",
+  "publisher": "Synergy",
+  "developer": "Skoro",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Links schiebt man mit einem runden Gesicht Steine, bis das Feld so aussieht wie das Muster rechts. Energie und Zeit sind begrenzt, bei einem Fehler beginnt der Level von vorn.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Joystick in Port 1 oder Pfeiltasten.\n\nCode: Skoro",
+  "texts": {
+    "de": "Links schiebt man mit einem runden Gesicht Steine, bis das Feld so aussieht wie das Muster rechts. Energie und Zeit sind begrenzt, bei einem Fehler beginnt der Level von vorn.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Joystick in Port 1 oder Pfeiltasten.\n\nCode: Skoro",
+    "en": "On the left you push stones with a round face until the board looks like the pattern on the right. Energy and time are limited, and a mistake starts the level again.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Joystick in port 1 or cursor keys.\n\nCode: Skoro"
+  },
+  "images": {
+    "ss": "images/20/2074a686c00149db4cbea90a9b1346f249ea57fb.png",
+    "sstitle": "images/4d/4d1c66a24004d20cee0a5f37b64acc577536f44a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

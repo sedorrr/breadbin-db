@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "042b0151a2ff62b21d65acd596e482a112b179d9",
+  "md5": "ec49676f5aa2dc6c72b79d6829bc6493",
+  "crc32": "82f505cf",
+  "size": 324156,
+  "format": "TAP",
+  "files": [
+    "Molecule Man (1987)(Mastertronic).tap"
+  ],
+  "title": "Molecule Man",
+  "year": "1987",
+  "publisher": "Mastertronic",
+  "developer": "Icon Design (Umsetzung); Original: Robin Thompson",
+  "genres": [
+    "Action / Abenteuer",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "In einem schräg von oben gezeigten Labyrinth sucht Molecule Man die Teile eines Teleporters, um der Strahlung zu entkommen. Die Strahlung verbraucht ständig Lebenspillen; mit gefundenen Münzen kauft man an Automaten neue Pillen und Bomben, die den Weg freisprengen.\n\nUmsetzung des Spiels vom ZX Spectrum für PAL-Geräte, gesteuert mit Joystick in Anschluss 2. Die PRG-Datei ist eine Plus/4-Fassung von Ko-Ko und Boomby, die TAP-Datei die Kassette.",
+  "texts": {
+    "de": "In einem schräg von oben gezeigten Labyrinth sucht Molecule Man die Teile eines Teleporters, um der Strahlung zu entkommen. Die Strahlung verbraucht ständig Lebenspillen; mit gefundenen Münzen kauft man an Automaten neue Pillen und Bomben, die den Weg freisprengen.\n\nUmsetzung des Spiels vom ZX Spectrum für PAL-Geräte, gesteuert mit Joystick in Anschluss 2. Die PRG-Datei ist eine Plus/4-Fassung von Ko-Ko und Boomby, die TAP-Datei die Kassette.",
+    "en": "In a maze shown at an angle from above, Molecule Man looks for the parts of a teleporter to escape the radiation. The radiation constantly uses up life pills; coins found on the way buy new pills and bombs from machines, and the bombs clear the path.\n\nConversion of the ZX Spectrum game for PAL machines, controlled by joystick in port 2. The PRG file is a Plus/4 version by Ko-Ko and Boomby, the TAP file is the cassette."
+  },
+  "images": {
+    "ss": "images/03/0309664c5ac2586af1a0b9f0534ac2de25dca75c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

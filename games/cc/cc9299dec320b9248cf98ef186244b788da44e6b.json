@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "cc9299dec320b9248cf98ef186244b788da44e6b",
+  "md5": "4f87d542ac3aa079e081e7e50be6ac9d",
+  "crc32": "0558fdbc",
+  "size": 8498,
+  "format": "PRG",
+  "files": [
+    "star_force.prg"
+  ],
+  "title": "Star Force",
+  "year": "2026",
+  "developer": "Proky (Umsetzung); Original: Satoshi Matsuoka",
+  "genres": [
+    "Shoot'em Up",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Weltraumspiels von Satoshi Matsuoka für den Commodore PET (1979). Aus dem Cockpit nimmt man feindliche Schiffe ins Fadenkreuz und schießt sie ab, bevor der Treibstoff ausgeht.\n\nFür den C16 mit 16 KB, PAL und NTSC. Zwei Fassungen: mit PET-Zeichen für 16 KB und mit farbiger Grafik für 64 KB.\n\nCode: Proky",
+  "texts": {
+    "de": "Umsetzung des Weltraumspiels von Satoshi Matsuoka für den Commodore PET (1979). Aus dem Cockpit nimmt man feindliche Schiffe ins Fadenkreuz und schießt sie ab, bevor der Treibstoff ausgeht.\n\nFür den C16 mit 16 KB, PAL und NTSC. Zwei Fassungen: mit PET-Zeichen für 16 KB und mit farbiger Grafik für 64 KB.\n\nCode: Proky",
+    "en": "A conversion of Satoshi Matsuoka's space game for the Commodore PET (1979). From the cockpit you line up enemy ships in the crosshairs and shoot them down before the fuel runs out.\n\nFor the C16 with 16 KB, PAL and NTSC. Two versions: with PET characters for 16 KB and with colour graphics for 64 KB.\n\nCode: Proky"
+  },
+  "images": {
+    "ss": "images/32/3208108a7d79d6c41813401d0955420bc0623455.png",
+    "sstitle": "images/4f/4fc87507e1efb1973041c9bb9e1d4398a5c3da1c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

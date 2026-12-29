@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9def9c688d261cfdcf79c407b9343406c069d1c2",
+  "md5": "9f9e8a61538cf7b2b1d7bb0c0baa337c",
+  "crc32": "c9271aaf",
+  "size": 12320,
+  "format": "PRG",
+  "files": [
+    "Gwnn (1987)(Mastertronic).prg"
+  ],
+  "title": "Gwnn",
+  "year": "1987",
+  "publisher": "Mastertronic",
+  "developer": "Patrick Strassen",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Raumgleiter fliegt man über eine große Anlage, die von oben gezeigt wird, weicht Gegnern aus und erfüllt Aufträge. Der erste lautet, die Wissenschaftler zu retten.\n\nFür den C16 mit 16 KB, nur PAL. Vor der Veröffentlichung hieß das Spiel Challenger.\n\nCode: Patrick Strassen · Grafik: Captain Carnage",
+  "texts": {
+    "de": "Mit einem Raumgleiter fliegt man über eine große Anlage, die von oben gezeigt wird, weicht Gegnern aus und erfüllt Aufträge. Der erste lautet, die Wissenschaftler zu retten.\n\nFür den C16 mit 16 KB, nur PAL. Vor der Veröffentlichung hieß das Spiel Challenger.\n\nCode: Patrick Strassen · Grafik: Captain Carnage",
+    "en": "In a glider you fly over a large installation seen from above, avoid enemies and complete missions. The first one is to rescue the scientists.\n\nFor the C16 with 16 KB, PAL only. Before its release the game was called Challenger.\n\nCode: Patrick Strassen · Graphics: Captain Carnage"
+  },
+  "images": {
+    "ss": "images/e3/e3713bbba93b376057a68f297623317b2b24db78.png",
+    "sstitle": "images/58/588c51c8e76d1b20c254c8b5d75e6a83d0f48719.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

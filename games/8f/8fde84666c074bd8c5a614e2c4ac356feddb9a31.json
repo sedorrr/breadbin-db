@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8fde84666c074bd8c5a614e2c4ac356feddb9a31",
+  "md5": "fa3cd34fba4eda903ebec4f4ea450447",
+  "crc32": "055e21c3",
+  "size": 11774,
+  "format": "PRG",
+  "files": [
+    "pauper.io!.prg"
+  ],
+  "title": "Pauper.Io!",
+  "year": "2026",
+  "publisher": "Proky",
+  "developer": "Proky",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Gebietsspiel nach Art von Qix gegen Computergegner: Man umfährt freie Flächen, um sie zu besetzen, und kann den anderen Gebiet abnehmen. Ziel ist die ganze Fläche.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Proky",
+  "texts": {
+    "de": "Gebietsspiel nach Art von Qix gegen Computergegner: Man umfährt freie Flächen, um sie zu besetzen, und kann den anderen Gebiet abnehmen. Ziel ist die ganze Fläche.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nCode: Proky",
+    "en": "A territory game in the style of Qix against computer opponents: you circle open areas to claim them and can take land from the others. The goal is the entire area.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nCode: Proky"
+  },
+  "images": {
+    "ss": "images/0d/0dd1fd6d3b89224ab29f8f0d687b39596db44dec.png",
+    "sstitle": "images/b2/b29ae5fc979b568aef2738b0803338d5f5fc0c2e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

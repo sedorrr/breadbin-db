@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "79c20ea7fa93337a44f72f4529e22e36cfc1b24e",
+  "md5": "95778a46cf8b24aa660af23b62a857d9",
+  "crc32": "3b14f110",
+  "size": 12288,
+  "format": "PRG",
+  "files": [
+    "Video Meanies (1986)(Mastertronic).prg"
+  ],
+  "title": "Video Meanies",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Tony Kelly",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Man fliegt durch ein großes Höhlensystem aus vielen Bildschirmen, schießt auf umherschwirrende Wesen und sucht den Weg durch verzweigte Gänge.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auf manchen Fassungen heißt das Spiel Video Nasty. F1 startet.\n\nCode: Tony Kelly",
+  "texts": {
+    "de": "Man fliegt durch ein großes Höhlensystem aus vielen Bildschirmen, schießt auf umherschwirrende Wesen und sucht den Weg durch verzweigte Gänge.\n\nFür den C16 mit 16 KB, PAL und NTSC. Auf manchen Fassungen heißt das Spiel Video Nasty. F1 startet.\n\nCode: Tony Kelly",
+    "en": "You fly through a large cave system made up of many screens, shoot at creatures buzzing around and look for the way through branching passages.\n\nFor the C16 with 16 KB, PAL and NTSC. Some versions call the game Video Nasty. F1 starts.\n\nCode: Tony Kelly"
+  },
+  "images": {
+    "ss": "images/41/41a55fca0b536e7770082d0e5bef69f01efe9e6d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

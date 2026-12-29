@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e1f51ff5c251138e6f25088713f65f76a104142d",
+  "md5": "a4af2d6c87096b7ac480ad57cf0fabcb",
+  "crc32": "7ce2e2a0",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Adventures in Time (2010-04-22)(Assassins)(HU)(en)(FW).d64"
+  ],
+  "title": "Adventures in Time",
+  "year": "2010",
+  "publisher": "Assassins",
+  "developer": "KiCHY, Luca (FIRE)",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Bei einem Spaziergang verläuft sich der Held im Wald, findet in alten Ruinen eine Zeitmaschine und drückt den roten Knopf. Danach führt der Weg durch Räume aus verschiedenen Epochen, vorbei an Gegnern und Fallen. Die Vorgeschichte wird in Bildern mit Sprechblasen erzählt.\n\nDiskettenspiel für PAL und NTSC, gesteuert mit Joystick in Anschluss 1 oder Pfeiltasten und Leertaste. Mit M wechselt man zwischen Musik und Geräuschen.\n\nCode und Grafik: KiCHY · Musik: Luca",
+  "texts": {
+    "de": "Bei einem Spaziergang verläuft sich der Held im Wald, findet in alten Ruinen eine Zeitmaschine und drückt den roten Knopf. Danach führt der Weg durch Räume aus verschiedenen Epochen, vorbei an Gegnern und Fallen. Die Vorgeschichte wird in Bildern mit Sprechblasen erzählt.\n\nDiskettenspiel für PAL und NTSC, gesteuert mit Joystick in Anschluss 1 oder Pfeiltasten und Leertaste. Mit M wechselt man zwischen Musik und Geräuschen.\n\nCode und Grafik: KiCHY · Musik: Luca",
+    "en": "Out for a walk, the hero gets lost in the forest, finds a time machine in some old ruins and presses the red button. The journey then leads through rooms from different ages, past enemies and traps. The background story is told in pictures with speech bubbles.\n\nDisk game for PAL and NTSC, controlled with a joystick in port 1 or the arrow keys and space bar. M switches the sound between music and effects.\n\nCode and graphics: KiCHY · Music: Luca"
+  },
+  "images": {
+    "ss": "images/df/dfba57249504916b0f7abf5eec2cde046fc4099a.png",
+    "sstitle": "images/9a/9acaed858af48e6ef415a9fd35b237eae9a5590f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

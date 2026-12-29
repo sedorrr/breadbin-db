@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c27f25b818df9d83fe3cfe3eaedfbc0400bcc44d",
+  "md5": "d5dea8bb2377dfc04303a1ce2a21c777",
+  "crc32": "6e745958",
+  "size": 3490,
+  "format": "PRG",
+  "files": [
+    "Ausweichmanoewer (1987-10)(Compute Mit)(DE).prg"
+  ],
+  "title": "Ausweichmanöver",
+  "year": "1987",
+  "publisher": "Tronic-Verlag",
+  "developer": "Tiger-Soft",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Man weicht mit einem Raumschiff möglichst lange den gegnerischen Schiffen aus, die von oben ins Bild kommen. G lenkt nach links, H nach rechts. Breite des Spielfelds und Geschwindigkeit sind wählbar.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Deutsche Texte.\n\nCode: Tiger-Soft",
+  "texts": {
+    "de": "Man weicht mit einem Raumschiff möglichst lange den gegnerischen Schiffen aus, die von oben ins Bild kommen. G lenkt nach links, H nach rechts. Breite des Spielfelds und Geschwindigkeit sind wählbar.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Compute mit“. Deutsche Texte.\n\nCode: Tiger-Soft",
+    "en": "You dodge enemy ships coming down the screen for as long as you can. G steers left, H steers right. The width of the field and the speed can be chosen.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the German magazine “Compute mit”. Text in German.\n\nCode: Tiger-Soft"
+  },
+  "images": {
+    "ss": "images/87/87efefb7d684c8ef5ccf8ede4082d10cd65cc7fa.png",
+    "sstitle": "images/55/5573dab14f803bdf418b94d14420ab7ef2b06c56.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

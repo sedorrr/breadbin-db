@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "f43d01268fc5415953d26a33bf73d1334ed55359",
+  "md5": "60369acf3b2a3a9e35a1345bdf5743bb",
+  "crc32": "30def827",
+  "size": 875,
+  "format": "PRG",
+  "files": [
+    "bolygovadaszat.prg"
+  ],
+  "title": "Bolygóvadászat",
+  "year": "1987",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ratespiel im Weltraum: Auf einem Feld von 100 × 100 Punkten ist ein Planet versteckt. Man gibt Koordinaten ein und nähert sich mit den Hinweisen dem Ziel.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm mit ungarischen Texten; der Titel bedeutet Planetenjagd.",
+  "texts": {
+    "de": "Ratespiel im Weltraum: Auf einem Feld von 100 × 100 Punkten ist ein Planet versteckt. Man gibt Koordinaten ein und nähert sich mit den Hinweisen dem Ziel.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm mit ungarischen Texten; der Titel bedeutet Planetenjagd.",
+    "en": "A guessing game in space: a planet is hidden on a field of 100 × 100 points. You enter coordinates and use the hints to close in on the target.\n\nFor the C16 with 16 KB, PAL and NTSC. A BASIC program with Hungarian text; the title means planet hunting."
+  },
+  "images": {
+    "ss": "images/fe/fe39c4f3812631f9c905ed9737ae5e64a7107a0e.png",
+    "sstitle": "images/26/262420468edccf4e739350c638899f73448fbb9d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

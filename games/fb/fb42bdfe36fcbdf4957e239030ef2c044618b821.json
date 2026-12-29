@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "fb42bdfe36fcbdf4957e239030ef2c044618b821",
+  "md5": "5a2b58a3cc8789d93ac7d00c75a83443",
+  "crc32": "19b95c36",
+  "size": 39121,
+  "format": "PRG",
+  "files": [
+    "Revs (1988)(Pigmy)[p].prg"
+  ],
+  "title": "Revs",
+  "year": "1988",
+  "publisher": "Pigmy",
+  "developer": "Pigmy; Original: Geoff Crammond (Acornsoft)",
+  "genres": [
+    "Rennen",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Simulation eines Formel-3-Wagens aus der Sicht des Fahrers. Man stellt die Flügel ein, trainiert, fährt eine Zeit für den Startplatz und danach das Rennen in Silverstone oder Brands Hatch.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Gesteuert wird mit der Tastatur; die Belegung wird vor dem Start angezeigt.\n\nUmsetzung: Pigmy",
+  "texts": {
+    "de": "Simulation eines Formel-3-Wagens aus der Sicht des Fahrers. Man stellt die Flügel ein, trainiert, fährt eine Zeit für den Startplatz und danach das Rennen in Silverstone oder Brands Hatch.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Gesteuert wird mit der Tastatur; die Belegung wird vor dem Start angezeigt.\n\nUmsetzung: Pigmy",
+    "en": "A simulation of a Formula 3 car seen from the driver's seat. You set the wings, practise, qualify for a grid position and then race at Silverstone or Brands Hatch.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Played with the keyboard; the keys are listed before the start.\n\nConversion: Pigmy"
+  },
+  "images": {
+    "sstitle": "images/3c/3c2ee3bf34229e4b7519376819e9194e0c89dbe9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

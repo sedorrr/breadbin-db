@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b954faf2ce24ec8763188385cc575beab07e431e",
+  "md5": "9fd981deb5ddd8a3a268522df6ce6d3a",
+  "crc32": "dae7f488",
+  "size": 21072,
+  "format": "PRG",
+  "files": [
+    "encounter.prg"
+  ],
+  "title": "Encounter!",
+  "year": "2021",
+  "publisher": "Ulysses777",
+  "developer": "Ulysses777 (Umsetzung); Original: Paul Woakes",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Schnelles 3D-Schießspiel aus der Ich-Sicht: Auf einer Ebene voller Säulen kämpft man gegen Untertassen und anfliegende Drohnen, das Radar zeigt ihre Richtung. Schüsse prallen von den Säulen ab, die auch als Deckung dienen. Nach jeder Welle fliegt man durch ein Tor voller Hindernisse zur nächsten Ebene.\n\nUmsetzung des C64-Spiels für den Plus/4 mit 64 KB, für PAL und NTSC.",
+  "texts": {
+    "de": "Schnelles 3D-Schießspiel aus der Ich-Sicht: Auf einer Ebene voller Säulen kämpft man gegen Untertassen und anfliegende Drohnen, das Radar zeigt ihre Richtung. Schüsse prallen von den Säulen ab, die auch als Deckung dienen. Nach jeder Welle fliegt man durch ein Tor voller Hindernisse zur nächsten Ebene.\n\nUmsetzung des C64-Spiels für den Plus/4 mit 64 KB, für PAL und NTSC.",
+    "en": "A fast first-person 3D shooter: on a plain full of pillars you fight saucers and incoming drones, with a radar showing their direction. Shots bounce off the pillars, which also serve as cover. After each wave you fly through a gate full of obstacles to the next plain.\n\nConversion of the C64 game for the Plus/4 with 64 KB, for PAL and NTSC."
+  },
+  "images": {
+    "ss": "images/d0/d0085ff1c97b7f712e3e51104c80b8473d967d78.png",
+    "sstitle": "images/fb/fbbcd19a3c8cfbaca4eee5330b123bd4efd91534.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "764344c7d3edb3a915a9f745a3fbfd10c6c87d82",
+  "md5": "6cd21554aafc10dddeec6a953394742f",
+  "crc32": "e19a28c6",
+  "size": 24682,
+  "format": "PRG",
+  "files": [
+    "Yie Ar Kung Fu (1986)(Imagine Software)[cr CMS].prg"
+  ],
+  "title": "Yie Ar Kung-Fu",
+  "year": "1986",
+  "publisher": "Imagine Software",
+  "developer": "Imagine Software",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Kampfsportspiel nach dem Automaten von Konami: Oolong tritt nacheinander gegen Gegner mit eigenen Waffen und Techniken an, zuerst gegen den schwergewichtigen Buchu. Schläge und Tritte wählt man über Joystickrichtung und Feuer, zwei Balken zeigen die verbliebene Kraft.\n\nFür PAL und NTSC. Die Datei ist eine Fassung der Gruppe CMS (Crazyman Software) von 1987.",
+  "texts": {
+    "de": "Kampfsportspiel nach dem Automaten von Konami: Oolong tritt nacheinander gegen Gegner mit eigenen Waffen und Techniken an, zuerst gegen den schwergewichtigen Buchu. Schläge und Tritte wählt man über Joystickrichtung und Feuer, zwei Balken zeigen die verbliebene Kraft.\n\nFür PAL und NTSC. Die Datei ist eine Fassung der Gruppe CMS (Crazyman Software) von 1987.",
+    "en": "Martial arts game based on the Konami arcade machine: Oolong faces one opponent after another, each with weapons and techniques of their own, beginning with the heavyweight Buchu. Punches and kicks are chosen by joystick direction and fire, and two bars show the remaining strength.\n\nFor PAL and NTSC. The file is a version by the group CMS (Crazyman Software) from 1987."
+  },
+  "images": {
+    "ss": "images/df/df64bfe4d7ce929ef967897f548ef2f1214141ae.png",
+    "sstitle": "images/5e/5e969e10285e3d40b808e85a8522585376766320.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

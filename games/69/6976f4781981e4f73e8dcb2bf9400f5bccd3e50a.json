@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6976f4781981e4f73e8dcb2bf9400f5bccd3e50a",
+  "md5": "cb1c1f5e012a97c37aea69bc466e7a60",
+  "crc32": "aaf0832d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "petsrescue.d64"
+  ],
+  "title": "Pets Rescue",
+  "year": "2018",
+  "publisher": "Psytronik Software",
+  "developer": "Plus/4 All Stars (Mad)",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Jump 'n' Run mit seitlich scrollenden Leveln: Man läuft und springt durch verschiedene Landschaften, sammelt Gegenstände, springt auf Gegner und befreit gefangene Tiere. Die Welten reichen vom Wald über eine Burg und eine Unterwasserwelt bis nach Ägypten und in den Weltraum.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC, eine Diskette für 1541 oder 1551. Dies ist die Freeware-Fassung; die Verkaufsfassung von Psytronik weicht deutlich ab.\n\nCode: Mad · Grafik: Luca, KiCHY · Musik: 5tarbuck",
+  "texts": {
+    "de": "Jump 'n' Run mit seitlich scrollenden Leveln: Man läuft und springt durch verschiedene Landschaften, sammelt Gegenstände, springt auf Gegner und befreit gefangene Tiere. Die Welten reichen vom Wald über eine Burg und eine Unterwasserwelt bis nach Ägypten und in den Weltraum.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC, eine Diskette für 1541 oder 1551. Dies ist die Freeware-Fassung; die Verkaufsfassung von Psytronik weicht deutlich ab.\n\nCode: Mad · Grafik: Luca, KiCHY · Musik: 5tarbuck",
+    "en": "A side-scrolling platform game: you run and jump through various landscapes, collect items, jump on enemies and free captured animals. The worlds range from a forest, a castle and an underwater world to Egypt and outer space.\n\nFor the Plus/4 with 64 KB, PAL and NTSC, one disk for the 1541 or 1551. This is the freeware version; the version sold by Psytronik differs considerably.\n\nCode: Mad · Graphics: Luca, KiCHY · Music: 5tarbuck"
+  },
+  "images": {
+    "ss": "images/b8/b85fef3ca9f2a9ab61f95b50a8a164c813189fba.png",
+    "sstitle": "images/fb/fbd1e7095dadfa79b4df6079d9f4af47f9d86631.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

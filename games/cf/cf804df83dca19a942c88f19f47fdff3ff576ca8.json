@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "cf804df83dca19a942c88f19f47fdff3ff576ca8",
+  "md5": "404614f2554afdf74b3a9bc0ec748265",
+  "crc32": "13b646f3",
+  "size": 52959,
+  "format": "PRG",
+  "files": [
+    "Total Eclipse 2 (1991)(Terrorists)[p].prg"
+  ],
+  "title": "Total Eclipse II",
+  "year": "1991",
+  "publisher": "Terrorists",
+  "developer": "Tarzan (Umsetzung)",
+  "genres": [
+    "Abenteuer",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Fortsetzung von Total Eclipse mit dreidimensionaler Flächengrafik: Man geht aus der Ich-Sicht durch ägyptische Räume, öffnet sich durch Schüsse und Berührungen neue Wege und löst Rätsel.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Tarzan · Grafik: Coby, TMT, Rachy",
+  "texts": {
+    "de": "Fortsetzung von Total Eclipse mit dreidimensionaler Flächengrafik: Man geht aus der Ich-Sicht durch ägyptische Räume, öffnet sich durch Schüsse und Berührungen neue Wege und löst Rätsel.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL.\n\nUmsetzung: Tarzan · Grafik: Coby, TMT, Rachy",
+    "en": "The sequel to Total Eclipse with solid 3D graphics: you walk through Egyptian rooms in first-person view, open new paths by shooting and touching things and solve puzzles.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only.\n\nConversion: Tarzan · Graphics: Coby, TMT, Rachy"
+  },
+  "images": {
+    "ss": "images/e9/e9f5c63bd96a9c8394d6076196f532c0f5207e39.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

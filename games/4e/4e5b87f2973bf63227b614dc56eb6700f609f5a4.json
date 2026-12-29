@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4e5b87f2973bf63227b614dc56eb6700f609f5a4",
+  "md5": "330efeeeebd194d2e654ae92b7f5192a",
+  "crc32": "4789a5ec",
+  "size": 155286,
+  "format": "TAP",
+  "files": [
+    "Suicide Run (1985)(J.P. Shay).tap"
+  ],
+  "title": "Suicide Run",
+  "year": "1985",
+  "publisher": "Solar Software",
+  "developer": "John P. Shay",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Man fliegt durch eine seitlich scrollende Höhlenlandschaft, schießt auf Raketen und wirft Bomben auf Tanks, um neuen Treibstoff zu bekommen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Erschien zuerst als Scrambler für den VC-20.\n\nCode: John P. Shay",
+  "texts": {
+    "de": "Man fliegt durch eine seitlich scrollende Höhlenlandschaft, schießt auf Raketen und wirft Bomben auf Tanks, um neuen Treibstoff zu bekommen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Erschien zuerst als Scrambler für den VC-20.\n\nCode: John P. Shay",
+    "en": "You fly through a side-scrolling cave landscape, shoot at rockets and bomb tanks to gain more fuel.\n\nFor the C16 with 16 KB, PAL and NTSC. First released as Scrambler for the VIC-20.\n\nCode: John P. Shay"
+  },
+  "images": {
+    "ss": "images/a3/a35bb358fd7bcc9b66dcc6dcbfcfb084e8b7d1ea.png",
+    "sstitle": "images/6b/6b77c0b9feab9285fced98904147d36642a99071.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

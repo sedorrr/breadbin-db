@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "97b859281ac302ce615a0bff8b0ac1c44e23bcbc",
+  "md5": "eec2e3cb0bf4501fecc83600c2d06b54",
+  "crc32": "3017a5a7",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "the_lands_of_zador.d64"
+  ],
+  "title": "The Lands of Zador",
+  "year": "2016",
+  "publisher": "Bauknecht",
+  "developer": "Mad",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Jump 'n' Run in einer Fantasiewelt: Kate soll den letzten bekannten Zauberstein der Alten von Zador holen. Sie läuft und springt durch scrollende Level, weicht Fallen aus, bekämpft Gegner und sucht Gegenstände, die den weiteren Weg öffnen.\n\nNachfolger von „Majesty of Sprites“, für PAL-Geräte mit 64 KB, eine Diskette. Eine Verkaufsfassung erschien bei Psytronik Software.\n\nCode: Mad · Musik: Luca, 5tarbuck · Bild im Vorspann: Helge Vogt",
+  "texts": {
+    "de": "Jump 'n' Run in einer Fantasiewelt: Kate soll den letzten bekannten Zauberstein der Alten von Zador holen. Sie läuft und springt durch scrollende Level, weicht Fallen aus, bekämpft Gegner und sucht Gegenstände, die den weiteren Weg öffnen.\n\nNachfolger von „Majesty of Sprites“, für PAL-Geräte mit 64 KB, eine Diskette. Eine Verkaufsfassung erschien bei Psytronik Software.\n\nCode: Mad · Musik: Luca, 5tarbuck · Bild im Vorspann: Helge Vogt",
+    "en": "A platform game in a fantasy world: Kate is to fetch the last known spellstone of the ancients of Zador. She runs and jumps through scrolling levels, avoids traps, fights enemies and looks for items that open the way ahead.\n\nSequel to \"Majesty of Sprites\", for PAL machines with 64 KB, one disk. A commercial version was released by Psytronik Software.\n\nCode: Mad · Music: Luca, 5tarbuck · Intro picture: Helge Vogt"
+  },
+  "images": {
+    "ss": "images/bc/bc95ff734e4d90b8293deebdcb3192a1aaf4e02e.png",
+    "sstitle": "images/f0/f0e71c0caf7279f9a3644db5557c172f3e8b49b6.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

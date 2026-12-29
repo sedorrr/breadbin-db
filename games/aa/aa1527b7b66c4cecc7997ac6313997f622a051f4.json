@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "aa1527b7b66c4cecc7997ac6313997f622a051f4",
+  "md5": "910405b8114405880e2437b4cdaddfdb",
+  "crc32": "0b575907",
+  "size": 42369,
+  "format": "PRG",
+  "files": [
+    "Nathrium Chlorid (1989)(FYC)(PD).prg"
+  ],
+  "title": "Nathrium Chlorid",
+  "year": "1991",
+  "publisher": "Fine Young Cannibals",
+  "developer": "Ratt, ATX",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Es ist Weihnachtsabend, und im Straßennetz der Stadt ist der Strom an vielen Stellen unterbrochen. Man läuft unter der Leitung entlang und repariert die Schäden, bevor der Notstrom zu Ende geht. Zwei Schwierigkeitsgrade.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Englische und ungarische Texte.\n\nCode: Ratt, ATX · Grafik: Jeva",
+  "texts": {
+    "de": "Es ist Weihnachtsabend, und im Straßennetz der Stadt ist der Strom an vielen Stellen unterbrochen. Man läuft unter der Leitung entlang und repariert die Schäden, bevor der Notstrom zu Ende geht. Zwei Schwierigkeitsgrade.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Englische und ungarische Texte.\n\nCode: Ratt, ATX · Grafik: Jeva",
+    "en": "It is Christmas Eve and the city's street power line has broken in many places. You run along beneath it and repair the damage before the emergency power runs out. There are two difficulty levels.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in English and Hungarian.\n\nCode: Ratt, ATX · Graphics: Jeva"
+  },
+  "images": {
+    "ss": "images/89/8930db0bff9f6749372bf6561f4ca483425dfb14.png",
+    "sstitle": "images/fa/fa7c9a78eb02c0bd1ed1b9a27894ef836f1e4a4d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d7c9a82066e60d45ddcf9ad54548f0177db4fc18",
+  "md5": "eb0c08ef30bbac43efd599661296af05",
+  "crc32": "3954e852",
+  "size": 16415,
+  "format": "PRG",
+  "files": [
+    "Go Ahead! (1994-05-30)(Gentlemen Software)(PD).prg"
+  ],
+  "title": "Go Ahead!",
+  "year": "1994",
+  "publisher": "Gentlemen Software",
+  "developer": "Murphy",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Schiebespiel nach Art von Sokoban: Mit einer Kugel schiebt man die übrigen Kugeln durch enge Gänge an ihre Plätze, ehe die Zeit abläuft. Zu jeder Stufe gehört ein Code.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Neufassung des C64-Spiels Muzzy Zoophyte.\n\nCode: Murphy · Musik: SLD",
+  "texts": {
+    "de": "Schiebespiel nach Art von Sokoban: Mit einer Kugel schiebt man die übrigen Kugeln durch enge Gänge an ihre Plätze, ehe die Zeit abläuft. Zu jeder Stufe gehört ein Code.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Neufassung des C64-Spiels Muzzy Zoophyte.\n\nCode: Murphy · Musik: SLD",
+    "en": "A pushing game in the style of Sokoban: with one ball you push the others through narrow passages to their places before time runs out. Each level has its own code.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. A remake of the C64 game Muzzy Zoophyte.\n\nCode: Murphy · Music: SLD"
+  },
+  "images": {
+    "ss": "images/66/66ae172f366df1ef76bc86669185949e633d2875.png",
+    "sstitle": "images/64/64da46766b7553e4b269cb9f955a2fb1501ef9fe.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

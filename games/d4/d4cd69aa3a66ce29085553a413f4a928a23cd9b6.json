@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d4cd69aa3a66ce29085553a413f4a928a23cd9b6",
+  "md5": "1c6d444f0b608dec87f0b4db00d90cde",
+  "crc32": "901f9cb0",
+  "size": 9559,
+  "format": "PRG",
+  "files": [
+    "Kikstart - Off-Road Simulator (1986)(Mastertronic).prg"
+  ],
+  "title": "Kikstart",
+  "year": "1986",
+  "publisher": "Mastertronic",
+  "developer": "Mr. Chip Software (Shaun Southern)",
+  "genres": [
+    "Rennen",
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Motorrad-Trial auf seitlich scrollenden Strecken mit Rampen, Hügeln und geparkten Fahrzeugen, über die man springen muss. Tempo und Sprungweite müssen zu jedem Hindernis passen, sonst stürzt der Fahrer; die Zeit läuft mit, und die Zahl der Motorräder ist begrenzt.\n\nFür den C16 mit 16 KB, PAL-Geräte. Unter den Dateien sind Fassungen auf Kassette und als Programmdatei.\n\nCode: Shaun Southern · Zusätzliche Grafik: Andrew Morris",
+  "texts": {
+    "de": "Motorrad-Trial auf seitlich scrollenden Strecken mit Rampen, Hügeln und geparkten Fahrzeugen, über die man springen muss. Tempo und Sprungweite müssen zu jedem Hindernis passen, sonst stürzt der Fahrer; die Zeit läuft mit, und die Zahl der Motorräder ist begrenzt.\n\nFür den C16 mit 16 KB, PAL-Geräte. Unter den Dateien sind Fassungen auf Kassette und als Programmdatei.\n\nCode: Shaun Southern · Zusätzliche Grafik: Andrew Morris",
+    "en": "Motorcycle trials on side-scrolling courses with ramps, hills and parked vehicles to jump over. Speed and jump length have to suit each obstacle, otherwise the rider falls; the clock is running, and the number of motorcycles is limited.\n\nFor the C16 with 16 KB, PAL machines. The files include cassette versions and program files.\n\nCode: Shaun Southern · Additional graphics: Andrew Morris"
+  },
+  "images": {
+    "ss": "images/6e/6e14aca6b711cec640ad475236e028419725fd3b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2e32f3bdd2e47b4927ad5976870148269f332349",
+  "md5": "064331b896b9834fd4f6a460e09a7f4e",
+  "crc32": "3f484494",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "simple_soccer.d64"
+  ],
+  "title": "Simple Soccer",
+  "year": "2026",
+  "publisher": "q4z1",
+  "developer": "q4z1",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Fußball aus der Vogelperspektive nach dem Vorbild von Sensible Soccer. 40 Nationalmannschaften stehen zur Wahl; gespielt wird ein einzelnes Spiel, eine Liga oder ein Training, allein oder zu zweit.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC, eine Diskette.\n\nCode: q4z1 · Musik: David Whittaker",
+  "texts": {
+    "de": "Fußball aus der Vogelperspektive nach dem Vorbild von Sensible Soccer. 40 Nationalmannschaften stehen zur Wahl; gespielt wird ein einzelnes Spiel, eine Liga oder ein Training, allein oder zu zweit.\n\nFür den Plus/4 mit 64 KB, PAL und NTSC, eine Diskette.\n\nCode: q4z1 · Musik: David Whittaker",
+    "en": "Football seen from above, modelled on Sensible Soccer. There are 40 national teams to choose from; you play a single match, a league or a training session, alone or with a second player.\n\nFor the Plus/4 with 64 KB, PAL and NTSC, one disk.\n\nCode: q4z1 · Music: David Whittaker"
+  },
+  "images": {
+    "ss": "images/5e/5e307944d86781ea3008dc373be9c4012d04103c.png",
+    "sstitle": "images/6f/6fe4b4856edfac91636d250525c322cb9534a6a5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

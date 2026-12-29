@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d83838cfba7cb1645ef19b0e6a0033bcdef75894",
+  "md5": "dd2b54642a6a64c220f0800aca722180",
+  "crc32": "0c10f70c",
+  "size": 5980,
+  "format": "PRG",
+  "files": [
+    "poker_patience.prg"
+  ],
+  "title": "Poker Patience",
+  "year": "2026",
+  "developer": "Fishhack",
+  "genres": [
+    "Kartenspiele",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Patience mit Pokerblättern: 25 gezogene Karten werden nacheinander auf ein Feld aus fünf mal fünf Plätzen gelegt. Gewertet werden die Pokerblätter aller Reihen und Spalten; ab 60 Punkten gilt die Partie als gewonnen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Die Regeln stammen aus dem Buch „Easy-to-do Entertainments“ von R. M. Abraham (1933).\n\nCode: Fishhack",
+  "texts": {
+    "de": "Patience mit Pokerblättern: 25 gezogene Karten werden nacheinander auf ein Feld aus fünf mal fünf Plätzen gelegt. Gewertet werden die Pokerblätter aller Reihen und Spalten; ab 60 Punkten gilt die Partie als gewonnen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Die Regeln stammen aus dem Buch „Easy-to-do Entertainments“ von R. M. Abraham (1933).\n\nCode: Fishhack",
+    "en": "A patience game with poker hands: 25 drawn cards are placed one after another on a five by five grid. The poker hands in all rows and columns are scored; 60 points or more count as a win.\n\nFor the C16 with 16 KB, PAL and NTSC. The rules come from the book “Easy-to-do Entertainments” by R. M. Abraham (1933).\n\nCode: Fishhack"
+  },
+  "images": {
+    "ss": "images/2c/2c0178e831bace6dc37899d23ef6c79ded60f960.png",
+    "sstitle": "images/cd/cde7161870917a9659cfd5c2d4bb4ef47094971b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

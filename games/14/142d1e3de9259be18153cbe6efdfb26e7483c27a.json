@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "142d1e3de9259be18153cbe6efdfb26e7483c27a",
+  "md5": "26fc1cab0c2164a9d55245cc1651361f",
+  "crc32": "4a5cddc7",
+  "size": 11265,
+  "format": "PRG",
+  "files": [
+    "Trans Logic 2 (2008-10-12)(Assassin).prg"
+  ],
+  "title": "Trans Logic 2",
+  "year": "2008",
+  "publisher": "Assassins",
+  "developer": "Skoro",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Links liegt ein Feld aus farbigen Steinen, rechts das Muster, das entstehen soll. Man verschiebt ganze Zeilen und Spalten, bis beide übereinstimmen; Zeit und Leben sind begrenzt.\n\nFür den C16 mit 16 KB, nur PAL. Mit SID-Unterstützung.\n\nCode: Skoro · Musik: SLD",
+  "texts": {
+    "de": "Links liegt ein Feld aus farbigen Steinen, rechts das Muster, das entstehen soll. Man verschiebt ganze Zeilen und Spalten, bis beide übereinstimmen; Zeit und Leben sind begrenzt.\n\nFür den C16 mit 16 KB, nur PAL. Mit SID-Unterstützung.\n\nCode: Skoro · Musik: SLD",
+    "en": "On the left is a board of coloured tiles, on the right the pattern to be made. You slide whole rows and columns until the two match; time and lives are limited.\n\nFor the C16 with 16 KB, PAL only. With SID support.\n\nCode: Skoro · Music: SLD"
+  },
+  "images": {
+    "ss": "images/32/3271fd93d0bf001550dc8342813113d2f27b7058.png",
+    "sstitle": "images/a4/a4403423344f7c6a237a8b1b3571b82606ce21ee.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

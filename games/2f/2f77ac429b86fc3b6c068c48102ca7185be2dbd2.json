@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2f77ac429b86fc3b6c068c48102ca7185be2dbd2",
+  "md5": "723565eb47a2d01c511c54b7fcd34da7",
+  "crc32": "15f349b4",
+  "size": 5751,
+  "format": "PRG",
+  "files": [
+    "Android Nim (1984)(CBM)(US).prg"
+  ],
+  "title": "Android Nim",
+  "year": "1984",
+  "publisher": "Commodore",
+  "developer": "Pete Gerrard; Original: Don Dennis",
+  "genres": [
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Das Streichholzspiel Nim mit kleinen Androiden: In drei Reihen stehen Roboter, von denen man abwechselnd mit dem Computer beliebig viele aus einer Reihe abschießt. Wer den letzten erwischt, gewinnt.\n\nFür den C16 mit 16 KB, PAL und NTSC. Ursprünglich für den Commodore PET.\n\nUmsetzung: Pete Gerrard",
+  "texts": {
+    "de": "Das Streichholzspiel Nim mit kleinen Androiden: In drei Reihen stehen Roboter, von denen man abwechselnd mit dem Computer beliebig viele aus einer Reihe abschießt. Wer den letzten erwischt, gewinnt.\n\nFür den C16 mit 16 KB, PAL und NTSC. Ursprünglich für den Commodore PET.\n\nUmsetzung: Pete Gerrard",
+    "en": "The matchstick game Nim with little androids: robots stand in three rows, and you take turns with the computer to remove any number from one row. Whoever gets the last one wins.\n\nFor the C16 with 16 KB, PAL and NTSC. Originally for the Commodore PET.\n\nConversion: Pete Gerrard"
+  },
+  "images": {
+    "ss": "images/bb/bb327d02c62a4b30541842a33cfaf8f08df4027f.png",
+    "sstitle": "images/21/2124bcecb3ad9973130da4f92b88695e3ca06c0b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

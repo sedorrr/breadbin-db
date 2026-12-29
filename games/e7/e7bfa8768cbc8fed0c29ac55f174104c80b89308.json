@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "e7bfa8768cbc8fed0c29ac55f174104c80b89308",
+  "md5": "6f8e470f9a5dd034ae64b41bd27517d3",
+  "crc32": "b2791735",
+  "size": 12290,
+  "format": "PRG",
+  "files": [
+    "Chip Factory, The (1985)(Audiogenic).prg"
+  ],
+  "title": "The Chip Factory",
+  "year": "1985",
+  "publisher": "Audiogenic",
+  "developer": "Supersoft",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1-2",
+  "synopsis": "In einer Chipfabrik läuft Charlie über Stege und Leitern und setzt Computerchips zusammen. Käfer versuchen, ihn daran zu hindern; ein Spray macht ihn für kurze Zeit unverwundbar. Eingesammelte Buchstaben des Wortes CHIP bringen Zusatzpunkte.\n\nFür den C16 mit 16 KB, nur PAL. Drei Level nach dem Vorbild von Burger Time.",
+  "texts": {
+    "de": "In einer Chipfabrik läuft Charlie über Stege und Leitern und setzt Computerchips zusammen. Käfer versuchen, ihn daran zu hindern; ein Spray macht ihn für kurze Zeit unverwundbar. Eingesammelte Buchstaben des Wortes CHIP bringen Zusatzpunkte.\n\nFür den C16 mit 16 KB, nur PAL. Drei Level nach dem Vorbild von Burger Time.",
+    "en": "In a chip factory Charlie runs along walkways and ladders and assembles computer chips. Bugs try to stop him; a spray makes him invulnerable for a short time. Collecting the letters of the word CHIP gives bonus points.\n\nFor the C16 with 16 KB, PAL only. Three levels modelled on Burger Time."
+  },
+  "images": {
+    "ss": "images/1d/1d2bd7c502240a56765e89e2adc2617259b26233.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

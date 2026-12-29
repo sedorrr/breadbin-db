@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e61ee33cc9158251c5a22d6bed275e26e0d99b79",
+  "md5": "31f334fa4259acdea704cd9a368eb9c5",
+  "crc32": "37b092d1",
+  "size": 7240,
+  "format": "PRG",
+  "files": [
+    "the_tower_of_evil_2.prg"
+  ],
+  "title": "The Tower of Evil 2",
+  "year": "2026",
+  "publisher": "Sleepwalkers",
+  "developer": "Obscure",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1-2",
+  "synopsis": "Andros soll noch einmal die entführte Prinzessin Diana befreien. In einer Burg mit acht Stockwerken und 128 Räumen sucht man Schlüssel, bringt sieben Goldhaufen in die Truhe im ersten Stock und wehrt Wachen mit magischen Blitzen ab. Diana wartet im achten Stock.\n\nFür den C16 mit 16 KB, PAL und NTSC. Drei Schwierigkeitsgrade; zu zweit abwechselnd.\n\nCode: Obscure",
+  "texts": {
+    "de": "Andros soll noch einmal die entführte Prinzessin Diana befreien. In einer Burg mit acht Stockwerken und 128 Räumen sucht man Schlüssel, bringt sieben Goldhaufen in die Truhe im ersten Stock und wehrt Wachen mit magischen Blitzen ab. Diana wartet im achten Stock.\n\nFür den C16 mit 16 KB, PAL und NTSC. Drei Schwierigkeitsgrade; zu zweit abwechselnd.\n\nCode: Obscure",
+    "en": "Andros has to free the kidnapped Princess Diana once more. In a castle with eight floors and 128 rooms you look for keys, bring seven piles of gold to the chest on the first floor and fend off guards with magical bolts. Diana is waiting on the eighth floor.\n\nFor the C16 with 16 KB, PAL and NTSC. Three difficulty levels; two players take turns.\n\nCode: Obscure"
+  },
+  "images": {
+    "ss": "images/7c/7c6c25f23a808e9b2cab136d3b21c3c6768049bc.png",
+    "sstitle": "images/b0/b09cd563f457d4c49f8e456d4030cdf023db2c46.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

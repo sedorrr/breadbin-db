@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9e0e6a806b47c0e0a1af5c6a11f1cbdc96819398",
+  "md5": "07d9f24a94e3098a4bc13da5cc2df76a",
+  "crc32": "71a6c3b1",
+  "size": 175531,
+  "format": "D64",
+  "files": [
+    "moreduck.d64"
+  ],
+  "title": "MoreDuck",
+  "year": "2026",
+  "publisher": "Schuebue",
+  "developer": "Schuebue",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Schießbude nach Art von Moorhuhn: Mit dem Fadenkreuz zielt man auf Enten, die durch eine Landschaft fliegen, und sammelt in der verfügbaren Zeit möglichst viele Treffer.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette.\n\nCode: Schuebue",
+  "texts": {
+    "de": "Schießbude nach Art von Moorhuhn: Mit dem Fadenkreuz zielt man auf Enten, die durch eine Landschaft fliegen, und sammelt in der verfügbaren Zeit möglichst viele Treffer.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette.\n\nCode: Schuebue",
+    "en": "A shooting gallery in the style of Crazy Chicken: with a crosshair you aim at ducks flying through a landscape and score as many hits as possible in the time available.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only.\n\nCode: Schuebue"
+  },
+  "images": {
+    "ss": "images/bc/bcbf490f69b3c83c969d085d49b4a3fc70d6478c.png",
+    "sstitle": "images/d4/d4be35aafa6e919ab157c68072697ab92a770238.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

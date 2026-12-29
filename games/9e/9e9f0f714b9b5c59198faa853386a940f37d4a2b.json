@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9e9f0f714b9b5c59198faa853386a940f37d4a2b",
+  "md5": "81497c22e4ea889a302a6e01760f356e",
+  "crc32": "f880b4ba",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Blitz 16 (1985)(CBM).prg"
+  ],
+  "title": "Blitz 16",
+  "year": "1984",
+  "publisher": "Commodore",
+  "developer": "Simon Taylor",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Dem eigenen Flugzeug geht der Treibstoff aus. Mit jedem Überflug sinkt es tiefer, und man muss die Hochhäuser der Stadt mit Bomben abtragen, um landen zu können. Es fällt immer nur eine Bombe.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm, gesteuert mit der Leertaste.\n\nCode: Simon Taylor",
+  "texts": {
+    "de": "Dem eigenen Flugzeug geht der Treibstoff aus. Mit jedem Überflug sinkt es tiefer, und man muss die Hochhäuser der Stadt mit Bomben abtragen, um landen zu können. Es fällt immer nur eine Bombe.\n\nFür den C16 mit 16 KB, PAL und NTSC. BASIC-Programm, gesteuert mit der Leertaste.\n\nCode: Simon Taylor",
+    "en": "Your plane is running out of fuel. It sinks lower with every pass, and you have to knock down the city's tower blocks with bombs in order to land. Only one bomb can fall at a time.\n\nFor the C16 with 16 KB, PAL and NTSC. A BASIC program, played with the space bar.\n\nCode: Simon Taylor"
+  },
+  "images": {
+    "ss": "images/b1/b1fe7f5a73058da07b85165874b3b97de95574cc.png",
+    "sstitle": "images/24/2481bdb0110704e451278f7f8d8000dd9e58e5b9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "1e02e933edfcfc87d42f9a6be5f18dddf98166c7",
+  "md5": "1afc97710a1e55c266064f6b652d6b68",
+  "crc32": "dc4ff452",
+  "size": 6585,
+  "format": "PRG",
+  "files": [
+    "17 und 4 (1987-06)(Commodore Welt)(DE).prg"
+  ],
+  "title": "17 und 4",
+  "year": "1987",
+  "publisher": "Computer-Aktiv-Verlag",
+  "developer": "Wolfgang Manzius-Breiderhoff",
+  "genres": [
+    "Kartenspiele"
+  ],
+  "synopsis": "Das Kartenspiel Siebzehn und Vier gegen den C16, der die Bank hält. Man setzt Geld, zieht Karten und versucht, näher an 21 zu kommen als der Computer. Wer pleite ist, kann einen Kredit aufnehmen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Commodore Welt“. Deutsche Texte.\n\nCode: Wolfgang Manzius-Breiderhoff",
+  "texts": {
+    "de": "Das Kartenspiel Siebzehn und Vier gegen den C16, der die Bank hält. Man setzt Geld, zieht Karten und versucht, näher an 21 zu kommen als der Computer. Wer pleite ist, kann einen Kredit aufnehmen.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Commodore Welt“. Deutsche Texte.\n\nCode: Wolfgang Manzius-Breiderhoff",
+    "en": "The card game pontoon against the C16, which holds the bank. You bet money, draw cards and try to get closer to 21 than the computer. If you run out of money you can take out a loan.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the German magazine “Commodore Welt”. Text in German.\n\nCode: Wolfgang Manzius-Breiderhoff"
+  },
+  "images": {
+    "sstitle": "images/2f/2fb15a7d689999bf66dc9c839e0c3f4698def3c3.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

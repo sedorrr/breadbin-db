@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2aaf536319009d07c699574869584175889a32ad",
+  "md5": "d2bf40f422aa58e714c883bb9245b5ca",
+  "crc32": "e07fd388",
+  "size": 12290,
+  "format": "PRG",
+  "files": [
+    "Danger Zone (1986)(Codemasters).prg"
+  ],
+  "title": "Danger Zone",
+  "year": "1986",
+  "publisher": "Codemasters",
+  "developer": "Mike Clark",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Im Raumschiff am linken Bildrand steuert man auf und ab und schießt auf Schiffe, die von rechts anfliegen. Schild und Energie sind begrenzt, mit jeder Zone wird es schwieriger.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Mike Clark · Ton: David Whittaker",
+  "texts": {
+    "de": "Im Raumschiff am linken Bildrand steuert man auf und ab und schießt auf Schiffe, die von rechts anfliegen. Schild und Energie sind begrenzt, mit jeder Zone wird es schwieriger.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Mike Clark · Ton: David Whittaker",
+    "en": "In a spaceship on the left side of the screen you steer up and down and shoot at ships approaching from the right. Shield and energy are limited, and each zone is harder.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Mike Clark · Sound: David Whittaker"
+  },
+  "images": {
+    "ss": "images/f4/f403a12f4b50bea102c4b6f72611c78fea406558.png",
+    "sstitle": "images/ca/cad4e1c9f02047bd26ee5ca9fc41a56365b0689e.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

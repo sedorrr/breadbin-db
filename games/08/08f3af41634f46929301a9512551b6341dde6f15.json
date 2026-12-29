@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "08f3af41634f46929301a9512551b6341dde6f15",
+  "md5": "be21cea513309705b67ad549a3f94ee0",
+  "crc32": "5fbb030f",
+  "size": 43494,
+  "format": "PRG",
+  "files": [
+    "Twin Kingdom Valley (1989)(Crown)[p].prg"
+  ],
+  "title": "Twin Kingdom Valley",
+  "year": "1985",
+  "publisher": "Bug-Byte",
+  "developer": "Trevor Hall",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textabenteuer im Tal der zwei Königreiche: Mit englischen Befehlen aus wenigen Wörtern wandert man durch Wälder, Schlösser und Höhlen und sammelt Schätze. Trolle, Zwerge und andere Bewohner sind selbst unterwegs, reden, stehlen und kämpfen.\n\nDie Fassung von Bug-Byte läuft auf dem C16 mit 16 KB und zeigt nur Text. Die Datei der Gruppe Crown von 1989 überträgt die C64-Fassung mit Bildern auf den Plus/4 mit 64 KB.",
+  "texts": {
+    "de": "Textabenteuer im Tal der zwei Königreiche: Mit englischen Befehlen aus wenigen Wörtern wandert man durch Wälder, Schlösser und Höhlen und sammelt Schätze. Trolle, Zwerge und andere Bewohner sind selbst unterwegs, reden, stehlen und kämpfen.\n\nDie Fassung von Bug-Byte läuft auf dem C16 mit 16 KB und zeigt nur Text. Die Datei der Gruppe Crown von 1989 überträgt die C64-Fassung mit Bildern auf den Plus/4 mit 64 KB.",
+    "en": "A text adventure in the valley of the two kingdoms: with English commands of a few words you wander through forests, castles and caves and collect treasure. Trolls, dwarves and other inhabitants move about on their own, talk, steal and fight.\n\nThe Bug-Byte version runs on a C16 with 16 KB and shows text only. The 1989 file by the group Crown brings the C64 version with pictures to the Plus/4 with 64 KB."
+  },
+  "images": {
+    "ss": "images/a4/a41f058ae878e5f49d85d5ddeea020bad0d09b35.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "30b09daaae867a1a30524afa886dc58f97a0d4aa",
+  "md5": "f942faf6d9ec6fc00122bb67c533beb8",
+  "crc32": "ce92ea57",
+  "size": 35069,
+  "format": "PRG",
+  "files": [
+    "Summer Time (1993)(Coroners)(hu)(PD).prg"
+  ],
+  "title": "Summertime",
+  "year": "1993",
+  "publisher": "Coroners",
+  "developer": "CBS",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ferienarbeit in Parks: Man mäht den Rasen und muss dabei Steinen, Blumen und zwei Riesenspinnen ausweichen, die das Gras verteidigen. Auch das Benzin im Mäher ist begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: CBS",
+  "texts": {
+    "de": "Ferienarbeit in Parks: Man mäht den Rasen und muss dabei Steinen, Blumen und zwei Riesenspinnen ausweichen, die das Gras verteidigen. Auch das Benzin im Mäher ist begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte.\n\nCode: CBS",
+    "en": "A summer job in the parks: you mow the lawn and have to avoid stones, flowers and two giant spiders that defend the grass. The petrol in the mower is limited too.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian.\n\nCode: CBS"
+  },
+  "images": {
+    "sstitle": "images/bf/bfc5c79effce799ddb5d41bca5641acbe9473527.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

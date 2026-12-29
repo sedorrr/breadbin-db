@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f4f9ee4b4eb1c55b7678660a16bf4a97bdd6cd96",
+  "md5": "2132f380ff59cfc33b035b9abcd6567f",
+  "crc32": "ce9895b6",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "zork_the_undiscovered_underground.d64"
+  ],
+  "title": "Zork: The Undiscovered Underground",
+  "year": "2026",
+  "publisher": "Infocom",
+  "developer": "Marc Blank, Michael Berlyn, G. Kevin Wilson",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des kurzen Textadventures von 1997, das die Vorgeschichte zu „Zork: Grand Inquisitor“ erzählt. Man wird in einen neu entdeckten Teil des unterirdischen Reiches geschickt, um ihn zu erkunden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Marc Blank, Michael Berlyn, G. Kevin Wilson",
+  "texts": {
+    "de": "Umsetzung des kurzen Textadventures von 1997, das die Vorgeschichte zu „Zork: Grand Inquisitor“ erzählt. Man wird in einen neu entdeckten Teil des unterirdischen Reiches geschickt, um ihn zu erkunden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC, nur auf Diskette. Englische Texte, läuft mit dem Interpreter Ozmoo.\n\nText: Marc Blank, Michael Berlyn, G. Kevin Wilson",
+    "en": "A conversion of the short 1997 text adventure that serves as a prequel to “Zork: Grand Inquisitor”. You are sent to explore a newly discovered part of the underground empire.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC, disk only. Text in English, runs with the Ozmoo interpreter.\n\nText: Marc Blank, Michael Berlyn, G. Kevin Wilson"
+  },
+  "images": {
+    "ss": "images/58/58765a5187ca01f6c729a4e2c0f51b8bd128b69d.png",
+    "sstitle": "images/95/95b45b0ed4e1dc1bf5597db63cec783e1aa232d8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

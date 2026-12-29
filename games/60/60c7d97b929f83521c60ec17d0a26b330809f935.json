@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "60c7d97b929f83521c60ec17d0a26b330809f935",
+  "md5": "87568ca3d63580ebaa36f4beae24a6db",
+  "crc32": "42aa99ab",
+  "size": 47798,
+  "format": "PRG",
+  "files": [
+    "Archivum (1988)(Boszik, Istvan)(HU).prg"
+  ],
+  "title": "Archívum",
+  "year": "1988",
+  "developer": "István Bozsik",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Das Jahr 2078: Auf einem fremden Planeten steht ein Archiv, und man durchsucht seine Räume, untersucht Geräte und sammelt Gegenstände ein, um die gestellte Aufgabe zu lösen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. Der Titel bedeutet Archiv.\n\nCode: István Bozsik",
+  "texts": {
+    "de": "Das Jahr 2078: Auf einem fremden Planeten steht ein Archiv, und man durchsucht seine Räume, untersucht Geräte und sammelt Gegenstände ein, um die gestellte Aufgabe zu lösen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. Der Titel bedeutet Archiv.\n\nCode: István Bozsik",
+    "en": "The year is 2078: an archive stands on an alien planet, and you search its rooms, examine equipment and collect items to solve the task you have been given.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian. The title means archive.\n\nCode: István Bozsik"
+  },
+  "images": {
+    "ss": "images/2a/2afd06a3f36db430ec865e2b3847bcdd26737fbf.png",
+    "sstitle": "images/a1/a1d5a446b88f002ff600e4c4dd3da2214c6a816c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

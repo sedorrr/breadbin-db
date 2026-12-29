@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "5446db5b2e7b2a33e4a5d553ac4df5cc9bee11db",
+  "md5": "b6056c2fec83ed3f6e317bb6ca16216f",
+  "crc32": "b3744c56",
+  "size": 22960,
+  "format": "PRG",
+  "files": [
+    "Renaissance (1982)(FYC)[p].prg"
+  ],
+  "title": "Renaissance",
+  "publisher": "Fine Young Cannibals",
+  "developer": "Ratt; Original: Louis X. Savain (UMI)",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Othello (Reversi): Man setzt Steine so, dass gegnerische zwischen zwei eigenen liegen und umgedreht werden. Wer am Ende mehr Steine hat, gewinnt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.\n\nUmsetzung: Ratt",
+  "texts": {
+    "de": "Othello (Reversi): Man setzt Steine so, dass gegnerische zwischen zwei eigenen liegen und umgedreht werden. Wer am Ende mehr Steine hat, gewinnt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.\n\nUmsetzung: Ratt",
+    "en": "Othello (Reversi): you place pieces so that enemy ones lie between two of your own and are turned over. Whoever has more pieces at the end wins.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC.\n\nConversion: Ratt"
+  },
+  "images": {
+    "ss": "images/93/93bcb10457c74ac94656fae9129770a4348331ba.png",
+    "sstitle": "images/2c/2c2d4b99c1837d7a7773d80932ed21c9a18d071a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

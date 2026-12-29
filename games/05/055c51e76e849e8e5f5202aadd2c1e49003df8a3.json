@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "055c51e76e849e8e5f5202aadd2c1e49003df8a3",
+  "md5": "f80107a8bd307fde601af4898d32b6c5",
+  "crc32": "c276efd9",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Fury (1986)(Firebird).prg"
+  ],
+  "title": "Fury",
+  "year": "1986",
+  "publisher": "Firebird",
+  "developer": "Kevin A. Moughtin",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Über Plattformen und Leitern bewegt man sich durch ein Gebäude und wehrt sich mit einem begrenzten Vorrat an Bomben gegen krabbelnde Wesen. Den Schwierigkeitsgrad wählt man vor dem Start.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Kevin A. Moughtin",
+  "texts": {
+    "de": "Über Plattformen und Leitern bewegt man sich durch ein Gebäude und wehrt sich mit einem begrenzten Vorrat an Bomben gegen krabbelnde Wesen. Den Schwierigkeitsgrad wählt man vor dem Start.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Kevin A. Moughtin",
+    "en": "You move through a building on platforms and ladders and defend yourself against crawling creatures with a limited supply of bombs. The skill level is chosen before the start.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Kevin A. Moughtin"
+  },
+  "images": {
+    "ss": "images/d7/d7e9b185c207ad2c066c58a1efd61a2da1dcc87d.png",
+    "sstitle": "images/37/37118d581a080ee7506a928a661191f9328c15b9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

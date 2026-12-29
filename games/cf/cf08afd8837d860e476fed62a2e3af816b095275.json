@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "cf08afd8837d860e476fed62a2e3af816b095275",
+  "md5": "98cb468016e6f4db0854350c6b92db9e",
+  "crc32": "4280deb5",
+  "size": 36469,
+  "format": "PRG",
+  "files": [
+    "Mysterious Adventure No. 8 (1989)(Pigmy)[p].prg"
+  ],
+  "title": "The Wizard of Akyrz (mit Bildern)",
+  "year": "1989",
+  "developer": "Pigmy; Original: Brian Howarth, Cliff Ogden",
+  "genres": [
+    "Abenteuer / Grafik",
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Achter Teil der Mysterious Adventures: Der König bittet darum, die Prinzessin zu retten und die Juwelen zu finden. Man gibt kurze englische Befehle ein; die Orte sind mit Bildern illustriert.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.\n\nUmsetzung: Pigmy",
+  "texts": {
+    "de": "Achter Teil der Mysterious Adventures: Der König bittet darum, die Prinzessin zu retten und die Juwelen zu finden. Man gibt kurze englische Befehle ein; die Orte sind mit Bildern illustriert.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung der C64-Fassung.\n\nUmsetzung: Pigmy",
+    "en": "Part eight of the Mysterious Adventures: the king asks you to save the princess and find the jewels. You type short commands in English; the locations are illustrated with pictures.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Converted from the C64 version.\n\nConversion: Pigmy"
+  },
+  "images": {
+    "ss": "images/83/83bff1393eaa76594edd8f95c00b3e57f1c234ae.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

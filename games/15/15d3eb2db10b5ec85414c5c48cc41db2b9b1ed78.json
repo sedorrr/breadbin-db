@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "15d3eb2db10b5ec85414c5c48cc41db2b9b1ed78",
+  "md5": "f9551d091c50b1b5c73de0bd9903ad14",
+  "crc32": "bfa6ae42",
+  "size": 6146,
+  "format": "PRG",
+  "files": [
+    "Egyptian Tomb (1986)(Jones, Julian).prg"
+  ],
+  "title": "Egyptian Tomb",
+  "year": "1986",
+  "publisher": "EMAP",
+  "developer": "Julian Jones",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Man irrt durch ein ägyptisches Grab, von dem man immer nur einen Ausschnitt sieht, und sucht fünf Schlüssel. Eine kleine Karte zeigt die eigene Lage, die Energie nimmt ständig ab.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der englischen Zeitschrift „Commodore User“.\n\nCode: Julian Jones",
+  "texts": {
+    "de": "Man irrt durch ein ägyptisches Grab, von dem man immer nur einen Ausschnitt sieht, und sucht fünf Schlüssel. Eine kleine Karte zeigt die eigene Lage, die Energie nimmt ständig ab.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der englischen Zeitschrift „Commodore User“.\n\nCode: Julian Jones",
+    "en": "You wander through an Egyptian tomb of which only a small part is visible and look for five keys. A small map shows your position while your energy keeps dropping.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the English magazine “Commodore User”.\n\nCode: Julian Jones"
+  },
+  "images": {
+    "ss": "images/c0/c0ca3a23b337272c38e748f1823f5ba4255bcecf.png",
+    "sstitle": "images/97/9732d698c2b7562213e9df52f0d98eff9ca7eb4f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

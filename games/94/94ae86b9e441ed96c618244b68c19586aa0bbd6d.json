@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "94ae86b9e441ed96c618244b68c19586aa0bbd6d",
+  "md5": "b36cf62eb90f7a23397f5f5848acd213",
+  "crc32": "59d7ed5b",
+  "size": 12802,
+  "format": "PRG",
+  "files": [
+    "Who Dares Wins II (1986)(Tynesoft Computer Software)(GB).prg"
+  ],
+  "title": "Who Dares Wins II",
+  "year": "1986",
+  "publisher": "Tynesoft",
+  "developer": "Julian Jameson; Original: Alligata Software",
+  "genres": [
+    "Shooter",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein einzelner Soldat dringt in feindliches Gebiet vor, das nach unten wegscrollt. Er schießt auf Truppen, wirft Granaten auf Bunker und Fahrzeuge und befreit Gefangene; jeder Außenposten muss erobert werden, bevor es weitergeht.\n\nFür den C16 mit 16 KB, PAL-Geräte, in Lizenz von Alligata.\n\nCode: Julian Jameson · Musik: Ian Waugh",
+  "texts": {
+    "de": "Ein einzelner Soldat dringt in feindliches Gebiet vor, das nach unten wegscrollt. Er schießt auf Truppen, wirft Granaten auf Bunker und Fahrzeuge und befreit Gefangene; jeder Außenposten muss erobert werden, bevor es weitergeht.\n\nFür den C16 mit 16 KB, PAL-Geräte, in Lizenz von Alligata.\n\nCode: Julian Jameson · Musik: Ian Waugh",
+    "en": "A lone soldier advances into enemy territory that scrolls down the screen. He shoots at troops, throws grenades at bunkers and vehicles and frees prisoners; every outpost has to be taken before he can move on.\n\nFor the C16 with 16 KB, PAL machines, under licence from Alligata.\n\nCode: Julian Jameson · Music: Ian Waugh"
+  },
+  "images": {
+    "ss": "images/2c/2ccdb7e336c495dbde0ce51f165afa5b5fd95094.png",
+    "sstitle": "images/7e/7e335cd5f019b2c361233e045051f1b52abfdbd4.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "455f8ebae84554e98f69e821b2292e71516d5c67",
+  "md5": "c90006b082adba62a4a7a0b8ad8382f8",
+  "crc32": "e717c21b",
+  "size": 11280,
+  "format": "PRG",
+  "files": [
+    "Crillion (1989)(Kingsoft)[cr Obelix].prg"
+  ],
+  "title": "Crillion",
+  "year": "1989",
+  "publisher": "Kingsoft",
+  "developer": "Michael Meissner (Umsetzung); Original: Oliver Kirwa",
+  "genres": [
+    "Action / Breakout Spiele",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Ein Ball springt unaufhörlich auf und ab, gelenkt wird er nur nach links und rechts. Er kann nur Steine seiner eigenen Farbe abräumen; Farbwechsler geben ihm eine andere, manche Steine lassen sich verschieben, andere zerstören ihn. Ein Level ist geschafft, wenn alle farbigen Steine weg sind.\n\nUmsetzung des C64-Spiels für den C16 mit 16 KB, für PAL und NTSC. Beide Dateien sind von Obelix gecrackt.",
+  "texts": {
+    "de": "Ein Ball springt unaufhörlich auf und ab, gelenkt wird er nur nach links und rechts. Er kann nur Steine seiner eigenen Farbe abräumen; Farbwechsler geben ihm eine andere, manche Steine lassen sich verschieben, andere zerstören ihn. Ein Level ist geschafft, wenn alle farbigen Steine weg sind.\n\nUmsetzung des C64-Spiels für den C16 mit 16 KB, für PAL und NTSC. Beide Dateien sind von Obelix gecrackt.",
+    "en": "A ball bounces up and down without pause and can only be steered left and right. It clears only bricks of its own colour; colour changers give it another one, some bricks can be pushed, others destroy it. A level is complete when all coloured bricks are gone.\n\nConversion of the C64 game for the C16 with 16 KB, for PAL and NTSC. Both files were cracked by Obelix."
+  },
+  "images": {
+    "ss": "images/84/84176fb26d5ed2bb33aaec8472d2adb762443c34.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

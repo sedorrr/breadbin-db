@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a795b352a2b84e9bd08b16282c414eee77845872",
+  "md5": "e9f9331d376bc164200f8dc8977d0fdc",
+  "crc32": "66bcb18a",
+  "size": 16160,
+  "format": "PRG",
+  "files": [
+    "Future Knight (1986)(Gremlin Graphics)[cr TTL].prg"
+  ],
+  "title": "Future Knight",
+  "year": "1986",
+  "publisher": "Gremlin Graphics",
+  "developer": "Gremlin Graphics",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der Ritter Randolph sucht im Wrack eines Raumschiffs nach der entführten Prinzessin Amelia. Er läuft, springt und klettert über mehrere Ebenen, schießt auf Roboter und Wächter und braucht bestimmte Gegenstände, um durch Ausgänge zu kommen.\n\nFür den C16 mit 16 KB, PAL-Geräte. Die Programmdatei ist von der Gruppe TTL gecrackt, dazu kommt die Kassettenfassung.",
+  "texts": {
+    "de": "Der Ritter Randolph sucht im Wrack eines Raumschiffs nach der entführten Prinzessin Amelia. Er läuft, springt und klettert über mehrere Ebenen, schießt auf Roboter und Wächter und braucht bestimmte Gegenstände, um durch Ausgänge zu kommen.\n\nFür den C16 mit 16 KB, PAL-Geräte. Die Programmdatei ist von der Gruppe TTL gecrackt, dazu kommt die Kassettenfassung.",
+    "en": "The knight Randolph searches the wreck of a spaceship for the kidnapped Princess Amelia. He runs, jumps and climbs across several levels, shoots at robots and guards and needs certain items to pass through exits.\n\nFor the C16 with 16 KB, PAL machines. The program file was cracked by the group TTL; there is also the cassette version."
+  },
+  "images": {
+    "ss": "images/3a/3a6ecfdd2e66f08aa987e5c2c9abb3322f7abb05.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

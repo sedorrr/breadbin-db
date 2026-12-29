@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b64382796606cf6603ddfe43c48b39cdeb934097",
+  "md5": "813f5a8c38f8c9bb459e32fa236d69fa",
+  "crc32": "b465d144",
+  "size": 44097,
+  "format": "PRG",
+  "files": [
+    "Wizard of Wor (1984)(TCFS)[p].prg"
+  ],
+  "title": "Wizard of Wor",
+  "year": "1990",
+  "publisher": "The Three Stars",
+  "developer": "Thomas Sasvari (TCFS)",
+  "genres": [
+    "Action / Labyrinth",
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "In einem Labyrinth jagt man Monster, die sich teils unsichtbar bewegen; ein Radar am unteren Rand zeigt ihre Position. Seitliche Durchgänge verbinden die Ränder des Spielfelds. Vorbild ist der Spielautomat von Midway und dessen C64-Umsetzung.\n\nFassung für den Plus/4 mit 64 KB. Vor dem Spiel laufen zwei Intros, die sich mit der Leertaste überspringen lassen; im Hauptmenü startet F1 das Spiel, F2 stellt die Spielerzahl ein.\n\nCode und Grafik: Thomas Sasvari",
+  "texts": {
+    "de": "In einem Labyrinth jagt man Monster, die sich teils unsichtbar bewegen; ein Radar am unteren Rand zeigt ihre Position. Seitliche Durchgänge verbinden die Ränder des Spielfelds. Vorbild ist der Spielautomat von Midway und dessen C64-Umsetzung.\n\nFassung für den Plus/4 mit 64 KB. Vor dem Spiel laufen zwei Intros, die sich mit der Leertaste überspringen lassen; im Hauptmenü startet F1 das Spiel, F2 stellt die Spielerzahl ein.\n\nCode und Grafik: Thomas Sasvari",
+    "en": "You hunt monsters through a maze, some of them moving unseen; a radar at the bottom shows where they are. Side passages connect the edges of the playfield. It is modelled on the Midway arcade game and its C64 conversion.\n\nPlus/4 version for 64 KB. Two intros run before the game and can be skipped with the space bar; in the main menu F1 starts the game and F2 sets the number of players.\n\nCode and graphics: Thomas Sasvari"
+  },
+  "images": {
+    "ss": "images/e2/e25b86a930ffe68400261b20a4e4e2110c636f60.png",
+    "sstitle": "images/f4/f46ddbe167eaf6d6eafc2fbce0d965a9a97ebea9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

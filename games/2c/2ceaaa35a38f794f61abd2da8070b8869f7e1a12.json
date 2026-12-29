@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2ceaaa35a38f794f61abd2da8070b8869f7e1a12",
+  "md5": "aebe391131e6de5d0064ecf8f36b71fb",
+  "crc32": "3e3c8e61",
+  "size": 545051,
+  "format": "TAP",
+  "files": [
+    "Astro Plumber (1985)(Blue Ribbon Software)(GB).tap"
+  ],
+  "title": "Astro Plumber",
+  "year": "1985",
+  "publisher": "Blue Ribbon Software",
+  "developer": "Wise Owl Software (Wayne Alan Maw)",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Als Klempner in einer Mondstation repariert man die Luftleitungen: Man klettert über Leitern, fliegt mit dem Raketenrucksack und weicht den Bewohnern der Gänge aus. Treibstoff und Atemluft gehen dabei zur Neige.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Wayne Alan Maw",
+  "texts": {
+    "de": "Als Klempner in einer Mondstation repariert man die Luftleitungen: Man klettert über Leitern, fliegt mit dem Raketenrucksack und weicht den Bewohnern der Gänge aus. Treibstoff und Atemluft gehen dabei zur Neige.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Wayne Alan Maw",
+    "en": "As a plumber in a moon base you repair the air pipes: you climb ladders, fly with a jetpack and avoid the creatures in the tunnels while fuel and air run low.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: Wayne Alan Maw"
+  },
+  "images": {
+    "ss": "images/76/7637483a8dc9555e28a1511f1e8feed7745a8cb9.png",
+    "sstitle": "images/a9/a9e0462394a0ed493dcddda17fc4c0dbecaf1c1d.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

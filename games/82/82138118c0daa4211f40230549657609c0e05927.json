@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "82138118c0daa4211f40230549657609c0e05927",
+  "md5": "234953b44a1ce3a13a372f399da95ce2",
+  "crc32": "ce9783ab",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "knightlore_plus4.d64"
+  ],
+  "title": "Knight Lore",
+  "year": "2019",
+  "publisher": "Emu",
+  "developer": "Emu (Umsetzung); Original: Ultimate Play the Game",
+  "genres": [
+    "Action / Abenteuer",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Sabreman ist verflucht und verwandelt sich nachts in einen Werwolf. In einer Burg aus schräg von oben gezeigten Räumen sucht er die Zutaten für den Heiltrank und bringt sie in der verlangten Reihenfolge zum Kessel des Zauberers. Dafür hat er 40 Tage Zeit; Kisten und Gegenstände dienen als Trittstufen.\n\nÜbertragung des Spectrum-Spiels von 1984 für den Plus/4 mit 64 KB, für PAL und NTSC. Sie stammt aus einer gemeinsamen Veröffentlichung für mehrere Rechner, darunter C64 und C128.\n\nMusik: Saul Cross · Titelbild: STE'86",
+  "texts": {
+    "de": "Sabreman ist verflucht und verwandelt sich nachts in einen Werwolf. In einer Burg aus schräg von oben gezeigten Räumen sucht er die Zutaten für den Heiltrank und bringt sie in der verlangten Reihenfolge zum Kessel des Zauberers. Dafür hat er 40 Tage Zeit; Kisten und Gegenstände dienen als Trittstufen.\n\nÜbertragung des Spectrum-Spiels von 1984 für den Plus/4 mit 64 KB, für PAL und NTSC. Sie stammt aus einer gemeinsamen Veröffentlichung für mehrere Rechner, darunter C64 und C128.\n\nMusik: Saul Cross · Titelbild: STE'86",
+    "en": "Sabreman is cursed and turns into a werewolf at night. In a castle of rooms seen diagonally from above he looks for the ingredients of the cure and takes them to the wizard's cauldron in the order requested. He has 40 days; crates and items serve as steps.\n\nPort of the 1984 Spectrum game for the Plus/4 with 64 KB, for PAL and NTSC. It comes from a joint release for several computers, including the C64 and C128.\n\nMusic: Saul Cross · Title picture: STE'86"
+  },
+  "images": {
+    "ss": "images/71/710dfba5d932698d1e332ad3bf8b69fdddede1fb.png",
+    "sstitle": "images/d3/d37e02c88ddeae53c698bcdcefdd7c0af84f7f1c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

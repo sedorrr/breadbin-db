@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "ab0a053bf33a7173c8b18c43899be9ec8ef2d869",
+  "md5": "4c631a3c18f3752a0b029c211cf7004e",
+  "crc32": "e045b72b",
+  "size": 18069,
+  "format": "PRG",
+  "files": [
+    "phoenix_clone.prg"
+  ],
+  "title": "Phoenix Clone",
+  "year": "2026",
+  "developer": "q4z1",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Nachbau von „Phoenix“ nach der Fassung für das Atari 2600. In fünf Wellen greifen kleine und große Vögel an, zum Schluss kommt ein Mutterschiff, dessen Rumpf man aufschießen muss. Ein Kraftfeld schützt das eigene Schiff für kurze Zeit.\n\nBraucht 32 KB Speicher, PAL und NTSC. Joystick in Port 1 oder Tastatur.\n\nCode: q4z1",
+  "texts": {
+    "de": "Nachbau von „Phoenix“ nach der Fassung für das Atari 2600. In fünf Wellen greifen kleine und große Vögel an, zum Schluss kommt ein Mutterschiff, dessen Rumpf man aufschießen muss. Ein Kraftfeld schützt das eigene Schiff für kurze Zeit.\n\nBraucht 32 KB Speicher, PAL und NTSC. Joystick in Port 1 oder Tastatur.\n\nCode: q4z1",
+    "en": "A rebuild of “Phoenix” based on the Atari 2600 version. Small and large birds attack in five waves, ending with a mothership whose hull has to be shot open. A force field protects your ship for a short time.\n\nNeeds 32 KB of memory, PAL and NTSC. Joystick in port 1 or keyboard.\n\nCode: q4z1"
+  },
+  "images": {
+    "ss": "images/8a/8a4d211b2022d9bacaf19e7ff9bc8ee6aabefc11.png",
+    "sstitle": "images/3e/3eac2d49b83f97471b6ea70182b6db36354f9f47.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

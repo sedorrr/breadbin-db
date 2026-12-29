@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1fb1e74c4a2be99713166d9ee3d0089bcd56343c",
+  "md5": "0c593008e2594da25e3ebdae9330cd03",
+  "crc32": "66ba3da1",
+  "size": 28101,
+  "format": "PRG",
+  "files": [
+    "Kryptonite (1991)(Terrorists)(PD).prg"
+  ],
+  "title": "Kryptonite",
+  "year": "1991",
+  "publisher": "Terrorists",
+  "developer": "TDD",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Raumschiff fliegt man durch eine Höhle und schießt auf Formationen von Gegnern. Vor dem Spiel zeigt die Gruppe Terrorists eine Demo mit mehreren Teilen; F1 wählt die Musik, F2 startet das Spiel.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette. Der volle Titel lautet „Harder Than Kryptonite“.\n\nCode: TDD",
+  "texts": {
+    "de": "Mit einem Raumschiff fliegt man durch eine Höhle und schießt auf Formationen von Gegnern. Vor dem Spiel zeigt die Gruppe Terrorists eine Demo mit mehreren Teilen; F1 wählt die Musik, F2 startet das Spiel.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL, nur auf Diskette. Der volle Titel lautet „Harder Than Kryptonite“.\n\nCode: TDD",
+    "en": "You fly a spaceship through a cave and shoot at enemy formations. Before the game the group Terrorists shows a multi-part demo; F1 selects the music, F2 starts the game.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only, disk only. The full title is “Harder Than Kryptonite”.\n\nCode: TDD"
+  },
+  "images": {
+    "ss": "images/08/08cfe16580ab7d327c3bcacc114548d1ecc4001e.png",
+    "sstitle": "images/8a/8a53a39124ec728c6ec2c2bcd30a494a5374c939.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

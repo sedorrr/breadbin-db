@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f2772f273275dead30d551ebb313f719d566fe7f",
+  "md5": "a9654a5444e51f2dd47a8c91da6a2985",
+  "crc32": "cb712948",
+  "size": 11280,
+  "format": "PRG",
+  "files": [
+    "Skramble (19xx)(-)(it).prg"
+  ],
+  "title": "Skramble",
+  "year": "1984",
+  "publisher": "Anirog",
+  "developer": "Jef",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Nach dem Automaten Scramble: Man fliegt über hügeliges Gelände und durch Höhlen, wirft Bomben auf Raketen und Treibstofflager und schießt zugleich nach vorn.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Jef",
+  "texts": {
+    "de": "Nach dem Automaten Scramble: Man fliegt über hügeliges Gelände und durch Höhlen, wirft Bomben auf Raketen und Treibstofflager und schießt zugleich nach vorn.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Jef",
+    "en": "Based on the arcade game Scramble: you fly over hilly terrain and through caves, drop bombs on rockets and fuel dumps and shoot forwards at the same time.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Jef"
+  },
+  "images": {
+    "ss": "images/e8/e8360accf9d07c67219cd6a212b32beb22db4f83.png",
+    "sstitle": "images/3e/3eebaa4e742323a93e6a941046d13237ca05adc5.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

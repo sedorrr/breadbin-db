@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "31323ac8ce822f9e5e444ba8b3d9d7107c1e0934",
+  "md5": "5527d0920423a2a9c059b921347c80a7",
+  "crc32": "9a4d2fd4",
+  "size": 21993,
+  "format": "PRG",
+  "files": [
+    "Eoroid Professional (1993)(Delta System).prg"
+  ],
+  "title": "Eoroid Pro",
+  "year": "1993",
+  "publisher": "Delta System",
+  "developer": "St.GLS",
+  "genres": [
+    "Denkspiel",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Denkspiel auf einem Gitter: Jeder Zug kehrt ein Feld samt seinen acht Nachbarn um. Man räumt so die vorgegebenen Muster weg; die Zahl der Versuche ist begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Nach dem Vorbild eines C64-Spiels.\n\nCode: St.GLS · Musik: Benji (Bearbeitung)",
+  "texts": {
+    "de": "Denkspiel auf einem Gitter: Jeder Zug kehrt ein Feld samt seinen acht Nachbarn um. Man räumt so die vorgegebenen Muster weg; die Zahl der Versuche ist begrenzt.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Nach dem Vorbild eines C64-Spiels.\n\nCode: St.GLS · Musik: Benji (Bearbeitung)",
+    "en": "A thinking game on a grid: each move flips a square together with its eight neighbours. This is how you clear the given patterns; the number of retries is limited.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Modelled on a C64 game.\n\nCode: St.GLS · Music: Benji (Edited by)"
+  },
+  "images": {
+    "ss": "images/4e/4e7fc825c9871ff9e0d30ec765805e574a38b7aa.png",
+    "sstitle": "images/c1/c135bf3be0798a202e895c4c54ae66c170e8a025.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

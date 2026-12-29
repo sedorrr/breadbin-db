@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "4c110713b7fc5129cee12a1a531405dee23f1588",
+  "md5": "f1e839ee7c73854db9e61e7c6ec1d3bf",
+  "crc32": "8d84826f",
+  "size": 7194,
+  "format": "PRG",
+  "files": [
+    "Diamantenfieber (1988)(-)(de).prg"
+  ],
+  "title": "Diamantenfieber",
+  "year": "1988",
+  "developer": "C. Reinke, Eques-soft",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "In drei Bildern mit mehreren Etagen und Leitern sammelt man alle Diamanten ein und holt sich danach den Rohdiamanten, der dann erscheint. Geister sind einem auf den Fersen, und die Luft wird knapp.\n\nFür den C16 mit 16 KB, PAL und NTSC. Deutsche Texte. Entspricht dem Spiel Diamond Hunter von 1986.\n\nCode: C. Reinke",
+  "texts": {
+    "de": "In drei Bildern mit mehreren Etagen und Leitern sammelt man alle Diamanten ein und holt sich danach den Rohdiamanten, der dann erscheint. Geister sind einem auf den Fersen, und die Luft wird knapp.\n\nFür den C16 mit 16 KB, PAL und NTSC. Deutsche Texte. Entspricht dem Spiel Diamond Hunter von 1986.\n\nCode: C. Reinke",
+    "en": "In three screens with several floors and ladders you collect all the diamonds and then fetch the rough diamond that appears. Ghosts are on your heels and your air is running out.\n\nFor the C16 with 16 KB, PAL and NTSC. Text in German. The same game as Diamond Hunter from 1986.\n\nCode: C. Reinke"
+  },
+  "images": {
+    "ss": "images/33/3395f03d229952944aee8a378ad4ef70aa5b75b0.png",
+    "sstitle": "images/95/957ea588dd85a6673a878c3b09c7871138653b78.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

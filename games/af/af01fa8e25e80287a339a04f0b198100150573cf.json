@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "af01fa8e25e80287a339a04f0b198100150573cf",
+  "md5": "b5dac6e8eb4716c885ca72b94355de11",
+  "crc32": "1d1311c7",
+  "size": 44581,
+  "format": "PRG",
+  "files": [
+    "archon.prg"
+  ],
+  "title": "Archon",
+  "year": "2026",
+  "publisher": "Absence",
+  "developer": "Chronos; Original: Free Fall Associates",
+  "genres": [
+    "Brettspiele",
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Spiels The Light and the Dark: Auf einem schachähnlichen Brett ziehen die Mächte des Lichts und der Finsternis gegeneinander. Betreten zwei Figuren dasselbe Feld, wird der Kampf in einer Arena mit dem Joystick ausgetragen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. F1, F2, F3 und HELP stellen das Spiel im Menü ein, Q beendet.\n\nCode: Chronos, TLC · Musik: Zardax",
+  "texts": {
+    "de": "Umsetzung des Spiels The Light and the Dark: Auf einem schachähnlichen Brett ziehen die Mächte des Lichts und der Finsternis gegeneinander. Betreten zwei Figuren dasselbe Feld, wird der Kampf in einer Arena mit dem Joystick ausgetragen.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC. F1, F2, F3 und HELP stellen das Spiel im Menü ein, Q beendet.\n\nCode: Chronos, TLC · Musik: Zardax",
+    "en": "A conversion of The Light and the Dark: the forces of light and darkness face each other on a chess-like board. When two pieces meet on a square, the fight is decided in an arena by joystick.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC. F1, F2, F3 and HELP configure the game in the menu, Q quits.\n\nCode: Chronos, TLC · Music: Zardax"
+  },
+  "images": {
+    "ss": "images/af/af1c279424d42391e4e5bdb4d7dc92a46e73fb1a.png",
+    "sstitle": "images/64/64c5dbe4ae72164e6e16ce96af610988529dc5e8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

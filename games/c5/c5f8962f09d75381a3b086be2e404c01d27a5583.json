@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "sha1": "c5f8962f09d75381a3b086be2e404c01d27a5583",
+  "md5": "9f0992f12be426695351722abec0376d",
+  "crc32": "56c1a673",
+  "size": 1118,
+  "format": "PRG",
+  "files": [
+    "1K-Mini-Bdash (2008-06-29)(Stelling, Simon)(DE)(en)(FW).prg"
+  ],
+  "title": "1K-Mini-Bdash",
+  "year": "2008",
+  "developer": "Ian Coog, Gaia; Original: S.E.S.",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Sehr kleine Fassung des Spielprinzips von Boulder Dash: Man gräbt sich durch die Erde, sammelt die Edelsteine ein und weicht fallenden Felsen aus. Das Programm ist nur 1116 Bytes groß.\n\nFür den C16 mit 16 KB, PAL und NTSC. Das C64-Original gewann einen Wettbewerb von Forum64 für Spiele mit höchstens 1 KB.\n\nUmsetzung: Gaia, Ian Coog",
+  "texts": {
+    "de": "Sehr kleine Fassung des Spielprinzips von Boulder Dash: Man gräbt sich durch die Erde, sammelt die Edelsteine ein und weicht fallenden Felsen aus. Das Programm ist nur 1116 Bytes groß.\n\nFür den C16 mit 16 KB, PAL und NTSC. Das C64-Original gewann einen Wettbewerb von Forum64 für Spiele mit höchstens 1 KB.\n\nUmsetzung: Gaia, Ian Coog",
+    "en": "A very small take on the Boulder Dash idea: you dig through the earth, collect the gems and avoid falling rocks. The program is only 1116 bytes long.\n\nFor the C16 with 16 KB, PAL and NTSC. The C64 original won a Forum64 competition for games of up to 1 KB.\n\nConversion: Gaia, Ian Coog"
+  },
+  "images": {
+    "ss": "images/43/43bb10d1eafdd4d9b3b21807dc2ce2b05e255661.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

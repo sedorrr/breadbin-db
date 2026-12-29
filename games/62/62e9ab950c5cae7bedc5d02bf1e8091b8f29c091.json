@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "62e9ab950c5cae7bedc5d02bf1e8091b8f29c091",
+  "md5": "6b21d37b3ea057f1694365a3c89fb2f7",
+  "crc32": "1f5ac5bb",
+  "size": 32320,
+  "format": "PRG",
+  "files": [
+    "Toyballs (1992)(Delta System)(Plus4)(PD).prg"
+  ],
+  "title": "Toyballs",
+  "year": "1992",
+  "publisher": "Delta System",
+  "developer": "St.GLS",
+  "genres": [
+    "Puzzle",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Denkspiel mit zwei Feldern nebeneinander: Rechts ist ein Muster aus Kugeln vorgegeben, links setzt man auf einem leeren Feld die eigenen. Je Level gibt es nur eine begrenzte Zahl von Kugeln und wenig Zeit.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung vom C64.\n\nUmsetzung: St.GLS",
+  "texts": {
+    "de": "Denkspiel mit zwei Feldern nebeneinander: Rechts ist ein Muster aus Kugeln vorgegeben, links setzt man auf einem leeren Feld die eigenen. Je Level gibt es nur eine begrenzte Zahl von Kugeln und wenig Zeit.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung vom C64.\n\nUmsetzung: St.GLS",
+    "en": "A thinking game with two boards side by side: the right one shows a pattern of balls, on the empty left one you place your own. Each level gives you a limited number of balls and little time.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Converted from the C64.\n\nConversion: St.GLS"
+  },
+  "images": {
+    "ss": "images/10/101db15ddbd3dde6f3894fcbf0b0acaf60c29ec2.png",
+    "sstitle": "images/c1/c1890a2304beba41b4248ea85ec7a2d4b8885597.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

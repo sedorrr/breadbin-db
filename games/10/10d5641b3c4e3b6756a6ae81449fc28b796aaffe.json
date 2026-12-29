@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "10d5641b3c4e3b6756a6ae81449fc28b796aaffe",
+  "md5": "b6e90ae1e77806b43a8d3f5aeb955897",
+  "crc32": "9d0f6fe0",
+  "size": 10034,
+  "format": "PRG",
+  "files": [
+    "Rablo-Rulett (1987)(Novotrade)(hu).prg"
+  ],
+  "title": "Rabló-Rulett",
+  "year": "1987",
+  "publisher": "Novotrade",
+  "developer": "Zoltán Nagy, Gergely Csibra (DELTASoft)",
+  "genres": [
+    "Gelegenheitsspiel"
+  ],
+  "players": "1",
+  "synopsis": "Glücksspiel aus Spielautomat und Roulette: Unten drehen sich drei Walzen, darüber setzt man auf Zahlen von 1 bis 12, auf Bereiche oder Farben.\n\nFür den C16 mit 16 KB, nur PAL. Ungarische Texte. Während des Ladens von Kassette läuft Musik.\n\nCode: Zoltán Nagy, Gergely Csibra",
+  "texts": {
+    "de": "Glücksspiel aus Spielautomat und Roulette: Unten drehen sich drei Walzen, darüber setzt man auf Zahlen von 1 bis 12, auf Bereiche oder Farben.\n\nFür den C16 mit 16 KB, nur PAL. Ungarische Texte. Während des Ladens von Kassette läuft Musik.\n\nCode: Zoltán Nagy, Gergely Csibra",
+    "en": "A gambling game combining a slot machine and roulette: three reels spin at the bottom, and above them you bet on numbers from 1 to 12, ranges or colours.\n\nFor the C16 with 16 KB, PAL only. Text in Hungarian. Music plays while loading from tape.\n\nCode: Zoltán Nagy, Gergely Csibra"
+  },
+  "images": {
+    "ss": "images/dd/ddfb6efbb36b50ebf373ede8e69866f47bd6eb3d.png",
+    "sstitle": "images/51/5159af53be09f3cb60ce652f0eb80250d4797f5f.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

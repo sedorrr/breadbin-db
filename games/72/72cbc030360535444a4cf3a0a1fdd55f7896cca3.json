@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "72cbc030360535444a4cf3a0a1fdd55f7896cca3",
+  "md5": "07c19bb7bdaeda927978efa8baf65325",
+  "crc32": "db1c868a",
+  "size": 6148,
+  "format": "PRG",
+  "files": [
+    "Atlantik Krieg (1986-11)(Commodore Welt)(DE).prg"
+  ],
+  "title": "Atlantik Krieg",
+  "year": "1986",
+  "publisher": "Computer-Aktiv-Verlag",
+  "developer": "Reinhard Rieger",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Als Kapitän eines U-Boots im Zweiten Weltkrieg stößt man auf einen Geleitzug. Über Befehle wie Fahrt und Periskop bringt man das Boot in Schussposition und versenkt möglichst viele Schiffe, ohne selbst getroffen zu werden.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Commodore Welt“. Deutsche Texte. Hier in der Fassung von H. Meyer.\n\nCode: Reinhard Rieger",
+  "texts": {
+    "de": "Als Kapitän eines U-Boots im Zweiten Weltkrieg stößt man auf einen Geleitzug. Über Befehle wie Fahrt und Periskop bringt man das Boot in Schussposition und versenkt möglichst viele Schiffe, ohne selbst getroffen zu werden.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Commodore Welt“. Deutsche Texte. Hier in der Fassung von H. Meyer.\n\nCode: Reinhard Rieger",
+    "en": "As the captain of a submarine in the Second World War you come across a convoy. Using commands such as speed and periscope you get the boat into firing position and sink as many ships as possible without being hit yourself.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the German magazine “Commodore Welt”. Text in German. This is the version by H. Meyer.\n\nCode: Reinhard Rieger"
+  },
+  "images": {
+    "ss": "images/fc/fc648f7907f7096eb7e1d50546a5d2e23f6eb580.png",
+    "sstitle": "images/ef/ef03969d188e35df42a7eca37eec88efcf2184aa.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

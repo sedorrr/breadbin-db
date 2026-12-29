@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "0065f54150ae772ff6306a949371360963ea495a",
+  "md5": "5512f02f61ac67ab8b048333b09574ff",
+  "crc32": "aaec3a15",
+  "size": 20631,
+  "format": "PRG",
+  "files": [
+    "plus_4_frogger.prg"
+  ],
+  "title": "Plus/4 Frogger",
+  "year": "2026",
+  "publisher": "Ian McDowell",
+  "developer": "Ian McDowell",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Frosch überquert eine stark befahrene Straße und danach einen Fluss, indem er auf Baumstämme und Schildkröten springt. Alle Buchten am oberen Rand müssen besetzt werden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.\n\nGestaltung: Ian McDowell",
+  "texts": {
+    "de": "Ein Frosch überquert eine stark befahrene Straße und danach einen Fluss, indem er auf Baumstämme und Schildkröten springt. Alle Buchten am oberen Rand müssen besetzt werden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, PAL und NTSC.\n\nGestaltung: Ian McDowell",
+    "en": "A frog crosses a busy road and then a river by jumping onto logs and turtles. All the bays at the top have to be filled.\n\nFor the Plus/4 or a C16 with 64 KB, PAL and NTSC.\n\nDesign: Ian McDowell"
+  },
+  "images": {
+    "ss": "images/0a/0a46878a548a53362129f1102d88a578dfde22f8.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "31710419c52334370604f40b3341ca98fb1f7181",
+  "md5": "de7d66c2f40ba42b9d110c818fb071f1",
+  "crc32": "09610a60",
+  "size": 266724,
+  "format": "TAP",
+  "files": [
+    "Green Beret (19xx)(-)(Side A).tap"
+  ],
+  "title": "Green Beret",
+  "year": "1986",
+  "publisher": "Imagine",
+  "developer": "David Ward; Original: Konami",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automaten Rush'n Attack: Ein Einzelkämpfer mit Messer läuft durch feindliche Stützpunkte, klettert über Leitern und nimmt Gegnern Waffen ab, um Gefangene zu befreien.\n\nFür den C16 mit 16 KB, nur PAL. Level 2 fehlt, Level 3 ist doppelt gespeichert.\n\nUmsetzung: David Ward",
+  "texts": {
+    "de": "Umsetzung des Automaten Rush'n Attack: Ein Einzelkämpfer mit Messer läuft durch feindliche Stützpunkte, klettert über Leitern und nimmt Gegnern Waffen ab, um Gefangene zu befreien.\n\nFür den C16 mit 16 KB, nur PAL. Level 2 fehlt, Level 3 ist doppelt gespeichert.\n\nUmsetzung: David Ward",
+    "en": "A conversion of the arcade game Rush'n Attack: a lone soldier with a knife runs through enemy bases, climbs ladders and takes weapons from enemies in order to free prisoners.\n\nFor the C16 with 16 KB, PAL only. Level 2 is missing and level 3 was saved twice.\n\nConversion: David Ward"
+  },
+  "images": {
+    "ss": "images/86/867adf98e0d00cffc6837165d651df346315968a.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

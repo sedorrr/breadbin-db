@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "17e5af93daa34b510e2f17425699b85dca71099f",
+  "md5": "309aad392d864c683e9e76ea890ca710",
+  "crc32": "07601387",
+  "size": 3598,
+  "format": "PRG",
+  "files": [
+    "Arrow Shooting (19xx)(M., Hubert)(DE).prg"
+  ],
+  "title": "Arrow Shooting",
+  "year": "1987",
+  "publisher": "Computer-Aktiv-Verlag",
+  "developer": "Mulisoft",
+  "genres": [
+    "Sport",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Bogenschießen: Der Pfeil wandert am linken Rand auf und ab, und im richtigen Moment schießt man ihn auf die Scheibe. Für die nächste Runde muss eine Mindestpunktzahl erreicht werden.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Commodore Welt“. Deutsche Texte.\n\nCode: Mulisoft",
+  "texts": {
+    "de": "Bogenschießen: Der Pfeil wandert am linken Rand auf und ab, und im richtigen Moment schießt man ihn auf die Scheibe. Für die nächste Runde muss eine Mindestpunktzahl erreicht werden.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus der Zeitschrift „Commodore Welt“. Deutsche Texte.\n\nCode: Mulisoft",
+    "en": "Archery: the arrow moves up and down on the left and you release it at the right moment to hit the target. A minimum score is needed to reach the next round.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from the German magazine “Commodore Welt”. Text in German.\n\nCode: Mulisoft"
+  },
+  "images": {
+    "ss": "images/67/67d44042ca8ed058b62053d67ead196bb9cf125e.png",
+    "sstitle": "images/7f/7fcaf954c5fd4f7f0b57a1440fc7ae8616d106f9.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

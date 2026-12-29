@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "da7661088827af7aa9a32cdba11420df3d0d9813",
+  "md5": "7741562d081b396e6593540d9b6775bd",
+  "crc32": "3c1893ed",
+  "size": 22209,
+  "format": "PRG",
+  "files": [
+    "Halallabirinthus (1989)(Novotrade)(hu).prg"
+  ],
+  "title": "Halállabirintus",
+  "year": "1989",
+  "publisher": "Novotrade",
+  "developer": "CSM",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "In einem weitläufigen Labyrinth sucht man neun Disketten und einen Schlüssel und muss danach vor Ablauf der Zeit den Ausgang erreichen. Wächter und Fallen versperren den Weg.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Der ungarische Titel bedeutet Todeslabyrinth.\n\nCode: CSM",
+  "texts": {
+    "de": "In einem weitläufigen Labyrinth sucht man neun Disketten und einen Schlüssel und muss danach vor Ablauf der Zeit den Ausgang erreichen. Wächter und Fallen versperren den Weg.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Der ungarische Titel bedeutet Todeslabyrinth.\n\nCode: CSM",
+    "en": "In a sprawling maze you look for nine floppy disks and a key and then have to reach the exit before time runs out. Guards and traps block the way.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. The Hungarian title means labyrinth of death.\n\nCode: CSM"
+  },
+  "images": {
+    "ss": "images/11/11658610b85cce41fc1007034a503fe7a5f425ab.png",
+    "sstitle": "images/1d/1d30d463664ed88fde77ffe25a68708cbae801dc.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

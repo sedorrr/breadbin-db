@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "9efa5d3b23d19de1455215e360f8084a427a090e",
+  "md5": "898d674e2a66f3d5ad91f1a1e8ef2bcd",
+  "crc32": "4175fff8",
+  "size": 23623,
+  "format": "PRG",
+  "files": [
+    "Alom Edes Alom (1990)(Winnetou)(HU)(FW).prg"
+  ],
+  "title": "Álom, édes álom",
+  "year": "1990",
+  "developer": "Winnetou",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Humorvolles Textabenteuer, das im Traum spielt: Man wacht im eigenen Bett auf, trifft Gestalten wie E.T. und Tarzan und soll dessen Schimpansin Cheeta finden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. Der Titel bedeutet Traum, süßer Traum.\n\nCode: Winnetou",
+  "texts": {
+    "de": "Humorvolles Textabenteuer, das im Traum spielt: Man wacht im eigenen Bett auf, trifft Gestalten wie E.T. und Tarzan und soll dessen Schimpansin Cheeta finden.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte. Der Titel bedeutet Traum, süßer Traum.\n\nCode: Winnetou",
+    "en": "A humorous text adventure set in a dream: you wake up in your own bed, meet characters such as E.T. and Tarzan and have to find his chimpanzee Cheeta.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian. The title means dream, sweet dream.\n\nCode: Winnetou"
+  },
+  "images": {
+    "ss": "images/17/17b5600984ffe0620fed38bc4c67d83f7874d890.png",
+    "sstitle": "images/72/7204978752b120d62c38eedae21a8fa33005f889.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

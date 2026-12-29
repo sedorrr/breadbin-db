@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "216e15e3e51795bb51f08051d07a571bd472c4cb",
+  "md5": "8047251f937dca5ff147225996271df0",
+  "crc32": "d6fe2322",
+  "size": 15220,
+  "format": "PRG",
+  "files": [
+    "Oliver Otthona (1988)(Novotrade)(hu).prg"
+  ],
+  "title": "Olivér otthona",
+  "year": "1988",
+  "publisher": "Novotrade",
+  "developer": "Mucsi, Batya (Octasoft)",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der Kater Olivér schleicht durch das Schloss eines bösen Zauberers und will die Prinzessin Doxia befreien. Unterwegs sammelt er Gegenstände und weicht Wächtern aus.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte; der Titel bedeutet: Olivér zu Hause.\n\nCode: Mucsi, Batya · Grafik: Jeva",
+  "texts": {
+    "de": "Der Kater Olivér schleicht durch das Schloss eines bösen Zauberers und will die Prinzessin Doxia befreien. Unterwegs sammelt er Gegenstände und weicht Wächtern aus.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte; der Titel bedeutet: Olivér zu Hause.\n\nCode: Mucsi, Batya · Grafik: Jeva",
+    "en": "Olivér the cat sneaks through the castle of an evil wizard to free Princess Doxia. On the way he collects objects and avoids guards.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian; the title means Olivér at home.\n\nCode: Mucsi, Batya · Graphics: Jeva"
+  },
+  "images": {
+    "ss": "images/61/6102e4db1c034d79961baf7cf653809348b92ac0.png",
+    "sstitle": "images/da/da9afc46ba985be73bf3795249d86913a8b54479.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

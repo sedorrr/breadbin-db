@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "550efe75e1c89bb59a09ec99796ef1ea662f30c8",
+  "md5": "6134ab1fb872c1ef8557781dd03070c9",
+  "crc32": "959f531f",
+  "size": 12161,
+  "format": "PRG",
+  "files": [
+    "Trouble For Bubble (1987)(Ott, Hartmut).prg"
+  ],
+  "title": "Trouble for Bubble",
+  "year": "1987",
+  "publisher": "Tronic-Verlag",
+  "developer": "Tiger-Soft",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "In 25 Leveln schießt man auf hüpfende Blasen und Gegner und darf sie dabei nicht berühren.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus einer deutschen Zeitschrift.\n\nCode: Tiger-Soft",
+  "texts": {
+    "de": "In 25 Leveln schießt man auf hüpfende Blasen und Gegner und darf sie dabei nicht berühren.\n\nFür den C16 mit 16 KB, PAL und NTSC. Programm zum Abtippen aus einer deutschen Zeitschrift.\n\nCode: Tiger-Soft",
+    "en": "In 25 levels you shoot at bouncing bubbles and enemies without touching them.\n\nFor the C16 with 16 KB, PAL and NTSC. A type-in program from a German magazine.\n\nCode: Tiger-Soft"
+  },
+  "images": {
+    "ss": "images/27/27b19ec13707bdb5dcaf239d3f7dbbea6882585c.png",
+    "sstitle": "images/81/81fa33d11460e545d3ab3720fa26b8d59b5857e7.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

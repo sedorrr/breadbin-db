@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9e32bc3d8819b2f0a055c567dc1c3ce5c69f0a95",
+  "md5": "4a2ce5234ab78d5c8772ec39331459d2",
+  "crc32": "38df09e4",
+  "size": 159322,
+  "format": "TAP",
+  "files": [
+    "Rockman (19xx)(-).tap"
+  ],
+  "title": "Rockman",
+  "year": "1985",
+  "publisher": "Mastertronic",
+  "developer": "Mark Srebalius",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach Art von Boulder Dash: Man gräbt sich durch die Erde, sammelt Diamanten und achtet auf Felsbrocken, die nachrutschen.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Mark Srebalius",
+  "texts": {
+    "de": "Spiel nach Art von Boulder Dash: Man gräbt sich durch die Erde, sammelt Diamanten und achtet auf Felsbrocken, die nachrutschen.\n\nFür den C16 mit 16 KB, PAL und NTSC.\n\nCode: Mark Srebalius",
+    "en": "A game in the style of Boulder Dash: you dig through the earth, collect diamonds and watch out for rocks that slide down.\n\nFor the C16 with 16 KB, PAL and NTSC.\n\nCode: Mark Srebalius"
+  },
+  "images": {
+    "ss": "images/58/58fa77bd62be027f1b39a69ab158663d3f9e1fc8.png",
+    "sstitle": "images/15/15f5ae1a382b9c318869a0a05861eac5a7b026ca.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

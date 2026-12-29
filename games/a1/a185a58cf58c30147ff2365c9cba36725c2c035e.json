@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a185a58cf58c30147ff2365c9cba36725c2c035e",
+  "md5": "178f886dfa9ee8d66ac587deca040c72",
+  "crc32": "5eef6555",
+  "size": 44413,
+  "format": "PRG",
+  "files": [
+    "Bosszu, A (19xx)(Science Fiction)(Plus4)(hu)[p].prg"
+  ],
+  "title": "A Bosszú",
+  "year": "1990",
+  "developer": "SF; Original: István Rátkai",
+  "genres": [
+    "Abenteuer / Grafik",
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textabenteuer mit Bildern: Es beginnt in einem kleinen Zimmer vor einem Plus/4, wo ein junger Mann den Auftrag erklärt. Man spricht mit allen, untersucht alles und gibt Befehle auf Ungarisch ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung vom C64; der Titel bedeutet „Die Rache“. Ungarische Texte.\n\nUmsetzung: SF",
+  "texts": {
+    "de": "Textabenteuer mit Bildern: Es beginnt in einem kleinen Zimmer vor einem Plus/4, wo ein junger Mann den Auftrag erklärt. Man spricht mit allen, untersucht alles und gibt Befehle auf Ungarisch ein.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Umsetzung vom C64; der Titel bedeutet „Die Rache“. Ungarische Texte.\n\nUmsetzung: SF",
+    "en": "A text adventure with pictures: it begins in a small room in front of a Plus/4, where a young man explains the task. You talk to everyone, examine everything and type commands in Hungarian.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Converted from the C64; the title means “The Revenge”. Text in Hungarian.\n\nConversion: SF"
+  },
+  "images": {
+    "ss": "images/f4/f45f8812b892763fbd0b1337e12035f3a5b8f164.png",
+    "sstitle": "images/bd/bd0e797aa5195034a3f2bfa741e8694ad251980c.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

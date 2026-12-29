@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "34bef7ec2ca78e67b093c26d729ba79f651d47e8",
+  "md5": "9b7652207791427dc25baa48ac229b9f",
+  "crc32": "cb608350",
+  "size": 2435,
+  "format": "PRG",
+  "files": [
+    "Alpha Moonbase (1986)(Kosa, Zoltan)(HU)(FW).prg"
+  ],
+  "title": "Alpha Moonbase",
+  "year": "1986",
+  "developer": "Zoltán Kosa",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Raumschiff soll zur Mondbasis gebracht werden. Zuerst geht es durch ein Asteroidenfeld, dann durch den Schutzschild der Basis und schließlich durch ein 124 km langes Tunnelsystem. Gesteuert wird mit den Pfeiltasten.\n\nFür den C16 mit 16 KB, PAL und NTSC. Ungarische Texte.\n\nCode: Zoltán Kosa",
+  "texts": {
+    "de": "Ein Raumschiff soll zur Mondbasis gebracht werden. Zuerst geht es durch ein Asteroidenfeld, dann durch den Schutzschild der Basis und schließlich durch ein 124 km langes Tunnelsystem. Gesteuert wird mit den Pfeiltasten.\n\nFür den C16 mit 16 KB, PAL und NTSC. Ungarische Texte.\n\nCode: Zoltán Kosa",
+    "en": "A spaceship has to be taken to the moon base. First you cross an asteroid field, then the shield of the base and finally a tunnel system 124 km long. You steer with the cursor keys.\n\nFor the C16 with 16 KB, PAL and NTSC. Text in Hungarian.\n\nCode: Zoltán Kosa"
+  },
+  "images": {
+    "ss": "images/41/41a83e971a7bdc0ace8acf4a009304db06666b96.png",
+    "sstitle": "images/a2/a2cba7e9e8f4350253c4e432e2bd132cf5c75d77.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

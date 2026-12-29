@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "c346500ca6603142e0bbef27cba9c31e8643c78b",
+  "md5": "95774ca3553aacfaddc896cd8f20c3f8",
+  "crc32": "e119f395",
+  "size": 25520,
+  "format": "PRG",
+  "files": [
+    "Nest of Fleas, The (1991)(Billy Yards).prg"
+  ],
+  "title": "The Nest of Fleas",
+  "year": "1990",
+  "publisher": "TBSO",
+  "developer": "Billy Yards",
+  "genres": [
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Abenteuer aus der Sicht eines Hundes: Man begibt sich auf die Suche nach Jeannie, gräbt, bellt, beißt und schnüffelt sich durch die Stadt und muss zwischendurch die Flöhe wegkratzen, ehe sie überhandnehmen. Die Befehle wählt man aus einer Liste.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Englische Texte.\n\nCode: Billy Yards",
+  "texts": {
+    "de": "Abenteuer aus der Sicht eines Hundes: Man begibt sich auf die Suche nach Jeannie, gräbt, bellt, beißt und schnüffelt sich durch die Stadt und muss zwischendurch die Flöhe wegkratzen, ehe sie überhandnehmen. Die Befehle wählt man aus einer Liste.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Englische Texte.\n\nCode: Billy Yards",
+    "en": "An adventure from a dog's point of view: you set out to find Jeannie, dig, bark, bite and sniff your way through town and have to scratch away the fleas before they take over. Commands are picked from a list.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in English.\n\nCode: Billy Yards"
+  },
+  "images": {
+    "sstitle": "images/a4/a4d77fdd42aa528c1009350c48527d661445a9af.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

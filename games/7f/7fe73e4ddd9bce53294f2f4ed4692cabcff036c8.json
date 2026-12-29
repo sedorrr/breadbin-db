@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "7fe73e4ddd9bce53294f2f4ed4692cabcff036c8",
+  "md5": "283cbf0462c4bc1c5a14440f3186b48b",
+  "crc32": "45a0afdd",
+  "size": 12289,
+  "format": "PRG",
+  "files": [
+    "Battle (1987)(Mastertronic).prg"
+  ],
+  "title": "Battle",
+  "year": "1987",
+  "publisher": "Mastertronic",
+  "developer": "Ken Smith",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Strategiespiel mit Land-, See- und Luftstreitkräften: Zwei Armeen in Rot und Blau stehen sich auf einer Karte mit Gelände gegenüber. Reihum bewegt man seine Einheiten und greift die des Gegners an, allein gegen den Rechner oder zu zweit.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Ken Smith",
+  "texts": {
+    "de": "Strategiespiel mit Land-, See- und Luftstreitkräften: Zwei Armeen in Rot und Blau stehen sich auf einer Karte mit Gelände gegenüber. Reihum bewegt man seine Einheiten und greift die des Gegners an, allein gegen den Rechner oder zu zweit.\n\nFür den C16 mit 16 KB, nur PAL.\n\nCode: Ken Smith",
+    "en": "A strategy game with land, sea and air units: two armies in red and blue face each other on a map with terrain. Taking turns, you move your units and attack those of the enemy, alone against the computer or with two players.\n\nFor the C16 with 16 KB, PAL only.\n\nCode: Ken Smith"
+  },
+  "images": {
+    "ss": "images/28/28459339b61ead40b775e86f0d24df4611d3f815.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sha1": "087fa5c90dccf757d1a0185cfe542a248e711ac7",
+  "md5": "43ea872fea23a83a7765b5ebac7be1b8",
+  "crc32": "e7fb11f2",
+  "size": 25010,
+  "format": "PRG",
+  "files": [
+    "Artur Kalandjai (1988)(Stevo - Mucsi)(HU)[cr Batya].prg"
+  ],
+  "title": "Artúr Kalandjai",
+  "year": "1988",
+  "publisher": "Stevo, Mucsi",
+  "developer": "Stevo, Mucsi",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Artúr läuft und springt durch 100 Level, sammelt Schätze ein und weicht Fallen und Gegnern aus.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte; der Titel bedeutet Arthurs Abenteuer.\n\nCode: Stevo, Mucsi · Grafik: Jeva",
+  "texts": {
+    "de": "Artúr läuft und springt durch 100 Level, sammelt Schätze ein und weicht Fallen und Gegnern aus.\n\nFür den Plus/4 oder einen C16 mit 64 KB, nur PAL. Ungarische Texte; der Titel bedeutet Arthurs Abenteuer.\n\nCode: Stevo, Mucsi · Grafik: Jeva",
+    "en": "Artúr runs and jumps through 100 levels, collects treasure and avoids traps and enemies.\n\nFor the Plus/4 or a C16 with 64 KB, PAL only. Text in Hungarian; the title means Arthur's Adventures.\n\nCode: Stevo, Mucsi · Graphics: Jeva"
+  },
+  "images": {
+    "sstitle": "images/12/123f90144738f64470ee3f20a0d3aa25a46e4cea.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

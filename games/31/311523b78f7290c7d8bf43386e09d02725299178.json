@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "311523b78f7290c7d8bf43386e09d02725299178",
+  "md5": "49df1dc382574a56d199ab87f5cecded",
+  "crc32": "86e913fe",
+  "size": 8350,
+  "format": "PRG",
+  "files": [
+    "Almatura (1987)(Novotrade)(HU).prg"
+  ],
+  "title": "Almatúra",
+  "year": "1987",
+  "publisher": "Novotrade",
+  "developer": "László Lakatos (Octasoft)",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Schlangenspiel aus Ungarn: Eine Raupe kriecht durch Gänge, frisst Äpfel und wird immer länger. Sie darf sich nicht selbst den Weg versperren, und die Zeit ist begrenzt.\n\nFür den C16 mit 16 KB, nur PAL. Der Titel bedeutet Apfeltour.\n\nCode: László Lakatos",
+  "texts": {
+    "de": "Schlangenspiel aus Ungarn: Eine Raupe kriecht durch Gänge, frisst Äpfel und wird immer länger. Sie darf sich nicht selbst den Weg versperren, und die Zeit ist begrenzt.\n\nFür den C16 mit 16 KB, nur PAL. Der Titel bedeutet Apfeltour.\n\nCode: László Lakatos",
+    "en": "A snake game from Hungary: a caterpillar crawls through corridors, eats apples and grows longer and longer. It must not block its own way, and time is limited.\n\nFor the C16 with 16 KB, PAL only. The title means apple tour.\n\nCode: László Lakatos"
+  },
+  "images": {
+    "ss": "images/44/4416cf2036ffd6e0283053a8085edf7879f777ba.png",
+    "sstitle": "images/4a/4a55469c82b45c6449a717a0c07e4d718e2ab76b.png"
+  },
+  "platform": "c16",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}
