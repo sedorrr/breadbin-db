@@ -36,9 +36,19 @@
   .lbl { font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
   .charts { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 12px; }
   .bars { display: grid; gap: 6px; margin-top: 8px; }
-  .bar { display: grid; grid-template-columns: 70px 1fr 40px; align-items: center; gap: 8px; font-size: 14px; }
+  .bar { display: grid; grid-template-columns: 80px 1fr 44px; align-items: center; gap: 8px; font-size: 14px; }
   .bar i { display: block; height: 10px; border-radius: 3px; background: var(--bar); min-width: 2px; }
   .bar span:last-child { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .bysys { margin-top: 12px; }
+  .sysrow { display: grid; grid-template-columns: 90px 1fr repeat(3, 72px); align-items: center; gap: 8px 12px; width: 100%;
+    padding: 5px 6px; margin: 0 -6px; box-sizing: content-box; font: inherit; font-size: 14px; text-align: left; color: var(--fg); background: none; border: 0; border-radius: 6px; }
+  button.sysrow { cursor: pointer; }
+  button.sysrow:hover, .sysrow[aria-pressed=true] { background: var(--bg); }
+  .sysrow[aria-pressed=true] { font-weight: 600; }
+  .sysrow i { display: block; height: 10px; border-radius: 3px; background: var(--bar); min-width: 2px; }
+  .sysrow span:nth-child(n+3) { text-align: right; font-variant-numeric: tabular-nums; }
+  .syshead { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  @media (max-width: 560px) { .sysrow { grid-template-columns: 1fr repeat(3, 70px); gap: 4px 8px; } .sysrow > .track { grid-column: 1 / -1; order: 1; } .syshead > .track { display: none; } }
   h2 { font-size: 18px; margin: 32px 0 10px; }
   .search { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .search input[type=search] { flex: 1 1 260px; min-width: 0; font: inherit; padding: 10px 12px; border-radius: 8px;
@@ -95,6 +105,11 @@
     <div class="card"><div class="num" id="s-img">…</div><div class="lbl" data-t="withimg">mit Bild</div></div>
     <div class="card"><div class="num" id="s-date">…</div><div class="lbl" data-t="stand">Stand</div></div>
   </section>
+  <section class="card bysys" id="bysys" hidden>
+    <div class="lbl" data-t="bysystem">Nach System</div>
+    <div class="sysrow syshead"><span></span><span class="track"></span><span data-t="games">Spiele</span><span data-t="files">Dateien</span><span data-t="withimg">mit Bild</span></div>
+    <div id="c-system"></div>
+  </section>
   <section class="charts">
     <div class="card"><div class="lbl" data-t="byformat">Nach Format</div><div class="bars" id="c-format"></div></div>
     <div class="card"><div class="lbl" data-t="bydecade">Nach Erscheinungsjahr</div><div class="bars" id="c-decade"></div></div>
@@ -122,7 +137,7 @@
 const EN = {
   lede: "Community data for Breadbin: self-written details and screenshots of games for the C64, C16/Plus4, VIC-20 and Amiga.",
   games: "Games", files: "Files", withimg: "with picture", stand: "Updated",
-  byformat: "By format", bydecade: "By release year", search: "Search", allformats: "All formats", allsystems: "All systems",
+  bysystem: "By system", byformat: "By format", bydecade: "By release year", search: "Search", allformats: "All formats", allsystems: "All systems",
   onlyimg: "picture only", showmore: "Show more", license: "Data and pictures under",
   dl: "Everything at once:", home: "Get the Breadbin app →", app: "Read and extend it with the Breadbin desktop app",
   ph: "Title, publisher, developer, genre, year …", unknown: "unknown",
@@ -186,7 +201,20 @@ function fillSystems() {
   }).join(" · ");
 }
 
+// Je System Spiele, Dateien, Spiele mit Bild; bleibt immer vollständig, ein Klick wählt das System (nochmal = alle).
+function systems() {
+  $("#bysys").hidden = DATA.systems.length < 2;
+  const rows = DATA.systems.map((s) => {
+    const g = DATA.games.filter((e) => e.sys === s.id);
+    return [s.id, g.length, g.reduce((n, e) => n + e.v.length, 0), g.filter((e) => e.sstitle || e.ss).length];
+  });
+  const max = Math.max(1, ...rows.map((r) => r[1]));
+  $("#c-system").innerHTML = rows.map(([id, n, f, b]) =>
+    `<button type="button" class="sysrow" data-sys="${esc(id)}" aria-pressed="${sysOf() === id}"><span>${esc(sysName(id))}</span><span class="track"><i style="width:${(n / max) * 100}%"></i></span><span>${nf(n)}</span><span>${nf(f)}</span><span>${nf(b)}</span></button>`).join("");
+}
+
 function stats() {
+  systems();
   const g = games();
   $("#s-games").textContent = nf(g.length);
   $("#s-files").textContent = nf(g.reduce((n, e) => n + e.v.length, 0));
@@ -272,6 +300,13 @@ $("#list").addEventListener("keydown", (ev) => { if ((ev.key === "Enter" || ev.k
 $("#more").addEventListener("click", more);
 let timer;
 $("#q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(search, 120); });
+$("#c-system").addEventListener("click", (ev) => {
+  const id = ev.target.closest("[data-sys]")?.dataset.sys;
+  if (!id) return;
+  $("#f-sys").value = sysOf() === id ? "" : id;
+  $("#f-sys").dispatchEvent(new Event("change"));
+  $(`#c-system [data-sys="${id}"]`).focus();
+});
 $("#f-sys").addEventListener("change", () => { stats(); fillFormats(); search(); });
 $("#f-format").addEventListener("change", search);
 $("#f-img").addEventListener("change", search);
