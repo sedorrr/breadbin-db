@@ -17,10 +17,10 @@
     "Geschicklichkeit"
   ],
   "players": "1",
-  "synopsis": "Snake-Spiel mit neun Spielarten: Man steuert die Schlange und frisst Äpfel. Bleibt sie zu lange ohne Apfel, wird sie hungrig und schnell und verhungert schließlich. In der Spielart „Deluxe“ bringen drei Sondergegenstände in Folge einen großen Bonus. Joystick in Port 2: hoch/runter wählt die Spielart, Feuer startet. Laut Vorspann stammt das Spiel von Fabrizio Caruso (geschrieben mit Cross-Lib).\n\nCrack von Hokuto Force, 14. Dezember 2026 (Kennung +2; Trainer von Black Beard: Unverwundbarkeit, kein Verhungern). Die Fassung trägt auf CSDb den Zusatz „1.0 Release Version“. Ein Original wurde nicht gefunden.",
+  "synopsis": "Snake-Spiel mit neun Spielarten: klassisch, „Frenzy“ mit vielen Äpfeln in schneller Folge und „Insane“ mit tödlichen Blöcken im Feld, dieselben drei ohne Außenwände sowie drei „Deluxe“-Stufen mit Sondergegenständen und unterschiedlich vielen Innenwänden. Findet die Schlange zu lange nichts zu fressen, wird sie hungrig und deutlich schneller und verhungert schließlich. Für jede Spielart wird ein Rekord geführt.\n\nJoystick in Port 2: hoch/runter wählt die Spielart, Feuer startet. Geschrieben in C mit Cross-Lib, einer Bibliothek für über 200 Rechner und Konsolen; für den C64 als PRG (Dezember 2026, auf GitHub).\n\nCrack von Hokuto Force, 14. Dezember 2026 (Kennung +2; Trainer von Black Beard: Unverwundbarkeit, kein Verhungern). Das Original ist ebenfalls in der Datenbank.",
   "texts": {
-    "de": "Snake-Spiel mit neun Spielarten: Man steuert die Schlange und frisst Äpfel. Bleibt sie zu lange ohne Apfel, wird sie hungrig und schnell und verhungert schließlich. In der Spielart „Deluxe“ bringen drei Sondergegenstände in Folge einen großen Bonus. Joystick in Port 2: hoch/runter wählt die Spielart, Feuer startet. Laut Vorspann stammt das Spiel von Fabrizio Caruso (geschrieben mit Cross-Lib).\n\nCrack von Hokuto Force, 14. Dezember 2026 (Kennung +2; Trainer von Black Beard: Unverwundbarkeit, kein Verhungern). Die Fassung trägt auf CSDb den Zusatz „1.0 Release Version“. Ein Original wurde nicht gefunden.",
-    "en": "A snake game with nine modes: steer the snake and eat the apples. Too long without one and the snake gets hungry and fast, then starves. In the \"Deluxe\" mode three special items in a row bring a big bonus. Joystick in port 2: up/down picks the mode, fire starts. According to the intro the game is by Fabrizio Caruso (written with Cross-Lib).\n\nCrack by Hokuto Force, 14 December 2026 (tag +2; trainer by Black Beard: invincibility, never starves). CSDb lists it as \"1.0 Release Version\". No original was found."
+    "de": "Snake-Spiel mit neun Spielarten: klassisch, „Frenzy“ mit vielen Äpfeln in schneller Folge und „Insane“ mit tödlichen Blöcken im Feld, dieselben drei ohne Außenwände sowie drei „Deluxe“-Stufen mit Sondergegenständen und unterschiedlich vielen Innenwänden. Findet die Schlange zu lange nichts zu fressen, wird sie hungrig und deutlich schneller und verhungert schließlich. Für jede Spielart wird ein Rekord geführt.\n\nJoystick in Port 2: hoch/runter wählt die Spielart, Feuer startet. Geschrieben in C mit Cross-Lib, einer Bibliothek für über 200 Rechner und Konsolen; für den C64 als PRG (Dezember 2026, auf GitHub).\n\nCrack von Hokuto Force, 14. Dezember 2026 (Kennung +2; Trainer von Black Beard: Unverwundbarkeit, kein Verhungern). Das Original ist ebenfalls in der Datenbank.",
+    "en": "A Snake game with nine modes: classic, \"Frenzy\" with many apples in quick succession and \"Insane\" with deadly blocks on the field, the same three without outer walls, and three \"Deluxe\" levels with special items and varying numbers of inner walls. If the snake goes too long without food it gets hungry and much faster, and finally starves. A record is kept for each mode.\n\nJoystick in port 2: up/down selects the mode, fire starts. Written in C with Cross-Lib, a library for more than 200 computers and consoles; released for the C64 as a PRG (December 2026, on GitHub).\n\nCrack by Hokuto Force, 14 December 2026 (tag +2; trainer by Black Beard: invulnerability, no starvation). The original is also in the database."
   },
   "images": {
     "ss": "images/53/53b357d6c65098abf451b813a88cb1154d16efd2.png",
@@ -32,6 +32,12 @@
       "by": "Breadbin",
       "contribution": 55,
       "action": "added"
+    },
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "changed"
     }
   ]
 }

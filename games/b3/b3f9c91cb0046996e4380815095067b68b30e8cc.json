@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b3f9c91cb0046996e4380815095067b68b30e8cc",
+  "md5": "6fa6136b96810c6e36e4822bd7037a3e",
+  "crc32": "0253fe96",
+  "size": 48495,
+  "format": "PRG",
+  "files": [
+    "schifosi.prg"
+  ],
+  "title": "Avventura Infernale",
+  "year": "2026",
+  "publisher": "Buciodeculosoft",
+  "developer": "Buciodeculosoft",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Als Richard Benson, in Rückenansicht mit langer Mähne, zieht man aus, um den „wahren Metal“ zu retten. Mit der Gitarre verschießt man brennende Plektren, die sich zu einem Fächerschuss aufrüsten lassen, gegen Teufelchen und Flugsaurier. Fünf Level – von der Via delle Albizzie über ein Fernsehstudio, die Bühne von Sanremo und ein Hotel in Vancouver bis zum Thron von Sadanah – enden jeweils mit einem Bossgegner, der auf Figuren der Musikwelt anspielt.\n\nMan beginnt mit drei Leben und erhält alle 50.000 Punkte ein weiteres. Multicolor-Grafik mit digitalisiertem Porträt im Titelbild, Metal-Musik aus dem SID. Die Texte sind italienisch; das Spiel liegt als PRG vor (Dezember 2026).",
+  "texts": {
+    "de": "Als Richard Benson, in Rückenansicht mit langer Mähne, zieht man aus, um den „wahren Metal“ zu retten. Mit der Gitarre verschießt man brennende Plektren, die sich zu einem Fächerschuss aufrüsten lassen, gegen Teufelchen und Flugsaurier. Fünf Level – von der Via delle Albizzie über ein Fernsehstudio, die Bühne von Sanremo und ein Hotel in Vancouver bis zum Thron von Sadanah – enden jeweils mit einem Bossgegner, der auf Figuren der Musikwelt anspielt.\n\nMan beginnt mit drei Leben und erhält alle 50.000 Punkte ein weiteres. Multicolor-Grafik mit digitalisiertem Porträt im Titelbild, Metal-Musik aus dem SID. Die Texte sind italienisch; das Spiel liegt als PRG vor (Dezember 2026).",
+    "en": "As Richard Benson, seen from behind with his long mane, you set out to save “true metal”. The guitar fires flaming picks, which can be upgraded to a spread shot, at little devils and pterodactyls. Five levels – from Via delle Albizzie through a TV studio, the Sanremo stage and a hotel in Vancouver to the throne of Sadanah – each end with a boss that parodies figures from the music world.\n\nYou start with three lives and earn another every 50,000 points. Multicolour graphics with a digitised portrait on the title screen and SID metal music. The texts are in Italian; the game comes as a PRG (December 2026)."
+  },
+  "images": {
+    "ss": "images/e5/e506ef7b80797d8d8df1505849b5222b4d0b72f1.png",
+    "sstitle": "images/40/40ee33995b9533109cf5d88f45df8c874dfd1923.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

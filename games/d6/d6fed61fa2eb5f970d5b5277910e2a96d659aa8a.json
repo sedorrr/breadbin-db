@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d6fed61fa2eb5f970d5b5277910e2a96d659aa8a",
+  "md5": "25117065aa7541766d23a82715ce29a4",
+  "crc32": "059afb15",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "CommodoreCanyon-v11.d64"
+  ],
+  "title": "Commodore Canyon",
+  "year": "2026",
+  "publisher": "ZeroPage Studios",
+  "developer": "Marcel I. Lansing",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Hubschrauber-Shooter nach dem Vorbild des Automaten Super Cobra (Konami, 1981): Man fliegt durch 11 Strecken mit scrollendem Gelände, bekämpft Raketen und Verteidigungsanlagen mit Bordkanone und Bomben und füllt den Tank an Treibstoffdepots nach. Zum Schluss wird die Fracht an der letzten Basis mit der Winde geborgen; danach beginnt die Mission von vorn.\n\nVersion 1.1 als D64 und Modul, PAL und NTSC, englisch. Joystick in Port 2 oder W A S D und F; Single-Button-Steuerung oder mit SPACE auf dem Titelbild getrennte Bomben auf der Leertaste. Drei Leben, Extraleben bei 10.000 Punkten, Bestenliste auf Diskette. Inoffizielles, kostenloses Fanprojekt (Dezember 2026).\n\nCode: Marcel I. Lansing · Grafik: Daniel Mercer · Sound: Marie Vickers",
+  "texts": {
+    "de": "Hubschrauber-Shooter nach dem Vorbild des Automaten Super Cobra (Konami, 1981): Man fliegt durch 11 Strecken mit scrollendem Gelände, bekämpft Raketen und Verteidigungsanlagen mit Bordkanone und Bomben und füllt den Tank an Treibstoffdepots nach. Zum Schluss wird die Fracht an der letzten Basis mit der Winde geborgen; danach beginnt die Mission von vorn.\n\nVersion 1.1 als D64 und Modul, PAL und NTSC, englisch. Joystick in Port 2 oder W A S D und F; Single-Button-Steuerung oder mit SPACE auf dem Titelbild getrennte Bomben auf der Leertaste. Drei Leben, Extraleben bei 10.000 Punkten, Bestenliste auf Diskette. Inoffizielles, kostenloses Fanprojekt (Dezember 2026).\n\nCode: Marcel I. Lansing · Grafik: Daniel Mercer · Sound: Marie Vickers",
+    "en": "A helicopter shooter modelled on the Super Cobra arcade game (Konami, 1981): the player flies through 11 routes of scrolling terrain, fights rockets and defences with guns and bombs and refuels at fuel depots. At the end the cargo is winched out from the final base, after which the mission repeats.\n\nVersion 1.1 as D64 and cartridge, PAL and NTSC, English. Joystick in port 2 or W A S D and F; single-button control, or press SPACE on the title screen to put bombs on the space bar. Three lives, an extra one at 10,000 points, high scores on disk. Unofficial free fan project (December 2026).\n\nCode: Marcel I. Lansing · Graphics: Daniel Mercer · Sound: Marie Vickers"
+  },
+  "images": {
+    "ss": "images/4d/4d30373ceb7a899acaca1735b3468456f3d132d6.png",
+    "sstitle": "images/7e/7e2ead8964e5fb2fdcb404998f715a7fbf923b53.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

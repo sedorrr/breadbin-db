@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "efdf78d039fca6bac640cd17a4905aeabf01bdf2",
+  "md5": "2f4bcea6a28df0e19e5b9f0cbedaa1f0",
+  "crc32": "81786971",
+  "size": 1050688,
+  "format": "CRT",
+  "files": [
+    "LV426_M40.8.crt"
+  ],
+  "title": "LV-426",
+  "year": "2026",
+  "publisher": "Ted Soft",
+  "developer": "Technician Ted",
+  "genres": [
+    "Shooter",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der Kontakt zur Terraforming-Kolonie Hadley's Hope auf LV-426 ist abgebrochen, und ein Trupp Colonial Marines soll nachsehen. Das Action-Abenteuer in Ich-Perspektive ist eine inoffizielle Fan-Hommage an den Film „Aliens“ (1986): In neun Missionen erkundet man texturierte 3D-Umgebungen mit Bewegungsmelder, Pulsgewehr, Schrotflinte, Smart Gun, Flammenwerfer und aufstellbaren Geschütztürmen, bis hin zum Kampf gegen die Königin im Power Loader.\n\nFreischaltbar sind ein härterer Director's Cut, der Wellenmodus Last Stand und – nach dem Fund aller elf Aufzeichnungen – ein Ausflug in das fremde Raumschiff. 24 illustrierte Zwischenbilder, animierte Funksprüche, SID-Musik und Effekte.\n\n1-MB-EasyFlash-Modul für PAL-C64; Freischaltungen und Aufzeichnungen werden nur auf ein beschreibbares Modul gespeichert (in VICE das Zurückschreiben einschalten). Steuerung mit Joystick in Port 2 oder Q, A, O, P und Leertaste; Missionen lassen sich per Code anwählen. Texte englisch.",
+  "texts": {
+    "de": "Der Kontakt zur Terraforming-Kolonie Hadley's Hope auf LV-426 ist abgebrochen, und ein Trupp Colonial Marines soll nachsehen. Das Action-Abenteuer in Ich-Perspektive ist eine inoffizielle Fan-Hommage an den Film „Aliens“ (1986): In neun Missionen erkundet man texturierte 3D-Umgebungen mit Bewegungsmelder, Pulsgewehr, Schrotflinte, Smart Gun, Flammenwerfer und aufstellbaren Geschütztürmen, bis hin zum Kampf gegen die Königin im Power Loader.\n\nFreischaltbar sind ein härterer Director's Cut, der Wellenmodus Last Stand und – nach dem Fund aller elf Aufzeichnungen – ein Ausflug in das fremde Raumschiff. 24 illustrierte Zwischenbilder, animierte Funksprüche, SID-Musik und Effekte.\n\n1-MB-EasyFlash-Modul für PAL-C64; Freischaltungen und Aufzeichnungen werden nur auf ein beschreibbares Modul gespeichert (in VICE das Zurückschreiben einschalten). Steuerung mit Joystick in Port 2 oder Q, A, O, P und Leertaste; Missionen lassen sich per Code anwählen. Texte englisch.",
+    "en": "Contact with the terraforming colony of Hadley's Hope on LV-426 has been lost, and a detachment of Colonial Marines is sent to investigate. This first-person action adventure is an unofficial fan tribute to the film “Aliens” (1986): across nine missions you explore texture-mapped 3D environments with a motion tracker, pulse rifle, shotgun, smart gun, flamethrower and deployable sentry guns, up to the showdown with the Queen in the Power Loader.\n\nUnlockable extras are a tougher Director's Cut, the wave-based Last Stand mode and – once all eleven archive records are found – an expedition into the alien spacecraft. 24 illustrated cinematic screens, animated radio messages, SID music and effects.\n\n1 MB EasyFlash cartridge for a PAL C64; unlocks and records are only kept on a writable cartridge (enable write-back in VICE). Controlled with a joystick in port 2 or Q, A, O, P and Space; missions can be selected by code. In-game text is English."
+  },
+  "images": {
+    "ss": "images/9f/9ff2d37e5b9afcb93763461ec60b829372269558.png",
+    "sstitle": "images/e1/e1aac8958983ace7dbc2bd787af3f1a8161ad704.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

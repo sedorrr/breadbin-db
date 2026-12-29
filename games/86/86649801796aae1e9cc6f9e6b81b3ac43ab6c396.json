@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "86649801796aae1e9cc6f9e6b81b3ac43ab6c396",
+  "md5": "4d998d62a3f4f481fed0c1863e300160",
+  "crc32": "4f78f6b6",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Three Weeks in Paradise +5DP&Map.d64"
+  ],
+  "title": "Three Weeks in Paradise +5DP&Map",
+  "year": "2026",
+  "publisher": "Cybortech",
+  "developer": "Cybortech",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "C64-Umsetzung des Spectrum-48K-Spiels „Three Weeks in Paradise“ von Mikro-Gen (1986). Wallys Familie ist im Dschungel-Urlaub in Not geraten: Wilma hängt kopfüber an einem Baum, Herbert sitzt im Kochtopf. Um beide zu befreien, muss man Gegenstände finden und am richtigen Ort einsetzen; man trägt höchstens zwei davon. Gegner zehren langsam an der Kraft, Fallen töten sofort; es gibt vier Leben.\n\nNur PAL, Englisch, Tastatur oder Joystick in Port 2. Eine Karte liegt bei.\n\nVon Cybortech, Dezember 2026, auf Grundlage des C64-Codes von „Everyone's a Wally“ und „Herbert's Dummy Run“. +5DP: fünf Trainer (endlose Leben, harmlose Gegner, Fallen töten nicht, Licht im dunklen Wald, Raumwechsel mit F1/F3) und Anleitung.",
+  "texts": {
+    "de": "C64-Umsetzung des Spectrum-48K-Spiels „Three Weeks in Paradise“ von Mikro-Gen (1986). Wallys Familie ist im Dschungel-Urlaub in Not geraten: Wilma hängt kopfüber an einem Baum, Herbert sitzt im Kochtopf. Um beide zu befreien, muss man Gegenstände finden und am richtigen Ort einsetzen; man trägt höchstens zwei davon. Gegner zehren langsam an der Kraft, Fallen töten sofort; es gibt vier Leben.\n\nNur PAL, Englisch, Tastatur oder Joystick in Port 2. Eine Karte liegt bei.\n\nVon Cybortech, Dezember 2026, auf Grundlage des C64-Codes von „Everyone's a Wally“ und „Herbert's Dummy Run“. +5DP: fünf Trainer (endlose Leben, harmlose Gegner, Fallen töten nicht, Licht im dunklen Wald, Raumwechsel mit F1/F3) und Anleitung.",
+    "en": "C64 conversion of Mikro-Gen's Spectrum 48K game “Three Weeks in Paradise” (1986). Wally's family is in trouble on a jungle holiday: Wilma hangs upside down from a tree and Herbert sits in a cooking pot. To free them you have to find objects and use them in the right place; you can carry two at most. Creatures slowly wear you down, traps kill at once; you have four lives.\n\nPAL only, English, keyboard or joystick in port 2. A map is included.\n\nBy Cybortech, December 2026, based on the C64 code of “Everyone's a Wally” and “Herbert's Dummy Run”. +5DP: five trainers (endless lives, harmless creatures, traps do not kill, light in the dark forest, changing rooms with F1/F3) and docs."
+  },
+  "images": {
+    "ss": "images/9a/9ae5835ddb3e80c70a9473555d714451887027ff.png",
+    "sstitle": "images/6a/6a63d4a3283492026a2945c597134efc63e57c9f.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

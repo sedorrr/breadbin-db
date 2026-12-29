@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "23277512ad081953f9a552e844bd6ac6effdac1a",
+  "md5": "3ada52654c9efe40a7217fce2414e4b7",
+  "crc32": "0d55462f",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Stargate 64 +D [Nostalgia].d64"
+  ],
+  "title": "Stargate 64 +D",
+  "year": "1983",
+  "publisher": "Tec Software",
+  "developer": "Chris Trautman",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Man fliegt eine Landefähre, die vom Mutterschiff auf einen verlassenen Planeten geschickt wird und prüfen soll, ob dort noch automatische Abwehranlagen aktiv sind. Damit die Tankstation erscheint, muss man durch ein Sternentor fliegen. Nach zehn Durchgängen taucht das Mutterschiff auf, in dessen Andockbucht gelandet werden muss.\n\nJoystick in Port 2: hoch gibt Schub, links und rechts steuern; unterwegs weicht man Sternen aus. Englisch. Das Spiel galt als verschollen und wurde im November 2026 von Games That Weren't veröffentlicht.\n\nFassung von Abnormal und Nostalgia, Dezember 2026, mit Anleitung (+D). Crack: 6R6 · Vorlage: ZTH",
+  "texts": {
+    "de": "Man fliegt eine Landefähre, die vom Mutterschiff auf einen verlassenen Planeten geschickt wird und prüfen soll, ob dort noch automatische Abwehranlagen aktiv sind. Damit die Tankstation erscheint, muss man durch ein Sternentor fliegen. Nach zehn Durchgängen taucht das Mutterschiff auf, in dessen Andockbucht gelandet werden muss.\n\nJoystick in Port 2: hoch gibt Schub, links und rechts steuern; unterwegs weicht man Sternen aus. Englisch. Das Spiel galt als verschollen und wurde im November 2026 von Games That Weren't veröffentlicht.\n\nFassung von Abnormal und Nostalgia, Dezember 2026, mit Anleitung (+D). Crack: 6R6 · Vorlage: ZTH",
+    "en": "You fly a lander sent from the mothership to a deserted planet to check whether automated defence systems are still active there. To make the fuel stop appear you have to pass through a stargate. After ten passes the mothership shows up, and you have to land in its docking bay.\n\nEnglish. The game was considered lost and was released by Games That Weren't in November 2026.\n\nVersion by Abnormal and Nostalgia, December 2026, with docs (+D). Crack: 6R6 · Original supply: ZTH"
+  },
+  "images": {
+    "ss": "images/84/84055e6340c870307fe4cf44b0353dba3a00f6c8.png",
+    "sstitle": "images/9d/9d637abe9897175f2eec575275998b19ac239849.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

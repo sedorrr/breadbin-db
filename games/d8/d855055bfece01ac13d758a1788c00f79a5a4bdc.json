@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d855055bfece01ac13d758a1788c00f79a5a4bdc",
+  "md5": "a64852b31bb143b88fae5dd17755b349",
+  "crc32": "d4fe36f3",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "bramble-midnight-spark-c64.d64"
+  ],
+  "title": "Bramble's Midnight Spark",
+  "year": "2026",
+  "publisher": "LastTokenGames",
+  "developer": "LastTokenGames",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Silvester, 23:48 Uhr, und noch kein Feuerwerk brennt: Der Dachs Bramble entzündet seine Wunderkerze an einer Feuerschale, hält sie an eine Lunte und rennt. Sind alle Raketen eines Bildschirms gezündet, springt er auf die große und fliegt ins nächste der 12 Level, vom Dorfplatz bis zur Spitze des Uhrturms. Für das ganze Spiel läuft eine gemeinsame Uhr mit zwölf Minuten: Jedes Missgeschick kostet 10 Sekunden, jede der 12 versteckten Glücksrosinen bringt 20 Sekunden zurück.\n\nJoystick in Port 2 (Feuer springt) oder Tasten O, P, Q, A und Leertaste; H pausiert. Ab Level 4 lässt sich im Menü ein späterer Start wählen. Für PAL entwickelt, als PRG und D64; Sprache Englisch. Laut Autor bisher nur im Emulator getestet. Preis frei wählbar.",
+  "texts": {
+    "de": "Silvester, 23:48 Uhr, und noch kein Feuerwerk brennt: Der Dachs Bramble entzündet seine Wunderkerze an einer Feuerschale, hält sie an eine Lunte und rennt. Sind alle Raketen eines Bildschirms gezündet, springt er auf die große und fliegt ins nächste der 12 Level, vom Dorfplatz bis zur Spitze des Uhrturms. Für das ganze Spiel läuft eine gemeinsame Uhr mit zwölf Minuten: Jedes Missgeschick kostet 10 Sekunden, jede der 12 versteckten Glücksrosinen bringt 20 Sekunden zurück.\n\nJoystick in Port 2 (Feuer springt) oder Tasten O, P, Q, A und Leertaste; H pausiert. Ab Level 4 lässt sich im Menü ein späterer Start wählen. Für PAL entwickelt, als PRG und D64; Sprache Englisch. Laut Autor bisher nur im Emulator getestet. Preis frei wählbar.",
+    "en": "It is 23:48 on New Year's Eve and no firework is lit yet: Bramble the badger lights his sparkler at a brazier, touches it to a fuse and runs. Once every rocket on the screen has gone, he jumps onto the big one and rides it to the next of 12 levels, from the village square to the top of the clock tower. A single twelve-minute clock runs for the whole game: every accident costs 10 seconds, and each of the 12 hidden lucky raisins gives back 20 seconds.\n\nJoystick in port 2 (fire jumps) or keys O, P, Q, A and space; H pauses. From level 4 on, a later starting point can be chosen in the menu. Made for PAL, as PRG and D64; in English. According to the author it has only been tested in emulation. Pay what you want."
+  },
+  "images": {
+    "ss": "images/1d/1d249cd96894316c3df51300bb3608c9ee688dea.png",
+    "sstitle": "images/ca/caa875842969001bcec006e7ceb98ef6df8af38e.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

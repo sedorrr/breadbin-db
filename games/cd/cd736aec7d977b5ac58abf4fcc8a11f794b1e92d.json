@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "cd736aec7d977b5ac58abf4fcc8a11f794b1e92d",
+  "md5": "850c6f22730aafbb236172cfdda5143d",
+  "crc32": "65270e7f",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "scrooge88-side1.d64"
+  ],
+  "title": "Scrooge '88",
+  "year": "2026",
+  "publisher": "mauriban",
+  "developer": "Maurizio Banavage",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Heiligabend 1988: Der Fernsehchef Frank hat für Weihnachten nichts übrig, bis sein seit sieben Jahren toter früherer Chef drei Geister ankündigt. Frank reist durch Vergangenheit, Gegenwart und eine kalte Zukunft und muss rechtzeitig ins Studio zurück, um die Live-Sendung zu retten. Fünf Kapitel mit fast jedes Mal anderem Spieltyp, darunter Plattformeinlagen in einem Fernseher von 1955 und vier Taxifahrten aus Fahrersicht, deren gesammelte Weihnachtsstimmung die Energie für den folgenden Abschnitt ist. Inoffizielles Fanspiel zum Film „Die Geister, die ich rief“ (Scrooged).\n\nReines Maschinenprogramm mit Fortsetzungscodes; die Highscores speichert nur die Diskettenfassung. Joystick in Port 2, Feuer für Aktionen, Leertaste pausiert; kein Modul eingesteckt. Für PAL-C64 (NTSC ungetestet), erschienen auf zwei Diskettenseiten und als Tape, mit 20-seitigem Handbuch; Sprache Englisch.\n\nCode und Design: Maurizio Banavage (MB Software)",
+  "texts": {
+    "de": "Heiligabend 1988: Der Fernsehchef Frank hat für Weihnachten nichts übrig, bis sein seit sieben Jahren toter früherer Chef drei Geister ankündigt. Frank reist durch Vergangenheit, Gegenwart und eine kalte Zukunft und muss rechtzeitig ins Studio zurück, um die Live-Sendung zu retten. Fünf Kapitel mit fast jedes Mal anderem Spieltyp, darunter Plattformeinlagen in einem Fernseher von 1955 und vier Taxifahrten aus Fahrersicht, deren gesammelte Weihnachtsstimmung die Energie für den folgenden Abschnitt ist. Inoffizielles Fanspiel zum Film „Die Geister, die ich rief“ (Scrooged).\n\nReines Maschinenprogramm mit Fortsetzungscodes; die Highscores speichert nur die Diskettenfassung. Joystick in Port 2, Feuer für Aktionen, Leertaste pausiert; kein Modul eingesteckt. Für PAL-C64 (NTSC ungetestet), erschienen auf zwei Diskettenseiten und als Tape, mit 20-seitigem Handbuch; Sprache Englisch.\n\nCode und Design: Maurizio Banavage (MB Software)",
+    "en": "Christmas Eve 1988: television boss Frank has no time for Christmas until his former boss, dead for seven years, announces three spirits. Frank travels through the past, the present and a cold future and has to get back to the studio in time to save the live show. Five chapters with a different kind of game in almost every stage, including a platform section inside a 1955 television set and four first-person taxi rides whose collected Christmas spirit becomes your energy for the following stage. An unofficial fan game based on the film “Scrooged”.\n\nPure machine code with continue codes; high scores are saved only by the disk version. Joystick in port 2, fire for actions, Space pauses; no cartridge plugged in. For PAL C64 (NTSC untested), released on two disk sides and on tape, with a 20-page manual; in English.\n\nCode and design: Maurizio Banavage (MB Software)"
+  },
+  "images": {
+    "ss": "images/5c/5c85820581cd07693c2f47af401456390e70c09b.png",
+    "sstitle": "images/71/71215093b308ab78116cff27e950592bbdd88b27.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

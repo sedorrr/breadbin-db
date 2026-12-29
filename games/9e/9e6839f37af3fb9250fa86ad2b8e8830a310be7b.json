@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9e6839f37af3fb9250fa86ad2b8e8830a310be7b",
+  "md5": "6830e43560f2e39b2a84e5b5a88f7fc6",
+  "crc32": "99f02b5d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "holeshot.d64"
+  ],
+  "title": "Holeshot",
+  "year": "2026",
+  "publisher": "Gheezer",
+  "developer": "Gheezer",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Dragster-Rennspiel: Mit 1.000 Dollar und einem Straßenwagen auf abgefahrenen Reifen fährt man Beschleunigungsrennen um Preisgeld bis hinauf zur Top-Fuel-Klasse. Vor dem Start werden die Reifen mit einem Burnout angewärmt, dann gilt es, die Drehzahl zu halten, bei Grün loszufahren und im richtigen Moment zu schalten. Es gibt fünf Klassen mit je sechs Gegnern, Tuning an Motor, Fahrwerk, Reifen und Kupplung, eine Lizenz und neue Chassis.\n\nSteuerung mit Joystick in Port 2: Feuer gibt Gas, oben startet und schaltet, unten zündet in der Klasse Pro Modified das Nitrous. Die Karriere wird auf der Diskette gespeichert, Schnellrennen starten direkt vom Titelbild. Läuft auf PAL und NTSC, als D64; Sprache Englisch. Der Quelltext (KickStudio BASIC) liegt bei.",
+  "texts": {
+    "de": "Dragster-Rennspiel: Mit 1.000 Dollar und einem Straßenwagen auf abgefahrenen Reifen fährt man Beschleunigungsrennen um Preisgeld bis hinauf zur Top-Fuel-Klasse. Vor dem Start werden die Reifen mit einem Burnout angewärmt, dann gilt es, die Drehzahl zu halten, bei Grün loszufahren und im richtigen Moment zu schalten. Es gibt fünf Klassen mit je sechs Gegnern, Tuning an Motor, Fahrwerk, Reifen und Kupplung, eine Lizenz und neue Chassis.\n\nSteuerung mit Joystick in Port 2: Feuer gibt Gas, oben startet und schaltet, unten zündet in der Klasse Pro Modified das Nitrous. Die Karriere wird auf der Diskette gespeichert, Schnellrennen starten direkt vom Titelbild. Läuft auf PAL und NTSC, als D64; Sprache Englisch. Der Quelltext (KickStudio BASIC) liegt bei.",
+    "en": "Drag racing game: starting with 1,000 dollars and a street car on worn tyres, you race for prize money on the way up to Top Fuel. A burnout warms the tyres before the start, then you hold the revs, launch on green and shift at the right moment. There are five classes with six rivals each, upgrades for engine, suspension, tyres and clutch, a licence and new chassis to buy.\n\nJoystick in port 2: fire is the throttle, up launches and shifts, down triggers nitrous in Pro Modified. The career is saved on the disk and quick races start straight from the title screen. Runs on PAL and NTSC, supplied as a D64; in English. The source code (KickStudio BASIC) is included."
+  },
+  "images": {
+    "ss": "images/47/47c4f2bb22be97826604c55b010370b82636c49d.png",
+    "sstitle": "images/71/71adb34203b4285b1e57e8b1173aa3124686026e.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

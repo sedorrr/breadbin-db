@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4c3b6ce6767968b7ec8fcaa3238ad83b3065b223",
+  "md5": "6da5a2e1548166f7756d24338e068e7b",
+  "crc32": "b2bbfebc",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "La Fabbrica side b.d64"
+  ],
+  "title": "La Lunga Notte di Babbo Natale",
+  "year": "2026",
+  "publisher": "un idea di ATP",
+  "developer": "un idea di ATP",
+  "genres": [
+    "Arcade",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Mehrstufiges Arcadespiel zu Heiligabend, auf der itch-Adresse auch „La Fabbrica di Babbo Natale“ genannt: Der Grinch und seine Maus wollen die Bescherung sabotieren. Der Weihnachtsmann repariert in der Fabrik Pakete auf den Förderbändern und hält den Kamin warm, verteidigt den Schlitten mit Schneebällen, sucht Schlüssel in verschneiten Labyrinthen, wirft Geschenke in Schornsteine und stellt sich im fünften Level zum Endkampf in der Luft. Es gibt drei Durchgänge mit steigender Schwierigkeit; die Level 4 und 5 werden erst in späteren Durchgängen erreicht.\n\nZwei Diskettenseiten (für Level 5 wird Seite 2 verlangt), für PAL. Joystick in Port 2 oder Tastatur. Freigeschaltete Level und eine Top-6-Liste werden auf Diskette gespeichert. Texte Italienisch; eine italienische Anleitung (PDF) liegt bei.",
+  "texts": {
+    "de": "Mehrstufiges Arcadespiel zu Heiligabend, auf der itch-Adresse auch „La Fabbrica di Babbo Natale“ genannt: Der Grinch und seine Maus wollen die Bescherung sabotieren. Der Weihnachtsmann repariert in der Fabrik Pakete auf den Förderbändern und hält den Kamin warm, verteidigt den Schlitten mit Schneebällen, sucht Schlüssel in verschneiten Labyrinthen, wirft Geschenke in Schornsteine und stellt sich im fünften Level zum Endkampf in der Luft. Es gibt drei Durchgänge mit steigender Schwierigkeit; die Level 4 und 5 werden erst in späteren Durchgängen erreicht.\n\nZwei Diskettenseiten (für Level 5 wird Seite 2 verlangt), für PAL. Joystick in Port 2 oder Tastatur. Freigeschaltete Level und eine Top-6-Liste werden auf Diskette gespeichert. Texte Italienisch; eine italienische Anleitung (PDF) liegt bei.",
+    "en": "A multi-level Christmas Eve arcade game, also called “La Fabbrica di Babbo Natale” in its itch address: the Grinch and his mouse want to sabotage the delivery. Santa repairs parcels on the factory conveyor belts while keeping the fireplace warm, defends his sleigh with snowballs, hunts for keys in snowy mazes, drops presents down chimneys and finally fights an aerial showdown on level 5. There are three loops of rising difficulty; levels 4 and 5 are only reached in later loops.\n\nTwo disk sides (level 5 asks for side 2), made for PAL. Joystick in port 2 or keyboard. Unlocked levels and a top-6 table are saved to disk. Text in Italian; an Italian manual (PDF) is included."
+  },
+  "images": {
+    "ss": "images/97/97f62cd140639c053319d20e7b4507f64983a281.png",
+    "sstitle": "images/11/11b26ea0d0bb29ec687ae05a79dbf888e1ef0328.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

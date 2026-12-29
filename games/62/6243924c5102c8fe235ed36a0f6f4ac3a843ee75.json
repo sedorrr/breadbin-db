@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6243924c5102c8fe235ed36a0f6f4ac3a843ee75",
+  "md5": "c6e958116d340f51a2a360eafd2ab5ac",
+  "crc32": "bf1d0a11",
+  "size": 27175,
+  "format": "PRG",
+  "files": [
+    "Lazy Elf + [AIliens].prg"
+  ],
+  "title": "Lazy Elf +",
+  "year": "2026",
+  "publisher": "ApixC64",
+  "developer": "ApixC64",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Weihnachten im Hochsommer von Buenos Aires: Ein Elf, der lieber alles andere tut als Spielzeug zu bauen, schleicht durch die Werkstatt des Weihnachtsmanns, weicht dem Aufseher aus und betritt sechs Türen. Hinter jeder wartet im Stil von Lazy Jones ein Minispiel auf einem Bildschirm, etwa Feuerwerk gegen Riesenmücken, eine Geschenkemaschine, Geschenke in Kamine werfen oder den Weihnachtsbaum verkabeln. Wer alle sechs schafft, steigt eine Stufe auf; es gibt neun Schwierigkeitsstufen.\n\nJoystick in Port 2. Englische Fassung „Lazy Elf“ und spanische Fassung „El Duende Vago“, beide auf der Diskette; Einzelladung ohne Diskettenwechsel. Für PAL, NTSC wird erkannt und gleich schnell betrieben. Acht traditionelle Weihnachtslieder auf dem SID.\n\nFassung von AIliens, 23. Dezember 2026 (Kennung +, mit Vorspann). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Weihnachten im Hochsommer von Buenos Aires: Ein Elf, der lieber alles andere tut als Spielzeug zu bauen, schleicht durch die Werkstatt des Weihnachtsmanns, weicht dem Aufseher aus und betritt sechs Türen. Hinter jeder wartet im Stil von Lazy Jones ein Minispiel auf einem Bildschirm, etwa Feuerwerk gegen Riesenmücken, eine Geschenkemaschine, Geschenke in Kamine werfen oder den Weihnachtsbaum verkabeln. Wer alle sechs schafft, steigt eine Stufe auf; es gibt neun Schwierigkeitsstufen.\n\nJoystick in Port 2. Englische Fassung „Lazy Elf“ und spanische Fassung „El Duende Vago“, beide auf der Diskette; Einzelladung ohne Diskettenwechsel. Für PAL, NTSC wird erkannt und gleich schnell betrieben. Acht traditionelle Weihnachtslieder auf dem SID.\n\nFassung von AIliens, 23. Dezember 2026 (Kennung +, mit Vorspann). Das Original ist ebenfalls in der Datenbank.",
+    "en": "Christmas in the midsummer heat of Buenos Aires: an elf who would rather do anything but build toys sneaks through Santa's workshop, dodges the foreman and enters six doors. Behind each one is a single-screen mini-game in the spirit of Lazy Jones, such as bottle rockets against giant mosquitoes, a gift machine, chimney drops or wiring up the tree lights. Clearing all six moves you up a level; there are nine difficulty levels.\n\nJoystick in port 2. English version “Lazy Elf” and Spanish version “El Duende Vago”, both on the disk; single load, no disk swapping. Made for PAL, NTSC is detected and runs at the same speed. Eight traditional Christmas carols on the SID.\n\nRelease by AIliens, 23 December 2026 (tag +, with intro). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/70/70cc3bdff49ad08b7840242c75c1b56a85f06f3a.png",
+    "sstitle": "images/06/062b8812c0765149040f0b6d956608f64e0a3a1c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

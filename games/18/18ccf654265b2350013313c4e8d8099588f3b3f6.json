@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "18ccf654265b2350013313c4e8d8099588f3b3f6",
+  "md5": "453cb979f1261ab36cac2729f3608e38",
+  "crc32": "ea6c1980",
+  "size": 796240,
+  "format": "CRT",
+  "files": [
+    "AdjustableSpeedKarateka.crt"
+  ],
+  "title": "Karateka Adjustable Speed",
+  "year": "2026",
+  "publisher": "IceX",
+  "developer": "IceX",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Fassung von Jordan Mechners Kampfspiel Karateka (Brøderbund, 1985), in dem ein Karatekämpfer in die Festung Akumas eindringt, um Prinzessin Mariko zu befreien. Die Besonderheit ist ein während des Spiels verstellbares Tempo.\n\nModulfassung (CRT, EasyFlash) von IceX, Dezember 2026. Die Tasten U und I erhöhen beziehungsweise verringern die Geschwindigkeit in Stufen von 3 bis 12, Start ist bei 7. Mit N werden laut Autor die Gegner geschwächt.",
+  "texts": {
+    "de": "Fassung von Jordan Mechners Kampfspiel Karateka (Brøderbund, 1985), in dem ein Karatekämpfer in die Festung Akumas eindringt, um Prinzessin Mariko zu befreien. Die Besonderheit ist ein während des Spiels verstellbares Tempo.\n\nModulfassung (CRT, EasyFlash) von IceX, Dezember 2026. Die Tasten U und I erhöhen beziehungsweise verringern die Geschwindigkeit in Stufen von 3 bis 12, Start ist bei 7. Mit N werden laut Autor die Gegner geschwächt.",
+    "en": "A version of Jordan Mechner's fighting game Karateka (Brøderbund, 1985), in which a karate fighter enters Akuma's fortress to free Princess Mariko. Its special feature is a game speed that can be changed while playing.\n\nCartridge version (CRT, EasyFlash) by IceX, December 2026. The U and I keys increase and decrease the speed in steps from 3 to 12, starting at 7. According to the author, N weakens the enemies."
+  },
+  "images": {
+    "ss": "images/7a/7af0d3a923827badb30c11c67bd1a3115bb6c5de.png",
+    "sstitle": "images/1b/1bd167365389f645b57457415da9e6a4f8655b3b.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

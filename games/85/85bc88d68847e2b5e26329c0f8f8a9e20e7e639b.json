@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "85bc88d68847e2b5e26329c0f8f8a9e20e7e639b",
+  "md5": "af3968351583ebce37de42989685006e",
+  "crc32": "29fc6ff4",
+  "size": 845488,
+  "format": "CRT",
+  "files": [
+    "glowmire.crt"
+  ],
+  "title": "Glowmire",
+  "year": "2026",
+  "publisher": "8 Bit Games",
+  "developer": "8 Bit Games",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Als Laternenträger mit Kapuze sammelt man in 18 isometrisch dargestellten Räumen 42 leuchtende Lichtpunkte, nacheinander in Wald, Höhlen und Sumpf. Erst wenn alle Punkte einer Welt gesammelt sind, öffnet sich die nächste; mit allen 42 geht es zum Mondschrein und zum Ende. Gegner sind wandelnde Baumstümpfe, Eulen, Spinnen, Schleime, Kröten und eine Wasserschlange. Sind alle Herzen verloren, beginnt man im ersten Raum der Welt, behält aber die gesammelten Punkte.\n\nJoystick in Port 2: Feuer springt (länger halten für höhere Sprünge), ein Sprung auf ein Monster betäubt es, außer die Schlange. Im Titelbild wählt links/rechts zwischen Steuerung nach Bildschirmrichtungen und entlang der Kacheln. Als Modul (CRT), Texte englisch.",
+  "texts": {
+    "de": "Als Laternenträger mit Kapuze sammelt man in 18 isometrisch dargestellten Räumen 42 leuchtende Lichtpunkte, nacheinander in Wald, Höhlen und Sumpf. Erst wenn alle Punkte einer Welt gesammelt sind, öffnet sich die nächste; mit allen 42 geht es zum Mondschrein und zum Ende. Gegner sind wandelnde Baumstümpfe, Eulen, Spinnen, Schleime, Kröten und eine Wasserschlange. Sind alle Herzen verloren, beginnt man im ersten Raum der Welt, behält aber die gesammelten Punkte.\n\nJoystick in Port 2: Feuer springt (länger halten für höhere Sprünge), ein Sprung auf ein Monster betäubt es, außer die Schlange. Im Titelbild wählt links/rechts zwischen Steuerung nach Bildschirmrichtungen und entlang der Kacheln. Als Modul (CRT), Texte englisch.",
+    "en": "As a hooded lantern-bearer you collect 42 glowing motes across 18 isometric rooms, first in the forest, then in caves and a swamp. Only when every mote of a world is collected does the next one open; with all 42 you head to the Moon Shrine for the ending. Enemies are walking stumps, owls, spiders, slimes, toads and a water serpent. Losing all hearts returns you to the first room of the world, but you keep your motes.\n\nJoystick in port 2: fire jumps (hold for higher jumps), landing on a monster stuns it, except the serpent. On the title screen left/right switches between screen-direction and along-the-tiles movement. Comes as a cartridge (CRT), English."
+  },
+  "images": {
+    "ss": "images/00/0090a28cc02c173322d17687d850d65a55e83a58.png",
+    "sstitle": "images/9d/9da3b574a70bb8efd4e6ff8aef4a120a7122e5e2.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

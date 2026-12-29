@@ -17,10 +17,10 @@
     "Strategie"
   ],
   "players": "1",
-  "synopsis": "Gomoku (Fünf in einer Reihe) gegen den Computer: Abwechselnd werden Steine gesetzt; wer zuerst fünf eigene Steine waagerecht, senkrecht oder diagonal in einer Reihe hat, gewinnt. Es gibt drei Stufen. Joystick in Port 2: Cursor bewegen, Feuer setzt einen Stein. Laut Vorspann stammt das Spiel von Fabrizio Caruso (geschrieben mit Cross-Lib).\n\nCrack von Hokuto Force, 14. Dezember 2026 (Kennung +2; Trainer von Black Beard: gegnerische Steine übernehmen, Computer blockt nie). Die Fassung trägt auf CSDb den Zusatz „1.0 Release Version“. Ein Original wurde nicht gefunden.",
+  "synopsis": "Gomoku (Fünf in einer Reihe) gegen den Computer: Abwechselnd werden Steine gesetzt; wer zuerst fünf eigene Steine waagerecht, senkrecht oder diagonal in einer Reihe hat, gewinnt. Es gibt drei Schwierigkeitsstufen.\n\nJoystick in Port 2: Cursor bewegen, Feuer setzt einen Stein. Geschrieben in C mit Cross-Lib, einer Bibliothek für über 200 Rechner und Konsolen; für den C64 gibt es ein PRG, ein gepacktes PRG und ein Modul (Oktober 2026, auf GitHub als „Gomoku BETA“ veröffentlicht).\n\nCrack von Hokuto Force, 14. Dezember 2026 (Kennung +2; Trainer von Black Beard: gegnerische Steine übernehmen, Computer blockt nie). Das Original ist ebenfalls in der Datenbank.",
   "texts": {
-    "de": "Gomoku (Fünf in einer Reihe) gegen den Computer: Abwechselnd werden Steine gesetzt; wer zuerst fünf eigene Steine waagerecht, senkrecht oder diagonal in einer Reihe hat, gewinnt. Es gibt drei Stufen. Joystick in Port 2: Cursor bewegen, Feuer setzt einen Stein. Laut Vorspann stammt das Spiel von Fabrizio Caruso (geschrieben mit Cross-Lib).\n\nCrack von Hokuto Force, 14. Dezember 2026 (Kennung +2; Trainer von Black Beard: gegnerische Steine übernehmen, Computer blockt nie). Die Fassung trägt auf CSDb den Zusatz „1.0 Release Version“. Ein Original wurde nicht gefunden.",
-    "en": "Gomoku (five in a row) against the computer: players take turns placing stones, and the first to line up five of their own across, down or diagonally wins. There are three levels. Joystick in port 2: move the cursor, fire places a stone. According to the intro the game is by Fabrizio Caruso (written with Cross-Lib).\n\nCrack by Hokuto Force, 14 December 2026 (tag +2; trainer by Black Beard: take CPU stones, CPU never blocks). CSDb lists it as \"1.0 Release Version\". No original was found."
+    "de": "Gomoku (Fünf in einer Reihe) gegen den Computer: Abwechselnd werden Steine gesetzt; wer zuerst fünf eigene Steine waagerecht, senkrecht oder diagonal in einer Reihe hat, gewinnt. Es gibt drei Schwierigkeitsstufen.\n\nJoystick in Port 2: Cursor bewegen, Feuer setzt einen Stein. Geschrieben in C mit Cross-Lib, einer Bibliothek für über 200 Rechner und Konsolen; für den C64 gibt es ein PRG, ein gepacktes PRG und ein Modul (Oktober 2026, auf GitHub als „Gomoku BETA“ veröffentlicht).\n\nCrack von Hokuto Force, 14. Dezember 2026 (Kennung +2; Trainer von Black Beard: gegnerische Steine übernehmen, Computer blockt nie). Das Original ist ebenfalls in der Datenbank.",
+    "en": "Gomoku (five in a row) against the computer: players take turns placing stones, and whoever first gets five of their own in a horizontal, vertical or diagonal line wins. There are three difficulty levels.\n\nJoystick in port 2: move the cursor, fire places a stone. Written in C with Cross-Lib, a library for more than 200 computers and consoles; the C64 gets a PRG, a compressed PRG and a cartridge (October 2026, published on GitHub as \"Gomoku BETA\").\n\nCrack by Hokuto Force, 14 December 2026 (tag +2; trainer by Black Beard: take over opposing stones, computer never blocks). The original is also in the database."
   },
   "images": {
     "ss": "images/b3/b3ac06ebd546fe45c196951601f1ae57c50d3b7c.png",
@@ -32,6 +32,12 @@
       "by": "Breadbin",
       "contribution": 55,
       "action": "added"
+    },
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "changed"
     }
   ]
 }

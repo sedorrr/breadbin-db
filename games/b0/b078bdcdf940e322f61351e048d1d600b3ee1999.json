@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b078bdcdf940e322f61351e048d1d600b3ee1999",
+  "md5": "4d73e7e3013bebca3b72d73f83e6d701",
+  "crc32": "60d26275",
+  "size": 32478,
+  "format": "PRG",
+  "files": [
+    "kingsbreak.prg"
+  ],
+  "title": "King's Break",
+  "year": "2026",
+  "publisher": "Matteo Angelini",
+  "developer": "Matteo Angelini",
+  "genres": [
+    "Brettspiele",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Neufassung von „Breakaway“ von Owen Bishop, das 1983 als BASIC-Listing in „The Commodore 64 Games Book“ erschien: ein schachartiges Duell nach Art von „Fuchs und Gänse“. Man zieht drei Bauern geradeaus, seitwärts oder schräg nach vorn, nie zurück, gegen den vom Computer geführten König, der oben beginnt. Die Bauern gewinnen, wenn der König nicht mehr ziehen kann; der König gewinnt, wenn er sein Zielfeld erreicht, an allen Bauern vorbeikommt oder sich eine Stellung dreimal wiederholt.\n\nDrei Stufen: Classic (zufällige Züge, lernt aber dazu), Tactical (rechnet einige Züge voraus) und Master (spielt perfekt, mit Alpha-Beta-Suche). Dazu Zughinweise und ein Autoplay-Modus mit einstellbarer Stärke beider Seiten, Tempo und Statistik. Joystick in Port 2 oder Tastatur, Sprache Englisch, PRG-Datei, mit cc65 übersetzt. Als Musik läuft „Schwanensee“ von Tschaikowsky.",
+  "texts": {
+    "de": "Neufassung von „Breakaway“ von Owen Bishop, das 1983 als BASIC-Listing in „The Commodore 64 Games Book“ erschien: ein schachartiges Duell nach Art von „Fuchs und Gänse“. Man zieht drei Bauern geradeaus, seitwärts oder schräg nach vorn, nie zurück, gegen den vom Computer geführten König, der oben beginnt. Die Bauern gewinnen, wenn der König nicht mehr ziehen kann; der König gewinnt, wenn er sein Zielfeld erreicht, an allen Bauern vorbeikommt oder sich eine Stellung dreimal wiederholt.\n\nDrei Stufen: Classic (zufällige Züge, lernt aber dazu), Tactical (rechnet einige Züge voraus) und Master (spielt perfekt, mit Alpha-Beta-Suche). Dazu Zughinweise und ein Autoplay-Modus mit einstellbarer Stärke beider Seiten, Tempo und Statistik. Joystick in Port 2 oder Tastatur, Sprache Englisch, PRG-Datei, mit cc65 übersetzt. Als Musik läuft „Schwanensee“ von Tschaikowsky.",
+    "en": "A remake of “Breakaway” by Owen Bishop, published in 1983 as a BASIC listing in “The Commodore 64 Games Book”: a chess-like duel in the style of “Fox and Hounds”. You move three pawns straight, sideways or diagonally forward, never back, against the computer's king, which starts at the top. The pawns win if the king cannot move; the king wins if he reaches his goal square, gets past all the pawns or a position repeats three times.\n\nThree levels: Classic (random moves, but it learns), Tactical (looks a few moves ahead) and Master (plays perfectly, using alpha-beta search). There are move hints and an autoplay mode with adjustable strength for both sides, speed and statistics. Joystick in port 2 or keyboard, English language, PRG file, compiled with cc65. The music is Tchaikovsky's “Swan Lake”."
+  },
+  "images": {
+    "ss": "images/cc/ccf50df10637f649da5adec303716583b69d63e1.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

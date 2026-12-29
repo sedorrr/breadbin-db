@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "982e6239f987b66cfdcfc8b766927a78c73cf008",
+  "md5": "515134a4e331160ab9ed79a812ae8eb3",
+  "crc32": "cea70ed4",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "overcast_apex_c64_v1.0.0.d64"
+  ],
+  "title": "Overcast Apex",
+  "year": "2026",
+  "publisher": "ditherfox",
+  "developer": "DITHERFOX GAMES",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Rallyerennen von oben gesehen mit zehn Etappen und wechselndem Untergrund (Asphalt, Erde, Schotter, Sand, Eis), Sprungschanzen, Schäden, Reparatur-Extras und Nitro. Gefahren wird gegen vier Computergegner in den Modi Championship, Single Track und Fast Track; bei Fast Track gilt es, eine Zielzeit zu schlagen, ein Geisterwagen zeigt die vorige Fahrt.\n\nBenötigt eine REU mit mindestens 256 KiB. Diskette (D64), Texte Englisch, Joystick in Port 2 oder Tastatur. Laut Seite lenkt man mit den Richtungstasten, hoch beschleunigt, runter bremst oder fährt rückwärts, Feuer zieht die Handbremse; die Leertaste startet in Fast Track die Etappe neu. Entwickelt mit Oscar64.\n\nMusik: Edvard",
+  "texts": {
+    "de": "Rallyerennen von oben gesehen mit zehn Etappen und wechselndem Untergrund (Asphalt, Erde, Schotter, Sand, Eis), Sprungschanzen, Schäden, Reparatur-Extras und Nitro. Gefahren wird gegen vier Computergegner in den Modi Championship, Single Track und Fast Track; bei Fast Track gilt es, eine Zielzeit zu schlagen, ein Geisterwagen zeigt die vorige Fahrt.\n\nBenötigt eine REU mit mindestens 256 KiB. Diskette (D64), Texte Englisch, Joystick in Port 2 oder Tastatur. Laut Seite lenkt man mit den Richtungstasten, hoch beschleunigt, runter bremst oder fährt rückwärts, Feuer zieht die Handbremse; die Leertaste startet in Fast Track die Etappe neu. Entwickelt mit Oscar64.\n\nMusik: Edvard",
+    "en": "A top-down rally racer with ten stages and changing surfaces (tarmac, dirt, gravel, sand, ice), jump ramps, damage, repair pickups and nitro. You race four computer opponents in Championship, Single Track and Fast Track modes; in Fast Track you chase a target lap time with a ghost of your previous run.\n\nRequires a REU of at least 256 KiB. Disk (D64), in English, joystick in port 2 or keyboard. According to the page you steer with the direction keys, up accelerates, down brakes or reverses, fire is the handbrake; SPACE restarts the stage in Fast Track. Built with Oscar64.\n\nMusic: Edvard"
+  },
+  "images": {
+    "ss": "images/86/8636d32ccf7762dab18531b00e3d5564312c9b36.png",
+    "sstitle": "images/e3/e34080f27f36c4d78ce21f6e0d57c8d402a22381.png"
+  },
+  "requires": [
+    "reu"
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

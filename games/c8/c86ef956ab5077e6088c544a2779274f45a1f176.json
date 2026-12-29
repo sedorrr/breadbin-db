@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c86ef956ab5077e6088c544a2779274f45a1f176",
+  "md5": "b800a3712d927d4099a19c626d5f7180",
+  "crc32": "2d970449",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "fablebound.d64"
+  ],
+  "title": "Fablebound",
+  "year": "2026",
+  "publisher": "Gheezer",
+  "developer": "GodotGheezer",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Die Monster sind aus ihren Büchern entkommen, und Wren, ein Buchbinderlehrling, muss sie wieder einbinden – nur mit Tintenfässern bewaffnet. Das Plattform-Abenteuer führt durch sechs Geschichten (der Wolf der Brüder Grimm, Medusa, Frankensteins Geschöpf, Grendel, der kopflose Reiter, Dracula) mit über 200 Räumen; jeder Bosskampf folgt eigenen Regeln, die auf die Schwäche des Monsters aus der Vorlage zurückgehen. Vier Fähigkeiten bleiben dauerhaft erhalten, sodass man teils zwischen den Büchern wechseln muss.\n\nJoystick in Port 2: links/rechts gehen, hoch springen und klettern, runter ducken, Feuer wirft Tinte, gehaltenes Feuer im Versteck eines Monsters benutzt das gefundene Relikt, RUN/STOP führt zurück zum Buch. Normalmodus mit Lesezeichen und schwerer Modus ohne; gespeichert wird auf die Diskette, die beschreibbar bleiben muss. Schnelllader für 1541 und 1571, läuft auf PAL und NTSC, Texte englisch.",
+  "texts": {
+    "de": "Die Monster sind aus ihren Büchern entkommen, und Wren, ein Buchbinderlehrling, muss sie wieder einbinden – nur mit Tintenfässern bewaffnet. Das Plattform-Abenteuer führt durch sechs Geschichten (der Wolf der Brüder Grimm, Medusa, Frankensteins Geschöpf, Grendel, der kopflose Reiter, Dracula) mit über 200 Räumen; jeder Bosskampf folgt eigenen Regeln, die auf die Schwäche des Monsters aus der Vorlage zurückgehen. Vier Fähigkeiten bleiben dauerhaft erhalten, sodass man teils zwischen den Büchern wechseln muss.\n\nJoystick in Port 2: links/rechts gehen, hoch springen und klettern, runter ducken, Feuer wirft Tinte, gehaltenes Feuer im Versteck eines Monsters benutzt das gefundene Relikt, RUN/STOP führt zurück zum Buch. Normalmodus mit Lesezeichen und schwerer Modus ohne; gespeichert wird auf die Diskette, die beschreibbar bleiben muss. Schnelllader für 1541 und 1571, läuft auf PAL und NTSC, Texte englisch.",
+    "en": "The monsters have escaped from their books, and Wren, a bookbinder's apprentice, has to bind them back in, armed only with ink pots. The platform adventure leads through six stories (the Wolf of the Brothers Grimm, Medusa, Frankenstein's Creature, Grendel, the Headless Horseman, Dracula) with more than 200 rooms; each boss fight has its own rules based on the monster's weakness in the old tale. Four skills are kept for good, so you sometimes have to move between books.\n\nJoystick in port 2: left/right to walk, up to jump and climb, down to crouch, fire to throw ink, holding fire in a monster's lair uses the relic you found, RUN/STOP returns to the book. Normal mode with bookmarks and a hard mode without; the game saves to the disk, which must stay writable. Built-in fast loader for 1541 and 1571, runs on PAL and NTSC, English text."
+  },
+  "images": {
+    "ss": "images/15/154eab73ec0b82ece3bc895f8658523df2ff33a0.png",
+    "sstitle": "images/2d/2de0d580d208038d1f072bc6743dea2f02c58cbf.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

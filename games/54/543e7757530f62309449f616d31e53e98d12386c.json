@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "543e7757530f62309449f616d31e53e98d12386c",
+  "md5": "b1f23b2254bf257c1acc13c6fdd09f2b",
+  "crc32": "fa929905",
+  "size": 41002,
+  "format": "PRG",
+  "files": [
+    "milo30.prg"
+  ],
+  "title": "Milo: La Torre degli Ingranaggi",
+  "year": "2026",
+  "publisher": "LamantiaMassimo",
+  "developer": "Massimo Lamantia",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Milo erklimmt vier Zahnradtürme mit je fünf Stockwerken. Er sammelt drei Zahnräder und den Schlüssel, besiegt den Boss im obersten Stockwerk und erreicht den Ausgang.\n\nSteuerung mit dem Joystick: links/rechts läuft, oben oder Leertaste springt, oben/unten auf Treppen, Feuer schlägt mit dem Schraubenschlüssel. Am Titelbild wählt links/rechts Italienisch oder Englisch; nach einigen Sekunden läuft eine Demo. Eine PRG-Datei, Preis frei wählbar.",
+  "texts": {
+    "de": "Milo erklimmt vier Zahnradtürme mit je fünf Stockwerken. Er sammelt drei Zahnräder und den Schlüssel, besiegt den Boss im obersten Stockwerk und erreicht den Ausgang.\n\nSteuerung mit dem Joystick: links/rechts läuft, oben oder Leertaste springt, oben/unten auf Treppen, Feuer schlägt mit dem Schraubenschlüssel. Am Titelbild wählt links/rechts Italienisch oder Englisch; nach einigen Sekunden läuft eine Demo. Eine PRG-Datei, Preis frei wählbar.",
+    "en": "Milo climbs four gear towers with five floors each. He collects three gears and the key, beats the boss on the top floor and reaches the exit.\n\nJoystick controls: left/right walk, up or space jump, up/down on stairs, fire swings the wrench. On the title screen left/right selects Italian or English; an attract demo starts after a few seconds. A single PRG file, pay what you want."
+  },
+  "images": {
+    "ss": "images/51/511cd5055924fa5a669938c2c69cd559df0dd95c.png",
+    "sstitle": "images/68/68f25773c592ce39c3d6c6908763dfa6fde69e92.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

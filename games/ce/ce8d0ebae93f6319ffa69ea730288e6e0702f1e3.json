@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ce8d0ebae93f6319ffa69ea730288e6e0702f1e3",
+  "md5": "d3770fe945a8979c1f9e41965893d6a6",
+  "crc32": "7af67572",
+  "size": 10267,
+  "format": "PRG",
+  "files": [
+    "Sealink (Final).prg"
+  ],
+  "title": "Sealink",
+  "year": "2026",
+  "publisher": "Ouzy2001",
+  "developer": "Ouzy2001",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Fähre bringt Passagiere von Dover nach Cherbourg und zurück und muss dabei anderen Schiffen und der Konkurrenzfähre ausweichen. Die britische und französische Marine schießt, wenn man ihr vom Hafen des jeweils anderen Landes kommend zu nahe gerät, und das kostet Passagiere. Ziel ist, in zwei Minuten möglichst viele Fahrgäste in den Hafen zu bringen und den eigenen Rekord zu schlagen.\n\nDie Idee stammt laut Autor aus dem Jahr 1984; die C64-Fassung erschien im Dezember 2026 als PRG.",
+  "texts": {
+    "de": "Eine Fähre bringt Passagiere von Dover nach Cherbourg und zurück und muss dabei anderen Schiffen und der Konkurrenzfähre ausweichen. Die britische und französische Marine schießt, wenn man ihr vom Hafen des jeweils anderen Landes kommend zu nahe gerät, und das kostet Passagiere. Ziel ist, in zwei Minuten möglichst viele Fahrgäste in den Hafen zu bringen und den eigenen Rekord zu schlagen.\n\nDie Idee stammt laut Autor aus dem Jahr 1984; die C64-Fassung erschien im Dezember 2026 als PRG.",
+    "en": "A ferry carries passengers from Dover to Cherbourg and back while avoiding other ships and a rival ferry. The British and French navies open fire if you get too close while coming from the other country's port, which costs passengers. The aim is to get as many passengers into port as possible within two minutes and beat your high score.\n\nAccording to the author the idea dates back to 1984; the C64 version was released in December 2026 as a PRG."
+  },
+  "images": {
+    "ss": "images/8f/8fc10146c3865870ed23d3d9ede3c75a4c6b6126.png",
+    "sstitle": "images/3f/3f74d54612c95cf423d189559536088cdd11c9eb.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

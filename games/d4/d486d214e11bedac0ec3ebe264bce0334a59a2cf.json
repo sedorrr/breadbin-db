@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d486d214e11bedac0ec3ebe264bce0334a59a2cf",
+  "md5": "4e515fbefd17b9bd46491584a6f86840",
+  "crc32": "cccdc21b",
+  "size": 246304,
+  "format": "CRT",
+  "files": [
+    "threeweeksinparadise128k.crt"
+  ],
+  "title": "Three Weeks in Paradise 128K",
+  "year": "2026",
+  "publisher": "Rakki",
+  "developer": "Rakki, Wonsku",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung von Mikro-Gens Spectrum-Spiel von 1986 in der 128K-Fassung. Wally sucht im Dschungel seine Angehörigen Wilma und Herbert, die in die Hände des Inselstamms der Can Nibbles geraten sind. Dazu muss man Gegenstände finden und teils auf Umwegen richtig einsetzen; manche der gefährlichen Tiere lassen sich besänftigen. Die Welt umfasst 37 Räume.\n\nEasyFlash-Modul, nur PAL. Die Spiellogik entspricht dem Original; die Figuren sind Hardware-Sprites mit weicherer Bewegung, die Musik kommt aus dem SID. Joystick in Port 2 oder 1 oder Tastatur: Feuer springt, Joystick hoch ist Aktion, die Tasten 1 und 2 nehmen und legen Gegenstände ab, 4 pausiert. Sprache Englisch, eine Karte liegt bei. Fassung vom Dezember 2026.",
+  "texts": {
+    "de": "Umsetzung von Mikro-Gens Spectrum-Spiel von 1986 in der 128K-Fassung. Wally sucht im Dschungel seine Angehörigen Wilma und Herbert, die in die Hände des Inselstamms der Can Nibbles geraten sind. Dazu muss man Gegenstände finden und teils auf Umwegen richtig einsetzen; manche der gefährlichen Tiere lassen sich besänftigen. Die Welt umfasst 37 Räume.\n\nEasyFlash-Modul, nur PAL. Die Spiellogik entspricht dem Original; die Figuren sind Hardware-Sprites mit weicherer Bewegung, die Musik kommt aus dem SID. Joystick in Port 2 oder 1 oder Tastatur: Feuer springt, Joystick hoch ist Aktion, die Tasten 1 und 2 nehmen und legen Gegenstände ab, 4 pausiert. Sprache Englisch, eine Karte liegt bei. Fassung vom Dezember 2026.",
+    "en": "A conversion of Mikro-Gen's Spectrum game from 1986, based on the 128K version. Wally searches the jungle for Wilma and Herbert, who have fallen into the hands of the island tribe, the Can Nibbles. To rescue them you must find objects and use them, sometimes in devious ways; some of the dangerous animals can be pacified. The world has 37 rooms.\n\nEasyFlash cartridge, PAL only. The game logic matches the original; characters are hardware sprites with smoother movement and the music plays on the SID. Joystick in port 2 or 1 or keyboard: fire jumps, joystick up is the action, keys 1 and 2 pick up and set down objects, 4 pauses. English language, a map is included. Release dated December 2026."
+  },
+  "images": {
+    "ss": "images/90/9041085ed7b7fd5e5de5700c64d499acd6208c4c.png",
+    "sstitle": "images/23/23d262d04d8e5af689c79ecdf4323c0bd0ae8401.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

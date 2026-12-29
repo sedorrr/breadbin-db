@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "bd72fb1e6cae226f9091ab1be31ceb71a9341081",
+  "md5": "67b7775e00ff1f71f9c10006e1534e54",
+  "crc32": "d57e3426",
+  "size": 13033,
+  "format": "PRG",
+  "files": [
+    "capodanno2027-4.prg"
+  ],
+  "title": "Brio e il cielo del 2027",
+  "year": "2026",
+  "publisher": "LamantiaMassimo",
+  "developer": "Massimo Lamantia",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "In der Silvesternacht läuft der Hase Brio unter einem Himmel voller Feuerwerk über die Dächer der Stadt. Er sammelt gelbe Funken und weicht roten Knallern aus; mit drei Funken lässt sich eine Rakete zünden. Nach drei Leveln folgt das große Finale zum Jahreswechsel 2027.\n\nProgrammdatei (PRG), Texte Italienisch oder Englisch (am Titelbild mit links/rechts umschaltbar), SID-Musik. Joystick links/rechts bewegt, Feuer oder Leertaste startet und zündet das Feuerwerk.",
+  "texts": {
+    "de": "In der Silvesternacht läuft der Hase Brio unter einem Himmel voller Feuerwerk über die Dächer der Stadt. Er sammelt gelbe Funken und weicht roten Knallern aus; mit drei Funken lässt sich eine Rakete zünden. Nach drei Leveln folgt das große Finale zum Jahreswechsel 2027.\n\nProgrammdatei (PRG), Texte Italienisch oder Englisch (am Titelbild mit links/rechts umschaltbar), SID-Musik. Joystick links/rechts bewegt, Feuer oder Leertaste startet und zündet das Feuerwerk.",
+    "en": "On New Year's Eve, Brio the bunny runs across the city rooftops under a sky full of fireworks. He collects yellow sparks and avoids red firecrackers; with three sparks he can launch a rocket. After three levels comes the grand finale welcoming 2027.\n\nProgram file (PRG), text in Italian or English (switch with left/right on the title screen), SID music. Joystick left/right moves, fire or SPACE starts and launches the firework."
+  },
+  "images": {
+    "sstitle": "images/ed/ed73705931fb6f29afae4bf50389145ee2bc3790.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

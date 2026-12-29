@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "6af32dbe0f8f5a995d65aec6ff3ab0cd38134b60",
+  "md5": "af88621a34f84101f355938f4e9b7c99",
+  "crc32": "90adee0d",
+  "size": 46882,
+  "format": "PRG",
+  "files": [
+    "EXFIL.prg"
+  ],
+  "title": "Exfil Redline",
+  "year": "2026",
+  "publisher": "buzzwordenabled",
+  "developer": "buzzwordenabled",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Shooter um eine Rettungsmission: Nach der Invasion durch Außerirdische fliegt man mit einem Kampfschiff in ein Stadtviertel und holt abgeschossene Piloten heraus. Am Anfang hat das Schiff nur eine Kanone; bei Erfolg sollen weitere Mittel freigegeben werden.\n\nBenötigt eine 16-MB-REU: Vor dem Start von EXFIL.prg muss EXFIL.reu in die REU geladen werden. Läuft auf jedem C64 mit 1 MHz und solcher REU; für den C64 Ultimate liegt eine passende .cfg-Datei bei, in VICE wird EXFIL.reu als REU-Abbild gewählt. Joystick in Port 2. Fassung 1.0.1; Sprache Englisch.",
+  "texts": {
+    "de": "Shooter um eine Rettungsmission: Nach der Invasion durch Außerirdische fliegt man mit einem Kampfschiff in ein Stadtviertel und holt abgeschossene Piloten heraus. Am Anfang hat das Schiff nur eine Kanone; bei Erfolg sollen weitere Mittel freigegeben werden.\n\nBenötigt eine 16-MB-REU: Vor dem Start von EXFIL.prg muss EXFIL.reu in die REU geladen werden. Läuft auf jedem C64 mit 1 MHz und solcher REU; für den C64 Ultimate liegt eine passende .cfg-Datei bei, in VICE wird EXFIL.reu als REU-Abbild gewählt. Joystick in Port 2. Fassung 1.0.1; Sprache Englisch.",
+    "en": "Shooter about a rescue mission: after an alien invasion you fly a fighter into a city district and extract downed pilots. The craft starts with a single cannon; more resources are promised if you do well.\n\nRequires a 16 MB REU: EXFIL.reu has to be loaded into the REU before running EXFIL.prg. Runs on any 1 MHz C64 with such a REU; a matching .cfg file is included for the C64 Ultimate, and in VICE EXFIL.reu is selected as the REU image. Joystick in port 2. Version 1.0.1; in English."
+  },
+  "images": {
+    "ss": "images/79/79226779b13b5459c95bf4a16d2ab2ad36454047.png",
+    "sstitle": "images/38/3806b3d3f8504944f9f3e57a81d5b6ea7795e27c.png"
+  },
+  "requires": [
+    "reu16m"
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

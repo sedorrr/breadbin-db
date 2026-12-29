@@ -22,6 +22,7 @@
     "en": "Action game modelled on Taito's Zoo Keeper (1982): the animals have broken out of their enclosure. As keeper Zak you walk the path around the enclosure, rebuilding the wall brick by brick while the animals dig through it. Escaped animals are caught by jumping over them; several jumps in a row score combo points. Some animals can leap a single row of bricks. Now and then a net appears that makes you invulnerable for about ten seconds.\n\nFour levels, from the enclosure by day and by night to a zoo with cages, keys and pits, plus bonus levels (colouring the floor, a fleeing monkey among platforms and coconuts). Two modes: \"Arcade\" with five lives and a top-10 table, \"Story\" with five lives per level and its own high-score table. Joystick in port 2; on the title screen pick the mode with left/right and start with F1. Available as PRG and TAP, with a player's guide (PDF, Italian).\n\nBy Linusvista, 2026."
   },
   "images": {
+    "ss": "images/9a/9af9337d93777efb9abcd43c318a48655ee1b076.png",
     "sstitle": "images/4e/4ea8f097c3e09792ef8f8ac218b8783b1128701a.png"
   },
   "history": [
@@ -30,6 +31,12 @@
       "by": "Breadbin",
       "contribution": 27,
       "action": "added"
+    },
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "changed"
     }
   ]
 }

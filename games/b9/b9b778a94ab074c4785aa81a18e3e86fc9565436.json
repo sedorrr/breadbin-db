@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b9b778a94ab074c4785aa81a18e3e86fc9565436",
+  "md5": "a79839c8d24f21033a742196c4ab47ab",
+  "crc32": "c1c3984d",
+  "size": 38693,
+  "format": "PRG",
+  "files": [
+    "wizard_of_wor.prg"
+  ],
+  "title": "Wizard of Wor Enhanced",
+  "year": "2026",
+  "publisher": "Tweety231323",
+  "developer": "Tweety231323",
+  "genres": [
+    "Shooter",
+    "Action / Labyrinth"
+  ],
+  "players": "1-2",
+  "synopsis": "Überarbeitete Fan-Fassung des C64-Spiels „Wizard of Wor“ von 1983 (Commodore/Midway), die sich stärker am Automaten orientiert. In den Labyrinthen jagt man Monster, die teils unsichtbar werden, behält sie über das Radar im Blick und versucht, den Worluk zu erwischen, bevor er entkommt – dann zählt das nächste Verlies doppelt. Zu zweit kann man sich auch gegenseitig abschießen, was 1.000 Punkte bringt.\n\nFiguren und Explosionen nutzen die Automatengrafik, dazu die flimmernden grünen Punkte. Auf PAL läuft das Spiel im Tempo der NTSC-Fassung, Musik und Effekte sind in der Tonhöhe angepasst. Ein Magic Voice ist optional (kein Sprach-ROM enthalten); laut Autor ist die Sprachausgabe in VICE bei diesem Spiel fehlerhaft, er empfiehlt 64E.\n\nEin Spieler startet mit Feuer in Port 1, zwei Spieler mit Feuer in Port 2. Ein PRG für PAL und NTSC.",
+  "texts": {
+    "de": "Überarbeitete Fan-Fassung des C64-Spiels „Wizard of Wor“ von 1983 (Commodore/Midway), die sich stärker am Automaten orientiert. In den Labyrinthen jagt man Monster, die teils unsichtbar werden, behält sie über das Radar im Blick und versucht, den Worluk zu erwischen, bevor er entkommt – dann zählt das nächste Verlies doppelt. Zu zweit kann man sich auch gegenseitig abschießen, was 1.000 Punkte bringt.\n\nFiguren und Explosionen nutzen die Automatengrafik, dazu die flimmernden grünen Punkte. Auf PAL läuft das Spiel im Tempo der NTSC-Fassung, Musik und Effekte sind in der Tonhöhe angepasst. Ein Magic Voice ist optional (kein Sprach-ROM enthalten); laut Autor ist die Sprachausgabe in VICE bei diesem Spiel fehlerhaft, er empfiehlt 64E.\n\nEin Spieler startet mit Feuer in Port 1, zwei Spieler mit Feuer in Port 2. Ein PRG für PAL und NTSC.",
+    "en": "A fan-made rework of the 1983 C64 game “Wizard of Wor” (Commodore/Midway) that moves closer to the arcade original. In the mazes you hunt monsters that sometimes turn invisible, track them on the radar and try to catch the Worluk before it escapes – then the next dungeon scores double. With two players you can also shoot each other, worth 1,000 points.\n\nCharacters and explosions use the arcade artwork, including the flickering green dots. On PAL the game runs at the pace of the NTSC version, with music and effects pitched to match. A Magic Voice is optional (no speech ROM included); according to the author, speech emulation in VICE is broken for this game and he recommends 64E.\n\nOne player starts with fire in port 1, two players with fire in port 2. One PRG for PAL and NTSC."
+  },
+  "images": {
+    "ss": "images/7e/7e7947a4c71825073924abf1e2d8713d2351137a.png",
+    "sstitle": "images/d2/d2bd453702d41b00b96aec9c9eec322e28380f7a.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

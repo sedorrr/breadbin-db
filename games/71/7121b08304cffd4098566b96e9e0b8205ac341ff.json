@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7121b08304cffd4098566b96e9e0b8205ac341ff",
+  "md5": "37f838ca8980f181c05c845d87426ef0",
+  "crc32": "970afcf3",
+  "size": 50945,
+  "format": "PRG",
+  "files": [
+    "salta5.prg"
+  ],
+  "title": "Salta! – La Volpe Esploratrice",
+  "year": "2026",
+  "publisher": "LamantiaMassimo",
+  "developer": "Massimo Lamantia",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Ein Fuchs auf Entdeckungstour zieht durch 13 Level, von der Eichenwiese über Kristallhöhle, Burgdächer, Vulkan und Leuchtturmstrand bis zum Mond und zu einer Disco des Jahres 1992. Unterwegs werden Münzen gesammelt, Gegner übersprungen oder zertreten und Stacheln gemieden; am Ende jedes Levels wartet eine Flagge. Extraleben gibt es in den Leveln 5, 9 und 13.\n\nProgrammdatei (PRG), Texte Italienisch oder Englisch (am Titelbild mit links/rechts), gesampelte Techno-Musik. Steuerung mit Joystick oder Tastatur: A/D oder Z/X laufen, Feuer, Leertaste oder W springen.",
+  "texts": {
+    "de": "Ein Fuchs auf Entdeckungstour zieht durch 13 Level, von der Eichenwiese über Kristallhöhle, Burgdächer, Vulkan und Leuchtturmstrand bis zum Mond und zu einer Disco des Jahres 1992. Unterwegs werden Münzen gesammelt, Gegner übersprungen oder zertreten und Stacheln gemieden; am Ende jedes Levels wartet eine Flagge. Extraleben gibt es in den Leveln 5, 9 und 13.\n\nProgrammdatei (PRG), Texte Italienisch oder Englisch (am Titelbild mit links/rechts), gesampelte Techno-Musik. Steuerung mit Joystick oder Tastatur: A/D oder Z/X laufen, Feuer, Leertaste oder W springen.",
+    "en": "An explorer fox travels through 13 levels, from the oak meadow via a crystal cave, castle roofs, a volcano and a lighthouse beach to the moon and a disco of 1992. On the way it collects coins, stomps or avoids enemies and watches out for spikes; a flag waits at the end of each level. Extra lives are awarded on levels 5, 9 and 13.\n\nProgram file (PRG), text in Italian or English (left/right on the title screen), sampled techno music. Controlled by joystick or keyboard: A/D or Z/X run, fire, SPACE or W jump."
+  },
+  "images": {
+    "ss": "images/41/41d1efa58f4683b93a298626f2568a9d4c2f7e42.png",
+    "sstitle": "images/7c/7ca68784dbadb68f6a579761deb91eb11e50a92b.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

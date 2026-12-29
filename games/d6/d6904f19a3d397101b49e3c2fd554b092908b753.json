@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d6904f19a3d397101b49e3c2fd554b092908b753",
+  "md5": "616c2cfe12b45ef1e7cbe973b06b2422",
+  "crc32": "c6f0cc57",
+  "size": 51200,
+  "format": "PRG",
+  "files": [
+    "Nibbler_C64_1.1.1_FINAL.prg"
+  ],
+  "title": "Nibbler",
+  "year": "2026",
+  "publisher": "AD Retroview",
+  "developer": "Astarothduke",
+  "genres": [
+    "Arcade",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Automatenspiels Nibbler (Rock-Ola, 1982): Man steuert eine Schlange durch Labyrinthe und frisst alle Früchte, bevor die Zeit abläuft. Mit jedem Bissen wird sie länger, der eigene Schwanz ist tabu; übrige Zeit zählt als Bonus. Enthalten sind die 32 Labyrinthe des Automaten, Attract-Modus und eine Top-10-Bestenliste.\n\nVersion 1.1.1 für PAL-C64 ohne Erweiterungen, als PRG, D64 und TAP (Ladezeit vom Band etwa 17 Minuten). Joystick in Port 2, englisch. Die Bestenliste bleibt nur bis zum Reset erhalten. Inoffizielle Umsetzung, Dezember 2026.\n\nCode: Astarothduke",
+  "texts": {
+    "de": "Umsetzung des Automatenspiels Nibbler (Rock-Ola, 1982): Man steuert eine Schlange durch Labyrinthe und frisst alle Früchte, bevor die Zeit abläuft. Mit jedem Bissen wird sie länger, der eigene Schwanz ist tabu; übrige Zeit zählt als Bonus. Enthalten sind die 32 Labyrinthe des Automaten, Attract-Modus und eine Top-10-Bestenliste.\n\nVersion 1.1.1 für PAL-C64 ohne Erweiterungen, als PRG, D64 und TAP (Ladezeit vom Band etwa 17 Minuten). Joystick in Port 2, englisch. Die Bestenliste bleibt nur bis zum Reset erhalten. Inoffizielle Umsetzung, Dezember 2026.\n\nCode: Astarothduke",
+    "en": "A conversion of the Nibbler arcade game (Rock-Ola, 1982): steer a snake through mazes and eat all the fruit before time runs out. Every bite makes it longer and its own tail must be avoided; remaining time becomes bonus points. It includes the 32 arcade mazes, an attract mode and a top ten table.\n\nVersion 1.1.1 for an unexpanded PAL C64, as PRG, D64 and TAP (about 17 minutes to load from tape). Joystick in port 2, English. High scores are only kept until reset. Unofficial conversion, December 2026.\n\nCode: Astarothduke"
+  },
+  "images": {
+    "ss": "images/d1/d18190170cd1aea0b92591f060aad7da0077fc1a.png",
+    "sstitle": "images/fd/fd0911ef4d27ec522220aaf5fba4fa86f439ac53.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

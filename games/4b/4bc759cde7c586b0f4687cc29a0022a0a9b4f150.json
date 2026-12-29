@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4bc759cde7c586b0f4687cc29a0022a0a9b4f150",
+  "md5": "34d07f55989ae0e5474f03d314616610",
+  "crc32": "fc1d82e9",
+  "size": 1050688,
+  "format": "CRT",
+  "files": [
+    "Toki_Remastered_1.1.crt"
+  ],
+  "title": "Toki C64 Remastered",
+  "year": "2026",
+  "publisher": "Dave's Retro Forge",
+  "developer": "Davide Bottino, Mariano Cigliano, Pasquale Sannino",
+  "genres": [
+    "Plattform",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Überarbeitung der C64-Umsetzung von Toki, die Ocean 1991 nach dem Automaten von TAD veröffentlichte. Der in einen Affen verwandelte Held spuckt sich durch fünf Level mit je einem Endgegner, um seine entführte Miho zu befreien. Sprites und Hintergründe wurden neu gezeichnet, Musik und viele Effekte des Automaten auf den SID übertragen, Kollisionen und Kopfsprünge überarbeitet; dazu kommen Intro, Karte zwischen den Leveln, Continue-Bildschirm, Abspann, vier Schwierigkeitsstufen und unbegrenzte Continues.\n\nEasyFlash-Modul für PAL (NTSC wird nicht unterstützt), Joystick in Port 2, Sprache Englisch. Drei Steuerungsarten: 1 Button (Sprung nach oben), 2 Buttons und Arcade (Sprung mit dem 2nd Button über POT X). Mit zweitem SID laufen Musik und Effekte gleichzeitig. Neben der Standardfassung liegt ein zweites Modul „Ultimate Fix“ für Ultimate-Geräte bei. Version 1.1 (Dezember 2026) besteht aus einem einzelnen Modul. P pausiert, Q führt zum Titelbild.\n\nProjekt und Grafik: Davide Bottino · Code: Mariano Cigliano, Pasquale Sannino, Euan Gamble, Knight Rider, Oziphantom, Antonio Savona, CrystalCT · Musik: Aldo Chiummo · Originalfassung: Al Dukes, Bill Harbison, Keith Tinman",
+  "texts": {
+    "de": "Überarbeitung der C64-Umsetzung von Toki, die Ocean 1991 nach dem Automaten von TAD veröffentlichte. Der in einen Affen verwandelte Held spuckt sich durch fünf Level mit je einem Endgegner, um seine entführte Miho zu befreien. Sprites und Hintergründe wurden neu gezeichnet, Musik und viele Effekte des Automaten auf den SID übertragen, Kollisionen und Kopfsprünge überarbeitet; dazu kommen Intro, Karte zwischen den Leveln, Continue-Bildschirm, Abspann, vier Schwierigkeitsstufen und unbegrenzte Continues.\n\nEasyFlash-Modul für PAL (NTSC wird nicht unterstützt), Joystick in Port 2, Sprache Englisch. Drei Steuerungsarten: 1 Button (Sprung nach oben), 2 Buttons und Arcade (Sprung mit dem 2nd Button über POT X). Mit zweitem SID laufen Musik und Effekte gleichzeitig. Neben der Standardfassung liegt ein zweites Modul „Ultimate Fix“ für Ultimate-Geräte bei. Version 1.1 (Dezember 2026) besteht aus einem einzelnen Modul. P pausiert, Q führt zum Titelbild.\n\nProjekt und Grafik: Davide Bottino · Code: Mariano Cigliano, Pasquale Sannino, Euan Gamble, Knight Rider, Oziphantom, Antonio Savona, CrystalCT · Musik: Aldo Chiummo · Originalfassung: Al Dukes, Bill Harbison, Keith Tinman",
+    "en": "A rework of the C64 conversion of Toki that Ocean released in 1991, based on the TAD arcade game. The hero, turned into an ape, spits his way through five levels, each with its own boss, to rescue the kidnapped Miho. Sprites and backgrounds have been redrawn, the arcade music and many sound effects converted to the SID, and collisions and head stomps reworked; an intro, a map between levels, a continue screen, the ending, four difficulty levels and unlimited continues have been added.\n\nEasyFlash cartridge for PAL (NTSC is not supported), joystick in port 2, in English. Three control styles: 1 Button (push up to jump), 2 Buttons and Arcade (jump with the 2nd Button on POT X). With a second SID, music and effects play together. A second cartridge image, “Ultimate Fix”, for Ultimate devices is included next to the standard one. Version 1.1 (December 2026) comes as a single cartridge image. P pauses, Q returns to the title screen.\n\nProject and graphics: Davide Bottino · Code: Mariano Cigliano, Pasquale Sannino, Euan Gamble, Knight Rider, Oziphantom, Antonio Savona, CrystalCT · Music: Aldo Chiummo · Original version: Al Dukes, Bill Harbison, Keith Tinman"
+  },
+  "images": {
+    "ss": "images/63/63725cb460db9a82e690eb2e76cec9b1e1e4faab.png",
+    "sstitle": "images/25/256b0d392b1ab733e5acf3af6cd44408853d7b01.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

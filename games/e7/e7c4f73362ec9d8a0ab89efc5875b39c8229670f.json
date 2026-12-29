@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e7c4f73362ec9d8a0ab89efc5875b39c8229670f",
+  "md5": "c90503761c584e4b71cd6bbd9557179d",
+  "crc32": "1b350703",
+  "size": 40358,
+  "format": "PRG",
+  "files": [
+    "escapeplanetm.prg"
+  ],
+  "title": "Escape from Planet M",
+  "year": "2026",
+  "publisher": "dRMuRti",
+  "developer": "dRMuRti",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Action-Adventure, erste Episode: Das Raumschiff versagt, als Landeplatz bleibt nur der Planet M. Man muss das Wrack überstehen, sich gegen den Schwarm wehren, ein fremdes Schiff stehlen und den Weg nach Hause freischießen. Das Spiel mischt Rätsel und Schießpassagen und hat einen Endgegner.\n\nPRG für den C64, Joystick in Port 2, englisch. Laden mit LOAD\"*\",8,1 und RUN. Erschienen im Dezember 2026.",
+  "texts": {
+    "de": "Action-Adventure, erste Episode: Das Raumschiff versagt, als Landeplatz bleibt nur der Planet M. Man muss das Wrack überstehen, sich gegen den Schwarm wehren, ein fremdes Schiff stehlen und den Weg nach Hause freischießen. Das Spiel mischt Rätsel und Schießpassagen und hat einen Endgegner.\n\nPRG für den C64, Joystick in Port 2, englisch. Laden mit LOAD\"*\",8,1 und RUN. Erschienen im Dezember 2026.",
+    "en": "An action adventure, episode 1: the ship is failing and Planet M is the only place to land. The player has to survive the wreck, fight off the swarm, steal an alien ship and blast the way home. It mixes puzzles and shooting and has a final boss.\n\nPRG for the C64, joystick in port 2, English. Load with LOAD\"*\",8,1 and RUN. Released in December 2026."
+  },
+  "images": {
+    "ss": "images/22/225ca4b67755fa91a18ba15e951da8ebc20b2940.png",
+    "sstitle": "images/bc/bc8ac861e4b20e7daae8cf0c579faaf95b95878b.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

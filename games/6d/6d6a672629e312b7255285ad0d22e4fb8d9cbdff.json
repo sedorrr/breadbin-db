@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6d6a672629e312b7255285ad0d22e4fb8d9cbdff",
+  "md5": "c8278d9e0d9cf5398aa69d4928a24973",
+  "crc32": "f8e06a90",
+  "size": 582832,
+  "format": "CRT",
+  "files": [
+    "holmes_se.crt"
+  ],
+  "title": "Sherlock Holmes & the Spring-Heeled Terror",
+  "year": "2026",
+  "publisher": "Ted Soft",
+  "developer": "Ted Soft",
+  "genres": [
+    "Abenteuer / Text",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure mit Bildern: London im Herbst 1894, der Spring-heeled Jack von 1837 ist offenbar zurück und alte Herren sterben vor Schreck. Sherlock Holmes hat sechs Tage, von Halloween bis zur Bonfire Night, um zu beweisen, dass dahinter ein Mensch steckt. Die Figuren folgen eigenen Zeitplänen, man reist mit der Bahn, befragt Zeugen, vergleicht Spuren und zieht Schlüsse; es gibt mehrere Enden.\n\nEasyFlash-Modul für PAL-C64, Bedienung über die Tastatur mit englischen Befehlen in ganzen Sätzen. Wahlweise mit laufender Uhr oder so, dass die Zeit nur bei Aktionen vergeht; gestufte Hinweise mit HINT 1–3, neun Speicherplätze. Fassung „Remastered v1.4“ (Dezember 2026), mit Anleitung, Lösung und druckbaren Hinweisblättern.",
+  "texts": {
+    "de": "Textadventure mit Bildern: London im Herbst 1894, der Spring-heeled Jack von 1837 ist offenbar zurück und alte Herren sterben vor Schreck. Sherlock Holmes hat sechs Tage, von Halloween bis zur Bonfire Night, um zu beweisen, dass dahinter ein Mensch steckt. Die Figuren folgen eigenen Zeitplänen, man reist mit der Bahn, befragt Zeugen, vergleicht Spuren und zieht Schlüsse; es gibt mehrere Enden.\n\nEasyFlash-Modul für PAL-C64, Bedienung über die Tastatur mit englischen Befehlen in ganzen Sätzen. Wahlweise mit laufender Uhr oder so, dass die Zeit nur bei Aktionen vergeht; gestufte Hinweise mit HINT 1–3, neun Speicherplätze. Fassung „Remastered v1.4“ (Dezember 2026), mit Anleitung, Lösung und druckbaren Hinweisblättern.",
+    "en": "An illustrated text adventure: London, autumn 1894, Spring-heeled Jack of 1837 seems to be back and old gentlemen are dying of fright. Sherlock Holmes has six days, from Hallowe'en to Bonfire Night, to prove that a man is behind it. Characters keep their own timetables; the player travels by train, questions witnesses, compares clues and draws deductions, with more than one ending.\n\nEasyFlash cartridge for PAL C64, played from the keyboard with English commands in full sentences. The clock can run in real time or advance only when you act; graded hints via HINT 1–3, nine save slots. Version \"Remastered v1.4\" (December 2026), with manual, walkthrough and printable case papers."
+  },
+  "images": {
+    "ss": "images/dd/ddc727fa8fd65a2bb0d317d5e727f8d6cc1241f1.png",
+    "sstitle": "images/31/312d1d6eed093152adbfeb2a2334caee4ea92a64.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

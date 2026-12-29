@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ade18e939c12c82ec5dab0f06bec35a86342093e",
+  "md5": "256f15174f502127a8ac1444ed2b3251",
+  "crc32": "d68c7369",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "trench_fire_2026.d64"
+  ],
+  "title": "Trench Fire 2026",
+  "year": "2026",
+  "publisher": "Wietje",
+  "developer": "Wietje",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Als Pilot fliegt man in den Graben einer feindlichen Station und soll deren Reaktor zerstören. Es gibt drei Arten von Levels: den Graben, den Reaktorkern mit rotierenden Schilden und das Trümmerfeld. Als Upgrades gibt es Schnellfeuer, einen schweren Laser (3 durchschlagende oder 4 breite Schüsse) und einen Energieschild. Zwei Spieler können gleichzeitig auf einem Bildschirm spielen.\n\nFür PAL-C64, als PRG und D64 (Dezember 2026). Allein mit Joystick in Port 1 oder 2 oder W A S D und Leertaste; zu zweit nutzt Spieler 1 Port 2, Spieler 2 Port 1 oder die Tastatur. Sprache Englisch oder Niederländisch, umschaltbar mit L. Sind zusätzliche SIDs auf $D420, $D440 und $D460 vorhanden (etwa im C64 Ultimate), läuft die Musik mit bis zu 12 Stimmen, sonst mit 3 Stimmen.",
+  "texts": {
+    "de": "Als Pilot fliegt man in den Graben einer feindlichen Station und soll deren Reaktor zerstören. Es gibt drei Arten von Levels: den Graben, den Reaktorkern mit rotierenden Schilden und das Trümmerfeld. Als Upgrades gibt es Schnellfeuer, einen schweren Laser (3 durchschlagende oder 4 breite Schüsse) und einen Energieschild. Zwei Spieler können gleichzeitig auf einem Bildschirm spielen.\n\nFür PAL-C64, als PRG und D64 (Dezember 2026). Allein mit Joystick in Port 1 oder 2 oder W A S D und Leertaste; zu zweit nutzt Spieler 1 Port 2, Spieler 2 Port 1 oder die Tastatur. Sprache Englisch oder Niederländisch, umschaltbar mit L. Sind zusätzliche SIDs auf $D420, $D440 und $D460 vorhanden (etwa im C64 Ultimate), läuft die Musik mit bis zu 12 Stimmen, sonst mit 3 Stimmen.",
+    "en": "The player is a pilot who flies into the trench of an enemy station to destroy its reactor. There are three kinds of levels: the trench, the reactor core with rotating shields and the debris field. Upgrades include rapid fire, a heavy laser (3 piercing or 4 wide shots) and an energy shield. Two players can play at the same time on one screen.\n\nFor PAL C64, as PRG and D64 (December 2026). One player uses a joystick in port 1 or 2, or W A S D and Space; with two players, player 1 uses port 2 and player 2 port 1 or the keyboard. English or Dutch, switched with L. With extra SIDs at $D420, $D440 and $D460 (for example in a C64 Ultimate) the music plays with up to 12 voices, otherwise with 3 voices."
+  },
+  "images": {
+    "ss": "images/58/5823f19014ce6d7c865f0c072027976157a6103f.png",
+    "sstitle": "images/36/366c4fcf01fa0573904b41794bf877161f132396.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

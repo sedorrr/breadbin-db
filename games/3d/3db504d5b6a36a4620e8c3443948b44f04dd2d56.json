@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3db504d5b6a36a4620e8c3443948b44f04dd2d56",
+  "md5": "3642c39355c25d26439bb83df43f9cfb",
+  "crc32": "838fb7f3",
+  "size": 1050688,
+  "format": "CRT",
+  "files": [
+    "wow_color_dx_cpu_partner.crt"
+  ],
+  "title": "Wizard of Wor Color DX",
+  "year": "2026",
+  "publisher": "Steveboy",
+  "developer": "Steveboy",
+  "genres": [
+    "Action / Labyrinth",
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "Überarbeitete Fassung des C64-Moduls Wizard of Wor von 1983: In den Labyrinthen werden die Monster abgeschossen, allein, zu zweit oder mit einem vom Computer gesteuerten Partner. Neu sind unter anderem ein Farbeditor mit Vorlagen, ein Trainer mit Startlevel 01 bis 98, ein Übungsmodus für jedes Labyrinth (auch Arena und The Pit), ein Demomodus und getrennte Highscore-Listen für normale und Trainer-Spiele.\n\nEs gibt eine EasyFlash-Modulfassung mit Sprachausgabe über Magic Voice und Speichern im Flash sowie eine D64-Fassung ohne Sprache, die auf Diskette speichert (1541/SD2IEC). Highscores, Einstellungen und Farbschema werden automatisch gesichert. Am Titelbild startet Feuer, links/rechts wählt die Spielfiguren, D startet die Demo; im Spiel pausiert RUN/STOP. Inoffizielle, kostenlose Fan-Erweiterung; das Original stammt von Midway (1980), die C64-Fassung von Commodore (1983).\n\nErweiterungen: Steveboy · Hardwaretests: Andreas (KAL_123)",
+  "texts": {
+    "de": "Überarbeitete Fassung des C64-Moduls Wizard of Wor von 1983: In den Labyrinthen werden die Monster abgeschossen, allein, zu zweit oder mit einem vom Computer gesteuerten Partner. Neu sind unter anderem ein Farbeditor mit Vorlagen, ein Trainer mit Startlevel 01 bis 98, ein Übungsmodus für jedes Labyrinth (auch Arena und The Pit), ein Demomodus und getrennte Highscore-Listen für normale und Trainer-Spiele.\n\nEs gibt eine EasyFlash-Modulfassung mit Sprachausgabe über Magic Voice und Speichern im Flash sowie eine D64-Fassung ohne Sprache, die auf Diskette speichert (1541/SD2IEC). Highscores, Einstellungen und Farbschema werden automatisch gesichert. Am Titelbild startet Feuer, links/rechts wählt die Spielfiguren, D startet die Demo; im Spiel pausiert RUN/STOP. Inoffizielle, kostenlose Fan-Erweiterung; das Original stammt von Midway (1980), die C64-Fassung von Commodore (1983).\n\nErweiterungen: Steveboy · Hardwaretests: Andreas (KAL_123)",
+    "en": "Revised version of the 1983 C64 cartridge Wizard of Wor: monsters are shot in the dungeon mazes, alone, with a second player or with a computer-controlled partner. Additions include a colour editor with presets, a trainer with start levels 01 to 98, a practice mode for every dungeon (including the Arena and The Pit), a demo mode and separate high-score lists for normal and trainer games.\n\nThere is an EasyFlash cartridge version with Magic Voice speech and flash saving, and a D64 version without speech that saves to disk (1541/SD2IEC). Scores, setup and colour theme are saved automatically. On the title screen fire starts, left/right choose the soldiers and D starts the demo; RUN/STOP pauses the game. An unofficial, free fan enhancement; the original is by Midway (1980), the C64 version by Commodore (1983).\n\nEnhancements: Steveboy · Hardware testing: Andreas (KAL_123)"
+  },
+  "images": {
+    "ss": "images/a1/a13e23a1411906fa3625a9075c78e7853d92d0a0.png",
+    "sstitle": "images/89/894c9c541f3e04da135519487252e12a10a7a67a.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

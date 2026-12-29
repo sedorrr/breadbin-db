@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b39aa08159bc9f3b267ad6b76dfc59bad1ccbda9",
+  "md5": "e66cd2dfd2bdc65487a922d9783f59eb",
+  "crc32": "46879afd",
+  "size": 131392,
+  "format": "CRT",
+  "files": [
+    "Birds_and_Bees_v3.2.crt"
+  ],
+  "title": "The Birds & the Bees",
+  "year": "2026",
+  "publisher": "Ted Soft",
+  "developer": "Technician Ted",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Neufassung von The Birds and the Bees (Spectrum, Bug-Byte, 1983): Die Biene Boris sammelt auf einer Wiese Nektar und bringt ihn zum Stock. Mit der Ladung wird er schwerer und träger; Krähen, Spinnen, Wespen, Hornissen, fleischfressende Pflanzen und ein honigstehlender Bär stehen im Weg. Zwölf Levels verteilen sich auf vier Jahreszeiten mit eigenem Wetter, Gegnern und Musik, danach beginnt ein neues, schnelleres Jahr.\n\nLäuft auf einem unerweiterten C64; PAL empfohlen. Joystick in Port 2 oder Tastatur (Q/A, O/P, Leertaste), Feuer lässt den Nektar fallen. Zwei Fassungen: Magic-Desk-Modul 3.2 (128 KB, mit Feldführer, Jukebox und Bestenliste, die bis zum Reset erhalten bleibt) und Single-Load-PRG 2.9.1. Englisch.\n\nUmsetzung: Technician Ted · Original: Adrian Sherwin, Grafik: Matthew Smith",
+  "texts": {
+    "de": "Neufassung von The Birds and the Bees (Spectrum, Bug-Byte, 1983): Die Biene Boris sammelt auf einer Wiese Nektar und bringt ihn zum Stock. Mit der Ladung wird er schwerer und träger; Krähen, Spinnen, Wespen, Hornissen, fleischfressende Pflanzen und ein honigstehlender Bär stehen im Weg. Zwölf Levels verteilen sich auf vier Jahreszeiten mit eigenem Wetter, Gegnern und Musik, danach beginnt ein neues, schnelleres Jahr.\n\nLäuft auf einem unerweiterten C64; PAL empfohlen. Joystick in Port 2 oder Tastatur (Q/A, O/P, Leertaste), Feuer lässt den Nektar fallen. Zwei Fassungen: Magic-Desk-Modul 3.2 (128 KB, mit Feldführer, Jukebox und Bestenliste, die bis zum Reset erhalten bleibt) und Single-Load-PRG 2.9.1. Englisch.\n\nUmsetzung: Technician Ted · Original: Adrian Sherwin, Grafik: Matthew Smith",
+    "en": "A remake of The Birds and the Bees (Spectrum, Bug-Byte, 1983): Boris the bee collects nectar in a meadow and takes it back to the hive. The more he carries, the heavier and slower he gets, while crows, spiders, wasps, hornets, flytraps and a honey-stealing bear get in the way. Twelve levels cover four seasons with their own weather, enemies and music, after which a new, faster year begins.\n\nRuns on an unexpanded C64; PAL recommended. Joystick in port 2 or keyboard (Q/A, O/P, Space), fire drops the nectar. Two versions: Magic Desk cartridge 3.2 (128 KB, with field guide, jukebox and records that last until reset) and single-load PRG 2.9.1. English.\n\nConversion: Technician Ted · Original: Adrian Sherwin, graphics: Matthew Smith"
+  },
+  "images": {
+    "ss": "images/7c/7cd3fdade09022832662e122f3b0d32559f8a2fe.png",
+    "sstitle": "images/ff/ff9717564cf070cc8fd4f9902a28b948c774f9a1.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

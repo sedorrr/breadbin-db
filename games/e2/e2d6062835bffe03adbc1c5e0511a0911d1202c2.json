@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e2d6062835bffe03adbc1c5e0511a0911d1202c2",
+  "md5": "8fc51067d82d76e4de385aaef357a630",
+  "crc32": "791c5d3d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Amphibian +D [Nostalgia].d64"
+  ],
+  "title": "Amphibian +D",
+  "year": "1983",
+  "publisher": "Syrinx Software",
+  "developer": "Mike Hiebert",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Froschspiel nach dem Muster von „Frogger“: Der Frosch muss über die Straße und über das Feld hüpfen und dann zu seinem Seerosenblatt schwimmen; jeder Abschnitt hat einen eigenen Bildschirm. Im Fluss ziehen Unterwasserströmungen den Frosch nach links. Ab 4000 Punkten gibt es einen Bonusfrosch, und schnelles Heimkommen bringt mehr Punkte.\n\nEnglisch, Start mit RUN/STOP. In Großbritannien als „Froggy“ bekannt. Das Spiel galt als verschollen und wurde im November 2026 von Games That Weren't veröffentlicht.\n\nFassung von Abnormal und Nostalgia, Dezember 2026, mit Anleitung (+D). Crack: 6R6 · Vorlage: ZTH",
+  "texts": {
+    "de": "Froschspiel nach dem Muster von „Frogger“: Der Frosch muss über die Straße und über das Feld hüpfen und dann zu seinem Seerosenblatt schwimmen; jeder Abschnitt hat einen eigenen Bildschirm. Im Fluss ziehen Unterwasserströmungen den Frosch nach links. Ab 4000 Punkten gibt es einen Bonusfrosch, und schnelles Heimkommen bringt mehr Punkte.\n\nEnglisch, Start mit RUN/STOP. In Großbritannien als „Froggy“ bekannt. Das Spiel galt als verschollen und wurde im November 2026 von Games That Weren't veröffentlicht.\n\nFassung von Abnormal und Nostalgia, Dezember 2026, mit Anleitung (+D). Crack: 6R6 · Vorlage: ZTH",
+    "en": "Frog game along the lines of “Frogger”: the frog has to hop across the road and over the field and then swim home to its lily pad; each section has its own screen. In the river, underwater currents pull the frog to the left. A bonus frog is awarded at 4000 points, and getting home quickly scores more.\n\nEnglish, start with RUN/STOP. Known as “Froggy” in the UK. The game was considered lost and was released by Games That Weren't in November 2026.\n\nVersion by Abnormal and Nostalgia, December 2026, with docs (+D). Crack: 6R6 · Original supply: ZTH"
+  },
+  "images": {
+    "ss": "images/db/dba3e30db0370bf8f026c9985fbb1edccaadaf39.png",
+    "sstitle": "images/65/65c7471c5cb93ec8cd448a722a6d1652147888ab.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "56c36f23866b1aae63ffd1277c0bc83364d34751",
+  "md5": "37dfe59d6513ed414c31f46cf248b5bb",
+  "crc32": "8ea97783",
+  "size": 819200,
+  "format": "D81",
+  "files": [
+    "Epic 64 V1.1.d81"
+  ],
+  "title": "Epic 64",
+  "year": "2026",
+  "publisher": "Binary Legends",
+  "developer": "Ricky Derocher (Binary Legends)",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "C64-Umsetzung des C128-Rollenspiels „Epic“ von Jon Mattson (Loadstar 128 #3, 1989), in der Tradition der Ultima-Spiele: Man erschafft eine Figur, zieht durch eine Oberwelt und steigt in Verliese hinab. Die Reiseerschöpfung ist jetzt abschaltbar, in Verliesen kann gespeichert werden, Auswahlmenüs ersetzen viele Tastatureingaben, und Fehler des Originals (etwa bei Zufallswürfen, Waffenschaden und Bestechung) wurden behoben. Das großteils in BASIC V7 geschriebene Programm ist vollständig in Maschinensprache neu umgesetzt; die Welterzeugung dauert rund 15 statt 210 Sekunden.\n\nAls D64 und D81; wegen der 64 KB wird mehr nachgeladen als beim Original. Eine REU ab 128 KB wird erkannt und kann das Spiel vorab laden, sodass die Diskette nur noch für Spielstände gebraucht wird. Spielbar komplett mit der Tastatur (Cursortasten, Leertaste als Feuer). Die Anleitung liegt auf der Diskette, Sprache Englisch. Version 1.1 (25. Dezember 2026) bringt eine Dateiauswahl zum Laden der Abenteuer und eine Option für weniger Zufallsbegegnungen.\n\nOriginal: Jon Mattson · C64-Umsetzung: Ricky Derocher (Binary Legends)",
+  "texts": {
+    "de": "C64-Umsetzung des C128-Rollenspiels „Epic“ von Jon Mattson (Loadstar 128 #3, 1989), in der Tradition der Ultima-Spiele: Man erschafft eine Figur, zieht durch eine Oberwelt und steigt in Verliese hinab. Die Reiseerschöpfung ist jetzt abschaltbar, in Verliesen kann gespeichert werden, Auswahlmenüs ersetzen viele Tastatureingaben, und Fehler des Originals (etwa bei Zufallswürfen, Waffenschaden und Bestechung) wurden behoben. Das großteils in BASIC V7 geschriebene Programm ist vollständig in Maschinensprache neu umgesetzt; die Welterzeugung dauert rund 15 statt 210 Sekunden.\n\nAls D64 und D81; wegen der 64 KB wird mehr nachgeladen als beim Original. Eine REU ab 128 KB wird erkannt und kann das Spiel vorab laden, sodass die Diskette nur noch für Spielstände gebraucht wird. Spielbar komplett mit der Tastatur (Cursortasten, Leertaste als Feuer). Die Anleitung liegt auf der Diskette, Sprache Englisch. Version 1.1 (25. Dezember 2026) bringt eine Dateiauswahl zum Laden der Abenteuer und eine Option für weniger Zufallsbegegnungen.\n\nOriginal: Jon Mattson · C64-Umsetzung: Ricky Derocher (Binary Legends)",
+    "en": "A C64 conversion of the C128 role-playing game “Epic” by Jon Mattson (Loadstar 128 #3, 1989), in the tradition of the Ultima games: you create a character, travel an overworld and descend into dungeons. Travel fatigue can now be turned off, saving is possible in dungeons, selectable menus replace much of the keyboard input, and bugs of the original (in random rolls, weapon damage and bribes, among others) were fixed. The mostly BASIC V7 program was rewritten entirely in machine code; creating the world takes about 15 seconds instead of three and a half minutes.\n\nComes as D64 and D81; because of the 64 KB there is more disk access than in the original. A REU of 128 KB or more is detected and can preload the game, so the disk is only needed for saved games. Fully playable with the keyboard (cursor keys, Space as fire). The documentation is on the disk, in English. Version 1.1 (25 December 2026) adds a file requester for loading adventures and an option for fewer random encounters.\n\nOriginal: Jon Mattson · C64 conversion: Ricky Derocher (Binary Legends)"
+  },
+  "images": {
+    "ss": "images/b2/b2fddaed29d709e2fb4f289a7d3b9f27a09dfbec.png",
+    "sstitle": "images/d1/d1add12ab82c2d8244b955b29a9112b721dd6af7.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

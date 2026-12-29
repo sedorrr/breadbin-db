@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7df8b9b06da5e988de3c1561bd00b29568dd26dd",
+  "md5": "b3dbe4f04fd136351ff9f24be51cf17d",
+  "crc32": "9c11694d",
+  "size": 42300,
+  "format": "PRG",
+  "files": [
+    "the-wizard-of-the-ages.prg"
+  ],
+  "title": "The Wizard of the Ages",
+  "year": "2026",
+  "publisher": "VitoMind",
+  "developer": "VitoMind",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Drei Magier und ein Drache haben das Stundenglas der Zeit zerschlagen. Der junge Zauberer verfolgt sie durch vier Zeitalter: das alte Griechenland, das Römische Reich, die Zukunft und einen Ort jenseits der Zeit. In jedem Zeitalter sammelt man drei gelbe Runen, um das Tor zum rivalisierenden Magier zu öffnen; von besiegten Gegnern übernimmt man deren Zauber. Zauber verbrauchen Mana, rissige Wände lassen sich aufbrechen.\n\nEinzelne PRG-Datei für PAL-C64, Joystick in Port 2. Laden mit LOAD\"*\",8,1 und RUN. Englisch, kostenlos, Dezember 2026; laut Autor in VICE getestet.",
+  "texts": {
+    "de": "Drei Magier und ein Drache haben das Stundenglas der Zeit zerschlagen. Der junge Zauberer verfolgt sie durch vier Zeitalter: das alte Griechenland, das Römische Reich, die Zukunft und einen Ort jenseits der Zeit. In jedem Zeitalter sammelt man drei gelbe Runen, um das Tor zum rivalisierenden Magier zu öffnen; von besiegten Gegnern übernimmt man deren Zauber. Zauber verbrauchen Mana, rissige Wände lassen sich aufbrechen.\n\nEinzelne PRG-Datei für PAL-C64, Joystick in Port 2. Laden mit LOAD\"*\",8,1 und RUN. Englisch, kostenlos, Dezember 2026; laut Autor in VICE getestet.",
+    "en": "Three wizards and a dragon have shattered the Hourglass of Time. The young wizard chases them through four ages: ancient Greece, the Roman Empire, the future and a place beyond time. In each age three yellow runes open the gate to the rival wizard, and beating a rival passes his spell on. Spells use mana, and cracked walls can be broken.\n\nA single PRG file for PAL C64, joystick in port 2. Load with LOAD\"*\",8,1 and RUN. English, free, December 2026; tested in VICE according to the author."
+  },
+  "images": {
+    "ss": "images/c1/c1e43473852644f61a355498fa67c734a9b86437.png",
+    "sstitle": "images/a9/a90e211abb6fbc60f350c8ef1f76192332eeb2df.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

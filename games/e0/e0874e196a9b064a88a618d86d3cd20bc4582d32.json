@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e0874e196a9b064a88a618d86d3cd20bc4582d32",
+  "md5": "65ad4dd1ac6ac045f20866a643350fc4",
+  "crc32": "0e50bedc",
+  "size": 410464,
+  "format": "CRT",
+  "files": [
+    "paketmann_en.crt"
+  ],
+  "title": "Lars, the Postman",
+  "year": "2026",
+  "publisher": "IT-Dummkopfen",
+  "developer": "Slaxx",
+  "genres": [
+    "Fahren",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Lars vertritt eine Woche lang seinen Kumpel als Paketfahrer. Mit dem Elektrolieferwagen fährt man durch eine offene Stadt aus 14 × 14 Blöcken, lädt im Depot Pakete und stellt sie gegen die Zeit zu; ein Pfeil weist den Weg. Rote Ampeln, andere Autos und der Akkustand wollen beachtet werden, neun Strafzettel an einem Tag beenden das Spiel. Je Tag sind zweimal acht Pakete und dazwischen eine Expresssendung mit 90 Sekunden Frist auszuliefern; von Montag bis Sonntag nehmen Baustellen und defekte Ampeln zu.\n\nModulfassungen (CRT) auf Deutsch („Lars, der Paketmann“) und Englisch, nur PAL. Joystick in Port 2, R schaltet das Radio ein und aus. Mit P gibt es einen Trainer (fünf Pakete je Tour, Expresssendung nahe am Depot). Erschienen im Dezember 2026.\n\nIdee und Zeichensatz: Slaxx · Musik: Nordischsound",
+  "texts": {
+    "de": "Lars vertritt eine Woche lang seinen Kumpel als Paketfahrer. Mit dem Elektrolieferwagen fährt man durch eine offene Stadt aus 14 × 14 Blöcken, lädt im Depot Pakete und stellt sie gegen die Zeit zu; ein Pfeil weist den Weg. Rote Ampeln, andere Autos und der Akkustand wollen beachtet werden, neun Strafzettel an einem Tag beenden das Spiel. Je Tag sind zweimal acht Pakete und dazwischen eine Expresssendung mit 90 Sekunden Frist auszuliefern; von Montag bis Sonntag nehmen Baustellen und defekte Ampeln zu.\n\nModulfassungen (CRT) auf Deutsch („Lars, der Paketmann“) und Englisch, nur PAL. Joystick in Port 2, R schaltet das Radio ein und aus. Mit P gibt es einen Trainer (fünf Pakete je Tour, Expresssendung nahe am Depot). Erschienen im Dezember 2026.\n\nIdee und Zeichensatz: Slaxx · Musik: Nordischsound",
+    "en": "Lars covers for his buddy as a parcel driver for one week. You drive the electric delivery van through an open city of 14 × 14 blocks, load parcels at the depot and deliver them against the clock, with an arrow showing the way. Watch red lights, other cars and the battery charge; nine tickets in one day end the game. Each day brings two rounds of eight parcels with an express delivery (90 seconds) in between, and road works and broken traffic lights increase from Monday to Sunday.\n\nCartridge versions (CRT) in German (“Lars, der Paketmann”) and English, PAL only. Joystick in port 2, R switches the radio on and off. P activates a trainer (five parcels per tour, express parcel close to the depot). Released in December 2026.\n\nIdea and charset: Slaxx · Music: Nordischsound"
+  },
+  "images": {
+    "ss": "images/96/963aff006dd6a83975ee1fa18e802789677c59c8.png",
+    "sstitle": "images/10/10e5db37d65806671fc6298cb5e76e4e6eddd79b.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

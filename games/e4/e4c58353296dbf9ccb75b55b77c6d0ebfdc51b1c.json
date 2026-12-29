@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "e4c58353296dbf9ccb75b55b77c6d0ebfdc51b1c",
+  "md5": "7d77228f30873a6e845eb5bddf41285e",
+  "crc32": "e094fd8f",
+  "size": 38213,
+  "format": "PRG",
+  "files": [
+    "fighter.prg"
+  ],
+  "title": "PETSCII Fighter",
+  "year": "2026",
+  "publisher": "buzzwordenabled",
+  "developer": "buzzwordenabled",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Kampfspiel mit Combos, dessen Figuren vollständig aus den PETSCII-Grafikzeichen des ROM aufgebaut sind. Gekämpft wird allein gegen den Computer oder zu zweit gegeneinander.\n\nBenötigt eine 16-MB-REU: Zuerst fighter.reu laden, dann fighter.prg starten (auf dem C64 Ultimate zusätzlich die beiliegende CFG anwenden; in VICE die REU mit 16384 KB und fighter.reu als Abbild einrichten). Gesteuert wird mit Single-Button-Joysticks, einer in Port 2, für zwei Spieler beide Ports. Dezember 2026.",
+  "texts": {
+    "de": "Kampfspiel mit Combos, dessen Figuren vollständig aus den PETSCII-Grafikzeichen des ROM aufgebaut sind. Gekämpft wird allein gegen den Computer oder zu zweit gegeneinander.\n\nBenötigt eine 16-MB-REU: Zuerst fighter.reu laden, dann fighter.prg starten (auf dem C64 Ultimate zusätzlich die beiliegende CFG anwenden; in VICE die REU mit 16384 KB und fighter.reu als Abbild einrichten). Gesteuert wird mit Single-Button-Joysticks, einer in Port 2, für zwei Spieler beide Ports. Dezember 2026.",
+    "en": "A fighting game with combos whose characters are built entirely from the ROM's PETSCII graphics characters. You fight either the computer or a second player.\n\nRequires a 16 MB REU: load fighter.reu first, then run fighter.prg (on the C64 Ultimate also apply the supplied CFG; in VICE set up a 16384 KB REU with fighter.reu as its image). Uses single-button joysticks, one in port 2, both ports for two players. December 2026."
+  },
+  "images": {
+    "ss": "images/12/1243f987a786acd2878dfe5803c4c35f248894ab.png"
+  },
+  "requires": [
+    "reu16m"
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2baa275fd33c0d4851441ee583bda3c48d732214",
+  "md5": "d29fae5ee2dffa6dccb6492baf6fac19",
+  "crc32": "93b0cad1",
+  "size": 1009648,
+  "format": "CRT",
+  "files": [
+    "nine_ef_en.crt"
+  ],
+  "title": "Nine Centuries of Night",
+  "year": "2026",
+  "publisher": "sedor",
+  "developer": "Sedor",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Rheinland 1150: Als Knappe oder Schildmaid des Ritters Ansgar kehrt man vom Kreuzzug nach Luzenbach zurück und erwacht nach einer vergessenen Nacht als das, was der Ritter geworden ist. Neun Jahrhunderte lang sucht man die sieben Teile eines Rituals, um es umzukehren. Das illustrierte Textabenteuer führt durch zehn Epochen bis in die Gegenwart, mit rund 275 Szenen, über 200 Bildern, 19 Enden (samt Galerie) und Entscheidungen, die teils erst viel später wirken; die Rahmenfarbe zeigt, wie stark der Hunger ist. Zurückhaltender Gothic-Horror, der ernste Themen wie das Pogrom von 1349 und die Hexenprozesse berührt.\n\nFür den C64 gibt es je ein EasyFlash-Modul auf Deutsch und Englisch; dazu muss die Diskette nine.d64 beschreibbar in Laufwerk 8 liegen (1541, SD2IEC oder Abbild), auf ihr werden Spielstände und gefundene Enden gespeichert. Gewählt wird mit den Tasten 1 bis 6, Leertaste zeigt den Text erneut, B schaltet die Bilddarstellung um, S speichert. Spielbar unsterblich mit Kontrollpunkten oder sterblich mit nur einem Leben. Für Ultimate 64 Elite und C64 Ultimate gibt es zusätzlich ein eigenes Paket mit Bildern in der REU. Fassung 1.0.0.\n\nIdee und Umsetzung: Sedor · UPIC-Verfahren: Aleksi Eeben",
+  "texts": {
+    "de": "Rheinland 1150: Als Knappe oder Schildmaid des Ritters Ansgar kehrt man vom Kreuzzug nach Luzenbach zurück und erwacht nach einer vergessenen Nacht als das, was der Ritter geworden ist. Neun Jahrhunderte lang sucht man die sieben Teile eines Rituals, um es umzukehren. Das illustrierte Textabenteuer führt durch zehn Epochen bis in die Gegenwart, mit rund 275 Szenen, über 200 Bildern, 19 Enden (samt Galerie) und Entscheidungen, die teils erst viel später wirken; die Rahmenfarbe zeigt, wie stark der Hunger ist. Zurückhaltender Gothic-Horror, der ernste Themen wie das Pogrom von 1349 und die Hexenprozesse berührt.\n\nFür den C64 gibt es je ein EasyFlash-Modul auf Deutsch und Englisch; dazu muss die Diskette nine.d64 beschreibbar in Laufwerk 8 liegen (1541, SD2IEC oder Abbild), auf ihr werden Spielstände und gefundene Enden gespeichert. Gewählt wird mit den Tasten 1 bis 6, Leertaste zeigt den Text erneut, B schaltet die Bilddarstellung um, S speichert. Spielbar unsterblich mit Kontrollpunkten oder sterblich mit nur einem Leben. Für Ultimate 64 Elite und C64 Ultimate gibt es zusätzlich ein eigenes Paket mit Bildern in der REU. Fassung 1.0.0.\n\nIdee und Umsetzung: Sedor · UPIC-Verfahren: Aleksi Eeben",
+    "en": "The Rhineland, 1150: as squire or shield-bearer of the knight Ansgar you return from the crusade to Luzenbach and, after a night you do not remember, wake as what the knight has become. For nine centuries you search for the seven parts of a ritual to reverse it. The illustrated text adventure spans ten eras up to the present, with around 275 scenes, more than 200 pictures, 19 endings (with a gallery) and decisions that sometimes take effect much later; the border colour shows how strong the hunger is. Suggestive gothic horror that touches on serious subjects such as the pogrom of 1349 and the witch trials.\n\nFor the C64 there is one EasyFlash cartridge each in German and English; the disk nine.d64 has to be mounted writable in drive 8 (1541, SD2IEC or disk image) and holds saved games and found endings. Choices are made with keys 1 to 6, Space shows the text again, B switches the picture display, S saves. Play immortal with checkpoints or mortal with a single life. A separate package with pictures in the REU exists for the Ultimate 64 Elite and C64 Ultimate. Version 1.0.0.\n\nIdea and realisation: Sedor · UPIC technique: Aleksi Eeben"
+  },
+  "images": {
+    "ss": "images/63/63af3ac9f3758214e7888716bd923dc4fa02e120.png",
+    "sstitle": "images/1c/1c9ac426a312fa6f0c5b1122a58c383833fa5d66.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

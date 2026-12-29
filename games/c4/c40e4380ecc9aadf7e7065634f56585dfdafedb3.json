@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c40e4380ecc9aadf7e7065634f56585dfdafedb3",
+  "md5": "94d66de71b12bf59f1a32e906c4b6c49",
+  "crc32": "03faeebc",
+  "size": 853696,
+  "format": "CRT",
+  "files": [
+    "The_Long_Dusk_v1.0_EasyFlash.crt"
+  ],
+  "title": "The Long Dusk",
+  "year": "2026",
+  "publisher": "Pixel Bird Studio",
+  "developer": "Pixel Bird Studio",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Seit 300 Jahren hält ein Siegel Lord Valkesh unter Nocthorn gefangen, nun bricht es, und ein graues Zwielicht zieht über Gloamreach. Das Rollenspiel bietet drei unterschiedliche Helden (Warden, Huntsman, Occultist) mit je vier Fähigkeiten, eine bei jedem Spiel neu erzeugte Welt mit Heimatort, vier Ländern, Dörfern, Verliesen und Burg, rundenbasierte Kämpfe mit vorderer und hinterer Reihe und Automatik, dazu Schmiede, unbekannte Tränke, Dorfaufträge und den Ausbau des Heimatorts.\n\nEasyFlash-Modul für PAL und NTSC, gespeichert wird im Heimatort auf das Modul (in VICE möglich; auf dem THEC64 bleibt der Stand nicht erhalten). Spielbar allein mit Joystick in Port 2 oder Gamepad (Single-Button-Steuerung), wahlweise mit Tastatur; kein Zeitdruck. Fassung 1.0 mit Handbuch, Spielführer und Schachtel zum Ausdrucken, Sprache Englisch.\n\nSpiel, Grafik, Musik und Text: Pixel Bird Studio · EasyFlash-Treiber: Thomas „skoe“ Giesel",
+  "texts": {
+    "de": "Seit 300 Jahren hält ein Siegel Lord Valkesh unter Nocthorn gefangen, nun bricht es, und ein graues Zwielicht zieht über Gloamreach. Das Rollenspiel bietet drei unterschiedliche Helden (Warden, Huntsman, Occultist) mit je vier Fähigkeiten, eine bei jedem Spiel neu erzeugte Welt mit Heimatort, vier Ländern, Dörfern, Verliesen und Burg, rundenbasierte Kämpfe mit vorderer und hinterer Reihe und Automatik, dazu Schmiede, unbekannte Tränke, Dorfaufträge und den Ausbau des Heimatorts.\n\nEasyFlash-Modul für PAL und NTSC, gespeichert wird im Heimatort auf das Modul (in VICE möglich; auf dem THEC64 bleibt der Stand nicht erhalten). Spielbar allein mit Joystick in Port 2 oder Gamepad (Single-Button-Steuerung), wahlweise mit Tastatur; kein Zeitdruck. Fassung 1.0 mit Handbuch, Spielführer und Schachtel zum Ausdrucken, Sprache Englisch.\n\nSpiel, Grafik, Musik und Text: Pixel Bird Studio · EasyFlash-Treiber: Thomas „skoe“ Giesel",
+    "en": "For 300 years a seal has held Lord Valkesh under Nocthorn; now it leaks and a grey dusk creeps over Gloamreach. This role-playing game offers three distinct heroes (Warden, Huntsman, Occultist) with four skills each, a world generated anew every game with a home town, four lands, villages, dungeons and a castle, turn-based battles with front and back rows and an auto option, plus a forge, unidentified potions, village jobs and a home town to build up.\n\nEasyFlash cartridge for PAL and NTSC; the game is saved to the cartridge in the home town (works in VICE; on THEC64 the save is not kept). Playable with just a joystick in port 2 or a gamepad with one button, or with the keyboard; nothing is timed. Version 1.0 with a manual, a guide and a printable box, in English.\n\nGame, art, music and text: Pixel Bird Studio · EasyFlash driver: Thomas “skoe” Giesel"
+  },
+  "images": {
+    "ss": "images/b8/b805cd43a06855a8d9d86e3889bcae8c9f6d3dfc.png",
+    "sstitle": "images/d4/d494e421bf111824bd125591a743c2f2c920810e.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

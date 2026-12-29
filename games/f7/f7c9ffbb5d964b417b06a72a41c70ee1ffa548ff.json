@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f7c9ffbb5d964b417b06a72a41c70ee1ffa548ff",
+  "md5": "19f3b4e9eb70402dc8e5c69248eb0c0e",
+  "crc32": "187814b5",
+  "size": 13793,
+  "format": "PRG",
+  "files": [
+    "bramble-gift-run-c64.prg"
+  ],
+  "title": "Bramble's Gift Run",
+  "year": "2026",
+  "publisher": "LastTokenGames",
+  "developer": "LastTokenGames",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Der Schlitten ist bereit, doch die Geschenke liegen in der ganzen Werkstatt verstreut. Der Dachs Bramble läuft, springt und klettert durch 8 Level, die je einen Bildschirm groß sind, vom Sortierraum bis zum Schlittenhangar, sammelt alle Geschenke ein und erreicht vor Ablauf der Zeit die Tür. Es gibt Leitern, Förderbänder, schmelzendes Eis, Stechpalmen sowie Gegner wie Nussknacker, Pinguine und Schneemänner.\n\nJoystick in Port 2 (Feuer springt) oder Tasten O, P, Q, A und Leertaste; H pausiert, in der Pause führt X ins Menü. Für PAL entwickelt, als PRG und D64; Sprache Englisch. Laut Autor bisher nur im Emulator getestet. Preis frei wählbar.",
+  "texts": {
+    "de": "Der Schlitten ist bereit, doch die Geschenke liegen in der ganzen Werkstatt verstreut. Der Dachs Bramble läuft, springt und klettert durch 8 Level, die je einen Bildschirm groß sind, vom Sortierraum bis zum Schlittenhangar, sammelt alle Geschenke ein und erreicht vor Ablauf der Zeit die Tür. Es gibt Leitern, Förderbänder, schmelzendes Eis, Stechpalmen sowie Gegner wie Nussknacker, Pinguine und Schneemänner.\n\nJoystick in Port 2 (Feuer springt) oder Tasten O, P, Q, A und Leertaste; H pausiert, in der Pause führt X ins Menü. Für PAL entwickelt, als PRG und D64; Sprache Englisch. Laut Autor bisher nur im Emulator getestet. Preis frei wählbar.",
+    "en": "The sleigh is ready, but the presents are scattered all over the workshop. Bramble the badger runs, jumps and climbs through 8 single-screen levels, from the Sorting Room to the Sleigh Hangar, collects every gift and reaches the door before time runs out. There are ladders, conveyor belts, melting ice, holly and enemies such as nutcrackers, penguins and snowmen.\n\nJoystick in port 2 (fire jumps) or keys O, P, Q, A and space; H pauses, X quits to the menu while paused. Made for PAL, as PRG and D64; in English. According to the author it has only been tested in emulation. Pay what you want."
+  },
+  "images": {
+    "ss": "images/a7/a789b7b35af8df505f217e18671f44905abe67a4.png",
+    "sstitle": "images/ff/ff5096622cb9eba44a77edb1c406005c92bd6667.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "7f8c62e03d0cfe8edf85a894d23b9ae271fc09e2",
+  "md5": "b6158527e183b750f7e0f80d81a194b0",
+  "crc32": "68fbd852",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Quest for the Crystal Rose +1S [HF+EX].d64"
+  ],
+  "title": "Quest for the Crystal Rose +1S",
+  "year": "2026",
+  "publisher": "Anne Loucks",
+  "developer": "Anne Loucks",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Kurzes Adventure im Stil der Sierra-Spiele: In einem magischen Land voller Rätsel und Gefahren soll die Kristallrose gefunden werden. Befehle werden über einen Textparser eingegeben, die Figur kann dabei auch sterben. Die Hintergründe sind als Vektorgrafik aufgebaut.\n\nNur für den C64, als PRG und D64; das Spiel wird in einem Stück geladen (38 KB). Mit Joystick-Unterstützung; Sprache Englisch.\n\nCode und Grafik: Anne Loucks\n\nCrack von Excess und Hokuto Force, 28. Dezember 2026 (Kennung +1S; Trainer von Sentinel, Verknüpfung und Anleitung von Black Beard, Vorlage und Test von E$G). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Kurzes Adventure im Stil der Sierra-Spiele: In einem magischen Land voller Rätsel und Gefahren soll die Kristallrose gefunden werden. Befehle werden über einen Textparser eingegeben, die Figur kann dabei auch sterben. Die Hintergründe sind als Vektorgrafik aufgebaut.\n\nNur für den C64, als PRG und D64; das Spiel wird in einem Stück geladen (38 KB). Mit Joystick-Unterstützung; Sprache Englisch.\n\nCode und Grafik: Anne Loucks\n\nCrack von Excess und Hokuto Force, 28. Dezember 2026 (Kennung +1S; Trainer von Sentinel, Verknüpfung und Anleitung von Black Beard, Vorlage und Test von E$G). Das Original ist ebenfalls in der Datenbank.",
+    "en": "Short adventure in the style of the Sierra games: the goal is to obtain the crystal rose in a magical land full of puzzles and hazards. Commands are typed into a text parser, and the character can die. The backgrounds are drawn as vector graphics.\n\nFor the C64 only, as PRG and D64; the game loads in one go (38 KB). Joystick supported; in English.\n\nCode and graphics: Anne Loucks\n\nCrack by Excess and Hokuto Force, 28 December 2026 (tag +1S; trainer by Sentinel, linking and docs by Black Beard, original supplied and tested by E$G). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/c2/c203982055c2f72c36786be0688bf31f48949436.png",
+    "sstitle": "images/0f/0f3d81f331d0add926b5ba0dc69beded5d13c7a3.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

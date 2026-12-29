@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9d0c91d4676503a2e46ea520c59dd8a3b3a27dcb",
+  "md5": "e768ff54ed28009d71f318df61e2fa32",
+  "crc32": "fb768990",
+  "size": 1017856,
+  "format": "CRT",
+  "files": [
+    "ultimate_games.crt"
+  ],
+  "title": "The Ultimate Games",
+  "year": "2026",
+  "publisher": "Epyx",
+  "developer": "Grue",
+  "genres": [
+    "Sammlung",
+    "Sport"
+  ],
+  "players": "1-8",
+  "synopsis": "Sammelmodul mit fünf Sportspielen von Epyx: Summer Games, Summer Games II, Winter Games, World Games und California Games. Jedes lässt sich wie im Original spielen; dazu kommen ein Turnier mit frei gewählten oder ausgelosten Disziplinen aus allen Spielen für 1–8 Teilnehmer aus 24 Ländern, das Üben zufälliger Disziplinen und das Abwählen einzelner Disziplinen. Weltrekorde, Bestenlisten und Einstellungen werden auf dem Modul gespeichert und können auf Diskette gesichert werden.\n\nEasyFlash-Modul (1 MB), PAL; läuft auf EasyFlash, Ultimate 64 und in VICE. REU und andere Erweiterungen im Bereich $DF00–$DFFF müssen abgeschaltet sein. Menü mit Joystick in beiden Ports, Turnier mit ein oder zwei Joysticks. Sprache Englisch; eine Anleitung zu den 37 Disziplinen liegt als PDF bei. Zusammengestellt von Grue, Dezember 2026.",
+  "texts": {
+    "de": "Sammelmodul mit fünf Sportspielen von Epyx: Summer Games, Summer Games II, Winter Games, World Games und California Games. Jedes lässt sich wie im Original spielen; dazu kommen ein Turnier mit frei gewählten oder ausgelosten Disziplinen aus allen Spielen für 1–8 Teilnehmer aus 24 Ländern, das Üben zufälliger Disziplinen und das Abwählen einzelner Disziplinen. Weltrekorde, Bestenlisten und Einstellungen werden auf dem Modul gespeichert und können auf Diskette gesichert werden.\n\nEasyFlash-Modul (1 MB), PAL; läuft auf EasyFlash, Ultimate 64 und in VICE. REU und andere Erweiterungen im Bereich $DF00–$DFFF müssen abgeschaltet sein. Menü mit Joystick in beiden Ports, Turnier mit ein oder zwei Joysticks. Sprache Englisch; eine Anleitung zu den 37 Disziplinen liegt als PDF bei. Zusammengestellt von Grue, Dezember 2026.",
+    "en": "A compilation cartridge with five Epyx sports games: Summer Games, Summer Games II, Winter Games, World Games and California Games. Each can be played as the original; added are a tournament with chosen or randomly drawn events from all games for 1–8 players from 24 countries, practice of random events and the option to leave out single events. World records, high scores and settings are saved on the cartridge and can be backed up to disk.\n\nEasyFlash cartridge (1 MB), PAL; runs on EasyFlash, Ultimate 64 and VICE. A REU and other expansions using $DF00–$DFFF must be switched off. The menu works with a joystick in either port, the tournament with one or two joysticks. English language; a PDF guide to the 37 events is included. Compiled by Grue, December 2026."
+  },
+  "images": {
+    "ss": "images/a2/a22de963caa9a6fe40ffa3a48eb264fbdae6e78a.png",
+    "sstitle": "images/42/42ca8d83aad0571c02856ebcbf7ab2bda545fbd8.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

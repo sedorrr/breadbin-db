@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ff0d3b1fb77a26226ede926b3563bd3841dc6dc4",
+  "md5": "ad8943c47ce42d221b1e9ffeaf045062",
+  "crc32": "80c0db7e",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "az_erdo_arok2026.d64"
+  ],
+  "title": "Az Erdő",
+  "year": "2026",
+  "publisher": "Leon",
+  "developer": "Leon",
+  "genres": [
+    "Abenteuer",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Ungarisches Überlebensspiel: Man hat sich ohne Ausrüstung in einem großen, dunklen Wald verirrt und muss zurück in die Zivilisation. Fast jede Aktion kostet einen Tag, während Nahrung, Wasser und Kraft abnehmen; Gesundheit will ebenfalls beachtet werden. Aus gesammelten Ästen, Ranken, Steinen und Blättern entstehen im Lager Messer, Bogen, Falle oder Angel. Als Auswege dienen ein aus vier Teilen zusammengesetztes Telefon (mit Fernglas und Aussichtspunkt) oder eine aus vier Stücken bestehende Karte samt Kompass.\n\nIn BASIC geschrieben, Sprache Ungarisch, vier Schwierigkeitsstufen, Bedienung über die Tastatur; eine Anleitung liegt auf der Diskette. Erschienen im Juli 2026, dritter Platz im Mixed-Wettbewerb der Árok Party 2026.\n\nCode und Grafik: Leon",
+  "texts": {
+    "de": "Ungarisches Überlebensspiel: Man hat sich ohne Ausrüstung in einem großen, dunklen Wald verirrt und muss zurück in die Zivilisation. Fast jede Aktion kostet einen Tag, während Nahrung, Wasser und Kraft abnehmen; Gesundheit will ebenfalls beachtet werden. Aus gesammelten Ästen, Ranken, Steinen und Blättern entstehen im Lager Messer, Bogen, Falle oder Angel. Als Auswege dienen ein aus vier Teilen zusammengesetztes Telefon (mit Fernglas und Aussichtspunkt) oder eine aus vier Stücken bestehende Karte samt Kompass.\n\nIn BASIC geschrieben, Sprache Ungarisch, vier Schwierigkeitsstufen, Bedienung über die Tastatur; eine Anleitung liegt auf der Diskette. Erschienen im Juli 2026, dritter Platz im Mixed-Wettbewerb der Árok Party 2026.\n\nCode und Grafik: Leon",
+    "en": "Hungarian survival game: you are lost in a huge, dark forest without any equipment and have to get back to civilisation. Almost every action takes a day while food, water and strength run down, and your health needs watching too. Branches, vines, stones and leaves collected on the way can be turned into a knife, bow, trap or fishing rod at the camp. There are ways out via a phone assembled from four parts (with binoculars and a lookout) or a map made of four pieces plus a compass.\n\nWritten in BASIC, language Hungarian, four difficulty levels, keyboard controls; a manual is included on the disk. Released in July 2026, third place in the mixed competition at Árok Party 2026.\n\nCode and graphics: Leon"
+  },
+  "images": {
+    "ss": "images/2d/2da93b6215d3abf550cdf49afa94ea1c9849a05a.png",
+    "sstitle": "images/06/06aec6a6d2dd292f0beb0cb0ebc00dfcf7739515.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

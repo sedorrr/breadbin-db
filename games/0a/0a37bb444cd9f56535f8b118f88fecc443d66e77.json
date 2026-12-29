@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0a37bb444cd9f56535f8b118f88fecc443d66e77",
+  "md5": "c389bbe913af6d6981d638240dfd84d4",
+  "crc32": "117b30ea",
+  "size": 28469,
+  "format": "PRG",
+  "files": [
+    "women_fishing.prg"
+  ],
+  "title": "Fishing",
+  "year": "2026",
+  "publisher": "Wil (demesos)",
+  "developer": "Wil (demesos)",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Schiebepuzzle: Zuerst ist ein Bild mit drei Frauen beim Angeln in einem Boot zu sehen, dann wird es in 8 × 5 Kacheln durcheinandergebracht. Mit den Cursortasten bewegt man einen Rahmen, W und S verschieben die gewählte Spalte, A und D die Zeile, bis das Bild wieder stimmt. Es gibt weder Zeitlimit noch Leben.\n\nEntstanden für den One Hour Game Jam 608 (Thema „Fish“, 19. Dezember 2026). Einzelne PRG-Datei, Steuerung nur über die Tastatur, englisch.\n\nCode: Wil",
+  "texts": {
+    "de": "Schiebepuzzle: Zuerst ist ein Bild mit drei Frauen beim Angeln in einem Boot zu sehen, dann wird es in 8 × 5 Kacheln durcheinandergebracht. Mit den Cursortasten bewegt man einen Rahmen, W und S verschieben die gewählte Spalte, A und D die Zeile, bis das Bild wieder stimmt. Es gibt weder Zeitlimit noch Leben.\n\nEntstanden für den One Hour Game Jam 608 (Thema „Fish“, 19. Dezember 2026). Einzelne PRG-Datei, Steuerung nur über die Tastatur, englisch.\n\nCode: Wil",
+    "en": "A sliding puzzle: first a picture of three women fishing from a boat is shown, then it is scrambled in 8 × 5 tiles. The cursor keys move a frame, W and S shift the selected column, A and D the row, until the picture is restored. There is neither a time limit nor lives.\n\nMade for One Hour Game Jam 608 (theme \"Fish\", 19 December 2026). Single PRG file, keyboard control only, in English.\n\nCode: Wil"
+  },
+  "images": {
+    "ss": "images/90/90b511c3b8bd7988d794b102ae32febfb35873de.png",
+    "sstitle": "images/3f/3f12e0867b20bd44d60ebedee01ff48a57fb3d5b.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

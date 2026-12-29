@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9f3df4429f7f17713121515065e28ad64c2aba4e",
+  "md5": "43ce472ddecd550540c8b32f16282557",
+  "crc32": "f8ccab3f",
+  "size": 50417,
+  "format": "PRG",
+  "files": [
+    "Xminisnake_c64.prg"
+  ],
+  "title": "Minisnake",
+  "year": "2026",
+  "publisher": "Fabrizio Caruso",
+  "developer": "Fabrizio Caruso",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Snake-Spiel mit neun Spielarten: klassisch, „Frenzy“ mit vielen Äpfeln in schneller Folge und „Insane“ mit tödlichen Blöcken im Feld, dieselben drei ohne Außenwände sowie drei „Deluxe“-Stufen mit Sondergegenständen und unterschiedlich vielen Innenwänden. Findet die Schlange zu lange nichts zu fressen, wird sie hungrig und deutlich schneller und verhungert schließlich. Für jede Spielart wird ein Rekord geführt.\n\nJoystick in Port 2: hoch/runter wählt die Spielart, Feuer startet. Geschrieben in C mit Cross-Lib, einer Bibliothek für über 200 Rechner und Konsolen; für den C64 als PRG (Dezember 2026, auf GitHub).",
+  "texts": {
+    "de": "Snake-Spiel mit neun Spielarten: klassisch, „Frenzy“ mit vielen Äpfeln in schneller Folge und „Insane“ mit tödlichen Blöcken im Feld, dieselben drei ohne Außenwände sowie drei „Deluxe“-Stufen mit Sondergegenständen und unterschiedlich vielen Innenwänden. Findet die Schlange zu lange nichts zu fressen, wird sie hungrig und deutlich schneller und verhungert schließlich. Für jede Spielart wird ein Rekord geführt.\n\nJoystick in Port 2: hoch/runter wählt die Spielart, Feuer startet. Geschrieben in C mit Cross-Lib, einer Bibliothek für über 200 Rechner und Konsolen; für den C64 als PRG (Dezember 2026, auf GitHub).",
+    "en": "A Snake game with nine modes: classic, \"Frenzy\" with many apples in quick succession and \"Insane\" with deadly blocks on the field, the same three without outer walls, and three \"Deluxe\" levels with special items and varying numbers of inner walls. If the snake goes too long without food it gets hungry and much faster, and finally starves. A record is kept for each mode.\n\nJoystick in port 2: up/down selects the mode, fire starts. Written in C with Cross-Lib, a library for more than 200 computers and consoles; released for the C64 as a PRG (December 2026, on GitHub)."
+  },
+  "images": {
+    "ss": "images/48/482b27509563f48d96f4a447414ef7ad09ea1068.png",
+    "sstitle": "images/c5/c55322edac0f085413348a657191321dc427dea1.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

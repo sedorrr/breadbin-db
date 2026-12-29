@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "878462259ef0ff64ea281a2c7b12c982592fde15",
+  "md5": "86dbacd3a5c2dcc6158eb82096f0b996",
+  "crc32": "80d173fe",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "pinball_action64_v1.00.d64"
+  ],
+  "title": "Pinball Action64",
+  "year": "2026",
+  "publisher": "C64Arcade",
+  "developer": "C64Arcade",
+  "genres": [
+    "Flipper"
+  ],
+  "players": "1",
+  "synopsis": "Inoffizielle C64-Umsetzung des Flipperautomaten Pinball Action von Tehkan (1985) mit allen vier Tischen. Auf dem Haupttisch öffnen die Knöpfe einer Farbe das passende Loch zu einem Nebentisch: Spielautomat (Rot), Bowling (Grün) oder Poker (Blau). Dazu kommen Bonusmultiplikator bis 5X und mehrere Wege zu Freikugeln; gespielt wird mit drei Kugeln.\n\nFür PAL und NTSC, NTSC wird vom Autor empfohlen. Fassung 1.00 als D64; beim Tischwechsel wird kurz nachgeladen (angepasster Krill-Loader). Flipper mit Z und / oder Joystick links/rechts, Start mit Leertaste oder Feuer, Anstoßen mit Shift oder Joystick hoch/runter. Ein Spieler; Highscores mit Initialen werden auf Diskette gespeichert, aber nicht bei aktivierten Cheats.",
+  "texts": {
+    "de": "Inoffizielle C64-Umsetzung des Flipperautomaten Pinball Action von Tehkan (1985) mit allen vier Tischen. Auf dem Haupttisch öffnen die Knöpfe einer Farbe das passende Loch zu einem Nebentisch: Spielautomat (Rot), Bowling (Grün) oder Poker (Blau). Dazu kommen Bonusmultiplikator bis 5X und mehrere Wege zu Freikugeln; gespielt wird mit drei Kugeln.\n\nFür PAL und NTSC, NTSC wird vom Autor empfohlen. Fassung 1.00 als D64; beim Tischwechsel wird kurz nachgeladen (angepasster Krill-Loader). Flipper mit Z und / oder Joystick links/rechts, Start mit Leertaste oder Feuer, Anstoßen mit Shift oder Joystick hoch/runter. Ein Spieler; Highscores mit Initialen werden auf Diskette gespeichert, aber nicht bei aktivierten Cheats.",
+    "en": "Unofficial C64 conversion of Tehkan's 1985 arcade pinball Pinball Action with all four tables. On the main table, hitting the buttons of one colour opens the matching hole to another table: slot machine (red), bowling (green) or poker (blue). There is a bonus multiplier up to 5X and several ways to earn extra balls; a game has three balls.\n\nFor PAL and NTSC, the author recommends NTSC. Version 1.00 on D64; changing tables loads briefly (customised Krill loader). Flippers on Z and / or joystick left/right, space or fire launches, Shift or joystick up/down nudges. Single player; high scores with initials are saved to disk, but not when cheats are enabled."
+  },
+  "images": {
+    "ss": "images/d0/d0e9cc99a06a415a3b2e2e318e703c8e4365665a.png",
+    "sstitle": "images/1d/1de021823f76480c8629f9d66d8fab7170ad6a94.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

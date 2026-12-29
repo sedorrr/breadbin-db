@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3abd0049204ae503faf38a3646e0e7ee6ce0f512",
+  "md5": "414073b61978c8ed59d52a48bc7f9cd3",
+  "crc32": "b1e3d127",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Top Hole Golf v1.614 +1D [Shadow].d64"
+  ],
+  "title": "Top Hole Golf v1.614 +1D",
+  "year": "2026",
+  "publisher": "Track18 Software",
+  "developer": "Matthew Clarke, Track18 Software",
+  "genres": [
+    "Sport",
+    "Simulation"
+  ],
+  "players": "1-4",
+  "synopsis": "Golfsimulation auf Grundlage von Top Hole Golf von Matthew Clarke/endstation (2020–2021), überarbeitet von Track18 Software. Sechs Plätze stehen zur Wahl: Beechings (England), Sierre des Alpes (Schweiz), Al Ab (Ägypten), Hokusai Falls (Japan), Carver Invitational '87 (USA) und New York. Gegenüber dem Original wurden fehlende Plätze und Löcher ergänzt, Fehler bei Baumkollisionen, Kamera und Punkteanzeige behoben und Schwunganzeige, Übersichtskarten und Geräuscheffekte verbessert.\n\nZählspiel für 1 bis 4 Spieler, Lochspiel für 2 oder 4. Ohne angelegte Spieler erzeugt „Tee Off“ einen Spieler 1 mit Joystick in Port 2; Return bestätigt Menüpunkte, Return oder RUN/STOP führen aus der Spielereinrichtung zurück. D64-Fassung; Sprache Englisch.\n\nCrack von Shadow, 28. Dezember 2026 (Kennung +1D; Trainer, Verknüpfung und Anleitung von Stormfront, Vorlage von Ministry). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Golfsimulation auf Grundlage von Top Hole Golf von Matthew Clarke/endstation (2020–2021), überarbeitet von Track18 Software. Sechs Plätze stehen zur Wahl: Beechings (England), Sierre des Alpes (Schweiz), Al Ab (Ägypten), Hokusai Falls (Japan), Carver Invitational '87 (USA) und New York. Gegenüber dem Original wurden fehlende Plätze und Löcher ergänzt, Fehler bei Baumkollisionen, Kamera und Punkteanzeige behoben und Schwunganzeige, Übersichtskarten und Geräuscheffekte verbessert.\n\nZählspiel für 1 bis 4 Spieler, Lochspiel für 2 oder 4. Ohne angelegte Spieler erzeugt „Tee Off“ einen Spieler 1 mit Joystick in Port 2; Return bestätigt Menüpunkte, Return oder RUN/STOP führen aus der Spielereinrichtung zurück. D64-Fassung; Sprache Englisch.\n\nCrack von Shadow, 28. Dezember 2026 (Kennung +1D; Trainer, Verknüpfung und Anleitung von Stormfront, Vorlage von Ministry). Das Original ist ebenfalls in der Datenbank.",
+    "en": "Golf simulation based on Top Hole Golf by Matthew Clarke/endstation (2020–2021), revised by Track18 Software. There are six courses: Beechings (England), Sierre des Alpes (Switzerland), Al Ab (Egypt), Hokusai Falls (Japan), Carver Invitational '87 (USA) and New York. Compared with the original, missing courses and holes have been added, bugs in tree collisions, camera and score display fixed, and the power meter, overhead maps and sound effects improved.\n\nStroke play for 1 to 4 players, match play for 2 or 4. If no players have been set up, \"Tee Off\" creates Player 1 with a joystick in port 2; Return activates menu options, Return or RUN/STOP back out of player setup. D64 version; in English.\n\nCrack by Shadow, 28 December 2026 (tag +1D; trainer, linking and docs by Stormfront, original supplied by Ministry). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/0f/0f8806011ef465948527141020f35cde386cc33a.png",
+    "sstitle": "images/40/40d88b69cc3704e3db9303f9dc3da7926d7f4af9.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

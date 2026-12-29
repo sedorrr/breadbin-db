@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "20bdb03b984b465c8764b2f7170eb94d98b7cd63",
+  "md5": "bc0317cd6d5bfc9dd0c0fdbca7d2b2cf",
+  "crc32": "69cc4349",
+  "size": 30529,
+  "format": "PRG",
+  "files": [
+    "corodinatale7.prg"
+  ],
+  "title": "Coro di Natale",
+  "year": "2026",
+  "publisher": "LamantiaMassimo",
+  "developer": "Massimo Lamantia",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Chor aus Waldtieren (Rentier, Eule, Fuchs, Hase, Bär und Pinguin) singt im Schnee Jingle Bells, während der Weihnachtsmann herabfallende rote Geschenke und goldene Sterne auffängt. Kohle kostet ein Leben, Schneebälle kosten Punkte. Drei Leben, fünf immer schnellere Level, Ziel sind 300 Punkte.\n\nProgrammdatei (PRG), Texte im Spiel Italienisch. Feuer oder Leertaste startet, links/rechts oder A/D bewegt den Weihnachtsmann, hoch/runter oder W/S regelt den Schneefall, die Leertaste pausiert.",
+  "texts": {
+    "de": "Ein Chor aus Waldtieren (Rentier, Eule, Fuchs, Hase, Bär und Pinguin) singt im Schnee Jingle Bells, während der Weihnachtsmann herabfallende rote Geschenke und goldene Sterne auffängt. Kohle kostet ein Leben, Schneebälle kosten Punkte. Drei Leben, fünf immer schnellere Level, Ziel sind 300 Punkte.\n\nProgrammdatei (PRG), Texte im Spiel Italienisch. Feuer oder Leertaste startet, links/rechts oder A/D bewegt den Weihnachtsmann, hoch/runter oder W/S regelt den Schneefall, die Leertaste pausiert.",
+    "en": "A choir of woodland animals (reindeer, owl, fox, rabbit, bear and penguin) sings Jingle Bells in the snow while Santa Claus catches falling red gifts and golden stars. Coal costs a life, snowballs cost points. Three lives, five increasingly fast levels, and a goal of 300 points.\n\nProgram file (PRG), in-game text in Italian. Fire or SPACE starts, left/right or A/D moves Santa, up/down or W/S adjusts the snowfall, SPACE pauses."
+  },
+  "images": {
+    "ss": "images/5f/5fbe5b526b742ca120a6d269c10644ec9155b23f.png",
+    "sstitle": "images/44/449e8077b1757b705c2887411ff81002dd8dbbf1.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

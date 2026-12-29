@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "482e62b07c598af6804fb4e1c13abc00a7248686",
+  "md5": "e5dd40d59a2ae3109249ee95b08eb2b6",
+  "crc32": "efa9ef06",
+  "size": 28649,
+  "format": "PRG",
+  "files": [
+    "GHOST64.PRG"
+  ],
+  "title": "The Last Shift",
+  "year": "2026",
+  "publisher": "buzzwordenabled",
+  "developer": "buzzwordenabled",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Nur C64 Ultimate / Ultimate 64. Cyberpunk-Noir-Textabenteuer: Die vor sechs Jahren ertrunkene Schwester Iona hat heute Nacht zur Arbeit eingestempelt und bittet darum, aus ihrer Schicht geholt zu werden. Man tippt frei an die Personen, mit denen man spricht; die Antworten werden auf dem Gerät erzeugt. In der Stadt leben 51 Personen, die sich Gesagtes merken, nachfragen, auflegen oder sich von selbst melden, und man kann zwölf Ermittlungen verfolgen, deren Geschichten man veröffentlicht oder unter Verschluss hält.\n\nNötig sind die 16-MB-REU (Preload aus), manueller Turbo mit 64 MHz und abgeschaltetes Badline-Timing: GHOST64.CFG anwenden, GHOST64.REU an Offset 0 laden, dann GHOST64.PRG starten (siehe START.txt). Alles läuft lokal, ohne Server oder Internet. Sprache Englisch, Fassung 1.0.",
+  "texts": {
+    "de": "Nur C64 Ultimate / Ultimate 64. Cyberpunk-Noir-Textabenteuer: Die vor sechs Jahren ertrunkene Schwester Iona hat heute Nacht zur Arbeit eingestempelt und bittet darum, aus ihrer Schicht geholt zu werden. Man tippt frei an die Personen, mit denen man spricht; die Antworten werden auf dem Gerät erzeugt. In der Stadt leben 51 Personen, die sich Gesagtes merken, nachfragen, auflegen oder sich von selbst melden, und man kann zwölf Ermittlungen verfolgen, deren Geschichten man veröffentlicht oder unter Verschluss hält.\n\nNötig sind die 16-MB-REU (Preload aus), manueller Turbo mit 64 MHz und abgeschaltetes Badline-Timing: GHOST64.CFG anwenden, GHOST64.REU an Offset 0 laden, dann GHOST64.PRG starten (siehe START.txt). Alles läuft lokal, ohne Server oder Internet. Sprache Englisch, Fassung 1.0.",
+    "en": "C64 Ultimate / Ultimate 64 only. A cyberpunk noir text adventure: your sister Iona, who drowned six years ago, clocked in for work tonight and asks to be taken off the clock. You type freely to the people you are with; the replies are generated on the machine. The city has 51 residents who remember what you said, ask questions back, hang up or get in touch on their own, and there are twelve investigations whose stories you can publish or keep buried.\n\nRequires the 16 MB REU (preload off), manual turbo at 64 MHz and badline timing disabled: apply GHOST64.CFG, load GHOST64.REU at offset zero, then run GHOST64.PRG (see START.txt). Everything runs locally, with no server or internet. English, version 1.0."
+  },
+  "images": {
+    "ss": "images/c7/c750a4700ed7c16f8223c55f137f93cc2b689663.png"
+  },
+  "requires": [
+    "ultimate",
+    "reu16m"
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

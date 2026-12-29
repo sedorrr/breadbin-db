@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "935a21563067f673c6073f475848eb5271b437ad",
+  "md5": "91a59bad15f6613d04c17feab02ba3e8",
+  "crc32": "89d7a38d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "fantasy.d64"
+  ],
+  "title": "Fantasy",
+  "year": "2026",
+  "publisher": "Stefani Seibold",
+  "developer": "Stefani Seibold",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automatenspiels „Fantasy“ von SNK (1981). Zu Beginn steuert man einen Ballon, der auf einem Schiff landen soll; das Spiel läuft über mehrere Runden mit Punktezählung und Bonus.\n\nLiegt als D64 und als Modulabbild vor, für ein oder zwei Spieler. Inoffizielle C64-Umsetzung, erschienen im Dezember 2026.\n\nC64-Umsetzung: Stefani Seibold",
+  "texts": {
+    "de": "Umsetzung des Automatenspiels „Fantasy“ von SNK (1981). Zu Beginn steuert man einen Ballon, der auf einem Schiff landen soll; das Spiel läuft über mehrere Runden mit Punktezählung und Bonus.\n\nLiegt als D64 und als Modulabbild vor, für ein oder zwei Spieler. Inoffizielle C64-Umsetzung, erschienen im Dezember 2026.\n\nC64-Umsetzung: Stefani Seibold",
+    "en": "Conversion of SNK's arcade game “Fantasy”. At the start you steer a balloon that has to land on a ship; the game continues over several rounds with score and bonus.\n\nAvailable as a D64 and a cartridge image, for one or two players. Unofficial C64 conversion, released in December 2026.\n\nC64 conversion: Stefani Seibold"
+  },
+  "images": {
+    "ss": "images/d7/d7ed98d4c0b75fede97efa004cf7b5397b87da8f.png",
+    "sstitle": "images/6b/6ba85fb2d8a91d95c46f66852dc53b8ea26bc790.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

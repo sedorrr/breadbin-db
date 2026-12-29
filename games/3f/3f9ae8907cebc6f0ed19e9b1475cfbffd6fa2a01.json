@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3f9ae8907cebc6f0ed19e9b1475cfbffd6fa2a01",
+  "md5": "0a324c36a97892194cf833981c7e0676",
+  "crc32": "f9cecdde",
+  "size": 1050688,
+  "format": "CRT",
+  "files": [
+    "StarTrader2_Helm_J4.crt"
+  ],
+  "title": "Star Trader 2",
+  "year": "2026",
+  "publisher": "Ted Soft",
+  "developer": "Ted Soft",
+  "genres": [
+    "Simulation",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Weltraum-Handelsspiel als Nachfolger im Geist von Star Trader (Bug-Byte, 1984): Mit einem kleinen Frachter und 24.000 Credits handelt man zwischen 40 Welten in acht Sternsystemen mit 18 Waren. Dazu kommen Raumkämpfe in Ich-Perspektive, drei kaufbare Schiffe mit Ausbauten, acht Piratenfürsten, Kopfgeldjagden, acht Kampagnen mit 48 Aufträgen und Beteiligungen wie Lagerhäuser oder Orbitalstationen. Es gibt kein Zeitlimit und keinen festen Spielweg.\n\nEasyFlash-Modul für PAL-C64, Joystick in Port 2 und Tastatur, englisch. Spielstände (drei Plätze) werden ins Modul geschrieben. Zwei Fassungen liegen vor: die Standardfassung M25.6 und die „Helm Edition“ J4 mit Single-Button-Steuerung über einen Joystick. Stand Dezember 2026.",
+  "texts": {
+    "de": "Weltraum-Handelsspiel als Nachfolger im Geist von Star Trader (Bug-Byte, 1984): Mit einem kleinen Frachter und 24.000 Credits handelt man zwischen 40 Welten in acht Sternsystemen mit 18 Waren. Dazu kommen Raumkämpfe in Ich-Perspektive, drei kaufbare Schiffe mit Ausbauten, acht Piratenfürsten, Kopfgeldjagden, acht Kampagnen mit 48 Aufträgen und Beteiligungen wie Lagerhäuser oder Orbitalstationen. Es gibt kein Zeitlimit und keinen festen Spielweg.\n\nEasyFlash-Modul für PAL-C64, Joystick in Port 2 und Tastatur, englisch. Spielstände (drei Plätze) werden ins Modul geschrieben. Zwei Fassungen liegen vor: die Standardfassung M25.6 und die „Helm Edition“ J4 mit Single-Button-Steuerung über einen Joystick. Stand Dezember 2026.",
+    "en": "A space trading game in the spirit of Star Trader (Bug-Byte, 1984): starting with a small hauler and 24,000 credits, the player trades 18 commodities between 40 worlds in eight star systems. It adds first-person space combat, three purchasable ships with upgrades, eight pirate lords, bounty hunting, eight campaigns with 48 assignments and investments such as warehouses or orbital stations. There is no time limit and no fixed route.\n\nEasyFlash cartridge for PAL C64, joystick in port 2 and keyboard, English. Saved games (three slots) are written to the cartridge. Two versions are included: the standard version M25.6 and the \"Helm Edition\" J4 with single-button control on one joystick. As of December 2026."
+  },
+  "images": {
+    "ss": "images/53/53fbe53809ebe0be80433db266a9a86a6d7c9bed.png",
+    "sstitle": "images/b6/b62d59367431f3541f1a9b90c9064facdae00b90.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

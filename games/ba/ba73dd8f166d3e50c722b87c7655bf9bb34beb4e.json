@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ba73dd8f166d3e50c722b87c7655bf9bb34beb4e",
+  "md5": "df986e1d58f5a66eabbf823c3259b373",
+  "crc32": "8a0cfe4a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "The_Liars_Archive.d64"
+  ],
+  "title": "The Liars' Archive",
+  "year": "2026",
+  "publisher": "DR-Soft retro game development (Dino Russo)",
+  "developer": "Dino Russo",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Im Keller des Polizeipräsidiums liegen fünf Akten mit je vier Verdächtigen, von denen mindestens einer lügt. Für jeden Fall werden Räume durchsucht, Hinweise gesammelt, Verdächtige verhört und Alibis geprüft; erst mit den drei entscheidenden Beweisstücken darf angeklagt werden. Dazu kommen kleine Laboruntersuchungen, ein Notizbuch und eine Karte; nach der dritten falschen Anklage ist der Fall verloren.\n\nBedienung mit Maus, Joystick oder Tastatur, Sprachen Englisch und Italienisch. Als Diskette (D64) und Modul (CRT).",
+  "texts": {
+    "de": "Im Keller des Polizeipräsidiums liegen fünf Akten mit je vier Verdächtigen, von denen mindestens einer lügt. Für jeden Fall werden Räume durchsucht, Hinweise gesammelt, Verdächtige verhört und Alibis geprüft; erst mit den drei entscheidenden Beweisstücken darf angeklagt werden. Dazu kommen kleine Laboruntersuchungen, ein Notizbuch und eine Karte; nach der dritten falschen Anklage ist der Fall verloren.\n\nBedienung mit Maus, Joystick oder Tastatur, Sprachen Englisch und Italienisch. Als Diskette (D64) und Modul (CRT).",
+    "en": "Five case files lie in the basement of the central police station, each with four suspects of whom at least one is lying. In every case you search rooms, gather clues, question suspects and check alibis; only with the three key pieces of evidence can you make an accusation. Small laboratory tests, a notebook and a map help; a third wrong accusation loses the case.\n\nPlayed with mouse, joystick or keyboard, in English and Italian. Available as disk (D64) and cartridge (CRT)."
+  },
+  "images": {
+    "ss": "images/ea/ea79ac23319e1b57efdfee0a8b2753ef233e93f7.png",
+    "sstitle": "images/3c/3cf1278636638b64c766b2a7bbbc61e0d19c03fb.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

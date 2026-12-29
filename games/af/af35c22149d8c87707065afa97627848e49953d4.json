@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "af35c22149d8c87707065afa97627848e49953d4",
+  "md5": "c860a438723600ae6da849735d4aee86",
+  "crc32": "82e7369f",
+  "size": 20031,
+  "format": "PRG",
+  "files": [
+    "bullethell.prg"
+  ],
+  "title": "Bullet Hell",
+  "year": "2026",
+  "publisher": "Mahna Mahna",
+  "developer": "Statler",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ballerspiel in Draufsicht: Man steuert ein Raumschiff am unteren Bildrand gegen Formationen kreisender Gegner, die den Bildschirm nach und nach mit Geschossen füllen. Man beginnt mit drei Schiffen und drei Bomben. Sechs Extras lassen sich einsammeln: mehr Geschosse (Power), ein zeitlich begrenzter Laser, ein Schild für einen Treffer, eine zusätzliche Bombe, ein weiteres Schiff und höheres Tempo. Eine Anzeige führt Punkte, Multiplikator und Highscore.\n\nPRG-Datei, Joystick in Port 2, Texte Englisch. Erschienen im Dezember 2026.\n\nCode, Grafik und Musik: Statler (Mahna Mahna)",
+  "texts": {
+    "de": "Ballerspiel in Draufsicht: Man steuert ein Raumschiff am unteren Bildrand gegen Formationen kreisender Gegner, die den Bildschirm nach und nach mit Geschossen füllen. Man beginnt mit drei Schiffen und drei Bomben. Sechs Extras lassen sich einsammeln: mehr Geschosse (Power), ein zeitlich begrenzter Laser, ein Schild für einen Treffer, eine zusätzliche Bombe, ein weiteres Schiff und höheres Tempo. Eine Anzeige führt Punkte, Multiplikator und Highscore.\n\nPRG-Datei, Joystick in Port 2, Texte Englisch. Erschienen im Dezember 2026.\n\nCode, Grafik und Musik: Statler (Mahna Mahna)",
+    "en": "Top-down shoot 'em up: you fly a ship at the bottom of the screen against formations of circling enemies that gradually fill the screen with bullets. You start with three ships and three bombs. Six power-ups can be collected: more bullets (Power), a laser that lasts until it runs out, a shield that takes one hit, an extra bomb, an extra ship and higher speed. The display shows score, multiplier and high score.\n\nPRG file, joystick in port 2, text in English. Released in December 2026.\n\nCode, graphics and music: Statler (Mahna Mahna)"
+  },
+  "images": {
+    "ss": "images/f5/f5e110dce39e02374dd1e8aa7a65d75ab40dfcc2.png",
+    "sstitle": "images/3c/3c8e368b2b1d9f71620fea9cb67dd2269404d1d2.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3fa666ad6d8c54a36b7010a0a30b13dffbe22afa",
+  "md5": "2070d28bfd248a308ac3a47624ea2cb7",
+  "crc32": "0ac0e0ee",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "rogue.d64"
+  ],
+  "title": "Rogue",
+  "year": "2026",
+  "publisher": "KorvusKroax",
+  "developer": "Károly Balázs",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Neu geschriebene C64-Fassung von Rogue 5.4.4: Man steigt in die Dungeons of Doom hinab, sucht ab Ebene 26 das Amulett von Yendor und bringt es wieder an die Oberfläche. Regeln, Monster, Gegenstände und Meldungen entsprechen dem Original, mit allen 26 Monstern, Tränken, Schriftrollen, Ringen, Zauberstäben, Fallen und dunklen Räumen; einige Fehler des Originals sind behoben.\n\nFür PAL und NTSC, D64, Laufwerk 1541, 1571 oder 1581 (Gerät 8–11); die Diskette bleibt beim Spielen eingelegt, das Laden dauert auf der 1541 knapp zwei Minuten. Reine Tastatursteuerung, englisch, ohne Farben und Ton. Die 80 Spalten breite Ebene wird in einem scrollenden 40-Spalten-Ausschnitt gezeigt; Spielstände und Optionen auf Diskette.\n\nDesign: Károly Balázs · Original: Michael Toy, Ken Arnold, Glenn Wichman",
+  "texts": {
+    "de": "Neu geschriebene C64-Fassung von Rogue 5.4.4: Man steigt in die Dungeons of Doom hinab, sucht ab Ebene 26 das Amulett von Yendor und bringt es wieder an die Oberfläche. Regeln, Monster, Gegenstände und Meldungen entsprechen dem Original, mit allen 26 Monstern, Tränken, Schriftrollen, Ringen, Zauberstäben, Fallen und dunklen Räumen; einige Fehler des Originals sind behoben.\n\nFür PAL und NTSC, D64, Laufwerk 1541, 1571 oder 1581 (Gerät 8–11); die Diskette bleibt beim Spielen eingelegt, das Laden dauert auf der 1541 knapp zwei Minuten. Reine Tastatursteuerung, englisch, ohne Farben und Ton. Die 80 Spalten breite Ebene wird in einem scrollenden 40-Spalten-Ausschnitt gezeigt; Spielstände und Optionen auf Diskette.\n\nDesign: Károly Balázs · Original: Michael Toy, Ken Arnold, Glenn Wichman",
+    "en": "A rewrite of Rogue 5.4.4 for the C64: descend into the Dungeons of Doom, find the Amulet of Yendor on level 26 or deeper and bring it back to the surface. Rules, monsters, items and messages are those of the original, with all 26 monsters, potions, scrolls, rings, wands and staffs, traps and dark rooms; several bugs of the original are fixed.\n\nFor PAL and NTSC, D64, with a 1541, 1571 or 1581 drive (device 8–11); the disk stays in the drive while playing, and loading takes just under two minutes on a 1541. Keyboard only, English, no colours or sound. The 80-column level is shown in a scrolling 40-column view; saved games and options go to disk.\n\nDesign: Károly Balázs · Original: Michael Toy, Ken Arnold, Glenn Wichman"
+  },
+  "images": {
+    "ss": "images/38/38f5447533e46c43281e7782b878e0c77ab1d70f.png",
+    "sstitle": "images/30/300939749f52a29b261506e9bd860b7c9edcd6e6.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ba894b48ed08a1c82a74278d213fd4e943f344b1",
+  "md5": "cd12952786ebc7e2599172d42ac671a0",
+  "crc32": "d359488c",
+  "size": 12129,
+  "format": "PRG",
+  "files": [
+    "santasrun_packed.prg"
+  ],
+  "title": "Santa's Run",
+  "year": "2026",
+  "publisher": "Back2the8bit",
+  "developer": "Back2the8bit",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Heiligabend am Nordpol: Ein Geschenk fehlt noch, doch die Elfen streiken, ein Rentier rennt in die falsche Richtung und der Schlitten fährt führerlos. In diesem Endlos-Laufspiel rennt der Weihnachtsmann mit seinem Sack los und überspringt, was ihm entgegenkommt. Elfen zählen 1 Punkt, das Rentier und der Schlitten je 3 Punkte.\n\nJoystick in Port 2: Feuer springt, längeres Drücken springt höher. Es gibt einen normalen und einen schweren Modus, wahlweise SID-Musik oder Soundeffekte, Parallax-Scrolling und Schneefall. Als PRG, Dezember 2026.",
+  "texts": {
+    "de": "Heiligabend am Nordpol: Ein Geschenk fehlt noch, doch die Elfen streiken, ein Rentier rennt in die falsche Richtung und der Schlitten fährt führerlos. In diesem Endlos-Laufspiel rennt der Weihnachtsmann mit seinem Sack los und überspringt, was ihm entgegenkommt. Elfen zählen 1 Punkt, das Rentier und der Schlitten je 3 Punkte.\n\nJoystick in Port 2: Feuer springt, längeres Drücken springt höher. Es gibt einen normalen und einen schweren Modus, wahlweise SID-Musik oder Soundeffekte, Parallax-Scrolling und Schneefall. Als PRG, Dezember 2026.",
+    "en": "Christmas Eve at the North Pole: one present is still left, but the elves are on strike, a reindeer is running the wrong way and the sleigh is driving off on its own. In this endless runner Santa sets off with his sack and jumps over whatever comes his way. Elves score 1 point, the reindeer and the sleigh 3 points each.\n\nJoystick in port 2: fire jumps, holding it jumps higher. There is a normal and a hard mode, a choice of SID music or sound effects, parallax scrolling and falling snow. Comes as a PRG, December 2026."
+  },
+  "images": {
+    "ss": "images/fa/fa20bce7f8799fa6700e4f73aca89247b17978b6.png",
+    "sstitle": "images/3f/3f2180a3ab675939319ebb54f2766692656d32a3.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

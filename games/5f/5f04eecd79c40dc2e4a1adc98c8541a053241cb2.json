@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5f04eecd79c40dc2e4a1adc98c8541a053241cb2",
+  "md5": "81cc5a37327497afd24878d51df95f66",
+  "crc32": "28024f43",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Fishing +2D [HF+EX].d64"
+  ],
+  "title": "Fishing +2D",
+  "year": "2026",
+  "publisher": "Wil (demesos)",
+  "developer": "Wil (demesos)",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Schiebepuzzle: Zuerst ist ein Bild mit drei Frauen beim Angeln in einem Boot zu sehen, dann wird es in 8 × 5 Kacheln durcheinandergebracht. Mit den Cursortasten bewegt man einen Rahmen, W und S verschieben die gewählte Spalte, A und D die Zeile, bis das Bild wieder stimmt. Es gibt weder Zeitlimit noch Leben.\n\nEntstanden für den One Hour Game Jam 608 (Thema „Fish“, 19. Dezember 2026). Einzelne PRG-Datei, Steuerung nur über die Tastatur, englisch.\n\nCode: Wil\n\nCrack von Excess und Hokuto Force, 27. Dezember 2026 (Kennung +2D; Trainer und Verknüpfung von Black Beard: weniger durcheinandergebrachtes Bild, Lösungstaste F1; Vorlage und Test von E$G). Das Original ist ebenfalls in der Datenbank.",
+  "texts": {
+    "de": "Schiebepuzzle: Zuerst ist ein Bild mit drei Frauen beim Angeln in einem Boot zu sehen, dann wird es in 8 × 5 Kacheln durcheinandergebracht. Mit den Cursortasten bewegt man einen Rahmen, W und S verschieben die gewählte Spalte, A und D die Zeile, bis das Bild wieder stimmt. Es gibt weder Zeitlimit noch Leben.\n\nEntstanden für den One Hour Game Jam 608 (Thema „Fish“, 19. Dezember 2026). Einzelne PRG-Datei, Steuerung nur über die Tastatur, englisch.\n\nCode: Wil\n\nCrack von Excess und Hokuto Force, 27. Dezember 2026 (Kennung +2D; Trainer und Verknüpfung von Black Beard: weniger durcheinandergebrachtes Bild, Lösungstaste F1; Vorlage und Test von E$G). Das Original ist ebenfalls in der Datenbank.",
+    "en": "A sliding puzzle: first a picture of three women fishing from a boat is shown, then it is scrambled in 8 × 5 tiles. The cursor keys move a frame, W and S shift the selected column, A and D the row, until the picture is restored. There is neither a time limit nor lives.\n\nMade for One Hour Game Jam 608 (theme \"Fish\", 19 December 2026). Single PRG file, keyboard control only, in English.\n\nCode: Wil\n\nCrack by Excess and Hokuto Force, 27 December 2026 (tag +2D; trainer and linking by Black Beard: lightly scrambled picture, solve key F1; original supplied and tested by E$G). The original is also in the database."
+  },
+  "images": {
+    "ss": "images/90/90b511c3b8bd7988d794b102ae32febfb35873de.png",
+    "sstitle": "images/3f/3f12e0867b20bd44d60ebedee01ff48a57fb3d5b.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

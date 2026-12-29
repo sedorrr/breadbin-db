@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0637c8bc8d3097f6d5b666b295249acb0a380858",
+  "md5": "c97e9a6b7f08414eb71ab863d7b12404",
+  "crc32": "10eedeef",
+  "size": 50417,
+  "format": "PRG",
+  "files": [
+    "Xgomoku_c64.prg"
+  ],
+  "title": "Gomoku",
+  "year": "2026",
+  "publisher": "Fabrizio Caruso",
+  "developer": "Fabrizio Caruso",
+  "genres": [
+    "Brettspiele",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Gomoku (Fünf in einer Reihe) gegen den Computer: Abwechselnd werden Steine gesetzt; wer zuerst fünf eigene Steine waagerecht, senkrecht oder diagonal in einer Reihe hat, gewinnt. Es gibt drei Schwierigkeitsstufen.\n\nJoystick in Port 2: Cursor bewegen, Feuer setzt einen Stein. Geschrieben in C mit Cross-Lib, einer Bibliothek für über 200 Rechner und Konsolen; für den C64 gibt es ein PRG, ein gepacktes PRG und ein Modul (Oktober 2026, auf GitHub als „Gomoku BETA“ veröffentlicht).",
+  "texts": {
+    "de": "Gomoku (Fünf in einer Reihe) gegen den Computer: Abwechselnd werden Steine gesetzt; wer zuerst fünf eigene Steine waagerecht, senkrecht oder diagonal in einer Reihe hat, gewinnt. Es gibt drei Schwierigkeitsstufen.\n\nJoystick in Port 2: Cursor bewegen, Feuer setzt einen Stein. Geschrieben in C mit Cross-Lib, einer Bibliothek für über 200 Rechner und Konsolen; für den C64 gibt es ein PRG, ein gepacktes PRG und ein Modul (Oktober 2026, auf GitHub als „Gomoku BETA“ veröffentlicht).",
+    "en": "Gomoku (five in a row) against the computer: players take turns placing stones, and whoever first gets five of their own in a horizontal, vertical or diagonal line wins. There are three difficulty levels.\n\nJoystick in port 2: move the cursor, fire places a stone. Written in C with Cross-Lib, a library for more than 200 computers and consoles; the C64 gets a PRG, a compressed PRG and a cartridge (October 2026, published on GitHub as \"Gomoku BETA\")."
+  },
+  "images": {
+    "ss": "images/cf/cf8537efac517f0054bc40d39d20853dd71397fe.png",
+    "sstitle": "images/86/862c2e3b5c5d227391b3032442a86f0d12d0227c.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

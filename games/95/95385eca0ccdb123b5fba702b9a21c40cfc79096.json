@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "95385eca0ccdb123b5fba702b9a21c40cfc79096",
+  "md5": "0f00ca13e13fd752adc3c7cf01a12e8f",
+  "crc32": "c1aef1b7",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "GLOAMDAY.d64"
+  ],
+  "title": "Gloamday: The Luminous Grove",
+  "year": "2026",
+  "publisher": "Twin Games Software",
+  "developer": "Twin Games Software",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Der kleine Salamander Moss springt durch sechs Wälder von der goldenen Morgendämmerung bis zur Glühwürmchennacht, insgesamt 1.650 Meter in 165 Sprüngen über bewegliche und bröckelnde Inseln. Durch Halten der Feuertaste wächst der Sprungbogen und schrumpft dann wieder; losgelassen wird gesprungen. Mit dem Glow Snap fängt man leuchtende Käfer und Kristalle und wehrt fallende Samenkapseln und Krabbler ab. Im Waldlager tauscht man gesammeltes Licht gegen Helm, Laterne, Sprungstiefel oder Rettungsblatt.\n\nPAL-Spiel in Assembler ohne Speichererweiterung, als PRG und D64; Joystick in Port 2 oder Tastatur (Leertaste, A/D, X, P, M, Q). Sprache Englisch; Checkpoints und Rekorde gelten nur für die laufende Sitzung. Quelltext unter GPL v3 oder neuer; Musik „Paper Lanterns“ der SIDOU-Mitwirkenden.",
+  "texts": {
+    "de": "Der kleine Salamander Moss springt durch sechs Wälder von der goldenen Morgendämmerung bis zur Glühwürmchennacht, insgesamt 1.650 Meter in 165 Sprüngen über bewegliche und bröckelnde Inseln. Durch Halten der Feuertaste wächst der Sprungbogen und schrumpft dann wieder; losgelassen wird gesprungen. Mit dem Glow Snap fängt man leuchtende Käfer und Kristalle und wehrt fallende Samenkapseln und Krabbler ab. Im Waldlager tauscht man gesammeltes Licht gegen Helm, Laterne, Sprungstiefel oder Rettungsblatt.\n\nPAL-Spiel in Assembler ohne Speichererweiterung, als PRG und D64; Joystick in Port 2 oder Tastatur (Leertaste, A/D, X, P, M, Q). Sprache Englisch; Checkpoints und Rekorde gelten nur für die laufende Sitzung. Quelltext unter GPL v3 oder neuer; Musik „Paper Lanterns“ der SIDOU-Mitwirkenden.",
+    "en": "The little salamander Moss jumps through six forests from golden dawn to firefly night, 1,650 metres in 165 jumps across moving and crumbling islands. Holding fire stretches the jump arc until it starts to shrink again; releasing it jumps. The Glow Snap catches glowing bugs and crystals and fends off falling seed pods and crawlers. At the forest camp the collected light buys a helmet, lantern, jumping boots or rescue leaf.\n\nPAL game written in assembly, no memory expansion needed, supplied as PRG and D64; joystick in port 2 or keyboard (Space, A/D, X, P, M, Q). In English; checkpoints and records last for the current session only. Source code under GPL v3 or later; music \"Paper Lanterns\" by the SIDOU contributors."
+  },
+  "images": {
+    "ss": "images/69/6924b9670e076592419696e2ac206a9bc2000bc8.png",
+    "sstitle": "images/bc/bc45b11fb85a99e218ca90ed9d78e17fcd009e94.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

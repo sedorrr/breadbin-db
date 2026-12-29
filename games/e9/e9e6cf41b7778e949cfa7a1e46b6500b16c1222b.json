@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e9e6cf41b7778e949cfa7a1e46b6500b16c1222b",
+  "md5": "1ce7fbcf4d40767cff2ddd3cb36544ed",
+  "crc32": "1dfa1c34",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "il-tecnico-aggiustatutto.d64"
+  ],
+  "title": "Il Tecnico Aggiustatutto",
+  "year": "2026",
+  "publisher": "Demoroby71",
+  "developer": "Demoroby71",
+  "genres": [
+    "Action",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Arbeitsalltag eines Instrumententechnikers in einem erfundenen Stahlwerk: Von 7:00 bis 15:55 Uhr, mit Mittagspause, werden ausgefallene Messgeräte repariert oder vorbeugend gewartet und defekte Platinen im Labor instand gesetzt. Stromausfälle und offene Kabel stören die Arbeit. Wer zu oft zu spät kommt (fünf Verwarnungen), wird entlassen; am Freitag gibt es Lohn und ein Extraleben.\n\nAls PRG, Diskette (D64) und Kassette (TAP). Steuerung mit Joystick in Port 2 oder Pfeiltasten und Leertaste; Reparieren durch Gedrückthalten von Feuer. Die beiliegende Anleitung ist Italienisch und Englisch.",
+  "texts": {
+    "de": "Arbeitsalltag eines Instrumententechnikers in einem erfundenen Stahlwerk: Von 7:00 bis 15:55 Uhr, mit Mittagspause, werden ausgefallene Messgeräte repariert oder vorbeugend gewartet und defekte Platinen im Labor instand gesetzt. Stromausfälle und offene Kabel stören die Arbeit. Wer zu oft zu spät kommt (fünf Verwarnungen), wird entlassen; am Freitag gibt es Lohn und ein Extraleben.\n\nAls PRG, Diskette (D64) und Kassette (TAP). Steuerung mit Joystick in Port 2 oder Pfeiltasten und Leertaste; Reparieren durch Gedrückthalten von Feuer. Die beiliegende Anleitung ist Italienisch und Englisch.",
+    "en": "The working day of an instrumentation technician in a fictitious steelworks: from 7:00 to 15:55, with a lunch break, you repair or service failing instruments and fix faulty boards in the laboratory. Blackouts and exposed cables get in the way. Being late too often (five warnings) gets you fired; Friday brings your pay and an extra life.\n\nAs PRG, disk (D64) and tape (TAP). Joystick in port 2 or cursor keys and SPACE; hold fire to repair. The enclosed manual is in Italian and English."
+  },
+  "images": {
+    "ss": "images/19/194ebaa88747134b2971fed4473df3ff6204cb6f.png",
+    "sstitle": "images/fd/fd407b713babace4d829df929c48de3fa2152fc2.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

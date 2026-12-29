@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0326ee1713e9dcad6af7b1de3bc93e9be4eb59a0",
+  "md5": "01a58242c8d5cb344fe67eccfbd82b6d",
+  "crc32": "c9c71520",
+  "size": 38844,
+  "format": "PRG",
+  "files": [
+    "rose.prg"
+  ],
+  "title": "Quest for the Crystal Rose",
+  "year": "2026",
+  "publisher": "Anne Loucks",
+  "developer": "Anne Loucks",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Kurzes Adventure im Stil der Sierra-Spiele: In einem magischen Land voller Rätsel und Gefahren soll die Kristallrose gefunden werden. Befehle werden über einen Textparser eingegeben, die Figur kann dabei auch sterben. Die Hintergründe sind als Vektorgrafik aufgebaut.\n\nNur für den C64, als PRG und D64; das Spiel wird in einem Stück geladen (38 KB). Mit Joystick-Unterstützung; Sprache Englisch.\n\nCode und Grafik: Anne Loucks",
+  "texts": {
+    "de": "Kurzes Adventure im Stil der Sierra-Spiele: In einem magischen Land voller Rätsel und Gefahren soll die Kristallrose gefunden werden. Befehle werden über einen Textparser eingegeben, die Figur kann dabei auch sterben. Die Hintergründe sind als Vektorgrafik aufgebaut.\n\nNur für den C64, als PRG und D64; das Spiel wird in einem Stück geladen (38 KB). Mit Joystick-Unterstützung; Sprache Englisch.\n\nCode und Grafik: Anne Loucks",
+    "en": "Short adventure in the style of the Sierra games: the goal is to obtain the crystal rose in a magical land full of puzzles and hazards. Commands are typed into a text parser, and the character can die. The backgrounds are drawn as vector graphics.\n\nFor the C64 only, as PRG and D64; the game loads in one go (38 KB). Joystick supported; in English.\n\nCode and graphics: Anne Loucks"
+  },
+  "images": {
+    "ss": "images/c2/c203982055c2f72c36786be0688bf31f48949436.png",
+    "sstitle": "images/0f/0f3d81f331d0add926b5ba0dc69beded5d13c7a3.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

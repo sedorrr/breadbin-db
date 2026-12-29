@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4fc755850f79e024405b40dea4c444cbf1b6d963",
+  "md5": "0d4587e6c3532c2d11830bd2ca19e8fb",
+  "crc32": "872f9e69",
+  "size": 31548,
+  "format": "PRG",
+  "files": [
+    "Titanic -The Adventure Begins.prg"
+  ],
+  "title": "Titanic: The Adventure Begins (40th Anniversary Edition)",
+  "year": "1986",
+  "publisher": "Yes! Software",
+  "genres": [
+    "Strategie",
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Schatzsuche um das Wrack der Titanic: Zuerst muss man innerhalb von neun Wochen bei einer Liste von Geldgebern das Kapital für die Expedition beschaffen. Ein Satellit hat die mögliche Lage des Wracks entdeckt; danach wird das Schiff gesucht, betaucht und in den Räumen der Decks nach dem Gold durchsucht.\n\nNeu bearbeitete Jubiläumsfassung („40th Anniversary Edition“) als PRG, D64 und Modulabbild, Sprache Englisch; dem Paket liegt unter anderem ein Deckplan bei.\n\nFassung von Falborg (Blazon), Dezember 2026, mit Fehlerkorrekturen, Anleitung und Trainer mit vier Optionen (Geld von jedem Geldgeber, unbegrenztes Tauchen ohne Angriffe, Wrack und Schatzdeck anzeigen, Raumnummer und Gold auf der Karte).",
+  "texts": {
+    "de": "Schatzsuche um das Wrack der Titanic: Zuerst muss man innerhalb von neun Wochen bei einer Liste von Geldgebern das Kapital für die Expedition beschaffen. Ein Satellit hat die mögliche Lage des Wracks entdeckt; danach wird das Schiff gesucht, betaucht und in den Räumen der Decks nach dem Gold durchsucht.\n\nNeu bearbeitete Jubiläumsfassung („40th Anniversary Edition“) als PRG, D64 und Modulabbild, Sprache Englisch; dem Paket liegt unter anderem ein Deckplan bei.\n\nFassung von Falborg (Blazon), Dezember 2026, mit Fehlerkorrekturen, Anleitung und Trainer mit vier Optionen (Geld von jedem Geldgeber, unbegrenztes Tauchen ohne Angriffe, Wrack und Schatzdeck anzeigen, Raumnummer und Gold auf der Karte).",
+    "en": "Treasure hunt around the wreck of the Titanic: first you have nine weeks to raise the money for the expedition from a list of sponsors. A satellite has revealed the possible site of the wreck; you then locate the ship, dive to it and search the rooms on its decks for the gold.\n\nRevised anniversary version (“40th Anniversary Edition”) as PRG, D64 and cartridge image, in English; the package includes a deck plan among other extras.\n\nVersion by Falborg (Blazon), December 2026, with bug fixes, docs and a trainer with four options (money from any sponsor, unlimited diving without attacks, reveal wreck and treasure deck, show room number and gold on the map)."
+  },
+  "images": {
+    "ss": "images/fe/fe3d67e6ae8edcb36ff785468741caeabc200e47.png",
+    "sstitle": "images/89/897ee3263b5b6c8b0ecfb4008c3611bfdf264897.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

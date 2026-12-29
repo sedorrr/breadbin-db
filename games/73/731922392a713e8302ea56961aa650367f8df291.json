@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "sha1": "731922392a713e8302ea56961aa650367f8df291",
+  "md5": "1deeb149704fb6a2bff90e2c5e02c5de",
+  "crc32": "d02eb92c",
+  "size": 7412,
+  "format": "PRG",
+  "files": [
+    "wicempoker.prg"
+  ],
+  "title": "WiC'em Poker",
+  "year": "2026",
+  "publisher": "WiC64-Team",
+  "developer": "Schorsch3000",
+  "genres": [
+    "Kartenspiele"
+  ],
+  "players": "1-6",
+  "synopsis": "Online-Poker (Texas Hold'em, Pot Limit) um Spielgeld. Bis zu sechs Plätze hat ein Tisch; die Mitspieler sitzen an ihren eigenen Rechnern, freie Plätze füllen auf Wunsch Bots. Mindestzahl der Spieler und Höchstzahl der Bots sind einstellbar. Jeder beginnt mit 2.000 € Spielgeld und hat 20 Sekunden je Zug; eine Rangliste führt die Vermögen aller Spieler.\n\nLäuft nur mit dem WLAN-Modul WiC64 (Firmware ab 2.2.0), das am WiC64-Portal angemeldet ist; der Portalname ist der Name am Tisch. Eine Internetverbindung ist nötig, die Karten gibt der Server. PAL und NTSC, Steuerung über die Tastatur, Hilfe mit H. Am Ultimate 64 ab Firmware 3.16 auf Wunsch mit eigenen Farben, dazu Zuguhr über den LED-Streifen. Fassung 1.0.1 vom Dezember 2026.\n\nCode: Schorsch3000 · Zeichensatz: Retrofan",
+  "texts": {
+    "de": "Online-Poker (Texas Hold'em, Pot Limit) um Spielgeld. Bis zu sechs Plätze hat ein Tisch; die Mitspieler sitzen an ihren eigenen Rechnern, freie Plätze füllen auf Wunsch Bots. Mindestzahl der Spieler und Höchstzahl der Bots sind einstellbar. Jeder beginnt mit 2.000 € Spielgeld und hat 20 Sekunden je Zug; eine Rangliste führt die Vermögen aller Spieler.\n\nLäuft nur mit dem WLAN-Modul WiC64 (Firmware ab 2.2.0), das am WiC64-Portal angemeldet ist; der Portalname ist der Name am Tisch. Eine Internetverbindung ist nötig, die Karten gibt der Server. PAL und NTSC, Steuerung über die Tastatur, Hilfe mit H. Am Ultimate 64 ab Firmware 3.16 auf Wunsch mit eigenen Farben, dazu Zuguhr über den LED-Streifen. Fassung 1.0.1 vom Dezember 2026.\n\nCode: Schorsch3000 · Zeichensatz: Retrofan",
+    "en": "Online poker (Texas Hold'em, pot limit) for play money. A table has up to six seats; the other players sit at their own machines, and bots can fill empty seats if wanted. The minimum number of players and the maximum number of bots can be set. Everyone starts with 2,000 euros of play money and has 20 seconds per move; a ranking lists the funds of all players.\n\nRuns only with the WiC64 Wi-Fi module (firmware 2.2.0 or newer) logged in at the WiC64 portal; the portal name is the name at the table. An internet connection is required, the server deals the cards. PAL and NTSC, keyboard controls, help with H. On an Ultimate 64 with firmware 3.16 or newer it can use its own colors, and the LED strip can show the turn clock. Version 1.0.1 from December 2026.\n\nCode: Schorsch3000 · Character set: Retrofan"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

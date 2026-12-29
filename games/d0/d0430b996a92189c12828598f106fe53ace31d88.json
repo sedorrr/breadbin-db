@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sha1": "d0430b996a92189c12828598f106fe53ace31d88",
+  "md5": "48b5dff85211e9ee8f92b060d7506c8a",
+  "crc32": "51db37cc",
+  "size": 16207,
+  "format": "PRG",
+  "files": [
+    "LUMIN8U.prg"
+  ],
+  "title": "Lumin8 Ultimate",
+  "year": "2026",
+  "publisher": "buzzwordenabled",
+  "developer": "buzzwordenabled",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Nur C64 Ultimate / Ultimate 64. Fallblock-Puzzle nach dem Vorbild von Lumines und Ultimate-Fassung von „Lumin8“ desselben Autors: Zweifarbige Blöcke werden gedreht und so abgelegt, dass einfarbige 2×2-Quadrate entstehen, die ein im Musiktakt wandernder Balken abräumt. Mehrere Quadrate in einem Durchlauf erhöhen den Multiplikator, Juwelen räumen verbundene Blöcke gleicher Farbe ab, und jedes vierte Quadrat eines Durchlaufs bringt eine FLIP-Ladung zum Farbtausch. 32 Stufen mit eigenen Blockdesigns, Paletten, Animationen und PCM-Arrangements.\n\nNötig sind Turbo (64 MHz), 16-MB-REU, Ultimate Audio an $DF20, Command Interface und programmierbare Paletten: LUMIN8U.cfg anwenden, LUMIN8U.reu an Offset 0 laden, dann LUMIN8U.prg starten (README.txt). Bild in UPIC-Grafik, Stereo-PCM-Ton; NTSC oder PAL. Joystick in Port 2 oder Tastatur (A/D bewegen, K/L drehen, S senken, Leertaste fallen lassen, W Farbtausch, P Pause).\n\nSpiel: BUZZWORDENABLED · UPIC-Verfahren: Aleksi Eeben",
+  "texts": {
+    "de": "Nur C64 Ultimate / Ultimate 64. Fallblock-Puzzle nach dem Vorbild von Lumines und Ultimate-Fassung von „Lumin8“ desselben Autors: Zweifarbige Blöcke werden gedreht und so abgelegt, dass einfarbige 2×2-Quadrate entstehen, die ein im Musiktakt wandernder Balken abräumt. Mehrere Quadrate in einem Durchlauf erhöhen den Multiplikator, Juwelen räumen verbundene Blöcke gleicher Farbe ab, und jedes vierte Quadrat eines Durchlaufs bringt eine FLIP-Ladung zum Farbtausch. 32 Stufen mit eigenen Blockdesigns, Paletten, Animationen und PCM-Arrangements.\n\nNötig sind Turbo (64 MHz), 16-MB-REU, Ultimate Audio an $DF20, Command Interface und programmierbare Paletten: LUMIN8U.cfg anwenden, LUMIN8U.reu an Offset 0 laden, dann LUMIN8U.prg starten (README.txt). Bild in UPIC-Grafik, Stereo-PCM-Ton; NTSC oder PAL. Joystick in Port 2 oder Tastatur (A/D bewegen, K/L drehen, S senken, Leertaste fallen lassen, W Farbtausch, P Pause).\n\nSpiel: BUZZWORDENABLED · UPIC-Verfahren: Aleksi Eeben",
+    "en": "C64 Ultimate / Ultimate 64 only. A falling-block puzzle in the style of Lumines and the Ultimate version of the author's own “Lumin8”: two-colour blocks are rotated and dropped to form solid 2×2 squares, which a beam sweeping in time with the music clears. Several squares in one sweep raise the multiplier, gems clear connected blocks of the same colour, and every fourth square in a sweep earns a FLIP charge to swap colours. 32 stages with their own block designs, palettes, animations and PCM arrangements.\n\nRequires turbo (64 MHz), a 16 MB REU, Ultimate Audio at $DF20, the Command Interface and programmable palettes: apply LUMIN8U.cfg, load LUMIN8U.reu at offset zero, then run LUMIN8U.prg (README.txt). UPIC graphics and stereo PCM sound; NTSC or PAL. Joystick in port 2 or keyboard (A/D move, K/L rotate, S soft drop, Space hard drop, W swap colours, P pause).\n\nGame: BUZZWORDENABLED · UPIC technique: Aleksi Eeben"
+  },
+  "images": {
+    "ss": "images/d9/d991377519312c3d9998343b71bc44249cac6028.png",
+    "sstitle": "images/4c/4cd668a3954f1d687bc6ade2c200cabb6dea5a9a.png"
+  },
+  "requires": [
+    "ultimate",
+    "ultimate_audio",
+    "upic",
+    "reu16m"
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

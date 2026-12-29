@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "122ec2da6421005bac5b9d8137a9043f2932a189",
+  "md5": "1b1614d640d119d7c338187c8629a596",
+  "crc32": "3858d482",
+  "size": 503,
+  "format": "PRG",
+  "files": [
+    "basicmunch.prg"
+  ],
+  "title": "Basicmunch",
+  "year": "2026",
+  "publisher": "Iceout",
+  "developer": "Iceout",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Kleines Labyrinthspiel im Stil der Punktefresser: Man bewegt eine Figur durch ein Raster aus Blöcken und sammelt die Punkte in den Gängen ein. Oben läuft ein Zahlenstand mit. Das Programm ist nur 512 Byte groß.\n\nPRG, Joystick in Port 2. Erschienen im Dezember 2026.\n\nCode: Iceout",
+  "texts": {
+    "de": "Kleines Labyrinthspiel im Stil der Punktefresser: Man bewegt eine Figur durch ein Raster aus Blöcken und sammelt die Punkte in den Gängen ein. Oben läuft ein Zahlenstand mit. Das Programm ist nur 512 Byte groß.\n\nPRG, Joystick in Port 2. Erschienen im Dezember 2026.\n\nCode: Iceout",
+    "en": "Tiny maze game in the dot-eating style: you move a figure through a grid of blocks and collect the dots in the corridors. A number counter runs at the top. The program is only 512 bytes in size.\n\nPRG, joystick in port 2. Released in December 2026.\n\nCode: Iceout"
+  },
+  "images": {
+    "ss": "images/3c/3ca8ae6ecd80ac6691e1856246c6a5c659407603.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "415777ccac7d9948242142d0f2fb8e54d02e8192",
+  "md5": "72a4677a7dd883c37a91c5a415506d9f",
+  "crc32": "a9d1499b",
+  "size": 18379,
+  "format": "PRG",
+  "files": [
+    "rain_hu.prg"
+  ],
+  "title": "Rain",
+  "year": "2026",
+  "publisher": "alfalfa77",
+  "developer": "Péter Faragó",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Es ist 20 Uhr, es schüttet, und um 21 Uhr beginnt der Film: Mit dem Regenschirm geht es durch 18 Bildschirme quer durch die Stadt zum Kino, unter anderem über Markt, Park, Krantürme, Dächer, Hafen, Friedhof, eine Höhle und die U-Bahn. Solange Feuer gedrückt ist, hält der Schirm den Regen ab; im Sprung geöffnet lässt er die Figur gleiten, Windböen drücken ihn zurück. Regentropfen, Pfützen, Wolken und Autos machen nass, Flammen und Hauseingänge trocknen wieder.\n\nMan hat fünf Leben. Die Grafik besteht ausschließlich aus PETSCII-Zeichen, ohne Sprites und eigenen Zeichensatz. Joystick in Port 2 oder Tastatur (W, A, S, D und Leertaste), PAL. Fassungen: D64 mit englischem und ungarischem Programm sowie einzelne PRG-Dateien. Mit 1234 im Titelbild startet ein Übungsmodus mit endlosen Leben. Freeware, angeregt durch „Rainy Day“ von ToulouTouMou.",
+  "texts": {
+    "de": "Es ist 20 Uhr, es schüttet, und um 21 Uhr beginnt der Film: Mit dem Regenschirm geht es durch 18 Bildschirme quer durch die Stadt zum Kino, unter anderem über Markt, Park, Krantürme, Dächer, Hafen, Friedhof, eine Höhle und die U-Bahn. Solange Feuer gedrückt ist, hält der Schirm den Regen ab; im Sprung geöffnet lässt er die Figur gleiten, Windböen drücken ihn zurück. Regentropfen, Pfützen, Wolken und Autos machen nass, Flammen und Hauseingänge trocknen wieder.\n\nMan hat fünf Leben. Die Grafik besteht ausschließlich aus PETSCII-Zeichen, ohne Sprites und eigenen Zeichensatz. Joystick in Port 2 oder Tastatur (W, A, S, D und Leertaste), PAL. Fassungen: D64 mit englischem und ungarischem Programm sowie einzelne PRG-Dateien. Mit 1234 im Titelbild startet ein Übungsmodus mit endlosen Leben. Freeware, angeregt durch „Rainy Day“ von ToulouTouMou.",
+    "en": "It is 8 pm, it is pouring, and the film starts at 9: with an umbrella you cross town to the cinema over 18 screens, including the market, the park, crane towers, rooftops, the harbour, the cemetery, a cave and the metro. Holding fire keeps the rain off; opened in mid-air the umbrella lets you glide, and gusts push it back. Raindrops, puddles, clouds and cars make you wet, while flames and doorways dry you off.\n\nYou have five lives. The graphics consist entirely of PETSCII characters, with no sprites or custom character set. Joystick in port 2 or keyboard (W, A, S, D and space), PAL. Versions: a D64 with English and Hungarian programs plus single PRG files. Typing 1234 on the title screen starts a practice mode with endless lives. Freeware, inspired by “Rainy Day” by ToulouTouMou."
+  },
+  "images": {
+    "ss": "images/ef/ef7ef372b512f781ad34ff86adda4764a1530cc6.png",
+    "sstitle": "images/58/58006348c161b9c8cf69f4bb744702b2329d62c9.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0f793c7848e9db96fd13ae97d0bc878bd5c79543",
+  "md5": "9a2ffe501599f5f4f3467efee7cf5a6c",
+  "crc32": "c0c38a99",
+  "size": 36153,
+  "format": "PRG",
+  "files": [
+    "bytethebomb.prg"
+  ],
+  "title": "Byte the Bomb",
+  "year": "2026",
+  "publisher": "axxess-c64",
+  "developer": "axxess-c64",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Als Bombenentschärfer muss man sein Überbrückungsgerät mit dem Takt des Zünders synchronisieren. Jeder Erfolg bringt in der Rangfolge weiter, jeder Fehler beschleunigt den Countdown, bis die Bombe hochgeht.\n\nPRG-Datei, Steuerung per Joystick, Sprache Englisch. Erschienen im Dezember 2026 auf itch.io.",
+  "texts": {
+    "de": "Als Bombenentschärfer muss man sein Überbrückungsgerät mit dem Takt des Zünders synchronisieren. Jeder Erfolg bringt in der Rangfolge weiter, jeder Fehler beschleunigt den Countdown, bis die Bombe hochgeht.\n\nPRG-Datei, Steuerung per Joystick, Sprache Englisch. Erschienen im Dezember 2026 auf itch.io.",
+    "en": "As a bomb disposal expert you have to synchronise your override device with the detonation timer. Each success moves you up the ranks, while each mistake makes the countdown run faster until the bomb goes off.\n\nPRG file, joystick controls, English language. Released on itch.io in December 2026."
+  },
+  "images": {
+    "ss": "images/0f/0f3e9f09b556dc83327aa227deaccc3e8b51d8d2.png",
+    "sstitle": "images/00/004f953b7f422a1a5da360132171fd7dd32ec55f.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

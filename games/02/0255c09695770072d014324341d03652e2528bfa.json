@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sha1": "0255c09695770072d014324341d03652e2528bfa",
+  "md5": "24afe463dc9e196126b796140a29429b",
+  "crc32": "b5a20f50",
+  "size": 37121,
+  "format": "PRG",
+  "files": [
+    "dustrally.prg"
+  ],
+  "title": "Dust Rally",
+  "year": "2026",
+  "publisher": "rafelai",
+  "developer": "thesuperfrog",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Bergrallye in 3D-Ansicht: Auf zwölf Strecken geht es über je vier Runden; abseits der Straße, auf Gras oder Schnee, wird der Wagen deutlich langsamer. Unter „Track Record“ fährt man allein gegen die Uhr, je Strecke werden die fünf besten Zeiten geführt. Das Turnier besteht aus drei Pokalen (Pine, Snow und Summit Cup) mit je vier Rennen gegen drei Rivalen und Punkten für die Plätze eins bis vier; wer alle drei Pokale gewinnt, wird Meister.\n\nBenötigt eine 16-MB-REU: Vor dem Start von dustrally.prg muss das Abbild dustrally.reu mit den vorberechneten Ansichten in die REU geladen werden. Nur PAL, Joystick in Port 2 (oben oder Feuer gibt Gas, unten bremst). Rekorde und Pokale bleiben bis zum Ausschalten erhalten. Fassung 1.0 vom Dezember 2026; am Ultimate 64 Elite II geprüft.",
+  "texts": {
+    "de": "Bergrallye in 3D-Ansicht: Auf zwölf Strecken geht es über je vier Runden; abseits der Straße, auf Gras oder Schnee, wird der Wagen deutlich langsamer. Unter „Track Record“ fährt man allein gegen die Uhr, je Strecke werden die fünf besten Zeiten geführt. Das Turnier besteht aus drei Pokalen (Pine, Snow und Summit Cup) mit je vier Rennen gegen drei Rivalen und Punkten für die Plätze eins bis vier; wer alle drei Pokale gewinnt, wird Meister.\n\nBenötigt eine 16-MB-REU: Vor dem Start von dustrally.prg muss das Abbild dustrally.reu mit den vorberechneten Ansichten in die REU geladen werden. Nur PAL, Joystick in Port 2 (oben oder Feuer gibt Gas, unten bremst). Rekorde und Pokale bleiben bis zum Ausschalten erhalten. Fassung 1.0 vom Dezember 2026; am Ultimate 64 Elite II geprüft.",
+    "en": "A mountain rally in 3D view: twelve tracks, four laps per race; off the road, on grass or snow, the car slows down a lot. \"Track Record\" is a solo run against the clock, with the five best times kept for each track. The tournament consists of three cups (Pine, Snow and Summit Cup) with four races each against three rivals and points for places one to four; winning all three cups makes you champion.\n\nRequires a 16 MB REU: the image dustrally.reu with the prerendered views has to be loaded into the REU before starting dustrally.prg. PAL only, joystick in port 2 (up or fire accelerates, down brakes). Records and trophies are kept until the machine is switched off. Version 1.0 from December 2026; checked on an Ultimate 64 Elite II."
+  },
+  "images": {
+    "ss": "images/73/735c505b8a9911db9b780836c2190a3d401b2c6d.png",
+    "sstitle": "images/ff/fff0f0b7197f9b2094dac66886ec33a3d4aafa51.png"
+  },
+  "requires": [
+    "reu16m"
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

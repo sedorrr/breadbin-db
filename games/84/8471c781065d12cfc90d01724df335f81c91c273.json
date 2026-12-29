@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8471c781065d12cfc90d01724df335f81c91c273",
+  "md5": "5a608edb35eabb556f8732f239b36c83",
+  "crc32": "4c652479",
+  "size": 50417,
+  "format": "PRG",
+  "files": [
+    "Xdragonmaster_c64.prg"
+  ],
+  "title": "Dragonmaster",
+  "year": "2026",
+  "publisher": "Fabrizio Caruso",
+  "developer": "Fabrizio Caruso",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Drei Ritter sollen fünf Drachenkönige besiegen und die Prinzessin retten. Verwundbar sind Drachen nur an der Brust; wer vor ihrem Maul oder über ihrem Kopf steht, stirbt sofort. Die Drachen bleiben stehen, drehen sich aber zufällig um, und neue kommen hinzu. Der König ist erst angreifbar, wenn kein anderer Drache mehr da ist; ein unverwundbarer Zauberer verfolgt den Spieler immer schneller. Punkte gibt es für Drachen, Zeit und den König, alle 1000 Punkte ein Extraleben.\n\nEigenständige Neufassung nach „Dragonmaster“ von David Berdan (COMPUTE!, Oktober 1983) mit fünf aufeinanderfolgenden Leveln, Punkten und Rekorden. Joystick in Port 2, Feuer schlägt zu. Geschrieben in C mit Cross-Lib; für den C64 gibt es ein PRG, ein gepacktes PRG und ein Modul (Oktober 2026, auf GitHub als „Dragonmaster BETA“ veröffentlicht).",
+  "texts": {
+    "de": "Drei Ritter sollen fünf Drachenkönige besiegen und die Prinzessin retten. Verwundbar sind Drachen nur an der Brust; wer vor ihrem Maul oder über ihrem Kopf steht, stirbt sofort. Die Drachen bleiben stehen, drehen sich aber zufällig um, und neue kommen hinzu. Der König ist erst angreifbar, wenn kein anderer Drache mehr da ist; ein unverwundbarer Zauberer verfolgt den Spieler immer schneller. Punkte gibt es für Drachen, Zeit und den König, alle 1000 Punkte ein Extraleben.\n\nEigenständige Neufassung nach „Dragonmaster“ von David Berdan (COMPUTE!, Oktober 1983) mit fünf aufeinanderfolgenden Leveln, Punkten und Rekorden. Joystick in Port 2, Feuer schlägt zu. Geschrieben in C mit Cross-Lib; für den C64 gibt es ein PRG, ein gepacktes PRG und ein Modul (Oktober 2026, auf GitHub als „Dragonmaster BETA“ veröffentlicht).",
+    "en": "Three knights have to defeat five dragon kings and save the princess. Dragons are only vulnerable at the chest; standing in front of their mouth or above their head means instant death. Dragons do not move, but they turn around at random, and new ones keep appearing. The king can only be attacked once no other dragon is left, while an invincible wizard chases the player ever faster. Points are awarded for dragons, time and the king, with an extra life every 1000 points.\n\nAn independent reimplementation based on \"Dragonmaster\" by David Berdan (COMPUTE!, October 1983) with five consecutive levels, scoring and records. Joystick in port 2, fire strikes. Written in C with Cross-Lib; the C64 gets a PRG, a compressed PRG and a cartridge (October 2026, published on GitHub as \"Dragonmaster BETA\")."
+  },
+  "images": {
+    "ss": "images/8e/8e5065ecf9a77c63302458c1038db3164bd87da5.png",
+    "sstitle": "images/c9/c907c2dae4af4428377cab8fbdc1d14d23b020d9.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

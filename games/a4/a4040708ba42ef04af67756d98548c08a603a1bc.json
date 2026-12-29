@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a4040708ba42ef04af67756d98548c08a603a1bc",
+  "md5": "6e4ac491c552bf93fd54a0b5db8ea4f3",
+  "crc32": "2fa655ce",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Dun Darach +7DP&Map.d64"
+  ],
+  "title": "Dun Darach",
+  "year": "2026",
+  "publisher": "Cybortech",
+  "developer": "Cybortech",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "C64-Umsetzung des Spectrum-Spiels von Gargoyle Games aus dem Jahr 1985. Der Held Cuchulainn sucht seinen Wagenlenker Loeg, den die Zauberin Skar in die verborgene Stadt Dun Darach verschleppt hat. Man streift durch Straßen und Häuser, trifft eigenständig handelnde Figuren, handelt, besticht, spielt und löst viele Nebenaufgaben. Cuchulainn kann nicht sterben, aber bestohlen werden; er trägt drei Gegenstände und Geld.\n\nD64-Diskette, nur PAL, in nativem 6502-Code ohne Spectrum-Emulation. Joystick in Port 2 oder Tastatur, Sprache Englisch; Spielstände werden auf Diskette gespeichert. Die Kennung „+7DP&Map“ steht für sieben Trainer-Optionen (u. a. unbegrenztes Geld, beim Würfeln immer gewinnen, durch verschlossene Türen gehen), eingebaute Anleitung, Titelbild und Karte. Die Quelltexte sind beigelegt. Dezember 2026.",
+  "texts": {
+    "de": "C64-Umsetzung des Spectrum-Spiels von Gargoyle Games aus dem Jahr 1985. Der Held Cuchulainn sucht seinen Wagenlenker Loeg, den die Zauberin Skar in die verborgene Stadt Dun Darach verschleppt hat. Man streift durch Straßen und Häuser, trifft eigenständig handelnde Figuren, handelt, besticht, spielt und löst viele Nebenaufgaben. Cuchulainn kann nicht sterben, aber bestohlen werden; er trägt drei Gegenstände und Geld.\n\nD64-Diskette, nur PAL, in nativem 6502-Code ohne Spectrum-Emulation. Joystick in Port 2 oder Tastatur, Sprache Englisch; Spielstände werden auf Diskette gespeichert. Die Kennung „+7DP&Map“ steht für sieben Trainer-Optionen (u. a. unbegrenztes Geld, beim Würfeln immer gewinnen, durch verschlossene Türen gehen), eingebaute Anleitung, Titelbild und Karte. Die Quelltexte sind beigelegt. Dezember 2026.",
+    "en": "A C64 conversion of the 1985 Spectrum game by Gargoyle Games. The hero Cuchulainn searches for his charioteer Loeg, whom the sorceress Skar has carried off to the hidden city of Dun Darach. You roam streets and houses, meet independently acting characters, trade, bribe, gamble and solve many side quests. Cuchulainn cannot be killed but can be robbed; he carries three objects and money.\n\nD64 disk, PAL only, native 6502 code without Spectrum emulation. Joystick in port 2 or keyboard, English language; games are saved to disk. The tag “+7DP&Map” stands for seven trainer options (among them unlimited money, always winning at dice and walking through locked doors), built-in instructions, title picture and map. The source code is included. December 2026."
+  },
+  "images": {
+    "ss": "images/17/17c277b0ba1dc734c73a554f129a8b78208634e8.png",
+    "sstitle": "images/54/54ab3516dd0f3bfcc8fda5d0719d52e5f07bcb65.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ac2fc6d7d0380866c2c2f38c43ef6e02a979b4aa",
+  "md5": "d37048f269f6201c1fcf71859e750b3a",
+  "crc32": "048ba111",
+  "size": 402256,
+  "format": "CRT",
+  "files": [
+    "SWR-1_1-EasyFlash.crt"
+  ],
+  "title": "Sabre Wulf Remastered",
+  "year": "2026",
+  "publisher": "Genesis Project",
+  "developer": "Raistlin (Genesis Project)",
+  "genres": [
+    "Action / Labyrinth",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Neufassung von Sabre Wulf (Ultimate Play The Game, 1984) mit neuer Grafik und neuem Code: In einem Dschungel aus 256 Bildschirmen sucht man die vier Teile eines Amuletts und zeigt sie dem Wächter. Kleine Tiere wehrt man mit dem Säbel ab, vor großen und dem Sabre Wulf flieht man. Blumen verleihen für kurze Zeit Kräfte, und wer zu lange auf einem Bildschirm bleibt, bekommt es mit einem Buschfeuer zu tun.\n\nVersion 1.1 vom 25. Dezember 2026 für PAL-C64, als D64 (40 Spuren) und EasyFlash-Modul. Joystick in Port 2 oder Tastatur, englisch. Neu gegenüber 1.0 sind unter anderem schnellere Raumwechsel, Spielstände und Tastatursteuerung.\n\nCode: Raistlin · Grafik und Design: JonEgg · Musik: Mermaid, psych858o · Loader: Sparta",
+  "texts": {
+    "de": "Neufassung von Sabre Wulf (Ultimate Play The Game, 1984) mit neuer Grafik und neuem Code: In einem Dschungel aus 256 Bildschirmen sucht man die vier Teile eines Amuletts und zeigt sie dem Wächter. Kleine Tiere wehrt man mit dem Säbel ab, vor großen und dem Sabre Wulf flieht man. Blumen verleihen für kurze Zeit Kräfte, und wer zu lange auf einem Bildschirm bleibt, bekommt es mit einem Buschfeuer zu tun.\n\nVersion 1.1 vom 25. Dezember 2026 für PAL-C64, als D64 (40 Spuren) und EasyFlash-Modul. Joystick in Port 2 oder Tastatur, englisch. Neu gegenüber 1.0 sind unter anderem schnellere Raumwechsel, Spielstände und Tastatursteuerung.\n\nCode: Raistlin · Grafik und Design: JonEgg · Musik: Mermaid, psych858o · Loader: Sparta",
+    "en": "A remaster of Sabre Wulf (Ultimate Play The Game, 1984) with new graphics and code: in a jungle of 256 screens the player looks for the four pieces of an amulet and shows them to the guardian. Small creatures are fended off with the sabre, the big ones and the Sabre Wulf have to be avoided. Flowers grant powers for a while, and lingering on one screen brings a bushfire.\n\nVersion 1.1 of 25 December 2026 for PAL C64, as D64 (40 tracks) and EasyFlash cartridge. Joystick in port 2 or keyboard, English. New compared with 1.0 are, among other things, faster room changes, saved games and keyboard controls.\n\nCode: Raistlin · Graphics and design: JonEgg · Music: Mermaid, psych858o · Loader: Sparta"
+  },
+  "images": {
+    "ss": "images/38/38841368aa345e962c1c55995aea0617066ac941.png",
+    "sstitle": "images/37/37ff89fdf45a7f4850dc515d99c65b7435ef45a5.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

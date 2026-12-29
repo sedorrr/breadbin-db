@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "dd08d36c3498fb1c87280537907e2f0aa2af49b4",
+  "md5": "09a70d680b1b0b8223a140657365ac6c",
+  "crc32": "e3c60aa7",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Leisure Suit Larry - Disk2.d64"
+  ],
+  "title": "Leisure Suit Larry in the Land of the Lounge Lizards",
+  "year": "2026",
+  "publisher": "RetroBytes",
+  "developer": "RetroBytes",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "C64-Umsetzung von Al Lowes Sierra-Adventure aus dem Jahr 1987: Larry Laffer, 38 und erfolglos bei Frauen, hat in Lost Wages eine Nacht, um die große Liebe zu finden. Man läuft mit ihm durch die Stadt und tippt englische Befehle ein. Grafik und Sound wurden für den C64 überarbeitet, einige Rätsel geändert, Sackgassen und Fehler des Originals beseitigt.\n\nVersion 1.0.1 als EasyFlash-Modul, D81 und drei D64-Disketten; im Paket außerdem MegaByter-, Tapecart- und WiC64-Fassung sowie SD2IEC-Dateien. Für C64 oder C128 im C64-Modus, Tastatur, optional Joystick in Port 2, Spiel in Englisch. Speichern über F7 in fünf Plätze; auf dem Ultimate muss das geänderte Modul zusätzlich mit „Save Cartridge“ gesichert werden.\n\nCode: TheRealWanderer, Courage · Grafik: Courage · Musik: Nordischsound · WiC64-Backend: Schorsch3000",
+  "texts": {
+    "de": "C64-Umsetzung von Al Lowes Sierra-Adventure aus dem Jahr 1987: Larry Laffer, 38 und erfolglos bei Frauen, hat in Lost Wages eine Nacht, um die große Liebe zu finden. Man läuft mit ihm durch die Stadt und tippt englische Befehle ein. Grafik und Sound wurden für den C64 überarbeitet, einige Rätsel geändert, Sackgassen und Fehler des Originals beseitigt.\n\nVersion 1.0.1 als EasyFlash-Modul, D81 und drei D64-Disketten; im Paket außerdem MegaByter-, Tapecart- und WiC64-Fassung sowie SD2IEC-Dateien. Für C64 oder C128 im C64-Modus, Tastatur, optional Joystick in Port 2, Spiel in Englisch. Speichern über F7 in fünf Plätze; auf dem Ultimate muss das geänderte Modul zusätzlich mit „Save Cartridge“ gesichert werden.\n\nCode: TheRealWanderer, Courage · Grafik: Courage · Musik: Nordischsound · WiC64-Backend: Schorsch3000",
+    "en": "A C64 conversion of Al Lowe's 1987 Sierra adventure: Larry Laffer, 38 and unlucky with women, has one night in Lost Wages to find true love. The player walks him through town and types English commands. Graphics and sound were reworked for the C64, some puzzles changed, and dead ends and bugs of the original removed.\n\nVersion 1.0.1 as EasyFlash cartridge, D81 and three D64 disks; the package also has MegaByter, Tapecart and WiC64 versions and SD2IEC files. For C64 or C128 in C64 mode, keyboard, optional joystick in port 2, game in English. F7 saves to five slots; on an Ultimate the changed cartridge also has to be written with \"Save Cartridge\".\n\nCode: TheRealWanderer, Courage · Graphics: Courage · Music: Nordischsound · WiC64 backend: Schorsch3000"
+  },
+  "images": {
+    "ss": "images/df/df097035c870cefd314718712c4d6ebffa48a75a.png",
+    "sstitle": "images/92/925d72f8ed91690b37f7248f98872ab549fb7867.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8436fdaff81a76fd1eafd132f47123cdc4d59e63",
+  "md5": "20a387cc20132b1179499f1b289ba81e",
+  "crc32": "f1a3b724",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "peiselgames.d64"
+  ],
+  "title": "Peiselgames Gold Edition",
+  "year": "2026",
+  "publisher": "Peiselulli",
+  "developer": "Peiselulli",
+  "genres": [
+    "Sammlung"
+  ],
+  "players": "1",
+  "synopsis": "Sammeldiskette von Peiselulli mit sieben Spielen, die über ein Menü ausgewählt werden: Flaschbier (Endfassung 1985, mit Musik), Double Digger (1986, mit beiden Musikstücken), Fortress of Narzod, Spike und Minestorm (Modulfassungen von 2013), Jars' Revenge und Kong Arcade. Fortress of Narzod (jetzt auch für NTSC), Jars' Revenge (PAL/NTSC) und Kong Arcade (letzte Korrekturen) liegen in Fassungen von 2026 vor. Fortress of Narzod, Spike und Minestorm gehen auf Spiele der Konsole Vectrex zurück.\n\nD64-Diskette mit Schnelllader (mit N im Menü abschaltbar), Joystick in Port 2. Erschienen im Dezember 2026.\n\nCode: Peiselulli · Grafik: Peiselulli, Street Tuff, Veto · Musik: Linus, Street Tuff",
+  "texts": {
+    "de": "Sammeldiskette von Peiselulli mit sieben Spielen, die über ein Menü ausgewählt werden: Flaschbier (Endfassung 1985, mit Musik), Double Digger (1986, mit beiden Musikstücken), Fortress of Narzod, Spike und Minestorm (Modulfassungen von 2013), Jars' Revenge und Kong Arcade. Fortress of Narzod (jetzt auch für NTSC), Jars' Revenge (PAL/NTSC) und Kong Arcade (letzte Korrekturen) liegen in Fassungen von 2026 vor. Fortress of Narzod, Spike und Minestorm gehen auf Spiele der Konsole Vectrex zurück.\n\nD64-Diskette mit Schnelllader (mit N im Menü abschaltbar), Joystick in Port 2. Erschienen im Dezember 2026.\n\nCode: Peiselulli · Grafik: Peiselulli, Street Tuff, Veto · Musik: Linus, Street Tuff",
+    "en": "Collection disk by Peiselulli with seven games selected from a menu: Flaschbier (final 1985 version, with music), Double Digger (1986, with both pieces of music), Fortress of Narzod, Spike and Minestorm (cartridge versions from 2013), Jars' Revenge and Kong Arcade. Fortress of Narzod (now also for NTSC), Jars' Revenge (PAL/NTSC) and Kong Arcade (final fixes) are included in 2026 versions. Fortress of Narzod, Spike and Minestorm go back to games for the Vectrex console.\n\nD64 disk with fast loader (can be switched off with N in the menu), joystick in port 2. Released in December 2026.\n\nCode: Peiselulli · Graphics: Peiselulli, Street Tuff, Veto · Music: Linus, Street Tuff"
+  },
+  "images": {
+    "ss": "images/20/201b3ba9ea643bed4529f76af9c0494aefc994c3.png",
+    "sstitle": "images/ee/ee3fe3f4dc5850069dd043ad1f2ed0a805c249a2.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

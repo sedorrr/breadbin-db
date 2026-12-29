@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "17dbd08ccd561a15f222e0bf48421b55cf7c724d",
+  "md5": "14ccaf2c18c466b24b42410346b8e386",
+  "crc32": "775378cb",
+  "size": 38756,
+  "format": "PRG",
+  "files": [
+    "babbonatale21.prg"
+  ],
+  "title": "Babbo Natale e i Tetti di Neve",
+  "year": "2026",
+  "publisher": "LamantiaMassimo",
+  "developer": "Massimo Lamantia",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "In der Weihnachtsnacht läuft der Weihnachtsmann über verschneite Dächer, sammelt Geschenke und wirft sie in die Kamine. Ist die Vorgabe erreicht, öffnet sich der Ausgang. Er läuft und springt, fliegt aber nicht, und wehrt Gegner auf Dächern und Straße mit Schneebällen ab; auch ein Geschenkedieb ist unterwegs. 12 Level mit steigendem Schwierigkeitsgrad.\n\nSteuerung mit dem Joystick: links/rechts läuft, oben oder Leertaste springt, unten steigt von den Dächern, Feuer wirft Schneebälle. Italienisch und Englisch, am Titelbild wählbar. Mit Titelmusik, gesampelter Sprache (während des Spiels ohne Musik) und Abschlussfeier. Eine PRG-Datei, Preis frei wählbar.",
+  "texts": {
+    "de": "In der Weihnachtsnacht läuft der Weihnachtsmann über verschneite Dächer, sammelt Geschenke und wirft sie in die Kamine. Ist die Vorgabe erreicht, öffnet sich der Ausgang. Er läuft und springt, fliegt aber nicht, und wehrt Gegner auf Dächern und Straße mit Schneebällen ab; auch ein Geschenkedieb ist unterwegs. 12 Level mit steigendem Schwierigkeitsgrad.\n\nSteuerung mit dem Joystick: links/rechts läuft, oben oder Leertaste springt, unten steigt von den Dächern, Feuer wirft Schneebälle. Italienisch und Englisch, am Titelbild wählbar. Mit Titelmusik, gesampelter Sprache (während des Spiels ohne Musik) und Abschlussfeier. Eine PRG-Datei, Preis frei wählbar.",
+    "en": "On Christmas night Santa Claus runs across snowy rooftops, collects presents and delivers them to the chimneys. Reaching the quota opens the exit. He walks and jumps but does not fly, and defends himself with snowballs against enemies on the roofs and in the street; a gift thief is about as well. 12 levels of rising difficulty.\n\nJoystick controls: left/right walk, up or space jump, down drops from the roofs, fire throws snowballs. Italian and English, selectable on the title screen. With title music, sampled voices (no music during play) and a finale celebration. A single PRG file, pay what you want."
+  },
+  "images": {
+    "ss": "images/c7/c7634805e5f7e9b36808f03264799945a9da0aae.png",
+    "sstitle": "images/d6/d6d5a587c9d7ea707b172ff4207a6bbe856d5ee0.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "bd77a07865c4d02298a7939b7f8cb4b30544f7fc",
+  "md5": "08ff4c0e7326a64da75544723c81c1c8",
+  "crc32": "1d0a9e97",
+  "size": 131392,
+  "format": "CRT",
+  "files": [
+    "Murder_at_Noon.crt"
+  ],
+  "title": "Murder at Noon",
+  "year": "2026",
+  "publisher": "DR-Soft retro game development (Dino Russo)",
+  "developer": "DR-Soft (Dino Russo)",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Kriminalabenteuer: Am 16. Oktober 1941 wird auf Hollowmere Manor Fiona Williams, die Sekretärin von Colonel Smythe, tot in der Speisekammer gefunden. Sieben Personen sind im Haus, und niemand hat den Täter hineingehen sehen. Als Lord Percival Ashby bleiben von 14 bis 16 Uhr, um den Mörder zu finden und die Tat zu beweisen, sonst wird der Fall als Unfall abgeschlossen.\n\nPoint-and-Click mit Joystick, 1351-Maus oder Tastatur, Sprache Englisch oder Italienisch (Wahl beim Start). Als Diskette (D64) und EasyFlash-Modul (CRT), für PAL und NTSC, C64 oder C128 im C64-Modus. Die Diskettenfassung hat einen eigenen Schnelllader, speichert Spielstände auf die Diskette (nicht schreibschützen) und sollte nur mit einem angeschlossenen Laufwerk laufen.",
+  "texts": {
+    "de": "Kriminalabenteuer: Am 16. Oktober 1941 wird auf Hollowmere Manor Fiona Williams, die Sekretärin von Colonel Smythe, tot in der Speisekammer gefunden. Sieben Personen sind im Haus, und niemand hat den Täter hineingehen sehen. Als Lord Percival Ashby bleiben von 14 bis 16 Uhr, um den Mörder zu finden und die Tat zu beweisen, sonst wird der Fall als Unfall abgeschlossen.\n\nPoint-and-Click mit Joystick, 1351-Maus oder Tastatur, Sprache Englisch oder Italienisch (Wahl beim Start). Als Diskette (D64) und EasyFlash-Modul (CRT), für PAL und NTSC, C64 oder C128 im C64-Modus. Die Diskettenfassung hat einen eigenen Schnelllader, speichert Spielstände auf die Diskette (nicht schreibschützen) und sollte nur mit einem angeschlossenen Laufwerk laufen.",
+    "en": "A detective adventure: on 16 October 1941, Fiona Williams, secretary to Colonel Smythe, is found dead in the pantry of Hollowmere Manor. Seven people are in the house and nobody saw the killer go in. As Lord Percival Ashby you have from 2 to 4 p.m. to find out who did it and prove it, otherwise the case is closed as an accident.\n\nPoint and click with joystick, 1351 mouse or keyboard, in English or Italian (chosen at the start). Available as disk (D64) and EasyFlash cartridge (CRT), for PAL and NTSC, C64 or C128 in C64 mode. The disk version has its own fast loader, stores saved games on the disk (keep it writable) and should run with only one drive connected."
+  },
+  "images": {
+    "ss": "images/4e/4e60b8885381cbef9df794d6eb29b87a5f817ac7.png",
+    "sstitle": "images/9e/9ea2874097395def92d3789ef263be68113cd155.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}

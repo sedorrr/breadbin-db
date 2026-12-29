@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "03b2c7db3ad5790aefbaf96204ec5b624012e3b0",
+  "md5": "91377b93d81e87ec6c3d3c1b6d14155e",
+  "crc32": "8b3bee1a",
+  "size": 49312,
+  "format": "CRT",
+  "files": [
+    "arthur.crt"
+  ],
+  "title": "Arthur: Curse of the Shadow Woods",
+  "year": "2026",
+  "publisher": "DR-Soft retro game development (Dino Russo)",
+  "developer": "DR-Soft (Dino Russo)",
+  "genres": [
+    "Action",
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Der Zauberlehrling Arthur soll den von dem Schattenkönig Morbus befallenen Wald Eldoria reinigen und seinen gefangenen Meister Aldric befreien. Mit seinem Sternenlicht-Stab läuft und springt er durch den Wald und bindet die verwandelten Kreaturen mit magischen Siegeln, statt den Wald zu zerstören. Ein kurzes Antippen des Feuerknopfs schießt einen Lichtpfeil, längeres Halten und Loslassen wirft ein Stasis-Siegel; beides verbraucht Mana.\n\nAls Diskette (D64) und EasyFlash-Modul (CRT), Joystick in Port 2, Sprache Englisch. Für PAL; auf NTSC läuft die Musik etwas schneller. Die Diskettenfassung arbeitet mit Schnellladern und JiffyDOS. Leertaste pausiert, M schaltet die Musik ab.",
+  "texts": {
+    "de": "Der Zauberlehrling Arthur soll den von dem Schattenkönig Morbus befallenen Wald Eldoria reinigen und seinen gefangenen Meister Aldric befreien. Mit seinem Sternenlicht-Stab läuft und springt er durch den Wald und bindet die verwandelten Kreaturen mit magischen Siegeln, statt den Wald zu zerstören. Ein kurzes Antippen des Feuerknopfs schießt einen Lichtpfeil, längeres Halten und Loslassen wirft ein Stasis-Siegel; beides verbraucht Mana.\n\nAls Diskette (D64) und EasyFlash-Modul (CRT), Joystick in Port 2, Sprache Englisch. Für PAL; auf NTSC läuft die Musik etwas schneller. Die Diskettenfassung arbeitet mit Schnellladern und JiffyDOS. Leertaste pausiert, M schaltet die Musik ab.",
+    "en": "The apprentice wizard Arthur has to cleanse the forest of Eldoria, corrupted by the Shadow King Morbus, and free his captured master Aldric. Armed with the Wand of Starlight he walks and jumps through the woods, binding the twisted creatures with magic seals instead of destroying the forest. Tapping fire shoots a bolt of light, holding and releasing it throws a stasis seal; both cost mana.\n\nAvailable as disk (D64) and EasyFlash cartridge (CRT), joystick in port 2, in English. Made for PAL; on NTSC the music runs slightly faster. The disk version works with fast-load cartridges and JiffyDOS. SPACE pauses, M switches the music off."
+  },
+  "images": {
+    "ss": "images/88/88da0aa75c157be1c5c483bf58402f221b78e580.png",
+    "sstitle": "images/b4/b4f4c4b15e82fc9d14ea3c1f4f2536dfbc2c3a37.png"
+  },
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "contribution": 60,
+      "action": "added"
+    }
+  ]
+}
