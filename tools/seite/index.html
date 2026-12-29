@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Breadbin-DB – C64-Spiele</title>
-<meta name="description" content="Gemeinschaftsdaten für Breadbin: selbst geschriebene Angaben und Bildschirmfotos zu C64-Spielen, frei unter CC BY-SA 4.0.">
+<title>Breadbin-DB – Spiele für C64, C16/Plus4, VC20 und Amiga</title>
+<meta name="description" content="Gemeinschaftsdaten für Breadbin: selbst geschriebene Angaben und Bildschirmfotos zu Spielen für C64, C16/Plus4, VC20 und Amiga, frei unter CC BY-SA 4.0.">
 <style>
   /* Hell: Gehäusefarbe des Brotkastens. Dunkel: Startbildschirm des C64. Keine fremden Schriften oder Dienste. */
   :root {
@@ -58,6 +58,7 @@
   .sub { color: var(--muted); font-size: 14px; }
   .chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
   .chip { background: var(--chip); border-radius: 4px; padding: 1px 6px; font-size: 12px; }
+  .chip.sys { background: var(--accent); color: var(--bg); font-weight: 600; }
   .chip.f { font-family: ui-monospace, Menlo, monospace; }
   .more { display: none; grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 10px; font-size: 15px; }
   .game.open .more { display: block; }
@@ -80,7 +81,7 @@
   <header>
     <div>
       <h1>Breadbin-DB</h1>
-      <p class="lede" data-t="lede">Gemeinschaftsdaten für Breadbin: selbst geschriebene Angaben und Bildschirmfotos zu C64-Spielen.</p>
+      <p class="lede" data-t="lede">Gemeinschaftsdaten für Breadbin: selbst geschriebene Angaben und Bildschirmfotos zu Spielen für C64, C16/Plus4, VC20 und Amiga.</p>
     </div>
     <div class="nav">
       <a class="home" href="https://breadbin.8bitcavern.de/" data-t="home">Breadbin-App herunterladen →</a>
@@ -102,6 +103,7 @@
   <h2 data-t="search">Suchen</h2>
   <div class="search">
     <input type="search" id="q" autocomplete="off" spellcheck="false" placeholder="Titel, Herausgeber, Entwickler, Genre, Jahr …" data-tp="ph">
+    <select id="f-sys" aria-label="System" hidden><option value="" data-t="allsystems">Alle Systeme</option></select>
     <select id="f-format"><option value="" data-t="allformats">Alle Formate</option></select>
     <label><input type="checkbox" id="f-img"> <span data-t="onlyimg">nur mit Bild</span></label>
   </div>
@@ -111,16 +113,16 @@
 
   <footer>
     <div><span data-t="license">Daten und Bilder unter</span> <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" id="lic">CC BY-SA 4.0</a>.
-      <span data-t="dl">Alles auf einmal:</span> <a href="breadbin-db.zip">breadbin-db.zip</a></div>
+      <span data-t="dl">Alles auf einmal:</span> <span id="zips"><a href="breadbin-db.zip">breadbin-db.zip</a></span></div>
     <div><span data-t="app">Lesen und ergänzen mit der Desktop-App Breadbin</span> – <a href="https://breadbin.8bitcavern.de/">breadbin.8bitcavern.de</a> · <a href="https://github.com/sedorrr/breadbin-db">GitHub</a></div>
   </footer>
 </div>
 <script>
 "use strict";
 const EN = {
-  lede: "Community data for Breadbin: self-written details and screenshots of C64 games.",
+  lede: "Community data for Breadbin: self-written details and screenshots of games for the C64, C16/Plus4, VIC-20 and Amiga.",
   games: "Games", files: "Files", withimg: "with picture", stand: "Updated",
-  byformat: "By format", bydecade: "By release year", search: "Search", allformats: "All formats",
+  byformat: "By format", bydecade: "By release year", search: "Search", allformats: "All formats", allsystems: "All systems",
   onlyimg: "picture only", showmore: "Show more", license: "Data and pictures under",
   dl: "Everything at once:", home: "Get the Breadbin app →", app: "Read and extend it with the Breadbin desktop app",
   ph: "Title, publisher, developer, genre, year …", unknown: "unknown",
@@ -167,10 +169,27 @@ function bars(el, rows) {
     `<div class="bar"><span class="mono">${esc(k)}</span><i style="width:${(v / max) * 100}%"></i><span>${nf(v)}</span></div>`).join("");
 }
 
+// Je System eine Liste (spiele.json = C64, spiele-<system>.json); gezeigt wird das gewählte System oder alles.
+const sysOf = () => $("#f-sys").value;
+const sysName = (id) => (id === "vc20" && lang === "en" ? "VIC-20" : (DATA.systems.find((s) => s.id === id) || {}).name || id);
+const games = () => (sysOf() ? DATA.games.filter((e) => e.sys === sysOf()) : DATA.games);
+
+function fillSystems() {
+  const sel = $("#f-sys"), cur = sel.value;
+  sel.hidden = DATA.systems.length < 2;
+  sel.querySelectorAll("option[value]:not([value=''])").forEach((o) => o.remove());
+  sel.insertAdjacentHTML("beforeend", DATA.systems.map((s) => `<option value="${esc(s.id)}">${esc(sysName(s.id))}</option>`).join(""));
+  sel.value = cur;
+  $("#zips").innerHTML = DATA.systems.map((s) => {
+    const f = `breadbin-db${s.id === "c64" ? "" : `-${s.id}`}.zip`;
+    return `<a href="${esc(f)}">${esc(DATA.systems.length < 2 ? f : sysName(s.id))}</a>`;
+  }).join(" · ");
+}
+
 function stats() {
-  const g = DATA.games;
+  const g = games();
   $("#s-games").textContent = nf(g.length);
-  $("#s-files").textContent = nf(DATA.files);
+  $("#s-files").textContent = nf(g.reduce((n, e) => n + e.v.length, 0));
   $("#s-img").textContent = nf(g.filter((e) => e.sstitle || e.ss).length);
   $("#s-date").textContent = new Date(DATA.created * 1000).toLocaleDateString(lang === "en" ? "en-GB" : "de-DE");
   const fmt = {};
@@ -187,8 +206,11 @@ function stats() {
 
 function fillFormats() {
   const sel = $("#f-format");
-  const fmts = [...new Set(DATA.games.flatMap((e) => e.v.map((v) => v.f)))].filter(Boolean).sort();
+  const cur = sel.value;
+  const fmts = [...new Set(games().flatMap((e) => e.v.map((v) => v.f)))].filter(Boolean).sort();
+  sel.querySelectorAll("option:not([data-t])").forEach((o) => o.remove());
   sel.insertAdjacentHTML("beforeend", fmts.map((f) => `<option>${esc(f)}</option>`).join(""));
+  sel.value = fmts.includes(cur) ? cur : "";
 }
 
 const hay = (e) => (e._h ??= [e.t, e.p, e.d, e.y, ...(e.g || []), ...(e.g || []).map((g) => g.split(" / ").map((p) => GENRE_EN[p] ?? p).join(" / ")), ...e.v.map((v) => v.n)].join(" ").toLowerCase());
@@ -196,11 +218,12 @@ const hay = (e) => (e._h ??= [e.t, e.p, e.d, e.y, ...(e.g || []), ...(e.g || [])
 function search() {
   const words = $("#q").value.toLowerCase().split(/\s+/).filter(Boolean);
   const f = $("#f-format").value, img = $("#f-img").checked;
-  hits = DATA.games.filter((e) => words.every((w) => hay(e).includes(w))
+  const all = games();
+  hits = all.filter((e) => words.every((w) => hay(e).includes(w))
     && (!f || e.v.some((v) => v.f === f)) && (!img || e.sstitle || e.ss));
   shown = 0;
   $("#list").innerHTML = "";
-  $("#count").textContent = hits.length === DATA.games.length ? T("n")(nf(hits.length)) : T("n")(nf(hits.length), nf(DATA.games.length));
+  $("#count").textContent = hits.length === all.length ? T("n")(nf(hits.length)) : T("n")(nf(hits.length), nf(all.length));
   more();
   try { history.replaceState(null, "", $("#q").value ? `#${encodeURIComponent($("#q").value)}` : location.pathname); } catch { /* egal */ }
 }
@@ -225,7 +248,7 @@ function card(e) {
     <div class="info">
       <div class="title">${esc(e.t)}</div>
       <div class="sub">${sub}</div>
-      <div class="chips">${fmts.map((f) => `<span class="chip f">${esc(f)}</span>`).join("")}${(e.g || []).map((g) => `<span class="chip">${esc(tg(g))}</span>`).join("")}</div>
+      <div class="chips">${DATA.systems.length > 1 ? `<span class="chip sys">${esc(sysName(e.sys))}</span>` : ""}${fmts.map((f) => `<span class="chip f">${esc(f)}</span>`).join("")}${(e.g || []).map((g) => `<span class="chip">${esc(tg(g))}</span>`).join("")}</div>
     </div>
     <div class="more">
       ${e.sstitle && e.ss ? `<div class="shots2"><img loading="lazy" alt="" src="${esc(e.sstitle)}"><img loading="lazy" alt="" src="${esc(e.ss)}"></div>` : ""}
@@ -249,19 +272,30 @@ $("#list").addEventListener("keydown", (ev) => { if ((ev.key === "Enter" || ev.k
 $("#more").addEventListener("click", more);
 let timer;
 $("#q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(search, 120); });
+$("#f-sys").addEventListener("change", () => { stats(); fillFormats(); search(); });
 $("#f-format").addEventListener("change", search);
 $("#f-img").addEventListener("change", search);
 $("#lang").addEventListener("click", () => {
   lang = lang === "en" ? "de" : "en";
   try { localStorage.setItem("lang", lang); } catch { /* egal */ }
-  applyLang(); if (DATA) { stats(); search(); }
+  applyLang(); if (DATA) { fillSystems(); stats(); search(); }
 });
 
 applyLang();
-fetch("spiele.json", { cache: "no-cache" }).then((r) => r.json()).then((d) => {
+const laden = (f) => fetch(f, { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(`${f}: ${r.status}`); return r.json(); });
+laden("spiele.json").then(async (d) => {
+  d.systems = d.systems || [{ id: "c64", name: "C64" }];
+  // Fehlt die Liste eines Systems (Spiegel gerade beim Hochladen), bleibt nur dieses System weg.
+  const rest = await Promise.all(d.systems.filter((s) => s.id !== "c64").map((s) =>
+    laden(`spiele-${s.id}.json`).then((x) => ({ id: s.id, games: x.games }), () => null)));
+  d.games.forEach((e) => { e.sys = "c64"; });
+  const da = rest.filter(Boolean);
+  d.systems = d.systems.filter((s) => s.id === "c64" || da.some((x) => x.id === s.id));
+  da.forEach((x) => x.games.forEach((e) => { e.sys = x.id; d.games.push(e); }));
+  d.games.sort((a, b) => a.t.localeCompare(b.t, "de"));
   DATA = d;
   if (location.hash.length > 1) $("#q").value = decodeURIComponent(location.hash.slice(1));
-  stats(); fillFormats(); search();
+  fillSystems(); stats(); fillFormats(); search();
 }).catch((e) => { $("#count").textContent = String(e); });
 </script>
 </body>

@@ -7,7 +7,8 @@ declare(strict_types=1);
 const VG_FELDER = [
     'title' => 'Titel', 'year' => 'Jahr', 'publisher' => 'Herausgeber', 'developer' => 'Entwickler',
     'genres' => 'Genres', 'players' => 'Spieler', 'text_de' => 'Beschreibung (DE)', 'text_en' => 'Beschreibung (EN)',
-    'screenscraper_id' => 'ScreenScraper-Nr.', 'kind' => 'Art', 'group' => 'Gruppe', 'party' => 'Party', 'place' => 'Platz', 'platform' => 'Plattform', 'requires' => 'Benötigt',
+    'screenscraper_id' => 'ScreenScraper-Nr.', 'kind' => 'Art', 'group' => 'Gruppe', 'party' => 'Party', 'place' => 'Platz', 'platform' => 'System', 'model' => 'Modell',
+    'requires' => 'Benötigt',
 ];
 const VG_BILDARTEN = ['sstitle' => 'Titelbild', 'ss' => 'Spielszene', 'ss2' => 'Spielszene 2', 'ss3' => 'Spielszene 3',
     'ss4' => 'Spielszene 4', 'box-2D' => 'Verpackung'];
@@ -20,8 +21,25 @@ function stand_pfad(array $c): string
 }
 
 /**
- * Spiele des Stands: [sha1 => Spiel-Array] oder null, wenn der Stand nicht lesbar ist.
- * Zwischengespeichert in daten/stand-cache.json, solange sich das ZIP nicht ändert.
+ * Alle Dateien des Stands: die C64-Datei und daneben je weiterem System `breadbin-db-<system>.zip`, soweit vorhanden
+ * (tools/paket.py). Die C64-Datei steht immer in der Liste, auch wenn sie fehlt.
+ */
+function stand_pfade(array $c): array
+{
+    $c64 = stand_pfad($c);
+    $aus = [$c64];
+    foreach (array_diff(array_keys(BB_SYSTEME), ['c64']) as $s) {
+        $p = preg_replace('/\.zip$/', "-$s.zip", $c64);
+        if ($p !== $c64 && is_file($p)) {
+            $aus[] = $p;
+        }
+    }
+    return $aus;
+}
+
+/**
+ * Spiele des Stands (alle Systeme): [sha1 => Spiel-Array] oder null, wenn der Stand nicht lesbar ist.
+ * Zwischengespeichert in daten/stand-cache.json, solange sich die ZIP-Dateien nicht ändern.
  */
 function stand_spiele(array $c): ?array
 {
@@ -33,7 +51,8 @@ function stand_spiele(array $c): ?array
     if (!is_file($pfad)) {
         return $spiele = null;
     }
-    $schluessel = filemtime($pfad) . '-' . filesize($pfad);
+    $pfade = stand_pfade($c);
+    $schluessel = implode('|', array_map(fn($p) => basename($p) . '-' . filemtime($p) . '-' . filesize($p), $pfade));
     $cache = $c['daten_dir'] . '/stand-cache.json';
     if (is_file($cache)) {
         $d = json_decode((string)file_get_contents($cache), true);
@@ -41,21 +60,24 @@ function stand_spiele(array $c): ?array
             return $spiele = $d['spiele'];
         }
     }
-    $zip = new ZipArchive();
-    if ($zip->open($pfad, ZipArchive::RDONLY) !== true) {
-        return $spiele = null;
-    }
     $spiele = [];
-    for ($i = 0; $i < $zip->numFiles; $i++) {
-        $name = (string)$zip->getNameIndex($i);
-        if (preg_match('#(?:^|/)games/[0-9a-f]{2}/([0-9a-f]{40})\.json$#', $name, $t)) {
-            $g = json_decode((string)$zip->getFromIndex($i), true);
-            if (is_array($g)) {
-                $spiele[$t[1]] = $g;
+    foreach ($pfade as $p) {
+        $zip = new ZipArchive();
+        // Auch eine kaputte Zusatzdatei heißt „nicht lesbar“: sonst gälten deren Spiele als neu.
+        if ($zip->open($p, ZipArchive::RDONLY) !== true) {
+            return $spiele = null;
+        }
+        for ($i = 0; $i < $zip->numFiles; $i++) {
+            $name = (string)$zip->getNameIndex($i);
+            if (preg_match('#(?:^|/)games/[0-9a-f]{2}/([0-9a-f]{40})\.json$#', $name, $t)) {
+                $g = json_decode((string)$zip->getFromIndex($i), true);
+                if (is_array($g)) {
+                    $spiele[$t[1]] = $g;
+                }
             }
         }
+        $zip->close();
     }
-    $zip->close();
     @file_put_contents($cache, json_encode(['schluessel' => $schluessel, 'spiele' => $spiele], JSON_UNESCAPED_UNICODE));
     return $spiele;
 }
@@ -93,15 +115,24 @@ function vg_wert(array $g, string $feld): string
         return str_replace("\r", '', texte($g)[$feld === 'text_de' ? 0 : 1]);
     }
     $v = $g[$feld] ?? '';
+    if ($feld === 'platform' && bb_system($g) === 'c64') {
+        return ''; // „c64“ und fehlend sind dasselbe
+    }
     if (is_array($v)) {
         $v = implode(', ', $v);
     }
     return trim(str_replace("\r", '', (string)$v));
 }
 
-/** Feldwert für die Anzeige: Zusatzhardware mit den Bezeichnungen der App, sonst wie vg_wert(). */
+/** Feldwert für die Anzeige: System, Modell und Zusatzhardware mit den Bezeichnungen der App, sonst wie vg_wert(). */
 function vg_anzeige(string $feld, string $wert): string
 {
+    if ($feld === 'platform') {
+        return BB_SYSTEME[$wert === '' ? 'c64' : $wert]['name'] ?? $wert;
+    }
+    if ($feld === 'model') {
+        return array_merge(...array_values(array_map(fn($s) => $s['modelle'], BB_SYSTEME)))[$wert] ?? $wert;
+    }
     if ($feld !== 'requires' || $wert === '') {
         return $wert;
     }
@@ -163,17 +194,22 @@ function stand_bild(array $c, string $bild): ?string
     if (!preg_match('#^images/[0-9a-f]{2}/[0-9a-f]{40}\.(png|jpg|gif|webp)$#', $bild)) {
         return null;
     }
-    $zip = new ZipArchive();
-    if ($zip->open(stand_pfad($c), ZipArchive::RDONLY) !== true) {
-        return null;
-    }
-    $daten = null;
-    for ($i = 0; $i < $zip->numFiles && $daten === null; $i++) {
-        $n = (string)$zip->getNameIndex($i);
-        if ($n === $bild || str_ends_with($n, '/' . $bild)) {
-            $daten = (string)$zip->getFromIndex($i);
+    foreach (stand_pfade($c) as $pfad) {
+        $zip = new ZipArchive();
+        if ($zip->open($pfad, ZipArchive::RDONLY) !== true) {
+            continue;
+        }
+        $daten = null;
+        for ($i = 0; $i < $zip->numFiles && $daten === null; $i++) {
+            $n = (string)$zip->getNameIndex($i);
+            if ($n === $bild || str_ends_with($n, '/' . $bild)) {
+                $daten = (string)$zip->getFromIndex($i);
+            }
+        }
+        $zip->close();
+        if ($daten !== null) {
+            return $daten;
         }
     }
-    $zip->close();
-    return $daten;
+    return null;
 }

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Baut die öffentliche Übersichtsseite der Gemeinschaftsdaten: dist/seite/index.html + spiele.json.
+"""Baut die öffentliche Übersichtsseite der Gemeinschaftsdaten: dist/seite/index.html + spiele.json (nur C64, liest
+auch die Programm-Webseite) und je weiterem System spiele-<system>.json.
 
 Die Seite zeigt eine Statistik und eine Suche; sie lädt nur Dateien vom eigenen Webspace (keine fremden Schriften,
 keine Zähler). Bilder liegen daneben im Ordner images/ (lädt der Spiegel hoch).
@@ -8,6 +9,9 @@ Builds the public overview page of the community data: dist/seite/index.html + s
 no third-party requests). Images sit next to it in images/ (uploaded by the mirror workflow).
 """
 import json, os, re, shutil, sys, time
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from plattformen import SYSTEME, anhang, system  # noqa: E402
 
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), ".."))
 OUT = os.path.join(ROOT, "dist", "seite")
@@ -20,14 +24,15 @@ def key(title):
 
 
 def main():
-    groups = {}
-    files = 0
+    alle = {s: {} for s in SYSTEME}
+    files = {s: 0 for s in SYSTEME}
     for dirpath, _, names in os.walk(os.path.join(ROOT, "games")):
         for n in sorted(names):
             if not n.endswith(".json"):
                 continue
             g = json.load(open(os.path.join(dirpath, n), encoding="utf-8"))
-            files += 1
+            files[system(g)] += 1
+            groups = alle[system(g)]
             k = key(g.get("title") or g["sha1"])
             e = groups.setdefault(k, {"t": g.get("title") or "?", "v": []})
             for src, dst in (("year", "y"), ("publisher", "p"), ("developer", "d"), ("players", "pl")):
@@ -57,15 +62,20 @@ def main():
                     e["c"] = [c["date"], c["by"]]
             e["v"].append({"f": g.get("format", ""), "n": (g.get("files") or [""])[0], "h": g["sha1"],
                            "z": g.get("size", 0)})
-    games = sorted(groups.values(), key=lambda e: e["t"].lower())
     manifest = json.load(open(os.path.join(ROOT, "breadbin-share.json"), encoding="utf-8"))
-    data = {"created": int(time.time()), "license": manifest.get("license", "CC-BY-SA-4.0"),
-            "files": files, "games": games}
-    os.makedirs(OUT, exist_ok=True)
-    with open(os.path.join(OUT, "spiele.json"), "w", encoding="utf-8") as f:
-        json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
+    shutil.rmtree(OUT, ignore_errors=True)
+    os.makedirs(OUT)
+    jetzt = int(time.time())
+    systeme = [s for s in SYSTEME if files[s] or s == "c64"]
+    for s in systeme:
+        games = sorted(alle[s].values(), key=lambda e: e["t"].lower())
+        data = {"created": jetzt, "license": manifest.get("license", "CC-BY-SA-4.0"), "files": files[s], "games": games}
+        if s == "c64":  # welche Listen es noch gibt, und die Namen dazu
+            data["systems"] = [{"id": x, "name": SYSTEME[x]["name"]} for x in systeme]
+        with open(os.path.join(OUT, f"spiele{anhang(s)}.json"), "w", encoding="utf-8") as f:
+            json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
+        print(f"{SYSTEME[s]['name']}: {len(games)} Spiele, {files[s]} Dateien / games, files")
     shutil.copy(os.path.join(ROOT, "tools", "seite", "index.html"), os.path.join(OUT, "index.html"))
-    print(f"{OUT}: {len(games)} Spiele, {files} Dateien / games, files")
 
 
 if __name__ == "__main__":

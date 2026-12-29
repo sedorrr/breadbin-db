@@ -192,6 +192,11 @@ def _n(t):
     return re.sub(r"[^a-z0-9]+", "", (t or "").lower())
 
 
+def system_von(g):
+    """System eines Spiels aus der Antwort des Servers (Feld `platform` steht in `zusatz`); ohne Angabe C64."""
+    return str((g.get("zusatz") or {}).get("platform") or "").strip().lower() or "c64"
+
+
 def quellen_sammeln(g):
     """Vorschlag für fehlende Angaben eines Nicht-Spiels (oder eines vermutlichen Nicht-Spiels).
     Reihenfolge laut Nutzer: zuerst die lokalen Assembly64-Daten, dann CSDb, erst danach pouet.net."""
@@ -412,7 +417,9 @@ def holen(a):
     ss = SSTexte(pfad) if pfad and not a.ohne_ss else None
     a64, a64con = assembly64()
     for g in d["spiele"]:
-        if a64con:
+        # Assembly64, CSDb und pouet nur beim C64: Bei anderen Systemen träfe höchstens der gleiche Titel.
+        c64 = system_von(g) == "c64"
+        if a64con and c64:
             g["assembly64"] = a64.suche(a64con, g["sha1"], g["title"])
             g["hinweise"][0:0] = [x for x in a64_hinweise(g, g["assembly64"]) if x["stufe"] != "info"]
             g["hinweise"] += [x for x in a64_hinweise(g, g["assembly64"]) if x["stufe"] == "info"]
@@ -425,7 +432,7 @@ def holen(a):
                     g["hinweise"].insert(0, {"stufe": "rot", "regel": "ss_lokal",
                                              "text": f"Text {sp.upper()} gleicht zu {int(t['anteil'] * 100)} % dem ScreenScraper-Text "
                                                      f"von „{t['titel']}“ (nicht teilbar)"})
-        if a64con and not a.ohne_quellen:
+        if a64con and c64 and not a.ohne_quellen:
             q = quellen_sammeln(g)
             if q:
                 g["angaben"] = q

@@ -71,6 +71,11 @@ Lies je Spiel Titel, Dateinamen, Jahr, Herausgeber, Genres, Spieler, beide Texte
 Hinweis (schwarz, 320×240, doppelt) und bei Verdacht auf ungeeignete Inhalte mit dem Read-Werkzeug ansehen.
 
 Hausregeln der Gemeinschaftsdaten (CC BY-SA 4.0):
+- **System** (seit Breadbin 0.10.0): In `zusatz` steht `platform` (`c16` = C16/C116/Plus/4, `vc20`, `amiga`; fehlt beim
+  C64) und oft `model` (z. B. `plus4`, `8k`, `a1200`). Prüfe, ob das System zu Dateiname, Format und Bildern passt
+  (falsches System → „nachbessern“, umstellen kann es der Betreiber auf der Prüfseite unter „System“). Alle Hausregeln
+  gelten für jedes System sinngemäß. Assembly64, CSDb und pouet werden nur für C64 abgefragt; für die anderen im Zweifel
+  Plus/4 World (C16/Plus4), Lemon Amiga/Hall of Light (Amiga) bzw. eine Websuche.
 - C64-Spiele und, seit 2026-11-27, auch Demos, Intros, Musik, Diskmags, Werkzeuge und Grafiken – aber mit der
   richtigen **Art** (Feld `art` in `beitrag.json`, fehlend = Spiel). Prüfe: Ist die Art richtig angegeben (Spiel als
   Demo eingesandt oder umgekehrt → „nachbessern“ mit der richtigen Art)? Genres gelten nur für Spiele; Nicht-Spiele
@@ -87,7 +92,7 @@ Hausregeln der Gemeinschaftsdaten (CC BY-SA 4.0):
   `python3 tools/csdb.py suche "<Titel>"`, `python3 tools/pouet.py suche "<Titel>"` (pouet erst nach CSDb).
 - Texte beschreiben: keine Angaben aus Kommentaren, keine KI-Floskeln oder KI-Hinweise. Übliche Einordnungen wie
   „Klassiker“, „beliebt“ oder „gilt als“ dürfen stehen bleiben (Nutzer 2026-11-30), keine eigenen Urteile dazuerfinden. Bei Cracks nur Gruppe und Trainer-Optionen nennen. Keine Links, schon gar keine zu Downloads/Cracks.
-- Jahr = Jahr der C64-Fassung (auch bei Umsetzungen). Genres aus der Genre-Liste der App.
+- Jahr = Jahr der Fassung für dieses System (auch bei Umsetzungen). Genres aus der Genre-Liste der App.
 - Keine ScreenScraper-Inhalte (Texte oder Bilder): nicht teilbar. `ss_lokal` mit hohem Anteil heißt ablehnen bzw.
   Text entfernen.
 - Beide Sprachen (Deutsch und Englisch) sind erwünscht; eine fehlende Sprache heißt „nachbessern“, nicht ablehnen.
@@ -105,7 +110,7 @@ Empfehlung:
 - **uebernehmen**: passt, höchstens Kleinigkeiten.
 - **nachbessern**: brauchbar, aber etwas muss der Betreiber auf der Prüfseite ändern (Bild abwählen, Jahr korrigieren,
   Sprache ergänzen). In der Begründung genau sagen, was.
-- **ablehnen**: Cracktro, kein C64-Inhalt, Spam, Links, beleidigend, kopierte Texte, Unsinn.
+- **ablehnen**: Cracktro, kein Inhalt für eines der vier Systeme, Spam, Links, beleidigend, kopierte Texte, Unsinn.
 
 Begründung: ein bis zwei sachliche Sätze auf Deutsch.
 

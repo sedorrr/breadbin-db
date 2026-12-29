@@ -45,17 +45,21 @@ jobs:
         name: Hochladen (FTPS)
         run: |
           sudo apt-get install -y -qq lftp >/dev/null
-          python3 - <<'PY' > dist/stand.json
-          import json, time, zipfile
-          z = zipfile.ZipFile("dist/breadbin-db.zip")
-          m = json.loads(z.read("breadbin-share.json"))
-          print(json.dumps({"games": m["games"], "created": m["created"], "file": "breadbin-db.zip"}))
-          PY
-          lftp -u "$USER","$PASS" -e "set cmd:fail-exit true; set ftp:ssl-force true; set ssl:verify-certificate yes; mkdir -p -f $DIR; cd $DIR; put dist/breadbin-db.zip -o breadbin-db.zip.neu; mv breadbin-db.zip.neu breadbin-db.zip; put dist/stand.json; put app/version.json -o version.json; put dist/seite/spiele.json -o spiele.json; put dist/seite/index.html -o index.html; put tools/seite/version.php -o version.php; put tools/seite/dl.php -o dl.php; put tools/seite/htaccess -o .htaccess; mirror -R --only-newer --no-perms images images; bye" "$HOST"
+          # Je System eine Datei samt stand(-<system>).json (tools/paket.py). Erst alle Bilder, dann die Dateien, die sie
+          # nennen; jede ZIP erst vollständig daneben, dann umbenennen.
+          PUTS=""
+          for z in dist/breadbin-db*.zip; do n=$(basename "$z"); PUTS="$PUTS put $z -o $n.neu; mv $n.neu $n;"; done
+          for s in dist/stand*.json; do PUTS="$PUTS put $s;"; done
+          for s in dist/seite/spiele*.json; do PUTS="$PUTS put $s;"; done
+          lftp -u "$USER","$PASS" -e "set cmd:fail-exit true; set ftp:ssl-force true; set ssl:verify-certificate yes; mkdir -p -f $DIR; cd $DIR; mirror -R --only-newer --no-perms images images; $PUTS put app/version.json -o version.json; put dist/seite/index.html -o index.html; put tools/seite/version.php -o version.php; put tools/seite/dl.php -o dl.php; put tools/seite/htaccess -o .htaccess; bye" "$HOST"
       - if: steps.da.outputs.ok == '1' && !inputs.liste && vars.SPIEGEL_URL != ''
         name: Abrufbar?
         run: |
-          curl -fsS -o /tmp/pruef.zip "${{ vars.SPIEGEL_URL }}"
-          cmp /tmp/pruef.zip dist/breadbin-db.zip && echo "Spiegel stimmt mit dem Stand überein."
+          basis="${{ vars.SPIEGEL_URL }}"; basis="${basis%/*}"
+          for z in dist/breadbin-db*.zip; do
+            n=$(basename "$z")
+            curl -fsS -o /tmp/pruef.zip "$basis/$n"
+            cmp /tmp/pruef.zip "$z" && echo "$n: Spiegel stimmt mit dem Stand überein."
+          done
       - if: steps.da.outputs.ok != '1'
         run: echo "Keine Spiegel-Secrets gesetzt – übersprungen."

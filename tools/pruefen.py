@@ -7,6 +7,9 @@ Checks the Breadbin community database; exits with 1 and lists every problem.
 """
 import hashlib, json, os, re, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from plattformen import SYSTEME, system  # noqa: E402
+
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), "..")
 HEX = re.compile(r"^[0-9a-f]+$")
 KINDS = {"sstitle", "ss", "box-2D"}
@@ -20,10 +23,7 @@ DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 # Felder einer Spieldatei (wie SharedGame in der App); alles andere zeigt die Prüfseite nicht und gehört nicht hinein.
 GAME_KEYS = {"version", "sha1", "md5", "crc32", "size", "format", "files", "screenscraper_id", "title", "year", "publisher",
              "developer", "genres", "players", "synopsis", "texts", "images", "more_images", "history", "kind", "group",
-             "party", "place", "platform", "requires"}
-# Freigeschaltete Plattformen (Feld platform, fehlt beim C64). Vorbereitet seit Breadbin 0.9.9; weitere erst, wenn die
-# App sie kennt und sie eine eigene Datei (breadbin-db-<plattform>.zip) bekommen.
-PLATFORMS = {"c64"}
+             "party", "place", "platform", "model", "requires"}
 # Zusatzhardware (Feld requires, fehlt, wenn keine nötig ist; seit Breadbin 0.9.10). Die App überliest unbekannte Werte,
 # hier sind nur diese erlaubt.
 REQUIRES = ["ultimate", "ultimate_audio", "upic", "reu", "reu16m"]
@@ -53,6 +53,7 @@ def check_history(rel, hist):
         bad(rel, "history beginnt mit added / history starts with added")
 
 problems = []
+zahl = {s: 0 for s in SYSTEME}  # Spieldateien je System
 
 
 def bad(where, what):
@@ -134,14 +135,17 @@ def check_games():
                 bad(rel, "files muss eine Liste sein / must be a list")
             if "history" in g:
                 check_history(rel, g["history"])
-            if "platform" in g and g["platform"] not in PLATFORMS:
-                bad(rel, f"Plattform {g['platform']!r} noch nicht freigeschaltet (nur c64, Feld bei C64 weglassen) "
-                         "/ platform not enabled yet")
+            # System (seit Breadbin 0.10.0; Feld beim C64 weglassen) und Modell dieses Systems
+            if "platform" in g and g["platform"] not in SYSTEME:
+                bad(rel, f"unbekanntes System {g['platform']!r} (erlaubt: {', '.join(SYSTEME)}) / unknown platform")
+            elif "model" in g and g["model"] not in SYSTEME[system(g)]["modelle"]:
+                bad(rel, f"Modell {g['model']!r} gibt es beim System {system(g)} nicht / unknown model for this platform")
             if "requires" in g:
                 r = g["requires"]
                 if not (isinstance(r, list) and r and all(x in REQUIRES for x in r) and len(set(r)) == len(r)):
                     bad(rel, f"requires: Liste aus {', '.join(REQUIRES)}, ohne Doppelte, leer weglassen "
                              "/ list of known values")
+            zahl[system(g)] = zahl.get(system(g), 0) + 1
             sid = g.get("screenscraper_id", "")
             if sid and not (isinstance(sid, str) and sid.isdigit()):
                 bad(rel, "screenscraper_id nur Ziffern / digits only")
@@ -202,7 +206,8 @@ def main():
         for p in problems:
             print("  -", p)
         sys.exit(1)
-    print(f"OK: {count} Spiele / games, {len(used)} Bilder / pictures")
+    je = ", ".join(f"{SYSTEME[s]['name']} {n}" for s, n in zahl.items() if n)
+    print(f"OK: {count} Spiele / games ({je}), {len(used)} Bilder / pictures")
 
 
 if __name__ == "__main__":

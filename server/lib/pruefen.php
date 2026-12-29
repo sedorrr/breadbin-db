@@ -6,8 +6,36 @@ declare(strict_types=1);
 const BB_KINDS = ['sstitle', 'ss', 'box-2D'];
 // Weitere Spielszenen (ab Breadbin 0.9.4) stehen im eigenen Feld more_images – ältere Fassungen überlesen es.
 const BB_EXTRA_KINDS = ['ss2', 'ss3', 'ss4'];
-// Freigeschaltete Plattformen (Feld platform, fehlt beim C64; vorbereitet seit Breadbin 0.9.9).
-const BB_PLATFORMS = ['c64'];
+// Systeme (Feld platform, fehlt beim C64) und ihre Modelle (Feld model, fehlt ohne Angabe), seit Breadbin 0.10.0.
+// Gleiche Werte wie tools/plattformen.py und PLATFORMS in der App; `ab` = frühestes plausibles Jahr einer Veröffentlichung.
+const BB_SYSTEME = [
+    'c64' => ['name' => 'C64', 'ab' => 1982, 'modelle' => []],
+    'c16' => ['name' => 'C16/Plus4', 'ab' => 1984, 'modelle' => ['plus4' => 'Plus/4', 'c16' => 'C16']],
+    'vc20' => ['name' => 'VC20', 'ab' => 1980, 'modelle' => ['none' => '5K', '3k' => '+3K', '8k' => '+8K', '16k' => '+16K',
+        '24k' => '+24K', '32k' => '+32K', '35k' => '+35K', 'b5' => '+8K ($A000)']],
+    'amiga' => ['name' => 'Amiga', 'ab' => 1985, 'modelle' => ['a500' => 'Amiga 500', 'a500plus' => 'Amiga 500 Plus',
+        'a600' => 'Amiga 600', 'a1000' => 'Amiga 1000', 'a1200' => 'Amiga 1200', 'a2000' => 'Amiga 2000',
+        'a4000' => 'Amiga 4000', 'cd32' => 'Amiga CD32']],
+];
+
+/** System eines Spiels; ohne Angabe C64. */
+function bb_system(array $g): string
+{
+    $s = $g['platform'] ?? '';
+    $s = is_string($s) ? strtolower(trim($s)) : '';
+    return $s === '' ? 'c64' : $s;
+}
+
+/** Name des Systems samt Modell zur Anzeige, etwa „VC20 +8K“. */
+function bb_system_name(array $g): string
+{
+    $s = BB_SYSTEME[bb_system($g)] ?? null;
+    if ($s === null) {
+        return bb_system($g);
+    }
+    $m = $s['modelle'][is_string($g['model'] ?? null) ? $g['model'] : ''] ?? '';
+    return $m === '' ? $s['name'] : (str_starts_with($m, $s['name']) ? $m : $s['name'] . ' ' . $m);
+}
 // Zusatzhardware (Feld requires, fehlt, wenn keine nötig ist; seit Breadbin 0.9.10).
 const BB_REQUIRES = ['ultimate', 'ultimate_audio', 'upic', 'reu', 'reu16m'];
 // Bezeichnungen wie in der App (REQ_NAMES in ui/app.js)
@@ -167,8 +195,11 @@ function pruefe_spiel(string $rel, array $g, string $sha1Pfad): array
     if (isset($g['genres']) && (!is_array($g['genres']) || array_filter($g['genres'], fn($x) => !is_string($x)))) {
         $p[] = "$rel: genres muss eine Liste von Texten sein / must be a list of strings";
     }
-    if (array_key_exists('platform', $g) && !in_array($g['platform'], BB_PLATFORMS, true)) {
-        $p[] = "$rel: Plattform noch nicht freigeschaltet (nur c64) / platform not enabled yet";
+    if (array_key_exists('platform', $g) && !(is_string($g['platform']) && isset(BB_SYSTEME[$g['platform']]))) {
+        $p[] = "$rel: unbekanntes System (erlaubt: " . implode(', ', array_keys(BB_SYSTEME)) . ') / unknown platform';
+    } elseif (array_key_exists('model', $g)
+        && !(is_string($g['model']) && isset(BB_SYSTEME[bb_system($g)]['modelle'][$g['model']]))) {
+        $p[] = "$rel: Modell gibt es bei diesem System nicht / unknown model for this platform";
     }
     if (array_key_exists('requires', $g)) {
         $r = $g['requires'];

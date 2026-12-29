@@ -16,6 +16,9 @@ rolled back if tools/pruefen.py fails; with --push, contributions are marked as 
 """
 import argparse, hashlib, io, json, os, re, subprocess, sys, urllib.request, zipfile
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from plattformen import SYSTEME, system  # noqa: E402
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 GAME = re.compile(r"^games/([0-9a-f]{2})/([0-9a-f]{40})\.json$")
 IMAGE = re.compile(r"^images/([0-9a-f]{2})/([0-9a-f]{40})\.(png|jpg|gif|webp)$")
@@ -65,12 +68,12 @@ def ohne_herkunft(g):
 # hängt). Gleiche Regeln wie mit_bestand() in server/lib/beitrag.php; `_ersetzen` (vom Server) nennt die Felder, bei
 # denen die eingereichte Angabe gelten soll.
 VG_FELDER = ["title", "year", "publisher", "developer", "genres", "players", "text_de", "text_en", "screenscraper_id",
-             "kind", "group", "party", "place", "platform", "requires"]
+             "kind", "group", "party", "place", "platform", "model", "requires"]
 BILDARTEN = {"images": ["sstitle", "ss", "box-2D"], "more_images": ["ss2", "ss3", "ss4"]}
 DATEI_FELDER = ["md5", "crc32", "size", "format"]
 SPIEL_FELDER = {"version", "sha1", "md5", "crc32", "size", "format", "files", "screenscraper_id", "title", "year",
                 "publisher", "developer", "genres", "players", "synopsis", "texts", "images", "more_images", "history",
-                "kind", "group", "party", "place", "platform", "requires", "edited_by"}
+                "kind", "group", "party", "place", "platform", "model", "requires", "edited_by"}
 
 
 def texte(g):
@@ -119,7 +122,28 @@ def bestandswert(alt, f):
         return str(b.get(f[5:]) or "")
     if f == "kind":
         return art(alt)
+    if f == "platform":
+        return system(alt)
     return wert(alt, f)
+
+
+def setze_system(g, von):
+    """System und Modell von `von` nach `g` übernehmen; beim C64 fehlen beide Felder."""
+    for f in ("platform", "model"):
+        g.pop(f, None)
+        if von.get(f):
+            g[f] = von[f]
+    return g
+
+
+def system_aufraeumen(g):
+    """C64 ohne Feld `platform`, Modell nur, wenn es das beim System gibt."""
+    s = system(g)
+    if s == "c64":
+        g.pop("platform", None)
+    if g.get("model") not in SYSTEME.get(s, {"modelle": []})["modelle"]:
+        g.pop("model", None)
+    return g
 
 
 def bestand_bleibt(g, alt, ersetzen, gesehen=None):
@@ -147,11 +171,18 @@ def bestand_bleibt(g, alt, ersetzen, gesehen=None):
         g.pop("kind", None)
         if art(alt) != "game":
             g["kind"] = alt["kind"]
+    # System wie die Art: Fehlt es, ist es der C64 – kein leeres Feld, das ein Beitrag still füllen dürfte. Bleibt das
+    # System des Bestands, gehört auch dessen Modell dazu; gilt das eingereichte, gilt das alte Modell nicht mehr.
+    anderes_system = system(alt) != system(g)
+    if anderes_system and "platform" not in ersetzen:
+        setze_system(g, alt)
     de, en = texte(g)
     neu_texte = False
     for f in VG_FELDER:
         a = wert(alt, f)
-        if f == "kind" or a == "" or a == wert(g, f) or f in ersetzen:
+        if f in ("kind", "platform") or (f == "model" and anderes_system):
+            continue
+        if a == "" or a == wert(g, f) or f in ersetzen:
             continue
         if f == "text_de":
             de, neu_texte = a, True
@@ -173,7 +204,7 @@ def bestand_bleibt(g, alt, ersetzen, gesehen=None):
     if art(g) != "game":
         g.pop("genres", None)
         g.pop("players", None)
-    return g
+    return system_aufraeumen(g)
 
 
 def json_text(g):

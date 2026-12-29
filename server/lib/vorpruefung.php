@@ -429,7 +429,8 @@ function vp_index(?array $stand): array
     $idx = ['titel' => [], 'text' => [], 'bild' => []];
     foreach ($stand ?? [] as $sha1 => $g) {
         $t = vp_titel((string)($g['title'] ?? ''));
-        $idx['titel'][$t][] = ['sha1' => $sha1, 'year' => (string)($g['year'] ?? ''), 'title' => (string)($g['title'] ?? '')];
+        $idx['titel'][$t][] = ['sha1' => $sha1, 'year' => (string)($g['year'] ?? ''), 'title' => (string)($g['title'] ?? ''),
+            'system' => bb_system($g)];
         foreach (texte($g) as $tx) {
             $n = vp_norm($tx);
             if (strlen($n) >= 120) {
@@ -510,8 +511,8 @@ function vorpruefe_spiel(array $g, string $sha1, ?array $stand, array $bildInfo,
         vp_hinweis($h, 'gelb', 'jahr', 'Jahr fehlt');
     } elseif (!preg_match('/^(19|20)\d\d$/', $jahr)) {
         vp_hinweis($h, 'gelb', 'jahr', "Jahr „{$jahr}“ ist keine Jahreszahl");
-    } elseif ((int)$jahr < 1982) {
-        vp_hinweis($h, 'gelb', 'jahr', "Jahr $jahr liegt vor dem C64 (1982) – Jahr der C64-Fassung?");
+    } elseif ((int)$jahr < ($sys = BB_SYSTEME[bb_system($g)] ?? BB_SYSTEME['c64'])['ab']) {
+        vp_hinweis($h, 'gelb', 'jahr', "Jahr $jahr liegt vor dem {$sys['name']} ({$sys['ab']}) – Jahr der {$sys['name']}-Fassung?");
     } elseif ((int)$jahr > $heute + 1) {
         vp_hinweis($h, 'rot', 'jahr', "Jahr $jahr liegt in der Zukunft");
     }
@@ -544,7 +545,7 @@ function vorpruefe_spiel(array $g, string $sha1, ?array $stand, array $bildInfo,
     // 5. Dubletten und Abgleich mit dem Bestand
     $idx = vp_index($stand);
     $tn = vp_titel($titel);
-    $gleiche = array_filter($idx['titel'][$tn] ?? [], fn($x) => $x['sha1'] !== $sha1);
+    $gleiche = array_filter($idx['titel'][$tn] ?? [], fn($x) => $x['sha1'] !== $sha1 && $x['system'] === bb_system($g));
     if ($gleiche) {
         $jahre = array_values(array_unique(array_filter(array_column($gleiche, 'year'))));
         vp_hinweis($h, 'info', 'bestand', 'Titel steht schon ' . count($gleiche) . '× im Bestand (andere Fassungen)'

@@ -106,6 +106,16 @@ function mit_edits(array $g, ?array $e): array
             unset($g['requires']);
         }
     }
+    // System und Modell gehören zusammen: Das Formular setzt immer beide.
+    if (array_key_exists('platform', $e)) {
+        unset($g['platform'], $g['model']);
+        foreach (['platform', 'model'] as $f) {
+            if ((string)($e[$f] ?? '') !== '') {
+                $g[$f] = (string)$e[$f];
+            }
+        }
+        $g = system_aufraeumen($g);
+    }
     foreach (($e['drop_images'] ?? []) as $art) {
         unset($g['images'][$art], $g['more_images'][$art]);
     }
@@ -158,7 +168,7 @@ function ersetzen_speichern(array $c, array $b, array $liste): void
 // veränderten Programm mitgeschicktes „homepage“ – fällt weg: Die Prüfseite zeigt es nicht, also darf es nicht hinein.
 const BB_SPIEL_FELDER = ['version', 'sha1', 'md5', 'crc32', 'size', 'format', 'files', 'screenscraper_id', 'title', 'year',
     'publisher', 'developer', 'genres', 'players', 'synopsis', 'texts', 'images', 'more_images', 'history', 'kind', 'group',
-    'party', 'place', 'platform', 'requires'];
+    'party', 'place', 'platform', 'model', 'requires'];
 // Kennwerte der Datei: Sie beschreiben dieselbe Datei (gleiche SHA-1) und bleiben bei vorhandenen Spielen immer im Bestand.
 const BB_DATEI_FELDER = ['md5', 'crc32', 'size', 'format'];
 const BB_MAX_DATEINAMEN = 10;
@@ -166,6 +176,19 @@ const BB_MAX_DATEINAMEN = 10;
 function nur_bekannte_felder(array $g): array
 {
     return array_intersect_key($g, array_flip(BB_SPIEL_FELDER));
+}
+
+/** C64 ohne Feld platform; Modell nur, wenn es das beim System gibt (wie tools/uebernehmen.py). */
+function system_aufraeumen(array $g): array
+{
+    $s = bb_system($g);
+    if ($s === 'c64') {
+        unset($g['platform']);
+    }
+    if (isset($g['model']) && !(is_string($g['model']) && isset(BB_SYSTEME[$s]['modelle'][$g['model']]))) {
+        unset($g['model']);
+    }
+    return $g;
 }
 
 /** Art zum Vergleichen: leer = „game“ (ein Spiel ohne Feld kind ist ein Spiel, kein leeres Feld). */
@@ -261,7 +284,7 @@ function gesehen_setzen(array $c, array $b, string $sha1, array $werte): void
     }
 }
 
-/** Wert eines Feldes im Bestand wie in der Unterschiedstabelle (Bilder als Pfad, Art nie leer). */
+/** Wert eines Feldes im Bestand wie in der Unterschiedstabelle (Bilder als Pfad, Art und System nie leer). */
 function bestandswert(?array $alt, string $f): string
 {
     if ($alt === null) {
@@ -269,6 +292,9 @@ function bestandswert(?array $alt, string $f): string
     }
     if (str_starts_with($f, 'bild:')) {
         return (string)(bb_alle_bilder($alt)[substr($f, 5)] ?? '');
+    }
+    if ($f === 'platform') {
+        return bb_system($alt);
     }
     return $f === 'kind' ? vg_art($alt) : vg_wert($alt, $f);
 }
@@ -300,11 +326,18 @@ function mit_bestand(array $g, ?array $alt, array $ersetzen = []): array
             $g['kind'] = $alt['kind'];
         }
     }
+    // System wie die Art: Fehlt es, ist es der C64 – kein leeres Feld, das ein Beitrag still füllen dürfte. Bleibt das
+    // System des Bestands, gehört auch dessen Modell dazu; gilt das eingereichte, gilt das alte Modell nicht mehr.
+    $anderesSystem = bb_system($alt) !== bb_system($g);
+    if ($anderesSystem && !in_array('platform', $ersetzen, true)) {
+        unset($g['platform'], $g['model']);
+        $g += array_intersect_key($alt, ['platform' => 1, 'model' => 1]);
+    }
     [$de, $en] = texte($g);
     $texte = false;
     foreach (array_keys(VG_FELDER) as $f) {
         $a = vg_wert($alt, $f);
-        if ($f === 'kind' || $a === '' || $a === vg_wert($g, $f) || in_array($f, $ersetzen, true)) {
+        if ($f === 'kind' || $f === 'platform' || ($f === 'model' && $anderesSystem) || $a === '' || $a === vg_wert($g, $f) || in_array($f, $ersetzen, true)) {
             continue;
         }
         if ($f === 'text_de') {
@@ -336,7 +369,7 @@ function mit_bestand(array $g, ?array $alt, array $ersetzen = []): array
     if (vg_art($g) !== 'game') {
         unset($g['genres'], $g['players']);
     }
-    return $g;
+    return system_aufraeumen($g);
 }
 
 /**
@@ -355,6 +388,9 @@ function ersetzbare_felder(array $roh, ?array $alt): array
     foreach (vergleiche($roh, $alt)['felder'] as $f => [$a, $n]) {
         if ($f === 'kind') {
             [$a, $n] = [vg_art($alt), vg_art($roh)];
+        }
+        if ($f === 'platform') {
+            [$a, $n] = [bb_system($alt), bb_system($roh)];
         }
         if ($a !== '' && $n !== '') {
             $aus[$f] = [VG_FELDER[$f], $a, $n];

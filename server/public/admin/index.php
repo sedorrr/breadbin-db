@@ -127,6 +127,12 @@ if ($admin) {
                 if (in_array('reu16m', $e['requires'], true)) { // 16 MB schließt REU ein (wie normalize_requires() in der App)
                     $e['requires'] = array_values(array_diff($e['requires'], ['reu']));
                 }
+                // System und Modell in einem Feld „system:modell“ (Modell leer = ohne Angabe)
+                [$sys, $modell] = explode(':', (string)($_POST['system'] ?? '')) + ['', ''];
+                if (isset(BB_SYSTEME[$sys])) {
+                    $e['platform'] = $sys === 'c64' ? '' : $sys;
+                    $e['model'] = isset(BB_SYSTEME[$sys]['modelle'][$modell]) ? $modell : '';
+                }
                 $rOrig = (array)($erg0['spiele'][$sha1]['requires'] ?? []);
                 if (!array_diff($rOrig, $e['requires']) && !array_diff($e['requires'], $rOrig)) {
                     $e['requires'] = array_values($rOrig);
@@ -465,6 +471,7 @@ if ($admin) {
   .reiter b { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--accent); }
   /* Chips */
   .chip { font-size: 12px; padding: 1px 7px; border-radius: 9px; background: var(--line); color: var(--muted); white-space: nowrap; }
+  .chip.system { background: color-mix(in srgb, #7a4fd0 22%, transparent); color: color-mix(in srgb, #7a4fd0 60%, var(--fg, CanvasText)); font-weight: 600; }
   .chip.neu { background: color-mix(in srgb, var(--ok) 20%, transparent); color: var(--ok); }
   .chip.geaendert { background: color-mix(in srgb, var(--accent) 22%, transparent); color: var(--accent); }
   .chip.rot, .chip.ablehnen { background: color-mix(in srgb, var(--bad) 18%, transparent); color: var(--bad); }
@@ -861,7 +868,7 @@ if ($admin) {
         $rs = $i['rs'];
         $weg = $wahl !== null && !in_array($sha1, $wahl, true);
         $vorschau = erstes_bild($g);
-        $such = mb_strtolower(implode(' ', array_filter([$g['title'] ?? '', implode(' ', $g['files'] ?? []), $g['publisher'] ?? '', $g['developer'] ?? '', is_string($g['group'] ?? null) ? $g['group'] : '', $sha1]))); ?>
+        $such = mb_strtolower(implode(' ', array_filter([$g['title'] ?? '', implode(' ', $g['files'] ?? []), $g['publisher'] ?? '', $g['developer'] ?? '', is_string($g['group'] ?? null) ? $g['group'] : '', bb_system_name($g), $sha1]))); ?>
       <div class="zeile<?= $weg ? ' weg' : '' ?>" data-art="<?= h($art) ?>" data-auff="<?= $i['auff'] ? 1 : 0 ?>"
            data-gewicht="<?= $i['rot'] * 100 + ($i['em'] === 'ablehnen' ? 80 : ($i['em'] === 'nachbessern' ? 40 : 0)) + $i['gelb'] * 10 + (!empty($rs['ablehnen']) ? 90 : 0) ?>" data-titel="<?= h(mb_strtolower($g['title'] ?? '')) ?>"
            data-claude="<?= in_array($i['em'], ['ablehnen', 'nachbessern'], true) ? 1 : 0 ?>" data-ohnetext="<?= $i['ohne_text'] ? 1 : 0 ?>" data-luecke="<?= $i['luecke'] ? 1 : 0 ?>"
@@ -877,6 +884,7 @@ if ($admin) {
               <span class="meta" style="display:block"><?= h(implode(' · ', array_filter([$g['year'] ?? '', $g['publisher'] ?? '', $g['format'] ?? '', implode(', ', $g['files'] ?? [])]))) ?></span></span>
             <span class="zeichen">
               <?php if ($art === 'neu'): ?><span class="chip neu">neu</span><?php elseif ($art === 'geaendert'): ?><span class="chip geaendert">geändert</span><?php elseif ($art === 'gleich'): ?><span class="chip">unverändert</span><?php endif ?>
+              <?php if (bb_system($g) !== 'c64'): ?><span class="chip system" title="System"><?= h(bb_system_name($g)) ?></span><?php endif ?>
               <?php if (vp_art_von($g) !== 'game'): ?><span class="chip geaendert"><?= h(VP_ARTEN[vp_art_von($g)] ?? vp_art_von($g)) ?></span><?php endif ?>
               <?php if (($req = vg_wert($g, 'requires')) !== ''): ?><span class="chip" title="Benötigte Zusatzhardware">Benötigt: <?= h(vg_anzeige('requires', $req)) ?></span><?php endif ?>
               <?php if ($i['rot']): ?><span class="chip rot">● <?= $i['rot'] ?></span><?php endif ?>
@@ -903,7 +911,8 @@ if ($admin) {
                 <?php $ersS = ersetzen_wirksam($orig, $ed[$sha1] ?? null, $ers[$sha1] ?? []);
                   $wahlzelle = function (string $feld, string $alt) use ($neu, $sha1, $ersS, $id): string {
                       // Art: leer heißt „Spiel“, ein Wechsel der Art braucht den Haken (mit_bestand()).
-                      if ($alt === '' && $feld !== 'kind') {
+                      // Ebenso das System: leer heißt „C64“.
+                      if ($alt === '' && $feld !== 'kind' && $feld !== 'platform') {
                           return '<td class="meta">wird ergänzt</td>';
                       }
                       $an = in_array($feld, $ersS, true);
@@ -914,7 +923,7 @@ if ($admin) {
                           . ($an ? ' checked' : '') . '> eingereicht</label> <span class="st meta">' . ($an ? 'ersetzt Bestand' : 'Bestand bleibt') . '</span></td>';
                   }; ?>
                 <?php foreach ($v['felder'] as $f => [$alt, $neuw]): ?>
-                  <tr><th><?= h(VG_FELDER[$f]) ?></th><td><del><?= $alt === '' ? '–' : h(vg_anzeige($f, $alt)) ?></del></td><td><ins><?= $neuw === '' ? '–' : h(vg_anzeige($f, $neuw)) ?></ins></td><?= $wahlzelle($f, $alt) ?></tr>
+                  <tr><th><?= h(VG_FELDER[$f]) ?></th><td><del><?= h(vg_anzeige($f, $alt) ?: '–') ?></del></td><td><ins><?= h(vg_anzeige($f, $neuw) ?: '–') ?></ins></td><?= $wahlzelle($f, $alt) ?></tr>
                 <?php endforeach ?>
                 <?php foreach ($v['bilder'] as $ba => [$alt, $neuw]): ?>
                   <tr><th><?= h(VG_BILDARTEN[$ba]) ?></th>
@@ -960,6 +969,14 @@ if ($admin) {
                   <label>Herausgeber <input name="publisher" value="<?= h($gF['publisher'] ?? '') ?>" maxlength="200"></label>
                   <label>Entwickler <input name="developer" value="<?= h($gF['developer'] ?? '') ?>" maxlength="200"></label>
                   <div class="reihe">
+                    <label>System <select name="system">
+                      <?php $sysF = bb_system($gF) . ':' . (is_string($gF['model'] ?? null) ? $gF['model'] : '');
+                        foreach (BB_SYSTEME as $s => $sy):
+                          foreach (['' => ''] + $sy['modelle'] as $mo => $moName):
+                            $wert = "$s:$mo"; ?>
+                        <option value="<?= h($wert) ?>" <?= $sysF === $wert ? 'selected' : '' ?>><?= h($sy['name'] . ($moName !== '' ? " – $moName" : ($sy['modelle'] ? ' (Modell ohne Angabe)' : ''))) ?></option>
+                      <?php endforeach; endforeach ?>
+                    </select></label>
                     <label>Art <select name="kind">
                       <?php foreach (VP_ARTEN as $wert => $name): ?>
                         <option value="<?= h($wert) ?>" <?= vp_art_von($gF) === $wert ? 'selected' : '' ?>><?= h($name) ?></option>

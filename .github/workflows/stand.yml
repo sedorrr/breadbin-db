@@ -1,5 +1,5 @@
 # Nach jeder Änderung auf main: prüfen, die Austauschdatei bauen und als Release „stand“
-# veröffentlichen. Breadbin lädt sie von
+# veröffentlichen, je System eine Datei: breadbin-db.zip (nur C64), breadbin-db-c16.zip, -vc20.zip, -amiga.zip.
 #   https://github.com/<besitzer>/breadbin-db/releases/download/stand/breadbin-db.zip
 # After every change on main: check, build the exchange file and publish it as release “stand”.
 name: Stand veröffentlichen
@@ -23,4 +23,4 @@ jobs:
           gh release view stand >/dev/null 2>&1 || \
             gh release create stand --title "Aktueller Stand / current data" \
               --notes "Austauschdatei für Breadbin, wird bei jeder Änderung neu gebaut. / Exchange file for Breadbin, rebuilt on every change." --latest
-          gh release upload stand dist/breadbin-db.zip --clobber
+          gh release upload stand dist/breadbin-db*.zip --clobber
