@@ -47,11 +47,13 @@ jobs:
           sudo apt-get install -y -qq lftp >/dev/null
           # Je System eine Datei samt stand(-<system>).json (tools/paket.py). Erst alle Bilder, dann die Dateien, die sie
           # nennen; jede ZIP erst vollständig daneben, dann umbenennen.
+          # Bilder nur nach Größe vergleichen (--ignore-time): Der Name ist die Prüfsumme, ein Bild ändert sich also nie. Die
+          # Zeit taugt nicht, nach dem Auschecken ist jede Datei „neu“. / Pictures are compared by size only.
           PUTS=""
           for z in dist/breadbin-db*.zip; do n=$(basename "$z"); PUTS="$PUTS put $z -o $n.neu; mv $n.neu $n;"; done
           for s in dist/stand*.json; do PUTS="$PUTS put $s;"; done
           for s in dist/seite/spiele*.json; do PUTS="$PUTS put $s;"; done
-          lftp -u "$USER","$PASS" -e "set cmd:fail-exit true; set ftp:ssl-force true; set ssl:verify-certificate yes; mkdir -p -f $DIR; cd $DIR; mirror -R --only-newer --no-perms images images; $PUTS put app/version.json -o version.json; put dist/seite/index.html -o index.html; put tools/seite/version.php -o version.php; put tools/seite/dl.php -o dl.php; put tools/seite/htaccess -o .htaccess; bye" "$HOST"
+          lftp -u "$USER","$PASS" -e "set cmd:fail-exit true; set ftp:ssl-force true; set ssl:verify-certificate yes; mkdir -p -f $DIR; cd $DIR; mirror -R --ignore-time --no-perms images images; $PUTS put app/version.json -o version.json; put dist/seite/index.html -o index.html; put tools/seite/version.php -o version.php; put tools/seite/dl.php -o dl.php; put tools/seite/htaccess -o .htaccess; bye" "$HOST"
       - if: steps.da.outputs.ok == '1' && !inputs.liste && vars.SPIEGEL_URL != ''
         name: Abrufbar?
         run: |
