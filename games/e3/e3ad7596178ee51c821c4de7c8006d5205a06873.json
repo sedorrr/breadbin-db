@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "e3ad7596178ee51c821c4de7c8006d5205a06873",
+  "md5": "01f9f82ac80026b5c73d412afdff8ffa",
+  "crc32": "d2dd4fbd",
+  "size": 1961,
+  "format": "PRG",
+  "files": [
+    "Atom Smasher (1983)(Romic)[multipart].prg"
+  ],
+  "title": "Atom Smasher",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "developer": "Chris Ratcliffe",
+  "genres": [
+    "Shoot'em Up",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein Reaktor droht durchzuschmelzen: Um das Neutron kreist ein Elektron, und um das zu verhindern, muss mit einem ferngesteuerten Laser auf das Proton am Kern geschossen werden. Jeder Treffer erzeugt ein weiteres Elektron, mit dem man nicht zusammenstoßen darf; ein getroffenes Elektron beschleunigt für kurze Zeit alles. Wer zu lange zögert, sieht von beiden Seiten geschmolzene Trümmer auf den Kern zurücken, die sich nur vorübergehend wegschießen lassen.\n\nVC20 ohne Speichererweiterung, das Programm lädt in zwei Teilen (Anleitung und Spiel). Gesteuert wird mit dem Joystick oder mit A und D (links, rechts), F1 und F7 (hoch, runter) und S (Feuer). Die Schwierigkeit ist in Stufen von 1 (am schwersten) bis 9 (leicht) wählbar, es gibt drei Leben.\n\nCode: Chris Ratcliffe",
+  "texts": {
+    "de": "Ein Reaktor droht durchzuschmelzen: Um das Neutron kreist ein Elektron, und um das zu verhindern, muss mit einem ferngesteuerten Laser auf das Proton am Kern geschossen werden. Jeder Treffer erzeugt ein weiteres Elektron, mit dem man nicht zusammenstoßen darf; ein getroffenes Elektron beschleunigt für kurze Zeit alles. Wer zu lange zögert, sieht von beiden Seiten geschmolzene Trümmer auf den Kern zurücken, die sich nur vorübergehend wegschießen lassen.\n\nVC20 ohne Speichererweiterung, das Programm lädt in zwei Teilen (Anleitung und Spiel). Gesteuert wird mit dem Joystick oder mit A und D (links, rechts), F1 und F7 (hoch, runter) und S (Feuer). Die Schwierigkeit ist in Stufen von 1 (am schwersten) bis 9 (leicht) wählbar, es gibt drei Leben.\n\nCode: Chris Ratcliffe",
+    "en": "A reactor is about to melt down: an electron circles the neutron, and to hold off disaster a remote-controlled laser has to shoot the proton near the nucleus. Every hit creates another electron which must not be touched; shooting an electron speeds everything up for a short while. If you delay too long, molten debris closes in on the nucleus from both sides and can only be blasted back for a time.\n\nRuns on the unexpanded VIC-20; the program loads in two parts (instructions and game). Played with a joystick or with A and D (left, right), F1 and F7 (up, down) and S (fire). Skill levels range from 1 (hardest) to 9 (easy), and there are three lives.\n\nCode: Chris Ratcliffe"
+  },
+  "images": {
+    "ss": "images/63/63a8e4cec1cef6c5f7254d5a6c38db9eb5ef092c.png",
+    "sstitle": "images/d1/d14ff8c2a51b79bae67ef22dbd53e527b7b42a1d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

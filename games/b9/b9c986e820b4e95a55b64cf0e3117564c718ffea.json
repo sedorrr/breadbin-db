@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b9c986e820b4e95a55b64cf0e3117564c718ffea",
+  "md5": "b8d9dac6b661cc9247c10f4e71aa0b65",
+  "crc32": "144daf5a",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Ghost Manor (1983)(Xonox)(NTSC)[a][A000].crt"
+  ],
+  "title": "Ghost Manor",
+  "year": "1983",
+  "publisher": "Xonox",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Um einen Freund aus einem Spukhaus zu befreien, beginnt man auf dem Friedhof davor: Dort muss man einen Geist immer wieder berühren, um Speere zu sammeln. Danach geht es durch das Tor ins Haus, wo Spukgestalten und bewegliche Wände warten und schließlich Dracula das Gefängnis bewacht. Eine Sanduhr begrenzt die Zeit.\n\nSteckmodul mit 8 KByte für den VC20 ohne Speichererweiterung, NTSC, gesteuert mit dem Joystick. Das Spiel erschien auch für den Atari 2600.",
+  "texts": {
+    "de": "Um einen Freund aus einem Spukhaus zu befreien, beginnt man auf dem Friedhof davor: Dort muss man einen Geist immer wieder berühren, um Speere zu sammeln. Danach geht es durch das Tor ins Haus, wo Spukgestalten und bewegliche Wände warten und schließlich Dracula das Gefängnis bewacht. Eine Sanduhr begrenzt die Zeit.\n\nSteckmodul mit 8 KByte für den VC20 ohne Speichererweiterung, NTSC, gesteuert mit dem Joystick. Das Spiel erschien auch für den Atari 2600.",
+    "en": "To free a friend from a haunted house you begin in the graveyard outside, where you have to touch a ghost again and again to collect spears. From there the way leads through the gate and into the house, where spooks and moving walls await and Dracula finally guards the prison. An hourglass limits the time.\n\n8 KB cartridge for the unexpanded VIC-20, NTSC, controlled with a joystick. The game was also released for the Atari 2600."
+  },
+  "images": {
+    "ss": "images/e4/e4e6979e749a37027834fcba342f364f85e680bd.png",
+    "sstitle": "images/45/45a361302b45b9ac7f2a2f9126ba063c42c801c5.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

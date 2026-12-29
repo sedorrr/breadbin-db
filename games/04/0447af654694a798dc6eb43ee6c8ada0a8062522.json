@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "0447af654694a798dc6eb43ee6c8ada0a8062522",
+  "md5": "634f4be89da751b6f06fb7d7d2d559e1",
+  "crc32": "46dfe08e",
+  "size": 20860,
+  "format": "PRG",
+  "files": [
+    "snapman-20.prg"
+  ],
+  "title": "Snapman 20",
+  "year": "2026",
+  "publisher": "Beamrider",
+  "developer": "Beamrider",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Automatenspiels „Pac-Man“. Die Spielfigur frisst in einem Labyrinth alle Punkte und Früchte, während vier Geister sie verfolgen. Die großen Punkte in den Ecken machen die Geister für kurze Zeit fressbar. Das Labyrinth ist in voller Größe dargestellt, auch die Zwischenszenen sind enthalten.\n\nProgramm für PAL-Geräte mit 35-KByte-Erweiterung, gesteuert mit dem Joystick. Die Cursortasten rücken das Bild zurecht.",
+  "texts": {
+    "de": "Eine Umsetzung des Automatenspiels „Pac-Man“. Die Spielfigur frisst in einem Labyrinth alle Punkte und Früchte, während vier Geister sie verfolgen. Die großen Punkte in den Ecken machen die Geister für kurze Zeit fressbar. Das Labyrinth ist in voller Größe dargestellt, auch die Zwischenszenen sind enthalten.\n\nProgramm für PAL-Geräte mit 35-KByte-Erweiterung, gesteuert mit dem Joystick. Die Cursortasten rücken das Bild zurecht.",
+    "en": "A conversion of the arcade game “Pac-Man”. The character eats all the dots and fruit in a maze while four ghosts give chase. The large dots in the corners make the ghosts edible for a short time. The maze is shown at full size, and the intermissions are included.\n\nProgram for PAL machines with 35 KB expansion, played with a joystick. The cursor keys adjust the screen position."
+  },
+  "images": {
+    "ss": "images/bc/bcca843c361a9399bccd4b0f77bcc18d8bcf60aa.png",
+    "sstitle": "images/d7/d7286d9857178ac976d1286b45c754ba48690fa0.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

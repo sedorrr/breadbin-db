@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4bde7afd451654fa1e8e1965d76d833cb601d6df",
+  "md5": "b186ee1102e2e47c42b2e51121e21b00",
+  "crc32": "50dda047",
+  "size": 361,
+  "format": "PRG",
+  "files": [
+    "Annihilator (1982)(Rabbit)[multipart].prg"
+  ],
+  "title": "Annihilator",
+  "year": "1982",
+  "publisher": "Victory Software",
+  "developer": "Mike Wacker",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem kleinen Raumschiff verteidigt man seinen Planeten gegen angreifende Außerirdische. Das Spiel folgt dem Vorbild „Defender“: Man fliegt über eine felsige Landschaft und schießt Welle um Welle ab. Zunächst kommen nur fliegende Gegner, später auch Bodenanlagen und Meteore, denen man ausweichen muss. Neben der Bordkanone steht eine Smart Bomb bereit, weitere lassen sich verdienen; bei 10.000 Punkten gibt es ein zusätzliches Schiff.\n\nLäuft auf dem VC20 ohne Speichererweiterung und wird mit dem Joystick gespielt. Neben Victory Software veröffentlichten auch Rabbit Software und Mogul Communications das Spiel; die Rabbit-Fassung hat einen eigenen Vorspann.\n\nCode: Mike Wacker",
+  "texts": {
+    "de": "Mit einem kleinen Raumschiff verteidigt man seinen Planeten gegen angreifende Außerirdische. Das Spiel folgt dem Vorbild „Defender“: Man fliegt über eine felsige Landschaft und schießt Welle um Welle ab. Zunächst kommen nur fliegende Gegner, später auch Bodenanlagen und Meteore, denen man ausweichen muss. Neben der Bordkanone steht eine Smart Bomb bereit, weitere lassen sich verdienen; bei 10.000 Punkten gibt es ein zusätzliches Schiff.\n\nLäuft auf dem VC20 ohne Speichererweiterung und wird mit dem Joystick gespielt. Neben Victory Software veröffentlichten auch Rabbit Software und Mogul Communications das Spiel; die Rabbit-Fassung hat einen eigenen Vorspann.\n\nCode: Mike Wacker",
+    "en": "You defend your planet against attacking aliens in a small spaceship. The game follows the model of “Defender”: you fly over a rocky landscape and shoot down wave after wave. At first there are only airborne enemies, later joined by ground installations and meteors that have to be avoided. Besides the ship's cannon you have a smart bomb and can earn more; an extra ship is awarded at 10,000 points.\n\nRuns on a VIC-20 without memory expansion and is played with a joystick. Besides Victory Software, Rabbit Software and Mogul Communications also published the game; the Rabbit version has its own loading screen.\n\nCode: Mike Wacker"
+  },
+  "images": {
+    "ss": "images/8b/8be1c0fe25a8d17420535ad368d19e131b6dee4e.png",
+    "sstitle": "images/0d/0d2a567cb2e45ea06c3306a384e367f15f0910ff.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

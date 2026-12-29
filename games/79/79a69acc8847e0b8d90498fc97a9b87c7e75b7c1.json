@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "79a69acc8847e0b8d90498fc97a9b87c7e75b7c1",
+  "md5": "0dddfcd167dd76f9940178de15be4aba",
+  "crc32": "6770e9bb",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Seawolf (1982)(Commodore)[a][A000].crt"
+  ],
+  "title": "Sea Wolf",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Als Kommandant eines U-Boots feuert man Torpedos nach oben auf Schiffe, die am Horizont vorbeiziehen. Zerstörer, Frachter und flinke Schnellboote sind die Ziele, treibende Minen fangen Schüsse ab. Der Torpedovorrat ist begrenzt und muss nachgeladen werden, gespielt wird gegen die Uhr. Zwei U-Boote mit eigener Punktzahl und eigenen Torpedos teilen sich den Bildschirm.\n\nErschien als Steckmodul (VIC-1937, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gespielt wird mit Paddles, F1 startet das Spiel. Umsetzung des Midway-Automaten von 1976, dessen Periskop hier entfällt.",
+  "texts": {
+    "de": "Als Kommandant eines U-Boots feuert man Torpedos nach oben auf Schiffe, die am Horizont vorbeiziehen. Zerstörer, Frachter und flinke Schnellboote sind die Ziele, treibende Minen fangen Schüsse ab. Der Torpedovorrat ist begrenzt und muss nachgeladen werden, gespielt wird gegen die Uhr. Zwei U-Boote mit eigener Punktzahl und eigenen Torpedos teilen sich den Bildschirm.\n\nErschien als Steckmodul (VIC-1937, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gespielt wird mit Paddles, F1 startet das Spiel. Umsetzung des Midway-Automaten von 1976, dessen Periskop hier entfällt.",
+    "en": "As the commander of a submarine, the player fires torpedoes upwards at ships passing along the horizon. Destroyers, freighters and fast PT boats are the targets, while drifting mines block shots. The supply of torpedoes is limited and has to be reloaded, and the game is played against the clock. Two submarines, each with its own score and torpedoes, share the screen.\n\nReleased on cartridge (VIC-1937, 8 KB) for the unexpanded VIC-20, runs on PAL and NTSC. Played with paddles; F1 starts the game. A conversion of Midway's 1976 arcade machine, without its periscope."
+  },
+  "images": {
+    "ss": "images/e5/e59eec37f4e6361f721d6ad7401d5d2546cfe4f6.png",
+    "sstitle": "images/d6/d62903434d781ae1cc7e751f753f7ee704f932f7.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

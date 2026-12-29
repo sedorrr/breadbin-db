@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3fcde6556b248a2f6f832a3bc5bc0dc105f37b23",
+  "md5": "3566ac0c8b2c54c7fdf8a87fbaf15fcc",
+  "crc32": "11a889f6",
+  "size": 333946,
+  "format": "TAP",
+  "files": [
+    "Pinball Wizard (1983)(Terminal).tap"
+  ],
+  "title": "Pinball Wizard",
+  "year": "1983",
+  "publisher": "Terminal Software",
+  "genres": [
+    "Flipper"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Flippertisch, der wegen des Bildschirmformats fast quadratisch ist. Die Kugel wird abgeschossen und mit den Flipperarmen im Spiel gehalten; der Tisch lässt sich auch anstoßen, zu häufiges Stoßen führt zu „Tilt“. Punkte bringen Bumper und Durchgänge, dazu gibt es einen Jackpot von 1000 Punkten.\n\nVC20 ohne Speichererweiterung, für ein oder zwei Spieler. Die Funktionstasten wählen die Spielerzahl und bedienen den Abschuss, die Commodore-Taste die Flipper, die Leertaste stößt den Tisch an. In den USA erschien das Spiel bei Microdigital.",
+  "texts": {
+    "de": "Ein Flippertisch, der wegen des Bildschirmformats fast quadratisch ist. Die Kugel wird abgeschossen und mit den Flipperarmen im Spiel gehalten; der Tisch lässt sich auch anstoßen, zu häufiges Stoßen führt zu „Tilt“. Punkte bringen Bumper und Durchgänge, dazu gibt es einen Jackpot von 1000 Punkten.\n\nVC20 ohne Speichererweiterung, für ein oder zwei Spieler. Die Funktionstasten wählen die Spielerzahl und bedienen den Abschuss, die Commodore-Taste die Flipper, die Leertaste stößt den Tisch an. In den USA erschien das Spiel bei Microdigital.",
+    "en": "A pinball table that is almost square to fit the screen. The ball is launched and kept in play with the flippers; the table can also be nudged, but doing so too often results in “Tilt”. Bumpers and rollovers score points, and there is a jackpot of 1,000 points.\n\nRuns on the unexpanded VIC-20, for one or two players. The function keys select the number of players and work the launch, the Commodore key operates the flippers and the space bar nudges the table. In the USA the game was released by Microdigital."
+  },
+  "images": {
+    "ss": "images/3a/3af3b96b85d4c09e385c00cc7c88104c8522204d.png",
+    "sstitle": "images/38/38ffa2e24c5783fd987b89c04a13359e1c3b2a3c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

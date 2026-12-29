@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "bc0d37fa8ed4ba336d215e4b6b1f95e50821ae9f",
+  "md5": "7885f33115d818bbb37a662ab5df8f23",
+  "crc32": "1ef76efa",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Shamus (1983)(HES)[A000].crt"
+  ],
+  "title": "Shamus",
+  "year": "1983",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Tom Griner",
+  "genres": [
+    "Action / Labyrinth",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Als Detektiv Shamus sucht der Spieler in einem Labyrinth aus einzelnen Räumen das Versteck des Schattens. Robo-Droiden, Spiraldrohnen und Springer greifen an und werden abgeschossen; auch die Wände sind tödlich. Schlüssel öffnen die passenden Schlösser, dazu gibt es Extraleben und Fragezeichen mit unbekanntem Inhalt. Wer zu lange in einem Raum bleibt, bekommt es mit dem Schatten selbst zu tun.\n\n8-KB-Modul, läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Gesteuert wird mit dem Joystick. Lizenzierte Umsetzung des Atari-Spiels von Synapse Software; statt 128 Räumen enthält die VC20-Fassung 32.\n\nCode: Tom Griner",
+  "texts": {
+    "de": "Als Detektiv Shamus sucht der Spieler in einem Labyrinth aus einzelnen Räumen das Versteck des Schattens. Robo-Droiden, Spiraldrohnen und Springer greifen an und werden abgeschossen; auch die Wände sind tödlich. Schlüssel öffnen die passenden Schlösser, dazu gibt es Extraleben und Fragezeichen mit unbekanntem Inhalt. Wer zu lange in einem Raum bleibt, bekommt es mit dem Schatten selbst zu tun.\n\n8-KB-Modul, läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Gesteuert wird mit dem Joystick. Lizenzierte Umsetzung des Atari-Spiels von Synapse Software; statt 128 Räumen enthält die VC20-Fassung 32.\n\nCode: Tom Griner",
+    "en": "As the detective Shamus, the player searches a maze of single-screen rooms for the Shadow's hideout. Robo-droids, spiral drones and snap jumpers attack and have to be shot, and the walls are deadly too. Keys open the matching keyholes, and there are extra lives and question marks with unknown contents to pick up. Stay in a room for too long and the Shadow himself turns up.\n\n8 KB cartridge that runs without a memory expansion on PAL and NTSC machines. Controlled by joystick. Licensed conversion of the Atari game by Synapse Software; the VIC-20 version has 32 rooms instead of 128.\n\nCode: Tom Griner"
+  },
+  "images": {
+    "ss": "images/b0/b0be706a552f22e4efe438b15fff1f54eb019a90.png",
+    "sstitle": "images/24/2410be5de084cbdc74cee2afd21b3da6e2c08c3e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

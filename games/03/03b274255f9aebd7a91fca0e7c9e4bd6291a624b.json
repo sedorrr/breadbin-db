@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "03b274255f9aebd7a91fca0e7c9e4bd6291a624b",
+  "md5": "1dcc91cd689ccb23a517d04ade91a295",
+  "crc32": "b5f1014a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Moon Patrol (1995)(Kircher, Michael).d64"
+  ],
+  "title": "Moon Patrol",
+  "year": "1995",
+  "publisher": "Michael Kircher",
+  "developer": "Michael Kircher",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Nach dem Vorbild des Automaten „Moon Patrol“ fährt ein Mondfahrzeug über eine zerklüftete Oberfläche, springt über Krater und Minen und weicht Geschossen aus. Angreifer aus der Luft werfen Bomben und lassen sich nach oben abschießen. Die Strecke ist in Abschnitte unterteilt, nach dem Durchfahren beginnt sie mit höherer Schwierigkeit erneut.\n\nVC20 ohne Speichererweiterung, Laden in zwei Teilen von Diskette, Steuerung mit dem Joystick (links, rechts, hoch für den Sprung, Feuer zum Schießen). Drei Leben; die Meldung am Ziel ist deutsch.\n\nCode: Michael Kircher",
+  "texts": {
+    "de": "Nach dem Vorbild des Automaten „Moon Patrol“ fährt ein Mondfahrzeug über eine zerklüftete Oberfläche, springt über Krater und Minen und weicht Geschossen aus. Angreifer aus der Luft werfen Bomben und lassen sich nach oben abschießen. Die Strecke ist in Abschnitte unterteilt, nach dem Durchfahren beginnt sie mit höherer Schwierigkeit erneut.\n\nVC20 ohne Speichererweiterung, Laden in zwei Teilen von Diskette, Steuerung mit dem Joystick (links, rechts, hoch für den Sprung, Feuer zum Schießen). Drei Leben; die Meldung am Ziel ist deutsch.\n\nCode: Michael Kircher",
+    "en": "Modelled on the arcade game “Moon Patrol”, a lunar vehicle drives across a rugged surface, jumps over craters and mines and avoids projectiles. Attackers from the air drop bombs and can be shot down by firing upwards. The course is divided into sections, and after completing it, it starts again at a higher difficulty.\n\nRuns on the unexpanded VIC-20 and loads in two parts from disk. Played with a joystick (left, right, up to jump, fire to shoot). Three lives; the message at the finish is in German.\n\nCode: Michael Kircher"
+  },
+  "images": {
+    "ss": "images/66/6624a15bc7d103157d768e1d7ae334d584b88afd.png",
+    "sstitle": "images/e7/e740503722a2cff4adacded0305f34e7459a8163.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

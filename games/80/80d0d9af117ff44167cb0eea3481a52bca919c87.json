@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "80d0d9af117ff44167cb0eea3481a52bca919c87",
+  "md5": "5ebfcdec959dd7b19d534afa8da1b72d",
+  "crc32": "ea7d671b",
+  "size": 431617,
+  "format": "TAP",
+  "files": [
+    "Jetpac (1983)(Ultimate)[8k].tap"
+  ],
+  "title": "Jetpac",
+  "year": "1983",
+  "publisher": "Ultimate Play the Game",
+  "developer": "Ultimate Play the Game",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Jetman fliegt mit einem Raketenrucksack zwischen schwebenden Plattformen umher, setzt seine Rakete aus drei Teilen zusammen und betankt sie mit herabfallenden Treibstoffzellen. Dabei wehrt er mit dem Laser Wellen von Außerirdischen ab und sammelt Wertgegenstände für Bonuspunkte. Ist die Rakete voll, geht es zum nächsten Planeten.\n\nBenötigt mindestens 8 KByte Speichererweiterung; PAL-Fassung, ursprünglich auf Kassette erschienen. Spielbar mit Tastatur oder Joystick (Umschaltung mit F7), F3 wählt das Spiel für zwei, die Leertaste startet. Gegenüber dem Original für den ZX Spectrum gibt es vier statt acht Arten von Angreifern und zwei statt vier Raketen.",
+  "texts": {
+    "de": "Jetman fliegt mit einem Raketenrucksack zwischen schwebenden Plattformen umher, setzt seine Rakete aus drei Teilen zusammen und betankt sie mit herabfallenden Treibstoffzellen. Dabei wehrt er mit dem Laser Wellen von Außerirdischen ab und sammelt Wertgegenstände für Bonuspunkte. Ist die Rakete voll, geht es zum nächsten Planeten.\n\nBenötigt mindestens 8 KByte Speichererweiterung; PAL-Fassung, ursprünglich auf Kassette erschienen. Spielbar mit Tastatur oder Joystick (Umschaltung mit F7), F3 wählt das Spiel für zwei, die Leertaste startet. Gegenüber dem Original für den ZX Spectrum gibt es vier statt acht Arten von Angreifern und zwei statt vier Raketen.",
+    "en": "Jetman flies between floating platforms with a jet pack, assembles his rocket from three parts and fuels it with falling fuel cells. Along the way he fends off waves of aliens with his laser and collects valuables for bonus points. Once the rocket is full, he travels on to the next planet.\n\nRequires at least 8 KB of memory expansion; PAL version, originally released on cassette. Playable with keyboard or joystick (switched with F7); F3 selects the two-player game and the space bar starts. Compared with the ZX Spectrum original there are four instead of eight kinds of attackers and two rockets instead of four."
+  },
+  "images": {
+    "ss": "images/cb/cba0e709056b6259c854fd85bc4f38191c9ea299.png",
+    "sstitle": "images/7e/7eda3bc3fed637c659b2556ab320f8be0905f46e.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

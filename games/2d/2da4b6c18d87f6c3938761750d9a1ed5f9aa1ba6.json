@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2da4b6c18d87f6c3938761750d9a1ed5f9aa1ba6",
+  "md5": "eb167677ec6c772c3e949848b47d451b",
+  "crc32": "3c05c6ab",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "vice-invaders.prg"
+  ],
+  "title": "Vice Invaders",
+  "year": "2026",
+  "publisher": "Xerra",
+  "developer": "Tony Brice (Xerra)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel nach dem Muster von „Space Invaders“. 32 Angreifer in vier Reihen marschieren seitwärts und rücken am Rand eine Reihe tiefer; mit jedem Abschuss werden sie schneller. Vier Häuser bieten Deckung, bröckeln aber auch durch eigene Schüsse. Ein rotes Schiff am oberen Rand bringt Zusatzpunkte, und jede neue Welle ist schneller als die vorige.\n\nProgramm für den VC20 ohne Speichererweiterung, auf PAL ausgelegt. Z und X bewegen das Schiff, die Leertaste schießt.",
+  "texts": {
+    "de": "Ein Spiel nach dem Muster von „Space Invaders“. 32 Angreifer in vier Reihen marschieren seitwärts und rücken am Rand eine Reihe tiefer; mit jedem Abschuss werden sie schneller. Vier Häuser bieten Deckung, bröckeln aber auch durch eigene Schüsse. Ein rotes Schiff am oberen Rand bringt Zusatzpunkte, und jede neue Welle ist schneller als die vorige.\n\nProgramm für den VC20 ohne Speichererweiterung, auf PAL ausgelegt. Z und X bewegen das Schiff, die Leertaste schießt.",
+    "en": "A game after the pattern of “Space Invaders”. Thirty-two attackers in four rows march sideways and drop a row at the edge; with every hit they get faster. Four houses give cover but also crumble under the player's own shots. A red saucer at the top gives bonus points, and each new wave is faster than the last.\n\nProgram for the unexpanded VIC-20, designed for PAL. Z and X move the ship and space fires."
+  },
+  "images": {
+    "ss": "images/b1/b1577aff652db738c7bb072f0abb71cfc7fb3e29.png",
+    "sstitle": "images/79/7969880a678967ce6bb0d09a6ac93a90ea243b6d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

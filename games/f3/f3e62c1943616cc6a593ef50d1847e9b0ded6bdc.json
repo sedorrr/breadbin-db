@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f3e62c1943616cc6a593ef50d1847e9b0ded6bdc",
+  "md5": "470b80794546c89f0e731f0ac0052f06",
+  "crc32": "ccaad3e4",
+  "size": 644149,
+  "format": "TAP",
+  "files": [
+    "Mind Twisters (1982)(Romik).tap"
+  ],
+  "title": "Mind Twisters",
+  "year": "1982",
+  "publisher": "Romik Software",
+  "developer": "PR Software",
+  "genres": [
+    "Sammlung",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Eine Sammlung mit vier Denk- und Kartenspielen gegen den Computer. „Blackjack“ beginnt mit 1000 Pfund und hat das Ziel, bei 20.000 Pfund die Bank zu sprengen; bei „Decipher“ ist ein verdeckter Farbcode zu erraten. „Four Thought“ verlangt vier eigene Steine in einer Reihe, und bei „Teaser“ wählt man abwechselnd mit dem VC20 Zahlenfelder, um mit drei davon die Summe 15 zu erreichen.\n\nVC20 ohne Speichererweiterung, Kassette. Aus einem Menü wird das gewünschte Spiel mit den Tasten 1 bis 4 gewählt und nachgeladen; gespielt wird über die Tastatur, die Texte sind englisch. Romik veröffentlichte die Sammlung in Lizenz von PR Software.",
+  "texts": {
+    "de": "Eine Sammlung mit vier Denk- und Kartenspielen gegen den Computer. „Blackjack“ beginnt mit 1000 Pfund und hat das Ziel, bei 20.000 Pfund die Bank zu sprengen; bei „Decipher“ ist ein verdeckter Farbcode zu erraten. „Four Thought“ verlangt vier eigene Steine in einer Reihe, und bei „Teaser“ wählt man abwechselnd mit dem VC20 Zahlenfelder, um mit drei davon die Summe 15 zu erreichen.\n\nVC20 ohne Speichererweiterung, Kassette. Aus einem Menü wird das gewünschte Spiel mit den Tasten 1 bis 4 gewählt und nachgeladen; gespielt wird über die Tastatur, die Texte sind englisch. Romik veröffentlichte die Sammlung in Lizenz von PR Software.",
+    "en": "A collection of four puzzle and card games against the computer. “Blackjack” starts with 1,000 pounds and aims to break the bank at 20,000 pounds; in “Decipher” a hidden colour code has to be guessed. “Four Thought” asks for four of your own counters in a row, and in “Teaser” you take turns with the VIC picking numbered boxes, trying to reach a total of 15 with three of them.\n\nFor the unexpanded VIC-20, on cassette. The wanted game is chosen from a menu with the keys 1 to 4 and then loaded; it is played on the keyboard, with English text. Romik released the collection under licence from PR Software."
+  },
+  "images": {
+    "ss": "images/3e/3e4a2fc0170e4c5ec3d2382f137d31cd99919c4b.png",
+    "sstitle": "images/ec/ec0aedc5e2f1012e8c52300599839f5ead88bdb5.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

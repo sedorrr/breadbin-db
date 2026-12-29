@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "3a95f4882164453a81a267af84ec3d289cd2d7c7",
+  "md5": "119052171868d4a70676efa03553433c",
+  "crc32": "a51adfe2",
+  "size": 359106,
+  "format": "TAP",
+  "files": [
+    "Bonzo (1981)(Audiogenic)[8k].tap"
+  ],
+  "title": "Bonzo",
+  "year": "1982",
+  "publisher": "Audiogenic",
+  "developer": "H. A. Hubers",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein kleiner Arbeiter sammelt Kisten ein, die auf mehreren mit Leitern verbundenen Etagen verteilt sind. Er beginnt ganz unten, die Bonzos starten oben und jagen ihn. Leitern und Kisten werden zufällig verteilt, sodass jedes Spiel anders aussieht. Ist ein Bild leer geräumt, folgt das nächste mit wertvolleren Kisten und mehr Verfolgern.\n\nKassettenspiel für PAL-Geräte mit 8 oder 16 KB Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten P, Punkt, L und Semikolon. Die zehn besten Ergebnisse lassen sich mit Namen speichern. Laut einem Test von 1984 reagiert der Joystick erst, wenn die Bandtaste gelöst ist.\n\nCode: H. A. Hubers",
+  "texts": {
+    "de": "Ein kleiner Arbeiter sammelt Kisten ein, die auf mehreren mit Leitern verbundenen Etagen verteilt sind. Er beginnt ganz unten, die Bonzos starten oben und jagen ihn. Leitern und Kisten werden zufällig verteilt, sodass jedes Spiel anders aussieht. Ist ein Bild leer geräumt, folgt das nächste mit wertvolleren Kisten und mehr Verfolgern.\n\nKassettenspiel für PAL-Geräte mit 8 oder 16 KB Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten P, Punkt, L und Semikolon. Die zehn besten Ergebnisse lassen sich mit Namen speichern. Laut einem Test von 1984 reagiert der Joystick erst, wenn die Bandtaste gelöst ist.\n\nCode: H. A. Hubers",
+    "en": "A little workman collects boxes scattered over several floors joined by ladders. He starts at the bottom, while the Bonzos set off from the top and chase him. Ladders and boxes are placed at random, so no two games look the same. Once a screen has been cleared, the next one brings more valuable boxes and more pursuers.\n\nA cassette game for PAL machines with an 8 or 16 KB memory expansion. It is controlled with a joystick or the P, full stop, L and semicolon keys. The ten best scores can be saved with names. According to a 1984 review, the joystick only responds once the tape has been switched off.\n\nCode: H. A. Hubers"
+  },
+  "images": {
+    "ss": "images/70/700dd8962f0c5c3bc9a8d0d4667d695def51856a.png",
+    "sstitle": "images/a9/a96dbbc8f05ed6a558e349ea755e5b69ffb0d1c4.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

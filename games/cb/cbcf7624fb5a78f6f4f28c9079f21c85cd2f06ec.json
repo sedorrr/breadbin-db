@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "cbcf7624fb5a78f6f4f28c9079f21c85cd2f06ec",
+  "md5": "84c644da63abe534b1f375c10cff2a54",
+  "crc32": "92cc6324",
+  "size": 1682,
+  "format": "PRG",
+  "files": [
+    "bunnyblitz.prg"
+  ],
+  "title": "Bunny Blitz",
+  "year": "2026",
+  "publisher": "Tynemouth Software",
+  "developer": "Dave Curran",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel nach dem Muster von „Blitz“: Ein Flugzeug überquert eine Stadt und sinkt mit jedem Durchgang. Mit Bomben muss der Spieler die Häuser abtragen, bevor das Flugzeug gegen eines prallt. Je Anlauf stehen 30 Bomben bereit; nach der Landung folgt die nächste Stadt. Vorlage ist das BASIC-Spiel „Rabbit Blitz“ von C. Simun, hier in Maschinensprache neu geschrieben.\n\nProgramm für den VC20 ohne Speichererweiterung. Die Leertaste wirft eine Bombe ab.",
+  "texts": {
+    "de": "Ein Spiel nach dem Muster von „Blitz“: Ein Flugzeug überquert eine Stadt und sinkt mit jedem Durchgang. Mit Bomben muss der Spieler die Häuser abtragen, bevor das Flugzeug gegen eines prallt. Je Anlauf stehen 30 Bomben bereit; nach der Landung folgt die nächste Stadt. Vorlage ist das BASIC-Spiel „Rabbit Blitz“ von C. Simun, hier in Maschinensprache neu geschrieben.\n\nProgramm für den VC20 ohne Speichererweiterung. Die Leertaste wirft eine Bombe ab.",
+    "en": "A game after the pattern of “Blitz”: a plane crosses a city and sinks lower with each pass. The player has to level the buildings with bombs before the plane hits one of them. There are 30 bombs per attempt, and a landing leads to the next city. It is based on the BASIC game “Rabbit Blitz” by C. Simun, rewritten here in machine code.\n\nProgram for the unexpanded VIC-20. The space bar drops a bomb."
+  },
+  "images": {
+    "ss": "images/71/716a534efb60ace1c55e3ad3f9051b232da56e82.png",
+    "sstitle": "images/d5/d53a636a9f2f926fc1bcd2c292c9e7c413dcd721.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

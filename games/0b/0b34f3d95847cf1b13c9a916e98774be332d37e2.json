@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0b34f3d95847cf1b13c9a916e98774be332d37e2",
+  "md5": "ba8ae280b504f1defff93f606e2bc863",
+  "crc32": "a9403072",
+  "size": 1428,
+  "format": "PRG",
+  "files": [
+    "Simon (1982)(Anirog).prg"
+  ],
+  "title": "Simon",
+  "year": "1982",
+  "publisher": "Anirog",
+  "genres": [
+    "Gelegenheitsspiel"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Merkspiels Simon: Der Computer zeigt eine Folge aus vier Farben mit zugehörigen Tönen, die anschließend in derselben Reihenfolge wiederholt werden muss. Nach jedem Erfolg wird die Folge um einen Schritt länger. Bei einem Fehler beginnt das Spiel von vorn.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung. Eingegeben wird mit den Tasten 5 bis 8, die auf der Tastatur mit den passenden Farben beschriftet sind. Eine Anleitung ist eingebaut.",
+  "texts": {
+    "de": "Umsetzung des Merkspiels Simon: Der Computer zeigt eine Folge aus vier Farben mit zugehörigen Tönen, die anschließend in derselben Reihenfolge wiederholt werden muss. Nach jedem Erfolg wird die Folge um einen Schritt länger. Bei einem Fehler beginnt das Spiel von vorn.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung. Eingegeben wird mit den Tasten 5 bis 8, die auf der Tastatur mit den passenden Farben beschriftet sind. Eine Anleitung ist eingebaut.",
+    "en": "A version of the memory game Simon: the computer shows a sequence of four colours with matching sounds, which then has to be repeated in the same order. After each success the sequence grows by one step. A mistake sends the game back to the start.\n\nBASIC program for the unexpanded VIC-20. Input is with the keys 5 to 8, which carry the matching colour names on the keyboard. Instructions are built in."
+  },
+  "images": {
+    "ss": "images/7b/7b849590c61d3239807dc238a075c9887784afd8.png",
+    "sstitle": "images/28/28e39a591807e84227c5adc2c39b423cd24914da.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "77e480f56259459a0654751efda1417a689d83c5",
+  "md5": "581933b5fa5f2dcfbc6668730d8cee54",
+  "crc32": "505ba5ea",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Aggressor (1982)(HES)(NTSC)[a][A000].crt"
+  ],
+  "title": "Aggressor",
+  "year": "1982",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler fliegt den Kampfjäger VX6 Marauder über eine seitlich scrollende Berglandschaft und hält die Zaurianer davon ab, ein seltenes Erz für ihre Schutzschilde zu erbeuten. Gegnerische Schiffe schnappen sich Figuren vom Boden und verwandeln sich am oberen Bildrand in Mutanten. Das Prinzip folgt dem Automaten Defender, allerdings ohne Radaranzeige.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung, mit Fassungen für NTSC und PAL. Gesteuert wird mit dem Joystick: Zum Wenden drückt man ihn entgegen der Flugrichtung, F7 zündet eine Smartbombe. Vor dem Start wird ein Schwierigkeitsgrad angezeigt, es gibt zehn Stufen. In Europa erschien das Spiel bei Llamasoft als Andes Attack.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Der Spieler fliegt den Kampfjäger VX6 Marauder über eine seitlich scrollende Berglandschaft und hält die Zaurianer davon ab, ein seltenes Erz für ihre Schutzschilde zu erbeuten. Gegnerische Schiffe schnappen sich Figuren vom Boden und verwandeln sich am oberen Bildrand in Mutanten. Das Prinzip folgt dem Automaten Defender, allerdings ohne Radaranzeige.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung, mit Fassungen für NTSC und PAL. Gesteuert wird mit dem Joystick: Zum Wenden drückt man ihn entgegen der Flugrichtung, F7 zündet eine Smartbombe. Vor dem Start wird ein Schwierigkeitsgrad angezeigt, es gibt zehn Stufen. In Europa erschien das Spiel bei Llamasoft als Andes Attack.\n\nCode: Jeff Minter",
+    "en": "The player flies the VX6 Marauder fighter over a sideways-scrolling mountain landscape and keeps the Zaurians from getting a rare ore they need for their force fields. Enemy ships snatch figures from the ground and turn into mutants at the top of the screen. The game follows the arcade title Defender, but without a radar display.\n\n8 KB cartridge for the unexpanded VIC-20, with releases for NTSC and PAL. Played with a joystick: push it against the flight direction to turn around, and F7 sets off a smart bomb. A skill level is shown before the start, and there are ten of them. In Europe Llamasoft released the game as Andes Attack.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/ad/ad34d9c7ae63370d5eed1160e201baa32371526a.png",
+    "sstitle": "images/7f/7f0691d13f281a8ee6db3d1a4b9abb628d111c4c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

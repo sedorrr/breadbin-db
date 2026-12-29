@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "fbd2e197ffe8061edc7b78a2d5c7140a48984ed2",
+  "md5": "5750f78e0b221d5c0b037e26b1d00d69",
+  "crc32": "f39bc169",
+  "size": 184687,
+  "format": "TAP",
+  "files": [
+    "Chomper Man (1983)(Mogul).tap"
+  ],
+  "title": "Chomper Man",
+  "year": "1983",
+  "publisher": "Victory Software",
+  "developer": "Bruce Robinson",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Spielfigur läuft durch ein Labyrinth und frisst die ausgelegten Punkte, während Verfolger sie zu fangen versuchen. Das Spiel hat acht verschiedene Bilder.\n\nLäuft auf dem VC20 ohne Speichererweiterung, Steuerung mit Joystick oder Tastatur. Victory Software bot den Titel für VC20 und C64 an; Ausgaben liefen auch über Mogul.\n\nCode: Bruce Robinson",
+  "texts": {
+    "de": "Eine Spielfigur läuft durch ein Labyrinth und frisst die ausgelegten Punkte, während Verfolger sie zu fangen versuchen. Das Spiel hat acht verschiedene Bilder.\n\nLäuft auf dem VC20 ohne Speichererweiterung, Steuerung mit Joystick oder Tastatur. Victory Software bot den Titel für VC20 und C64 an; Ausgaben liefen auch über Mogul.\n\nCode: Bruce Robinson",
+    "en": "A character moves through a maze eating the dots while pursuers try to catch it. The game has eight different screens.\n\nRuns on the unexpanded VIC-20, played with a joystick or the keyboard. Victory Software offered the title for the VIC-20 and C64; copies were also released through Mogul.\n\nCode: Bruce Robinson"
+  },
+  "images": {
+    "ss": "images/b3/b36d63b6bab8fa4a6570085983daf1d70efbae6c.png",
+    "sstitle": "images/b3/b36d63b6bab8fa4a6570085983daf1d70efbae6c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

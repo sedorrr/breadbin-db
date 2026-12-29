@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "8360be3d0c151412626350c4c303c4956fc7da5b",
+  "md5": "45c05ccdcc5110de427eeb62bcb99d6c",
+  "crc32": "c2c71111",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Spills and Fills (1983)(Creative)(NTSC)[A000].crt"
+  ],
+  "title": "Spills & Fills",
+  "year": "1983",
+  "publisher": "Creative Software",
+  "developer": "Marc-Thomas Clifton",
+  "genres": [
+    "Lernspiel",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Lernspiel um das Füllen von Behältern. Unter einem Wasserhahn fährt ein Fließband mit Gefäßen verschiedener Form vorbei, vom Auto bis zum Haus. Sie sollen gefüllt werden, ohne dass etwas danebenläuft. Am Ende zeigt eine Übersicht die Zahl der Füllungen und die verschüttete Menge neben den Werten des vorigen Durchgangs.\n\nModul für den VC20 ohne Speichererweiterung, ausgelegt auf NTSC. Zur Wahl stehen normale und verrückte Formen; ein Spiel lässt sich neu oder unverändert wiederholen. Gesteuert wird mit dem Joystick.\n\nCode: Marc-Thomas Clifton",
+  "texts": {
+    "de": "Ein Lernspiel um das Füllen von Behältern. Unter einem Wasserhahn fährt ein Fließband mit Gefäßen verschiedener Form vorbei, vom Auto bis zum Haus. Sie sollen gefüllt werden, ohne dass etwas danebenläuft. Am Ende zeigt eine Übersicht die Zahl der Füllungen und die verschüttete Menge neben den Werten des vorigen Durchgangs.\n\nModul für den VC20 ohne Speichererweiterung, ausgelegt auf NTSC. Zur Wahl stehen normale und verrückte Formen; ein Spiel lässt sich neu oder unverändert wiederholen. Gesteuert wird mit dem Joystick.\n\nCode: Marc-Thomas Clifton",
+    "en": "A learning game about filling containers. A conveyor belt carries vessels of various shapes, from a car to a house, past beneath a tap. They are to be filled without anything running down the side. At the end a summary shows the number of fills and the amount spilled next to the figures of the previous round.\n\nCartridge for the unexpanded VIC-20, designed for NTSC. There is a choice of normal and crazy shapes, and a game can be started afresh or repeated unchanged. Controlled with the joystick.\n\nCode: Marc-Thomas Clifton"
+  },
+  "images": {
+    "ss": "images/a8/a8b82bdf82f03a7dc53301e212ede0b29eb1414e.png",
+    "sstitle": "images/d1/d15ba3dde90f5a0ab542cb348790b2869139d974.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

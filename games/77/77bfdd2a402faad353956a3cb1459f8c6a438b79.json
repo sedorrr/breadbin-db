@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "77bfdd2a402faad353956a3cb1459f8c6a438b79",
+  "md5": "1788714ccd32c96c14d378e4efe7d445",
+  "crc32": "d7b7ae04",
+  "size": 1518275,
+  "format": "TAP",
+  "files": [
+    "Subspace Striker (1982)(Pixel)[16k].tap"
+  ],
+  "title": "Subspace Striker",
+  "year": "1982",
+  "publisher": "Pixel Productions",
+  "developer": "Pixel Productions",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Eine U-Boot-Jagd im Weltraum: Man befehligt die „Swordfish“, die aus dem Subraum heraus die Nachschubwege der Föderation stören soll. Ein Sensor meldet Schiffe auf der anderen Seite, doch zum Feuern muss das Boot auftauchen und ist dann selbst angreifbar. Im Zielfernrohr richtet man die Höhe aus und feuert aus zwei Rohren, bevor man wieder abtaucht. Frachter, Sweeper, Kreuzer und Träger sind die Ziele; Kreuzer antworten mit Subraumminen.\n\nKassette für den VC20 mit 16 KByte Speichererweiterung, PAL. Gespielt wird über die Tastatur: + und - zum Zielen, 1 und 2 für die Torpedorohre, D zum Abtauchen und S zum Auftauchen. Je Fahrt stehen zehn Torpedos bereit, eine kurze Anleitung ist im Spiel enthalten. Pixel brachte das Spiel auch zusammen mit „Zor“ auf einer Kassette heraus.",
+  "texts": {
+    "de": "Eine U-Boot-Jagd im Weltraum: Man befehligt die „Swordfish“, die aus dem Subraum heraus die Nachschubwege der Föderation stören soll. Ein Sensor meldet Schiffe auf der anderen Seite, doch zum Feuern muss das Boot auftauchen und ist dann selbst angreifbar. Im Zielfernrohr richtet man die Höhe aus und feuert aus zwei Rohren, bevor man wieder abtaucht. Frachter, Sweeper, Kreuzer und Träger sind die Ziele; Kreuzer antworten mit Subraumminen.\n\nKassette für den VC20 mit 16 KByte Speichererweiterung, PAL. Gespielt wird über die Tastatur: + und - zum Zielen, 1 und 2 für die Torpedorohre, D zum Abtauchen und S zum Auftauchen. Je Fahrt stehen zehn Torpedos bereit, eine kurze Anleitung ist im Spiel enthalten. Pixel brachte das Spiel auch zusammen mit „Zor“ auf einer Kassette heraus.",
+    "en": "A submarine hunt in space: the player commands the “Swordfish”, which is to disrupt the Federation's supply lanes from subspace. A sensor reports ships on the other side, but the vessel has to surface in order to fire and is then open to attack itself. The player lines up the height in the target scan and fires from two tubes before diving again. Freighters, sweepers, cruisers and carriers are the targets; cruisers respond with subspace mines.\n\nCassette for the VIC-20 with 16 KB of memory expansion, PAL. Played on the keyboard: + and - to aim, 1 and 2 for the torpedo tubes, D to dive and S to surface. Each run provides ten torpedoes, and short instructions are included in the game. Pixel also released the game together with “Zor” on one cassette."
+  },
+  "images": {
+    "ss": "images/4e/4eac593036c7539042a218e9e3afa64edf5744ac.png",
+    "sstitle": "images/0f/0f572bff48c021d6bcd07dff7ceb359367ba54d0.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f6afd1a2dd09ea09fc92916137fd67ebe9e550c5",
+  "md5": "e7046f4ccd2648ef3704f124ec9862e7",
+  "crc32": "82f0866f",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Galaxian (1983)(Atari)(NTSC-PAL)[A000].crt"
+  ],
+  "title": "Galaxian",
+  "year": "1984",
+  "publisher": "Atarisoft",
+  "developer": "Bill Bogenreif (Designer Software)",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automatenspiels von Namco. Am unteren Bildrand steuert man ein Raumschiff nach links und rechts und schießt eine Formation von Außerirdischen ab. Einzelne Gegner lösen sich aus dem Verband, stürzen sich feuernd nach unten und müssen getroffen oder umflogen werden. Es ist immer nur ein eigener Schuss unterwegs: Erst wenn er trifft oder den Bildschirm verlässt, kann man erneut feuern.\n\nDas Modul mit 8 KByte läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten und wird mit dem Joystick gespielt. Im Titelbild steht das Copyright 1983, erschienen ist die VC20-Fassung 1984. Im Modul ist der Name des Programmierers als Text versteckt.\n\nCode: Bill Bogenreif",
+  "texts": {
+    "de": "Umsetzung des Automatenspiels von Namco. Am unteren Bildrand steuert man ein Raumschiff nach links und rechts und schießt eine Formation von Außerirdischen ab. Einzelne Gegner lösen sich aus dem Verband, stürzen sich feuernd nach unten und müssen getroffen oder umflogen werden. Es ist immer nur ein eigener Schuss unterwegs: Erst wenn er trifft oder den Bildschirm verlässt, kann man erneut feuern.\n\nDas Modul mit 8 KByte läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten und wird mit dem Joystick gespielt. Im Titelbild steht das Copyright 1983, erschienen ist die VC20-Fassung 1984. Im Modul ist der Name des Programmierers als Text versteckt.\n\nCode: Bill Bogenreif",
+    "en": "Conversion of the Namco arcade game. You move a spaceship left and right along the bottom of the screen and shoot down a formation of aliens. Individual enemies break away, dive towards you while firing and have to be hit or dodged. Only one of your shots can be in flight at a time: you cannot fire again until it hits something or leaves the screen.\n\nThe 8 KB cartridge runs without memory expansion on PAL and NTSC machines and is played with the joystick. The title screen carries a 1983 copyright, while the VIC-20 version was released in 1984. The programmer's name is hidden as text inside the cartridge.\n\nCode: Bill Bogenreif"
+  },
+  "images": {
+    "ss": "images/4c/4cb15e25040647490ca9eefea2f85c6c5cb5c110.png",
+    "sstitle": "images/30/308c82eaa17da6c6afa66993dc329d0e718ee4cc.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

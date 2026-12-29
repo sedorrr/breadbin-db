@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a5875caee51078e80e47709a2f63b7c918176e88",
+  "md5": "1b541f9abf1a34dd8110d3899728948d",
+  "crc32": "4a01e559",
+  "size": 204607,
+  "format": "TAP",
+  "files": [
+    "Addition Invaders (1982)(CommData).tap"
+  ],
+  "title": "Addition Invaders",
+  "year": "1982",
+  "publisher": "Comm*Data Computer House",
+  "genres": [
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Untertassen sinken auf die eigene Basis herab, und jede trägt eine Additionsaufgabe. Wer das richtige Ergebnis eintippt, bevor das Schiff unten ankommt, schießt es ab. Ziel sind möglichst viele Abschüsse in zwei Minuten; erreicht auch nur ein Schiff die Basis, ist das Spiel verloren, und die Lösung wird gezeigt.\n\nKassette für den VC20 ohne Speichererweiterung. Nach der Anleitung wählt man mit 1 bis 4 eine von vier Schwierigkeitsstufen, die Antworten werden mit den Zifferntasten eingegeben. Im Spiel selbst steht der Titel „Math Invaders“, auch „Invaders Addition“ ist gebräuchlich; mit „Invaders Subtraction“ gibt es ein Gegenstück.",
+  "texts": {
+    "de": "Untertassen sinken auf die eigene Basis herab, und jede trägt eine Additionsaufgabe. Wer das richtige Ergebnis eintippt, bevor das Schiff unten ankommt, schießt es ab. Ziel sind möglichst viele Abschüsse in zwei Minuten; erreicht auch nur ein Schiff die Basis, ist das Spiel verloren, und die Lösung wird gezeigt.\n\nKassette für den VC20 ohne Speichererweiterung. Nach der Anleitung wählt man mit 1 bis 4 eine von vier Schwierigkeitsstufen, die Antworten werden mit den Zifferntasten eingegeben. Im Spiel selbst steht der Titel „Math Invaders“, auch „Invaders Addition“ ist gebräuchlich; mit „Invaders Subtraction“ gibt es ein Gegenstück.",
+    "en": "Flying saucers sink towards the player's base, each carrying an addition problem. Typing the right answer before the ship arrives shoots it down. The aim is to destroy as many as possible in two minutes; if even one ship reaches the base, the game is lost and the solution is shown.\n\nCassette for the unexpanded VIC-20. After the instructions, keys 1 to 4 select one of four difficulty levels, and answers are typed on the number keys. The game itself carries the title “Math Invaders”, and “Invaders Addition” is also used; “Invaders Subtraction” is its counterpart."
+  },
+  "images": {
+    "ss": "images/2c/2c743898d664ee508ce9b8256af63f50854ebd48.png",
+    "sstitle": "images/80/807a25b0ebda2ef45f9def9224ea9f8395634990.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

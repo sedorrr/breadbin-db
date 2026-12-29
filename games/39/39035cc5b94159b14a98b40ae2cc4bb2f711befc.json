@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "39035cc5b94159b14a98b40ae2cc4bb2f711befc",
+  "md5": "cf9219c873203a06ec0c1ae571aca0bc",
+  "crc32": "605f4592",
+  "size": 293655,
+  "format": "TAP",
+  "files": [
+    "Brainstorm (1982)(Pixel).tap"
+  ],
+  "title": "Brainstorm",
+  "year": "1982",
+  "publisher": "Pixel Productions",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Eine Variante des alten Rätsels um die Flussüberquerung: Drei menschliche Forscher und drei Psionen, ihre telepathischen Führer, müssen auf einem Floß, das nur zwei trägt, über einen Fluss. Auf keinem Ufer dürfen die Psionen in der Überzahl sein, weil ihre Gedankenstrahlung dem menschlichen Gehirn schadet. Alle Menschen können rudern, von den Psionen nur Fred. Die Züge werden gezählt.\n\nKassettenspiel für den VC20 ohne Speichererweiterung in englischer Sprache, Eingabe über die Tastatur. Das Programm lag auch als Zugabe auf der Rückseite der Kassette von Harvester.",
+  "texts": {
+    "de": "Eine Variante des alten Rätsels um die Flussüberquerung: Drei menschliche Forscher und drei Psionen, ihre telepathischen Führer, müssen auf einem Floß, das nur zwei trägt, über einen Fluss. Auf keinem Ufer dürfen die Psionen in der Überzahl sein, weil ihre Gedankenstrahlung dem menschlichen Gehirn schadet. Alle Menschen können rudern, von den Psionen nur Fred. Die Züge werden gezählt.\n\nKassettenspiel für den VC20 ohne Speichererweiterung in englischer Sprache, Eingabe über die Tastatur. Das Programm lag auch als Zugabe auf der Rückseite der Kassette von Harvester.",
+    "en": "A variation on the old river-crossing puzzle: three human explorers and three psions, their telepathic guides, have to cross a river on a raft that only carries two. The psions must never outnumber the humans on either bank, because their mental emissions harm the human brain. All the humans can row, but of the psions only Fred can. The moves are counted.\n\nCassette game in English for the unexpanded VIC-20, controlled by keyboard. The program was also included as a bonus on the other side of the Harvester cassette."
+  },
+  "images": {
+    "ss": "images/25/256f026d785b43cc50dc3409db4ef3d72fcd0892.png",
+    "sstitle": "images/39/39143daa41fa0f7f2894299603e9c256c4dfcca1.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

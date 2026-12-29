@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "3a172b3631a4a44c1ceac070c7b0e171ad505688",
+  "md5": "7b9331ae4b936776c65851b135c698d5",
+  "crc32": "3efa3d06",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Bandits (1983)(Sirius)(NTSC)[A000].crt"
+  ],
+  "title": "Bandits",
+  "year": "1983",
+  "publisher": "Sirius Software",
+  "developer": "Leonard Bertoni",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf dem Mond lagern Vorräte, und außerirdische Diebe kommen in Wellen vom Mutterschiff herab, um sie zu stehlen. Mit einem Raumschiff am unteren Bildrand schießt man sie ab, bevor sie die rechte Ecke erreichen und dort ein Stück der Beute davontragen. Ein Schutzschirm macht das Schiff für kurze Zeit unverwundbar.\n\nErschien als Steckmodul (8 KByte) für den VC20 ohne Speichererweiterung, NTSC, Steuerung per Joystick. Umsetzung des Apple-II-Spiels von 1982.\n\nCode: Leonard Bertoni · Spielidee: Tony und Benny Ngo",
+  "texts": {
+    "de": "Auf dem Mond lagern Vorräte, und außerirdische Diebe kommen in Wellen vom Mutterschiff herab, um sie zu stehlen. Mit einem Raumschiff am unteren Bildrand schießt man sie ab, bevor sie die rechte Ecke erreichen und dort ein Stück der Beute davontragen. Ein Schutzschirm macht das Schiff für kurze Zeit unverwundbar.\n\nErschien als Steckmodul (8 KByte) für den VC20 ohne Speichererweiterung, NTSC, Steuerung per Joystick. Umsetzung des Apple-II-Spiels von 1982.\n\nCode: Leonard Bertoni · Spielidee: Tony und Benny Ngo",
+    "en": "Supplies are stored on the Moon, and alien thieves come down in waves from their mother ship to steal them. From a spaceship at the bottom of the screen the player shoots them before they reach the right-hand corner and carry off a piece of the loot. A shield makes the ship invulnerable for a short time.\n\nReleased on cartridge (8 KB) for the unexpanded VIC-20, NTSC, joystick control. A conversion of the 1982 Apple II game.\n\nCode: Leonard Bertoni · Game design: Tony and Benny Ngo"
+  },
+  "images": {
+    "ss": "images/ee/ee09a864051d9eb0590c11ce24912e79f29bef07.png",
+    "sstitle": "images/71/7197e5d72ab2174225561600a75a93d1d9bb1aab.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

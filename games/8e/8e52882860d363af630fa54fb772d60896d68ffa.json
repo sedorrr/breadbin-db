@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "8e52882860d363af630fa54fb772d60896d68ffa",
+  "md5": "a334f46905948236b7755c2426bf4ede",
+  "crc32": "c5dba43a",
+  "size": 316827,
+  "format": "TAP",
+  "files": [
+    "Rock Man (1984)(Mastertronic).tap"
+  ],
+  "title": "Rockman",
+  "year": "1984",
+  "publisher": "Mastertronic",
+  "developer": "Mark Srebalius, S. Srebalius",
+  "genres": [
+    "Puzzle",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "In 20 Höhlen liegen die Bruchstücke eines Amuletts, je Höhle acht. Rockman gräbt sich nach dem Prinzip von Boulder Dash durch das Erdreich und muss auf Felsen achten, die nachrutschen, sobald der Halt fehlt. Kreaturen und Totenköpfe sind tödlich; mit einem gezielten Steinschlag lassen sich die Kreaturen erledigen. Ihre Startpositionen sind zufällig, und die Zeit ist begrenzt.\n\nPAL-Fassung auf Kassette (Bestellnummer IV0068), läuft ohne Speichererweiterung. Gesteuert wird mit Joystick oder Tastatur, die Auswahl erfolgt beim Start. F1 hält das Spiel an, F3 setzt es zurück.\n\nCode: Mark Srebalius, S. Srebalius",
+  "texts": {
+    "de": "In 20 Höhlen liegen die Bruchstücke eines Amuletts, je Höhle acht. Rockman gräbt sich nach dem Prinzip von Boulder Dash durch das Erdreich und muss auf Felsen achten, die nachrutschen, sobald der Halt fehlt. Kreaturen und Totenköpfe sind tödlich; mit einem gezielten Steinschlag lassen sich die Kreaturen erledigen. Ihre Startpositionen sind zufällig, und die Zeit ist begrenzt.\n\nPAL-Fassung auf Kassette (Bestellnummer IV0068), läuft ohne Speichererweiterung. Gesteuert wird mit Joystick oder Tastatur, die Auswahl erfolgt beim Start. F1 hält das Spiel an, F3 setzt es zurück.\n\nCode: Mark Srebalius, S. Srebalius",
+    "en": "The fragments of an amulet are scattered over 20 caves, eight to a cave. Rockman digs through the earth in the manner of Boulder Dash and has to watch for rocks that fall as soon as their support is gone. Creatures and skulls are deadly; a well-placed rockfall will deal with the creatures. Their starting positions are random, and time is limited.\n\nPAL version on cassette (catalogue number IV0068), runs without a memory expansion. Controlled by joystick or keyboard, chosen at the start. F1 pauses the game and F3 resets it.\n\nCode: Mark Srebalius, S. Srebalius"
+  },
+  "images": {
+    "ss": "images/10/10d93f3c18428aefa0a18ce65f37a1a797caea0e.png",
+    "sstitle": "images/03/03c0566b062489101964ac2d3ea128159216f609.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

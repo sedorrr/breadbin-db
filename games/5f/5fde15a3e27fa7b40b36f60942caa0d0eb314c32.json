@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5fde15a3e27fa7b40b36f60942caa0d0eb314c32",
+  "md5": "85783c664e2b0c406c62417f842da1bc",
+  "crc32": "a34d951a",
+  "size": 16641,
+  "format": "PRG",
+  "files": [
+    "WizardsLab-VIC20.prg"
+  ],
+  "title": "Wizards Lab",
+  "year": "2026",
+  "publisher": "A. C. Wright",
+  "developer": "A. C. Wright",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Ein Fallspiel, in dem Stapel aus drei farbigen Tränken in einen Schacht fallen. Drei oder mehr gleiche Farben in einer Reihe, waagerecht, senkrecht oder schräg, lösen sich auf. Dazwischen fallen besondere Zutaten: Feuerkugeln räumen eine ganze Farbe ab, Blitze eine Zeile und Spalte, Bomben die Umgebung, Sterne verdoppeln die Punkte, Prismen passen zu jeder Farbe. Sie können sich gegenseitig auslösen.\n\n16-KByte-Modul für den VC20 ohne Speichererweiterung, dazu eine Programmdatei für 32 KByte. Gesteuert wird mit dem Joystick oder mit W, A, S, D und Leertaste; P hält an.",
+  "texts": {
+    "de": "Ein Fallspiel, in dem Stapel aus drei farbigen Tränken in einen Schacht fallen. Drei oder mehr gleiche Farben in einer Reihe, waagerecht, senkrecht oder schräg, lösen sich auf. Dazwischen fallen besondere Zutaten: Feuerkugeln räumen eine ganze Farbe ab, Blitze eine Zeile und Spalte, Bomben die Umgebung, Sterne verdoppeln die Punkte, Prismen passen zu jeder Farbe. Sie können sich gegenseitig auslösen.\n\n16-KByte-Modul für den VC20 ohne Speichererweiterung, dazu eine Programmdatei für 32 KByte. Gesteuert wird mit dem Joystick oder mit W, A, S, D und Leertaste; P hält an.",
+    "en": "A falling-block game in which stacks of three coloured potions drop into a well. Three or more of the same colour in a line, horizontally, vertically or diagonally, dissolve. Special ingredients fall in between: fireballs clear an entire colour, bolts a row and column, bombs their surroundings, stars double the score and prisms match any colour. They can set each other off.\n\nA 16 KB cartridge for the unexpanded VIC-20, plus a program file for 32 KB. Played with a joystick or with W, A, S, D and space; P pauses."
+  },
+  "images": {
+    "ss": "images/b2/b2532e5a635152615c7be2c7ac11de3fd2e29540.png",
+    "sstitle": "images/7e/7e4d5ec89964027af6062e1ba4170b164c49c8c5.png"
+  },
+  "platform": "vc20",
+  "model": "32k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

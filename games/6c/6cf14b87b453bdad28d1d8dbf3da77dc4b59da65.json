@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6cf14b87b453bdad28d1d8dbf3da77dc4b59da65",
+  "md5": "b6a0b9406dbdb13cd4dcb83f6a7b666d",
+  "crc32": "ba669b5f",
+  "size": 18211,
+  "format": "PRG",
+  "files": [
+    "Valley, The (1983)(ASP)[16k].prg"
+  ],
+  "title": "The Valley",
+  "year": "1983",
+  "publisher": "ASP Software",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Ein Rollenspiel in Echtzeit: Zur Wahl stehen Zauberer, Denker, Barbar, Krieger und Kleriker. Die Figur zieht durch ein Tal mit Wäldern, Sümpfen und dem Schwarzen Turm, kämpft mit Schwert oder Zauber gegen Ungeheuer und sucht Schätze wie das Amulett von Alarian und den Helm von Evanna. Erfahrung und Beute bestimmen den Rang.\n\nVC20 mit 16 KByte Speichererweiterung, Steuerung über die Tastatur: Die Zifferntasten dienen als Richtungsblock. An den sicheren Burgen lässt sich die Figur auf Kassette speichern. Die Vorlage erschien 1982 in der Zeitschrift „Computing Today“ und stammt von Henry Budgett, Peter Freebrey, Peter Green und Ron Harris.",
+  "texts": {
+    "de": "Ein Rollenspiel in Echtzeit: Zur Wahl stehen Zauberer, Denker, Barbar, Krieger und Kleriker. Die Figur zieht durch ein Tal mit Wäldern, Sümpfen und dem Schwarzen Turm, kämpft mit Schwert oder Zauber gegen Ungeheuer und sucht Schätze wie das Amulett von Alarian und den Helm von Evanna. Erfahrung und Beute bestimmen den Rang.\n\nVC20 mit 16 KByte Speichererweiterung, Steuerung über die Tastatur: Die Zifferntasten dienen als Richtungsblock. An den sicheren Burgen lässt sich die Figur auf Kassette speichern. Die Vorlage erschien 1982 in der Zeitschrift „Computing Today“ und stammt von Henry Budgett, Peter Freebrey, Peter Green und Ron Harris.",
+    "en": "A real-time role-playing game in which you choose a wizard, thinker, barbarian, warrior or cleric. Your character travels through a valley with woods, swamps and the Black Tower, fights monsters with sword or spell and searches for treasures such as the Amulet of Alarian and the Helm of Evanna. Experience and loot determine your rating.\n\nRequires a VIC-20 with 16 KB of memory expansion and is played from the keyboard, with the number keys acting as a direction pad. The character can be saved to tape at the safe castles. The original appeared in the magazine “Computing Today” in 1982 and was written by Henry Budgett, Peter Freebrey, Peter Green and Ron Harris."
+  },
+  "images": {
+    "ss": "images/49/499d315d03acc3740f0bc7c9bddc101a4ecb0aa2.png",
+    "sstitle": "images/85/85daff08d0b5c4fc35fee69107c686359b4c7352.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

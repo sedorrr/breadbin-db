@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9f09073fee5870b3e669a59aeb05c8dd0846d30e",
+  "md5": "b7878b6fb09993d33c7ab0df937907c9",
+  "crc32": "f5a2f3af",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "alien8-vic20.d64"
+  ],
+  "title": "Alien 8",
+  "year": "2026",
+  "publisher": "gekka",
+  "developer": "gekka",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Ein isometrisches Abenteuer nach dem Spectrum-Spiel von Ultimate Play the Game aus dem Jahr 1985. Als Roboter durchsucht der Spieler die Räume eines Raumschiffs, sammelt Gegenstände und setzt sie an den Kälteschlafkammern ein, um die Schläfer an Bord zu retten.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick oder den Tasten W (gehen), A und D (drehen), S (aufheben) und Leertaste (springen).",
+  "texts": {
+    "de": "Ein isometrisches Abenteuer nach dem Spectrum-Spiel von Ultimate Play the Game aus dem Jahr 1985. Als Roboter durchsucht der Spieler die Räume eines Raumschiffs, sammelt Gegenstände und setzt sie an den Kälteschlafkammern ein, um die Schläfer an Bord zu retten.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick oder den Tasten W (gehen), A und D (drehen), S (aufheben) und Leertaste (springen).",
+    "en": "An isometric adventure based on the 1985 Spectrum game by Ultimate Play the Game. As a robot, the player searches the rooms of a spaceship, collects objects and fits them to the cryogenic chambers to save the sleepers on board.\n\nDisk for the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines. Played with a joystick or with the keys W (walk), A and D (turn), S (pick up) and space (jump)."
+  },
+  "images": {
+    "ss": "images/fc/fc0ee6a3d5c60f6acb718c4b206f5bd65bd061d8.png",
+    "sstitle": "images/4b/4b62a5b323e1d169fdad2ef2659e1034e5afe2e6.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

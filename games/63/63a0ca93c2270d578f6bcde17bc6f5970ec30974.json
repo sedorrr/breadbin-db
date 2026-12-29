@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "63a0ca93c2270d578f6bcde17bc6f5970ec30974",
+  "md5": "973d2a16bf26aad966a9f8771dc3b168",
+  "crc32": "89a8b4af",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "World at War, A (1983)(Handic)(PAL)[a][A000].crt"
+  ],
+  "title": "A World at War",
+  "year": "1983",
+  "publisher": "Handic",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Ein Kriegsspiel zwischen zwei gleich großen Ländern. Im Kalten Krieg baut der Spieler Raketenbasen, spioniert das Gebiet des Gegners aus oder aktiviert eine Basis und eröffnet damit den Krieg. Danach wird nicht mehr gebaut, und feindliche Raketen werden erst über dem eigenen Land sichtbar. Die Wertung berücksichtigt, wie viele Menschen auf beiden Seiten überleben.\n\nSteckmodul für den VC20 ohne Speichererweiterung, PAL, in englischer Sprache. Gesteuert wird über die Tastatur: F1 startet, B baut eine Basis, S spioniert und A aktiviert eine Basis. Orte werden mit Spaltenbuchstabe und Zeilennummer eingegeben.",
+  "texts": {
+    "de": "Ein Kriegsspiel zwischen zwei gleich großen Ländern. Im Kalten Krieg baut der Spieler Raketenbasen, spioniert das Gebiet des Gegners aus oder aktiviert eine Basis und eröffnet damit den Krieg. Danach wird nicht mehr gebaut, und feindliche Raketen werden erst über dem eigenen Land sichtbar. Die Wertung berücksichtigt, wie viele Menschen auf beiden Seiten überleben.\n\nSteckmodul für den VC20 ohne Speichererweiterung, PAL, in englischer Sprache. Gesteuert wird über die Tastatur: F1 startet, B baut eine Basis, S spioniert und A aktiviert eine Basis. Orte werden mit Spaltenbuchstabe und Zeilennummer eingegeben.",
+    "en": "A war game between two countries of equal size. During the cold war the player builds missile bases, spies on enemy territory, or activates a base and thereby starts the war. After that nothing more can be built, and enemy missiles only become visible above the player's own country. The score takes into account how many people survive on both sides.\n\nCartridge for the unexpanded VIC-20, PAL, in English. Played on the keyboard: F1 starts, B builds a base, S spies and A activates a base. Positions are entered as column letter and row number."
+  },
+  "images": {
+    "ss": "images/45/45e4aea931f7ddefec9bd744879b3404931240f2.png",
+    "sstitle": "images/3a/3a8b5ab1415e56d1d735fdffbdada3d402c046fb.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

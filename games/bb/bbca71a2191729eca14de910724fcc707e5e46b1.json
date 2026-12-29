@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "bbca71a2191729eca14de910724fcc707e5e46b1",
+  "md5": "5e67c2dc032376958756ced3936fae23",
+  "crc32": "fea2fce0",
+  "size": 658,
+  "format": "PRG",
+  "files": [
+    "Swarm (1983)(Temptation)[multipart].prg"
+  ],
+  "title": "Swarm",
+  "year": "1983",
+  "publisher": "Temptation Software",
+  "developer": "Andrew Haisley",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Schießspiel auf einem Gitterfeld nach dem Vorbild von Llamasofts „Matrix“: Der Spieler wehrt anrückende Angreifer mit Dauerbeschuss ab und sammelt Punkte für die Bestenmarke.\n\nVC20 ohne Speichererweiterung, gestartet wird mit dem Feuerknopf des Joysticks.\n\nCode: Andrew Haisley",
+  "texts": {
+    "de": "Schießspiel auf einem Gitterfeld nach dem Vorbild von Llamasofts „Matrix“: Der Spieler wehrt anrückende Angreifer mit Dauerbeschuss ab und sammelt Punkte für die Bestenmarke.\n\nVC20 ohne Speichererweiterung, gestartet wird mit dem Feuerknopf des Joysticks.\n\nCode: Andrew Haisley",
+    "en": "A shooter on a grid playfield modelled on Llamasoft's “Matrix”: the player holds off advancing attackers with constant fire and collects points for the high score.\n\nRuns on the unexpanded VIC-20; the joystick's fire button starts the game.\n\nCode: Andrew Haisley"
+  },
+  "images": {
+    "ss": "images/20/206c36ee6fea00ebbbdd89e10a8608e3ab2700b9.png",
+    "sstitle": "images/a0/a0b8444d49540d2c37e343569a093f829d712674.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

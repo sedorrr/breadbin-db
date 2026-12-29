@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f864fee3a07c1b67cd3cd3391e61be1922e8d2e5",
+  "md5": "0f83c4661c7c501f7705c9938271cc7c",
+  "crc32": "1c81be10",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "antattack-vic20-1.0.d64"
+  ],
+  "title": "Ant Attack",
+  "year": "2026",
+  "publisher": "gekka",
+  "developer": "gekka",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des isometrischen Spectrum-Spiels von Sandy White (Quicksilva, 1983). In einer ummauerten Stadt voller Riesenameisen sucht der Spieler als Junge oder Mädchen den vermissten Partner und führt ihn zum Ausgang. Gegen die Ameisen helfen Springen, Ausweichen und Granaten.\n\nDiskette für den VC20 mit mindestens 24-KByte-Erweiterung, läuft in PAL und NTSC. Vor dem Start wählt G oder B die Spielfigur; gesteuert wird mit dem Joystick oder mit W, A, S, D und Leertaste.",
+  "texts": {
+    "de": "Eine Umsetzung des isometrischen Spectrum-Spiels von Sandy White (Quicksilva, 1983). In einer ummauerten Stadt voller Riesenameisen sucht der Spieler als Junge oder Mädchen den vermissten Partner und führt ihn zum Ausgang. Gegen die Ameisen helfen Springen, Ausweichen und Granaten.\n\nDiskette für den VC20 mit mindestens 24-KByte-Erweiterung, läuft in PAL und NTSC. Vor dem Start wählt G oder B die Spielfigur; gesteuert wird mit dem Joystick oder mit W, A, S, D und Leertaste.",
+    "en": "A conversion of the isometric Spectrum game by Sandy White (Quicksilva, 1983). In a walled city full of giant ants the player, as a boy or a girl, looks for the missing partner and leads them to the exit. Jumping, dodging and grenades help against the ants.\n\nDisk for the VIC-20 with at least 24 KB expansion, runs on PAL and NTSC machines. G or B picks the character before the start; played with a joystick or with W, A, S, D and space."
+  },
+  "images": {
+    "ss": "images/53/537aaf292c9fee3bcd29046877d58c837616fc00.png",
+    "sstitle": "images/6f/6fcb0e958228b20222a67ae5ee8070d699dd342f.png"
+  },
+  "platform": "vc20",
+  "model": "24k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

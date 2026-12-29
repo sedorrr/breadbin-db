@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "94fa1639e57b898920d07aef4986d178a12cda08",
+  "md5": "60becaf4223e20101e153b6a39d07201",
+  "crc32": "93dbc23a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Frogrun (1983)(Anirog)[a].d64"
+  ],
+  "title": "Frogrun",
+  "year": "1983",
+  "publisher": "Anirog",
+  "developer": "Darrell Etherington",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Fünf Frösche müssen nacheinander vom unteren Bildschirmrand in die Froschlöcher am oberen Rand gebracht werden. Dabei sind zuerst schnelle Autos auf der Straße zu meiden, dann Schlangen am Ufer, bevor es über Baumstämme und Schildkröten den Fluss hinübergeht. Für jeden Frosch bleiben 25 Sekunden; nach einem geschafften Durchgang tauchen Alligatoren im Fluss auf und der Verkehr wird schneller.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten Q (hoch), A (runter), K (links) und L (rechts). Im Programm selbst heißt das Spiel „Frogger“.\n\nCode: Darrell Etherington",
+  "texts": {
+    "de": "Fünf Frösche müssen nacheinander vom unteren Bildschirmrand in die Froschlöcher am oberen Rand gebracht werden. Dabei sind zuerst schnelle Autos auf der Straße zu meiden, dann Schlangen am Ufer, bevor es über Baumstämme und Schildkröten den Fluss hinübergeht. Für jeden Frosch bleiben 25 Sekunden; nach einem geschafften Durchgang tauchen Alligatoren im Fluss auf und der Verkehr wird schneller.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten Q (hoch), A (runter), K (links) und L (rechts). Im Programm selbst heißt das Spiel „Frogger“.\n\nCode: Darrell Etherington",
+    "en": "Five frogs have to be brought one after another from the bottom of the screen into the frog holes at the top. First come fast cars on the highway, then snakes on the river bank, before logs and turtles carry the frog across the river. There are 25 seconds for each frog; once a screen has been cleared, alligators appear in the river and the traffic speeds up.\n\nRuns on the unexpanded VIC-20. Played with a joystick or with the keys Q (up), A (down), K (left) and L (right). Inside the program the game is called “Frogger”.\n\nCode: Darrell Etherington"
+  },
+  "images": {
+    "ss": "images/c0/c0b0c20f0b235eb36b551a51d971a6cb632c8caa.png",
+    "sstitle": "images/3d/3dacf75cfb381fed30ceae22a19442bc691ae824.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

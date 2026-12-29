@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "130089290a32fef990594398f8ebb2cd845b74b6",
+  "md5": "348427e069c5c2ebf67c278aef7fd5ae",
+  "crc32": "54128799",
+  "size": 2372,
+  "format": "PRG",
+  "files": [
+    "Power Blaster (1983)(Romik)[multipart].prg"
+  ],
+  "title": "Power Blaster",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "developer": "Chris Ratcliffe",
+  "genres": [
+    "Action / Labyrinth",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Im Jahr 2201 verhandeln Venusier und Marsianer über Frieden, während ein marsianischer Trupp ferngezündete Bomben legt. Als Kommandant eines venusischen Patrouillenschiffs fliegt man durch ein Labyrinth und räumt die Bomben mit dem Laser ab, der ganze Reihen auf einmal beseitigen kann. Die Marsianer jagen das Schiff; man soll sie nur im Notfall abschießen, denn nach je drei Abschüssen legen sie ihre Bomben schneller.\n\nVC20 ohne Speichererweiterung, das Programm lädt in zwei Teilen. Joystick oder Tastatur: A und D (links, rechts), F1 und F7 (hoch, runter), S (Feuer), Leertaste (Hyperraumsprung; mit Joystick Feuer plus vorwärts). Das Tempo ist von 1 (am schnellsten) bis 9 wählbar.\n\nCode: Chris Ratcliffe",
+  "texts": {
+    "de": "Im Jahr 2201 verhandeln Venusier und Marsianer über Frieden, während ein marsianischer Trupp ferngezündete Bomben legt. Als Kommandant eines venusischen Patrouillenschiffs fliegt man durch ein Labyrinth und räumt die Bomben mit dem Laser ab, der ganze Reihen auf einmal beseitigen kann. Die Marsianer jagen das Schiff; man soll sie nur im Notfall abschießen, denn nach je drei Abschüssen legen sie ihre Bomben schneller.\n\nVC20 ohne Speichererweiterung, das Programm lädt in zwei Teilen. Joystick oder Tastatur: A und D (links, rechts), F1 und F7 (hoch, runter), S (Feuer), Leertaste (Hyperraumsprung; mit Joystick Feuer plus vorwärts). Das Tempo ist von 1 (am schnellsten) bis 9 wählbar.\n\nCode: Chris Ratcliffe",
+    "en": "In the year 2201 Venusians and Martians are negotiating peace while a Martian squad plants remote-controlled bombs. As commander of a Venusian patrol ship you fly through a maze and clear the bombs with a laser that can wipe out whole rows at once. The Martians hunt the ship; you should shoot them only in an emergency, because after every three hits they lay their bombs faster.\n\nRuns on the unexpanded VIC-20; the program loads in two parts. Joystick or keyboard: A and D (left, right), F1 and F7 (up, down), S (fire), Space (hyperspace; fire plus forward on the joystick). The speed can be set from 1 (fastest) to 9.\n\nCode: Chris Ratcliffe"
+  },
+  "images": {
+    "ss": "images/7b/7bb1f824e45e37805f2d084b0659ede954bd8ac4.png",
+    "sstitle": "images/75/754c2113d9dfb87737c0db31da36c6f8be34b331.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

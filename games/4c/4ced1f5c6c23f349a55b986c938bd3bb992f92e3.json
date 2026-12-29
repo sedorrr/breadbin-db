@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4ced1f5c6c23f349a55b986c938bd3bb992f92e3",
+  "md5": "f8c5a081a8ab990e427edd3ec3270f9a",
+  "crc32": "8045213d",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Meteor Run (1982)(UMI)(PAL)[6000][multipart].crt"
+  ],
+  "title": "Meteor Run",
+  "year": "1982",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "Roger L. Merritt",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Das Flaggschiff einer Raumflotte bahnt sich den Weg durch Meteoritenfelder rund um einen roten Stern. Es bewegt sich in alle Richtungen, schießt waagerecht nach rechts und muss Meteoriten ausweichen, während fremde Schiffe mit Torpedos angreifen. Eine kleine Übersichtskarte zeigt, wo sich Gegner nähern. Mit der Zeit werden die Meteoriten dichter und die Angreifer aggressiver.\n\nModul für den VC20 ohne Speichererweiterung, PAL. Das Spiel beginnt mit drei Schiffen und wird mit dem Joystick gesteuert; der Feuerknopf bringt das eigene Schiff ins Spiel.\n\nCode: Roger L. Merritt",
+  "texts": {
+    "de": "Das Flaggschiff einer Raumflotte bahnt sich den Weg durch Meteoritenfelder rund um einen roten Stern. Es bewegt sich in alle Richtungen, schießt waagerecht nach rechts und muss Meteoriten ausweichen, während fremde Schiffe mit Torpedos angreifen. Eine kleine Übersichtskarte zeigt, wo sich Gegner nähern. Mit der Zeit werden die Meteoriten dichter und die Angreifer aggressiver.\n\nModul für den VC20 ohne Speichererweiterung, PAL. Das Spiel beginnt mit drei Schiffen und wird mit dem Joystick gesteuert; der Feuerknopf bringt das eigene Schiff ins Spiel.\n\nCode: Roger L. Merritt",
+    "en": "The flagship of a space fleet makes its way through meteor fields around a red star. It moves in all directions, fires horizontally to the right and has to avoid the meteors while alien ships attack with torpedoes. A small overview map shows where enemies are approaching. Over time the meteors become denser and the attackers more aggressive.\n\nCartridge for the VIC-20 without memory expansion, PAL. The game begins with three ships and is controlled with a joystick; the fire button brings the player's ship into play.\n\nCode: Roger L. Merritt"
+  },
+  "images": {
+    "ss": "images/a7/a7c3261ce6791267ebea7428550d0c1ec239472c.png",
+    "sstitle": "images/17/174ad2f09f0955a71b65bd16e4cb5c833b0a6bb4.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

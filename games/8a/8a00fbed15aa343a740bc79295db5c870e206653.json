@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8a00fbed15aa343a740bc79295db5c870e206653",
+  "md5": "2b53892b19bfdb8f7c73ca22a0f27c29",
+  "crc32": "6d51aa60",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Metamorphosis (1982)(Mogul).prg"
+  ],
+  "title": "Metamorphosis",
+  "year": "1982",
+  "publisher": "Mogul Communications",
+  "genres": [
+    "Shoot'em Up",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler ist in das Nest der Cyglorx geraten. Roboterpanzer bewachen die Eier und versuchen ihn einzukreisen. Während er sich gegen sie wehrt, beginnen die Eier zu schlüpfen, und die Brut greift ebenfalls an. Schnelle Bewegungen und Dauerfeuer sind nötig, um zu überstehen.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick. Das Spiel stammt aus dem Programm der Victory Software, die es auch für den C64 anbot; die C64-Fassung heißt „Metamorphosis II“.",
+  "texts": {
+    "de": "Der Spieler ist in das Nest der Cyglorx geraten. Roboterpanzer bewachen die Eier und versuchen ihn einzukreisen. Während er sich gegen sie wehrt, beginnen die Eier zu schlüpfen, und die Brut greift ebenfalls an. Schnelle Bewegungen und Dauerfeuer sind nötig, um zu überstehen.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick. Das Spiel stammt aus dem Programm der Victory Software, die es auch für den C64 anbot; die C64-Fassung heißt „Metamorphosis II“.",
+    "en": "The player has stumbled into the nest of the Cyglorx. Robot tanks guard the eggs and try to close in. While the player fights them off, the eggs start hatching and the brood attacks too. Quick moves and rapid fire are needed to survive.\n\nRuns on the unexpanded VIC-20, played with a joystick. The game comes from the range of Victory Software, which also offered it for the C64; the C64 version is called “Metamorphosis II”."
+  },
+  "images": {
+    "ss": "images/01/013c77593894574a7e2f1213053e3463dc075dd6.png",
+    "sstitle": "images/c0/c0104c0bc48011c8884c28a029b162dfc92ac022.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

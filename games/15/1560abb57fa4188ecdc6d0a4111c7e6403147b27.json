@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1560abb57fa4188ecdc6d0a4111c7e6403147b27",
+  "md5": "d441506e0d6bc855475f5587704b9f57",
+  "crc32": "921a5ab2",
+  "size": 3086,
+  "format": "PRG",
+  "files": [
+    "Ghosts (1983)(Anirog).prg"
+  ],
+  "title": "Ghosts",
+  "year": "1983",
+  "publisher": "Anirog",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Die Spielfigur läuft durch ein Labyrinth und sammelt Punkte ein, während drei Geister sie verfolgen. Wer eine der großen Pillen frisst, kann die Geister für kurze Zeit selbst fangen. Seitliche Durchgänge führen auf die andere Seite. Nach drei verlorenen Leben ist das Spiel vorbei.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung. Gesteuert wird mit den Tasten P (hoch), Punkt (runter), L (links) und Semikolon (rechts).",
+  "texts": {
+    "de": "Die Spielfigur läuft durch ein Labyrinth und sammelt Punkte ein, während drei Geister sie verfolgen. Wer eine der großen Pillen frisst, kann die Geister für kurze Zeit selbst fangen. Seitliche Durchgänge führen auf die andere Seite. Nach drei verlorenen Leben ist das Spiel vorbei.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung. Gesteuert wird mit den Tasten P (hoch), Punkt (runter), L (links) und Semikolon (rechts).",
+    "en": "The player's character runs through a maze collecting dots while three ghosts give chase. Eating one of the large pills lets the player catch the ghosts for a short while. Passages at the sides lead across to the other edge. The game ends after three lost lives.\n\nBASIC program for the unexpanded VIC-20. Controlled with the keys P (up), full stop (down), L (left) and semicolon (right)."
+  },
+  "images": {
+    "ss": "images/ef/eff144140bf4d0f479b20eae89bd20694e3bfb8f.png",
+    "sstitle": "images/97/97b683fbb6af6b172f13481873b57068d610430f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "e4199d159ae5728194f297097dc5565114256318",
+  "md5": "f29543ce24ae71e61d016578e45d8750",
+  "crc32": "808aa0dc",
+  "size": 517404,
+  "format": "TAP",
+  "files": [
+    "Blitzkrieg (1982)(Llamasoft).tap"
+  ],
+  "title": "Blitzkrieg",
+  "year": "1982",
+  "publisher": "Llamasoft",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Vulcan-Bomber fliegt über eine Stadt und verliert mit jedem Durchgang an Höhe. Das Flugzeug bewegt sich von selbst; man bestimmt nur, wann die Bomben fallen, und muss die Gebäude so weit abtragen, dass eine Landung möglich ist. Nach jeder Landung beginnt ein neuer Einsatz.\n\nLäuft auf dem VC20 ohne Speichererweiterung, erschien auf Kassette für PAL-Geräte. Zu Beginn wählt man einen Schwierigkeitsgrad von 1 bis 5, höhere Stufen bringen höhere Gebäude. Gespielt wird allein mit der Leertaste. Das Spiel ist auch unter dem Titel „Bomb Buenos Aires“ bekannt.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Ein Vulcan-Bomber fliegt über eine Stadt und verliert mit jedem Durchgang an Höhe. Das Flugzeug bewegt sich von selbst; man bestimmt nur, wann die Bomben fallen, und muss die Gebäude so weit abtragen, dass eine Landung möglich ist. Nach jeder Landung beginnt ein neuer Einsatz.\n\nLäuft auf dem VC20 ohne Speichererweiterung, erschien auf Kassette für PAL-Geräte. Zu Beginn wählt man einen Schwierigkeitsgrad von 1 bis 5, höhere Stufen bringen höhere Gebäude. Gespielt wird allein mit der Leertaste. Das Spiel ist auch unter dem Titel „Bomb Buenos Aires“ bekannt.\n\nCode: Jeff Minter",
+    "en": "A Vulcan bomber flies over a city, losing height with every pass. The plane moves by itself; you only decide when to drop the bombs, and have to flatten the buildings far enough to make a landing possible. Each landing is followed by a new mission.\n\nRuns on a VIC-20 without memory expansion and was released on cassette for PAL machines. You start by choosing a degree of difficulty from 1 to 5, with higher levels bringing taller buildings. The space bar is the only control. The game is also known as “Bomb Buenos Aires”.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/ef/ef5e710112f05abcc12babd077d526052587d1cd.png",
+    "sstitle": "images/3b/3b626e91b877449813e7664d17f4ea5c54c6b8cf.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

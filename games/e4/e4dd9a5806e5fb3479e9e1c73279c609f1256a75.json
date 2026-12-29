@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e4dd9a5806e5fb3479e9e1c73279c609f1256a75",
+  "md5": "8d656f2886e67e59906ba26ceed7730f",
+  "crc32": "c8979930",
+  "size": 605601,
+  "format": "TAP",
+  "files": [
+    "Wunda Walter (1984)(Interceptor)[16k].tap"
+  ],
+  "title": "Wunda Walter",
+  "year": "1984",
+  "publisher": "Interceptor Micros",
+  "genres": [
+    "Geschicklichkeit",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Walter, eine Art lebender Ballon, muss seinen Planeten Plato von pelzigen Fuzz-Bällen befreien, die durch ein Zeitmissgeschick dort gelandet sind. In einer scrollenden Landschaft zerquetscht er sie von oben, muss dabei aber Großmutters Gebiss, raues Gelände, Vulkane und Bäume meiden, denn er platzt leicht. Insgesamt gibt es vier Stufen mit unterschiedlichen Landschaften, darunter eine Eiswüste; weiter kommt man, wenn man lange genug durchhält.\n\nAuf Kassette für den VC20 mit 16 KByte Speichererweiterung erschienen. Gesteuert wird mit dem Joystick: links und rechts bewegen, mit gedrücktem Feuerknopf schweben, beim Loslassen landen.",
+  "texts": {
+    "de": "Walter, eine Art lebender Ballon, muss seinen Planeten Plato von pelzigen Fuzz-Bällen befreien, die durch ein Zeitmissgeschick dort gelandet sind. In einer scrollenden Landschaft zerquetscht er sie von oben, muss dabei aber Großmutters Gebiss, raues Gelände, Vulkane und Bäume meiden, denn er platzt leicht. Insgesamt gibt es vier Stufen mit unterschiedlichen Landschaften, darunter eine Eiswüste; weiter kommt man, wenn man lange genug durchhält.\n\nAuf Kassette für den VC20 mit 16 KByte Speichererweiterung erschienen. Gesteuert wird mit dem Joystick: links und rechts bewegen, mit gedrücktem Feuerknopf schweben, beim Loslassen landen.",
+    "en": "Walter, a kind of living balloon, has to rid his planet Plato of furry Fuzz-balls that ended up there through a time mishap. In a scrolling landscape he squashes them from above, but must avoid Grandma's false teeth, rough ground, volcanoes and trees, as he bursts easily. There are four levels with different landscapes, including a frozen waste; progress depends on surviving long enough.\n\nReleased on cassette for the VIC-20 with a 16 KB memory expansion. Played with a joystick: move left and right, hold fire to float and release it to land."
+  },
+  "images": {
+    "ss": "images/77/7736555e621cf23a92d5e2bf28069806fb39c066.png",
+    "sstitle": "images/46/46a578cc95c6d6255e668007f64033ab3a3f719a.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

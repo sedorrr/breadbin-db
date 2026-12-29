@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "e0563c4869d04136d60245bd41f58be7dc07891f",
+  "md5": "ed191b8082d62c10ae0bd9c31f4760d5",
+  "crc32": "4feda8f3",
+  "size": 164326,
+  "format": "TAP",
+  "files": [
+    "Frogger (1982)(Rabbit).tap"
+  ],
+  "title": "Hopper (J. F. Cain)",
+  "year": "1983",
+  "publisher": "Rabbit Software",
+  "developer": "J. F. Cain",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Frosch wird zuerst über eine befahrene Straße und danach über einen Fluss in seine Zielfelder am oberen Rand gebracht. Das Spielprinzip folgt „Frogger“.\n\nVC20 ohne Speichererweiterung. Unter demselben Titel führte Rabbit bereits seit 1982 ein anderes Programm von Thomas Kim.\n\nCode: J. F. Cain",
+  "texts": {
+    "de": "Ein Frosch wird zuerst über eine befahrene Straße und danach über einen Fluss in seine Zielfelder am oberen Rand gebracht. Das Spielprinzip folgt „Frogger“.\n\nVC20 ohne Speichererweiterung. Unter demselben Titel führte Rabbit bereits seit 1982 ein anderes Programm von Thomas Kim.\n\nCode: J. F. Cain",
+    "en": "A frog has to be taken first across a busy road and then across a river into its home bays at the top of the screen. The game follows the principle of “Frogger”.\n\nFor the unexpanded VIC-20. Under the same title, Rabbit had already offered a different program by Thomas Kim since 1982.\n\nCode: J. F. Cain"
+  },
+  "images": {
+    "ss": "images/5a/5adbf70dc86c3e9eeeef8247bcd5ec0880ad53cf.png",
+    "sstitle": "images/5c/5c0f1bc106592eee93ed034ad3f387a2311c7e77.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

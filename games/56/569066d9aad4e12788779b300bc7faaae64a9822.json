@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "569066d9aad4e12788779b300bc7faaae64a9822",
+  "md5": "10de915d26c99fb473d57a1588441b7f",
+  "crc32": "ae2f0581",
+  "size": 483172,
+  "format": "TAP",
+  "files": [
+    "Humphrey (1983)(Mr. Micro)[8k].tap"
+  ],
+  "title": "Humphrey",
+  "year": "1983",
+  "publisher": "Mr. Micro",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel nach dem Prinzip von „Q*bert“. Humphrey springt diagonal über ein Gebilde aus Würfeln und bekommt Punkte für die Würfel, auf denen er landet. Dabei weicht er hüpfenden Bomben aus. Der Bonus sinkt laufend und ist zugleich das Zeitlimit.\n\nKassette für den VC20 mit mindestens 8-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit A, S, K und L für die vier Diagonalen; der Startlevel ist wählbar. Humphrey erschien auch für C64, BBC Micro und MSX.",
+  "texts": {
+    "de": "Ein Spiel nach dem Prinzip von „Q*bert“. Humphrey springt diagonal über ein Gebilde aus Würfeln und bekommt Punkte für die Würfel, auf denen er landet. Dabei weicht er hüpfenden Bomben aus. Der Bonus sinkt laufend und ist zugleich das Zeitlimit.\n\nKassette für den VC20 mit mindestens 8-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit A, S, K und L für die vier Diagonalen; der Startlevel ist wählbar. Humphrey erschien auch für C64, BBC Micro und MSX.",
+    "en": "A game in the style of “Q*bert”. Humphrey leaps diagonally across a structure of cubes and scores points for the cubes he lands on. Bouncing bombs have to be avoided. The bonus keeps falling and doubles as the time limit.\n\nCassette for the VIC-20 with at least 8 KB expansion. Played with a joystick or with A, S, K and L for the four diagonals; the starting level can be chosen. Humphrey was also released for the C64, BBC Micro and MSX."
+  },
+  "images": {
+    "ss": "images/bc/bc7f614ed222769c825ecde934166dab4d70f0f5.png",
+    "sstitle": "images/1d/1dcd5dc9ea709b22d4ec3689dea1be835f185a1e.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

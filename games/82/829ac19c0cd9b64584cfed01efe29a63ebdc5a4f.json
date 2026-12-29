@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "829ac19c0cd9b64584cfed01efe29a63ebdc5a4f",
+  "md5": "3824dc787b3ac87b7908905a7c56f20f",
+  "crc32": "a944b201",
+  "size": 16384,
+  "format": "CRT",
+  "files": [
+    "Springer (1983)(Tigervision)(NTSC)[6000].crt"
+  ],
+  "title": "Springer",
+  "year": "1983",
+  "publisher": "Tigervision",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Der Hase Springer hüpft von Wolke zu Wolke nach oben zur Sonne. Dabei sammelt er Gegenstände ein und tritt nach Drachen und Eiern, aus denen mit der Zeit weitere Drachen werden. Das Spiel besteht aus mehreren unterschiedlich aufgebauten Bildern.\n\nSteckmodul (16 KByte) für den VC20 ohne Speichererweiterung, NTSC. Gesteuert wird mit dem Joystick, im Titelbild wählt man damit auch einen (links) oder zwei Spieler (rechts). Die Vorlage ist ein Automat von Orca; Tigervision veröffentlichte Springer auch für das Atari 2600.",
+  "texts": {
+    "de": "Der Hase Springer hüpft von Wolke zu Wolke nach oben zur Sonne. Dabei sammelt er Gegenstände ein und tritt nach Drachen und Eiern, aus denen mit der Zeit weitere Drachen werden. Das Spiel besteht aus mehreren unterschiedlich aufgebauten Bildern.\n\nSteckmodul (16 KByte) für den VC20 ohne Speichererweiterung, NTSC. Gesteuert wird mit dem Joystick, im Titelbild wählt man damit auch einen (links) oder zwei Spieler (rechts). Die Vorlage ist ein Automat von Orca; Tigervision veröffentlichte Springer auch für das Atari 2600.",
+    "en": "Springer the rabbit hops from cloud to cloud up towards the sun. Along the way he collects objects and kicks at dragons and at eggs, which turn into more dragons over time. The game consists of several screens with different layouts.\n\nCartridge (16 KB) for the unexpanded VIC-20, NTSC. Played with a joystick, which also selects one (left) or two players (right) on the title screen. Based on an arcade game by Orca; Tigervision also released Springer for the Atari 2600."
+  },
+  "images": {
+    "ss": "images/15/1523aab3cb3768677349fa805d49a9e1ebe82cc1.png",
+    "sstitle": "images/92/92c6a3c925ebba9568934db0447ba33d9b131119.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

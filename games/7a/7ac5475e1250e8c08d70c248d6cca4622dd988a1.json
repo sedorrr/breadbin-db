@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7ac5475e1250e8c08d70c248d6cca4622dd988a1",
+  "md5": "f705b5f7c56006da6af19dc81cc96a72",
+  "crc32": "701b4bc0",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "stargate_vic20.d64"
+  ],
+  "title": "Stargate",
+  "year": "2026",
+  "publisher": "ZeroPage Studios",
+  "developer": "MilaSoft",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Umsetzung des Williams-Automaten „Stargate“ von 1981, des Nachfolgers von „Defender“. Über einer Planetenoberfläche schützt der Spieler Menschen vor Außerirdischen, die sie entführen wollen. Eine Übersichtskarte zeigt die Umgebung, Smart Bombs und der Sprung durch den Hyperraum helfen in der Not, das Sternentor bringt das Schiff zu bedrohten Menschen.\n\nDiskette für den VC20 mit 32-KByte-Erweiterung, gesteuert mit Joystick und Tastatur; die Belegung steht im Titelbild.",
+  "texts": {
+    "de": "Eine Umsetzung des Williams-Automaten „Stargate“ von 1981, des Nachfolgers von „Defender“. Über einer Planetenoberfläche schützt der Spieler Menschen vor Außerirdischen, die sie entführen wollen. Eine Übersichtskarte zeigt die Umgebung, Smart Bombs und der Sprung durch den Hyperraum helfen in der Not, das Sternentor bringt das Schiff zu bedrohten Menschen.\n\nDiskette für den VC20 mit 32-KByte-Erweiterung, gesteuert mit Joystick und Tastatur; die Belegung steht im Titelbild.",
+    "en": "A conversion of the 1981 Williams arcade game “Stargate”, the successor to “Defender”. Above a planet's surface the player protects humans from aliens trying to abduct them. A scanner shows the surroundings, smart bombs and hyperspace help in an emergency, and the stargate takes the ship to humans in danger.\n\nDisk for the VIC-20 with 32 KB expansion, played with joystick and keyboard; the controls are listed on the title screen."
+  },
+  "images": {
+    "ss": "images/9e/9e972b6e6065e64a53dd87fcdc7f9eabdf4ab33d.png",
+    "sstitle": "images/f0/f08f8b18bcbf2b56d29ff3c3f031cc5bf673c7d3.png"
+  },
+  "platform": "vc20",
+  "model": "32k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

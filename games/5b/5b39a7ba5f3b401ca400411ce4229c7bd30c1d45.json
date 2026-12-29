@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "5b39a7ba5f3b401ca400411ce4229c7bd30c1d45",
+  "md5": "5acd29a705174fca00c32ee61547e24c",
+  "crc32": "18e177f1",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Jupiter Lander - VIC Super Lander (1981)(Commodore)[a2][A000].crt"
+  ],
+  "title": "Jupiter Lander",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Hitoshi Suzuki (HAL Laboratory)",
+  "genres": [
+    "Geschicklichkeit",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Eine Landefähre soll sicher auf dem Jupiter aufsetzen, nach dem Prinzip von „Lunar Lander“. Zur Wahl stehen drei unterschiedlich schwierige Landeplätze; je schwerer der Platz, desto höher der Bonus. Eine Skala am rechten Rand zeigt die Sinkgeschwindigkeit, und in Bodennähe wechselt das Bild in eine Nahansicht. Gelungene Landungen bringen Punkte und neuen Treibstoff, bis der Tank leer ist.\n\nSteckmodul (VIC-1907, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit der Tastatur: F1, F3 und F5 geben unterschiedlich starken Schub, A und D zünden die Seitendüsen. Der Titelbildschirm trägt den Namen „VIC Super Lander“.\n\nCode: Hitoshi Suzuki",
+  "texts": {
+    "de": "Eine Landefähre soll sicher auf dem Jupiter aufsetzen, nach dem Prinzip von „Lunar Lander“. Zur Wahl stehen drei unterschiedlich schwierige Landeplätze; je schwerer der Platz, desto höher der Bonus. Eine Skala am rechten Rand zeigt die Sinkgeschwindigkeit, und in Bodennähe wechselt das Bild in eine Nahansicht. Gelungene Landungen bringen Punkte und neuen Treibstoff, bis der Tank leer ist.\n\nSteckmodul (VIC-1907, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit der Tastatur: F1, F3 und F5 geben unterschiedlich starken Schub, A und D zünden die Seitendüsen. Der Titelbildschirm trägt den Namen „VIC Super Lander“.\n\nCode: Hitoshi Suzuki",
+    "en": "A landing craft has to touch down safely on Jupiter, following the principle of “Lunar Lander”. There are three landing sites of varying difficulty; the harder the site, the higher the bonus. A gauge on the right shows the rate of descent, and near the ground the picture switches to a close-up view. Successful landings earn points and new fuel until the tank is empty.\n\nCartridge (VIC-1907, 8 KB) for the unexpanded VIC-20, runs on PAL and NTSC. Controlled from the keyboard: F1, F3 and F5 give different amounts of thrust, A and D fire the side thrusters. The title screen bears the name “VIC Super Lander”.\n\nCode: Hitoshi Suzuki"
+  },
+  "images": {
+    "ss": "images/0c/0c259ec95f6ccf081569ed06fa218ff96174df70.png",
+    "sstitle": "images/cd/cdef264a1ecd6a9f7eb5d38c2ec8ee4c07932f41.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

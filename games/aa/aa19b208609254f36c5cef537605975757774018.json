@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "aa19b208609254f36c5cef537605975757774018",
+  "md5": "d059c07b3bf936652966fa4c0c3872b7",
+  "crc32": "48203dc4",
+  "size": 184792,
+  "format": "TAP",
+  "files": [
+    "Slicker Puzzle (1983)(DK'Tronics).tap"
+  ],
+  "title": "The Slicker Puzzle",
+  "year": "1983",
+  "publisher": "DK'Tronics",
+  "developer": "Graham Pointer",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1-4",
+  "synopsis": "Ein Schiebepuzzle auf einem Feld von 16 × 16 Kästchen, das ein farbiges Rautenmuster zeigt. Das Muster wird durcheinandergebracht und muss durch Verschieben ganzer Zeilen und Spalten wiederhergestellt werden. Es gibt acht Schwierigkeitsstufen, und die Zahl der Züge wird mitgezählt.\n\nVC20 ohne Speichererweiterung, PAL. Zeilen und Spalten sind am Rand mit den Buchstaben A bis P bezeichnet und werden über die Tastatur bewegt. Für bis zu vier Spieler gibt es eigene Zugzähler, dazu eine Vorgabe an Zügen.\n\nCode: Graham Pointer",
+  "texts": {
+    "de": "Ein Schiebepuzzle auf einem Feld von 16 × 16 Kästchen, das ein farbiges Rautenmuster zeigt. Das Muster wird durcheinandergebracht und muss durch Verschieben ganzer Zeilen und Spalten wiederhergestellt werden. Es gibt acht Schwierigkeitsstufen, und die Zahl der Züge wird mitgezählt.\n\nVC20 ohne Speichererweiterung, PAL. Zeilen und Spalten sind am Rand mit den Buchstaben A bis P bezeichnet und werden über die Tastatur bewegt. Für bis zu vier Spieler gibt es eigene Zugzähler, dazu eine Vorgabe an Zügen.\n\nCode: Graham Pointer",
+    "en": "A sliding puzzle on a grid of 16 by 16 squares showing a colourful diamond pattern. The pattern is scrambled and has to be restored by shifting whole rows and columns. There are eight difficulty levels, and the number of moves is counted.\n\nRuns on the unexpanded VIC-20, PAL. Rows and columns are labelled A to P around the edge and are moved from the keyboard. There are separate move counters for up to four players, plus a target number of moves.\n\nCode: Graham Pointer"
+  },
+  "images": {
+    "ss": "images/58/58dfe045aa21cb71c61a6fee53857321560b2280.png",
+    "sstitle": "images/b1/b1c3ce2870457f10d4222dde89a06793080dcf19.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

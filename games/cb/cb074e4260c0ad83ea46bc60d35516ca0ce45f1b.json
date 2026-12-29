@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "cb074e4260c0ad83ea46bc60d35516ca0ce45f1b",
+  "md5": "e7789f4b73985650d5b911d375cb1677",
+  "crc32": "3fb939be",
+  "size": 170312,
+  "format": "TAP",
+  "files": [
+    "Space Math (1981)(Commodore).tap"
+  ],
+  "title": "Space Math",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Duane Later, Neil Harris",
+  "genres": [
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Als Kapitän des Raumschiffs Victory wehrt der Spieler Raketen ab, indem er rechnet: Jede Rakete trägt eine Aufgabe, und nur die richtige Lösung zerstört sie, bevor sie einschlägt. Ein Durchgang umfasst zehn Raketen. Treffer bringen fünf Punkte, falsche Antworten und Einschläge kosten welche; nach jedem Einschlag meldet die Schadenskontrolle, was am Schiff ausgefallen ist.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Vor dem Start wählt man normales oder schnelles Tempo und die Aufgabenarten: Addition, Subtraktion, Multiplikation und Division. Das Ergebnis wird eingetippt und mit Return bestätigt, Del löscht die Eingabe.",
+  "texts": {
+    "de": "Als Kapitän des Raumschiffs Victory wehrt der Spieler Raketen ab, indem er rechnet: Jede Rakete trägt eine Aufgabe, und nur die richtige Lösung zerstört sie, bevor sie einschlägt. Ein Durchgang umfasst zehn Raketen. Treffer bringen fünf Punkte, falsche Antworten und Einschläge kosten welche; nach jedem Einschlag meldet die Schadenskontrolle, was am Schiff ausgefallen ist.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Vor dem Start wählt man normales oder schnelles Tempo und die Aufgabenarten: Addition, Subtraktion, Multiplikation und Division. Das Ergebnis wird eingetippt und mit Return bestätigt, Del löscht die Eingabe.",
+    "en": "As captain of the starship Victory, the player fends off missiles by doing sums: every missile carries a problem, and only the right answer destroys it before it strikes. A round consists of ten missiles. Hits score five points, while wrong answers and strikes cost some; after each strike damage control reports what has failed on the ship.\n\nWritten in BASIC for the unexpanded VIC-20. Before the start the player chooses normal or fast speed and the types of problem: addition, subtraction, multiplication and division. Answers are typed in and confirmed with Return; Del clears the entry."
+  },
+  "images": {
+    "ss": "images/10/104ee468c9072547e0c7da3addfa5a30b1d5e9ff.png",
+    "sstitle": "images/60/6057dfddd6bbe12f311c6ca429cd3bd13c4ffe45.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

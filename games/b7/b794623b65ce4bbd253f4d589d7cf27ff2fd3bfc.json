@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b794623b65ce4bbd253f4d589d7cf27ff2fd3bfc",
+  "md5": "3399676e195d4244e2789732d65ff3f0",
+  "crc32": "8e63ed43",
+  "size": 470566,
+  "format": "TAP",
+  "files": [
+    "Death Race (1984)(Atlantis)[a][8k].tap"
+  ],
+  "title": "Death Race",
+  "year": "1984",
+  "publisher": "Atlantis Software",
+  "developer": "S. Leck",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Autorennen in perspektivischer Ansicht auf einer geraden Straße: In 80 Sekunden müssen 70 Wagen überholt werden, die auf der Fahrbahn hin und her pendeln. Die Strecke führt bei Tag und Nacht durch Wüste, Felder, einen Kiefernwald, über eine Brücke und durch eine Stadt. Wer dann noch Leben übrig hat, fährt in der nächsten Runde gegen eine Zeitvorgabe von 60 Sekunden.\n\nDas Spiel benötigt 8 KByte Speichererweiterung und läuft auf PAL-Geräten. Das Motorengeräusch wird mit zunehmender Geschwindigkeit höher. Atlantis brachte unter demselben Titel später auch eine Fassung für den C64 heraus.\n\nCode: S. Leck",
+  "texts": {
+    "de": "Autorennen in perspektivischer Ansicht auf einer geraden Straße: In 80 Sekunden müssen 70 Wagen überholt werden, die auf der Fahrbahn hin und her pendeln. Die Strecke führt bei Tag und Nacht durch Wüste, Felder, einen Kiefernwald, über eine Brücke und durch eine Stadt. Wer dann noch Leben übrig hat, fährt in der nächsten Runde gegen eine Zeitvorgabe von 60 Sekunden.\n\nDas Spiel benötigt 8 KByte Speichererweiterung und läuft auf PAL-Geräten. Das Motorengeräusch wird mit zunehmender Geschwindigkeit höher. Atlantis brachte unter demselben Titel später auch eine Fassung für den C64 heraus.\n\nCode: S. Leck",
+    "en": "A car race seen in perspective on a straight road: 70 cars, all weaving from side to side, have to be overtaken within 80 seconds. By day and by night the route leads through desert, fields and a pine forest, across a bridge and through a city. If you have lives left, the next round sets a time limit of 60 seconds.\n\nThe game needs an 8 KB memory expansion and runs on PAL machines. The engine noise rises in pitch as the car speeds up. Atlantis later released a C64 version under the same title.\n\nCode: S. Leck"
+  },
+  "images": {
+    "ss": "images/38/3859b5e67dda99d7ec58498aec422b97d9fa33d2.png",
+    "sstitle": "images/13/1307a7b064fc8e2b1f70f592fbc75bb7f2196375.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

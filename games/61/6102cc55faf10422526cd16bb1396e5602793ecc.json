@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "6102cc55faf10422526cd16bb1396e5602793ecc",
+  "md5": "ed22fcb8d8cf7d503e6db13ddbaf857e",
+  "crc32": "90b0fd8a",
+  "size": 192835,
+  "format": "TAP",
+  "files": [
+    "Man on the Run (19xx)(Sumlock).tap"
+  ],
+  "title": "Man on the Run",
+  "year": "1983",
+  "publisher": "Sumlock",
+  "developer": "Timothy Roy Flander",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Die Spielfigur steht mitten auf dem Feld, rundherum am Rand sammeln sich die Angreifer. Jeweils zwei von ihnen lösen sich und kommen auf die Figur zu; sie dreht sich in die gewünschte Richtung, läuft und schießt. Wer eine Angriffswelle übersteht, erhält einen Bonus für die verbliebenen Leben, danach folgen neue Angreifer, die mehr Punkte bringen.\n\nVC20 ohne Speichererweiterung, Kassette. Gesteuert wird mit dem Joystick oder mit den Tasten A (drehen), D (laufen) und Leertaste (schießen). Zu Beginn hat man vier Leben, die drei besten Ergebnisse werden mit Namen festgehalten.",
+  "texts": {
+    "de": "Die Spielfigur steht mitten auf dem Feld, rundherum am Rand sammeln sich die Angreifer. Jeweils zwei von ihnen lösen sich und kommen auf die Figur zu; sie dreht sich in die gewünschte Richtung, läuft und schießt. Wer eine Angriffswelle übersteht, erhält einen Bonus für die verbliebenen Leben, danach folgen neue Angreifer, die mehr Punkte bringen.\n\nVC20 ohne Speichererweiterung, Kassette. Gesteuert wird mit dem Joystick oder mit den Tasten A (drehen), D (laufen) und Leertaste (schießen). Zu Beginn hat man vier Leben, die drei besten Ergebnisse werden mit Namen festgehalten.",
+    "en": "The player's figure stands in the middle of the field while attackers gather all around the edge. Two at a time break away and close in; the figure turns to the wanted direction, moves and shoots. Surviving a wave earns a bonus for the remaining lives, after which new attackers worth more points arrive.\n\nFor the unexpanded VIC-20, on cassette. Played with a joystick or with the keys A (turn), D (move) and space (fire). The game starts with four lives, and the three best scores are recorded with names."
+  },
+  "images": {
+    "ss": "images/88/880b8eeec59a48c457b6d446a6b5a9e56a5bac00.png",
+    "sstitle": "images/88/880b8eeec59a48c457b6d446a6b5a9e56a5bac00.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

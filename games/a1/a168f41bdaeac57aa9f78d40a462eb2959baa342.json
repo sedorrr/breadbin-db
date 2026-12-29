@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "a168f41bdaeac57aa9f78d40a462eb2959baa342",
+  "md5": "4c09e7dcfad9bca7994d8de81f0510ef",
+  "crc32": "051bc0f7",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Dragonfire (1983)(Imagic)[A000].crt"
+  ],
+  "title": "Dragonfire",
+  "year": "1983",
+  "publisher": "Imagic",
+  "developer": "Tim Yu",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Prinz holt die Schätze zurück, die Drachen in einer Burg bewachen. Zuerst überquert er die Zugbrücke, springt über tiefe Feuerbälle und duckt sich unter hohen weg. In der Schatzkammer sammelt er dann alles ein, während ein Drache Feuer spuckt; erst danach öffnet sich der Ausgang zur nächsten, schnelleren Runde.\n\n8-KB-Modul, läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Gesteuert wird mit dem Joystick. Vorlage ist das Atari-2600-Spiel von Bob Smith aus dem Jahr 1982.\n\nCode: Tim Yu",
+  "texts": {
+    "de": "Ein Prinz holt die Schätze zurück, die Drachen in einer Burg bewachen. Zuerst überquert er die Zugbrücke, springt über tiefe Feuerbälle und duckt sich unter hohen weg. In der Schatzkammer sammelt er dann alles ein, während ein Drache Feuer spuckt; erst danach öffnet sich der Ausgang zur nächsten, schnelleren Runde.\n\n8-KB-Modul, läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Gesteuert wird mit dem Joystick. Vorlage ist das Atari-2600-Spiel von Bob Smith aus dem Jahr 1982.\n\nCode: Tim Yu",
+    "en": "A prince recovers the treasures that dragons are guarding in a castle. First he crosses the drawbridge, jumping low fireballs and ducking high ones. In the treasure room he then gathers everything up while a dragon spits fire; only after that does the exit open to the next, faster round.\n\n8 KB cartridge, runs without a memory expansion on PAL and NTSC machines. Controlled by joystick. It is based on Bob Smith's Atari 2600 game from 1982.\n\nCode: Tim Yu"
+  },
+  "images": {
+    "ss": "images/e4/e411cce0be26f44a12e3a2857197476c12d878b9.png",
+    "sstitle": "images/77/77fa48d6cb890744a5aa55ceafd7c6d9f3c743b7.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

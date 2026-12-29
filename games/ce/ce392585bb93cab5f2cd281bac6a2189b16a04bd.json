@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ce392585bb93cab5f2cd281bac6a2189b16a04bd",
+  "md5": "67e65042e95989d4a158c524fa6c21a4",
+  "crc32": "f7b3ae5e",
+  "size": 155531,
+  "format": "TAP",
+  "files": [
+    "Undermine (1984)(Mastertronic).tap"
+  ],
+  "title": "Undermine",
+  "year": "1984",
+  "publisher": "Mastertronic",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Eine Breakout-Variante: In einer kleinen Höhle schlägt man mit dem Schläger einen Ball in das Gestein darüber, um sich Stein für Stein nach oben ins Freie zu graben. Unter der Höhle liegt eine Mauer, die das Meer zurückhält. Schlägt der Ball auch sie durch, läuft alles voll und die Punkte sind verloren.\n\nVC20 ohne Speichererweiterung, Kassette, in BASIC geschrieben. Vor dem Spiel stellt man Schlägertempo, Stärke der Seemauer (je 1 bis 4) und Spielgeschwindigkeit (1 bis 40) ein. Der Schläger wird mit den beiden Cursortasten bewegt.",
+  "texts": {
+    "de": "Eine Breakout-Variante: In einer kleinen Höhle schlägt man mit dem Schläger einen Ball in das Gestein darüber, um sich Stein für Stein nach oben ins Freie zu graben. Unter der Höhle liegt eine Mauer, die das Meer zurückhält. Schlägt der Ball auch sie durch, läuft alles voll und die Punkte sind verloren.\n\nVC20 ohne Speichererweiterung, Kassette, in BASIC geschrieben. Vor dem Spiel stellt man Schlägertempo, Stärke der Seemauer (je 1 bis 4) und Spielgeschwindigkeit (1 bis 40) ein. Der Schläger wird mit den beiden Cursortasten bewegt.",
+    "en": "A Breakout variant: in a small cavern the player uses a bat to knock a ball into the rock above, digging a way up and out brick by brick. Below the cavern is a wall that holds back the sea. If the ball breaks through that too, everything floods and the score is lost.\n\nFor the unexpanded VIC-20, on cassette, written in BASIC. Before play the bat speed and the width of the sea wall (1 to 4 each) and the game speed (1 to 40) are set. The bat is moved with the two cursor keys."
+  },
+  "images": {
+    "ss": "images/fb/fb04e7969c17bb92bd92cf4cf5f5d7ae53fa953a.png",
+    "sstitle": "images/05/055b4f174f5a08c3a681dfc15f966295d5cb497d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "6084a1e533c88822ba3b00acbb61312b34cb707c",
+  "md5": "05b5cbd9ea36e5f0b1e7ede587a0fa59",
+  "crc32": "a6706dec",
+  "size": 2140,
+  "format": "PRG",
+  "files": [
+    "Slither (1981)(Commodore).prg"
+  ],
+  "title": "Slither",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Jim Butterfield",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler lenkt einen Wurm durch ein umrandetes Feld und steuert ihn auf Kästchen, die immer wieder an neuer Stelle erscheinen. Die Ziffer im Kästchen bestimmt, wie viele Punkte es bringt, und mit jedem verspeisten Kästchen wird der Wurm länger. Wer den Rand oder sich selbst berührt, verliert; sonst endet die Partie nach 60 Sekunden.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung, erschienen auf Kassette (VT-1006, zusammen mit Super Slither). Gesteuert wird mit den Tasten I (auf), J (links), K (rechts) und M (ab).\n\nCode: Jim Butterfield",
+  "texts": {
+    "de": "Der Spieler lenkt einen Wurm durch ein umrandetes Feld und steuert ihn auf Kästchen, die immer wieder an neuer Stelle erscheinen. Die Ziffer im Kästchen bestimmt, wie viele Punkte es bringt, und mit jedem verspeisten Kästchen wird der Wurm länger. Wer den Rand oder sich selbst berührt, verliert; sonst endet die Partie nach 60 Sekunden.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung, erschienen auf Kassette (VT-1006, zusammen mit Super Slither). Gesteuert wird mit den Tasten I (auf), J (links), K (rechts) und M (ab).\n\nCode: Jim Butterfield",
+    "en": "The player guides a worm around a walled field and into boxes that keep appearing in new places. The digit in a box sets how many points it is worth, and the worm grows with every box it eats. Touching the border or itself ends the game; otherwise it ends after 60 seconds.\n\nBASIC program for the unexpanded VIC-20, released on cassette (VT-1006, together with Super Slither). Controlled with the keys I (up), J (left), K (right) and M (down).\n\nCode: Jim Butterfield"
+  },
+  "images": {
+    "ss": "images/93/93f470fb71874eb215c1bea22879b6aa4334f79b.png",
+    "sstitle": "images/42/422b15b3bb10c64f2c74a7c8e809cb30daa57b48.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

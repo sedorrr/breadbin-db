@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9344a129ac629f016e23304255aa4d05af850dbc",
+  "md5": "ecc18bfca1697bf2370c32e2e7e67725",
+  "crc32": "35f6bc1e",
+  "size": 254192,
+  "format": "TAP",
+  "files": [
+    "Plague (1983)(K-Tel).tap"
+  ],
+  "title": "Plague",
+  "year": "1983",
+  "publisher": "K-Tel",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein schnelles Schießspiel gegen eine Seuche: Vom unteren Bildschirmrand aus schießt der Spieler auf das Ungeziefer, das sich in mehreren Reihen oben über den Bildschirm bewegt und ihn zunehmend füllt. Es geht darum, möglichst lange zu überleben.\n\nVC20 ohne Speichererweiterung, mit Grafik im Mehrfarbenmodus. Vor dem Start wird zwischen Joystick (J) und Tastatur (K) gewählt. Das Programm lädt in zwei Teilen und erschien auf Kassette zusammen mit „Alien Demon“.",
+  "texts": {
+    "de": "Ein schnelles Schießspiel gegen eine Seuche: Vom unteren Bildschirmrand aus schießt der Spieler auf das Ungeziefer, das sich in mehreren Reihen oben über den Bildschirm bewegt und ihn zunehmend füllt. Es geht darum, möglichst lange zu überleben.\n\nVC20 ohne Speichererweiterung, mit Grafik im Mehrfarbenmodus. Vor dem Start wird zwischen Joystick (J) und Tastatur (K) gewählt. Das Programm lädt in zwei Teilen und erschien auf Kassette zusammen mit „Alien Demon“.",
+    "en": "A fast shooter against a plague: from the bottom of the screen the player fires at the vermin moving across the top in several rows and increasingly filling the screen. The point is to survive as long as possible.\n\nRuns on the unexpanded VIC-20, with multicolour graphics. Before the game starts, the player chooses joystick (J) or keyboard (K). The program loads in two parts and was sold on cassette together with “Alien Demon”."
+  },
+  "images": {
+    "ss": "images/d3/d3d0a7ab94703d5d0e12e7f9814f991b3b9c0cfe.png",
+    "sstitle": "images/b9/b9b069edb4a2df40892b487e86b9519effcf0085.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

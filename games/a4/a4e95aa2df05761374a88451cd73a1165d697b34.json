@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "a4e95aa2df05761374a88451cd73a1165d697b34",
+  "md5": "e3a9ee670d5d445ed4be6332018e43f8",
+  "crc32": "57e05b1a",
+  "size": 8227,
+  "format": "PRG",
+  "files": [
+    "Sub Chase (1982)(Umi)[8k].prg"
+  ],
+  "title": "Sub Chase",
+  "year": "1982",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "Roger L. Merritt",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Zerstörer fährt am oberen Bildschirmrand hin und her und wirft Wasserbomben auf U-Boote, die unter ihm vorbeiziehen. Weil das Schiff nur langsam wendet, müssen Kurs und Abwurf vorausgeplant werden. Die U-Boote schießen mit Torpedos zurück; nach dem Verlust von drei Schiffen ist das Spiel zu Ende.\n\nAls Modul läuft das Spiel auf dem VC20 ohne Speichererweiterung, PAL. Die Kassettenausgabe von UMI verlangt dagegen eine Erweiterung um 8 KByte. Gesteuert wird mit Joystick oder Tastatur.\n\nCode: Roger L. Merritt",
+  "texts": {
+    "de": "Ein Zerstörer fährt am oberen Bildschirmrand hin und her und wirft Wasserbomben auf U-Boote, die unter ihm vorbeiziehen. Weil das Schiff nur langsam wendet, müssen Kurs und Abwurf vorausgeplant werden. Die U-Boote schießen mit Torpedos zurück; nach dem Verlust von drei Schiffen ist das Spiel zu Ende.\n\nAls Modul läuft das Spiel auf dem VC20 ohne Speichererweiterung, PAL. Die Kassettenausgabe von UMI verlangt dagegen eine Erweiterung um 8 KByte. Gesteuert wird mit Joystick oder Tastatur.\n\nCode: Roger L. Merritt",
+    "en": "A destroyer sails back and forth along the top of the screen, dropping depth charges on submarines passing below. Because the ship is slow to turn, course and drops have to be planned ahead. The submarines fire back with torpedoes, and the game ends once three ships have been lost.\n\nOn cartridge the game runs on a VIC-20 without memory expansion, PAL. UMI's cassette release, by contrast, requires an 8 KB expansion. Controlled with a joystick or the keyboard.\n\nCode: Roger L. Merritt"
+  },
+  "images": {
+    "ss": "images/34/340ad28a2eadcc3f1f75c16cadfa12d9434f37ab.png",
+    "sstitle": "images/a4/a40a3b7e9c28a4b86fa74e89ae8c64844776f6ae.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

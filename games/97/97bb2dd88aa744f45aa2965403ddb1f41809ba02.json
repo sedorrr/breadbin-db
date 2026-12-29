@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "97bb2dd88aa744f45aa2965403ddb1f41809ba02",
+  "md5": "cccc468127b1c9430e3325c64be23c91",
+  "crc32": "6c4b1de2",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Gold Fever (1983)(Tronix)(NTSC-PAL)[o][A000].crt"
+  ],
+  "title": "Gold Fever",
+  "year": "1983",
+  "publisher": "Tronix",
+  "developer": "Corey Ostman",
+  "genres": [
+    "Plattform",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "In einem verlassenen Bergwerk sammelt ein Goldgräber das Gold auf mehreren übereinanderliegenden Stollen ein und muss danach den Ausgang erreichen. Durch Schächte wechselt er die Ebene, über Loren und andere Hindernisse springt er. Außer führerlosen Loren bedrohen ihn herabrollende Felsbrocken, ein Claim-Dieb und Abgründe. Der Sauerstoff ist knapp, Zeit zum Trödeln bleibt also nicht. Das Spiel hat neun Schwierigkeitsstufen.\n\nDas Spiel erschien als Steckmodul und läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Gesteuert wird mit dem Joystick. Auf der Verpackung steht der Titel als „Gold Fever!“.\n\nCode: Corey Ostman",
+  "texts": {
+    "de": "In einem verlassenen Bergwerk sammelt ein Goldgräber das Gold auf mehreren übereinanderliegenden Stollen ein und muss danach den Ausgang erreichen. Durch Schächte wechselt er die Ebene, über Loren und andere Hindernisse springt er. Außer führerlosen Loren bedrohen ihn herabrollende Felsbrocken, ein Claim-Dieb und Abgründe. Der Sauerstoff ist knapp, Zeit zum Trödeln bleibt also nicht. Das Spiel hat neun Schwierigkeitsstufen.\n\nDas Spiel erschien als Steckmodul und läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Gesteuert wird mit dem Joystick. Auf der Verpackung steht der Titel als „Gold Fever!“.\n\nCode: Corey Ostman",
+    "en": "In an abandoned mine, a prospector collects the gold lying on several tiers of tunnels and must then reach the exit. He changes levels through shafts and jumps over ore carts and other obstacles. Besides runaway carts, he is threatened by rolling boulders, a claim jumper and chasms. Oxygen is limited, so there is no time to linger. The game has nine levels of difficulty.\n\nThe game was released on cartridge and runs on both PAL and NTSC machines without a memory expansion. It is controlled with the joystick. The packaging gives the title as “Gold Fever!”.\n\nCode: Corey Ostman"
+  },
+  "images": {
+    "ss": "images/5b/5b300e35de971df9c0724a6646e2544bb0e22986.png",
+    "sstitle": "images/a3/a367b21aa7ccbed1489968bdc8887dc99b348267.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

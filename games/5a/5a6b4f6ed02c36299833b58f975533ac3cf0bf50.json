@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5a6b4f6ed02c36299833b58f975533ac3cf0bf50",
+  "md5": "cf8c474dc4c4527ec19d65c75d7361ab",
+  "crc32": "da6d9dfe",
+  "size": 20288,
+  "format": "PRG",
+  "files": [
+    "sidelsac-ntsc.prg"
+  ],
+  "title": "Sidelsa C",
+  "year": "2026",
+  "publisher": "Javier Gonzalez",
+  "developer": "Javier Gonzalez",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Angeregt von „Draco“ (1981): Der Spieler schwebt mit einer Figur über eine scrollende Landschaft im All, räumt Steine ab und wehrt Außerirdische ab, während die Energie sinkt. Es gibt fünf Strecken und drei Schwierigkeitsgrade.\n\nFür den VC20 mit 32-KByte-Erweiterung, mit getrennten Dateien für PAL und NTSC. Gesteuert wird mit dem Joystick oder mit Q, A, O und P, geschossen wird automatisch. F1 beginnt ein Spiel, F3 hält es an, F5 setzt es fort. Bildschirmtexte auf Spanisch.",
+  "texts": {
+    "de": "Angeregt von „Draco“ (1981): Der Spieler schwebt mit einer Figur über eine scrollende Landschaft im All, räumt Steine ab und wehrt Außerirdische ab, während die Energie sinkt. Es gibt fünf Strecken und drei Schwierigkeitsgrade.\n\nFür den VC20 mit 32-KByte-Erweiterung, mit getrennten Dateien für PAL und NTSC. Gesteuert wird mit dem Joystick oder mit Q, A, O und P, geschossen wird automatisch. F1 beginnt ein Spiel, F3 hält es an, F5 setzt es fort. Bildschirmtexte auf Spanisch.",
+    "en": "Inspired by “Draco” (1981): the player floats across a scrolling landscape in space, clears away stones and fends off aliens while the energy drops. There are five routes and three difficulty levels.\n\nFor the VIC-20 with 32 KB expansion, with separate files for PAL and NTSC. Played with a joystick or with Q, A, O and P; firing is automatic. F1 starts a game, F3 pauses it and F5 resumes. On-screen text in Spanish."
+  },
+  "images": {
+    "ss": "images/e1/e113df03d3e0b647f99e680545b47f6a726979b2.png",
+    "sstitle": "images/cd/cdccf9e77fa760d3bb17e2690f1410d180711837.png"
+  },
+  "platform": "vc20",
+  "model": "32k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

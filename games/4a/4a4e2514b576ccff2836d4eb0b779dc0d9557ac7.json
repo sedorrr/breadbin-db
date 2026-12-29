@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "4a4e2514b576ccff2836d4eb0b779dc0d9557ac7",
+  "md5": "1b334aaac7a7476168f68d757232c561",
+  "crc32": "a34ad6c3",
+  "size": 493710,
+  "format": "TAP",
+  "files": [
+    "Mega Vault (1984)(Imagine).tap"
+  ],
+  "title": "Mega Vault",
+  "year": "1984",
+  "publisher": "Imagine Software",
+  "developer": "Damian McComb",
+  "genres": [
+    "Action / Labyrinth",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Die kleine Spielfigur Megaboopa will ihren Besitzer Fred befreien, den Doktor Zorklef im Mega Vault in einen Käfig gesperrt hat. Dazu muss sie in den Gängen Futter für Fred einsammeln und den Schlüssel holen. Spinnen, Minen und Laser versperren den Weg, sodass es auf das richtige Timing ankommt; danach folgen weitere Gewölbe.\n\nAuf Kassette für den VC20 ohne Speichererweiterung erschienen. Steuerung mit Tastatur oder Joystick.\n\nCode: Damian McComb",
+  "texts": {
+    "de": "Die kleine Spielfigur Megaboopa will ihren Besitzer Fred befreien, den Doktor Zorklef im Mega Vault in einen Käfig gesperrt hat. Dazu muss sie in den Gängen Futter für Fred einsammeln und den Schlüssel holen. Spinnen, Minen und Laser versperren den Weg, sodass es auf das richtige Timing ankommt; danach folgen weitere Gewölbe.\n\nAuf Kassette für den VC20 ohne Speichererweiterung erschienen. Steuerung mit Tastatur oder Joystick.\n\nCode: Damian McComb",
+    "en": "The little creature Megaboopa sets out to free its owner Fred, whom Doctor Zorklef has locked in a cage inside the Mega Vault. It has to gather food for Fred in the passages and fetch the key. Spiders, mines and lasers block the way, so timing is everything; further vaults follow afterwards.\n\nReleased on cassette for the unexpanded VIC-20. Controlled with keyboard or joystick.\n\nCode: Damian McComb"
+  },
+  "images": {
+    "ss": "images/e9/e9adca2471596a198f2ae52e28704fa39a45488c.png",
+    "sstitle": "images/11/1117bc93b4347f1645c8c7e91984b5e20f12013f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "840fff67130435681875c63bdd11d145ea19f5bb",
+  "md5": "58855afc368f3eea82368b8c38686e56",
+  "crc32": "7694527f",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Tammerfors (2003)(Eeben, Aleksi).d64"
+  ],
+  "title": "Tammerfors",
+  "year": "2003",
+  "publisher": "Aleksi Eeben",
+  "developer": "Aleksi Eeben",
+  "genres": [
+    "Rennen",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Im Berufsverkehr lenkt man ein Auto durch den Park Hämeenpuisto und dabei durch alle Jahreszeiten. Die Straße läuft von oben gesehen durchs Bild, andere Wagen versperren den Weg. Vor Ablauf der Zeit muss der Kontrollpunkt zur nächsten Jahreszeit erreicht sein; Punkte, Restzeit und Strecke stehen unter dem Spielfeld.\n\nDas Programm ist nur 1.024 Byte groß und entstand für den Programmierwettbewerb Minigame Competition 2003. Es läuft ohne Speichererweiterung, ist für PAL-Geräte ausgelegt und wird mit dem Joystick gesteuert. Eine kurze Anleitung liegt als eigenes Programm bei. Tammerfors ist der schwedische Name der finnischen Stadt Tampere.\n\nCode: Aleksi Eeben",
+  "texts": {
+    "de": "Im Berufsverkehr lenkt man ein Auto durch den Park Hämeenpuisto und dabei durch alle Jahreszeiten. Die Straße läuft von oben gesehen durchs Bild, andere Wagen versperren den Weg. Vor Ablauf der Zeit muss der Kontrollpunkt zur nächsten Jahreszeit erreicht sein; Punkte, Restzeit und Strecke stehen unter dem Spielfeld.\n\nDas Programm ist nur 1.024 Byte groß und entstand für den Programmierwettbewerb Minigame Competition 2003. Es läuft ohne Speichererweiterung, ist für PAL-Geräte ausgelegt und wird mit dem Joystick gesteuert. Eine kurze Anleitung liegt als eigenes Programm bei. Tammerfors ist der schwedische Name der finnischen Stadt Tampere.\n\nCode: Aleksi Eeben",
+    "en": "You steer a car through Hämeenpuisto park during the rush hour, passing through all the seasons on the way. The road scrolls by as seen from above, with other vehicles blocking the route. The checkpoint for the next season has to be reached before time runs out; score, remaining time and distance are shown below the playfield.\n\nThe program is just 1,024 bytes long and was written for the Minigame Competition 2003, a programming contest. It runs without a memory expansion, is designed for PAL machines and is played with a joystick. Brief instructions are supplied as a separate program. Tammerfors is the Swedish name of the Finnish city of Tampere.\n\nCode: Aleksi Eeben"
+  },
+  "images": {
+    "ss": "images/f0/f0f01ab7bb74f67c017b656d3ab6885faabaea9d.png",
+    "sstitle": "images/da/da04a0d00bfd215c60d59c6aaeae33a5790b4329.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

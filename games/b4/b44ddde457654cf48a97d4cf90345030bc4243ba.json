@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "b44ddde457654cf48a97d4cf90345030bc4243ba",
+  "md5": "6196a18bc46bba46a443eabe8e4c96bb",
+  "crc32": "5d22791c",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Mine Madness (1983)(Thorn Emi)(NTSC)[a][A000].crt"
+  ],
+  "title": "Mine Madness",
+  "year": "1983",
+  "publisher": "Thorn EMI",
+  "developer": "James Allen",
+  "genres": [
+    "Plattform",
+    "Action / Labyrinth"
+  ],
+  "players": "1-2",
+  "synopsis": "In den Stollen eines Bergwerks liegen Schatztruhen und Goldsäcke, und ganz unten wartet eine Frau auf Rettung – alles muss gegen die Uhr an die Oberfläche. Aufzüge verbinden die Gänge, befördern Spielfigur und Beute aber nicht gemeinsam: Man schickt die Ladung voraus und holt sie auf einem anderen Weg wieder ab. Stürze sind nicht sofort tödlich, unter einen Aufzug darf man dagegen nicht geraten. Ab der zweiten Stufe kommen Monster hinzu, ab der vierten fallende Steine.\n\nModul mit 8 KByte für den VC20 ohne Speichererweiterung, NTSC; 1984 wurde es auch unter dem Thorn-EMI-Label Creative Sparks geführt. Mit dem Joystick: hoch und Feuer hebt etwas auf, runter und Feuer legt es ab, im Aufzug fährt man mit hoch und runter. F1 startet für einen, F3 für zwei Spieler, die sich abwechseln; die Cursortasten verschieben das Bild.\n\nCode: James Allen",
+  "texts": {
+    "de": "In den Stollen eines Bergwerks liegen Schatztruhen und Goldsäcke, und ganz unten wartet eine Frau auf Rettung – alles muss gegen die Uhr an die Oberfläche. Aufzüge verbinden die Gänge, befördern Spielfigur und Beute aber nicht gemeinsam: Man schickt die Ladung voraus und holt sie auf einem anderen Weg wieder ab. Stürze sind nicht sofort tödlich, unter einen Aufzug darf man dagegen nicht geraten. Ab der zweiten Stufe kommen Monster hinzu, ab der vierten fallende Steine.\n\nModul mit 8 KByte für den VC20 ohne Speichererweiterung, NTSC; 1984 wurde es auch unter dem Thorn-EMI-Label Creative Sparks geführt. Mit dem Joystick: hoch und Feuer hebt etwas auf, runter und Feuer legt es ab, im Aufzug fährt man mit hoch und runter. F1 startet für einen, F3 für zwei Spieler, die sich abwechseln; die Cursortasten verschieben das Bild.\n\nCode: James Allen",
+    "en": "Treasure chests and bags of gold lie in the tunnels of a mine, and a woman waits to be rescued at the very bottom – everything has to be brought to the surface against the clock. Lifts connect the galleries but will not carry the player and the haul together: the load is sent ahead and collected again by another route. Falling is not immediately fatal, but being caught under a lift is. Monsters appear from the second level, falling rocks from the fourth.\n\nCartridge with 8 KB for the VIC-20 without a memory expansion, NTSC; in 1984 it was also listed under Thorn EMI's Creative Sparks label. Using the joystick, up and fire picks something up, down and fire puts it down, and up and down move the lift. F1 starts a game for one player, F3 for two taking turns; the cursor keys shift the picture.\n\nCode: James Allen"
+  },
+  "images": {
+    "ss": "images/5f/5f0b0ef23e07a008319fc3ec6d65d1ae0b791510.png",
+    "sstitle": "images/63/631af20c03c168b2c886b3d594352c9b03ea5e19.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

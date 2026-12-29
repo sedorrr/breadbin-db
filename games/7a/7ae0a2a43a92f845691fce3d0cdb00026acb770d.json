@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7ae0a2a43a92f845691fce3d0cdb00026acb770d",
+  "md5": "ac8c8d7abb96700c3918dd7ba642d377",
+  "crc32": "27551ba3",
+  "size": 3073,
+  "format": "PRG",
+  "files": [
+    "Cosmonaut (1983)(Melbourne House).prg"
+  ],
+  "title": "Cosmonaut",
+  "year": "1983",
+  "publisher": "Melbourne House",
+  "developer": "Clifford Ramshaw",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Das Raumschiff des Spielers hängt in einem Traktorstrahl fest. Um ihn abzuschalten, muss der unbewaffnete Raumfahrer durch eine unterirdische Anlage mit mehreren Stockwerken bis zum Schalter hinabsteigen und danach zum Schiff zurückkehren. Soldaten lassen sich nur ausschalten, indem man auf ihnen landet; jede andere Berührung, Lücken im Boden und zu hohe Stürze kosten ein Leben.\n\nVC20 ohne Speichererweiterung, Kassette. Gesteuert wird mit Joystick oder Tastatur, der Feuerknopf springt. Abwärts geht es mit Aufzügen, auf die man zum Hochfahren aufspringen muss.\n\nCode: Clifford Ramshaw",
+  "texts": {
+    "de": "Das Raumschiff des Spielers hängt in einem Traktorstrahl fest. Um ihn abzuschalten, muss der unbewaffnete Raumfahrer durch eine unterirdische Anlage mit mehreren Stockwerken bis zum Schalter hinabsteigen und danach zum Schiff zurückkehren. Soldaten lassen sich nur ausschalten, indem man auf ihnen landet; jede andere Berührung, Lücken im Boden und zu hohe Stürze kosten ein Leben.\n\nVC20 ohne Speichererweiterung, Kassette. Gesteuert wird mit Joystick oder Tastatur, der Feuerknopf springt. Abwärts geht es mit Aufzügen, auf die man zum Hochfahren aufspringen muss.\n\nCode: Clifford Ramshaw",
+    "en": "The player's spaceship is caught in a tractor beam. To switch it off, the unarmed spaceman has to descend through an underground complex with several floors to the switch and then return to the ship. Troopers can only be killed by landing on them; any other contact, gaps in the floor and falls from too high cost a life.\n\nRuns on the unexpanded VIC-20, from cassette. Played with joystick or keyboard, the fire button jumps. Lifts carry the player down, and to go up again he has to jump onto them.\n\nCode: Clifford Ramshaw"
+  },
+  "images": {
+    "ss": "images/d1/d141af898eb21dafee459f947c6838950e360917.png",
+    "sstitle": "images/e4/e4de13b3219cc92978e54639ee46e7532c1d5d39.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

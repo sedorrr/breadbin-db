@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "cd280b2c5457667897bb04dd9646658ff2f6b465",
+  "md5": "7feb002750534704d81170913cf5e145",
+  "crc32": "06d3756a",
+  "size": 4098,
+  "format": "CRT",
+  "files": [
+    "Snake Byte (1982)(Sirius)[A000].crt"
+  ],
+  "title": "Snake Byte",
+  "year": "1982",
+  "publisher": "Sirius Software",
+  "developer": "Dan Stanfield",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Schlange frisst in einem abgegrenzten Feld Äpfel und wird mit jedem Bissen länger. Berührt sie die Wand, ein Hindernis oder sich selbst, ist ein Leben verloren. Nach zehn Äpfeln öffnet sich ein Tor zum nächsten Bild mit schwierigerem Aufbau. Wer einen Apfel nicht rechtzeitig erreicht, muss drei weitere fressen; auf Wunsch springen außerdem ein oder zwei Pflaumen durch das Feld, die den Kopf der Schlange nicht treffen dürfen.\n\nErschien als 4-KB-Steckmodul (Sirius 22031) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird über die Tastatur. Das Original von Chuck Sommerville entstand für den Apple II.\n\nOriginal: Chuck Sommerville · Code: Dan Stanfield (VC20)",
+  "texts": {
+    "de": "Eine Schlange frisst in einem abgegrenzten Feld Äpfel und wird mit jedem Bissen länger. Berührt sie die Wand, ein Hindernis oder sich selbst, ist ein Leben verloren. Nach zehn Äpfeln öffnet sich ein Tor zum nächsten Bild mit schwierigerem Aufbau. Wer einen Apfel nicht rechtzeitig erreicht, muss drei weitere fressen; auf Wunsch springen außerdem ein oder zwei Pflaumen durch das Feld, die den Kopf der Schlange nicht treffen dürfen.\n\nErschien als 4-KB-Steckmodul (Sirius 22031) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird über die Tastatur. Das Original von Chuck Sommerville entstand für den Apple II.\n\nOriginal: Chuck Sommerville · Code: Dan Stanfield (VC20)",
+    "en": "A snake eats apples in an enclosed field and grows longer with every bite. Touching the wall, an obstacle or itself costs a life. After ten apples a gate opens to the next screen, which has a trickier layout. If an apple is not reached in time, three more have to be eaten; as an option, one or two plums bounce around the field and must not hit the snake's head.\n\nReleased as a 4 KB cartridge (Sirius 22031) for the unexpanded VIC-20, runs on PAL and NTSC. Controlled from the keyboard. Chuck Sommerville's original was written for the Apple II.\n\nOriginal: Chuck Sommerville · Code: Dan Stanfield (VIC-20)"
+  },
+  "images": {
+    "ss": "images/ca/caba05c2455e2d14ecbff0f2d25794b23e9c2f48.png",
+    "sstitle": "images/66/666d4f908fd0461fbfa8725b8f6945df4f5d39cc.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

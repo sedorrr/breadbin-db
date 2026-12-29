@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "185a471fcef5c00cec5d2067f3bfe6902b845b24",
+  "md5": "9dbadcecccf900e9f381fb9dfa8d2d9a",
+  "crc32": "7e900cdb",
+  "size": 307771,
+  "format": "TAP",
+  "files": [
+    "Snooker (1983)(Visions)[3k].tap"
+  ],
+  "title": "Snooker",
+  "year": "1983",
+  "publisher": "Visions",
+  "developer": "Tim Bell",
+  "genres": [
+    "Sport",
+    "Simulation"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Umsetzung des Billardspiels Snooker mit dem Tisch in der Draufsicht. Der Spieler wählt die Farbe, legt bei Bedarf die weiße Kugel, richtet den Queue aus und bestimmt die Stärke des Stoßes. Das Programm führt die Punkte, erkennt Fouls und zeigt die Höhe der laufenden Serie an.\n\nKassette für den VC20 mit 3 KByte Speichererweiterung. Vor dem Start wird die Zahl der Spieler (0, 1 oder 2) gewählt, bedient wird über die Tastatur. Fassungen gab es auch für Acorn Electron, BBC Micro, C64 und ZX Spectrum.\n\nCode: Tim Bell",
+  "texts": {
+    "de": "Eine Umsetzung des Billardspiels Snooker mit dem Tisch in der Draufsicht. Der Spieler wählt die Farbe, legt bei Bedarf die weiße Kugel, richtet den Queue aus und bestimmt die Stärke des Stoßes. Das Programm führt die Punkte, erkennt Fouls und zeigt die Höhe der laufenden Serie an.\n\nKassette für den VC20 mit 3 KByte Speichererweiterung. Vor dem Start wird die Zahl der Spieler (0, 1 oder 2) gewählt, bedient wird über die Tastatur. Fassungen gab es auch für Acorn Electron, BBC Micro, C64 und ZX Spectrum.\n\nCode: Tim Bell",
+    "en": "A version of snooker with the table seen from above. The player selects a colour, places the white ball when required, positions the cue and sets the power of the shot. The program keeps the score, recognises fouls and shows the current break.\n\nCassette for the VIC-20 with 3 KB memory expansion. The number of players (0, 1 or 2) is chosen before the start, and the game is operated from the keyboard. There were also versions for the Acorn Electron, BBC Micro, C64 and ZX Spectrum.\n\nCode: Tim Bell"
+  },
+  "images": {
+    "ss": "images/16/16c4e88ee620795e3a9c74f2c34e25b6dba1a90e.png",
+    "sstitle": "images/2a/2a842bbdb868d4c98ec408cd15f7b7f35d46d3d1.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

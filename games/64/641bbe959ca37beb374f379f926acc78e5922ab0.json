@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "641bbe959ca37beb374f379f926acc78e5922ab0",
+  "md5": "acb3f380a3fe8424b38a49bbc8deee74",
+  "crc32": "7446c064",
+  "size": 16386,
+  "format": "CRT",
+  "files": [
+    "Pirate Cove (1981)(Commodore)[b][SYS 32592][4000].crt"
+  ],
+  "title": "Pirate Cove",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Scott Adams, Andy Finkel",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Das Textabenteuer beginnt in einer Londoner Wohnung und führt mit etwas Magie auf eine Pirateninsel. Dort muss ein Schiff gebaut werden, mit dem man zur Schatzinsel gelangt, um Long John Silvers zwei verlorene Schätze zu finden. Unterwegs trifft man auf einen Piraten und seinen Papagei. Es ist der zweite Teil der Adventure-Reihe von Scott Adams.\n\nErschien als Steckmodul (VIC-1915, 16 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Nach dem Einschalten wird es mit SYS 32592 gestartet. Bedienung über die Tastatur, Texte auf Englisch; beim Start lässt sich ein gespeicherter Spielstand laden. Auf anderen Rechnern heißt das Spiel „Pirate Adventure“.\n\nOriginal: Scott Adams · Code: Andy Finkel (VC20)",
+  "texts": {
+    "de": "Das Textabenteuer beginnt in einer Londoner Wohnung und führt mit etwas Magie auf eine Pirateninsel. Dort muss ein Schiff gebaut werden, mit dem man zur Schatzinsel gelangt, um Long John Silvers zwei verlorene Schätze zu finden. Unterwegs trifft man auf einen Piraten und seinen Papagei. Es ist der zweite Teil der Adventure-Reihe von Scott Adams.\n\nErschien als Steckmodul (VIC-1915, 16 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Nach dem Einschalten wird es mit SYS 32592 gestartet. Bedienung über die Tastatur, Texte auf Englisch; beim Start lässt sich ein gespeicherter Spielstand laden. Auf anderen Rechnern heißt das Spiel „Pirate Adventure“.\n\nOriginal: Scott Adams · Code: Andy Finkel (VC20)",
+    "en": "This text adventure starts in a London flat and, with a little magic, leads to a pirates' island. There a ship has to be built to reach Treasure Island and find Long John Silver's two lost treasures. Along the way the player meets a pirate and his parrot. It is the second part of Scott Adams' Adventure series.\n\nReleased on cartridge (VIC-1915, 16 KB) for the unexpanded VIC-20, runs on PAL and NTSC. After switching on, it is started with SYS 32592. Keyboard control, text in English; a saved game can be restored at the start. On other computers the game is called “Pirate Adventure”.\n\nOriginal: Scott Adams · Code: Andy Finkel (VIC-20)"
+  },
+  "images": {
+    "ss": "images/5c/5c05b5757541b35b64714a078711e12e8f26d7d5.png",
+    "sstitle": "images/de/de477f9d4a98177fab3d3425e213e6adab931a02.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

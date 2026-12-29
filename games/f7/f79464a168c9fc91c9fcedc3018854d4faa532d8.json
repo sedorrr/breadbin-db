@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f79464a168c9fc91c9fcedc3018854d4faa532d8",
+  "md5": "3b368ee4706f99a728a4cac6f7e78b58",
+  "crc32": "a200451d",
+  "size": 3147,
+  "format": "PRG",
+  "files": [
+    "Hangmath (1981)(Creative).prg"
+  ],
+  "title": "Hangmath",
+  "year": "1981",
+  "publisher": "Creative Software",
+  "genres": [
+    "Lernspiel",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Galgenmännchen mit Zahlen: Zu sehen ist eine schriftliche Multiplikation, deren Ziffern durch Sternchen verdeckt sind. Der Spieler wählt eine Spalte und eine Ziffer, von der er vermutet, dass sie dort vorkommt; richtige Ziffern werden aufgedeckt. Jeder Fehler bringt die Figur am rechten Bildrand näher an den Galgen, beim neunten ist die Runde verloren.\n\nIn BASIC geschrieben, läuft auf dem VC20 ohne Speichererweiterung. Gespielt wird mit den Zifferntasten: erst die Spalte (1 bis 5), dann die Ziffer (0 bis 9). Eine Partie geht über zehn Runden, gewonnene und verlorene werden gezählt.",
+  "texts": {
+    "de": "Galgenmännchen mit Zahlen: Zu sehen ist eine schriftliche Multiplikation, deren Ziffern durch Sternchen verdeckt sind. Der Spieler wählt eine Spalte und eine Ziffer, von der er vermutet, dass sie dort vorkommt; richtige Ziffern werden aufgedeckt. Jeder Fehler bringt die Figur am rechten Bildrand näher an den Galgen, beim neunten ist die Runde verloren.\n\nIn BASIC geschrieben, läuft auf dem VC20 ohne Speichererweiterung. Gespielt wird mit den Zifferntasten: erst die Spalte (1 bis 5), dann die Ziffer (0 bis 9). Eine Partie geht über zehn Runden, gewonnene und verlorene werden gezählt.",
+    "en": "Hangman with numbers: the screen shows a long multiplication whose digits are hidden behind asterisks. The player picks a column and a digit thought to be in it, and correct digits are revealed. Every mistake moves the figure on the right closer to the gallows, and the ninth one loses the round.\n\nWritten in BASIC for the unexpanded VIC-20. It is played with the number keys: first the column (1 to 5), then the digit (0 to 9). A game lasts ten rounds, with wins and losses counted."
+  },
+  "images": {
+    "ss": "images/81/819efb7f49bfee479353088f546b5afd5539b589.png",
+    "sstitle": "images/47/476a226cfdbf1c5ed30268183a4c346288ca3786.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

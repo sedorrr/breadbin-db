@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "63fab2af952ae7ae1291fd9ea288cb042db50a2b",
+  "md5": "e37bdc2366499939fc533a995c19846c",
+  "crc32": "ef68c4cb",
+  "size": 2509,
+  "format": "PRG",
+  "files": [
+    "Code Breaker (1981)(Creative).prg"
+  ],
+  "title": "Code Breaker",
+  "year": "1981",
+  "publisher": "Creative Software",
+  "genres": [
+    "Denkspiel",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel nach Art von Mastermind mit vertauschten Rollen: Der Spieler legt einen Code aus vier Farben fest, und der VC20 versucht, ihn zu knacken. Nach jedem Versuch meldet der Spieler, wie viele Farben an der richtigen und wie viele an der falschen Stelle sitzen. Findet der Computer den Code nicht in der vereinbarten Zahl von Versuchen (5 bis 9), gehen die Punkte an den Spieler; falsche Auskünfte deckt er am Ende auf. Gespielt wird über zehn Runden.\n\nIn BASIC für den VC20 ohne Speichererweiterung, Bedienung über die Tastatur. Erschienen auf einer Kassette mit „Code Maker“, in dem umgekehrt der Spieler rät.",
+  "texts": {
+    "de": "Ein Spiel nach Art von Mastermind mit vertauschten Rollen: Der Spieler legt einen Code aus vier Farben fest, und der VC20 versucht, ihn zu knacken. Nach jedem Versuch meldet der Spieler, wie viele Farben an der richtigen und wie viele an der falschen Stelle sitzen. Findet der Computer den Code nicht in der vereinbarten Zahl von Versuchen (5 bis 9), gehen die Punkte an den Spieler; falsche Auskünfte deckt er am Ende auf. Gespielt wird über zehn Runden.\n\nIn BASIC für den VC20 ohne Speichererweiterung, Bedienung über die Tastatur. Erschienen auf einer Kassette mit „Code Maker“, in dem umgekehrt der Spieler rät.",
+    "en": "A game in the manner of Mastermind with the roles reversed: the player sets a code of four colours and the VIC-20 tries to crack it. After each guess the player reports how many colours are in the right place and how many are in the wrong one. If the computer does not find the code within the agreed number of guesses (5 to 9), the points go to the player; false information is exposed at the end. A game lasts ten rounds.\n\nWritten in BASIC for the unexpanded VIC-20 and operated from the keyboard. Released on one cassette with “Code Maker”, in which it is the player who does the guessing."
+  },
+  "images": {
+    "ss": "images/ff/ffd7641c1a79079aaf6f7e7f84ea879b36568740.png",
+    "sstitle": "images/c2/c2dc9a50ec515122e018657d3660e0b2455de827.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

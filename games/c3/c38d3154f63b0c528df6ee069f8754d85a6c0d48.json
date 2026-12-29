@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c38d3154f63b0c528df6ee069f8754d85a6c0d48",
+  "md5": "9d9bd98004b0ff68700f1d6c589d12fe",
+  "crc32": "f7052189",
+  "size": 2804,
+  "format": "PRG",
+  "files": [
+    "3D Silicon Fish (1984)(Thor).prg"
+  ],
+  "title": "3D Silicon Fish",
+  "year": "1984",
+  "publisher": "Thor Computer Software",
+  "developer": "Chris Stamp",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Auf der Erde wird Silizium knapp, und der Söldner Sillo soll in einem fernen Teil der Galaxis neues holen. Mit seinem Fahrzeug fährt er durch ein Labyrinth über einem Strom und wirft ein Netz nach dem vorbeitreibenden Silizium aus. Gegner namens Kryllons tauchen auf und explodieren kurz darauf; wer in der Nähe ist, verliert. Mit jeder Stufe wird das Spiel schneller.\n\nVC20 ohne Speichererweiterung, Kassette.\n\nCode: Chris Stamp",
+  "texts": {
+    "de": "Auf der Erde wird Silizium knapp, und der Söldner Sillo soll in einem fernen Teil der Galaxis neues holen. Mit seinem Fahrzeug fährt er durch ein Labyrinth über einem Strom und wirft ein Netz nach dem vorbeitreibenden Silizium aus. Gegner namens Kryllons tauchen auf und explodieren kurz darauf; wer in der Nähe ist, verliert. Mit jeder Stufe wird das Spiel schneller.\n\nVC20 ohne Speichererweiterung, Kassette.\n\nCode: Chris Stamp",
+    "en": "Silicon is running short on Earth, and the mercenary Sillo is sent to fetch more from a distant part of the galaxy. In his vehicle he travels through a maze above a stream and casts a net for the silicon drifting past. Enemies called Kryllons appear and explode shortly afterwards; being close is fatal. The game gets faster with every level.\n\nRuns on the unexpanded VIC-20, from cassette.\n\nCode: Chris Stamp"
+  },
+  "images": {
+    "ss": "images/e9/e94dce098f20149920a50f84934a2ee81af6abe5.png",
+    "sstitle": "images/aa/aa9f01d5d96ff90e88d1c71b98ad36447259923b.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

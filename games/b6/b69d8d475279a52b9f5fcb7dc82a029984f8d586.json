@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "b69d8d475279a52b9f5fcb7dc82a029984f8d586",
+  "md5": "6640bad8d1ad86b883d522afcc6a3116",
+  "crc32": "a86868ac",
+  "size": 2991,
+  "format": "PRG",
+  "files": [
+    "flyover-v20.prg"
+  ],
+  "title": "Flyover",
+  "year": "2026",
+  "publisher": "orac81",
+  "developer": "A. Millett (orac81)",
+  "genres": [
+    "Action",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Ein Flugzeug überquert eine Schlucht, der Spieler wirft im richtigen Moment eine Bombe ab. Sie frisst sich durch Säulen aus Ziffern und soll die markierten Ziele treffen. Höhe und Richtung des Flugzeugs sind zufällig; aus größerer Höhe dringt die Bombe tiefer ein. Wer daneben trifft oder gar nicht wirft, verliert eines von fünf Leben.\n\nDas Spiel geht auf ein BASIC-Programm zurück, das im Dezember 1982 in der Zeitschrift „Vic Computing“ erschien. Die Neufassung gibt es für den VC20 ohne Speichererweiterung und mit 16 KByte. Leertaste, Shift oder Feuer wirft, S schaltet den Ton, M das Tempo, X beendet das Spiel.\n\nCode: A. Millett",
+  "texts": {
+    "de": "Ein Flugzeug überquert eine Schlucht, der Spieler wirft im richtigen Moment eine Bombe ab. Sie frisst sich durch Säulen aus Ziffern und soll die markierten Ziele treffen. Höhe und Richtung des Flugzeugs sind zufällig; aus größerer Höhe dringt die Bombe tiefer ein. Wer daneben trifft oder gar nicht wirft, verliert eines von fünf Leben.\n\nDas Spiel geht auf ein BASIC-Programm zurück, das im Dezember 1982 in der Zeitschrift „Vic Computing“ erschien. Die Neufassung gibt es für den VC20 ohne Speichererweiterung und mit 16 KByte. Leertaste, Shift oder Feuer wirft, S schaltet den Ton, M das Tempo, X beendet das Spiel.\n\nCode: A. Millett",
+    "en": "A plane crosses a canyon and the player drops a bomb at the right moment. It eats its way through columns of digits and should hit the marked targets. The plane's height and direction are random; dropped from higher up, the bomb digs deeper. Missing the targets or not dropping at all costs one of five lives.\n\nThe game goes back to a BASIC program printed in “Vic Computing” magazine in December 1982. The new version comes for the unexpanded VIC-20 and for 16 KB. Space, Shift or fire drops the bomb, S toggles the sound, M the speed and X quits.\n\nCode: A. Millett"
+  },
+  "images": {
+    "ss": "images/4b/4b391c32c7a56d2c93074bba63b566e69e50ec37.png",
+    "sstitle": "images/c0/c0d585ba767630bcfe68d498bb4338a3cb7dd869.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

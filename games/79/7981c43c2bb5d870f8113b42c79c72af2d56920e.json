@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "7981c43c2bb5d870f8113b42c79c72af2d56920e",
+  "md5": "60d78c5d752c59e8d4656952b6a08a71",
+  "crc32": "5e4036fc",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Cloud Burst (1982)(UMI)[o][A000].crt"
+  ],
+  "title": "Cloudburst",
+  "year": "1982",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "Peter Fokos",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf einer verschmutzten Erde leben Mutanten, die Cloud Hoppers, in den Wolken und lassen sauren Regen fallen. Mit einem Panzer am Boden schießt man nach oben auf Wolken und Tropfen und zur Seite, wenn ein Cloud Hopper herunterkommt und waagerecht angreift. Jede Berührung kostet einen der drei Panzer. Anfangs sind es sechs Wolken, später bis zu sechzehn.\n\nErschien als Steckmodul (UMI 1636) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit Joystick oder Tastatur (Cursortasten und Leertaste), P hält das Spiel an. Die Anfangsstufe ist von 0 bis 9 wählbar, alle 10.000 Punkte gibt es einen Panzer dazu.\n\nCode: Peter Fokos · Musik: Brian Dixon",
+  "texts": {
+    "de": "Auf einer verschmutzten Erde leben Mutanten, die Cloud Hoppers, in den Wolken und lassen sauren Regen fallen. Mit einem Panzer am Boden schießt man nach oben auf Wolken und Tropfen und zur Seite, wenn ein Cloud Hopper herunterkommt und waagerecht angreift. Jede Berührung kostet einen der drei Panzer. Anfangs sind es sechs Wolken, später bis zu sechzehn.\n\nErschien als Steckmodul (UMI 1636) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit Joystick oder Tastatur (Cursortasten und Leertaste), P hält das Spiel an. Die Anfangsstufe ist von 0 bis 9 wählbar, alle 10.000 Punkte gibt es einen Panzer dazu.\n\nCode: Peter Fokos · Musik: Brian Dixon",
+    "en": "On a polluted Earth, mutants called Cloud Hoppers live in the clouds and let acid rain fall. From a tank on the ground the player fires upwards at clouds and drops, and sideways when a Cloud Hopper comes down and attacks horizontally. Any contact costs one of the three tanks. There are six clouds at first and up to sixteen later on.\n\nReleased on cartridge (UMI 1636) for the unexpanded VIC-20, runs on PAL and NTSC. Played with joystick or keyboard (cursor keys and space bar); P pauses the game. The starting level can be chosen from 0 to 9, and every 10,000 points bring an extra tank.\n\nCode: Peter Fokos · Music: Brian Dixon"
+  },
+  "images": {
+    "ss": "images/97/97fa1c812ebdd50ebb9ba93fc5d9cc573ac09077.png",
+    "sstitle": "images/67/6723a03b391a5da7f02c0df3ddfbd976ffda478a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

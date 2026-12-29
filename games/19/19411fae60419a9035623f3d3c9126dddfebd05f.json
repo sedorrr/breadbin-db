@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "19411fae60419a9035623f3d3c9126dddfebd05f",
+  "md5": "f831a7e540ffcfaa447cfd7e1d566228",
+  "crc32": "dd32d560",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Star Battle (1981)(Commodore)(NTSC)[A000].crt"
+  ],
+  "title": "Star Battle",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "HAL Laboratory (Satoru Iwata)",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Am unteren Bildschirmrand steuert man ein Raumschiff nach links und rechts und schießt auf eine Formation von Außerirdischen, aus der sich einzelne Angreifer im Sturzflug lösen. Das Spielprinzip entspricht dem Automaten Galaxian. Gegner im Flug bringen mehr Punkte als solche in der Formation.\n\n8-KB-Modul (VIC-1902) in NTSC-Fassung, läuft ohne Speichererweiterung. Gesteuert wird mit Joystick oder Tastatur (L links, ; rechts, A Feuer), F1 und F3 starten das Spiel. Im Modul steckt ein versteckter Vermerk mit dem Namen Satoru Iwata, HAL Laboratory und dem Datum 19. April 1981. Iwata war später Präsident von Nintendo.\n\nCode: Satoru Iwata",
+  "texts": {
+    "de": "Am unteren Bildschirmrand steuert man ein Raumschiff nach links und rechts und schießt auf eine Formation von Außerirdischen, aus der sich einzelne Angreifer im Sturzflug lösen. Das Spielprinzip entspricht dem Automaten Galaxian. Gegner im Flug bringen mehr Punkte als solche in der Formation.\n\n8-KB-Modul (VIC-1902) in NTSC-Fassung, läuft ohne Speichererweiterung. Gesteuert wird mit Joystick oder Tastatur (L links, ; rechts, A Feuer), F1 und F3 starten das Spiel. Im Modul steckt ein versteckter Vermerk mit dem Namen Satoru Iwata, HAL Laboratory und dem Datum 19. April 1981. Iwata war später Präsident von Nintendo.\n\nCode: Satoru Iwata",
+    "en": "The player steers a spaceship left and right along the bottom of the screen and fires at a formation of aliens, from which individual attackers peel off and dive. The principle is that of the arcade game Galaxian. Enemies in flight score more than those in formation.\n\n8 KB cartridge (VIC-1902), NTSC version, runs without a memory expansion. Controlled by joystick or keyboard (L left, ; right, A fire); F1 and F3 start the game. Hidden in the ROM is a credit naming Satoru Iwata and HAL Laboratory with the date 19 April 1981. Iwata later became president of Nintendo.\n\nCode: Satoru Iwata"
+  },
+  "images": {
+    "ss": "images/8d/8d204f67fcf9ea0e2e701e814dcf9419f4c6a8f8.png",
+    "sstitle": "images/33/332eebd6e56701a50c505ed90e1d3877365ed7bf.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

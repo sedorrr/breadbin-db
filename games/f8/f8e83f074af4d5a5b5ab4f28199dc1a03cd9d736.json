@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f8e83f074af4d5a5b5ab4f28199dc1a03cd9d736",
+  "md5": "f1648c8d40380e6f7ebd758923264949",
+  "crc32": "320106a4",
+  "size": 4098,
+  "format": "CRT",
+  "files": [
+    "Alien Sidestep (1983)(OEM)(NTSC)[A000].crt"
+  ],
+  "title": "Alien Sidestep",
+  "year": "1983",
+  "publisher": "O.E.M.",
+  "developer": "Kerry Erendson",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Eine Variante von Space Invaders, in der die Angreifer den Schüssen seitlich ausweichen. Wer treffen will, muss sich beim Feuern bewegen und ihnen den Weg abschneiden. Das Spiel endet, wenn vier Außerirdische die Abwehr durchbrochen haben; je nach Art bringen sie 10, 20 oder 30 Punkte.\n\nSteckmodul (4-KByte-Programm) für den VC20 ohne Speichererweiterung, NTSC. Gesteuert wird mit dem Joystick.\n\nCode: Kerry Erendson",
+  "texts": {
+    "de": "Eine Variante von Space Invaders, in der die Angreifer den Schüssen seitlich ausweichen. Wer treffen will, muss sich beim Feuern bewegen und ihnen den Weg abschneiden. Das Spiel endet, wenn vier Außerirdische die Abwehr durchbrochen haben; je nach Art bringen sie 10, 20 oder 30 Punkte.\n\nSteckmodul (4-KByte-Programm) für den VC20 ohne Speichererweiterung, NTSC. Gesteuert wird mit dem Joystick.\n\nCode: Kerry Erendson",
+    "en": "A variant of Space Invaders in which the attackers step sideways out of the way of shots. To hit them, the player has to keep moving while firing and cut off their escape. The game ends once four aliens have broken through the defences; depending on their type they are worth 10, 20 or 30 points.\n\nCartridge (4 KB program) for the unexpanded VIC-20, NTSC. Played with a joystick.\n\nCode: Kerry Erendson"
+  },
+  "images": {
+    "ss": "images/9a/9abf8b3f2289321ca8306490f7f6c7ad158ae0b2.png",
+    "sstitle": "images/2a/2ae10a8b144b520f84c3ffebe586906c1d32951b.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

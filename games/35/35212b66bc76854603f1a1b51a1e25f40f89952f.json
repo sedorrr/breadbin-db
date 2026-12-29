@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "35212b66bc76854603f1a1b51a1e25f40f89952f",
+  "md5": "cf4edefd7d18a0e5ee3320ea53fbe40e",
+  "crc32": "a1f3efa9",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Super Alien (1981)(Commodore)(NTSC)[a][A000].crt"
+  ],
+  "title": "Super Alien",
+  "year": "1981",
+  "publisher": "Commodore",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "In einem Labyrinth aus Blöcken wird man von Aliens verfolgt, gegen die nur Gruben helfen. Man gräbt ein Loch in den Weg, wartet, bis ein Alien hineingerät, und schüttet es zu, bevor es wieder herauskommt. Alle Gegner müssen innerhalb von drei Minuten begraben sein; je schneller das gelingt, desto mehr Punkte gibt es. Danach folgt eine neue Runde mit mehr Aliens.\n\nSteckmodul (VIC-1906, auch als „Alien“ geführt) für den VC20 ohne Speichererweiterung, NTSC-Fassung. Gesteuert wird mit dem Joystick oder der Tastatur (P, L, Semikolon und Punkt zum Laufen, A zum Graben, D zum Zuschütten), Start mit F1. Das Spielprinzip stammt vom japanischen Automaten „Heiankyo Alien“.",
+  "texts": {
+    "de": "In einem Labyrinth aus Blöcken wird man von Aliens verfolgt, gegen die nur Gruben helfen. Man gräbt ein Loch in den Weg, wartet, bis ein Alien hineingerät, und schüttet es zu, bevor es wieder herauskommt. Alle Gegner müssen innerhalb von drei Minuten begraben sein; je schneller das gelingt, desto mehr Punkte gibt es. Danach folgt eine neue Runde mit mehr Aliens.\n\nSteckmodul (VIC-1906, auch als „Alien“ geführt) für den VC20 ohne Speichererweiterung, NTSC-Fassung. Gesteuert wird mit dem Joystick oder der Tastatur (P, L, Semikolon und Punkt zum Laufen, A zum Graben, D zum Zuschütten), Start mit F1. Das Spielprinzip stammt vom japanischen Automaten „Heiankyo Alien“.",
+    "en": "In a maze of blocks the player is chased by aliens, and the only defence is digging pits. A hole is dug in the path and, once an alien has fallen in, filled up before it can climb out again. All enemies have to be buried within three minutes, and the faster this is done, the higher the score. A new round with more aliens follows.\n\nCartridge (VIC-1906, also listed as “Alien”) for the unexpanded VIC-20, NTSC version. Played with a joystick or the keyboard (P, L, semicolon and full stop to move, A to dig, D to fill), starting with F1. The game idea comes from the Japanese arcade machine “Heiankyo Alien”."
+  },
+  "images": {
+    "ss": "images/c9/c901f22db3003653f319aa0d0322e3c3ee443ce3.png",
+    "sstitle": "images/53/5371307f9c086d63e10dc45e5842d5a28a017216.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

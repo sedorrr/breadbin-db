@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "ae09e7ed28e10a9f94d252788e123e15e652cfce",
+  "md5": "80208e6dbffa7bdba03fd605d9ea1961",
+  "crc32": "915fce8b",
+  "size": 536791,
+  "format": "TAP",
+  "files": [
+    "Space Joust (1983)(Software Projects).tap"
+  ],
+  "title": "Space Joust",
+  "year": "1983",
+  "publisher": "Software Projects",
+  "developer": "I. York",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler steuert ein Raumschiff, das er mit Schub in der Luft hält. Gegner lassen sich nur besiegen, indem man sie von oben rammt. Abgeschossene Feinde hinterlassen Kapseln, die man einsammeln sollte, sonst werden sie wieder zu Gegnern. Am unteren Bildrand lauert Lava, und ist der Bildschirm leer, folgt die nächste Angriffswelle.\n\nAuf Kassette für den VC20 ohne Speichererweiterung erschienen. Gespielt wird mit dem Joystick.\n\nCode: I. York",
+  "texts": {
+    "de": "Der Spieler steuert ein Raumschiff, das er mit Schub in der Luft hält. Gegner lassen sich nur besiegen, indem man sie von oben rammt. Abgeschossene Feinde hinterlassen Kapseln, die man einsammeln sollte, sonst werden sie wieder zu Gegnern. Am unteren Bildrand lauert Lava, und ist der Bildschirm leer, folgt die nächste Angriffswelle.\n\nAuf Kassette für den VC20 ohne Speichererweiterung erschienen. Gespielt wird mit dem Joystick.\n\nCode: I. York",
+    "en": "The player steers a spaceship, using thrust to keep it airborne. Enemies can only be defeated by hitting them from above. Destroyed foes leave pods behind that should be collected, otherwise they turn back into enemies. Lava waits at the bottom of the screen, and once the screen is cleared the next wave arrives.\n\nReleased on cassette for the unexpanded VIC-20. Played with a joystick.\n\nCode: I. York"
+  },
+  "images": {
+    "ss": "images/82/823257684764e907e86c23bb46b85140925423e7.png",
+    "sstitle": "images/c8/c8f40c5441fb0faac925fca36877ed67dcbcca09.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

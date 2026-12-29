@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "9724c4a55e1680f3e865b8a60f12586ef090afab",
+  "md5": "b71d7388fba183c60b386ad64d656211",
+  "crc32": "c38ba80b",
+  "size": 9900,
+  "format": "PRG",
+  "files": [
+    "Parachute (2008)(Richards, Glen)[8k].prg"
+  ],
+  "title": "Parachute",
+  "year": "2008",
+  "publisher": "Glen Richards",
+  "developer": "Glen Richards",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Aus einem Hubschrauber springen Fallschirmspringer ab, die der Spieler mit einem Boot auffangen muss; wer ins Wasser fällt, landet bei den Haien. Nach drei Fehlern ist das Spiel vorbei, bei 200 und 500 Punkten werden die bisherigen Fehler gelöscht. In „Game B“ können Springer auf der rechten Seite zusätzlich in einer Palme hängen bleiben und erst nach einer Weile herunterfallen.\n\nVC20 mit 8 KByte Speichererweiterung. F1 startet „Game A“, F3 „Game B“; das Boot wird mit den Tasten Z und M nach links und rechts bewegt. Vorbild ist das gleichnamige Game-&-Watch-Spiel von Nintendo.\n\nCode: Glen Richards",
+  "texts": {
+    "de": "Aus einem Hubschrauber springen Fallschirmspringer ab, die der Spieler mit einem Boot auffangen muss; wer ins Wasser fällt, landet bei den Haien. Nach drei Fehlern ist das Spiel vorbei, bei 200 und 500 Punkten werden die bisherigen Fehler gelöscht. In „Game B“ können Springer auf der rechten Seite zusätzlich in einer Palme hängen bleiben und erst nach einer Weile herunterfallen.\n\nVC20 mit 8 KByte Speichererweiterung. F1 startet „Game A“, F3 „Game B“; das Boot wird mit den Tasten Z und M nach links und rechts bewegt. Vorbild ist das gleichnamige Game-&-Watch-Spiel von Nintendo.\n\nCode: Glen Richards",
+    "en": "Parachutists jump from a helicopter and have to be caught with a boat; those who fall into the water end up with the sharks. Three misses end the game, and at 200 and 500 points the misses collected so far are cleared. In “Game B”, jumpers on the right can also get stuck in a palm tree and only drop after a while.\n\nRequires a VIC-20 with an 8 KB memory expansion. F1 starts “Game A”, F3 “Game B”; the boat is moved left and right with the Z and M keys. The model is Nintendo's Game & Watch title of the same name.\n\nCode: Glen Richards"
+  },
+  "images": {
+    "ss": "images/4f/4f79465b61f74744b5a5dcacf3d20002272bbdeb.png",
+    "sstitle": "images/62/626d6ea9857bb5ae53d9821e3ffa71afe8362ada.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

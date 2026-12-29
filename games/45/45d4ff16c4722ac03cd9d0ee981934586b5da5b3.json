@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "45d4ff16c4722ac03cd9d0ee981934586b5da5b3",
+  "md5": "6b823d7c51da52aadb29831cfe476723",
+  "crc32": "878c43b2",
+  "size": 306977,
+  "format": "TAP",
+  "files": [
+    "Pacmania (1983)(Mr. Chip)[3k].tap"
+  ],
+  "title": "Pacmania",
+  "year": "1983",
+  "publisher": "Mr. Chip Software",
+  "developer": "Ian Creasey",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Labyrinthspiel nach dem Muster von Pac-Man: Die Spielfigur frisst sich durch die Gänge, während Geister sie verfolgen; Kraftpillen drehen den Spieß für kurze Zeit um. Vor dem Start lassen sich Schwierigkeit, Tempo und Größe des Labyrinths in je drei Stufen wählen, außerdem sichtbare oder unsichtbare Wände und feste oder wandernde Kraftpillen.\n\nVC20 mit 3 KByte Speichererweiterung, Kassette. Gespielt wird auf der Tastatur, die vier Richtungstasten legt man selbst fest. Eine Bestenliste mit zehn Plätzen vermerkt auch die gewählten Einstellungen. Im Programm selbst taucht zusätzlich der Name „Puckman“ auf.\n\nCode: Ian Creasey",
+  "texts": {
+    "de": "Ein Labyrinthspiel nach dem Muster von Pac-Man: Die Spielfigur frisst sich durch die Gänge, während Geister sie verfolgen; Kraftpillen drehen den Spieß für kurze Zeit um. Vor dem Start lassen sich Schwierigkeit, Tempo und Größe des Labyrinths in je drei Stufen wählen, außerdem sichtbare oder unsichtbare Wände und feste oder wandernde Kraftpillen.\n\nVC20 mit 3 KByte Speichererweiterung, Kassette. Gespielt wird auf der Tastatur, die vier Richtungstasten legt man selbst fest. Eine Bestenliste mit zehn Plätzen vermerkt auch die gewählten Einstellungen. Im Programm selbst taucht zusätzlich der Name „Puckman“ auf.\n\nCode: Ian Creasey",
+    "en": "A maze game in the Pac-Man mould: the player eats a way through the corridors while ghosts give chase, and power pills turn the tables for a short while. Before the game, difficulty, speed and maze size can each be set to one of three levels, along with visible or invisible walls and still or moving power pills.\n\nFor the VIC-20 with a 3 KB memory expansion, on cassette. Played on the keyboard, with the four direction keys chosen by the player. A ten-place hall of fame also records the settings used. The name “Puckman” appears inside the program as well.\n\nCode: Ian Creasey"
+  },
+  "images": {
+    "ss": "images/c9/c95a227a879bed4609c68de08ccddbb8852527ee.png",
+    "sstitle": "images/c9/c95a227a879bed4609c68de08ccddbb8852527ee.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

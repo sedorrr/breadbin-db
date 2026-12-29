@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "359f97a07b8019c111caba09592dbd37a947e33b",
+  "md5": "a627b1049613329134840fa9c7d1bb82",
+  "crc32": "9f484d39",
+  "size": 14031,
+  "format": "PRG",
+  "files": [
+    "Haunted Manor (1985)(Argus Press)[16k].prg"
+  ],
+  "title": "Haunted Manor",
+  "year": "1985",
+  "publisher": "Argus Press Software",
+  "developer": "Alistair Duncan",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textabenteuer rund um ein Spukhaus, in dem zehn Schätze zu finden sind. Gespielt wird gegen die echte Uhr: Die Spielzeit beginnt um neun, und wer bis Mitternacht nicht fertig ist, wird in eine Fledermaus verwandelt. Fledermäuse und Geister können ebenfalls das Ende bedeuten.\n\nVC20 mit mindestens 16 KByte Speichererweiterung. Die Befehle werden auf Englisch getippt; „treasures“, „verbs“, „time“, „score“, „carrying“ und „help“ liefern Auskünfte.\n\nCode: Alistair Duncan",
+  "texts": {
+    "de": "Textabenteuer rund um ein Spukhaus, in dem zehn Schätze zu finden sind. Gespielt wird gegen die echte Uhr: Die Spielzeit beginnt um neun, und wer bis Mitternacht nicht fertig ist, wird in eine Fledermaus verwandelt. Fledermäuse und Geister können ebenfalls das Ende bedeuten.\n\nVC20 mit mindestens 16 KByte Speichererweiterung. Die Befehle werden auf Englisch getippt; „treasures“, „verbs“, „time“, „score“, „carrying“ und „help“ liefern Auskünfte.\n\nCode: Alistair Duncan",
+    "en": "A text adventure around a haunted house in which ten treasures have to be found. It is played against the real clock: the game starts at nine, and anyone not finished by midnight is turned into a bat. Bats and ghosts can also end the game.\n\nVIC-20 with at least 16 KB of memory expansion. Commands are typed in English; “treasures”, “verbs”, “time”, “score”, “carrying” and “help” give information.\n\nCode: Alistair Duncan"
+  },
+  "images": {
+    "ss": "images/73/734979c6eb6232b7543a030bd2bf6e415ee4580e.png",
+    "sstitle": "images/26/2623bc9691452d49d533b7f5bb165b2f0d178bc3.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

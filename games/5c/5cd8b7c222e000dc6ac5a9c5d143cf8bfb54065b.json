@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "5cd8b7c222e000dc6ac5a9c5d143cf8bfb54065b",
+  "md5": "bc076a6a5c545718063c4253be119aa7",
+  "crc32": "9a66c521",
+  "size": 411089,
+  "format": "TAP",
+  "files": [
+    "Grub (1983)(Commodore).tap"
+  ],
+  "title": "Grub",
+  "year": "1983",
+  "publisher": "Commodore",
+  "developer": "Paul Jones",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein kleiner Mund soll alles Essbare verschlingen, das ihm entgegenkommt, und bewegt sich dabei nur nach oben und unten. Äpfel bringen zehn Punkte, Pflaumen einen. Kreuze kosten eines der drei Leben, eine Flasche sorgt für ein freies Stück Weg.\n\nLäuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette. Gesteuert wird mit dem Joystick oder den Tasten W (hoch) und X (runter).\n\nCode: Paul Jones",
+  "texts": {
+    "de": "Ein kleiner Mund soll alles Essbare verschlingen, das ihm entgegenkommt, und bewegt sich dabei nur nach oben und unten. Äpfel bringen zehn Punkte, Pflaumen einen. Kreuze kosten eines der drei Leben, eine Flasche sorgt für ein freies Stück Weg.\n\nLäuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette. Gesteuert wird mit dem Joystick oder den Tasten W (hoch) und X (runter).\n\nCode: Paul Jones",
+    "en": "A little mouth has to gobble up all the food coming its way, moving only up and down. Apples score ten points, plums one. Crosses cost one of three lives, while a bottle provides a clear patch.\n\nRuns on an unexpanded VIC-20 and was released on cassette. Controls are joystick or the keys W (up) and X (down).\n\nCode: Paul Jones"
+  },
+  "images": {
+    "ss": "images/ab/ab5657319305e754a7453e3e8da37b7d053f35a5.png",
+    "sstitle": "images/ef/ef723e6b8b4927dc36318f5e48a92592cef68cf5.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

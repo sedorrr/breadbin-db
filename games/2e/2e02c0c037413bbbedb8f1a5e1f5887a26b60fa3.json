@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "2e02c0c037413bbbedb8f1a5e1f5887a26b60fa3",
+  "md5": "902a671343534012170572b683f0cbf1",
+  "crc32": "9a3e2624",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Space Snake (1982)(Handic)(nl)[A000].crt"
+  ],
+  "title": "Space Snake",
+  "year": "1982",
+  "publisher": "Handic Benelux",
+  "developer": "Geert Hofstede",
+  "genres": [
+    "Geschicklichkeit",
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Weltraumschlange fliegt vom oberen Bildrand aus durch Felder von Meteoren und Weltraumvögeln, die ihr entgegenkommen. Der Spieler lenkt sie nach links und rechts durch die Lücken; eine einzige Berührung kostet eine Schlange. Je länger der Flug dauert, desto schwieriger werden die Felder. Wer die Bestmarke übertrifft, bekommt eine zusätzliche Schlange und zahlt dafür 150 Punkte.\n\nModulspiel mit 8 KByte für den VC20 ohne Speichererweiterung, mit niederländischen Bildschirmtexten. Gesteuert wird mit Paddle oder Cursortasten. Es gibt neun Schwierigkeitsstufen, zwei Spieler wechseln sich ab.\n\nCode: Geert Hofstede",
+  "texts": {
+    "de": "Eine Weltraumschlange fliegt vom oberen Bildrand aus durch Felder von Meteoren und Weltraumvögeln, die ihr entgegenkommen. Der Spieler lenkt sie nach links und rechts durch die Lücken; eine einzige Berührung kostet eine Schlange. Je länger der Flug dauert, desto schwieriger werden die Felder. Wer die Bestmarke übertrifft, bekommt eine zusätzliche Schlange und zahlt dafür 150 Punkte.\n\nModulspiel mit 8 KByte für den VC20 ohne Speichererweiterung, mit niederländischen Bildschirmtexten. Gesteuert wird mit Paddle oder Cursortasten. Es gibt neun Schwierigkeitsstufen, zwei Spieler wechseln sich ab.\n\nCode: Geert Hofstede",
+    "en": "A space snake flies from the top edge of the screen through fields of oncoming meteors and space birds. The player steers it left and right through the gaps; a single collision costs a snake. The longer the flight lasts, the harder the fields become. Beating the top score earns an extra snake, paid for with 150 points.\n\nAn 8 KB cartridge game for the VIC-20 without memory expansion, with on-screen text in Dutch. It is controlled with a paddle or the cursor keys. There are nine difficulty levels, and two players take turns.\n\nCode: Geert Hofstede"
+  },
+  "images": {
+    "ss": "images/38/38bd51c8e00bf5536df29f6837d6e794425b01d2.png",
+    "sstitle": "images/21/219d177f70e4697414a2006a8649133589592cd1.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

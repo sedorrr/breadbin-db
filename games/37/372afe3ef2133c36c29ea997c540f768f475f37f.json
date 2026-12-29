@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "372afe3ef2133c36c29ea997c540f768f475f37f",
+  "md5": "abe0ea7beb7c2393e6af669437fff06b",
+  "crc32": "3151d362",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Maze (1983)(HES)(NTSC)[a][A000].crt"
+  ],
+  "title": "Maze",
+  "year": "1983",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Tom Griner",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "In einem Labyrinth sammelt die Spielfigur Schätze und bringt sie zum Startpunkt zurück, um an den Schlüssel zu kommen. Außerdem gibt es darin eine Zeitbombe, einen Generator, Roboter und einen Smiley; Verfolger setzen den Spieler unter Druck.\n\n8-KByte-Steckmodul von Human Engineered Software (HES) für den VC20 ohne Speichererweiterung, NTSC. Gesteuert wird mit dem Joystick.\n\nCode: Tom Griner",
+  "texts": {
+    "de": "In einem Labyrinth sammelt die Spielfigur Schätze und bringt sie zum Startpunkt zurück, um an den Schlüssel zu kommen. Außerdem gibt es darin eine Zeitbombe, einen Generator, Roboter und einen Smiley; Verfolger setzen den Spieler unter Druck.\n\n8-KByte-Steckmodul von Human Engineered Software (HES) für den VC20 ohne Speichererweiterung, NTSC. Gesteuert wird mit dem Joystick.\n\nCode: Tom Griner",
+    "en": "The player's figure collects treasures in a maze and brings them back to the start in order to obtain the key. The maze also holds a time bomb, a generator, robots and a smiley, and pursuers put the player under pressure.\n\n8 KB cartridge by Human Engineered Software (HES) for the unexpanded VIC-20, NTSC. Played with a joystick.\n\nCode: Tom Griner"
+  },
+  "images": {
+    "ss": "images/a8/a8ce490a0d06e14aebd201944d2f1e65f1a8bfd1.png",
+    "sstitle": "images/11/1162d8e3344ea9c8e2893491d9d44f3ea83b3dc1.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

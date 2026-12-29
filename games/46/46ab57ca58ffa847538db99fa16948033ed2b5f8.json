@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "46ab57ca58ffa847538db99fa16948033ed2b5f8",
+  "md5": "5762f4d892b4a67c521f09a629e25727",
+  "crc32": "68b36188",
+  "size": 290809,
+  "format": "TAP",
+  "files": [
+    "Pyramid (1984)(Mogul)[8k].tap"
+  ],
+  "title": "Pyramid",
+  "year": "1983",
+  "publisher": "Aardvark",
+  "developer": "Rodger Olsen",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textabenteuer, in dem man von der Hütte der Archäologen aus eine alte Pyramide erkundet, um ihre Schätze zu bergen. Vier Schätze sind zurückzubringen; dabei begegnen einem unter anderem eine Mumie, ein Affe, Killerameisen, Abgründe und steigendes Wasser. Aardvark führte es als eines seiner schwersten Abenteuer und nannte 50 bis 70 Stunden Spielzeit.\n\nVC20 mit 8-KByte-Erweiterung, in BASIC geschrieben, Bedienung über englische Textbefehle. Das Programm von Aardvark wurde auch von Mogul vertrieben.\n\nCode: Rodger Olsen",
+  "texts": {
+    "de": "Textabenteuer, in dem man von der Hütte der Archäologen aus eine alte Pyramide erkundet, um ihre Schätze zu bergen. Vier Schätze sind zurückzubringen; dabei begegnen einem unter anderem eine Mumie, ein Affe, Killerameisen, Abgründe und steigendes Wasser. Aardvark führte es als eines seiner schwersten Abenteuer und nannte 50 bis 70 Stunden Spielzeit.\n\nVC20 mit 8-KByte-Erweiterung, in BASIC geschrieben, Bedienung über englische Textbefehle. Das Programm von Aardvark wurde auch von Mogul vertrieben.\n\nCode: Rodger Olsen",
+    "en": "A text adventure in which you set out from the archaeologists' hut to explore an ancient pyramid and recover its treasures. Four treasures have to be brought back, and along the way there are a mummy, a monkey, killer ants, chasms and rising water, among other things. Aardvark listed it as one of its toughest adventures and quoted 50 to 70 hours of play.\n\nVIC-20 with 8 KB expansion, written in BASIC, controlled with English text commands. Aardvark's program was also distributed by Mogul.\n\nCode: Rodger Olsen"
+  },
+  "images": {
+    "ss": "images/60/60942f09b5bfa6d4c64d954e3f82eea08041d6ce.png",
+    "sstitle": "images/60/60942f09b5bfa6d4c64d954e3f82eea08041d6ce.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

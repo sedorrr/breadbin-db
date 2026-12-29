@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "959e7e63a5af54631bad9a4d87d139a55bef7dde",
+  "md5": "a8617acc175b60b40597dac51332c90f",
+  "crc32": "22bab5b8",
+  "size": 325044,
+  "format": "TAP",
+  "files": [
+    "Triad (1982)(Livewire).tap"
+  ],
+  "title": "Triad",
+  "year": "1982",
+  "publisher": "Livewire",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Schießspiel im Stil von Galaxian: Am unteren Rand fährt ein Schiff nach links und rechts und feuert auf eine Formation von Außerirdischen, aus der einzelne zum Angriff herabstoßen. Treffer in der obersten Reihe bringen Sonderpunkte, nach dem Räumen folgt die nächste Welle. Es gibt drei Leben und bei 5.000 Punkten ein zusätzliches Schiff.\n\nKassettenspiel für den VC20 ohne Speichererweiterung. Laut Programm bewegen Z und C das Schiff, F1 feuert.",
+  "texts": {
+    "de": "Schießspiel im Stil von Galaxian: Am unteren Rand fährt ein Schiff nach links und rechts und feuert auf eine Formation von Außerirdischen, aus der einzelne zum Angriff herabstoßen. Treffer in der obersten Reihe bringen Sonderpunkte, nach dem Räumen folgt die nächste Welle. Es gibt drei Leben und bei 5.000 Punkten ein zusätzliches Schiff.\n\nKassettenspiel für den VC20 ohne Speichererweiterung. Laut Programm bewegen Z und C das Schiff, F1 feuert.",
+    "en": "A shooter in the style of Galaxian: a ship at the bottom moves left and right and fires at a formation of aliens, some of which break off and dive to attack. Hits in the top row earn bonus points, and clearing the screen brings the next wave. The player has three lives and gets an extra ship at 5,000 points.\n\nCassette game for the unexpanded VIC-20. According to the program, Z and C move the ship and F1 fires."
+  },
+  "images": {
+    "ss": "images/ea/ea85d5eeb1d474e728dc51fc52aaddf7635660ff.png",
+    "sstitle": "images/73/73838d1e3aa6e4e0a10fffeac9c7df365ca0f399.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

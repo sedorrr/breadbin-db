@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "039b6b4ebac69e48a3823011d78470d8d338bdfb",
+  "md5": "2e81672925516d1cb53b0824fbe53ba9",
+  "crc32": "44d180a8",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Princess and Frog (1983)(Romox)(NTSC)[A000].crt"
+  ],
+  "title": "Princess and Frog",
+  "year": "1983",
+  "publisher": "Romox",
+  "developer": "Bob Horn",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Frosch will zur Prinzessin ins Schloss. Dazu muss er erst ein Feld mit turnierenden Rittern und dann den Burggraben mit Alligatoren und Schlangen überqueren; Alligatoren können abtauchen und den Frosch mitnehmen. Dafür bleiben 60 Sekunden. Wer im richtigen Moment die Prinzessin küsst, wird zum Prinzen.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung, NTSC. Gestartet wird mit dem Feuerknopf, der Frosch springt per Joystick in alle Richtungen. Romox hatte das Spiel zuvor für die Atari-Heimcomputer veröffentlicht.\n\nCode: Bob Horn",
+  "texts": {
+    "de": "Ein Frosch will zur Prinzessin ins Schloss. Dazu muss er erst ein Feld mit turnierenden Rittern und dann den Burggraben mit Alligatoren und Schlangen überqueren; Alligatoren können abtauchen und den Frosch mitnehmen. Dafür bleiben 60 Sekunden. Wer im richtigen Moment die Prinzessin küsst, wird zum Prinzen.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung, NTSC. Gestartet wird mit dem Feuerknopf, der Frosch springt per Joystick in alle Richtungen. Romox hatte das Spiel zuvor für die Atari-Heimcomputer veröffentlicht.\n\nCode: Bob Horn",
+    "en": "A frog wants to reach the princess in the castle. First it has to cross a field of jousting knights and then the moat with alligators and snakes; alligators can submerge and take the frog down with them. There are 60 seconds for this. Kiss the princess at the right moment and the frog turns into a prince.\n\n8 KB cartridge for the unexpanded VIC-20, NTSC. The fire button starts the game and the joystick makes the frog jump in any direction. Romox had previously released the game for the Atari home computers.\n\nCode: Bob Horn"
+  },
+  "images": {
+    "ss": "images/6d/6d4fc0a0c1d6f5292847ba6f14aedd0c28b64c29.png",
+    "sstitle": "images/c4/c4f96257d51bf86237c4b02f5724847ee6c16cad.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

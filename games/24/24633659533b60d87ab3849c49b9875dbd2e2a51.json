@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "24633659533b60d87ab3849c49b9875dbd2e2a51",
+  "md5": "cff318a1135c667679ebb6eabfa2bf05",
+  "crc32": "489ac880",
+  "size": 809337,
+  "format": "TAP",
+  "files": [
+    "Seawolfe (1983)(Mogul)[16k].tap"
+  ],
+  "title": "Seawolfe",
+  "year": "1983",
+  "publisher": "Aardvark",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Welle auf Welle greifen Schnellboote an. Der Spieler legt ihnen Torpedos in den Weg und muss sie so ausschalten; jede neue Welle ist schneller und schwerer zu treffen als die vorige. Gezählt werden Punkte und Stufen.\n\nMaschinenspracheprogramm für den VC20 mit 16-KByte-Erweiterung, Steuerung mit dem Joystick. Nach dem Spielende lässt sich mit Y eine neue Partie beginnen. Aardvark bot das Spiel auch für C64 und TRS-80 Color Computer an, außerdem wurde es von Mogul vertrieben.",
+  "texts": {
+    "de": "Welle auf Welle greifen Schnellboote an. Der Spieler legt ihnen Torpedos in den Weg und muss sie so ausschalten; jede neue Welle ist schneller und schwerer zu treffen als die vorige. Gezählt werden Punkte und Stufen.\n\nMaschinenspracheprogramm für den VC20 mit 16-KByte-Erweiterung, Steuerung mit dem Joystick. Nach dem Spielende lässt sich mit Y eine neue Partie beginnen. Aardvark bot das Spiel auch für C64 und TRS-80 Color Computer an, außerdem wurde es von Mogul vertrieben.",
+    "en": "PT boats attack in wave after wave. The player lays torpedoes in their path to take them out, and each new wave is faster and trickier than the one before. Score and level are tracked.\n\nMachine code game for the VIC-20 with 16 KB expansion, played with a joystick. After the game ends, pressing Y starts a new one. Aardvark also offered it for the C64 and the TRS-80 Color Computer, and Mogul distributed it as well."
+  },
+  "images": {
+    "ss": "images/da/da99167c9ad143a9745cb602774f7ff4470640ed.png",
+    "sstitle": "images/da/da99167c9ad143a9745cb602774f7ff4470640ed.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

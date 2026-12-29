@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "507b99610c2d319ebf14dd59f9ca7211db4af9a3",
+  "md5": "6f718323e5283ee22edf3f28663c436e",
+  "crc32": "5423d6da",
+  "size": 494294,
+  "format": "TAP",
+  "files": [
+    "VIC 21 - Casino Style Blackjack (1981)(Commodore).tap"
+  ],
+  "title": "VIC 21: Casino-Style Blackjack",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Neil Harris",
+  "genres": [
+    "Kartenspiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Blackjack nach Casinoregeln für einen oder zwei Spieler gegen den Computer als Geber. Jeder beginnt mit einem Guthaben von 1.000 und setzt je Runde zwischen 5 und 500. Neben Karte und Passen gibt es Verdoppeln, Aufgeben gegen den halben Einsatz und bei gleichen Karten das Teilen. Ein Blackjack zahlt das Anderthalbfache des Einsatzes.\n\nIn BASIC für den VC20 ohne Speichererweiterung, Bedienung über die Tastatur. Handic Benelux brachte eine niederländische Fassung unter dem Titel „VIC 21 – Casino Blackjack“ heraus.",
+  "texts": {
+    "de": "Blackjack nach Casinoregeln für einen oder zwei Spieler gegen den Computer als Geber. Jeder beginnt mit einem Guthaben von 1.000 und setzt je Runde zwischen 5 und 500. Neben Karte und Passen gibt es Verdoppeln, Aufgeben gegen den halben Einsatz und bei gleichen Karten das Teilen. Ein Blackjack zahlt das Anderthalbfache des Einsatzes.\n\nIn BASIC für den VC20 ohne Speichererweiterung, Bedienung über die Tastatur. Handic Benelux brachte eine niederländische Fassung unter dem Titel „VIC 21 – Casino Blackjack“ heraus.",
+    "en": "Blackjack by casino rules for one or two players against the computer as dealer. Everyone starts with a balance of 1,000 and bets between 5 and 500 per round. Besides hit and stay, players can double, give up for half the stake, and split a pair. A blackjack pays one and a half times the bet.\n\nWritten in BASIC for the unexpanded VIC-20 and operated from the keyboard. Handic Benelux released a Dutch version titled “VIC 21 – Casino Blackjack”."
+  },
+  "images": {
+    "ss": "images/43/43f460cbda2c42e2e6025666e9d4de6ae7792074.png",
+    "sstitle": "images/ae/ae9d520df3f61624ba19cbcc26223c1686d76b5a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

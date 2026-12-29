@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f89307f900586ae870909a96ed7335b5ed197ffc",
+  "md5": "e0056c81d21fae3d0832f3fe5ef9dfcb",
+  "crc32": "a6ee95b6",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Trashman (1982)(Creative)[a][A000].crt"
+  ],
+  "title": "Trashman",
+  "year": "1982",
+  "publisher": "Creative Software",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Labyrinthspiel nach dem Vorbild von „Pac-Man“: Mit einem Müllwagen fährt man durch die Straßen einer Stadt und sammelt den herumliegenden Abfall ein. Riesige Fliegen verfolgen den Wagen, jede Berührung kostet ein Leben. Leert man eine Mülltonne, wechseln die Fliegen für kurze Zeit die Farbe und können selbst gejagt werden. Etwa zur Hälfte eines Bildschirms erscheint ein Bonus, und ist alles aufgesammelt, folgt der nächste.\n\nErschien als Modul mit 8 KByte und läuft ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten A, Z, J und K. F1 oder Joystick nach oben stellt die Bonusstufe ein, jede andere Taste oder Richtung startet; mit F7 lässt sich das Bild zurechtrücken.",
+  "texts": {
+    "de": "Labyrinthspiel nach dem Vorbild von „Pac-Man“: Mit einem Müllwagen fährt man durch die Straßen einer Stadt und sammelt den herumliegenden Abfall ein. Riesige Fliegen verfolgen den Wagen, jede Berührung kostet ein Leben. Leert man eine Mülltonne, wechseln die Fliegen für kurze Zeit die Farbe und können selbst gejagt werden. Etwa zur Hälfte eines Bildschirms erscheint ein Bonus, und ist alles aufgesammelt, folgt der nächste.\n\nErschien als Modul mit 8 KByte und läuft ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten A, Z, J und K. F1 oder Joystick nach oben stellt die Bonusstufe ein, jede andere Taste oder Richtung startet; mit F7 lässt sich das Bild zurechtrücken.",
+    "en": "A maze game modelled on “Pac-Man”: the player drives a garbage truck through the streets of a town and picks up the litter lying around. Giant flies chase the truck, and every contact costs a life. Emptying a trash can makes the flies change colour for a short time, during which they can be hunted in turn. A bonus appears about halfway through each screen, and once everything has been collected the next one follows.\n\nReleased on cartridge with 8 KB, running without a memory expansion. It is controlled with the joystick or with the keys A, Z, J and K. F1 or joystick up sets the bonus level, any other key or direction starts the game; F7 allows the picture to be centred."
+  },
+  "images": {
+    "ss": "images/b2/b23a25a16ebacc038f2f81f5eda3d8dbc38f9df0.png",
+    "sstitle": "images/0b/0b87cc104157634787d12132c79f0b4da2cfc375.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

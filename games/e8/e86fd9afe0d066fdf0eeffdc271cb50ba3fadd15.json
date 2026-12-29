@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "e86fd9afe0d066fdf0eeffdc271cb50ba3fadd15",
+  "md5": "1ee290ee3bd4635dc879f183961459da",
+  "crc32": "36fde1f3",
+  "size": 2476,
+  "format": "PRG",
+  "files": [
+    "Super Slither (1981)(Commodore).prg"
+  ],
+  "title": "Super Slither",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Jim Butterfield",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Erweiterte Fassung von Slither: Der Spieler lenkt einen Wurm durch ein umrandetes Feld und sammelt Kästchen mit Ziffern ein. Bis zu drei Kästchen können gleichzeitig auf dem Feld liegen, und der Wurm wächst umso stärker, je höher die Ziffer ist. Rand und eigener Körper sind tabu, eine Partie dauert 60 Sekunden.\n\nBASIC-Programm mit Maschinenroutine für den VC20 ohne Speichererweiterung, erschienen auf Kassette (VT-1006, zusammen mit Slither). Gesteuert wird mit den Tasten I (auf), J (links), K (rechts) und M (ab); das Programm fragt außerdem den Joystick ab.\n\nCode: Jim Butterfield",
+  "texts": {
+    "de": "Erweiterte Fassung von Slither: Der Spieler lenkt einen Wurm durch ein umrandetes Feld und sammelt Kästchen mit Ziffern ein. Bis zu drei Kästchen können gleichzeitig auf dem Feld liegen, und der Wurm wächst umso stärker, je höher die Ziffer ist. Rand und eigener Körper sind tabu, eine Partie dauert 60 Sekunden.\n\nBASIC-Programm mit Maschinenroutine für den VC20 ohne Speichererweiterung, erschienen auf Kassette (VT-1006, zusammen mit Slither). Gesteuert wird mit den Tasten I (auf), J (links), K (rechts) und M (ab); das Programm fragt außerdem den Joystick ab.\n\nCode: Jim Butterfield",
+    "en": "An extended version of Slither: the player guides a worm around a walled field and collects boxes marked with digits. Up to three boxes can be on the field at once, and the higher the digit, the more the worm grows. The border and the worm's own body are off limits, and a game lasts 60 seconds.\n\nBASIC program with a machine code routine for the unexpanded VIC-20, released on cassette (VT-1006, together with Slither). Controlled with the keys I (up), J (left), K (right) and M (down); the program also reads the joystick.\n\nCode: Jim Butterfield"
+  },
+  "images": {
+    "ss": "images/1b/1b252161502af7aecb88a63dfcc260887535823c.png",
+    "sstitle": "images/f4/f4e885bf4cbfac3f1347099b32f351cf4b960a98.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

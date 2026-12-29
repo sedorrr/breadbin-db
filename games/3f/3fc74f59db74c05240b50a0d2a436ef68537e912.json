@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "3fc74f59db74c05240b50a0d2a436ef68537e912",
+  "md5": "8c48e0ac421bf119beab2aab87184faa",
+  "crc32": "604dd35a",
+  "size": 757200,
+  "format": "TAP",
+  "files": [
+    "Zor (1982)(Pixel)[16k].tap"
+  ],
+  "title": "Zor",
+  "year": "1982",
+  "publisher": "Pixel Productions",
+  "developer": "Pixel Productions",
+  "genres": [
+    "Strategie",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem fernen Planeten entscheidet ein Zweikampf zwischen Robotern darüber, ob ein galaktischer Krieg ausbricht. Der Spieler und sein Gegner Zor schießen abwechselnd aufeinander, während der Abstand zwischen ihnen schrumpft. Zuerst kommen Raketen und Granaten zum Einsatz, danach Energiewaffen, die ebenso wie Treffer am Schutzschild den eigenen Energievorrat aufzehren. Wessen Energie zuerst verbraucht ist, der verliert.\n\nIn BASIC geschriebenes Kassettenspiel für den VC20 mit 16 KByte Speichererweiterung. Die Waffen werden über einzelne Buchstabentasten ausgewählt. „Zor“ erschien auch zusammen mit „Subspace Striker“ auf einer Kassette; in Kanada wurde es von International Publishing & Software angeboten.",
+  "texts": {
+    "de": "Auf einem fernen Planeten entscheidet ein Zweikampf zwischen Robotern darüber, ob ein galaktischer Krieg ausbricht. Der Spieler und sein Gegner Zor schießen abwechselnd aufeinander, während der Abstand zwischen ihnen schrumpft. Zuerst kommen Raketen und Granaten zum Einsatz, danach Energiewaffen, die ebenso wie Treffer am Schutzschild den eigenen Energievorrat aufzehren. Wessen Energie zuerst verbraucht ist, der verliert.\n\nIn BASIC geschriebenes Kassettenspiel für den VC20 mit 16 KByte Speichererweiterung. Die Waffen werden über einzelne Buchstabentasten ausgewählt. „Zor“ erschien auch zusammen mit „Subspace Striker“ auf einer Kassette; in Kanada wurde es von International Publishing & Software angeboten.",
+    "en": "On a distant planet a duel between robots decides whether a galactic war breaks out. The player and the enemy Zor take turns firing at each other while the distance between them shrinks. Missiles and shells are used first, followed by energy weapons, which drain the player's own energy supply just as hits on the shield do. Whoever runs out of energy first loses.\n\nA cassette game written in BASIC for the VIC-20 with a 16 KB memory expansion. Weapons are selected with single letter keys. “Zor” was also released on one cassette with “Subspace Striker”; in Canada it was offered by International Publishing & Software."
+  },
+  "images": {
+    "ss": "images/38/38075d82565759219d07b90530b0b05efb392484.png",
+    "sstitle": "images/fc/fcbf3821c524cdb7d4638b825d8733619ad7dc45.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

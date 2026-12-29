@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a797dba8c0b2d9afb050a18e986c097ffee9c229",
+  "md5": "6d76a8626952a025c8202106eb7265a8",
+  "crc32": "84760a9f",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Orbis (1982)(Rabbit).prg"
+  ],
+  "title": "Orbis",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "developer": "Stuart Barnes",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Aliens bombardieren von oben die Basen am Boden. Der Spieler lenkt ein Zielkreuz und schießt die Angreifer beziehungsweise ihre Geschosse ab. Nach jeder Runde werden die Basen wiederhergestellt.\n\nFür den VC20 ohne Speichererweiterung. Gesteuert wird ausschließlich mit dem Joystick, gestartet mit dem Feuerknopf; Punktestand und Höchstwert stehen auf dem Titelbild.\n\nCode: Stuart Barnes",
+  "texts": {
+    "de": "Aliens bombardieren von oben die Basen am Boden. Der Spieler lenkt ein Zielkreuz und schießt die Angreifer beziehungsweise ihre Geschosse ab. Nach jeder Runde werden die Basen wiederhergestellt.\n\nFür den VC20 ohne Speichererweiterung. Gesteuert wird ausschließlich mit dem Joystick, gestartet mit dem Feuerknopf; Punktestand und Höchstwert stehen auf dem Titelbild.\n\nCode: Stuart Barnes",
+    "en": "Aliens bombard the bases on the ground from above. The player steers a target sight and shoots down the attackers and their bombs. After each round the bases are restored.\n\nFor the unexpanded VIC-20. Played with the joystick only and started with the fire button; the title screen shows score and high score.\n\nCode: Stuart Barnes"
+  },
+  "images": {
+    "ss": "images/73/738eca01a3de5b57fec4d9d62fe9e51f29299bd9.png",
+    "sstitle": "images/92/92b4f7648352e59293d66efd3eadae24b0a70fa5.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "9acc176a22efd8375022a26dfd3e918908f3daec",
+  "md5": "238ebafd3c62938f8ec935c50d4da546",
+  "crc32": "b52e7b28",
+  "size": 1189,
+  "format": "PRG",
+  "files": [
+    "Dotman (1983)(Anirog).prg"
+  ],
+  "title": "Dotman",
+  "year": "1983",
+  "publisher": "Anirog",
+  "developer": "DAS",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Labyrinthspiel nach Art von „Pac-Man“: Alle Punkte im Irrgarten müssen gefressen werden, bevor die Geister die eigene Figur erwischen. Dafür stehen drei Leben zur Verfügung.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten P (hoch), Punkt (runter), L (links) und Semikolon (rechts).",
+  "texts": {
+    "de": "Ein Labyrinthspiel nach Art von „Pac-Man“: Alle Punkte im Irrgarten müssen gefressen werden, bevor die Geister die eigene Figur erwischen. Dafür stehen drei Leben zur Verfügung.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten P (hoch), Punkt (runter), L (links) und Semikolon (rechts).",
+    "en": "A maze game in the style of “Pac-Man”: all the dots in the maze have to be gobbled up before the ghosts catch the player. There are three lives.\n\nRuns on the unexpanded VIC-20. Played with a joystick or with the keys P (up), full stop (down), L (left) and semicolon (right)."
+  },
+  "images": {
+    "ss": "images/da/da38f27b9e226cfeb8a17a2a01d7bfb282cfaa79.png",
+    "sstitle": "images/11/116051b5fa62bc4adeeadacbcd67331dcecf36c1.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

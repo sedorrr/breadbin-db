@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0665ee357be20ec40525746885cd1469ff26c9ed",
+  "md5": "9a0c2cfbbc12198f5be95b67148e31db",
+  "crc32": "5c4569c2",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Astro Fighters (1982)(Sumlock).prg"
+  ],
+  "title": "Astro Fighters",
+  "year": "1982",
+  "publisher": "Sumlock",
+  "developer": "T. R. Flanders",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "2",
+  "synopsis": "Ein Weltraumduell für zwei: Jeder steuert einen Jäger, dreht ihn, gibt Schub und versucht, das Schiff des Gegners abzuschießen, während zufällig auftretende Gefahren zusätzlich stören. Vor dem Start wird eine Spieldauer von 1 bis 9 Minuten gewählt. Einen Computergegner gibt es nicht.\n\nVC20 ohne Speichererweiterung. Ein Spieler benutzt den Joystick (links und rechts drehen, nach vorn Schub, Feuerknopf schießt), der andere die Tasten A und D zum Drehen, S für Schub und K zum Feuern.\n\nCode: T. R. Flanders",
+  "texts": {
+    "de": "Ein Weltraumduell für zwei: Jeder steuert einen Jäger, dreht ihn, gibt Schub und versucht, das Schiff des Gegners abzuschießen, während zufällig auftretende Gefahren zusätzlich stören. Vor dem Start wird eine Spieldauer von 1 bis 9 Minuten gewählt. Einen Computergegner gibt es nicht.\n\nVC20 ohne Speichererweiterung. Ein Spieler benutzt den Joystick (links und rechts drehen, nach vorn Schub, Feuerknopf schießt), der andere die Tasten A und D zum Drehen, S für Schub und K zum Feuern.\n\nCode: T. R. Flanders",
+    "en": "A space duel for two: each player flies a fighter, rotating it and applying thrust while trying to shoot down the opponent's ship, with random hazards getting in the way. A playing time of 1 to 9 minutes is chosen before the start. There is no computer opponent.\n\nFor the unexpanded VIC-20. One player uses the joystick (left and right to turn, forward for thrust, fire button to shoot), the other the keys A and D to turn, S for thrust and K to fire.\n\nCode: T. R. Flanders"
+  },
+  "images": {
+    "ss": "images/99/995a7b18666ce92de015c46c1d8d1745278b9824.png",
+    "sstitle": "images/27/273168434edd08bacddc67b87bf5e47ebba1f7e1.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

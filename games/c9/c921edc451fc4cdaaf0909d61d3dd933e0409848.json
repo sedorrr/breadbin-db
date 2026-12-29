@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c921edc451fc4cdaaf0909d61d3dd933e0409848",
+  "md5": "85692242c9fbd439a000cce8f78bb388",
+  "crc32": "61a7ff89",
+  "size": 4098,
+  "format": "CRT",
+  "files": [
+    "Renaissance (1982)(Umi)(NTSC)[6000][multipart].crt"
+  ],
+  "title": "Renaissance",
+  "year": "1982",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "Louis X. Savain",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Computerfassung des Brettspiels Othello (Reversi) gegen den VC20 auf einem Brett mit 8 × 8 Feldern. Die Spielstärke ist in Stufen einstellbar, Züge lassen sich zurücknehmen, die Seiten wechseln, Stellungen selbst aufbauen und Partien speichern und laden. Auf Wunsch schlägt das Programm einen Zug vor.\n\nSteckmodul mit 12 KByte (UMI-Nummer 1600) für den VC20 ohne Speichererweiterung, NTSC. Bedient wird es mit Joystick, für Angaben wie Name und Stufe mit der Tastatur. Höhere Stufen rechnen deutlich länger.\n\nCode: Louis X. Savain",
+  "texts": {
+    "de": "Computerfassung des Brettspiels Othello (Reversi) gegen den VC20 auf einem Brett mit 8 × 8 Feldern. Die Spielstärke ist in Stufen einstellbar, Züge lassen sich zurücknehmen, die Seiten wechseln, Stellungen selbst aufbauen und Partien speichern und laden. Auf Wunsch schlägt das Programm einen Zug vor.\n\nSteckmodul mit 12 KByte (UMI-Nummer 1600) für den VC20 ohne Speichererweiterung, NTSC. Bedient wird es mit Joystick, für Angaben wie Name und Stufe mit der Tastatur. Höhere Stufen rechnen deutlich länger.\n\nCode: Louis X. Savain",
+    "en": "A computer version of the board game Othello (Reversi) against the VIC-20 on a board of 8 × 8 squares. The playing strength can be set in levels; moves can be taken back, sides swapped, positions set up and games saved and loaded. On request the program suggests a move.\n\n12 KB cartridge (UMI number 1600) for the unexpanded VIC-20, NTSC. It is operated with a joystick, and with the keyboard for entries such as name and level. Higher levels think considerably longer.\n\nCode: Louis X. Savain"
+  },
+  "images": {
+    "ss": "images/68/68f2482fc2bfc67a2631d22d2b2e120f107b052e.png",
+    "sstitle": "images/d8/d802875ad74da7e606f7aca6f1335f4f00a35575.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

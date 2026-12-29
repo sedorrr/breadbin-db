@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "b34af01956293f01115ff8f246e1799dea5a842a",
+  "md5": "c98092785cdce2d2024c864d9823f2b6",
+  "crc32": "5c0c762d",
+  "size": 563105,
+  "format": "TAP",
+  "files": [
+    "Mickey the Bricky (1984)(Firebird).tap"
+  ],
+  "title": "Mickey the Bricky",
+  "year": "1984",
+  "publisher": "Firebird",
+  "developer": "Dave Tong",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Maurer Mickey hat sein Werkzeug auf der Baustelle verloren. Über Stahlträger und Leitern sammelt er es wieder ein und springt dabei über heranrollende Fässer. Erst wenn alle Teile gefunden sind, geht es auf der nächsten Baustelle weiter. Insgesamt gibt es vier Bilder.\n\nDas Kassettenspiel läuft ohne Speichererweiterung und ist für PAL-Geräte ausgelegt. Im Firebird-Katalog trägt es die Nummer 002.\n\nCode: Dave Tong",
+  "texts": {
+    "de": "Maurer Mickey hat sein Werkzeug auf der Baustelle verloren. Über Stahlträger und Leitern sammelt er es wieder ein und springt dabei über heranrollende Fässer. Erst wenn alle Teile gefunden sind, geht es auf der nächsten Baustelle weiter. Insgesamt gibt es vier Bilder.\n\nDas Kassettenspiel läuft ohne Speichererweiterung und ist für PAL-Geräte ausgelegt. Im Firebird-Katalog trägt es die Nummer 002.\n\nCode: Dave Tong",
+    "en": "Mickey the bricklayer has lost his tools on the building site. He collects them again by way of girders and ladders, jumping over barrels that roll towards him. Only when every item has been found does he move on to the next site. There are four screens in all.\n\nThe cassette game runs without a memory expansion and is designed for PAL machines. It is number 002 in the Firebird catalogue.\n\nCode: Dave Tong"
+  },
+  "images": {
+    "ss": "images/38/38fe86ca6558475ee90a9b2b54eb43ed293d6619.png",
+    "sstitle": "images/9e/9e5470fe4e4ea3a83b02af1ec6106a220b1505e2.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

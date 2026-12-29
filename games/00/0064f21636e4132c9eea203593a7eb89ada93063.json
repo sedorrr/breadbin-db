@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "0064f21636e4132c9eea203593a7eb89ada93063",
+  "md5": "624383472fd56fd508f718e49d08b87d",
+  "crc32": "d6bd2533",
+  "size": 19968,
+  "format": "PRG",
+  "files": [
+    "3D Time Trek (1983)(Anirog)[16k].prg"
+  ],
+  "title": "3D Time Trek",
+  "year": "1983",
+  "publisher": "Anirog",
+  "developer": "Darrell Etherington",
+  "genres": [
+    "Shooter",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Weltraumspiel in Ich-Perspektive: Vom Cockpit eines Raumschiffs aus reist man durch die Quadranten einer Galaxie und bekämpft die Angreifer, die den Heimatplaneten Corillian verwüstet haben. Neben dem Blick nach vorn sind Energie, Schutzschilde und Schäden im Auge zu behalten; dazu kommen Langstreckensensoren, Galaxiekarte, Impulsantrieb und Sprünge in andere Quadranten.\n\nBenötigt eine Speichererweiterung von 16 KByte. Erschienen auf Kassette.\n\nCode: Darrell Etherington",
+  "texts": {
+    "de": "Weltraumspiel in Ich-Perspektive: Vom Cockpit eines Raumschiffs aus reist man durch die Quadranten einer Galaxie und bekämpft die Angreifer, die den Heimatplaneten Corillian verwüstet haben. Neben dem Blick nach vorn sind Energie, Schutzschilde und Schäden im Auge zu behalten; dazu kommen Langstreckensensoren, Galaxiekarte, Impulsantrieb und Sprünge in andere Quadranten.\n\nBenötigt eine Speichererweiterung von 16 KByte. Erschienen auf Kassette.\n\nCode: Darrell Etherington",
+    "en": "A space game in first-person view: from the cockpit of a spaceship the player travels through the quadrants of a galaxy and fights the raiders who devastated the home planet Corillian. Besides the view ahead, energy, shields and damage need watching; there are also long-range sensors, a galaxy map, impulse drive and jumps to other quadrants.\n\nRequires a 16 KB memory expansion. Released on cassette.\n\nCode: Darrell Etherington"
+  },
+  "images": {
+    "ss": "images/4f/4f0ec927d66d5af16a66e383b67c2c7332979439.png",
+    "sstitle": "images/5d/5d1966d5d525146bafcb0b16b600f990aecc32bb.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

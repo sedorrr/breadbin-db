@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "c6155713988ce312922563b2dd83db2069d8ae0d",
+  "md5": "a2d74f63d6dfa11e23aef3d4ca266221",
+  "crc32": "2cff6a1f",
+  "size": 362554,
+  "format": "TAP",
+  "files": [
+    "Turbogrid (19xx)(Microdeal).tap"
+  ],
+  "title": "Turbogrid",
+  "year": "1983",
+  "publisher": "Microdeal",
+  "developer": "Glen Corcoran, Age Seymour",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Lichtrennen im Stil von „Tron“. Der Spieler steuert ein rotes Turbo-Motorrad gegen eine weiße Robotermaschine. Beide ziehen eine Spur hinter sich her, und wer in eine Spur fährt, verliert das Duell. Am Bildrand geht es auf der gegenüberliegenden Seite weiter. Gewonnen hat, wer zuerst zehn Duelle für sich entscheidet.\n\nKassette für den VC20 ohne Speichererweiterung. Vor dem Start gibt der Spieler drei Initialen ein und wählt eine der drei Schwierigkeitsstufen (E, M oder H).\n\nCode: Glen Corcoran, Age Seymour",
+  "texts": {
+    "de": "Ein Lichtrennen im Stil von „Tron“. Der Spieler steuert ein rotes Turbo-Motorrad gegen eine weiße Robotermaschine. Beide ziehen eine Spur hinter sich her, und wer in eine Spur fährt, verliert das Duell. Am Bildrand geht es auf der gegenüberliegenden Seite weiter. Gewonnen hat, wer zuerst zehn Duelle für sich entscheidet.\n\nKassette für den VC20 ohne Speichererweiterung. Vor dem Start gibt der Spieler drei Initialen ein und wählt eine der drei Schwierigkeitsstufen (E, M oder H).\n\nCode: Glen Corcoran, Age Seymour",
+    "en": "A light-cycle duel in the style of “Tron”. The player rides a red turbo bike against a white robot bike. Both leave a trail behind them, and whoever runs into a trail loses the duel. Leaving the screen at one edge brings a bike back in on the opposite side. The first to win ten duels takes the match.\n\nCassette for the unexpanded VIC-20. Before the start the player enters three initials and picks one of three difficulty levels (E, M or H).\n\nCode: Glen Corcoran, Age Seymour"
+  },
+  "images": {
+    "ss": "images/4d/4d9ea80ed9d4b3ea2095733dd025ca2caaa4b6d4.png",
+    "sstitle": "images/0d/0d04b64a6e659215e9ee96d6acaddfa4fe42266c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

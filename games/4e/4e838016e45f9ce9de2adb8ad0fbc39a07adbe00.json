@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "4e838016e45f9ce9de2adb8ad0fbc39a07adbe00",
+  "md5": "f2b42892eb506144d1c385c405ac3b4f",
+  "crc32": "a20dc88c",
+  "size": 421660,
+  "format": "TAP",
+  "files": [
+    "Wacky Waiters (1982)(Imagine).tap"
+  ],
+  "title": "Wacky Waiters",
+  "year": "1982",
+  "publisher": "Imagine Software",
+  "developer": "Eugene Evans",
+  "genres": [
+    "Geschicklichkeit",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Als Kellner bringt man Getränke von einer Seite des Bildschirms zur anderen, wo die Gäste warten. Dazwischen liegen sechs Stockwerke, die durch fünf Aufzüge verbunden sind; man muss im passenden Moment ein- und aussteigen, ohne das Tablett zu verschütten. Wer in einen Schacht fällt oder zu lange braucht, wird entlassen, und nach der dritten Entlassung ist das Spiel vorbei. Angezeigt werden das mögliche Trinkgeld und der bisherige Verdienst.\n\nLäuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette; daneben sind Modulfassungen im Umlauf. Vom Titelbild geht es mit einer beliebigen Taste weiter.\n\nCode: Eugene Evans",
+  "texts": {
+    "de": "Als Kellner bringt man Getränke von einer Seite des Bildschirms zur anderen, wo die Gäste warten. Dazwischen liegen sechs Stockwerke, die durch fünf Aufzüge verbunden sind; man muss im passenden Moment ein- und aussteigen, ohne das Tablett zu verschütten. Wer in einen Schacht fällt oder zu lange braucht, wird entlassen, und nach der dritten Entlassung ist das Spiel vorbei. Angezeigt werden das mögliche Trinkgeld und der bisherige Verdienst.\n\nLäuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette; daneben sind Modulfassungen im Umlauf. Vom Titelbild geht es mit einer beliebigen Taste weiter.\n\nCode: Eugene Evans",
+    "en": "As a waiter you carry drinks from one side of the screen to the other, where the customers are waiting. In between are six floors linked by five lifts, and you have to step in and out at the right moment without spilling the tray. Falling down a shaft or taking too long gets you fired, and the third dismissal ends the game. The display shows the tip on offer and your earnings so far.\n\nRuns on a VIC-20 without memory expansion and was released on cassette; cartridge versions are also in circulation. Any key takes you on from the title screen.\n\nCode: Eugene Evans"
+  },
+  "images": {
+    "ss": "images/ce/ced79fb86e21ce8c890d693f81e7790c57d9c999.png",
+    "sstitle": "images/1c/1c8413c2d69acd10fb21e487256227199f740698.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

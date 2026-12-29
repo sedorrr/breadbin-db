@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "014bdf48480eaa48131ae02f46510a49ca722c85",
+  "md5": "46ef9935a34efc2ba7afc11cf096f878",
+  "crc32": "cae44d80",
+  "size": 6590,
+  "format": "PRG",
+  "files": [
+    "Wallet Walker (1982)(Commodore)[8k].prg"
+  ],
+  "title": "Wallet Walker",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Eine Spielfigur läuft an drei Backsteinmauern vorbei nach rechts, hebt dort eine grüne Geldbörse auf und bringt sie zurück nach links. Dabei fällt von oben tödlicher Regen, dem man ausweichen muss. Jede abgelieferte Börse bringt einen Geldbetrag von höchstens 900 Dollar, der mit der Zahl der Versuche steigt. Nach einem Treffer kommt ein Krankenwagen. Ein Spiel umfasst drei Durchgänge („Walks“); ab 8.000 Dollar gibt es einen Bonusdurchgang.\n\nFür den VC20 mit 8 KByte Speichererweiterung, Texte englisch. Gesteuert wird mit dem Joystick oder den Tasten Z und C, gestartet mit F1. Der Bestwert wird angezeigt.",
+  "texts": {
+    "de": "Eine Spielfigur läuft an drei Backsteinmauern vorbei nach rechts, hebt dort eine grüne Geldbörse auf und bringt sie zurück nach links. Dabei fällt von oben tödlicher Regen, dem man ausweichen muss. Jede abgelieferte Börse bringt einen Geldbetrag von höchstens 900 Dollar, der mit der Zahl der Versuche steigt. Nach einem Treffer kommt ein Krankenwagen. Ein Spiel umfasst drei Durchgänge („Walks“); ab 8.000 Dollar gibt es einen Bonusdurchgang.\n\nFür den VC20 mit 8 KByte Speichererweiterung, Texte englisch. Gesteuert wird mit dem Joystick oder den Tasten Z und C, gestartet mit F1. Der Bestwert wird angezeigt.",
+    "en": "The player's character walks to the right past three brick walls, picks up a green wallet there and carries it back to the left. Meanwhile deadly rain falls from above and has to be avoided. Each wallet delivered earns a sum of up to 900 dollars, which rises with the number of tries. After a hit an ambulance arrives. A game consists of three walks; from 8,000 dollars there is a bonus walk.\n\nFor the VIC-20 with 8 KB memory expansion, texts in English. Controlled with the joystick or the Z and C keys and started with F1. The high score is displayed."
+  },
+  "images": {
+    "ss": "images/87/878dc3f6e0372dd03634cb4c0eca05401643cb54.png",
+    "sstitle": "images/a7/a7604af868b70a229637cae3f4444a7aa41bded4.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

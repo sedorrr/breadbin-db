@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "85ab81fa542265576aba65f5ddc15138716a162e",
+  "md5": "623696b8256225c3eac83e6ff2d84ca5",
+  "crc32": "94140c8f",
+  "size": 427228,
+  "format": "TAP",
+  "files": [
+    "Fatty Henry (1984)(Software Projects).tap"
+  ],
+  "title": "Fatty Henry",
+  "year": "1984",
+  "publisher": "Software Projects",
+  "developer": "Pete Bradley",
+  "genres": [
+    "Plattform",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Der Krake Thwitchy Thwilly soll in einem vornehmen Londoner Restaurant als Hauptgang enden und sitzt im Backofen. Er muss Kondenswasser auffangen, das von oben herabtropft, und damit die Flammen löschen, bevor die Temperatur 100 Grad erreicht. Es gibt zehn verschiedene Öfen; herumwirbelnde Essensreste und der begriffsstutzige Hund Fatty „Schizo“ Henry stören dabei.\n\nKassettenspiel für den VC20 ohne Speichererweiterung in englischer Sprache, spielbar mit Tastatur oder Joystick; die eingebaute Anleitung ruft man mit F7 auf.\n\nCode, Grafik und Ton: Pete Bradley",
+  "texts": {
+    "de": "Der Krake Thwitchy Thwilly soll in einem vornehmen Londoner Restaurant als Hauptgang enden und sitzt im Backofen. Er muss Kondenswasser auffangen, das von oben herabtropft, und damit die Flammen löschen, bevor die Temperatur 100 Grad erreicht. Es gibt zehn verschiedene Öfen; herumwirbelnde Essensreste und der begriffsstutzige Hund Fatty „Schizo“ Henry stören dabei.\n\nKassettenspiel für den VC20 ohne Speichererweiterung in englischer Sprache, spielbar mit Tastatur oder Joystick; die eingebaute Anleitung ruft man mit F7 auf.\n\nCode, Grafik und Ton: Pete Bradley",
+    "en": "Thwitchy Thwilly the octopus has been picked as the main course at an exclusive London restaurant and sits in the oven. He has to catch the condensation dripping from the top and use it to put out the flames before the temperature reaches 100 degrees. There are ten different ovens, with spinning food debris and the very thick dog Fatty 'Schizo' Henry getting in the way.\n\nCassette game in English for the unexpanded VIC-20, played with keyboard or joystick; F7 brings up the built-in instructions.\n\nCode, graphics and sound: Pete Bradley"
+  },
+  "images": {
+    "ss": "images/11/117d6f87bbe4756fdda6ce182fa970f2dfda29b8.png",
+    "sstitle": "images/e0/e033a21c6a075c0090ca5ed40284b57271259e6c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e736355755bdb3070b15763de55775f85870e764",
+  "md5": "1539e6bf029bf367f520323c5a42bf1b",
+  "crc32": "1360f28e",
+  "size": 1024,
+  "format": "PRG",
+  "files": [
+    "Whack (2003)(Eeben, Aleksi).prg"
+  ],
+  "title": "Whack",
+  "year": "2003",
+  "publisher": "Aleksi Eeben",
+  "developer": "Aleksi Eeben",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Ein winziges Rogue-artiges Verliesspiel: Der Spieler steigt durch die Stockwerke eines Verlieses hinab, sucht ein Amulett und muss es wieder nach oben bringen. Monster werden durch Hineinlaufen angegriffen, Türen ebenso aufgetreten, Gold und Tränke unterwegs aufgesammelt. Die Anzeige oben nennt Trefferpunkte, Gold und Stockwerk.\n\nVC20 ohne Speichererweiterung, PAL und NTSC. Gesteuert wird mit den Cursortasten, die Punkttaste lässt eine Runde verstreichen. Das Programm ist nur 1 KByte groß und gewann 2003 die 1-KByte-Klasse des MiniGame-Wettbewerbs.\n\nCode: Aleksi Eeben",
+  "texts": {
+    "de": "Ein winziges Rogue-artiges Verliesspiel: Der Spieler steigt durch die Stockwerke eines Verlieses hinab, sucht ein Amulett und muss es wieder nach oben bringen. Monster werden durch Hineinlaufen angegriffen, Türen ebenso aufgetreten, Gold und Tränke unterwegs aufgesammelt. Die Anzeige oben nennt Trefferpunkte, Gold und Stockwerk.\n\nVC20 ohne Speichererweiterung, PAL und NTSC. Gesteuert wird mit den Cursortasten, die Punkttaste lässt eine Runde verstreichen. Das Programm ist nur 1 KByte groß und gewann 2003 die 1-KByte-Klasse des MiniGame-Wettbewerbs.\n\nCode: Aleksi Eeben",
+    "en": "A tiny rogue-like dungeon game: the player descends through the floors of a dungeon, looks for an amulet and has to carry it back up. Monsters are attacked by walking into them, doors are kicked open the same way, and gold and potions are picked up along the way. The status line shows hit points, gold and level.\n\nFor the unexpanded VIC-20, PAL and NTSC. It is played with the cursor keys, and the full stop key skips a turn. The program is only 1 KB in size and won the 1 KB category of the 2003 MiniGame Competition.\n\nCode: Aleksi Eeben"
+  },
+  "images": {
+    "ss": "images/d1/d1a51d0412f385c8727b87e449090924d407d33c.png",
+    "sstitle": "images/d1/d1a51d0412f385c8727b87e449090924d407d33c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

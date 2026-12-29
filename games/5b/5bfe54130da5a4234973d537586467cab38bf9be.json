@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5bfe54130da5a4234973d537586467cab38bf9be",
+  "md5": "80ce870eacbd04f60dfd841e12a35c10",
+  "crc32": "cb5ebc46",
+  "size": 3086,
+  "format": "PRG",
+  "files": [
+    "ringsort.prg"
+  ],
+  "title": "Ring Sort",
+  "year": "2026",
+  "publisher": "CodeMonkeyATL",
+  "developer": "CodeMonkeyATL",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Auf zehn Stäben stecken bunte Ringe durcheinander. Der Spieler setzt sie einzeln um, bis auf jedem Stab nur noch fünf Ringe einer Farbe liegen. Es gibt drei Schwierigkeitsgrade: Im einfachsten darf jeder Ring überallhin, in den beiden anderen nur auf die gleiche Farbe. Über eine Nummer lässt sich jede Aufgabe wiederholen.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Die Tasten 1 bis 9 und 0 wählen den Stab, die Leertaste legt den Ring zurück, N beginnt neu.",
+  "texts": {
+    "de": "Auf zehn Stäben stecken bunte Ringe durcheinander. Der Spieler setzt sie einzeln um, bis auf jedem Stab nur noch fünf Ringe einer Farbe liegen. Es gibt drei Schwierigkeitsgrade: Im einfachsten darf jeder Ring überallhin, in den beiden anderen nur auf die gleiche Farbe. Über eine Nummer lässt sich jede Aufgabe wiederholen.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Die Tasten 1 bis 9 und 0 wählen den Stab, die Leertaste legt den Ring zurück, N beginnt neu.",
+    "en": "Coloured rings are mixed up on ten posts. The player moves them one at a time until each post holds only five rings of one colour. There are three difficulty levels: in the easiest any ring can go anywhere, in the other two only onto the same colour. A number lets you replay any deal.\n\nWritten in BASIC for the unexpanded VIC-20. The keys 1 to 9 and 0 pick a post, space puts the ring back and N starts a new game."
+  },
+  "images": {
+    "ss": "images/de/de923343df05cf2c9235cf00e08230fcfa85f264.png",
+    "sstitle": "images/75/758c65dd4f0a5942a7edc16f9251fa052d248ae9.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

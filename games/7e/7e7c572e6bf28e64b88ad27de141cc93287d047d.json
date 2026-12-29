@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "7e7c572e6bf28e64b88ad27de141cc93287d047d",
+  "md5": "ced594946c727fb67231c81b283fedb3",
+  "crc32": "77d6ef39",
+  "size": 2137,
+  "format": "PRG",
+  "files": [
+    "Quix (1982)(The Code Works).prg"
+  ],
+  "title": "Quix",
+  "year": "1982",
+  "publisher": "The Code Works",
+  "developer": "Andy Stadler",
+  "genres": [
+    "Denkspiel",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Merkspiel mit vier farbigen Feldern, die in einer zufälligen Reihenfolge aufleuchten und dabei je einen Ton spielen. Die Folge muss anschließend richtig wiederholt werden und wird nach jedem Erfolg länger. Drei Stufen bestimmen, wie schnell sie vorgeführt wird; die längste geschaffte Folge bleibt als Bestwert stehen.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Das Spiel gehört zur Programmkassette „Vixel #2“. Die Felder liegen auf den Funktionstasten F1, F3, F5 und F7.\n\nCode: Andy Stadler",
+  "texts": {
+    "de": "Ein Merkspiel mit vier farbigen Feldern, die in einer zufälligen Reihenfolge aufleuchten und dabei je einen Ton spielen. Die Folge muss anschließend richtig wiederholt werden und wird nach jedem Erfolg länger. Drei Stufen bestimmen, wie schnell sie vorgeführt wird; die längste geschaffte Folge bleibt als Bestwert stehen.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Das Spiel gehört zur Programmkassette „Vixel #2“. Die Felder liegen auf den Funktionstasten F1, F3, F5 und F7.\n\nCode: Andy Stadler",
+    "en": "A memory game with four coloured panels that light up in random order, each with its own tone. The sequence then has to be repeated correctly and grows longer after every success. Three skill levels set how fast it is shown, and the longest completed sequence is kept as the best score.\n\nRuns on an unexpanded VIC-20. The game is part of the program cassette “Vixel #2”. The panels are assigned to the function keys F1, F3, F5 and F7.\n\nCode: Andy Stadler"
+  },
+  "images": {
+    "ss": "images/1a/1a3cad5bdd3776a69cafa3a58c7554f8a9ac04a0.png",
+    "sstitle": "images/32/3202bcae73656d455ba60f1f7b5ad077abcb91d8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

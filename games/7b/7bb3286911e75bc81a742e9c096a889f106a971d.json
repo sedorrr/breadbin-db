@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "7bb3286911e75bc81a742e9c096a889f106a971d",
+  "md5": "75e74d914e3ceccef845e1d24fecdebc",
+  "crc32": "c058e272",
+  "size": 557636,
+  "format": "TAP",
+  "files": [
+    "Mower Mania (1983)(Voyager)[8k].tap"
+  ],
+  "title": "Mower Mania",
+  "year": "1983",
+  "publisher": "Voyager",
+  "developer": "ACME",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Rasenmäher sind nacheinander große Rasenflächen abzumähen, wofür es Geld gibt. Benzin kostet, und wer Hindernisse überfährt, muss für beschädigte Messer oder den Grasfangkorb zahlen. Weiße Kaninchen darf man nicht erwischen, sonst wird die Grabpflege fällig; schwarze Kaninchen lassen das Gras nachwachsen.\n\nVC20 mit 8 KByte Speichererweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten I (links), P (rechts), Q (hoch) und Z (runter); eine beliebige Taste startet das Spiel.\n\nCode: ACME",
+  "texts": {
+    "de": "Mit einem Rasenmäher sind nacheinander große Rasenflächen abzumähen, wofür es Geld gibt. Benzin kostet, und wer Hindernisse überfährt, muss für beschädigte Messer oder den Grasfangkorb zahlen. Weiße Kaninchen darf man nicht erwischen, sonst wird die Grabpflege fällig; schwarze Kaninchen lassen das Gras nachwachsen.\n\nVC20 mit 8 KByte Speichererweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten I (links), P (rechts), Q (hoch) und Z (runter); eine beliebige Taste startet das Spiel.\n\nCode: ACME",
+    "en": "You mow one large lawn after another with a lawnmower and are paid for it. Petrol costs money, and running over obstacles means paying for damaged blades or the grass box. White rabbits must not be caught, or you pay for restoring a grave; black rabbits make the grass grow back.\n\nRequires a VIC-20 with 8 KB of memory expansion. Played with a joystick or with the keys I (left), P (right), Q (up) and Z (down); any key starts the game.\n\nCode: ACME"
+  },
+  "images": {
+    "ss": "images/38/38c3333b99ea8cda09e8b0db90f7d299e04b0781.png",
+    "sstitle": "images/a6/a67652fd09b6185951df6e1be3671dfa794b5595.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "8f0d31c8f08b4f516ade9ffac1a41c150764aa17",
+  "md5": "b4e373d50195722b25c94283bf49db60",
+  "crc32": "9c2d1185",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Mole Attack (1981)(Commodore)(NTSC)[a2][A000].crt"
+  ],
+  "title": "Mole Attack",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "HAL Laboratory",
+  "genres": [
+    "Geschicklichkeit",
+    "Gelegenheitsspiel"
+  ],
+  "players": "1",
+  "synopsis": "Aus neun Löchern strecken Maulwürfe den Kopf oder das Hinterteil heraus. Mit dem Hammer schickt man sie zurück unter die Erde und hat dafür 60 Sekunden Zeit. Das Tempo zieht dabei an. Das Prinzip entspricht dem Jahrmarktspiel „Whac-A-Mole“.\n\nSteckmodul (VIC-1912, 8 KByte) für den VC20 ohne Speichererweiterung, NTSC. Gespielt wird mit Joystick oder Tastatur, wobei die Tasten T, Y, U, G, H, J, B, N und M der Anordnung der neun Löcher entsprechen. F1 startet das Spiel.",
+  "texts": {
+    "de": "Aus neun Löchern strecken Maulwürfe den Kopf oder das Hinterteil heraus. Mit dem Hammer schickt man sie zurück unter die Erde und hat dafür 60 Sekunden Zeit. Das Tempo zieht dabei an. Das Prinzip entspricht dem Jahrmarktspiel „Whac-A-Mole“.\n\nSteckmodul (VIC-1912, 8 KByte) für den VC20 ohne Speichererweiterung, NTSC. Gespielt wird mit Joystick oder Tastatur, wobei die Tasten T, Y, U, G, H, J, B, N und M der Anordnung der neun Löcher entsprechen. F1 startet das Spiel.",
+    "en": "Moles stick their heads or their rear ends out of nine holes. The player uses a hammer to send them back underground and has 60 seconds to do so, with the pace picking up along the way. The idea is that of the fairground game “Whac-A-Mole”.\n\nCartridge (VIC-1912, 8 KB) for the unexpanded VIC-20, NTSC. Played with a joystick or the keyboard, where the keys T, Y, U, G, H, J, B, N and M match the layout of the nine holes. F1 starts the game."
+  },
+  "images": {
+    "ss": "images/c8/c8de66f901c49e031e5a2b969dbbd875fa6398ad.png",
+    "sstitle": "images/5a/5af08b91969385b4f90e2a4b1522120c0a354caa.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

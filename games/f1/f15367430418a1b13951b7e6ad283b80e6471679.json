@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f15367430418a1b13951b7e6ad283b80e6471679",
+  "md5": "1dfd5461ca2f17457c38025fff5d5afd",
+  "crc32": "2696282b",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Midnight Drive (1981)(Commodore)[a2][aka Road Race][A000].crt"
+  ],
+  "title": "Midnight Drive",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "J. Suzuki (HAL Laboratory)",
+  "genres": [
+    "Rennen",
+    "Fahren"
+  ],
+  "players": "1",
+  "synopsis": "Nachtfahrt aus der Sicht des Fahrers: Von der Straße sind im Dunkeln nur die Begrenzungen am Rand zu sehen, die dem Wagen entgegenkommen. Man zündet den Motor, schaltet durch vier Gänge und versucht, in der vorgegebenen Zeit möglichst weit zu kommen. Tacho, Drehzahlmesser, Ganganzeige und die gefahrenen Kilometer stehen unter der Fahrbahn; für gute Fahrten gibt es Verlängerung.\n\nErschien als Steckmodul (VIC-1909, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Das Modul wurde auch unter den Titeln „Road Race“ und „Night Drive“ verkauft und folgt dem Atari-Automaten „Night Driver“. Gespielt wird mit der Tastatur: A und D lenken, RETURN gibt Gas, F1, F3, F5 und F7 wählen den Gang, I ist die Zündung.\n\nCode: J. Suzuki (HAL Laboratory)",
+  "texts": {
+    "de": "Nachtfahrt aus der Sicht des Fahrers: Von der Straße sind im Dunkeln nur die Begrenzungen am Rand zu sehen, die dem Wagen entgegenkommen. Man zündet den Motor, schaltet durch vier Gänge und versucht, in der vorgegebenen Zeit möglichst weit zu kommen. Tacho, Drehzahlmesser, Ganganzeige und die gefahrenen Kilometer stehen unter der Fahrbahn; für gute Fahrten gibt es Verlängerung.\n\nErschien als Steckmodul (VIC-1909, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Das Modul wurde auch unter den Titeln „Road Race“ und „Night Drive“ verkauft und folgt dem Atari-Automaten „Night Driver“. Gespielt wird mit der Tastatur: A und D lenken, RETURN gibt Gas, F1, F3, F5 und F7 wählen den Gang, I ist die Zündung.\n\nCode: J. Suzuki (HAL Laboratory)",
+    "en": "A night drive seen from the driver's seat: in the dark only the markers at the roadside are visible as they rush towards the car. The player starts the engine, shifts through four gears and tries to get as far as possible in the time allowed. Speedometer, rev counter, gear display and distance covered are shown below the road; good runs earn extended play.\n\nReleased on cartridge (VIC-1909, 8 KB) for the unexpanded VIC-20, runs on PAL and NTSC. The cartridge was also sold under the title “Road Race” and follows Atari's arcade game “Night Driver”. Played on the keyboard: A and D steer, RETURN accelerates, F1, F3, F5 and F7 select the gear, I is the ignition.\n\nCode: J. Suzuki (HAL Laboratory)"
+  },
+  "images": {
+    "ss": "images/79/79adbe1ef819cb0c0d543cd588e6fcc941edfcba.png",
+    "sstitle": "images/4b/4bb35ec991fc2dc0d8b772332848621a3e320482.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "848dc3c3eaa4d394629d0d921924bd6e5274be41",
+  "md5": "088422b1dcd6bc23c12d6a5b3113fe8e",
+  "crc32": "faee12d6",
+  "size": 369332,
+  "format": "TAP",
+  "files": [
+    "VIC Rescue (1982)(Interceptor).tap"
+  ],
+  "title": "VIC Rescue",
+  "year": "1982",
+  "publisher": "Interceptor Micros",
+  "genres": [
+    "Shoot'em Up",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Landefahrzeug sollen sechs Menschen gerettet werden, die auf einem Planeten festsitzen, und zurück zur Raumstation gebracht werden. Dabei muss man Asteroiden ausweichen und sich später gegnerischer Schiffe erwehren. Wer alle rettet, erhält einen Bonus; nach dem Verlust von drei Schiffen ist das Spiel vorbei.\n\nAuf Kassette für den VC20 ohne Speichererweiterung erschienen. Gesteuert wird mit der Tastatur (A links, D rechts, * anhalten oder feuern) oder mit dem Joystick. Der Treibstoff wird am Bildschirm angezeigt.",
+  "texts": {
+    "de": "Mit einem Landefahrzeug sollen sechs Menschen gerettet werden, die auf einem Planeten festsitzen, und zurück zur Raumstation gebracht werden. Dabei muss man Asteroiden ausweichen und sich später gegnerischer Schiffe erwehren. Wer alle rettet, erhält einen Bonus; nach dem Verlust von drei Schiffen ist das Spiel vorbei.\n\nAuf Kassette für den VC20 ohne Speichererweiterung erschienen. Gesteuert wird mit der Tastatur (A links, D rechts, * anhalten oder feuern) oder mit dem Joystick. Der Treibstoff wird am Bildschirm angezeigt.",
+    "en": "A landing module is used to rescue six people stranded on a planet and bring them back to the orbital station. Asteroids have to be dodged, and later enemy ships must be fought off. Saving everyone earns a bonus; the game is over after losing three ships.\n\nReleased on cassette for the unexpanded VIC-20. Controlled with the keyboard (A left, D right, * to stop or fire) or with a joystick. Fuel is shown on screen."
+  },
+  "images": {
+    "ss": "images/35/350ae3651e7c687103a403e763facef819c7e1cf.png",
+    "sstitle": "images/e3/e39c8c905bb6b9f643529df98803b937295e4078.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "28e336ae57449fcbf201076830e62500b6b9982d",
+  "md5": "428b4cbdabf3c4e44ba52e72b28bad81",
+  "crc32": "fe1c56ca",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Key Quest (1983)(Tymac)(NTSC)[A000].crt"
+  ],
+  "title": "Key Quest",
+  "year": "1983",
+  "publisher": "Tymac",
+  "developer": "Randy Ubillos, David Dixon",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "In einem von oben gezeigten Verlies sammelt man Schätze ein, während umherstreifende Wesen namens Gorbs den Weg versperren. Schießen kann die Figur nur nach links und rechts. Nach zwölf Schätzen erscheint ein Schlüssel, mit dem sich die Tür zum nächsten Raum öffnen lässt. Es gibt vier verschiedene Räume, danach beginnt die Folge mit mehr und schnelleren Gorbs von vorn; zügiges Vorgehen bringt Zusatzpunkte.\n\nErschien als Steckmodul für den VC20 ohne Speichererweiterung, NTSC. Mit den Tasten 1 und 2 wird die Zahl der Spieler gewählt. Für den C64 gibt es ein eigenes „Key Quest 64“.\n\nCode: Randy Ubillos, David Dixon",
+  "texts": {
+    "de": "In einem von oben gezeigten Verlies sammelt man Schätze ein, während umherstreifende Wesen namens Gorbs den Weg versperren. Schießen kann die Figur nur nach links und rechts. Nach zwölf Schätzen erscheint ein Schlüssel, mit dem sich die Tür zum nächsten Raum öffnen lässt. Es gibt vier verschiedene Räume, danach beginnt die Folge mit mehr und schnelleren Gorbs von vorn; zügiges Vorgehen bringt Zusatzpunkte.\n\nErschien als Steckmodul für den VC20 ohne Speichererweiterung, NTSC. Mit den Tasten 1 und 2 wird die Zahl der Spieler gewählt. Für den C64 gibt es ein eigenes „Key Quest 64“.\n\nCode: Randy Ubillos, David Dixon",
+    "en": "In a dungeon shown from above the player collects treasures while roaming creatures called Gorbs get in the way. The character can only shoot to the left and right. After twelve treasures a key appears that opens the door to the next room. There are four different rooms, after which the sequence starts again with more and faster Gorbs; working quickly earns bonus points.\n\nReleased on cartridge for the unexpanded VIC-20, NTSC. Keys 1 and 2 select the number of players. A separate “Key Quest 64” exists for the C64.\n\nCode: Randy Ubillos, David Dixon"
+  },
+  "images": {
+    "ss": "images/c2/c2c4f2be22b88da41f7bc660c34409c838d5b1c2.png",
+    "sstitle": "images/bb/bb0505e7d6d9aac54f3e66848588f138570c93ae.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

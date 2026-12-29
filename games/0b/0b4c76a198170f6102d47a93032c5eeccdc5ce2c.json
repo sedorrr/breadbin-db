@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0b4c76a198170f6102d47a93032c5eeccdc5ce2c",
+  "md5": "dc95624ad198f4aa802fa90b870cff06",
+  "crc32": "34f2e462",
+  "size": 233664,
+  "format": "TAP",
+  "files": [
+    "Alien Attack (1982)(Interceptor).tap"
+  ],
+  "title": "Alien Attack",
+  "year": "1982",
+  "publisher": "Interceptor Software",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Angriffswellen von Außerirdischen ziehen in Zickzackreihen über den Bildschirm und rücken dabei nach unten vor. Der Spieler bewegt am unteren Rand sein Geschütz seitwärts und schießt sie ab. Er hat drei Leben, Punktestand und Bestwert werden mitgezählt.\n\nKassettenspiel für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder über die Tastatur: CRSR hoch/runter bewegt nach links, CRSR links/rechts nach rechts, Z schießt.",
+  "texts": {
+    "de": "Angriffswellen von Außerirdischen ziehen in Zickzackreihen über den Bildschirm und rücken dabei nach unten vor. Der Spieler bewegt am unteren Rand sein Geschütz seitwärts und schießt sie ab. Er hat drei Leben, Punktestand und Bestwert werden mitgezählt.\n\nKassettenspiel für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder über die Tastatur: CRSR hoch/runter bewegt nach links, CRSR links/rechts nach rechts, Z schießt.",
+    "en": "Waves of aliens sweep across the screen in zigzag lines, advancing downwards as they go. The player moves a gun sideways along the bottom and shoots them down. There are three lives, and score and high score are kept.\n\nCassette game for the unexpanded VIC-20. Played with a joystick or from the keyboard: CRSR up/down moves left, CRSR left/right moves right, Z fires."
+  },
+  "images": {
+    "ss": "images/74/74a4e24babf3b72d13cae2b5b0801a81d6c99ab7.png",
+    "sstitle": "images/8e/8e9baa3beb455a1bd8501f67a0774791bfe1fae5.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

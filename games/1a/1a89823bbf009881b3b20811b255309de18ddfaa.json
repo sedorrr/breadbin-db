@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1a89823bbf009881b3b20811b255309de18ddfaa",
+  "md5": "8db77ac3ae55bde4136947209002cf5f",
+  "crc32": "f82376a0",
+  "size": 185674,
+  "format": "TAP",
+  "files": [
+    "Space Scramble (1984)(Kaydee).tap"
+  ],
+  "title": "Space Scramble",
+  "year": "1984",
+  "publisher": "Kay-Dee Software",
+  "developer": "Tim Flanders",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Ein Raumschiff fliegt über eine wechselnde Landschaft und muss feindlichen Flugkörpern, Bodenraketen und Meteorschauern ausweichen, während der Treibstoff abnimmt. Schüsse treffen Gegner in der Luft, Bomben die Ziele am Boden; Bomben auf Treibstofflager füllen den Tank wieder auf. Das Spiel folgt Konamis Automaten „Scramble“.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit der Tastatur oder dem Joystick: Feuer schießt, eine diagonale Bewegung wirft Bomben. Mastertronic brachte das Spiel ebenfalls heraus.\n\nCode: Tim Flanders",
+  "texts": {
+    "de": "Ein Raumschiff fliegt über eine wechselnde Landschaft und muss feindlichen Flugkörpern, Bodenraketen und Meteorschauern ausweichen, während der Treibstoff abnimmt. Schüsse treffen Gegner in der Luft, Bomben die Ziele am Boden; Bomben auf Treibstofflager füllen den Tank wieder auf. Das Spiel folgt Konamis Automaten „Scramble“.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit der Tastatur oder dem Joystick: Feuer schießt, eine diagonale Bewegung wirft Bomben. Mastertronic brachte das Spiel ebenfalls heraus.\n\nCode: Tim Flanders",
+    "en": "A spaceship flies over a changing landscape and has to avoid enemy craft, ground missiles and meteor showers while its fuel runs down. Shots hit enemies in the air, bombs take care of targets on the ground; bombing fuel dumps refills the tank. The game follows Konami's arcade game “Scramble”.\n\nRuns on the unexpanded VIC-20. Played with the keyboard or a joystick: fire shoots, and a diagonal movement drops bombs. Mastertronic released the game as well.\n\nCode: Tim Flanders"
+  },
+  "images": {
+    "ss": "images/0b/0b2e07abf09cb973c40e7ff1f00b8d6b3201aed4.png",
+    "sstitle": "images/e0/e086b8858495e60159a8b8b57b9d726a284a6984.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

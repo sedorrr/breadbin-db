@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "b863fa37a581109ca84fc5671d67929780acc72c",
+  "md5": "cb6cf61c267026450356152ecc426ae8",
+  "crc32": "feb513a4",
+  "size": 184594,
+  "format": "TAP",
+  "files": [
+    "Centropods (1983)(Rabbit).tap"
+  ],
+  "title": "Centropods",
+  "year": "1983",
+  "publisher": "Rabbit Software",
+  "developer": "J. F. Cain",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Schießspiel nach dem Vorbild des Automaten „Centipede“: Am unteren Bildschirmrand bewegt sich der Spieler und feuert auf einen herabkriechenden Gliederwurm, der sich bei Treffern teilt. Er muss vollständig zerstört werden. Klebrige Hindernisse, ein Buzzer und eine Untertasse sorgen für zusätzliche Gefahr und Bonuspunkte.\n\nVC20 ohne Speichererweiterung, Kassette, Steuerung mit dem Joystick. Das Spiel läuft auf einem vergrößerten Bildschirm.\n\nCode: J. F. Cain",
+  "texts": {
+    "de": "Ein Schießspiel nach dem Vorbild des Automaten „Centipede“: Am unteren Bildschirmrand bewegt sich der Spieler und feuert auf einen herabkriechenden Gliederwurm, der sich bei Treffern teilt. Er muss vollständig zerstört werden. Klebrige Hindernisse, ein Buzzer und eine Untertasse sorgen für zusätzliche Gefahr und Bonuspunkte.\n\nVC20 ohne Speichererweiterung, Kassette, Steuerung mit dem Joystick. Das Spiel läuft auf einem vergrößerten Bildschirm.\n\nCode: J. F. Cain",
+    "en": "A shooter modelled on the arcade game “Centipede”: the player moves along the bottom of the screen and fires at a segmented creature crawling down, which splits when hit. It has to be destroyed completely. Glue pods, a buzzer and a saucer add danger and bonus points.\n\nFor the unexpanded VIC-20, on cassette, played with a joystick. The game uses an enlarged screen.\n\nCode: J. F. Cain"
+  },
+  "images": {
+    "ss": "images/06/06448512a718894720e8ca30e21ad8d8ed33fb57.png",
+    "sstitle": "images/0a/0a85b9f46d9efc959a97a536cc06e2bf8e979044.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

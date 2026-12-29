@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0dc835fb4b66674669c4d0714c0dfae670d834c8",
+  "md5": "68a632d30884aec6af4bf48ec88e0cff",
+  "crc32": "1de01529",
+  "size": 169692,
+  "format": "TAP",
+  "files": [
+    "Destroyer (1982)(Sumlock).tap"
+  ],
+  "title": "Destroyer",
+  "year": "1982",
+  "publisher": "Sumlock",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Als Kapitän des Zerstörers „HMS Victory“ bekämpft der Spieler feindliche U-Boote mit Wasserbomben. Die U-Boote setzen Minen aus, und aus der Luft greifen Bomber an, die ein Radar ankündigt und die mit den Flugabwehrgeschützen abgeschossen werden. Wer einen Zeitabschnitt übersteht, erhält einen Bonus für die abgeschossenen Flugzeuge; zu Beginn gibt es vier Schiffe.\n\nIn Maschinensprache und BASIC für den VC20 ohne Speichererweiterung. Nur Tastatur: A und D bewegen das Schiff, S und K werfen Wasserbomben nach links und rechts, J und L feuern die Flugabwehr nach links und rechts.",
+  "texts": {
+    "de": "Als Kapitän des Zerstörers „HMS Victory“ bekämpft der Spieler feindliche U-Boote mit Wasserbomben. Die U-Boote setzen Minen aus, und aus der Luft greifen Bomber an, die ein Radar ankündigt und die mit den Flugabwehrgeschützen abgeschossen werden. Wer einen Zeitabschnitt übersteht, erhält einen Bonus für die abgeschossenen Flugzeuge; zu Beginn gibt es vier Schiffe.\n\nIn Maschinensprache und BASIC für den VC20 ohne Speichererweiterung. Nur Tastatur: A und D bewegen das Schiff, S und K werfen Wasserbomben nach links und rechts, J und L feuern die Flugabwehr nach links und rechts.",
+    "en": "As captain of the destroyer “HMS Victory”, the player hunts enemy submarines with depth charges. The submarines release mines, and bombers attack from the air; a radar announces them, and they can be shot down with the anti-aircraft guns. Surviving a time period earns a bonus for the planes shot down; the player starts with four ships.\n\nWritten in machine code and BASIC for the unexpanded VIC-20. Keyboard only: A and D move the ship, S and K drop depth charges to the left and right, J and L fire the anti-aircraft guns to the left and right."
+  },
+  "images": {
+    "ss": "images/c4/c4cf769beca0f55b6a1411b47d15cabe5a7fd1c1.png",
+    "sstitle": "images/3b/3ba9caf0bd8898fb01c298f501fa4169312bd414.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

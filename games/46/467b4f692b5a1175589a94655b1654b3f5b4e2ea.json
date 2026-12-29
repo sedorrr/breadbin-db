@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "467b4f692b5a1175589a94655b1654b3f5b4e2ea",
+  "md5": "d47f7d2dae3076fbbd1ad61291167c3e",
+  "crc32": "b0f41ada",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Android Attack (1983)(Abrasco).d64"
+  ],
+  "title": "Android Attack",
+  "year": "1983",
+  "publisher": "Abrasco",
+  "developer": "Stuart Hall",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Die eigene Stadt muss gegen einen Angriff von Androiden verteidigt werden. Das Raumschiff wird gedreht und in Blickrichtung bewegt und kann bis zu fünf Raketen gleichzeitig auf den Schirm bringen. Zurückweichende Androiden werfen mitunter Bomben ab; erreicht einer die Stadt, wirft ein großer Sternenkreuzer eine unzerstörbare Bombe.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit Joystick oder Tastatur: Q und E drehen das Schiff, die Leertaste bewegt es, F3 feuert, F1 hält an und F7 setzt fort. Zur Verfügung stehen drei Schiffe, bei 10.000 Punkten gibt es ein weiteres. Eine Anleitung ist im Programm enthalten.\n\nCode: Stuart Hall",
+  "texts": {
+    "de": "Die eigene Stadt muss gegen einen Angriff von Androiden verteidigt werden. Das Raumschiff wird gedreht und in Blickrichtung bewegt und kann bis zu fünf Raketen gleichzeitig auf den Schirm bringen. Zurückweichende Androiden werfen mitunter Bomben ab; erreicht einer die Stadt, wirft ein großer Sternenkreuzer eine unzerstörbare Bombe.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit Joystick oder Tastatur: Q und E drehen das Schiff, die Leertaste bewegt es, F3 feuert, F1 hält an und F7 setzt fort. Zur Verfügung stehen drei Schiffe, bei 10.000 Punkten gibt es ein weiteres. Eine Anleitung ist im Programm enthalten.\n\nCode: Stuart Hall",
+    "en": "Your city has to be defended against an android attack. The spaceship is rotated and moved in the direction it is pointing, and up to five of its missiles can be on screen at once. Retreating androids sometimes drop bombs; if one reaches the city, a giant star cruiser drops an indestructible bomb.\n\nRuns on the unexpanded VIC-20. Played with a joystick or the keyboard: Q and E rotate the ship, the space bar moves it, F3 fires, F1 pauses and F7 resumes. There are three ships, with an extra one at 10,000 points. Instructions are built into the program.\n\nCode: Stuart Hall"
+  },
+  "images": {
+    "ss": "images/70/706701b240ce691c18271a5194b6f18951beab96.png",
+    "sstitle": "images/70/706701b240ce691c18271a5194b6f18951beab96.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

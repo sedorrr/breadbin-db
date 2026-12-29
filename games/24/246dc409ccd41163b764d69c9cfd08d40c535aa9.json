@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "246dc409ccd41163b764d69c9cfd08d40c535aa9",
+  "md5": "739269b036aa11fa227f994ad6cbd7bc",
+  "crc32": "14fce6e1",
+  "size": 202270,
+  "format": "TAP",
+  "files": [
+    "Doodle Bug (1985)(Mastertronic).tap"
+  ],
+  "title": "Doodle Bug",
+  "year": "1985",
+  "publisher": "Mastertronic",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "In einem Labyrinth müssen alle Vorräte eingesammelt werden, während Wächter die Verfolgung aufnehmen. Waffen gibt es nicht; stattdessen lassen sich Drehkreuze verstellen, um Verfolgern den Weg zu versperren. Das Prinzip stammt vom Spielautomaten „Lady Bug“. Mit jedem geschafften Labyrinth kommt ein Wächter hinzu.\n\nDas Spiel läuft ohne Speichererweiterung auf PAL-Geräten und wird mit dem Joystick gesteuert. Auf dem Titelbild lassen sich die Zahl der Gegner (ein bis fünf „Devils“) und eine von fünf Geschwindigkeiten wählen. Laut Kassettenhülle geht es um Raubzüge in feindliche Vorratslager auf einem besetzten Planeten.",
+  "texts": {
+    "de": "In einem Labyrinth müssen alle Vorräte eingesammelt werden, während Wächter die Verfolgung aufnehmen. Waffen gibt es nicht; stattdessen lassen sich Drehkreuze verstellen, um Verfolgern den Weg zu versperren. Das Prinzip stammt vom Spielautomaten „Lady Bug“. Mit jedem geschafften Labyrinth kommt ein Wächter hinzu.\n\nDas Spiel läuft ohne Speichererweiterung auf PAL-Geräten und wird mit dem Joystick gesteuert. Auf dem Titelbild lassen sich die Zahl der Gegner (ein bis fünf „Devils“) und eine von fünf Geschwindigkeiten wählen. Laut Kassettenhülle geht es um Raubzüge in feindliche Vorratslager auf einem besetzten Planeten.",
+    "en": "All the supplies in a maze have to be collected while guards give chase. There are no weapons; instead, turnstiles can be rotated to block the pursuers' path. The principle comes from the arcade game Lady Bug. Each completed maze adds another guard.\n\nThe game runs without a memory expansion on PAL machines and is controlled by joystick. On the title screen you choose the number of enemies (one to five “devils”) and one of five speeds. According to the cassette inlay, the story is about raiding enemy supply depots on an occupied planet."
+  },
+  "images": {
+    "ss": "images/81/81a0c7f4caff000636724ea39b4d8c159e355801.png",
+    "sstitle": "images/ee/ee88c4df4dd4f2a92628caa211492358bd802c85.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

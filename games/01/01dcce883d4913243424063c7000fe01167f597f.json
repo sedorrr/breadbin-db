@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "01dcce883d4913243424063c7000fe01167f597f",
+  "md5": "a3fb279fd60e41c5aafa31db09b59f8b",
+  "crc32": "9d82a79c",
+  "size": 449779,
+  "format": "TAP",
+  "files": [
+    "Log Run (1983)(Terminal).tap"
+  ],
+  "title": "Log Run",
+  "year": "1983",
+  "publisher": "Terminal Software",
+  "developer": "Mark Brennand",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Plattformspiel nach dem Automaten „Logger“ von Century Electronics, der seinerseits eine Abwandlung von „Donkey Kong“ ist. Die Spielfigur läuft über die Ebenen, springt und klettert über Leitern nach oben. Im Vorbild ist der Held ein Holzfäller und der Gegenspieler ein Vogel.\n\nVC20 ohne Speichererweiterung.\n\nCode: Mark Brennand",
+  "texts": {
+    "de": "Ein Plattformspiel nach dem Automaten „Logger“ von Century Electronics, der seinerseits eine Abwandlung von „Donkey Kong“ ist. Die Spielfigur läuft über die Ebenen, springt und klettert über Leitern nach oben. Im Vorbild ist der Held ein Holzfäller und der Gegenspieler ein Vogel.\n\nVC20 ohne Speichererweiterung.\n\nCode: Mark Brennand",
+    "en": "A platform game after Century Electronics' arcade game “Logger”, itself a variation on “Donkey Kong”. The character walks along the levels, jumps and climbs ladders to get higher. In the original the hero is a lumberjack and the opponent a bird.\n\nRuns on the unexpanded VIC-20.\n\nCode: Mark Brennand"
+  },
+  "images": {
+    "ss": "images/92/92dc62c4eced521608fecf340e5dfe512db3528e.png",
+    "sstitle": "images/ea/ea499e1f2d920066245b272f1e120718a16bdc9e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

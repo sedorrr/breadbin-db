@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "eb60ce9f77051beef756cb005b9440248e2520f2",
+  "md5": "13b8bfb11a62e68d4cc61ad52e7ce1b8",
+  "crc32": "cc3f6481",
+  "size": 284262,
+  "format": "TAP",
+  "files": [
+    "Wolf Pack (1983)(ALA)[8k].tap"
+  ],
+  "title": "Wolf Pack",
+  "year": "1983",
+  "publisher": "ALA",
+  "developer": "P&R Russo (General Masters)",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler steuert ein U-Boot in einer Unterwasserlandschaft. Es feuert Raketen nach oben auf Schiffe und Torpedos zur Seite auf feindliche U-Boote, die es verfolgen. Die Schiffe werfen Wasserbomben ab, und auch eine Berührung mit dem Meeresgrund kostet ein Boot. Nach 60 Sekunden beginnt die nächste, schwerere Stufe; bei 3.000 Punkten kommt ein Boot hinzu.\n\nKassette für den VC20 mit mindestens 8-KByte-Erweiterung, in BASIC geschrieben. Gesteuert wird mit dem Joystick in acht Richtungen, Feuer löst je nach Richtung Rakete oder Torpedo aus. Der Anfangslevel lässt sich von 1 bis 9 wählen.\n\nCode: P&R Russo",
+  "texts": {
+    "de": "Der Spieler steuert ein U-Boot in einer Unterwasserlandschaft. Es feuert Raketen nach oben auf Schiffe und Torpedos zur Seite auf feindliche U-Boote, die es verfolgen. Die Schiffe werfen Wasserbomben ab, und auch eine Berührung mit dem Meeresgrund kostet ein Boot. Nach 60 Sekunden beginnt die nächste, schwerere Stufe; bei 3.000 Punkten kommt ein Boot hinzu.\n\nKassette für den VC20 mit mindestens 8-KByte-Erweiterung, in BASIC geschrieben. Gesteuert wird mit dem Joystick in acht Richtungen, Feuer löst je nach Richtung Rakete oder Torpedo aus. Der Anfangslevel lässt sich von 1 bis 9 wählen.\n\nCode: P&R Russo",
+    "en": "The player steers a submarine through an underwater landscape. It fires missiles upwards at ships and torpedoes sideways at the enemy submarines hunting it. The ships drop depth charges, and touching the sea bed costs a boat as well. After 60 seconds the next, harder level begins; 3,000 points bring an extra boat.\n\nCassette for the VIC-20 with at least 8 KB expansion, written in BASIC. Played with a joystick in eight directions; the fire button launches a missile or a torpedo depending on the direction. The starting level can be set from 1 to 9.\n\nCode: P&R Russo"
+  },
+  "images": {
+    "ss": "images/c7/c72ca6409ba2f0faa91064ed9e110ac6e15dcf1f.png",
+    "sstitle": "images/9e/9ec19635856674647b95b532cb9b9e92dcddb31c.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "08dcacad60c1d96efc87c774594f2b7b160029b8",
+  "md5": "a326ee709af8642f3ea0b548ed4cb91b",
+  "crc32": "fd7e3fcf",
+  "size": 1766,
+  "format": "PRG",
+  "files": [
+    "Whack-E (2009)(McCrea, Steve).prg"
+  ],
+  "title": "Whack-E",
+  "year": "2009",
+  "publisher": "Aleksi Eeben, Steve McCrea (Kweepa)",
+  "developer": "Aleksi Eeben, Steve McCrea (Kweepa)",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Ein Rogue-artiges Verliesspiel: Der Spieler steigt Stockwerk für Stockwerk hinab, um ein Amulett zu finden und wieder an die Oberfläche zu bringen. Monster werden bekämpft, indem man in sie hineinläuft, Türen werden eingetreten, und unterwegs liegen Gold und Heiltränke. Unten wachen besonders starke Dämonen über das Amulett.\n\nVC20 ohne Speichererweiterung, Steuerung mit Joystick oder den Tasten Z, X, O und K. Es ist die erweiterte Fassung von Eebens 1-KByte-Spiel „Whack“ (2003), unter anderem mit eigener Grafik, Soundeffekten und automatischer PAL/NTSC-Erkennung.\n\nCode: Aleksi Eeben, Steve McCrea",
+  "texts": {
+    "de": "Ein Rogue-artiges Verliesspiel: Der Spieler steigt Stockwerk für Stockwerk hinab, um ein Amulett zu finden und wieder an die Oberfläche zu bringen. Monster werden bekämpft, indem man in sie hineinläuft, Türen werden eingetreten, und unterwegs liegen Gold und Heiltränke. Unten wachen besonders starke Dämonen über das Amulett.\n\nVC20 ohne Speichererweiterung, Steuerung mit Joystick oder den Tasten Z, X, O und K. Es ist die erweiterte Fassung von Eebens 1-KByte-Spiel „Whack“ (2003), unter anderem mit eigener Grafik, Soundeffekten und automatischer PAL/NTSC-Erkennung.\n\nCode: Aleksi Eeben, Steve McCrea",
+    "en": "A rogue-like dungeon game: the player descends floor by floor to find an amulet and bring it back to the surface. Monsters are fought by walking into them, doors are kicked open, and gold and healing potions lie along the way. Deep down, particularly strong demons guard the amulet.\n\nFor the unexpanded VIC-20, played with a joystick or the keys Z, X, O and K. It is the enhanced version of Eeben's 1 KB game “Whack” (2003), adding among other things its own graphics, sound effects and automatic PAL/NTSC detection.\n\nCode: Aleksi Eeben, Steve McCrea"
+  },
+  "images": {
+    "ss": "images/d2/d23e7278902073fa80c35ed9995d52fb4edf3108.png",
+    "sstitle": "images/d2/d23e7278902073fa80c35ed9995d52fb4edf3108.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

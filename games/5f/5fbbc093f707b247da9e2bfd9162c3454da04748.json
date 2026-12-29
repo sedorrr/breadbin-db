@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5fbbc093f707b247da9e2bfd9162c3454da04748",
+  "md5": "0b1461dbd2a28dbbb2579886d755e639",
+  "crc32": "48e47579",
+  "size": 278876,
+  "format": "TAP",
+  "files": [
+    "Goblin's Gold (1983)(Anirog).tap"
+  ],
+  "title": "Sorcerer's Gold",
+  "year": "1982",
+  "publisher": "Anirog",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "In einem Labyrinth soll der Spieler das gesamte Gold eines Zauberers in seinen Sack packen. Das Gold liegt in einem verschlossenen Tresor, dessen Schlüssel von einer Spinne bewacht wird. Außer dem Zauberer sind drei seiner Geschöpfe unterwegs, und für alles bleiben nur sechs Minuten.\n\nVC20 ohne Speichererweiterung, Kassette. Gesteuert wird mit den Tasten P (hoch), Punkt (runter), L (links) und Semikolon (rechts). Zuerst lädt ein Anleitungsprogramm, das auch die Grafik für das Spiel bereitstellt. Auf der Kassette läuft das Spiel auch unter dem Namen „Goblin's Gold“.",
+  "texts": {
+    "de": "In einem Labyrinth soll der Spieler das gesamte Gold eines Zauberers in seinen Sack packen. Das Gold liegt in einem verschlossenen Tresor, dessen Schlüssel von einer Spinne bewacht wird. Außer dem Zauberer sind drei seiner Geschöpfe unterwegs, und für alles bleiben nur sechs Minuten.\n\nVC20 ohne Speichererweiterung, Kassette. Gesteuert wird mit den Tasten P (hoch), Punkt (runter), L (links) und Semikolon (rechts). Zuerst lädt ein Anleitungsprogramm, das auch die Grafik für das Spiel bereitstellt. Auf der Kassette läuft das Spiel auch unter dem Namen „Goblin's Gold“.",
+    "en": "In a maze the player has to put all of a sorcerer's gold into a sack. The gold is in a locked vault whose key is guarded by a spider. Besides the sorcerer, three of his creations are about, and there are only six minutes to do it all.\n\nCassette for the unexpanded VIC-20. Controlled with the P (up), full stop (down), L (left) and semicolon (right) keys. An instruction program loads first and also sets up the graphics for the game. The game is also known as “Goblin's Gold”."
+  },
+  "images": {
+    "ss": "images/2b/2be79023c807ac08798c25b338ebc872e4512516.png",
+    "sstitle": "images/b6/b656e3abe7f424b834d8b9576c68ff4e5f0e2277.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

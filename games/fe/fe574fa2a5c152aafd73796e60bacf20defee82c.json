@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "fe574fa2a5c152aafd73796e60bacf20defee82c",
+  "md5": "c5a48f76b9f08ee163a315acfb6b3aef",
+  "crc32": "9302c3e4",
+  "size": 18384,
+  "format": "PRG",
+  "files": [
+    "PerilsOfWilly.prg"
+  ],
+  "title": "The Perils of Willy (Reworked)",
+  "year": "2026",
+  "publisher": "Xerra",
+  "developer": "Tony Brice (Xerra)",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Eine überarbeitete Fassung des Spiels von Software Projects aus dem Jahr 1984 nach Art von „Manic Miner“. In 32 Räumen sammelt die Spielfigur die Noten für ein Konzert ein, weicht Wächtern aus und muss fertig sein, bevor die Luft ausgeht; Böden bröckeln, Laufbänder ziehen mit. Neu sind flimmerfreie Bewegungen, Namen für alle Räume, eine Bestenliste, Musik und Geräusche, ein Demomodus, ein Menü mit Spielhilfen und behobene Fehler.\n\nProgramm für den VC20 mit 16-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit A, D und Leertaste; die CTRL-Taste startet das Spiel, F1 hält an, F7 öffnet die Spielhilfen.",
+  "texts": {
+    "de": "Eine überarbeitete Fassung des Spiels von Software Projects aus dem Jahr 1984 nach Art von „Manic Miner“. In 32 Räumen sammelt die Spielfigur die Noten für ein Konzert ein, weicht Wächtern aus und muss fertig sein, bevor die Luft ausgeht; Böden bröckeln, Laufbänder ziehen mit. Neu sind flimmerfreie Bewegungen, Namen für alle Räume, eine Bestenliste, Musik und Geräusche, ein Demomodus, ein Menü mit Spielhilfen und behobene Fehler.\n\nProgramm für den VC20 mit 16-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit A, D und Leertaste; die CTRL-Taste startet das Spiel, F1 hält an, F7 öffnet die Spielhilfen.",
+    "en": "A revised version of the 1984 Software Projects game in the style of “Manic Miner”. In 32 rooms the character collects the notes for a concerto, dodges guardians and has to finish before the air runs out; floors crumble and conveyor belts carry the player along. New are flicker-free movement, names for all the rooms, a high score table, music and sounds, a demo mode, a cheat menu and bug fixes.\n\nProgram for the VIC-20 with 16 KB expansion. Played with a joystick or with A, D and space; the CTRL key starts the game, F1 pauses and F7 opens the cheat menu."
+  },
+  "images": {
+    "ss": "images/eb/eb53fd09ebe63473c432a139d5c8f7966f204235.png",
+    "sstitle": "images/20/208d471366cf43a4ddd3138dc0c2beade4a43152.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

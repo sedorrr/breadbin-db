@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3d9687a3daeb8fcff15673a0d0221b9a7d7b0d31",
+  "md5": "85e0d7ea84f24f049e45b5acabfd2fa3",
+  "crc32": "bf24938f",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "KeystoneKapers.d64"
+  ],
+  "title": "Keystone Kapers",
+  "year": "2026",
+  "publisher": "gekka",
+  "developer": "gekka",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Atari-VCS-Spiels von Activision (1983). Wachtmeister Kelly verfolgt einen Dieb durch die Stockwerke eines Kaufhauses. Er nimmt Rolltreppen und Aufzug, springt über Einkaufswagen und Bälle, duckt sich unter Flugzeugen und muss den Dieb fassen, bevor dieser das Dach erreicht oder die Zeit abläuft.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick oder über Tasten.",
+  "texts": {
+    "de": "Eine Umsetzung des Atari-VCS-Spiels von Activision (1983). Wachtmeister Kelly verfolgt einen Dieb durch die Stockwerke eines Kaufhauses. Er nimmt Rolltreppen und Aufzug, springt über Einkaufswagen und Bälle, duckt sich unter Flugzeugen und muss den Dieb fassen, bevor dieser das Dach erreicht oder die Zeit abläuft.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick oder über Tasten.",
+    "en": "A conversion of the Atari VCS game by Activision (1983). Officer Kelly chases a thief through the floors of a department store. He takes escalators and the lift, jumps over shopping trolleys and balls, ducks under planes and has to catch the thief before he reaches the roof or time runs out.\n\nDisk for the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines. Played with a joystick or the keyboard."
+  },
+  "images": {
+    "ss": "images/d0/d0464fc27c77a6875f281514890d725027a13504.png",
+    "sstitle": "images/4e/4e82f5b0ff563055402aafacee00c5daf4ef43d2.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

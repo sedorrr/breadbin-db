@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "97e3669836939e185d449a15c084751a9e884821",
+  "md5": "242c1090b59c92ade228fd9c8a50c10d",
+  "crc32": "a7338e1c",
+  "size": 280924,
+  "format": "TAP",
+  "files": [
+    "Chopper Raid (1982)(Bubble Bus)[3k].tap"
+  ],
+  "title": "Chopper Raid",
+  "year": "1982",
+  "publisher": "Bubble Bus",
+  "developer": "Todd Hooper",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Ein Hubschrauber fliegt über eine vorbeiziehende Landschaft, wirft Bomben auf Bodenziele und schießt mit seiner Bordwaffe nach vorn auf anfliegende Geschosse. Der Treibstoff nimmt laufend ab und lässt sich durch Treffer auf Treibstofflager am Boden auffüllen. Dem Spieler stehen drei Hubschrauber zur Verfügung.\n\nKassette für den VC20 mit 3-KByte-Erweiterung. Mit dem Joystick fliegt man hoch und runter, der Feuerknopf schießt, Joystick nach links wirft eine Bombe.",
+  "texts": {
+    "de": "Ein Hubschrauber fliegt über eine vorbeiziehende Landschaft, wirft Bomben auf Bodenziele und schießt mit seiner Bordwaffe nach vorn auf anfliegende Geschosse. Der Treibstoff nimmt laufend ab und lässt sich durch Treffer auf Treibstofflager am Boden auffüllen. Dem Spieler stehen drei Hubschrauber zur Verfügung.\n\nKassette für den VC20 mit 3-KByte-Erweiterung. Mit dem Joystick fliegt man hoch und runter, der Feuerknopf schießt, Joystick nach links wirft eine Bombe.",
+    "en": "A helicopter flies over a scrolling landscape, drops bombs on ground targets and fires forwards at incoming missiles. Fuel runs down steadily and can be topped up by hitting fuel depots on the ground. The player has three helicopters.\n\nCassette for the VIC-20 with 3 KB expansion. The joystick moves up and down, the fire button shoots, and pushing left drops a bomb."
+  },
+  "images": {
+    "ss": "images/f0/f076a9a8b3da499126873f67cdcd5d234b6d6a19.png",
+    "sstitle": "images/da/da5ef039973d33615c6802ffef9e4e21721f5089.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

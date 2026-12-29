@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a17708f1ccd11dc2a69db4bc53a5d77b6dd26406",
+  "md5": "7cdf56482b91d248b03f538ef8919274",
+  "crc32": "7c50ab66",
+  "size": 184630,
+  "format": "TAP",
+  "files": [
+    "Dam Busta (1983)(Rabbit).tap"
+  ],
+  "title": "Dam Busta",
+  "year": "1983",
+  "publisher": "Rabbit Software",
+  "developer": "Gnomix Software",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein Froschmann soll eine Staumauer sprengen. Auf dem ersten Bildschirm schwimmt er durch einen Schwarm Barrakudas, die er mit der Harpune abwehren kann, und muss zum Luftholen immer wieder auftauchen. Im zweiten Bild schießen Fische zurück und ein Hubschrauber wirft Bomben, während der Sprengsatz an der Mauer anzubringen ist; danach heißt es rechtzeitig zurück. Erst die dritte Ladung bricht die Mauer.\n\nVC20 ohne Speichererweiterung, Kassette, Steuerung mit dem Joystick. Das Spiel ist auch unter dem Namen „Dambuster!“ geführt.",
+  "texts": {
+    "de": "Ein Froschmann soll eine Staumauer sprengen. Auf dem ersten Bildschirm schwimmt er durch einen Schwarm Barrakudas, die er mit der Harpune abwehren kann, und muss zum Luftholen immer wieder auftauchen. Im zweiten Bild schießen Fische zurück und ein Hubschrauber wirft Bomben, während der Sprengsatz an der Mauer anzubringen ist; danach heißt es rechtzeitig zurück. Erst die dritte Ladung bricht die Mauer.\n\nVC20 ohne Speichererweiterung, Kassette, Steuerung mit dem Joystick. Das Spiel ist auch unter dem Namen „Dambuster!“ geführt.",
+    "en": "A frogman is to blow up a dam. On the first screen he swims through a shoal of barracuda, which he can fend off with a harpoon, and has to surface again and again for air. On the second screen fish fire back and a helicopter drops bombs while the charge has to be placed on the wall; then he must get back in time. Only the third charge breaches the dam.\n\nFor the unexpanded VIC-20, on cassette, played with a joystick. The game is also listed as “Dambuster!”."
+  },
+  "images": {
+    "ss": "images/3f/3f6004888d0ea939e4e7442743a70e0abd235084.png",
+    "sstitle": "images/00/00f96650f7c9a88a584d4c10100abbcccee08403.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "97052c7bc17688faebc1483c8cc9f958ad1ff9d6",
+  "md5": "e68d1574d8b83dc61aba28fddf203f2b",
+  "crc32": "8ba0e1a0",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Story Machine (1983)(HES)[a][6000][multipart].crt"
+  ],
+  "title": "Story Machine",
+  "year": "1983",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Michael Cranford",
+  "genres": [
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Ein Lernprogramm, das getippte englische Sätze in bewegte Bilder umsetzt. Aus einem festen Wortschatz von gut 40 Wörtern bilden Kinder einfache Sätze wie „The girl walks to the house“; die genannten Figuren und Dinge erscheinen und führen die Handlung aus. So entsteht Satz für Satz eine kleine Geschichte, die sich noch einmal abspielen lässt. Unbekannte Wörter und unvollständige Sätze weist das Programm mit einem Hinweis zurück.\n\nZweiteiliges Modul für den VC20 ohne Speichererweiterung; HES brachte es in überarbeiteter Form in Lizenz von Spinnaker heraus. Bedient wird es mit der Tastatur, Menüpunkte führen zu Geschichte, Wortliste und Hilfe.\n\nCode: Michael Cranford (VC20)",
+  "texts": {
+    "de": "Ein Lernprogramm, das getippte englische Sätze in bewegte Bilder umsetzt. Aus einem festen Wortschatz von gut 40 Wörtern bilden Kinder einfache Sätze wie „The girl walks to the house“; die genannten Figuren und Dinge erscheinen und führen die Handlung aus. So entsteht Satz für Satz eine kleine Geschichte, die sich noch einmal abspielen lässt. Unbekannte Wörter und unvollständige Sätze weist das Programm mit einem Hinweis zurück.\n\nZweiteiliges Modul für den VC20 ohne Speichererweiterung; HES brachte es in überarbeiteter Form in Lizenz von Spinnaker heraus. Bedient wird es mit der Tastatur, Menüpunkte führen zu Geschichte, Wortliste und Hilfe.\n\nCode: Michael Cranford (VC20)",
+    "en": "A learning program that turns typed sentences into moving pictures. From a fixed vocabulary of just over 40 words children form simple sentences such as “The girl walks to the house”; the characters and things named appear and act out what is described. Sentence by sentence this builds a little story that can be replayed. Unknown words and incomplete sentences are rejected with a message.\n\nTwo-part cartridge for the unexpanded VIC-20; HES released it in revised form under licence from Spinnaker. It is operated from the keyboard, with menu items for the story, the word list and help.\n\nCode: Michael Cranford (VIC-20)"
+  },
+  "images": {
+    "ss": "images/cc/cc204fae14802416c8478c6dbf97dc8bed60f902.png",
+    "sstitle": "images/aa/aa49d798ad52338e8bb8192da9106ef42e86407d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

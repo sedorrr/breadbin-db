@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "91d4dde3b64517537c0023331902d8986fd441c0",
+  "md5": "cbff0d6d8062095424cdf9331505edb4",
+  "crc32": "4b1191c1",
+  "size": 184674,
+  "format": "TAP",
+  "files": [
+    "Pollywog (1983)(Mogul).tap"
+  ],
+  "title": "Pollywog",
+  "year": "1983",
+  "publisher": "Mogul",
+  "developer": "Alan Stankiewicz",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler lenkt einen Frosch, der in Sprüngen vom unteren Bildschirmrand durch mehrere farbige Bahnen nach oben gelangen soll, ohne dabei erwischt zu werden. Jeder Frosch, der ankommt, bringt 10 Punkte, und jede geschaffte Runde einen Zusatzfrosch.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Der Feuerknopf startet das Spiel, mit F1 wird die Musik geschaltet. Ein Punkterekord wird bis zum Ausschalten festgehalten.\n\nCode: Dr. Alan Stankiewicz",
+  "texts": {
+    "de": "Der Spieler lenkt einen Frosch, der in Sprüngen vom unteren Bildschirmrand durch mehrere farbige Bahnen nach oben gelangen soll, ohne dabei erwischt zu werden. Jeder Frosch, der ankommt, bringt 10 Punkte, und jede geschaffte Runde einen Zusatzfrosch.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Der Feuerknopf startet das Spiel, mit F1 wird die Musik geschaltet. Ein Punkterekord wird bis zum Ausschalten festgehalten.\n\nCode: Dr. Alan Stankiewicz",
+    "en": "The player guides a frog that has to leap from the bottom of the screen through several coloured lanes to the top without being caught. Every frog that arrives scores 10 points, and every completed round adds a bonus frog.\n\nRuns on the unexpanded VIC-20. The fire button starts the game and F1 controls the music. A high score is kept until the computer is switched off.\n\nCode: Dr. Alan Stankiewicz"
+  },
+  "images": {
+    "ss": "images/7d/7d0ee874c8c8ed00169e77f1a653c200fb7c019c.png",
+    "sstitle": "images/7c/7c257a536a15c2ba13c11a1dd8d6ff613c288cda.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

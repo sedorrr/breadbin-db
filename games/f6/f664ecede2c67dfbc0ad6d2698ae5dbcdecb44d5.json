@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f664ecede2c67dfbc0ad6d2698ae5dbcdecb44d5",
+  "md5": "201a7d4904e30a8f7de9733560706f5f",
+  "crc32": "b8443d25",
+  "size": 3577,
+  "format": "PRG",
+  "files": [
+    "Heist (2008)(Denial).prg"
+  ],
+  "title": "Heist",
+  "year": "2008",
+  "publisher": "Denial",
+  "developer": "Jeffrey Daniels",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein Bankraub in mehreren Abschnitten: Zuerst klettert der Spieler auf das Dach der Bank, dann knackt er die dreistellige Kombination des Safes. Geht der Alarm los, räumt er unter Zeitdruck den Tresorraum leer und meidet dabei Geldbündel mit Farbpatronen. Anschließend schaltet er mit vier Schuss den Wächter aus und steuert den Fluchtwagen zum Versteck. Gezählt wird die Beute in Dollar.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick.",
+  "texts": {
+    "de": "Ein Bankraub in mehreren Abschnitten: Zuerst klettert der Spieler auf das Dach der Bank, dann knackt er die dreistellige Kombination des Safes. Geht der Alarm los, räumt er unter Zeitdruck den Tresorraum leer und meidet dabei Geldbündel mit Farbpatronen. Anschließend schaltet er mit vier Schuss den Wächter aus und steuert den Fluchtwagen zum Versteck. Gezählt wird die Beute in Dollar.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick.",
+    "en": "A bank robbery in several stages: first the player climbs to the roof of the bank, then cracks the three-digit combination of the safe. When the alarm goes off, the vault has to be emptied against the clock while avoiding the dye packs. After that, four bullets are available to deal with the guard, and the getaway car must be steered to the hideout. The score is the loot in dollars.\n\nWritten in BASIC for the unexpanded VIC-20. Played with a joystick."
+  },
+  "images": {
+    "ss": "images/41/4143720ee26528b1c0fa19f5f988bb2b58a9dc6d.png",
+    "sstitle": "images/0d/0d48743d96faae0d7c29df1ff006fe78608c2964.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

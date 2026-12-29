@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "26c64c072ecf8ea7abf9c6ba5433ef15d73c59af",
+  "md5": "ad8246810ce4e19bf6e2b7c552bd5525",
+  "crc32": "0093e1ef",
+  "size": 139724,
+  "format": "TAP",
+  "files": [
+    "Dodge Cars (1982)(Nufekop).tap"
+  ],
+  "title": "Dodge Cars",
+  "year": "1982",
+  "publisher": "Nüfekop",
+  "developer": "Scott Elder",
+  "genres": [
+    "Fahren",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf einer mehrspurigen Straße kommen dem eigenen Wagen ständig andere Autos entgegen. Die Aufgabe ist, ihnen durch Spurwechsel auszuweichen und so lange wie möglich ohne Zusammenstoß zu fahren. Mit der Zeit wird die Fahrt schwieriger. Nach jedem Unfall zeigt das Spiel die fünf besten Ergebnisse und den Rang des letzten Laufs.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC geschrieben. Gelenkt wird mit dem Joystick nach links und rechts, ein neuer Lauf beginnt mit Leertaste oder Feuerknopf. Auch Video Wizard's führte das Spiel.\n\nCode: Scott Elder",
+  "texts": {
+    "de": "Auf einer mehrspurigen Straße kommen dem eigenen Wagen ständig andere Autos entgegen. Die Aufgabe ist, ihnen durch Spurwechsel auszuweichen und so lange wie möglich ohne Zusammenstoß zu fahren. Mit der Zeit wird die Fahrt schwieriger. Nach jedem Unfall zeigt das Spiel die fünf besten Ergebnisse und den Rang des letzten Laufs.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC geschrieben. Gelenkt wird mit dem Joystick nach links und rechts, ein neuer Lauf beginnt mit Leertaste oder Feuerknopf. Auch Video Wizard's führte das Spiel.\n\nCode: Scott Elder",
+    "en": "Other cars keep coming towards the player's car on a road with several lanes. The task is to dodge them by changing lanes and to keep driving as long as possible without a crash. The drive gets harder over time. After each crash the game shows the five best results and the rank of the last run.\n\nCassette for the unexpanded VIC-20, written in BASIC. Steer left and right with a joystick; space or the fire button starts a new run. Video Wizard's also carried the game.\n\nCode: Scott Elder"
+  },
+  "images": {
+    "ss": "images/a2/a250182ccc6748517452281c52a92480c52bb264.png",
+    "sstitle": "images/44/44e811b1731bcce3f4989728ec31ab78b76a591a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

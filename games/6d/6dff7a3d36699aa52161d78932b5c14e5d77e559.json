@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "6dff7a3d36699aa52161d78932b5c14e5d77e559",
+  "md5": "dc4052ecdf542cee7cec0922275a7e7b",
+  "crc32": "8cecc116",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Quikman 2008 (2008)(Hurst, Robert).prg"
+  ],
+  "title": "Quikman 2008",
+  "year": "2008",
+  "publisher": "Robert Hurst",
+  "developer": "Robert Hurst",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel nach Art von „Pac-Man“: Quikman frisst die Punkte in einem Labyrinth und weicht den Monstern aus. Nach einer Kraftpille kehren die Monster ihre Richtung um und können selbst gefressen werden. Von Frucht zu Frucht wird das Tempo höher.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick, F7 startet. Es ist die 2008 vollendete Neufassung von Hursts eigenem „Quikman“ aus dem Jahr 1984; sie nutzt den gesamten freien Speicher des Grundgeräts und hat einen Vorführmodus.\n\nCode: Robert Hurst",
+  "texts": {
+    "de": "Ein Spiel nach Art von „Pac-Man“: Quikman frisst die Punkte in einem Labyrinth und weicht den Monstern aus. Nach einer Kraftpille kehren die Monster ihre Richtung um und können selbst gefressen werden. Von Frucht zu Frucht wird das Tempo höher.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick, F7 startet. Es ist die 2008 vollendete Neufassung von Hursts eigenem „Quikman“ aus dem Jahr 1984; sie nutzt den gesamten freien Speicher des Grundgeräts und hat einen Vorführmodus.\n\nCode: Robert Hurst",
+    "en": "A game in the style of “Pac-Man”: Quikman eats the dots in a maze and avoids the monsters. After a power pill the monsters reverse direction and can be eaten themselves. The pace picks up from one fruit level to the next.\n\nFor the unexpanded VIC-20, played with a joystick; F7 starts the game. It is the completed 2008 version of Hurst's own “Quikman” from 1984, uses all the free memory of the basic machine and has a demo mode.\n\nCode: Robert Hurst"
+  },
+  "images": {
+    "ss": "images/7f/7fc7c2f0f461d5c5dbb98a3d3fcf7d29fbdd42ef.png",
+    "sstitle": "images/bd/bd76f22f28f5e035f7f2cb16682d2de218d7a024.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

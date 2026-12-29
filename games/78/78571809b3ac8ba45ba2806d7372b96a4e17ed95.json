@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "78571809b3ac8ba45ba2806d7372b96a4e17ed95",
+  "md5": "3008efcabcee4897ac606f03b1ef23d8",
+  "crc32": "bd5f9900",
+  "size": 190684,
+  "format": "TAP",
+  "files": [
+    "Tom Thumb (1984)(Kingsoft)[16k].tap"
+  ],
+  "title": "Tom Thumb",
+  "year": "1984",
+  "publisher": "Kingsoft",
+  "developer": "Udo Gertz",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1-4",
+  "synopsis": "Tom läuft durch große, seitwärts scrollende Labyrinthe und sammelt darin Kisten ein, wobei ihm ein Kompass die Richtung weist. Gegner lassen sich mit einem Laser von kurzer Reichweite abschießen, der Energievorrat ist jedoch knapp; eine eingesammelte Kiste füllt ihn wieder auf. Teleporter am oberen und unteren Rand führen auf die gegenüberliegende Seite.\n\nBenötigt 16 KByte Speichererweiterung. Bis zu vier Personen können mitspielen; F1 wählt die Spielerzahl, F3 die Stufe, F5 zeigt die Gegner, Feuer startet. Gesteuert wird mit dem Joystick. Das Originalspiel von Kingsoft heißt „Tom“, in Großbritannien erschien es bei Anirog als „Tom Thumb“.\n\nCode: Udo Gertz · Musik: Brigitte Gertz",
+  "texts": {
+    "de": "Tom läuft durch große, seitwärts scrollende Labyrinthe und sammelt darin Kisten ein, wobei ihm ein Kompass die Richtung weist. Gegner lassen sich mit einem Laser von kurzer Reichweite abschießen, der Energievorrat ist jedoch knapp; eine eingesammelte Kiste füllt ihn wieder auf. Teleporter am oberen und unteren Rand führen auf die gegenüberliegende Seite.\n\nBenötigt 16 KByte Speichererweiterung. Bis zu vier Personen können mitspielen; F1 wählt die Spielerzahl, F3 die Stufe, F5 zeigt die Gegner, Feuer startet. Gesteuert wird mit dem Joystick. Das Originalspiel von Kingsoft heißt „Tom“, in Großbritannien erschien es bei Anirog als „Tom Thumb“.\n\nCode: Udo Gertz · Musik: Brigitte Gertz",
+    "en": "Tom runs through large, sideways-scrolling mazes collecting boxes, with a compass pointing the way. Enemies can be shot with a short-range laser, but energy is limited; picking up a box restores it. Teleports on the top and bottom edges lead to the opposite side.\n\nRequires a 16 KB memory expansion. Up to four people can play; F1 selects the number of players, F3 the level, F5 shows the opponents and fire starts the game. Controlled with a joystick. Kingsoft's original is called “Tom”; in the United Kingdom Anirog released it as “Tom Thumb”.\n\nCode: Udo Gertz · Music: Brigitte Gertz"
+  },
+  "images": {
+    "ss": "images/e3/e33b56cb97a841f021624764500bb6dc7b4908b5.png",
+    "sstitle": "images/26/266c872e344186d4ce1ff87f27f47a08b461228c.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

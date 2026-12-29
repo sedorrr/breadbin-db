@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "5ac1b95bdce9feab9e07d8d9d5aec5be48742faf",
+  "md5": "cc1660f90988f10a10f2f4bf9f6e10c9",
+  "crc32": "eb9ab1d0",
+  "size": 4458,
+  "format": "PRG",
+  "files": [
+    "Shootout at the OK Galaxy (1982)(Avalon Hill)[8k].prg"
+  ],
+  "title": "Shootout at the OK Galaxy",
+  "year": "1982",
+  "publisher": "Avalon Hill",
+  "developer": "Bill Hood",
+  "genres": [
+    "Shoot'em Up",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Als Kommandant des Raumschiffs Demona überwacht der Spieler eine in Sektoren unterteilte Grenzzone und muss alle Angreifer abfangen, bevor auch nur einer das Gebiet der Föderation erreicht. Die Gegner werden im Blick aus dem Cockpit ins Fadenkreuz genommen; eine Karte zeigt, in welchen Sektoren sie stehen. Zwischen den Sektoren wird per Hyperraumsprung gewechselt, die Energie für Waffen, Schilde und Sprünge muss beim Versorgungsschiff nachgetankt werden.\n\nFür den VC20 mit mindestens 8 KByte Speichererweiterung, auf Kassette in zwei Teilen (Maschinenprogramm und BASIC). Ein Joystick ist erforderlich; R zeigt die Karte, S stellt die Schilde ein, H leitet den Hyperraumsprung ein. Zu Beginn wird eine von 15 Schwierigkeitsstufen gewählt.\n\nEntwurf und Code: Bill Hood",
+  "texts": {
+    "de": "Als Kommandant des Raumschiffs Demona überwacht der Spieler eine in Sektoren unterteilte Grenzzone und muss alle Angreifer abfangen, bevor auch nur einer das Gebiet der Föderation erreicht. Die Gegner werden im Blick aus dem Cockpit ins Fadenkreuz genommen; eine Karte zeigt, in welchen Sektoren sie stehen. Zwischen den Sektoren wird per Hyperraumsprung gewechselt, die Energie für Waffen, Schilde und Sprünge muss beim Versorgungsschiff nachgetankt werden.\n\nFür den VC20 mit mindestens 8 KByte Speichererweiterung, auf Kassette in zwei Teilen (Maschinenprogramm und BASIC). Ein Joystick ist erforderlich; R zeigt die Karte, S stellt die Schilde ein, H leitet den Hyperraumsprung ein. Zu Beginn wird eine von 15 Schwierigkeitsstufen gewählt.\n\nEntwurf und Code: Bill Hood",
+    "en": "As captain of the starship Demona the player patrols a border zone divided into sectors and has to stop every raider before even one reaches Federation territory. Enemies are lined up in the crosshairs in a view from the cockpit, and a map shows which sectors they are in. Moving between sectors takes a hyperspace jump, and the energy for weapons, shields and jumps has to be replenished at the supply ship.\n\nFor the VIC-20 with at least 8 KB of memory expansion, on cassette in two parts (machine code and BASIC). A joystick is required; R shows the map, S sets the shields, H starts a hyperspace jump. One of 15 difficulty levels is chosen at the start.\n\nDesign and code: Bill Hood"
+  },
+  "images": {
+    "ss": "images/87/876c61ad4d46dd294c8cc775ea29f5a291acaca1.png",
+    "sstitle": "images/a9/a972d35b0a677e678ff457992a524c5573041ee4.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

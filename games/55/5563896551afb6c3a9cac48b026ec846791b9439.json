@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5563896551afb6c3a9cac48b026ec846791b9439",
+  "md5": "b194bb6de671d007ebaaaf79f632cbb5",
+  "crc32": "fbb3d0b0",
+  "size": 2141,
+  "format": "PRG",
+  "files": [
+    "Star Wars (1981)(UMI).prg"
+  ],
+  "title": "Star Wars",
+  "year": "1981",
+  "publisher": "United Microware Industries (UMI)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Aus dem Cockpit schießt man im Weltraum auf ein gegnerisches Raumschiff, das unruhig über den Sternenhimmel zieht. Man muss es in die Bildmitte lenken und im richtigen Moment feuern. In 60 Sekunden gilt es, möglichst viele Treffer zu erzielen.\n\nFür den VC20 ohne Speichererweiterung. Das Spiel erschien bei UMI und bei Addcom Electronics. Bewegt wird mit den Tasten I, J, K und M. In der UMI-Ausgabe feuert die Taste A, außerdem lässt sie sich mit dem Joystick spielen und vergibt am Ende einen Rang; in der Addcom-Ausgabe feuert die Leertaste.",
+  "texts": {
+    "de": "Aus dem Cockpit schießt man im Weltraum auf ein gegnerisches Raumschiff, das unruhig über den Sternenhimmel zieht. Man muss es in die Bildmitte lenken und im richtigen Moment feuern. In 60 Sekunden gilt es, möglichst viele Treffer zu erzielen.\n\nFür den VC20 ohne Speichererweiterung. Das Spiel erschien bei UMI und bei Addcom Electronics. Bewegt wird mit den Tasten I, J, K und M. In der UMI-Ausgabe feuert die Taste A, außerdem lässt sie sich mit dem Joystick spielen und vergibt am Ende einen Rang; in der Addcom-Ausgabe feuert die Leertaste.",
+    "en": "From the cockpit the player shoots at an enemy spaceship that darts across the starry sky. It has to be steered into the middle of the screen and fired at at the right moment. The goal is to score as many hits as possible within 60 seconds.\n\nFor the unexpanded VIC-20. The game was released by UMI and by Addcom Electronics. The I, J, K and M keys move. In the UMI release the A key fires, a joystick can be used as well and a rank is awarded at the end; in the Addcom release the space bar fires."
+  },
+  "images": {
+    "ss": "images/ab/abed6c5683761a2b6923c47778a6b0daaa3d7171.png",
+    "sstitle": "images/56/5602b0d7edb80f3b5fe6af4a2359ed55777d3fcb.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

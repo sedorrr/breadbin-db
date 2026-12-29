@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "08a2cd25df426fdf0dcbbd2d079c7e12901cf2ef",
+  "md5": "424be5ee67a8472e431cb2214c377325",
+  "crc32": "51482b5b",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Meter Mania (19xx)(Abrasco)[a].d64"
+  ],
+  "title": "Meter Mania",
+  "year": "1983",
+  "publisher": "Abrasco",
+  "developer": "Plus Illusion",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Labyrinthspiel nach dem Muster von „Pac-Man“: Mr. Trick sammelt in den Straßen zwischen Häusern Münzen ein und wird dabei von vier Politessen verfolgt. Sobald die letzte ihr Quartier verlassen hat, erscheint dort eine Parkuhr, in die rechtzeitig eine Münze geworfen werden muss. Im geparkten Auto ist man vorübergehend sicher.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick; gestartet wird mit F1 oder dem Feuerknopf. Bildschirm- und Rahmenfarbe sind wählbar.",
+  "texts": {
+    "de": "Ein Labyrinthspiel nach dem Muster von „Pac-Man“: Mr. Trick sammelt in den Straßen zwischen Häusern Münzen ein und wird dabei von vier Politessen verfolgt. Sobald die letzte ihr Quartier verlassen hat, erscheint dort eine Parkuhr, in die rechtzeitig eine Münze geworfen werden muss. Im geparkten Auto ist man vorübergehend sicher.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick; gestartet wird mit F1 oder dem Feuerknopf. Bildschirm- und Rahmenfarbe sind wählbar.",
+    "en": "A maze game in the style of “Pac-Man”: Mr. Trick collects coins in the streets between the houses while four meter maids chase him. Once the last of them has left their room, a parking meter appears there, and a coin has to be put in before time runs out. The parked car offers temporary shelter.\n\nRuns on the unexpanded VIC-20 and is played with a joystick; F1 or the fire button starts the game. Screen and border colours can be chosen."
+  },
+  "images": {
+    "ss": "images/46/46588d7b791185deac6fe3163bac0720763c438a.png",
+    "sstitle": "images/e8/e8f355eed5aaeaf1e07390cc9834b3c601ea071b.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

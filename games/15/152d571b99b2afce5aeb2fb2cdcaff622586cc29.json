@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "152d571b99b2afce5aeb2fb2cdcaff622586cc29",
+  "md5": "0c9daaf9edb0191b7253e873e896c6e0",
+  "crc32": "502e4394",
+  "size": 8382,
+  "format": "CRT",
+  "files": [
+    "Satellite Patrol (1982)(HES)(NTSC)[o][a][A000].crt"
+  ],
+  "title": "Satellite Patrol",
+  "year": "1982",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Teddysoft",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Raumschiff wird ein Sektor voller Asteroiden nach feindlichen Satelliten abgesucht. Ein Radar zeigt, wo sich die Satelliten befinden; sie müssen abgeschossen werden, während man den Asteroiden ausweicht oder sie ebenfalls zerstört. Die Spielfläche scrollt in alle vier Richtungen.\n\nErschien als Steckmodul für den VC20 ohne Speichererweiterung, NTSC-Fassung. Das Programm selbst ist nur 4 KByte groß. Gesteuert wird mit dem Joystick.\n\nCode: Teddysoft",
+  "texts": {
+    "de": "Mit einem Raumschiff wird ein Sektor voller Asteroiden nach feindlichen Satelliten abgesucht. Ein Radar zeigt, wo sich die Satelliten befinden; sie müssen abgeschossen werden, während man den Asteroiden ausweicht oder sie ebenfalls zerstört. Die Spielfläche scrollt in alle vier Richtungen.\n\nErschien als Steckmodul für den VC20 ohne Speichererweiterung, NTSC-Fassung. Das Programm selbst ist nur 4 KByte groß. Gesteuert wird mit dem Joystick.\n\nCode: Teddysoft",
+    "en": "The player flies a spaceship through a sector full of asteroids in search of enemy satellites. A radar shows where the satellites are; they have to be shot down while the asteroids are dodged or destroyed as well. The playfield scrolls in all four directions.\n\nReleased on cartridge for the unexpanded VIC-20, NTSC version. The program itself is only 4 KB in size. Played with a joystick.\n\nCode: Teddysoft"
+  },
+  "images": {
+    "ss": "images/04/04a8136697070ac7e2a9b4aba2562a97f0540a39.png",
+    "sstitle": "images/ae/ae1a503e1e18623828b717f39aaea9dd86a8752f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

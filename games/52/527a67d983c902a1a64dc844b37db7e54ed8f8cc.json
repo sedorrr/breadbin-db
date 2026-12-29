@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "527a67d983c902a1a64dc844b37db7e54ed8f8cc",
+  "md5": "456f7ba632e105bae0fca58b364110a5",
+  "crc32": "63b0b2d9",
+  "size": 23311,
+  "format": "PRG",
+  "files": [
+    "zaxxon-ntsc.prg"
+  ],
+  "title": "Zaxxon",
+  "year": "2026",
+  "publisher": "Beamrider",
+  "developer": "Beamrider",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des schräg scrollenden Sega-Automaten nach der Fassung für Atari-Heimcomputer. Der Spieler fliegt mit seinem Raumjäger über eine Festung, wechselt die Höhe, um durch Lücken in den Mauern zu kommen, und zerstört Geschütze und Tanks. Getroffene Tanks füllen den Treibstoff auf.\n\nFür den VC20 mit 35-KByte-Erweiterung, mit getrennten Dateien für PAL und NTSC. Gesteuert wird mit dem Joystick.",
+  "texts": {
+    "de": "Eine Umsetzung des schräg scrollenden Sega-Automaten nach der Fassung für Atari-Heimcomputer. Der Spieler fliegt mit seinem Raumjäger über eine Festung, wechselt die Höhe, um durch Lücken in den Mauern zu kommen, und zerstört Geschütze und Tanks. Getroffene Tanks füllen den Treibstoff auf.\n\nFür den VC20 mit 35-KByte-Erweiterung, mit getrennten Dateien für PAL und NTSC. Gesteuert wird mit dem Joystick.",
+    "en": "A conversion of Sega's diagonally scrolling arcade game based on the version for Atari home computers. The player flies a space fighter over a fortress, changes height to get through gaps in the walls and destroys guns and fuel tanks. Tanks that are hit refill the fuel.\n\nFor the VIC-20 with 35 KB expansion, with separate files for PAL and NTSC. Played with a joystick."
+  },
+  "images": {
+    "ss": "images/e3/e340fdad9da66d2894034d61ea3023a194aa83f7.png",
+    "sstitle": "images/a4/a4835b9d4e0877de90ced6ab43c11929d13bf354.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

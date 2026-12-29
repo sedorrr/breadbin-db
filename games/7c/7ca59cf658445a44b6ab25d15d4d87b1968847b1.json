@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7ca59cf658445a44b6ab25d15d4d87b1968847b1",
+  "md5": "c9886f1a143419d05ba1079ca7eecad6",
+  "crc32": "0ff71448",
+  "size": 494320,
+  "format": "TAP",
+  "files": [
+    "Chess (1982)(Bug-Byte)[16k].tap"
+  ],
+  "title": "Chess",
+  "year": "1982",
+  "publisher": "Bug-Byte",
+  "genres": [
+    "Brettspiele",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Schach gegen den Computer: Zu Beginn wählt der Spieler Weiß oder Schwarz und gibt seine Züge über die Felder ein. Die Spielstärke ist in Stufen einstellbar. Über ein Menü lassen sich außerdem Stellungen aufbauen, die gespielten Züge auflisten, der Spielstand speichern und eine neue Partie beginnen.\n\nFür den VC20 mit mindestens 8 KByte Speichererweiterung, auf Kassette. Die Bedienung erfolgt über die Tastatur; unzulässige Züge weist das Programm zurück. Im Spiel heißt es „VIC Chess“.",
+  "texts": {
+    "de": "Schach gegen den Computer: Zu Beginn wählt der Spieler Weiß oder Schwarz und gibt seine Züge über die Felder ein. Die Spielstärke ist in Stufen einstellbar. Über ein Menü lassen sich außerdem Stellungen aufbauen, die gespielten Züge auflisten, der Spielstand speichern und eine neue Partie beginnen.\n\nFür den VC20 mit mindestens 8 KByte Speichererweiterung, auf Kassette. Die Bedienung erfolgt über die Tastatur; unzulässige Züge weist das Programm zurück. Im Spiel heißt es „VIC Chess“.",
+    "en": "Chess against the computer: at the start the player chooses white or black and enters moves by naming the squares. The playing strength can be set in levels. A menu also allows positions to be set up, the moves made to be listed, the position to be saved and a new game to be started.\n\nFor the VIC-20 with at least 8 KB of memory expansion, on cassette. Operated from the keyboard; illegal moves are rejected. On screen the program is called “VIC Chess”."
+  },
+  "images": {
+    "ss": "images/90/90213148199550152ec19a806c406b593efdbea9.png",
+    "sstitle": "images/ad/ad20807f198a190136441709cd8564c19e12feb3.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

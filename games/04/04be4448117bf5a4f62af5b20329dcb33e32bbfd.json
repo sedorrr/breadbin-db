@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "04be4448117bf5a4f62af5b20329dcb33e32bbfd",
+  "md5": "cd1ca2979778fa884fbec62ca5a34f90",
+  "crc32": "e4982e9e",
+  "size": 3387,
+  "format": "PRG",
+  "files": [
+    "Torg (1982)(HES).prg"
+  ],
+  "title": "Torg",
+  "year": "1982",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Frank Lindsey",
+  "genres": [
+    "Action / Labyrinth",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Eine Variante des Automaten Targ. Der Spieler startet unten rechts in einem gitterförmigen Labyrinth und muss zehn Gegner abschießen, die von der obersten Reihe herabkommen. Sie schießen nicht, doch jeder Zusammenstoß kostet eines von drei Leben. In späteren Stufen kommen mehr Gegner.\n\nFür den VC20 ohne Speichererweiterung. Vom Titelbild führt ein Tastendruck ins Spiel; am Ende werden Punktzahl und Bestwert angezeigt.\n\nCode: Frank Lindsey",
+  "texts": {
+    "de": "Eine Variante des Automaten Targ. Der Spieler startet unten rechts in einem gitterförmigen Labyrinth und muss zehn Gegner abschießen, die von der obersten Reihe herabkommen. Sie schießen nicht, doch jeder Zusammenstoß kostet eines von drei Leben. In späteren Stufen kommen mehr Gegner.\n\nFür den VC20 ohne Speichererweiterung. Vom Titelbild führt ein Tastendruck ins Spiel; am Ende werden Punktzahl und Bestwert angezeigt.\n\nCode: Frank Lindsey",
+    "en": "A variation on the arcade game Targ. The player starts at the bottom right of a grid-like maze and has to shoot ten enemies coming down from the top row. They do not shoot, but every collision costs one of three lives. Later levels bring more enemies.\n\nFor the unexpanded VIC-20. A key press leads from the title screen into the game; at the end the score and high score are shown.\n\nCode: Frank Lindsey"
+  },
+  "images": {
+    "ss": "images/7d/7ddc23a58bbab36de05ba1501a4a9ed0f64dcb1a.png",
+    "sstitle": "images/6d/6dce16792df74ac8fda1600ba19d8b61bf040e18.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "87b4fe8b9d8e5dc9d317e397baa3b0829d97e7f1",
+  "md5": "01cd2b63f3adde20cb81682dfd0e5a16",
+  "crc32": "b867d948",
+  "size": 182277,
+  "format": "TAP",
+  "files": [
+    "Frog Chase (19xx)(Artic).tap"
+  ],
+  "title": "Frog Chase",
+  "year": "1983",
+  "publisher": "Artic Computing",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel nach dem Prinzip von „Frogger“. Der Spieler führt einen Frosch über eine befahrene Straße und auf treibenden Baumstämmen über den Fluss in eine von drei Buchten. Dafür hat er drei Leben und zunächst 30 Sekunden je Frosch. Sind alle drei Buchten besetzt, verkürzt sich die Zeit um fünf Sekunden.\n\nKassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit U (hoch), N (runter), H (links) und J (rechts).",
+  "texts": {
+    "de": "Ein Spiel nach dem Prinzip von „Frogger“. Der Spieler führt einen Frosch über eine befahrene Straße und auf treibenden Baumstämmen über den Fluss in eine von drei Buchten. Dafür hat er drei Leben und zunächst 30 Sekunden je Frosch. Sind alle drei Buchten besetzt, verkürzt sich die Zeit um fünf Sekunden.\n\nKassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit U (hoch), N (runter), H (links) und J (rechts).",
+    "en": "A game in the style of “Frogger”. The player guides a frog across a busy road and over a river on drifting logs into one of three bays. There are three lives and, at first, 30 seconds per frog. Once all three bays are filled, the time limit drops by five seconds.\n\nCassette for the unexpanded VIC-20. Played with a joystick or with U (up), N (down), H (left) and J (right)."
+  },
+  "images": {
+    "ss": "images/20/205a5c817987f4a0aa2880363b1706f9dd063b6d.png",
+    "sstitle": "images/77/77b6a1c66551327fea9691702d09f517fbf1fd9d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

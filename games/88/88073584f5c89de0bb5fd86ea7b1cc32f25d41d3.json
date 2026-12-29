@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "88073584f5c89de0bb5fd86ea7b1cc32f25d41d3",
+  "md5": "648cf07666b52a767959c9955acf77d9",
+  "crc32": "31dab573",
+  "size": 2653,
+  "format": "PRG",
+  "files": [
+    "ViColumn (2005)(Cosine).prg"
+  ],
+  "title": "ViColumn",
+  "year": "2005",
+  "publisher": "Cosine",
+  "developer": "Jason Kelk",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Dreiergruppen aus farbigen Blöcken fallen in einen Schacht. Während des Falls werden sie verschoben und ihre Farben durchgetauscht, um mindestens drei gleichfarbige Blöcke in eine Reihe zu bringen, die dann verschwinden. Das Vorbild ist Segas „Columns“; mit der Zeit fallen die Gruppen schneller.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick, Feuer wechselt die Reihenfolge der Farben. Angezeigt werden die nächste Dreiergruppe, der Punktestand und der Rekord. Neben Cosine vertrieb auch Cronosoft das Spiel.\n\nCode: Jason Kelk · Grafik: Jason Kelk · Musik: Matt Simmonds",
+  "texts": {
+    "de": "Dreiergruppen aus farbigen Blöcken fallen in einen Schacht. Während des Falls werden sie verschoben und ihre Farben durchgetauscht, um mindestens drei gleichfarbige Blöcke in eine Reihe zu bringen, die dann verschwinden. Das Vorbild ist Segas „Columns“; mit der Zeit fallen die Gruppen schneller.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick, Feuer wechselt die Reihenfolge der Farben. Angezeigt werden die nächste Dreiergruppe, der Punktestand und der Rekord. Neben Cosine vertrieb auch Cronosoft das Spiel.\n\nCode: Jason Kelk · Grafik: Jason Kelk · Musik: Matt Simmonds",
+    "en": "Stacks of three coloured blocks fall into a well. While they drop, they are moved sideways and their colours are cycled in order to line up at least three blocks of the same colour, which then vanish. The model is Sega's “Columns”, and the pieces fall faster as the game goes on.\n\nFor the unexpanded VIC-20, played with a joystick; fire cycles the order of the colours. The screen shows the next piece, the score and the high score. Besides Cosine, Cronosoft also distributed the game.\n\nCode: Jason Kelk · Graphics: Jason Kelk · Music: Matt Simmonds"
+  },
+  "images": {
+    "ss": "images/28/28bb64f8edc39bd12ed2da8bd8c805a1244674b7.png",
+    "sstitle": "images/75/75b1366ba01ff7ddfb4e34fe3e7b6d1432ebb7df.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

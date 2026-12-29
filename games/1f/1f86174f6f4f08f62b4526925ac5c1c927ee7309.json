@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1f86174f6f4f08f62b4526925ac5c1c927ee7309",
+  "md5": "e33e03c7c296e1ffbb391d91060e67e3",
+  "crc32": "9f0446b6",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "tom2064er.d64"
+  ],
+  "title": "Tom 2064er",
+  "year": "2026",
+  "publisher": "ComAndi",
+  "developer": "ComAndi",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Umsetzung der C64-Fassung von „Tom Thumb“ (Kingsoft, 1984). Tom läuft und springt durch verzweigte Höhlen, sammelt Schätze und Schlüssel und weicht Tieren und Fallen aus.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung; die Karten werden nachgeladen. Am Titelbild lassen sich Spielerzahl, Level, unbegrenzte Leben und Tempo einstellen, Feuer startet.\n\nOriginal: Udo Gertz · Musik: Brigitte Gertz",
+  "texts": {
+    "de": "Eine Umsetzung der C64-Fassung von „Tom Thumb“ (Kingsoft, 1984). Tom läuft und springt durch verzweigte Höhlen, sammelt Schätze und Schlüssel und weicht Tieren und Fallen aus.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung; die Karten werden nachgeladen. Am Titelbild lassen sich Spielerzahl, Level, unbegrenzte Leben und Tempo einstellen, Feuer startet.\n\nOriginal: Udo Gertz · Musik: Brigitte Gertz",
+    "en": "A conversion of the C64 version of “Tom Thumb” (Kingsoft, 1984). Tom runs and jumps through branching caves, collects treasure and keys and avoids animals and traps.\n\nDisk for the VIC-20 with 35 KB expansion; the maps are loaded from disk. Number of players, level, unlimited lives and speed can be set on the title screen, and fire starts the game.\n\nOriginal: Udo Gertz · Music: Brigitte Gertz"
+  },
+  "images": {
+    "ss": "images/11/1118e1c1a542ee2fdcc44f813294974bec25048b.png",
+    "sstitle": "images/f2/f2e4aee35838eab34953a41b479534dbe01e7c8a.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

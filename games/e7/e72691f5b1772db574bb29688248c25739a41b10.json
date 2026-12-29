@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e72691f5b1772db574bb29688248c25739a41b10",
+  "md5": "b3c7938081e650d2c76a5fcd568a2036",
+  "crc32": "ebade143",
+  "size": 252635,
+  "format": "TAP",
+  "files": [
+    "Vegas Jackpot (1984)(Mastertronic).tap"
+  ],
+  "title": "Jackpot",
+  "year": "1983",
+  "publisher": "Mr. Chip Software",
+  "developer": "Shaun Southern",
+  "genres": [
+    "Gelegenheitsspiel"
+  ],
+  "players": "1",
+  "synopsis": "Die Simulation eines Geldspielautomaten: Geld einsetzen, Walzen drehen lassen und auf gewinnende Kombinationen hoffen. Wie bei echten Automaten lassen sich Walzen halten (Hold), weiterstupsen (Nudge) und erneut drehen (Respin), wenn das Spiel die Möglichkeit anbietet. Der Kontostand wird mitgeführt.\n\nVC20 ohne Speichererweiterung. Gestartet wird mit F7, bedient über die Tastatur. Das Spiel ist auch unter dem Namen „Vegas Jackpot“ bekannt, unter dem Mastertronic es vertrieb.\n\nCode: Shaun Southern",
+  "texts": {
+    "de": "Die Simulation eines Geldspielautomaten: Geld einsetzen, Walzen drehen lassen und auf gewinnende Kombinationen hoffen. Wie bei echten Automaten lassen sich Walzen halten (Hold), weiterstupsen (Nudge) und erneut drehen (Respin), wenn das Spiel die Möglichkeit anbietet. Der Kontostand wird mitgeführt.\n\nVC20 ohne Speichererweiterung. Gestartet wird mit F7, bedient über die Tastatur. Das Spiel ist auch unter dem Namen „Vegas Jackpot“ bekannt, unter dem Mastertronic es vertrieb.\n\nCode: Shaun Southern",
+    "en": "A fruit machine simulation: put in money, spin the reels and hope for a winning combination. As on real machines, reels can be held, nudged or respun when the game offers the chance. The running cash total is kept on screen.\n\nFor the unexpanded VIC-20. F7 starts the game, which is operated from the keyboard. The game is also known as “Vegas Jackpot”, the name under which Mastertronic sold it.\n\nCode: Shaun Southern"
+  },
+  "images": {
+    "ss": "images/fa/fa4e64a7d8fe3f64af87f87433687d971b2bd0a7.png",
+    "sstitle": "images/37/3715aa384ae68a537e78d0fae5dd78d8c8418780.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

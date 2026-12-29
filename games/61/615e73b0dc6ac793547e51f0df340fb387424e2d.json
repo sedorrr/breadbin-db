@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "615e73b0dc6ac793547e51f0df340fb387424e2d",
+  "md5": "dbaa1b81b20796f69d4661a93cb19bf9",
+  "crc32": "f1f1f17d",
+  "size": 3169,
+  "format": "PRG",
+  "files": [
+    "Moon Base Alpha (1982)(Rabbit).prg"
+  ],
+  "title": "Moon Base Alpha",
+  "year": "1982",
+  "publisher": "Victory Software",
+  "developer": "Bruce Robinson",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Ein Komet rast auf die Mondbasis Alpha zu, und seine Entfernung wird nach jedem Zug neu angezeigt. In diesem Textabenteuer müssen in wenigen Räumen, darunter Kontrollraum, Biolabor und Silo, die nötigen Gegenstände gefunden und richtig eingesetzt werden, um eine Rakete auf den Kometen abzufeuern. Falsches Hantieren kann die Basis sprengen oder zu einer Ansteckung mit einem Weltraumvirus führen.\n\nIn BASIC geschrieben, läuft auf dem VC20 ohne Speichererweiterung. Gesteuert wird über englische Befehle, die auf der Tastatur eingegeben werden. Victory Software fasste das Spiel auch in der Sammlung „Adventure Pack I“ zusammen; in Großbritannien wurde es später außerdem von Rabbit Software angeboten.\n\nCode: Bruce Robinson",
+  "texts": {
+    "de": "Ein Komet rast auf die Mondbasis Alpha zu, und seine Entfernung wird nach jedem Zug neu angezeigt. In diesem Textabenteuer müssen in wenigen Räumen, darunter Kontrollraum, Biolabor und Silo, die nötigen Gegenstände gefunden und richtig eingesetzt werden, um eine Rakete auf den Kometen abzufeuern. Falsches Hantieren kann die Basis sprengen oder zu einer Ansteckung mit einem Weltraumvirus führen.\n\nIn BASIC geschrieben, läuft auf dem VC20 ohne Speichererweiterung. Gesteuert wird über englische Befehle, die auf der Tastatur eingegeben werden. Victory Software fasste das Spiel auch in der Sammlung „Adventure Pack I“ zusammen; in Großbritannien wurde es später außerdem von Rabbit Software angeboten.\n\nCode: Bruce Robinson",
+    "en": "A comet is racing towards Moon Base Alpha, and its distance is updated after every move. In this text adventure the player has to find the right objects in a handful of rooms, including the control room, the bio lab and the silo, and use them correctly to fire a missile at the comet. Careless handling can blow up the base or lead to infection with a space virus.\n\nWritten in BASIC, it runs on the unexpanded VIC-20. It is played by typing English commands on the keyboard. Victory Software also included the game in the compilation “Adventure Pack I”; in Britain it was later offered by Rabbit Software as well.\n\nCode: Bruce Robinson"
+  },
+  "images": {
+    "ss": "images/d9/d94fcfe209fae2d9f49ab2d44249833e226056d1.png",
+    "sstitle": "images/17/17f34c5f7dd387b4b8451c7226354238861272c1.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

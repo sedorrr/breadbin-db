@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "7ae08def878f0397cd23fb9d1bd345740787acab",
+  "md5": "b15b0ebb0d7cb68ecc928a0318921905",
+  "crc32": "34e894f9",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Star Post (1982)(Commodore)[a][A000].crt"
+  ],
+  "title": "Star Post",
+  "year": "1982",
+  "publisher": "Commodore",
+  "developer": "Mike Wriedel, Greg Carbonaro",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Außenposten im Weltraum wird von Außerirdischen angegriffen, die in räumlicher Darstellung durch Schächte von beiden Seiten herankommen. Mit einer drehbaren Laserkanone müssen sie abgeschossen werden, bevor sie einschlagen. Die nächste Stufe erreicht nur, wer weniger als acht Treffer zulässt.\n\nErschien als 8-KByte-Steckmodul (VIC-1939) für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick. Schwierigkeit und Tempo lassen sich über mehrere Spielarten wählen, darunter „Beginner“ und „Advanced“. 1983 folgte eine Fassung für den C64.\n\nCode: Mike Wriedel · Entwurf: Greg Carbonaro",
+  "texts": {
+    "de": "Ein Außenposten im Weltraum wird von Außerirdischen angegriffen, die in räumlicher Darstellung durch Schächte von beiden Seiten herankommen. Mit einer drehbaren Laserkanone müssen sie abgeschossen werden, bevor sie einschlagen. Die nächste Stufe erreicht nur, wer weniger als acht Treffer zulässt.\n\nErschien als 8-KByte-Steckmodul (VIC-1939) für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick. Schwierigkeit und Tempo lassen sich über mehrere Spielarten wählen, darunter „Beginner“ und „Advanced“. 1983 folgte eine Fassung für den C64.\n\nCode: Mike Wriedel · Entwurf: Greg Carbonaro",
+    "en": "An outpost in space is attacked by aliens that approach through shafts from both sides, shown in perspective. They have to be shot with a rotating laser cannon before they hit. Only players who allow fewer than eight hits reach the next level.\n\nReleased as an 8 KB cartridge (VIC-1939) for the unexpanded VIC-20. Played with a joystick. Several game modes, including “Beginner” and “Advanced”, set the difficulty and speed. A version for the C64 followed in 1983.\n\nCode: Mike Wriedel · Design: Greg Carbonaro"
+  },
+  "images": {
+    "ss": "images/99/99a02ec552139c07cefdad6e11a61ce1aa081d17.png",
+    "sstitle": "images/5c/5c3570c97269f452448644250769510423e1ab65.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "19b4a399d6ddfdb861ff7ff8b350c0abc593a1f5",
+  "md5": "214c71722e02c2d85fe91e26af200e5a",
+  "crc32": "e84e2279",
+  "size": 511528,
+  "format": "TAP",
+  "files": [
+    "Envahi (1983)(Virgin)[8k].tap"
+  ],
+  "title": "Envahi",
+  "year": "1983",
+  "publisher": "Virgin Games",
+  "developer": "Jeremy Walker",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Hubschrauber verteidigt der Spieler eine Stadt und den benachbarten Stausee gegen Eindringlinge, die sich durch den Damm graben, von oben herabstoßen oder den Hubschrauber einzufangen versuchen. Ein Leben geht verloren, wenn ein Gebäude erobert wird, der Hubschrauber abstürzt oder der Damm das Land überflutet. Zu Beginn stehen drei Leben zur Verfügung.\n\nAuf Kassette für den VC20 mit mindestens 8 KByte Speichererweiterung erschienen; das Laden dauert laut Programm rund drei Minuten. Gesteuert wird mit Joystick oder Tastatur (Z links, X rechts, Semikolon hoch, Schrägstrich runter, Leertaste Feuer und Neustart).\n\nCode: Jeremy Walker",
+  "texts": {
+    "de": "Mit einem Hubschrauber verteidigt der Spieler eine Stadt und den benachbarten Stausee gegen Eindringlinge, die sich durch den Damm graben, von oben herabstoßen oder den Hubschrauber einzufangen versuchen. Ein Leben geht verloren, wenn ein Gebäude erobert wird, der Hubschrauber abstürzt oder der Damm das Land überflutet. Zu Beginn stehen drei Leben zur Verfügung.\n\nAuf Kassette für den VC20 mit mindestens 8 KByte Speichererweiterung erschienen; das Laden dauert laut Programm rund drei Minuten. Gesteuert wird mit Joystick oder Tastatur (Z links, X rechts, Semikolon hoch, Schrägstrich runter, Leertaste Feuer und Neustart).\n\nCode: Jeremy Walker",
+    "en": "Flying a helicopter, the player defends a city and the neighbouring reservoir against invaders that burrow through the dam, swoop down from above or try to capture the helicopter. A life is lost when a building is taken, the helicopter crashes or the dam floods the land. The game starts with three lives.\n\nReleased on cassette for the VIC-20 with at least 8 KB of expansion memory; according to the program, loading takes about three minutes. Controlled with joystick or keyboard (Z left, X right, semicolon up, slash down, space to fire and restart).\n\nCode: Jeremy Walker"
+  },
+  "images": {
+    "ss": "images/c7/c7063963986d301ddc9707d7f78e775b5a333730.png",
+    "sstitle": "images/d0/d0ae3a4bea9ca26c547f27d46289d49a79eb00f7.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "fc13cf442469590d61076b88aa05fd08e44a82c7",
+  "md5": "9e4bcb2838677049cbffcee01f13b91e",
+  "crc32": "eb4a09c0",
+  "size": 19877,
+  "format": "PRG",
+  "files": [
+    "vic-teroids_16k.prg"
+  ],
+  "title": "VIC-Teroids",
+  "year": "2026",
+  "publisher": "mcbert09",
+  "developer": "mcbert09",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Umsetzung des Atari-Automaten „Asteroids“ von 1979. Der Spieler dreht sein Schiff, gibt Schub und zerschießt Gesteinsbrocken in immer kleinere Teile. Zwischendurch greifen große und kleine Untertassen an. Zwei Spieler wechseln sich ab, die zehn höchsten Punktzahlen werden angezeigt.\n\nFassung 2.1 braucht 16 KByte Speichererweiterung und erkennt PAL und NTSC selbst. Die ersten Fassungen für 16 und 32 KByte sind für NTSC gedacht. Gesteuert wird mit dem Joystick oder über Tasten.",
+  "texts": {
+    "de": "Eine Umsetzung des Atari-Automaten „Asteroids“ von 1979. Der Spieler dreht sein Schiff, gibt Schub und zerschießt Gesteinsbrocken in immer kleinere Teile. Zwischendurch greifen große und kleine Untertassen an. Zwei Spieler wechseln sich ab, die zehn höchsten Punktzahlen werden angezeigt.\n\nFassung 2.1 braucht 16 KByte Speichererweiterung und erkennt PAL und NTSC selbst. Die ersten Fassungen für 16 und 32 KByte sind für NTSC gedacht. Gesteuert wird mit dem Joystick oder über Tasten.",
+    "en": "A conversion of Atari's 1979 arcade game “Asteroids”. The player turns the ship, thrusts and shoots rocks into ever smaller pieces. Large and small saucers attack from time to time. Two players take turns, and the ten highest scores are shown.\n\nVersion 2.1 needs 16 KB of memory expansion and detects PAL and NTSC itself. The first versions for 16 and 32 KB are meant for NTSC. Played with a joystick or the keyboard."
+  },
+  "images": {
+    "ss": "images/df/df2ce30fe78dfd4d6031ea8972cd95499d25beca.png",
+    "sstitle": "images/52/52f64c8e2bf345be604237bf324bbb4875c2d8b2.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ff13c4ce266a6f413e1f37704d72b81f2f55b96b",
+  "md5": "ab7c4cd71a52b74d0850d07d509ab12a",
+  "crc32": "3834224b",
+  "size": 552316,
+  "format": "TAP",
+  "files": [
+    "Astro Patrol (1983)(Synapse).tap"
+  ],
+  "title": "Astro Patrol",
+  "year": "1983",
+  "publisher": "Showcase Software",
+  "developer": "Gary H. Schroeder",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Das eigene Raumschiff lässt sich in vier Richtungen bewegen und schießt mit einem Laser nach rechts auf Angreifer, die von dort heranfliegen. Nicht nur der Spieler, auch die Aliens sammeln Punkte; am Ende zählt die Differenz. Ab 1000 Punkten beginnt die zweite Angriffswelle mit anspruchsvolleren Flugmustern.\n\nKassette für den VC20 ohne Speichererweiterung, gesteuert mit dem Joystick. Nach einer Bestleistung trägt man seine Initialen ein. Herausgegeben unter dem Synapse-Label Showcase Software; das Programm selbst nennt Synapse Software.\n\nCode: Gary H. Schroeder",
+  "texts": {
+    "de": "Das eigene Raumschiff lässt sich in vier Richtungen bewegen und schießt mit einem Laser nach rechts auf Angreifer, die von dort heranfliegen. Nicht nur der Spieler, auch die Aliens sammeln Punkte; am Ende zählt die Differenz. Ab 1000 Punkten beginnt die zweite Angriffswelle mit anspruchsvolleren Flugmustern.\n\nKassette für den VC20 ohne Speichererweiterung, gesteuert mit dem Joystick. Nach einer Bestleistung trägt man seine Initialen ein. Herausgegeben unter dem Synapse-Label Showcase Software; das Programm selbst nennt Synapse Software.\n\nCode: Gary H. Schroeder",
+    "en": "The player's spaceship moves in four directions and fires a laser to the right at attackers flying in from that side. The aliens score points as well as the player, and the difference counts at the end. At 1,000 points a second wave begins with more demanding flight patterns.\n\nCassette for the unexpanded VIC-20, played with a joystick. After a best score the player enters initials. Released under Synapse's Showcase Software label; the program itself names Synapse Software.\n\nCode: Gary H. Schroeder"
+  },
+  "images": {
+    "ss": "images/4a/4a81b615f33f3dc3e53ee6cdf675b00c1922f0e4.png",
+    "sstitle": "images/8c/8c55c3c6eefecc4b9235fa19ffd175762f731a9f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

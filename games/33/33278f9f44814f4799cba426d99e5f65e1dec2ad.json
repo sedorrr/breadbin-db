@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "33278f9f44814f4799cba426d99e5f65e1dec2ad",
+  "md5": "ef669215c516df3b5150e6ddb17ddaca",
+  "crc32": "aa3390ff",
+  "size": 336503,
+  "format": "TAP",
+  "files": [
+    "Spider Invasion (1982)(Cosmi).tap"
+  ],
+  "title": "Spider Invasion",
+  "year": "1982",
+  "publisher": "Cosmi",
+  "developer": "Jerrold Arthur",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Spinnen breiten sich in Wellen über den Bildschirm aus, und die Spielfigur muss sie alle abschießen, ohne von ihnen berührt zu werden. Die Schüsse haben nur eine kurze Reichweite nach oben oder unten. Jede neue Welle bringt mehr Spinnen, und für eine geräumte Welle gibt es einen Bonus, der umso höher ausfällt, je weniger Schüsse nötig waren.\n\nKassette für den VC20 ohne Speichererweiterung mit nachgeladenem Hauptteil, gesteuert mit dem Joystick. Es gibt drei Leben; nach Spielende beginnt F1 von vorn, F3 setzt bei der erreichten Welle fort.\n\nCode: Jerrold Arthur",
+  "texts": {
+    "de": "Spinnen breiten sich in Wellen über den Bildschirm aus, und die Spielfigur muss sie alle abschießen, ohne von ihnen berührt zu werden. Die Schüsse haben nur eine kurze Reichweite nach oben oder unten. Jede neue Welle bringt mehr Spinnen, und für eine geräumte Welle gibt es einen Bonus, der umso höher ausfällt, je weniger Schüsse nötig waren.\n\nKassette für den VC20 ohne Speichererweiterung mit nachgeladenem Hauptteil, gesteuert mit dem Joystick. Es gibt drei Leben; nach Spielende beginnt F1 von vorn, F3 setzt bei der erreichten Welle fort.\n\nCode: Jerrold Arthur",
+    "en": "Spiders spread across the screen in waves, and the player has to shoot them all without being touched. Shots have only a short range upwards or downwards. Each new wave brings more spiders, and clearing a wave earns a bonus that is higher the fewer shots were needed.\n\nCassette for the unexpanded VIC-20 with a second part loaded afterwards, played with a joystick. There are three lives; after the game is over F1 starts again and F3 continues from the wave reached.\n\nCode: Jerrold Arthur"
+  },
+  "images": {
+    "ss": "images/0e/0e3cb50151209bc75cea608d6a378e664c17ca7a.png",
+    "sstitle": "images/01/01c45e11d15a5e4e216124d10efa5baa17e6f760.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

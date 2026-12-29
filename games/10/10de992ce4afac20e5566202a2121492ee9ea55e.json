@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "10de992ce4afac20e5566202a2121492ee9ea55e",
+  "md5": "9b7673429f0083dc74648575cd725790",
+  "crc32": "ac64c90e",
+  "size": 868223,
+  "format": "TAP",
+  "files": [
+    "Krazy Kong (1983)(Anirog)[16k].tap"
+  ],
+  "title": "Krazy Kong",
+  "year": "1983",
+  "publisher": "Anirog",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Donkey-Kong-Prinzips in vier Bildern mit steigender Schwierigkeit: Der Spieler klettert über Gerüste, weicht Fässern und Feuerbällen aus, springt über Lücken und nutzt Aufzüge. Im letzten Bild werden Stützen herausgeschlagen, damit das Gerüst einstürzt.\n\nKassettenspiel für den VC20 mit 16 KByte Speichererweiterung. Gesteuert wird mit Joystick oder Tastatur; vom Bild mit der Bestenliste startet die CTRL-Taste das Spiel.",
+  "texts": {
+    "de": "Eine Umsetzung des Donkey-Kong-Prinzips in vier Bildern mit steigender Schwierigkeit: Der Spieler klettert über Gerüste, weicht Fässern und Feuerbällen aus, springt über Lücken und nutzt Aufzüge. Im letzten Bild werden Stützen herausgeschlagen, damit das Gerüst einstürzt.\n\nKassettenspiel für den VC20 mit 16 KByte Speichererweiterung. Gesteuert wird mit Joystick oder Tastatur; vom Bild mit der Bestenliste startet die CTRL-Taste das Spiel.",
+    "en": "A version of the Donkey Kong formula with four screens of rising difficulty: the player climbs scaffolding, avoids barrels and fireballs, jumps across gaps and rides lifts. On the last screen supports are knocked out to bring the structure down.\n\nCassette game for the VIC-20 with a 16 KB memory expansion. Played with a joystick or the keyboard; the CTRL key starts the game from the high score screen."
+  },
+  "images": {
+    "ss": "images/a3/a38bf4518c647be48e60d66e100d9389afe7accc.png",
+    "sstitle": "images/3e/3e1a7eeeb48df6ce6075cda1591f3100e79fb1f6.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

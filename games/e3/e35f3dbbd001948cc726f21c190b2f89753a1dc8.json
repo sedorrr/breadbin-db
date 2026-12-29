@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "e35f3dbbd001948cc726f21c190b2f89753a1dc8",
+  "md5": "ca3aa21aedd9271803c2762e88a3b0a9",
+  "crc32": "af49f519",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Serpentine (1982)(Creative)(PAL)[A000].crt"
+  ],
+  "title": "Serpentine",
+  "year": "1982",
+  "publisher": "Creative Software",
+  "developer": "Antirom Software",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "In einem Labyrinth steuert man eine blaue Schlange aus mehreren Gliedern und wird von roten Schlangen gejagt. Deren Schwanzglieder lassen sich von hinten oder von der Seite abbeißen; ist eine Gegnerin kürzer als die eigene Schlange, wird sie grün und kann auch von vorn gefressen werden. Frösche und gegnerische Eier verlängern den eigenen Körper, ein selbst gelegtes und gerettetes Ei bringt ein weiteres Leben. Mit jedem geräumten Labyrinth wird es schwieriger.\n\nErschien als Steckmodul (8 KByte) für den VC20 ohne Speichererweiterung; es gibt Fassungen für PAL und NTSC. Gesteuert wird mit dem Joystick. Umsetzung des Apple-II-Spiels in Lizenz von Broderbund.\n\nOriginal: David Snider · VC20-Fassung: Antirom Software",
+  "texts": {
+    "de": "In einem Labyrinth steuert man eine blaue Schlange aus mehreren Gliedern und wird von roten Schlangen gejagt. Deren Schwanzglieder lassen sich von hinten oder von der Seite abbeißen; ist eine Gegnerin kürzer als die eigene Schlange, wird sie grün und kann auch von vorn gefressen werden. Frösche und gegnerische Eier verlängern den eigenen Körper, ein selbst gelegtes und gerettetes Ei bringt ein weiteres Leben. Mit jedem geräumten Labyrinth wird es schwieriger.\n\nErschien als Steckmodul (8 KByte) für den VC20 ohne Speichererweiterung; es gibt Fassungen für PAL und NTSC. Gesteuert wird mit dem Joystick. Umsetzung des Apple-II-Spiels in Lizenz von Broderbund.\n\nOriginal: David Snider · VC20-Fassung: Antirom Software",
+    "en": "In a maze the player steers a blue serpent made of several segments and is hunted by red ones. Their tail segments can be bitten off from behind or from the side; once an enemy is shorter than the player's serpent it turns green and can be eaten head-on as well. Frogs and enemy eggs lengthen the player's own body, and an egg that is laid and kept safe gives an extra life. The game gets harder with every maze cleared.\n\nReleased on cartridge (8 KB) for the unexpanded VIC-20; there are versions for PAL and NTSC. Joystick control. A conversion of the Apple II game under licence from Broderbund.\n\nOriginal: David Snider · VIC-20 version: Antirom Software"
+  },
+  "images": {
+    "ss": "images/ec/ec17898bbd3b8513c01cb888a09e5818b3c18224.png",
+    "sstitle": "images/5c/5c8cdb29842ca718c7402906ac2bec2fd6d0ed65.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

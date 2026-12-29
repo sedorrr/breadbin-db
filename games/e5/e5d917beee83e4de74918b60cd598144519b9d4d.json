@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "e5d917beee83e4de74918b60cd598144519b9d4d",
+  "md5": "a35ebbc06117125b3c115e06783d2f3d",
+  "crc32": "e63bf841",
+  "size": 8235,
+  "format": "PRG",
+  "files": [
+    "Outworld (1981)(UMI).prg"
+  ],
+  "title": "Outworld",
+  "year": "1981",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "Thomas A. Giguere (Tensor Technology)",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Stadt auf einer fernen Welt liegt unter einem Schutzschild, auf den Meteoriten niedergehen. Mit einem Fadenkreuz schießt man sie ab, bevor sie einschlagen; große Brocken zerfallen dabei in kleinere. Jeder Schuss und jeder Treffer auf den Schild kostet Energie, und die Bomben der fliegenden Untertassen durchdringen ihn. Alle 10.000 Punkte bringt ein Tankschiff Nachschub, das bis zur Landung beschützt werden muss.\n\nErschien als Steckmodul (UMI 1635) für den VC20 ohne Speichererweiterung; es gibt Fassungen für PAL und NTSC. Das Fadenkreuz wird mit dem Joystick bewegt; F1 startet das Spiel, F3 wählt eine von zehn Stufen (0 bis 9), F5 beginnt auf derselben Stufe neu, P hält an.\n\nCode: Thomas A. Giguere",
+  "texts": {
+    "de": "Eine Stadt auf einer fernen Welt liegt unter einem Schutzschild, auf den Meteoriten niedergehen. Mit einem Fadenkreuz schießt man sie ab, bevor sie einschlagen; große Brocken zerfallen dabei in kleinere. Jeder Schuss und jeder Treffer auf den Schild kostet Energie, und die Bomben der fliegenden Untertassen durchdringen ihn. Alle 10.000 Punkte bringt ein Tankschiff Nachschub, das bis zur Landung beschützt werden muss.\n\nErschien als Steckmodul (UMI 1635) für den VC20 ohne Speichererweiterung; es gibt Fassungen für PAL und NTSC. Das Fadenkreuz wird mit dem Joystick bewegt; F1 startet das Spiel, F3 wählt eine von zehn Stufen (0 bis 9), F5 beginnt auf derselben Stufe neu, P hält an.\n\nCode: Thomas A. Giguere",
+    "en": "A city on a distant world lies beneath a protective shield that is being bombarded by meteorites. Using a crosshair, the player shoots them down before they strike; large rocks break up into smaller ones. Every shot and every hit on the shield uses energy, and bombs dropped by flying saucers go straight through it. Every 10,000 points a fuel ship brings new supplies and has to be protected until it has landed.\n\nReleased on cartridge (UMI 1635) for the unexpanded VIC-20; there are versions for PAL and NTSC. The crosshair is moved with the joystick; F1 starts the game, F3 selects one of ten levels (0 to 9), F5 restarts on the same level, P pauses.\n\nCode: Thomas A. Giguere"
+  },
+  "images": {
+    "ss": "images/c4/c47ee77935d8f50889ce1266c7af3a42a1a4d76c.png",
+    "sstitle": "images/a4/a475e64664f25fac3145d42bc196a7f4d9bcbe92.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

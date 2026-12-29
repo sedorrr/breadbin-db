@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3a64ed91b787e32fa56657729ff0258d790f1ed8",
+  "md5": "3445b9c42f09d8bed8fc701ceb75bfaf",
+  "crc32": "04d429c8",
+  "size": 142752,
+  "format": "TAP",
+  "files": [
+    "Super Worm (19xx)(Rabbit).tap"
+  ],
+  "title": "Super Worm",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "genres": [
+    "Action / Labyrinth",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Zwei Würmer, einer vom Spieler und einer vom Computer gelenkt, ziehen einen immer länger werdenden Schwanz hinter sich her. Ziel ist es, den Gegner so einzuengen, dass er gegen einen Schwanz, die Wand oder ein Hindernis stößt. Wer zuerst zehnmal zusammenstößt, verliert. Neben neun Stufen lassen sich Hindernisse, unterbrochene Schwänze und unsichtbare Schwänze zuschalten.\n\nLäuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette. Gesteuert wird mit der Tastatur: A dreht nach links, D nach rechts; bei unterbrochenen Schwänzen schaltet S die eigene Spur aus und ein.",
+  "texts": {
+    "de": "Zwei Würmer, einer vom Spieler und einer vom Computer gelenkt, ziehen einen immer länger werdenden Schwanz hinter sich her. Ziel ist es, den Gegner so einzuengen, dass er gegen einen Schwanz, die Wand oder ein Hindernis stößt. Wer zuerst zehnmal zusammenstößt, verliert. Neben neun Stufen lassen sich Hindernisse, unterbrochene Schwänze und unsichtbare Schwänze zuschalten.\n\nLäuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette. Gesteuert wird mit der Tastatur: A dreht nach links, D nach rechts; bei unterbrochenen Schwänzen schaltet S die eigene Spur aus und ein.",
+    "en": "Two worms, one steered by the player and one by the computer, trail tails that keep growing. The aim is to box the opponent in so that it runs into a tail, the wall or a hazard. Whoever crashes ten times first loses. Besides nine skill levels, hazards, disjointed tails and invisible tails can be switched on.\n\nRuns on an unexpanded VIC-20 and was released on cassette. Keyboard controls: A turns left, D turns right; with disjointed tails enabled, S switches your own trail off and on."
+  },
+  "images": {
+    "ss": "images/19/199399bc3148b5f0070f9ab902ebd4f4a859f726.png",
+    "sstitle": "images/55/550056f8851be669085eb6c8dfc13ab420a01a51.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

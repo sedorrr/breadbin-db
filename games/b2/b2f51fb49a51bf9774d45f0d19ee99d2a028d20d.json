@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "b2f51fb49a51bf9774d45f0d19ee99d2a028d20d",
+  "md5": "c57602b371140125afdbdc30309a4bf0",
+  "crc32": "7548ea97",
+  "size": 3569,
+  "format": "PRG",
+  "files": [
+    "Robot Riot (2000)(Denial).prg"
+  ],
+  "title": "Robot Riot",
+  "year": "2000",
+  "publisher": "Denial",
+  "developer": "Jeffrey Daniels",
+  "genres": [
+    "Shoot'em Up",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Roboter rücken Welle für Welle von oben herab. Das Geschütz am unteren Rand fährt von selbst hin und her, der Spieler bestimmt nur den Moment des Schusses. Je Welle ist die Munition begrenzt, übrige Schüsse geben Bonuspunkte. Erreicht ein Roboter den Boden, ist das Spiel vorbei. Zwischen den Wellen misst ein Reaktionstest die Zeit bis zum Knopfdruck. Am Ende wartet ein einzelner großer Gegner, der nur in kurzen Momenten verwundbar ist; danach vergibt das Spiel eine Schulnote.\n\nVC20 ohne Speichererweiterung. Es genügt eine einzige Taste oder der Feuerknopf des Joysticks. Texte englisch.\n\nCode: Jeffrey Daniels",
+  "texts": {
+    "de": "Roboter rücken Welle für Welle von oben herab. Das Geschütz am unteren Rand fährt von selbst hin und her, der Spieler bestimmt nur den Moment des Schusses. Je Welle ist die Munition begrenzt, übrige Schüsse geben Bonuspunkte. Erreicht ein Roboter den Boden, ist das Spiel vorbei. Zwischen den Wellen misst ein Reaktionstest die Zeit bis zum Knopfdruck. Am Ende wartet ein einzelner großer Gegner, der nur in kurzen Momenten verwundbar ist; danach vergibt das Spiel eine Schulnote.\n\nVC20 ohne Speichererweiterung. Es genügt eine einzige Taste oder der Feuerknopf des Joysticks. Texte englisch.\n\nCode: Jeffrey Daniels",
+    "en": "Robots advance from above, wave by wave. The gun at the bottom edge moves back and forth by itself, and the player only decides when to fire. Ammunition is limited in each wave, and leftover shots earn bonus points. If a robot reaches the ground, the game is over. Between waves a reaction test measures the time until the button is pressed. At the end a single large opponent awaits that is vulnerable only for brief moments; the game then awards a school grade.\n\nUnexpanded VIC-20. A single key or the joystick's fire button is all that is needed. Texts in English.\n\nCode: Jeffrey Daniels"
+  },
+  "images": {
+    "ss": "images/42/42b944b663618f21ff5aeb547b1b410641839212.png",
+    "sstitle": "images/29/292b0ca5fac58aa33389374e7cc776b0d96048ae.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

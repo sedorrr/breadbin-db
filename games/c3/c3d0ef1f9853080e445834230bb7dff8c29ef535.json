@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "c3d0ef1f9853080e445834230bb7dff8c29ef535",
+  "md5": "80714ad2fa2029a34ccf84bd23a47570",
+  "crc32": "003d4cf9",
+  "size": 3072,
+  "format": "PRG",
+  "files": [
+    "Shadowfax (19xx)(Mike Singleton)(File 2 of 3)[zzshadow][s].prg"
+  ],
+  "title": "Shadowfax",
+  "year": "1982",
+  "publisher": "Postern",
+  "developer": "Mike Singleton",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler ist der Zauberer Gandalf und reitet auf dem Pferd Schattenfell gegen die schwarzen Reiter Saurons an. Ihre Berührung ist tödlich: Man weicht ihnen aus und schießt möglichst viele mit Blitzen ab, die durch Loslassen des Feuerknopfs kurz vor dem Ziel gezündet werden.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit F5 (hoch), F7 (runter) und Shift (Blitz), gestartet mit der Taste S. Die Kassette enthielt auf der anderen Seite die C64-Fassung.\n\nCode: Mike Singleton",
+  "texts": {
+    "de": "Der Spieler ist der Zauberer Gandalf und reitet auf dem Pferd Schattenfell gegen die schwarzen Reiter Saurons an. Ihre Berührung ist tödlich: Man weicht ihnen aus und schießt möglichst viele mit Blitzen ab, die durch Loslassen des Feuerknopfs kurz vor dem Ziel gezündet werden.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit F5 (hoch), F7 (runter) und Shift (Blitz), gestartet mit der Taste S. Die Kassette enthielt auf der anderen Seite die C64-Fassung.\n\nCode: Mike Singleton",
+    "en": "The player is the wizard Gandalf, riding the horse Shadowfax against Sauron's black riders. Their touch is deadly: you dodge them and destroy as many as possible with thunderbolts, which are detonated by releasing fire just before impact.\n\nRuns on the unexpanded VIC-20. Played with a joystick or with F5 (up), F7 (down) and Shift (bolt), and started with the S key. The cassette carried the C64 version on the other side.\n\nCode: Mike Singleton"
+  },
+  "images": {
+    "ss": "images/86/86876570487ec7e7e95579e4e3e6454fa402718b.png",
+    "sstitle": "images/4c/4c54580a4cbe9068febf4422d2142155c23349e7.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

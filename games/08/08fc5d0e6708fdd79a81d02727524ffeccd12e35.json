@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "08fc5d0e6708fdd79a81d02727524ffeccd12e35",
+  "md5": "bddda44e60f7f8336ac4a1dfa1b8414f",
+  "crc32": "5d6592a8",
+  "size": 184707,
+  "format": "TAP",
+  "files": [
+    "Cosmiads (1983)(Bug-Byte)[a].tap"
+  ],
+  "title": "Cosmiads",
+  "year": "1983",
+  "publisher": "Bug-Byte",
+  "developer": "S. Munnery",
+  "genres": [
+    "Shoot'em Up",
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Ein Weltraum-Schießspiel in der Art von Galaxian: Außerirdische stürzen auf das Schiff des Spielers am unteren Rand herab. Kurz vor dem Boden werden sie weiß und ziehen seitwärts. Farbige Angreifer bringen 10 Punkte, weiße 100, nach 4000 Punkten gibt es ein Bonusleben.\n\nFür den VC20 ohne Speichererweiterung, auf Kassette. Gesteuert wird mit dem Joystick oder mit den Tasten C, B und M, gestartet mit der Taste *. Der Höchststand wird mit dem Namen des Spielers festgehalten.\n\nCode: S. Munnery",
+  "texts": {
+    "de": "Ein Weltraum-Schießspiel in der Art von Galaxian: Außerirdische stürzen auf das Schiff des Spielers am unteren Rand herab. Kurz vor dem Boden werden sie weiß und ziehen seitwärts. Farbige Angreifer bringen 10 Punkte, weiße 100, nach 4000 Punkten gibt es ein Bonusleben.\n\nFür den VC20 ohne Speichererweiterung, auf Kassette. Gesteuert wird mit dem Joystick oder mit den Tasten C, B und M, gestartet mit der Taste *. Der Höchststand wird mit dem Namen des Spielers festgehalten.\n\nCode: S. Munnery",
+    "en": "A space shooter in the style of Galaxian: aliens drop down on the player's ship at the bottom of the screen. Close to the ground they turn white and move sideways. Coloured attackers are worth 10 points, white ones 100, and a bonus life is awarded after 4,000 points.\n\nFor the unexpanded VIC-20, on cassette. Played with a joystick or the C, B and M keys, started with the * key. The high score is kept along with the player's name.\n\nCode: S. Munnery"
+  },
+  "images": {
+    "ss": "images/94/94ebdd043a84c29b3e7d96a3da43fe19f95f7061.png",
+    "sstitle": "images/01/0136e5a1f749f302fffb45b295669ad78af8fb41.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

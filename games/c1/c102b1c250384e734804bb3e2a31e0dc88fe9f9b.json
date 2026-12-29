@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "c102b1c250384e734804bb3e2a31e0dc88fe9f9b",
+  "md5": "bfdb91e2bf0c8bde15cd933cb3f3fb8a",
+  "crc32": "1360a263",
+  "size": 488042,
+  "format": "TAP",
+  "files": [
+    "Dodo Lair (1984)(Software Projects).tap"
+  ],
+  "title": "Dodo Lair",
+  "year": "1984",
+  "publisher": "Software Projects",
+  "developer": "Pete Bradley",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein schnell feuernder Gleiter, der sich nur auf und ab bewegt, stellt sich Schwärmen waagerecht anfliegender Gegner mit Namen wie Henpeks, Mults oder Wallys. Entkommt ein B.B. bis zum rechten Bildrand, ist die Runde verloren; oft verstecken sich diese Gegner zwischen anderen. Nach jeder der neun Wellen wartet der Dodo, der hüpfend Eier abwirft und zwölfmal getroffen werden muss.\n\nDas Spiel läuft ohne Speichererweiterung auf PAL-Geräten. Neben der Kanone steht ein Schutzschild zur Verfügung, mit dem sich dichte Gegnergruppen durchbrechen lassen. Das Titelbild trägt das Datum 10. März 1984.\n\nCode: Pete Bradley",
+  "texts": {
+    "de": "Ein schnell feuernder Gleiter, der sich nur auf und ab bewegt, stellt sich Schwärmen waagerecht anfliegender Gegner mit Namen wie Henpeks, Mults oder Wallys. Entkommt ein B.B. bis zum rechten Bildrand, ist die Runde verloren; oft verstecken sich diese Gegner zwischen anderen. Nach jeder der neun Wellen wartet der Dodo, der hüpfend Eier abwirft und zwölfmal getroffen werden muss.\n\nDas Spiel läuft ohne Speichererweiterung auf PAL-Geräten. Neben der Kanone steht ein Schutzschild zur Verfügung, mit dem sich dichte Gegnergruppen durchbrechen lassen. Das Titelbild trägt das Datum 10. März 1984.\n\nCode: Pete Bradley",
+    "en": "A rapid-firing craft that moves only up and down faces swarms of enemies flying in horizontally, with names such as Henpeks, Mults and Wallys. If a B.B. gets through to the right edge of the screen, the run is lost; these enemies often hide among the others. After each of the nine waves the Dodo awaits, hopping and dropping eggs, and it has to be hit twelve times.\n\nThe game runs without a memory expansion on PAL machines. Besides the gun there is a shield for breaking through dense groups of enemies. The title screen carries the date 10 March 1984.\n\nCode: Pete Bradley"
+  },
+  "images": {
+    "ss": "images/f7/f72899346ae2565b8cf5919cd7e3e3668fe081ac.png",
+    "sstitle": "images/cf/cf687739dbe1848d27403e551a96e98124b835d3.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

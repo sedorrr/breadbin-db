@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d4acc3183824280db4f164ba5f8a6c442e4f6632",
+  "md5": "b11dfc0a77792687f44fa1b7a122f285",
+  "crc32": "b37fc8a1",
+  "size": 535266,
+  "format": "TAP",
+  "files": [
+    "Raid on Isram (1983)(HES).tap"
+  ],
+  "title": "Raid on Isram",
+  "year": "1982",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "R.W. Stevens",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Ein seitwärts scrollendes Ballerspiel nach dem Vorbild von Scramble. Das eigene Schiff überfliegt eine fremde Landschaft, weicht Raketen aus oder schießt sie ab und durchquert Höhlen mit Spinnen und Tropfsteinen. Treffer auf die Tanks am Boden bringen Treibstoff. Am Ende führt der Flug über eine Stadt zurück zur Basis.\n\nFür den VC20 ohne Speichererweiterung. Ein Feuerknopf löst Bordkanone und Bomben gemeinsam aus. HES veröffentlichte das Spiel in Lizenz von Rabbit Software; bei Rabbit hieß es Skramble.\n\nCode: R.W. Stevens",
+  "texts": {
+    "de": "Ein seitwärts scrollendes Ballerspiel nach dem Vorbild von Scramble. Das eigene Schiff überfliegt eine fremde Landschaft, weicht Raketen aus oder schießt sie ab und durchquert Höhlen mit Spinnen und Tropfsteinen. Treffer auf die Tanks am Boden bringen Treibstoff. Am Ende führt der Flug über eine Stadt zurück zur Basis.\n\nFür den VC20 ohne Speichererweiterung. Ein Feuerknopf löst Bordkanone und Bomben gemeinsam aus. HES veröffentlichte das Spiel in Lizenz von Rabbit Software; bei Rabbit hieß es Skramble.\n\nCode: R.W. Stevens",
+    "en": "A side-scrolling shooter modelled on Scramble. The player's ship flies over an alien landscape, dodges or shoots down rockets and passes through caverns with spiders and stalactites. Hitting the tanks on the ground provides fuel. In the end the flight leads over a city back to base.\n\nFor the unexpanded VIC-20. One fire button triggers both the gun and the bombs. HES published the game under licence from Rabbit Software, whose release was called Skramble.\n\nCode: R.W. Stevens"
+  },
+  "images": {
+    "ss": "images/85/8576fb957337ddbe16bc6ae5d8e27f60eb76b4df.png",
+    "sstitle": "images/37/376067b4152eaad9e132998cc232db1a8aa4d65c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

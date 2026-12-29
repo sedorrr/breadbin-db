@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "5fa5668798316850e6758317aa4d7fde5a77dd72",
+  "md5": "615ed0e01cd69255091046ef1d203147",
+  "crc32": "31a687ae",
+  "size": 279970,
+  "format": "TAP",
+  "files": [
+    "Dam Bomber (1982)(HES).tap"
+  ],
+  "title": "Dam Bomber",
+  "year": "1982",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Gunter Koch",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Flugzeug überquert von rechts nach links einen Stausee und wirft Bomben auf die Staumauer. Punkte gibt es erst, wenn ein Mauerabschnitt aus zwei Steinen ganz herausgebrochen ist. Ein Geschütz auf dem Damm schießt zurück. Bricht die Mauer, läuft das Wasser aus, und der nächste Damm ist an der Reihe. Mit vier Flugzeugen sind so viele Dämme wie möglich zu zerstören.\n\nIn BASIC auf Kassette für den VC20 ohne Speichererweiterung. Der Joystick steuert das Flugzeug nach oben und unten, der Feuerknopf wirft eine Bombe ab.",
+  "texts": {
+    "de": "Ein Flugzeug überquert von rechts nach links einen Stausee und wirft Bomben auf die Staumauer. Punkte gibt es erst, wenn ein Mauerabschnitt aus zwei Steinen ganz herausgebrochen ist. Ein Geschütz auf dem Damm schießt zurück. Bricht die Mauer, läuft das Wasser aus, und der nächste Damm ist an der Reihe. Mit vier Flugzeugen sind so viele Dämme wie möglich zu zerstören.\n\nIn BASIC auf Kassette für den VC20 ohne Speichererweiterung. Der Joystick steuert das Flugzeug nach oben und unten, der Feuerknopf wirft eine Bombe ab.",
+    "en": "An aeroplane crosses a reservoir from right to left and drops bombs on the dam. Points are only scored once a section of two bricks has been knocked out completely. A gun on the dam shoots back. When the wall breaks the water runs out and it is on to the next dam. With four aeroplanes, the aim is to destroy as many dams as possible.\n\nWritten in BASIC on cassette for the unexpanded VIC-20. The joystick steers the aeroplane up and down, the fire button drops a bomb."
+  },
+  "images": {
+    "ss": "images/06/06dbfaf2cb99dc96d5925be500becea48ebfd791.png",
+    "sstitle": "images/c5/c53542dce586073fd4fbb90752859e1b8b8093f8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

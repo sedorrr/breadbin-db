@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "099264d056610864901b2708bab385c93d54d5da",
+  "md5": "b8a4fdad7207bc82bc655c18ba946c3a",
+  "crc32": "cffb4e0e",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Spike's Peak (1983)(Xonox)(NTSC)[a][A000].crt"
+  ],
+  "title": "Spike's Peak",
+  "year": "1983",
+  "publisher": "Xonox",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Bergsteiger Spike will den Gipfel eines hohen Berges erreichen. Vom Fuß des Berges geht es zunächst auf einem Zickzackweg nach oben, auf dem ihm ein Bär begegnet; in Höhlen kann er sich verstecken. Weiter oben folgen andere Abschnitte mit eigenen Gefahren. Drei Fähnchen zeigen die verbliebenen Leben.\n\nSteckmodul mit 8 KByte für den VC20 ohne Speichererweiterung, NTSC, gesteuert mit dem Joystick. Eine Melodie eröffnet das Spiel. Xonox veröffentlichte es auch für Atari 2600 und C64.",
+  "texts": {
+    "de": "Bergsteiger Spike will den Gipfel eines hohen Berges erreichen. Vom Fuß des Berges geht es zunächst auf einem Zickzackweg nach oben, auf dem ihm ein Bär begegnet; in Höhlen kann er sich verstecken. Weiter oben folgen andere Abschnitte mit eigenen Gefahren. Drei Fähnchen zeigen die verbliebenen Leben.\n\nSteckmodul mit 8 KByte für den VC20 ohne Speichererweiterung, NTSC, gesteuert mit dem Joystick. Eine Melodie eröffnet das Spiel. Xonox veröffentlichte es auch für Atari 2600 und C64.",
+    "en": "Mountaineer Spike wants to reach the summit of a high mountain. From the foot of the mountain the way first leads up a zigzag path, where he meets a bear; caves offer a place to hide. Further up there are other sections with dangers of their own. Three small flags show the remaining lives.\n\n8 KB cartridge for the unexpanded VIC-20, NTSC, controlled with a joystick. A tune opens the game. Xonox also released it for the Atari 2600 and C64."
+  },
+  "images": {
+    "ss": "images/e4/e44b0f3ff78545c488b540b7490b499e4d7697b9.png",
+    "sstitle": "images/67/6710b133f74f494f196f949930a79dff72ef7357.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

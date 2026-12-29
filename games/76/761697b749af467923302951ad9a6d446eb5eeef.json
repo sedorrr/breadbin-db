@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "761697b749af467923302951ad9a6d446eb5eeef",
+  "md5": "eba9f284cbb9c791808c7b6099a1fcd6",
+  "crc32": "2e16b327",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "uridium_v107.d64"
+  ],
+  "title": "Uridium",
+  "year": "2026",
+  "publisher": "Victragic",
+  "developer": "Victragic",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des C64-Spiels von Andrew Braybrook (Hewson, 1986). Mit einem kleinen Jäger fliegt der Spieler in beide Richtungen über riesige Raumschiffe, zerstört Aufbauten und Gegner und weicht Mauern und Minen aus. Danach landet er und das Schiff zerfällt. Alle 15 Schiffe des Vorbilds sind enthalten.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung. Im Menü stellt man PAL oder NTSC ein, auf Wunsch auch unbegrenzte Leben und Landen zu jeder Zeit. Gesteuert wird mit dem Joystick oder belegbaren Tasten.",
+  "texts": {
+    "de": "Eine Umsetzung des C64-Spiels von Andrew Braybrook (Hewson, 1986). Mit einem kleinen Jäger fliegt der Spieler in beide Richtungen über riesige Raumschiffe, zerstört Aufbauten und Gegner und weicht Mauern und Minen aus. Danach landet er und das Schiff zerfällt. Alle 15 Schiffe des Vorbilds sind enthalten.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung. Im Menü stellt man PAL oder NTSC ein, auf Wunsch auch unbegrenzte Leben und Landen zu jeder Zeit. Gesteuert wird mit dem Joystick oder belegbaren Tasten.",
+    "en": "A conversion of the C64 game by Andrew Braybrook (Hewson, 1986). In a small fighter the player flies in both directions over huge spaceships, destroys surface targets and enemies and avoids walls and mines. After that comes the landing, and the ship breaks up. All 15 ships of the original are included.\n\nDisk for the VIC-20 with 35 KB expansion. The menu selects PAL or NTSC and, if wanted, unlimited lives and landing at any time. Played with a joystick or definable keys."
+  },
+  "images": {
+    "ss": "images/02/022a0836ea654285f63001eb352662023e575a37.png",
+    "sstitle": "images/f8/f8e0a9304c749c87cee4ca17187415ab7923238f.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

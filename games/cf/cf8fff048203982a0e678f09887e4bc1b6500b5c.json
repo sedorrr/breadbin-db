@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "cf8fff048203982a0e678f09887e4bc1b6500b5c",
+  "md5": "145bd457e18084886be741abd7655e18",
+  "crc32": "8dec1094",
+  "size": 310420,
+  "format": "TAP",
+  "files": [
+    "R.I.P. (1984)(Mastertronic).tap"
+  ],
+  "title": "R.I.P.",
+  "year": "1984",
+  "publisher": "Mastertronic",
+  "developer": "Mark Srebalius",
+  "genres": [
+    "Action / Labyrinth",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Im Auftrag des Königs sucht man in den Krypten der Finsternis nach zwanzig Kelchen der Wahrheit. Jeder der rund zwanzig Räume ist voller Kreaturen, denen man ausweicht oder die man abschießt; sie schießen zurück und treffen sich dabei auch gegenseitig. Startort, Lage der Kelche und Angriffsmuster ändern sich von Spiel zu Spiel.\n\nErschien auf Kassette für den VC20 ohne Speichererweiterung, für PAL. Ein Vorprogramm richtet die Grafik ein und fragt, ob mit Joystick oder Tastatur gespielt wird; die Tasten sind frei wählbar. Während des Spiels erklingt ein Ausschnitt aus Chopins Trauermarsch.\n\nCode: Mark Srebalius",
+  "texts": {
+    "de": "Im Auftrag des Königs sucht man in den Krypten der Finsternis nach zwanzig Kelchen der Wahrheit. Jeder der rund zwanzig Räume ist voller Kreaturen, denen man ausweicht oder die man abschießt; sie schießen zurück und treffen sich dabei auch gegenseitig. Startort, Lage der Kelche und Angriffsmuster ändern sich von Spiel zu Spiel.\n\nErschien auf Kassette für den VC20 ohne Speichererweiterung, für PAL. Ein Vorprogramm richtet die Grafik ein und fragt, ob mit Joystick oder Tastatur gespielt wird; die Tasten sind frei wählbar. Während des Spiels erklingt ein Ausschnitt aus Chopins Trauermarsch.\n\nCode: Mark Srebalius",
+    "en": "On the king's orders the player searches the Crypts of Darkness for twenty Chalices of Truth. Each of the twenty or so rooms is full of creatures to be avoided or shot; they fire back and sometimes hit each other. The starting point, the position of the chalices and the attack patterns change from game to game.\n\nReleased on cassette for the unexpanded VIC-20, for PAL. A loader sets up the graphics and asks whether to use the joystick or the keyboard; the keys can be redefined. An excerpt from Chopin's Funeral March plays during the game.\n\nCode: Mark Srebalius"
+  },
+  "images": {
+    "ss": "images/76/7650b09d00230ac526de0f6ee613b4b6ca66be29.png",
+    "sstitle": "images/62/62a95be58702216bc390c9d54dc486403ecb7e75.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

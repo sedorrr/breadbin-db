@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2716a0250faf4929abb907a05a530b319fa77ee9",
+  "md5": "5675cf97b8fc71d124cc66847b4b2df0",
+  "crc32": "a97091bd",
+  "size": 3537,
+  "format": "PRG",
+  "files": [
+    "Zombie Yard (2006)(Denial).prg"
+  ],
+  "title": "Zombie Yard",
+  "year": "2006",
+  "publisher": "Denial",
+  "developer": "Jeffrey Daniels",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Nachts steigen auf dem Friedhof acht Zombies aus der Erde und wanken auf den Spieler zu. Wer von einem laufenden Zombie erwischt wird, hat verloren; bleibt einer stehen, lässt er sich durch Berühren wieder unter die Erde bringen. Stehen zu lange Zombies herum, füllt sich eine Anzeige am Rand, und der Geist des Friedhofs kommt frei. Sind alle acht erledigt, folgt die nächste, schwierigere Nacht.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick. Aus dem Spiel ging später „Ghost“ (2007) hervor.",
+  "texts": {
+    "de": "Nachts steigen auf dem Friedhof acht Zombies aus der Erde und wanken auf den Spieler zu. Wer von einem laufenden Zombie erwischt wird, hat verloren; bleibt einer stehen, lässt er sich durch Berühren wieder unter die Erde bringen. Stehen zu lange Zombies herum, füllt sich eine Anzeige am Rand, und der Geist des Friedhofs kommt frei. Sind alle acht erledigt, folgt die nächste, schwierigere Nacht.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick. Aus dem Spiel ging später „Ghost“ (2007) hervor.",
+    "en": "At night eight zombies rise from the graveyard and shamble towards the player. Being caught by a walking zombie means defeat, but one that has stopped can be put back in the ground by touching it. If zombies are left standing for too long, a gauge at the edge fills up and the ghost of the graveyard breaks free. Once all eight are dealt with, the next and harder night begins.\n\nWritten in BASIC for the unexpanded VIC-20. Played with a joystick. The game later evolved into “Ghost” (2007)."
+  },
+  "images": {
+    "ss": "images/79/797fa040d4ace0cc6bbe8a10a92c1b9e8aed74c0.png",
+    "sstitle": "images/99/99f2c2ba10490c8ad0b303ec7b9b1fd9634e3e76.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

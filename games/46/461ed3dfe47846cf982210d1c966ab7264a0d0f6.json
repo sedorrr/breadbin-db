@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "461ed3dfe47846cf982210d1c966ab7264a0d0f6",
+  "md5": "5e475df2c885e0d9d441c3eae1a5a4be",
+  "crc32": "559287a4",
+  "size": 9662,
+  "format": "PRG",
+  "files": [
+    "Perils of Willy (1984)(Software Projects).prg"
+  ],
+  "title": "The Perils of Willy",
+  "year": "1984",
+  "publisher": "Software Projects",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Miner Willy, bekannt aus „Manic Miner“, hat die Musik entdeckt und sammelt auf jedem Bild alle Noten ein. Hunde, Vögel, Dampfloks und Ballons sind tödlich und werden meist übersprungen. Manche Böden sind Förderbänder, andere zerbröseln unter den Füßen. Die Zeit ist begrenzt, ein Rest bringt Bonuspunkte; mit der letzten Note ist das Bild geschafft.\n\nTeil der Miner-Willy-Reihe, der nur für den VC20 erschien. Kassettenspiel für 16 KB Speichererweiterung und PAL. Gesteuert wird mit dem Joystick oder mit A, D und der Leertaste zum Springen; F1 hält das Spiel an.",
+  "texts": {
+    "de": "Miner Willy, bekannt aus „Manic Miner“, hat die Musik entdeckt und sammelt auf jedem Bild alle Noten ein. Hunde, Vögel, Dampfloks und Ballons sind tödlich und werden meist übersprungen. Manche Böden sind Förderbänder, andere zerbröseln unter den Füßen. Die Zeit ist begrenzt, ein Rest bringt Bonuspunkte; mit der letzten Note ist das Bild geschafft.\n\nTeil der Miner-Willy-Reihe, der nur für den VC20 erschien. Kassettenspiel für 16 KB Speichererweiterung und PAL. Gesteuert wird mit dem Joystick oder mit A, D und der Leertaste zum Springen; F1 hält das Spiel an.",
+    "en": "Miner Willy, known from “Manic Miner”, has discovered music and has to collect all the notes on each screen. Dogs, birds, steam trains and balloons are deadly and mostly have to be jumped. Some floors are conveyor belts, others crumble underfoot. Time is limited, with a bonus for any left over, and picking up the last note completes the screen.\n\nAn entry in the Miner Willy series that was released only for the VIC-20. It is a cassette game requiring a 16 KB memory expansion and a PAL machine. Controls are a joystick or A, D and the space bar to jump; F1 pauses the game."
+  },
+  "images": {
+    "ss": "images/d2/d2b6b402a14804daf029848e0d771218aa8e8b28.png",
+    "sstitle": "images/db/db4513b5e9c5629d5432eb522ae8669ed2e6496f.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

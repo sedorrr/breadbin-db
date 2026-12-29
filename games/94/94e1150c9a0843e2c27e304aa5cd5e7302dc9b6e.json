@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "94e1150c9a0843e2c27e304aa5cd5e7302dc9b6e",
+  "md5": "543bf6b089123e28dabb7d221dec08fd",
+  "crc32": "5fa1056c",
+  "size": 2857,
+  "format": "PRG",
+  "files": [
+    "Santa (1982)(Anirog).prg"
+  ],
+  "title": "Santa",
+  "year": "1982",
+  "publisher": "Anirog",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Weihnachtsmann fliegt mit seinem Schlitten über eine Häuserzeile und kann nicht mehr gut einschätzen, wann er die Pakete loslassen muss. Der Spieler wirft sie im richtigen Moment ab, damit sie in den Schornsteinen landen. In zwei Minuten sollen so viele Pakete wie möglich ankommen.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung. Abgeworfen wird mit der Leertaste; vor dem Start wählt man zwischen zwei Schwierigkeitsstufen.",
+  "texts": {
+    "de": "Der Weihnachtsmann fliegt mit seinem Schlitten über eine Häuserzeile und kann nicht mehr gut einschätzen, wann er die Pakete loslassen muss. Der Spieler wirft sie im richtigen Moment ab, damit sie in den Schornsteinen landen. In zwei Minuten sollen so viele Pakete wie möglich ankommen.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung. Abgeworfen wird mit der Leertaste; vor dem Start wählt man zwischen zwei Schwierigkeitsstufen.",
+    "en": "Santa flies his sleigh over a row of houses and can no longer judge when to let go of the parcels. The player drops them at the right moment so that they land in the chimneys. The aim is to deliver as many parcels as possible within two minutes.\n\nBASIC program for the unexpanded VIC-20. Parcels are dropped with the space bar; before the start there is a choice of two skill levels."
+  },
+  "images": {
+    "ss": "images/de/de4e59ee9c14bf3a3178a3fa4cc7a4ac78e8b7a0.png",
+    "sstitle": "images/4a/4a9a8db668ac2a503e8642a4445314fcfb80c26c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

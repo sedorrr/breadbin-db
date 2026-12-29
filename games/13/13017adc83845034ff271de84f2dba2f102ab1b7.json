@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "13017adc83845034ff271de84f2dba2f102ab1b7",
+  "md5": "c3ded1ef1097e673d5965ef39f7c2bf6",
+  "crc32": "fddacf6c",
+  "size": 15702,
+  "format": "PRG",
+  "files": [
+    "Starquest (1982)(Pixel)[16k].prg"
+  ],
+  "title": "Starquest",
+  "year": "1982",
+  "publisher": "Pixel Productions",
+  "developer": "Pixel Productions",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Mit dem Raumschiff Starquest sucht der Spieler nach Planeten, die sich besiedeln lassen. Er wählt auf der Sternkarte ein Ziel, springt per Hyperantrieb dorthin und lässt die Planeten des Systems abtasten. Unterwegs drohen Supernovae und ein schwarzes Loch; das Landeboot muss Meteoritenstürmen und Angreifern ausweichen. Am Ende listet das Logbuch besuchte Systeme, beanspruchte Planeten und verlorene Landeboote auf.\n\nIn BASIC geschriebenes Kassettenspiel für den VC20 mit 16 KByte Speichererweiterung. Gespielt wird mit der Tastatur: Die Cursortasten bewegen das Zielkreuz, H löst den Sprung aus, weitere Befehle werden am Bildschirm angezeigt. Das Spiel erschien auch zusammen mit „Encounter“ auf einer Kassette und wurde außerdem für ZX81 und Spectrum angeboten.",
+  "texts": {
+    "de": "Mit dem Raumschiff Starquest sucht der Spieler nach Planeten, die sich besiedeln lassen. Er wählt auf der Sternkarte ein Ziel, springt per Hyperantrieb dorthin und lässt die Planeten des Systems abtasten. Unterwegs drohen Supernovae und ein schwarzes Loch; das Landeboot muss Meteoritenstürmen und Angreifern ausweichen. Am Ende listet das Logbuch besuchte Systeme, beanspruchte Planeten und verlorene Landeboote auf.\n\nIn BASIC geschriebenes Kassettenspiel für den VC20 mit 16 KByte Speichererweiterung. Gespielt wird mit der Tastatur: Die Cursortasten bewegen das Zielkreuz, H löst den Sprung aus, weitere Befehle werden am Bildschirm angezeigt. Das Spiel erschien auch zusammen mit „Encounter“ auf einer Kassette und wurde außerdem für ZX81 und Spectrum angeboten.",
+    "en": "Aboard the starship Starquest the player searches for planets that can be settled. A target is chosen on the star map, the hyperdrive makes the jump, and the planets of the system are scanned. Supernovae and a black hole are among the dangers on the way, while the shuttlecraft has to dodge meteorite storms and attackers. At the end the star log lists systems visited, planets claimed and shuttles lost.\n\nA cassette game written in BASIC for the VIC-20 with a 16 KB memory expansion. It is played with the keyboard: the cursor keys move the target cross, H triggers the jump, and further commands are shown on screen. The game was also released on one cassette with “Encounter” and was offered for the ZX81 and Spectrum as well."
+  },
+  "images": {
+    "ss": "images/fe/fe66a8a0fc7c3d40101deb37c25276f23fa3c6f2.png",
+    "sstitle": "images/89/89539dd9a6a4d16c22fa793bba0cff01fa99d2a6.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

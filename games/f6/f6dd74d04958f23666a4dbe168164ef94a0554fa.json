@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f6dd74d04958f23666a4dbe168164ef94a0554fa",
+  "md5": "ec140455d0a76f7f5c877854824f6988",
+  "crc32": "0cb344c8",
+  "size": 622308,
+  "format": "TAP",
+  "files": [
+    "Ricochet (1982)(Epyx)[8k].tap"
+  ],
+  "title": "Ricochet",
+  "year": "1982",
+  "publisher": "Epyx",
+  "developer": "Jim Connelley",
+  "genres": [
+    "Strategie",
+    "Brettspiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein abstraktes Strategiespiel, in dem beide Seiten von ihren Abschussrampen Kugeln auf die Tore des Gegners schießen. Die Kugeln prallen an Hindernissen auf dem Feld ab, sodass Treffer über Bande geplant werden müssen; eigene Steine können die Tore abschirmen. In jedem Zug entscheidet man, ob man eine Position verändert oder schießt. Fünf Spielvarianten und eine Wertungszahl für Spielende gehören dazu.\n\nKassette für den VC20 mit 8 KByte Speichererweiterung; das Laden dauert laut Ladebildschirm fünf Minuten. Gespielt wird zu zweit oder gegen den Computer mit vier Spielstärken, außerdem sind Zugreihenfolge und Ballgeschwindigkeit wählbar. Das Programm nennt Automated Simulations, das Spiel erschien unter der Marke Epyx.\n\nCode: Jim Connelley",
+  "texts": {
+    "de": "Ein abstraktes Strategiespiel, in dem beide Seiten von ihren Abschussrampen Kugeln auf die Tore des Gegners schießen. Die Kugeln prallen an Hindernissen auf dem Feld ab, sodass Treffer über Bande geplant werden müssen; eigene Steine können die Tore abschirmen. In jedem Zug entscheidet man, ob man eine Position verändert oder schießt. Fünf Spielvarianten und eine Wertungszahl für Spielende gehören dazu.\n\nKassette für den VC20 mit 8 KByte Speichererweiterung; das Laden dauert laut Ladebildschirm fünf Minuten. Gespielt wird zu zweit oder gegen den Computer mit vier Spielstärken, außerdem sind Zugreihenfolge und Ballgeschwindigkeit wählbar. Das Programm nennt Automated Simulations, das Spiel erschien unter der Marke Epyx.\n\nCode: Jim Connelley",
+    "en": "An abstract strategy game in which both sides fire balls from their launchers at the opponent's goals. The balls bounce off obstacles on the board, so scoring shots have to be planned as bank shots, and pieces can shield one's own goals. On each turn the player decides whether to change position or to shoot. There are five game variants and a player rating.\n\nCassette for the VIC-20 with an 8 KB memory expansion; according to the loading screen, loading takes five minutes. Play against another person or against the computer at four strengths, with a choice of who moves first and of ball speed. The program names Automated Simulations; the game was released under the Epyx brand.\n\nCode: Jim Connelley"
+  },
+  "images": {
+    "ss": "images/5b/5b43d52655b8302c587e5211064ab93073c455b0.png",
+    "sstitle": "images/ba/babfbaf2682d59397f86353db11d59b687721a93.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

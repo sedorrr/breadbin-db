@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "7de94409cf801dc31e8afc36b085606c17df7581",
+  "md5": "cb50d100b6f79227abf91db8059221a5",
+  "crc32": "ac1be24e",
+  "size": 10514,
+  "format": "PRG",
+  "files": [
+    "Pit, The (1984)(Interceptor)[8k].prg"
+  ],
+  "title": "The Pit",
+  "year": "1984",
+  "publisher": "Interceptor Micros",
+  "developer": "Lee Braine",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Vom Raumschiff aus gräbt man sich durch das Erdreich bis zur untersten Grube, holt dort mindestens einen großen Edelstein und kehrt über einen beweglichen Boden zum Schiff zurück. In den Gängen lauern zwei Roboter, untergrabene Felsbrocken stürzen herab, und beim Einsammeln fallen Hämmer von oben. Ein Panzer schießt sich derweil zum Schiff durch: Kommt er an, bevor man zurück ist, startet es ohne die Spielfigur. Je nach Zahl der geborgenen Steine gibt es 1.000, 2.000 oder 3.000 Bonuspunkte.\n\nDas Kassettenspiel benötigt eine Speichererweiterung mit 8 KByte und ist für PAL-Geräte ausgelegt. Gesteuert wird mit dem Joystick oder den Tasten O (links), P (rechts), E (hoch) und D (runter). Eine Anleitung ist eingebaut, die erreichte Stufe steht in einem Feld im Hang.\n\nCode: Lee Braine",
+  "texts": {
+    "de": "Vom Raumschiff aus gräbt man sich durch das Erdreich bis zur untersten Grube, holt dort mindestens einen großen Edelstein und kehrt über einen beweglichen Boden zum Schiff zurück. In den Gängen lauern zwei Roboter, untergrabene Felsbrocken stürzen herab, und beim Einsammeln fallen Hämmer von oben. Ein Panzer schießt sich derweil zum Schiff durch: Kommt er an, bevor man zurück ist, startet es ohne die Spielfigur. Je nach Zahl der geborgenen Steine gibt es 1.000, 2.000 oder 3.000 Bonuspunkte.\n\nDas Kassettenspiel benötigt eine Speichererweiterung mit 8 KByte und ist für PAL-Geräte ausgelegt. Gesteuert wird mit dem Joystick oder den Tasten O (links), P (rechts), E (hoch) und D (runter). Eine Anleitung ist eingebaut, die erreichte Stufe steht in einem Feld im Hang.\n\nCode: Lee Braine",
+    "en": "Starting from a spaceship, you dig through the ground to the lowest pit, take at least one large jewel and return to the ship across a moving floor. Two robots roam the tunnels, boulders fall when undermined, and hammers drop while you collect the jewels. Meanwhile a tank is blasting its way towards the ship: if it gets through before you are back, the ship leaves without you. Depending on how many jewels you bring back, the bonus is 1,000, 2,000 or 3,000 points.\n\nThe cassette game requires an 8 KB memory expansion and is designed for PAL machines. It is controlled with a joystick or the keys O (left), P (right), E (up) and D (down). Instructions are built in, and the level reached is shown in a box on the hillside.\n\nCode: Lee Braine"
+  },
+  "images": {
+    "ss": "images/77/777f1e11395e9e4c3e8014aa87be0e8ce775bab0.png",
+    "sstitle": "images/d2/d22da2720a59430cf26c0908c551b622961c4d6d.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

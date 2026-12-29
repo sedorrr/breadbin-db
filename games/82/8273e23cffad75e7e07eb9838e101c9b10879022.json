@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "8273e23cffad75e7e07eb9838e101c9b10879022",
+  "md5": "76857c2cd1deaac958201df551b75227",
+  "crc32": "82fadfed",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "ringside.d64"
+  ],
+  "title": "Ringside Boxing",
+  "year": "2026",
+  "publisher": "System IIII Software",
+  "developer": "Ghislain de Blois",
+  "genres": [
+    "Sport",
+    "Simulation"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Boxsimulation, in der der Spieler nicht selbst schlägt, sondern als Betreuer in der Ecke die Taktik vorgibt. Zur Wahl stehen 300 bewertete Boxerinnen und Boxer aus verschiedenen Zeiten, dazu 20 eigene. Das Programm berechnet Treffer, Niederschläge, Verletzungen und Fouls, lässt Kommentatoren den Kampf schildern und am Ende drei Punktrichter werten. Beide Ecken können von Menschen oder vom Rechner geführt werden. Grundlage ist das gleichnamige C64-Spiel des Autors von 1998.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gewählt wird mit Cursortasten und Return; Leertaste beschleunigt den Kampf, F1 zeigt die Statistik, F7 bricht ab.",
+  "texts": {
+    "de": "Eine Boxsimulation, in der der Spieler nicht selbst schlägt, sondern als Betreuer in der Ecke die Taktik vorgibt. Zur Wahl stehen 300 bewertete Boxerinnen und Boxer aus verschiedenen Zeiten, dazu 20 eigene. Das Programm berechnet Treffer, Niederschläge, Verletzungen und Fouls, lässt Kommentatoren den Kampf schildern und am Ende drei Punktrichter werten. Beide Ecken können von Menschen oder vom Rechner geführt werden. Grundlage ist das gleichnamige C64-Spiel des Autors von 1998.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gewählt wird mit Cursortasten und Return; Leertaste beschleunigt den Kampf, F1 zeigt die Statistik, F7 bricht ab.",
+    "en": "A boxing simulation in which the player does not throw the punches but sets the tactics as the cornerman. There are 300 rated male and female boxers from different eras to choose from, plus 20 of the player's own. The program works out punches, knockdowns, injuries and fouls, has commentators describe the fight and three judges score it. Either corner can be run by a person or the computer. It is based on the author's C64 game of the same name from 1998.\n\nDisk for the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines. Choices are made with the cursor keys and Return; space speeds up the fight, F1 shows the statistics and F7 quits."
+  },
+  "images": {
+    "ss": "images/6d/6d05a49aa3d4355c91bb954e985f61f8294a47a6.png",
+    "sstitle": "images/cd/cdc554e2e7c39dd60d2f4e3ee81974b2982d19d9.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

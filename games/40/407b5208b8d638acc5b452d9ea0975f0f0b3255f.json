@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "407b5208b8d638acc5b452d9ea0975f0f0b3255f",
+  "md5": "ee286ca8c0645a0101f7fdfdd02b6bb5",
+  "crc32": "9edf63ca",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Siege (1982)(Postern).prg"
+  ],
+  "title": "Siege",
+  "year": "1982",
+  "publisher": "Postern",
+  "developer": "Mike Singleton",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Angreifer klettern die Mauern einer Burg hinauf. Der Spieler läuft oben auf der Mauer hin und her und lässt Steine auf sie fallen, damit keiner die Zinnen erreicht.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten < und > (links, rechts) sowie Shift (Stein fallen lassen), Start und Neustart mit S. Anders als auf den übrigen Rechnern zeigt die VC20-Fassung keinen Highscore an.\n\nCode: Mike Singleton",
+  "texts": {
+    "de": "Angreifer klettern die Mauern einer Burg hinauf. Der Spieler läuft oben auf der Mauer hin und her und lässt Steine auf sie fallen, damit keiner die Zinnen erreicht.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten < und > (links, rechts) sowie Shift (Stein fallen lassen), Start und Neustart mit S. Anders als auf den übrigen Rechnern zeigt die VC20-Fassung keinen Highscore an.\n\nCode: Mike Singleton",
+    "en": "Invaders are scaling the walls of a castle. The player moves back and forth along the top and drops rocks on them so that none reaches the battlements.\n\nRuns on the unexpanded VIC-20. Played with a joystick or the < and > keys (left, right) plus Shift (drop a rock), with S to start and restart. Unlike the versions for other computers, the VIC-20 one shows no high score.\n\nCode: Mike Singleton"
+  },
+  "images": {
+    "ss": "images/90/909e9d1880ee4d813adee30a72c25bb646dcb5f0.png",
+    "sstitle": "images/90/909e9d1880ee4d813adee30a72c25bb646dcb5f0.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

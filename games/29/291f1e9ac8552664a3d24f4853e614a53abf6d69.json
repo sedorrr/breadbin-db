@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "291f1e9ac8552664a3d24f4853e614a53abf6d69",
+  "md5": "29ca60b6eeae88dd6462503f3ddd0699",
+  "crc32": "6ddb808b",
+  "size": 450934,
+  "format": "TAP",
+  "files": [
+    "Hell Gate (1984)(Llamasoft)[8k].tap"
+  ],
+  "title": "Hellgate",
+  "year": "1984",
+  "publisher": "Llamasoft",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "In der Mitte eines quadratischen Spielfelds erscheinen Außerirdische und drängen nach außen. An jeder der vier Seiten steht ein Lasergeschütz, alle vier werden gleichzeitig bewegt und feuern gemeinsam. Gegenüberliegende Geschütze laufen dabei in entgegengesetzte Richtungen. Wer Gegner bis an den Rand kommen lässt, riskiert seine Geschütze.\n\nKassettenspiel für den VC20 mit 8 oder 16 KB Speichererweiterung. Im Titelbild werden Einstiegsstufe und Spielerzahl eingestellt, der Feuerknopf startet. Die Bestenliste trägt die Überschrift „Guardians of the Gate“.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "In der Mitte eines quadratischen Spielfelds erscheinen Außerirdische und drängen nach außen. An jeder der vier Seiten steht ein Lasergeschütz, alle vier werden gleichzeitig bewegt und feuern gemeinsam. Gegenüberliegende Geschütze laufen dabei in entgegengesetzte Richtungen. Wer Gegner bis an den Rand kommen lässt, riskiert seine Geschütze.\n\nKassettenspiel für den VC20 mit 8 oder 16 KB Speichererweiterung. Im Titelbild werden Einstiegsstufe und Spielerzahl eingestellt, der Feuerknopf startet. Die Bestenliste trägt die Überschrift „Guardians of the Gate“.\n\nCode: Jeff Minter",
+    "en": "Aliens appear in the middle of a square playfield and push outwards. A laser gun stands on each of the four sides; all four move at the same time and fire together, with opposite guns travelling in opposite directions. Let the enemies reach the edge and you risk losing your guns.\n\nA cassette game for the VIC-20 with an 8 or 16 KB memory expansion. The entry level and number of players are set on the title screen, and the fire button starts the game. The high-score table is headed “Guardians of the Gate”.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/97/97d3d68152d8c7a7b9a9d3af50f83f3ad644b781.png",
+    "sstitle": "images/95/95232a9123def3b9dbcf81e000a39cdcbe7e2352.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

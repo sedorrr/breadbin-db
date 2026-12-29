@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a5ffbdfe6467ce9d3197acf69eb5898beaf72aa4",
+  "md5": "e85e9275eb2c432a7a9b7e81c9cb5fa2",
+  "crc32": "22bfacc9",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Donkey Kong (1983)(Atari)(NTSC)[2000][multipart].crt"
+  ],
+  "title": "Donkey Kong",
+  "year": "1983",
+  "publisher": "Atarisoft",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Der Affe Donkey Kong hat Pauline entführt und wirft Fässer die Stahlträger hinunter. Mario klettert über Leitern und Träger nach oben, springt über die Hindernisse oder zerschlägt sie für kurze Zeit mit einem Hammer. Weitere Bilder führen unter anderem über Aufzüge. Ein ablaufender Bonuszähler belohnt schnelles Spiel.\n\nVon Nintendo lizenzierte Umsetzung des Spielautomaten, erschienen als 16-KB-Modul der Atari-Marke Atarisoft. Läuft ohne Speichererweiterung, ein Joystick ist erforderlich. Ausgelegt für NTSC. Als Abbild besteht das Modul meist aus zwei Dateien ($2000 und $A000), die zusammengehören.",
+  "texts": {
+    "de": "Der Affe Donkey Kong hat Pauline entführt und wirft Fässer die Stahlträger hinunter. Mario klettert über Leitern und Träger nach oben, springt über die Hindernisse oder zerschlägt sie für kurze Zeit mit einem Hammer. Weitere Bilder führen unter anderem über Aufzüge. Ein ablaufender Bonuszähler belohnt schnelles Spiel.\n\nVon Nintendo lizenzierte Umsetzung des Spielautomaten, erschienen als 16-KB-Modul der Atari-Marke Atarisoft. Läuft ohne Speichererweiterung, ein Joystick ist erforderlich. Ausgelegt für NTSC. Als Abbild besteht das Modul meist aus zwei Dateien ($2000 und $A000), die zusammengehören.",
+    "en": "The ape Donkey Kong has carried off Pauline and is rolling barrels down the steel girders. Mario climbs up by ladders and girders, jumping over obstacles or, for a short while, smashing them with a hammer. Further screens include one with elevators. A bonus counter ticks down and rewards quick play.\n\nA conversion of the arcade game licensed from Nintendo, released as a 16 KB cartridge on Atari's Atarisoft label. It runs without a memory expansion and requires a joystick. It is designed for NTSC. As an image, the cartridge usually consists of two files ($2000 and $A000) that belong together."
+  },
+  "images": {
+    "ss": "images/9e/9ebcf2633d19b8500bf0d3ce7dfb068cc794ea17.png",
+    "sstitle": "images/77/77b597a7e80efdca5c99a3e066b8bfff6a1c23a8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

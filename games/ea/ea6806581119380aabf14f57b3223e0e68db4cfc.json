@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ea6806581119380aabf14f57b3223e0e68db4cfc",
+  "md5": "041a47a5ae02c3cf721f0658afcefa2c",
+  "crc32": "e0ee32da",
+  "size": 1887,
+  "format": "PRG",
+  "files": [
+    "3D Maze (1984)(Mastertronic).prg"
+  ],
+  "title": "3D Maze",
+  "year": "1983",
+  "publisher": "Galactic Software",
+  "developer": "David Darling",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler steckt als Raumfahrer in einem Labyrinth, das aus der Ich-Perspektive gezeigt wird, und muss den mit einem Stern markierten Ausgangspunkt erreichen, bevor der Sauerstoff ausgeht. Jeder Schritt und jeder Blick auf die Karte kostet eine der 160 Einheiten. Acht wählbare Irrgärten unterscheiden sich in der Schwierigkeit.\n\nVC20 ohne Speichererweiterung, in BASIC geschrieben und ohne Ton. Mit den Tasten 1 bis 8 wird ein Irrgarten erzeugt, F1 startet und zeigt später die Karte; bewegt wird mit Tastatur oder Joystick. Nach der ersten Ausgabe bei Galactic Software erschien das Spiel 1984 als Billigtitel bei Mastertronic.\n\nCode: David Darling",
+  "texts": {
+    "de": "Der Spieler steckt als Raumfahrer in einem Labyrinth, das aus der Ich-Perspektive gezeigt wird, und muss den mit einem Stern markierten Ausgangspunkt erreichen, bevor der Sauerstoff ausgeht. Jeder Schritt und jeder Blick auf die Karte kostet eine der 160 Einheiten. Acht wählbare Irrgärten unterscheiden sich in der Schwierigkeit.\n\nVC20 ohne Speichererweiterung, in BASIC geschrieben und ohne Ton. Mit den Tasten 1 bis 8 wird ein Irrgarten erzeugt, F1 startet und zeigt später die Karte; bewegt wird mit Tastatur oder Joystick. Nach der ersten Ausgabe bei Galactic Software erschien das Spiel 1984 als Billigtitel bei Mastertronic.\n\nCode: David Darling",
+    "en": "The player, a space traveller stuck in a maze shown from a first-person view, has to reach the point marked with an asterisk before the oxygen runs out. Every step and every look at the map costs one of the 160 units. Eight selectable mazes differ in difficulty.\n\nRuns on the unexpanded VIC-20, written in BASIC and without sound. Keys 1 to 8 generate a maze, F1 starts and later brings up the map; movement is by keyboard or joystick. After first appearing from Galactic Software, the game was released as a budget title by Mastertronic in 1984.\n\nCode: David Darling"
+  },
+  "images": {
+    "ss": "images/60/600cab24f493f458f3b12e24e4554aa4f5e98d4b.png",
+    "sstitle": "images/50/50bb7474e39bd5391c54454edc3a8ae9188283e1.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

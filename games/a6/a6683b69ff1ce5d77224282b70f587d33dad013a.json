@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a6683b69ff1ce5d77224282b70f587d33dad013a",
+  "md5": "9f35504525069d5dccc91202d1690ef8",
+  "crc32": "210ab28a",
+  "size": 8032,
+  "format": "PRG",
+  "files": [
+    "Moons of Jupiter (1982)(Romik)[8k].prg"
+  ],
+  "title": "Moons of Jupiter",
+  "year": "1982",
+  "publisher": "Romik Software",
+  "developer": "Dave Byrden",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Als Kommandant einer Zerstörerflotte schickt man vom sicheren Mutterschiff aus ein Schiff nach dem anderen los, um eine Passage durch die Monde des Jupiter freizuschießen. Das Prinzip entspricht „Asteroids“: Die Brocken zerfallen bei Treffern in kleinere Teile. Dazu kommen UFOs und die Gologs, die einen Zerstörer zerschmettern können und sich selbst nicht beschädigen lassen.\n\nBenötigt eine 8-KByte-Speichererweiterung. Gespielt wird mit Tastatur oder Joystick; F5 ändert die Schwierigkeitsstufe (drei Stufen), F3 startet das Spiel.\n\nCode: Dave Byrden",
+  "texts": {
+    "de": "Als Kommandant einer Zerstörerflotte schickt man vom sicheren Mutterschiff aus ein Schiff nach dem anderen los, um eine Passage durch die Monde des Jupiter freizuschießen. Das Prinzip entspricht „Asteroids“: Die Brocken zerfallen bei Treffern in kleinere Teile. Dazu kommen UFOs und die Gologs, die einen Zerstörer zerschmettern können und sich selbst nicht beschädigen lassen.\n\nBenötigt eine 8-KByte-Speichererweiterung. Gespielt wird mit Tastatur oder Joystick; F5 ändert die Schwierigkeitsstufe (drei Stufen), F3 startet das Spiel.\n\nCode: Dave Byrden",
+    "en": "As commander of a fleet of destroyers you stay safely aboard the mother ship and send in one destroyer at a time to blast a passage through the moons of Jupiter. It plays like “Asteroids”: the rocks break into smaller pieces when hit. There are also UFOs and the Gologs, which can smash a destroyer and cannot be harmed themselves.\n\nRequires an 8 KB memory expansion. Played with keyboard or joystick; F5 changes the skill level (three levels) and F3 starts the game.\n\nCode: Dave Byrden"
+  },
+  "images": {
+    "ss": "images/e9/e9902446dbac36ba3ecd8ce87270d0a7c7925bd9.png",
+    "sstitle": "images/f2/f2959ccd3e359fecbe642d268d559bae7be52e13.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

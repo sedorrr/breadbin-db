@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "963650d5621b857dd89b7656aecc1d256de58672",
+  "md5": "4121047b3eb164854359295c6476fb79",
+  "crc32": "40788c19",
+  "size": 1973,
+  "format": "PRG",
+  "files": [
+    "Tron (2004-12)(Kircher, Michael).prg"
+  ],
+  "title": "Tron",
+  "year": "2004",
+  "publisher": "Michael Kircher",
+  "developer": "Michael Kircher",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Zwei Lichträder ziehen Lichtmauern hinter sich her. Ziel ist es, das grüne Lichtrad des Gegners an den Rand oder in eine Mauer zu drängen, ohne selbst anzustoßen. Punktestand und Highscore werden angezeigt.\n\nVC20 ohne Speichererweiterung, Steuerung über die Tastatur: Z links, C rechts, F1 oben, F7 unten. Die Texte im Spiel sind deutsch.\n\nCode: Michael Kircher",
+  "texts": {
+    "de": "Zwei Lichträder ziehen Lichtmauern hinter sich her. Ziel ist es, das grüne Lichtrad des Gegners an den Rand oder in eine Mauer zu drängen, ohne selbst anzustoßen. Punktestand und Highscore werden angezeigt.\n\nVC20 ohne Speichererweiterung, Steuerung über die Tastatur: Z links, C rechts, F1 oben, F7 unten. Die Texte im Spiel sind deutsch.\n\nCode: Michael Kircher",
+    "en": "Two light cycles leave walls of light behind them. The aim is to force the opponent's green light cycle into the border or a wall without crashing oneself. Score and high score are shown.\n\nRuns on the unexpanded VIC-20 and is controlled from the keyboard: Z left, C right, F1 up, F7 down. In-game texts are in German.\n\nCode: Michael Kircher"
+  },
+  "images": {
+    "ss": "images/83/838ecf2caa16e42d99fbfb475855212612dbd52a.png",
+    "sstitle": "images/76/761c99d8257ec1947fa5a89cfdd1fb672e90fe20.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

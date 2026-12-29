@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "91aaaea3d6ca6b23ad0751d65cb59c52ed4db04c",
+  "md5": "a45e9de6b2ee1ebca8c6d5521cd0b121",
+  "crc32": "b64e548a",
+  "size": 2373,
+  "format": "PRG",
+  "files": [
+    "Mad Drivers (1982)(Anirog).prg"
+  ],
+  "title": "Mad Drivers",
+  "year": "1982",
+  "publisher": "Anirog",
+  "developer": "Darrell Etherington",
+  "genres": [
+    "Rennen",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler lenkt einen schwarzen Wagen eine kurvige Straße entlang und versucht, möglichst lange durchzuhalten. Pfützen und wild fahrende andere Autos führen zum Unfall. Gewertet wird die Fahrzeit, die Bestzeit wird angezeigt.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung. Gelenkt wird mit den Tasten A (links) und D (rechts).\n\nCode: Darrell Etherington",
+  "texts": {
+    "de": "Der Spieler lenkt einen schwarzen Wagen eine kurvige Straße entlang und versucht, möglichst lange durchzuhalten. Pfützen und wild fahrende andere Autos führen zum Unfall. Gewertet wird die Fahrzeit, die Bestzeit wird angezeigt.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung. Gelenkt wird mit den Tasten A (links) und D (rechts).\n\nCode: Darrell Etherington",
+    "en": "The player steers a black car along a winding road and tries to last as long as possible. Puddles and other, recklessly driven cars cause a crash. The score is the driving time, and the best time is shown.\n\nBASIC program for the unexpanded VIC-20. Steered with the keys A (left) and D (right).\n\nCode: Darrell Etherington"
+  },
+  "images": {
+    "ss": "images/56/56dc6ad979a24637a2112853e05a34d919d63a90.png",
+    "sstitle": "images/56/56dc6ad979a24637a2112853e05a34d919d63a90.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

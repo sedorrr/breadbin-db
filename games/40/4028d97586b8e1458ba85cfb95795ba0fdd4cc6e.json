@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4028d97586b8e1458ba85cfb95795ba0fdd4cc6e",
+  "md5": "8c81f5986085cf707fd06c829d2ba64c",
+  "crc32": "129f463d",
+  "size": 282559,
+  "format": "TAP",
+  "files": [
+    "Escape MCP (1982)(CommData)(US).tap"
+  ],
+  "title": "Escape MCP",
+  "year": "1982",
+  "publisher": "Comm*Data Computer House",
+  "developer": "Mike Blackman, Scott Berk",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler steckt in den Labyrinthen eines Computers und wird vom Master Control Program (MCP) verfolgt. Er muss Level für Level den Ausweg finden, bevor ihn der Verfolger erwischt. Wer es bis zum Ende schafft, ist dem MCP entkommen.\n\nFür den VC20 ohne Speichererweiterung, erschienen auf Kassette. Gesteuert wird mit dem Joystick. Außer bei Comm*Data in den USA erschien das Spiel auch bei Rabbit Software in Großbritannien.\n\nCode: Mike Blackman, Scott Berk",
+  "texts": {
+    "de": "Der Spieler steckt in den Labyrinthen eines Computers und wird vom Master Control Program (MCP) verfolgt. Er muss Level für Level den Ausweg finden, bevor ihn der Verfolger erwischt. Wer es bis zum Ende schafft, ist dem MCP entkommen.\n\nFür den VC20 ohne Speichererweiterung, erschienen auf Kassette. Gesteuert wird mit dem Joystick. Außer bei Comm*Data in den USA erschien das Spiel auch bei Rabbit Software in Großbritannien.\n\nCode: Mike Blackman, Scott Berk",
+    "en": "The player is trapped in the mazes of a computer and hunted by the Master Control Program (MCP). Each level has to be escaped before the pursuer catches up. Getting all the way through means having escaped the MCP.\n\nFor the unexpanded VIC-20, released on cassette. Played with a joystick. Besides Comm*Data in the USA, the game was also published by Rabbit Software in the United Kingdom.\n\nCode: Mike Blackman, Scott Berk"
+  },
+  "images": {
+    "ss": "images/92/92a1702d8e4bf2606fd72d6f128da146d566b06a.png",
+    "sstitle": "images/92/92a1702d8e4bf2606fd72d6f128da146d566b06a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

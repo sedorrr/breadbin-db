@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0c3638915f9402f6cd9133bfaa1ed71eed809082",
+  "md5": "80879b9426fea4baaefe66090daf9dde",
+  "crc32": "1cab2785",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Road Toad (1982)(CommData).prg"
+  ],
+  "title": "Road Toad",
+  "year": "1982",
+  "publisher": "Nibbles & Bits",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Eine Kröte muss über fünf Fahrspuren, an Schlangen und einem großen Krötenfresser in der Bildmitte vorbei und dann über einen Fluss in einen der Häfen am oberen Rand. Im Wasser helfen Baumstämme und Schildkröten, dazwischen schwimmen Alligatoren. Eine Uhr läuft mit, und drei Kröten stehen bereit. Vorbild ist der Automat „Frogger“.\n\nFür den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten A (links), D (rechts), * (hoch) und = (runter).",
+  "texts": {
+    "de": "Eine Kröte muss über fünf Fahrspuren, an Schlangen und einem großen Krötenfresser in der Bildmitte vorbei und dann über einen Fluss in einen der Häfen am oberen Rand. Im Wasser helfen Baumstämme und Schildkröten, dazwischen schwimmen Alligatoren. Eine Uhr läuft mit, und drei Kröten stehen bereit. Vorbild ist der Automat „Frogger“.\n\nFür den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten A (links), D (rechts), * (hoch) und = (runter).",
+    "en": "A toad has to cross five lanes of traffic, get past snakes and a large toad-eater in the middle of the screen and then cross a river into one of the harbours at the top. Logs and turtles help in the water, with alligators swimming in between. A clock is running, and there are three toads. The model is the arcade game “Frogger”.\n\nFor the unexpanded VIC-20. Played with a joystick or with the keys A (left), D (right), * (up) and = (down)."
+  },
+  "images": {
+    "ss": "images/12/121edb056fdbcba390ea6ad211d7892854e251a2.png",
+    "sstitle": "images/cc/cc33d93890f18ef658513bc192a095cbe5b707ca.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

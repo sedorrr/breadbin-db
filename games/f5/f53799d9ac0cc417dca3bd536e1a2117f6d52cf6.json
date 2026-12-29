@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f53799d9ac0cc417dca3bd536e1a2117f6d52cf6",
+  "md5": "dc956b44876bbf7df825b4faaef9aa95",
+  "crc32": "c610d160",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "lemmings.d64"
+  ],
+  "title": "Lemmings",
+  "year": "2026",
+  "publisher": "Pedro Bermejo (Lechuck)",
+  "developer": "Pedro Bermejo (Lechuck)",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Spiels von DMA Design nach der Spectrum-Fassung. Die Lemminge laufen unbeirrt voran; der Spieler gibt einzelnen von ihnen Fähigkeiten wie Graben, Bauen oder Klettern, damit genug den Ausgang erreichen. Enthalten sind 60 Level.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC und lädt die Level nach. Gesteuert wird mit dem Joystick oder den Tasten I, O, P und 9 für den Zeiger, Q und W für die Fähigkeit.",
+  "texts": {
+    "de": "Eine Umsetzung des Spiels von DMA Design nach der Spectrum-Fassung. Die Lemminge laufen unbeirrt voran; der Spieler gibt einzelnen von ihnen Fähigkeiten wie Graben, Bauen oder Klettern, damit genug den Ausgang erreichen. Enthalten sind 60 Level.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC und lädt die Level nach. Gesteuert wird mit dem Joystick oder den Tasten I, O, P und 9 für den Zeiger, Q und W für die Fähigkeit.",
+    "en": "A conversion of the DMA Design game based on the Spectrum version. The lemmings keep walking no matter what; the player gives some of them skills such as digging, building or climbing so that enough of them reach the exit. There are 60 levels.\n\nDisk for the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines and loads the levels from disk. Played with a joystick or the keys I, O, P and 9 for the pointer, Q and W for the skill."
+  },
+  "images": {
+    "ss": "images/ff/ffc173a3d342530763cb2dac0afc90326fa63fe7.png",
+    "sstitle": "images/fc/fcc66704686f23ff5fc85f2febd2965c5af65351.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

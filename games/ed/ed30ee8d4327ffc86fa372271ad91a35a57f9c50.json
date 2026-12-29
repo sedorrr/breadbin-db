@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "ed30ee8d4327ffc86fa372271ad91a35a57f9c50",
+  "md5": "c8c74c95e79afbdc06074e90de9b7a20",
+  "crc32": "c06ba767",
+  "size": 10153,
+  "format": "PRG",
+  "files": [
+    "Quikman 8k (2009)(Hurst, Robert)[8k].prg"
+  ],
+  "title": "Quikman",
+  "year": "2009",
+  "publisher": "Robert Hurst",
+  "developer": "Robert Hurst",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Quikman frisst nach dem Vorbild von „Pac-Man“ die Punkte in einem Labyrinth, während ihn die vier Monster Abraham, Rebecca, Isabella und Peanut verfolgen. Eine Kraftpille dreht den Spieß für kurze Zeit um. Mit den Früchten der höheren Stufen steigt das Tempo.\n\nErweiterte Fassung für den VC20 mit mindestens 8 KByte Speichererweiterung, läuft mit PAL und NTSC. Im Menü (F1) lassen sich ein oder zwei Spieler, eines von mehreren Labyrinthen und die Anfangsstufe wählen; gesteuert wird mit dem Joystick. Hurst schrieb die erste Fassung 1984 in Maschinensprache und überarbeitete sie 2008 als „Quikman2k8“ für den VC20 ohne Speichererweiterung.\n\nCode: Robert Hurst",
+  "texts": {
+    "de": "Quikman frisst nach dem Vorbild von „Pac-Man“ die Punkte in einem Labyrinth, während ihn die vier Monster Abraham, Rebecca, Isabella und Peanut verfolgen. Eine Kraftpille dreht den Spieß für kurze Zeit um. Mit den Früchten der höheren Stufen steigt das Tempo.\n\nErweiterte Fassung für den VC20 mit mindestens 8 KByte Speichererweiterung, läuft mit PAL und NTSC. Im Menü (F1) lassen sich ein oder zwei Spieler, eines von mehreren Labyrinthen und die Anfangsstufe wählen; gesteuert wird mit dem Joystick. Hurst schrieb die erste Fassung 1984 in Maschinensprache und überarbeitete sie 2008 als „Quikman2k8“ für den VC20 ohne Speichererweiterung.\n\nCode: Robert Hurst",
+    "en": "Modelled on “Pac-Man”, Quikman eats the dots in a maze while the four monsters Abraham, Rebecca, Isabella and Peanut chase him. A power pill turns the tables for a short time. The pace rises with the fruits of the higher levels.\n\nExtended version for the VIC-20 with at least 8 KB of memory expansion, runs on PAL and NTSC. The menu (F1) offers one or two players, a choice of mazes and the starting level; the game is played with a joystick. Hurst wrote the first version in machine language in 1984 and reworked it in 2008 as “Quikman2k8” for the unexpanded VIC-20.\n\nCode: Robert Hurst"
+  },
+  "images": {
+    "ss": "images/6f/6fc9e01aa5e50d24117413fadb2f1235a91b7044.png",
+    "sstitle": "images/b1/b11bf79732b5978f3a6c02cff908ae3fd0fd4803.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

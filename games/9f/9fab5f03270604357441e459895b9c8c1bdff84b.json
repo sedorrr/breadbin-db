@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "9fab5f03270604357441e459895b9c8c1bdff84b",
+  "md5": "0577e99918b4be456ae006977d02563b",
+  "crc32": "3ad92fdc",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Miner 2049'er (1984)(Reston)(PAL)[a3][A000].crt"
+  ],
+  "title": "Miner 2049er",
+  "year": "1983",
+  "publisher": "Reston Publishing",
+  "developer": "Jerry Brecher",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Bounty Bob verfolgt einen gesuchten Verbrecher bis in ein Uranbergwerk. In jeder Station muss er sämtliche Bodenflächen ablaufen, die sich dabei füllen, und den Mutanten ausweichen. Sammelt er einen der herumliegenden Gegenstände ein, kann er die Mutanten für kurze Zeit selbst beseitigen. Leitern und weitere Hilfsmittel verbinden die Ebenen, und die Zeit ist begrenzt.\n\nErschien als Steckmodul (8 KByte) für den VC20 ohne Speichererweiterung; bekannt ist eine PAL-Fassung. Gesteuert wird mit dem Joystick, der Feuerknopf startet jede Station. Von den zehn Stationen des Atari-Originals sind sieben enthalten.\n\nOriginal: Bill Hogue · Code: Jerry Brecher (VC20)",
+  "texts": {
+    "de": "Bounty Bob verfolgt einen gesuchten Verbrecher bis in ein Uranbergwerk. In jeder Station muss er sämtliche Bodenflächen ablaufen, die sich dabei füllen, und den Mutanten ausweichen. Sammelt er einen der herumliegenden Gegenstände ein, kann er die Mutanten für kurze Zeit selbst beseitigen. Leitern und weitere Hilfsmittel verbinden die Ebenen, und die Zeit ist begrenzt.\n\nErschien als Steckmodul (8 KByte) für den VC20 ohne Speichererweiterung; bekannt ist eine PAL-Fassung. Gesteuert wird mit dem Joystick, der Feuerknopf startet jede Station. Von den zehn Stationen des Atari-Originals sind sieben enthalten.\n\nOriginal: Bill Hogue · Code: Jerry Brecher (VC20)",
+    "en": "Bounty Bob pursues a wanted criminal into a uranium mine. At every station he has to walk over all the flooring, which fills in as he goes, while avoiding the mutants. Picking up one of the objects lying around lets him get rid of the mutants himself for a short time. Ladders and other devices link the levels, and time is limited.\n\nReleased on cartridge (8 KB) for the unexpanded VIC-20; a PAL version is known. Joystick control, with the fire button starting each station. Seven of the ten stations of the Atari original are included.\n\nOriginal: Bill Hogue · Code: Jerry Brecher (VIC-20)"
+  },
+  "images": {
+    "ss": "images/48/4847f54a83c40ec645b9b6b42cdc940302902b07.png",
+    "sstitle": "images/3f/3fc0b2303a68095e20b81c2ce650723c79a6601a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

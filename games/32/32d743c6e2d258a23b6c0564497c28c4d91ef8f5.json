@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "32d743c6e2d258a23b6c0564497c28c4d91ef8f5",
+  "md5": "797e5c3bb8e0b924061518377f05e833",
+  "crc32": "a2e75990",
+  "size": 3583,
+  "format": "PRG",
+  "files": [
+    "Antimatter Splatter (1983)(Nufekop).prg"
+  ],
+  "title": "Antimatter Splatter",
+  "year": "1982",
+  "publisher": "Nüfekop",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Außerirdischer am oberen Bildrand wirft Antimaterie ab. Der Spieler fährt mit seinem Schiff am unteren Rand hin und her und schießt die Brocken ab, bevor sie die Menschen treffen, die unten vorbeilaufen. Dazwischen liegen bewegliche Ebenen, in die Schüsse Lücken reißen, durch die dann auch die Antimaterie fällt. Ein Treffer am eigenen Schiff oder der Verlust aller Menschen beendet das Spiel.\n\nMaschinenprogramm auf Kassette für den VC20 ohne Speichererweiterung, Steuerung mit dem Joystick, Start mit der Leertaste. In Großbritannien erschien es auch bei Rabbit Software (dort „Anti-Matter Splatter“).",
+  "texts": {
+    "de": "Ein Außerirdischer am oberen Bildrand wirft Antimaterie ab. Der Spieler fährt mit seinem Schiff am unteren Rand hin und her und schießt die Brocken ab, bevor sie die Menschen treffen, die unten vorbeilaufen. Dazwischen liegen bewegliche Ebenen, in die Schüsse Lücken reißen, durch die dann auch die Antimaterie fällt. Ein Treffer am eigenen Schiff oder der Verlust aller Menschen beendet das Spiel.\n\nMaschinenprogramm auf Kassette für den VC20 ohne Speichererweiterung, Steuerung mit dem Joystick, Start mit der Leertaste. In Großbritannien erschien es auch bei Rabbit Software (dort „Anti-Matter Splatter“).",
+    "en": "An alien at the top of the screen drops antimatter. The player moves a ship back and forth along the bottom and shoots the chunks before they hit the humans walking past below. In between are moving platforms; shots tear gaps into them, through which the antimatter falls as well. A hit on the ship or the loss of all the humans ends the game.\n\nMachine code program on cassette for the unexpanded VIC-20, played with a joystick and started with the space bar. In Britain it was also released by Rabbit Software (as “Anti-Matter Splatter”)."
+  },
+  "images": {
+    "ss": "images/9e/9e731d779ada9d6a0f105d013e2d3abb740b92c7.png",
+    "sstitle": "images/1e/1ec206ee961ddf3d892f2374e9a96bd72fc8642f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

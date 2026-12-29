@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "14a9f4e6db23d00beb9cd4ae45d38ef0e8174801",
+  "md5": "613c41590b73f1bf2f9d5e3d938c393c",
+  "crc32": "cf916841",
+  "size": 2121,
+  "format": "PRG",
+  "files": [
+    "Bombs Away (1982)(Anirog).prg"
+  ],
+  "title": "Bombs Away",
+  "year": "1982",
+  "publisher": "Anirog",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Nach einem Einsatz geht dem Bomber der Treibstoff aus, und zum Landen gibt es nur eine Stadt. Das Flugzeug verliert dabei immer mehr an Höhe, sodass die Gebäude mit gezielt abgeworfenen Bomben rechtzeitig aus dem Weg geräumt werden müssen. Gelingt das, landet die Maschine, andernfalls stürzt sie ab.\n\nVC20 ohne Speichererweiterung. Bomben werden mit der Leertaste abgeworfen; vor dem Start wählt man eine von neun Schwierigkeitsstufen.",
+  "texts": {
+    "de": "Nach einem Einsatz geht dem Bomber der Treibstoff aus, und zum Landen gibt es nur eine Stadt. Das Flugzeug verliert dabei immer mehr an Höhe, sodass die Gebäude mit gezielt abgeworfenen Bomben rechtzeitig aus dem Weg geräumt werden müssen. Gelingt das, landet die Maschine, andernfalls stürzt sie ab.\n\nVC20 ohne Speichererweiterung. Bomben werden mit der Leertaste abgeworfen; vor dem Start wählt man eine von neun Schwierigkeitsstufen.",
+    "en": "After a raid the bomber is running out of fuel, and the only place to land is a city. The plane keeps losing height, so the buildings have to be cleared in time with carefully aimed bombs. If that works the aircraft lands, otherwise it crashes.\n\nRuns on the unexpanded VIC-20. Bombs are released with the space bar; before the start one of nine skill levels is chosen."
+  },
+  "images": {
+    "ss": "images/28/28923ce00be8e1bd03cbb0e18d6c0566b48f8091.png",
+    "sstitle": "images/b7/b726095cec12770405d1fd70e51ccf3d3ad832fc.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

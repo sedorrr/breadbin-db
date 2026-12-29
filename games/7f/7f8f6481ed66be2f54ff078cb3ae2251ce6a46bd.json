@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7f8f6481ed66be2f54ff078cb3ae2251ce6a46bd",
+  "md5": "57068177a82d6c81d088b11c28049739",
+  "crc32": "5998644f",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Gomoku (2008)(Porcino, Antonio).prg"
+  ],
+  "title": "Go-Moku",
+  "year": "2008",
+  "publisher": "Antonino Porcino",
+  "developer": "Antonino Porcino",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Das Brettspiel „Fünf in eine Reihe“ gegen den Computer: Abwechselnd wird ein Stein auf ein freies Feld gesetzt. Wer zuerst fünf eigene Steine waagerecht, senkrecht oder diagonal in eine Reihe bringt, gewinnt. Am Ende zeigt das Spiel an, nach wie vielen Zügen die Partie entschieden war.\n\nIn Maschinensprache für den VC20 ohne Speichererweiterung. Gesteuert wird mit den Cursortasten, die Leertaste setzt den Stein. Auch für den C64 gibt es eine Fassung.",
+  "texts": {
+    "de": "Das Brettspiel „Fünf in eine Reihe“ gegen den Computer: Abwechselnd wird ein Stein auf ein freies Feld gesetzt. Wer zuerst fünf eigene Steine waagerecht, senkrecht oder diagonal in eine Reihe bringt, gewinnt. Am Ende zeigt das Spiel an, nach wie vielen Zügen die Partie entschieden war.\n\nIn Maschinensprache für den VC20 ohne Speichererweiterung. Gesteuert wird mit den Cursortasten, die Leertaste setzt den Stein. Auch für den C64 gibt es eine Fassung.",
+    "en": "The board game “five in a row” against the computer: the two sides take turns placing a piece on an empty square. The first to line up five of their own horizontally, vertically or diagonally wins. At the end the game shows how many moves it took to decide the match.\n\nWritten in machine code for the unexpanded VIC-20. The cursor keys move the marker and the space bar places a piece. A version for the C64 exists as well."
+  },
+  "images": {
+    "ss": "images/3b/3b233d5dcbecab40fc4e89b83a647d29701c40ae.png",
+    "sstitle": "images/db/dbce4006bdbbe8f7afdc8347703b3c182fd7fa6e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "24b39bafa0f7b4696a5f19f34009db98ace0b32f",
+  "md5": "fd0fa827e57cac68b1d95bd61406554d",
+  "crc32": "f1bceeca",
+  "size": 250444,
+  "format": "TAP",
+  "files": [
+    "Tornado (1982)(Quicksilva)[a][8k].tap"
+  ],
+  "title": "Tornado",
+  "year": "1982",
+  "publisher": "Quicksilva",
+  "developer": "Chartec",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Horizontales Schießspiel über einer Marslandschaft. Das Schiff bewegt sich auf und ab, feuert nach rechts und wirft Bomben. Anfliegenden Raketen ist auszuweichen, während Bauten der Marsbewohner zerstört werden; die verschiedenen Ziele bringen 10 bis 50 Punkte. Zu Beginn stehen drei Leben zur Verfügung.\n\nKassettenspiel für den VC20 mit 8-KByte-Erweiterung, wahlweise für eine oder zwei Personen, Steuerung mit dem Joystick. Das Titelbild nennt Chartec als Urheber und Quicksilva als Vertrieb.",
+  "texts": {
+    "de": "Horizontales Schießspiel über einer Marslandschaft. Das Schiff bewegt sich auf und ab, feuert nach rechts und wirft Bomben. Anfliegenden Raketen ist auszuweichen, während Bauten der Marsbewohner zerstört werden; die verschiedenen Ziele bringen 10 bis 50 Punkte. Zu Beginn stehen drei Leben zur Verfügung.\n\nKassettenspiel für den VC20 mit 8-KByte-Erweiterung, wahlweise für eine oder zwei Personen, Steuerung mit dem Joystick. Das Titelbild nennt Chartec als Urheber und Quicksilva als Vertrieb.",
+    "en": "A horizontal shooter over a Martian landscape. The ship moves up and down, fires to the right and drops bombs. Incoming rockets have to be dodged while Martian structures are destroyed; the different targets are worth 10 to 50 points. The player starts with three lives.\n\nCassette game for the VIC-20 with 8 KB expansion, for one or two players, joystick controlled. The title screen names Chartec as the author and Quicksilva as the distributor."
+  },
+  "images": {
+    "ss": "images/e0/e0883d6c56233c57a8d72451d3773c96af5ee605.png",
+    "sstitle": "images/12/123d6604eec10ae62d1157f545c820250778b9b7.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

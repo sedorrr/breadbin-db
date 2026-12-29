@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "73dae3f25df9c2b0e7d67fb52b71fb645eabe322",
+  "md5": "e8b72986f30d1088e48de2eca013437d",
+  "crc32": "b0c1c206",
+  "size": 15579,
+  "format": "PRG",
+  "files": [
+    "tapper.prg"
+  ],
+  "title": "Tapper",
+  "year": "2026",
+  "publisher": "Xerra",
+  "developer": "Tony Brice (Xerra)",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Automatenspiels von 1983. Hinter vier Theken zapft der Barmann Getränke und schiebt sie den Gästen zu, bevor diese das Ende der Theke erreichen. Leere Gläser kommen zurück und müssen aufgefangen werden. Es gibt sechs Anordnungen der Bar und eine Zusatzrunde, in der die richtige Dose im Auge behalten werden muss.\n\nProgramm für den VC20 mit 16-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit W, A, S und D, Feuer oder Leertaste zapft; das Startlevel ist von 1 bis 3 wählbar.",
+  "texts": {
+    "de": "Eine Umsetzung des Automatenspiels von 1983. Hinter vier Theken zapft der Barmann Getränke und schiebt sie den Gästen zu, bevor diese das Ende der Theke erreichen. Leere Gläser kommen zurück und müssen aufgefangen werden. Es gibt sechs Anordnungen der Bar und eine Zusatzrunde, in der die richtige Dose im Auge behalten werden muss.\n\nProgramm für den VC20 mit 16-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit W, A, S und D, Feuer oder Leertaste zapft; das Startlevel ist von 1 bis 3 wählbar.",
+    "en": "A conversion of the 1983 arcade game. Behind four counters the barman pours drinks and slides them to the customers before they reach the end of the bar. Empty glasses come back and have to be caught. There are six bar layouts and a bonus round in which the right can has to be kept in view.\n\nProgram for the VIC-20 with 16 KB expansion. Played with a joystick or with W, A, S and D, with fire or space to pour; the starting level can be chosen from 1 to 3."
+  },
+  "images": {
+    "ss": "images/b8/b82e352145f9f4c285e4d6807ec962aa562782a1.png",
+    "sstitle": "images/0b/0b2287b42b397fcf666e4064d551db1f29843cf6.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

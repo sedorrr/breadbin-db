@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f4907e190ac1d4c1bfaf604fb358e27fa3e726f5",
+  "md5": "fdfced29e307af29071bcac525967a4f",
+  "crc32": "1bd3f949",
+  "size": 10454,
+  "format": "PRG",
+  "files": [
+    "Grandmaster (1982)(Kingsoft)[8k].prg"
+  ],
+  "title": "Grandmaster",
+  "year": "1982",
+  "publisher": "Kingsoft",
+  "developer": "Fritz Schäfer",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Schachprogramm, in dem man gegen den Computer spielt. Das Brett mit Koordinaten füllt den Bildschirm, darunter laufen die Bedenkzeiten beider Seiten und die Anzeigen zu Stufe und Zugzahl.\n\nBenötigt 8 KByte Speichererweiterung. Fritz Schäfer entwickelte das Programm zunächst unter dem Namen „Boss“ für den VC20 und vertrieb es über seine Firma Kingsoft; in Großbritannien erschien es bei Audiogenic.\n\nCode: Fritz Schäfer",
+  "texts": {
+    "de": "Schachprogramm, in dem man gegen den Computer spielt. Das Brett mit Koordinaten füllt den Bildschirm, darunter laufen die Bedenkzeiten beider Seiten und die Anzeigen zu Stufe und Zugzahl.\n\nBenötigt 8 KByte Speichererweiterung. Fritz Schäfer entwickelte das Programm zunächst unter dem Namen „Boss“ für den VC20 und vertrieb es über seine Firma Kingsoft; in Großbritannien erschien es bei Audiogenic.\n\nCode: Fritz Schäfer",
+    "en": "A chess program in which the player takes on the computer. The board with its coordinates fills the screen, with both sides' thinking times and the level and move indicators below.\n\nRequires an 8 KB memory expansion. Fritz Schäfer first developed the program under the name “Boss” for the VIC-20 and sold it through his company Kingsoft; in the United Kingdom it was released by Audiogenic.\n\nCode: Fritz Schäfer"
+  },
+  "images": {
+    "ss": "images/3c/3cfc0dea21fa65bab2b3c63134b5460ea4914f04.png",
+    "sstitle": "images/68/68d4ffac184f7561f03361b5d4e4ad9e618dcecf.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

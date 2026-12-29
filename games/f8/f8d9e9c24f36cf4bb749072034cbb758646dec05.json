@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f8d9e9c24f36cf4bb749072034cbb758646dec05",
+  "md5": "139c0a3023d6263dfcf07adba4d86a50",
+  "crc32": "f13c2de7",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "knightlore.d64"
+  ],
+  "title": "Knight Lore",
+  "year": "2026",
+  "publisher": "gekka",
+  "developer": "gekka",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des isometrischen Spectrum-Spiels von Ultimate Play the Game aus dem Jahr 1984. Sabreman ist verflucht und wird nachts zum Werwolf. In einer Burg sucht er Zutaten für den Trank, der ihn heilt, und bringt sie dem Zauberer zum Kessel. In den Räumen warten Stacheln, bewegliche Blöcke und Wächter; dafür bleiben ihm 40 Tage.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder den Tasten W (gehen), A und D (drehen), S (aufheben) und Leertaste (springen).",
+  "texts": {
+    "de": "Eine Umsetzung des isometrischen Spectrum-Spiels von Ultimate Play the Game aus dem Jahr 1984. Sabreman ist verflucht und wird nachts zum Werwolf. In einer Burg sucht er Zutaten für den Trank, der ihn heilt, und bringt sie dem Zauberer zum Kessel. In den Räumen warten Stacheln, bewegliche Blöcke und Wächter; dafür bleiben ihm 40 Tage.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder den Tasten W (gehen), A und D (drehen), S (aufheben) und Leertaste (springen).",
+    "en": "A conversion of the isometric Spectrum game by Ultimate Play the Game from 1984. Sabreman is cursed and turns into a werewolf at night. In a castle he looks for the ingredients of the potion that will cure him and takes them to the wizard's cauldron. The rooms hold spikes, moving blocks and guards, and he has 40 days to finish.\n\nDisk for the VIC-20 with 35 KB expansion. Played with a joystick or with the keys W (walk), A and D (turn), S (pick up) and space (jump)."
+  },
+  "images": {
+    "ss": "images/38/38eca6d45bcaaf3d6acc683a53e0c6c42e1f6593.png",
+    "sstitle": "images/b1/b1265c130d1220906b90e316c35c3e8d605c9d0a.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

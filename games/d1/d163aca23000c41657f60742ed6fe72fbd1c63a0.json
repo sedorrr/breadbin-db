@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "d163aca23000c41657f60742ed6fe72fbd1c63a0",
+  "md5": "f7cef5d7fc54dfbf8b47aa38f7ac8ea8",
+  "crc32": "e266e32b",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Blue Meanies from Outer Space (1981)(Commodore).prg"
+  ],
+  "title": "Blue Meanies from Outer Space",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Duane Later",
+  "genres": [
+    "Shoot'em Up",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Blaue Wesen mit finsteren Mienen sinken im Zickzack auf eine Raumstation herab und dürfen deren Energiezellen nicht erreichen. Sechs fest eingebaute Laser, je drei an den Seitenwänden, feuern quer über das Feld; jeder Schuss kostet Energie. Ein Versorgungsschiff liefert Nachschub, und ein Reparaturroboter kann Löcher in der Station flicken, was ebenfalls Energie verbraucht.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung, erschienen auf Kassette im VIC-20-Sechserpack von Commodore. Gesteuert wird über die Tastatur: Q, A, Z feuern die linken, E, D, C die rechten Laser; P, L, Semikolon und Schrägstrich bewegen den Roboter, mit dem Doppelpunkt baut er.\n\nCode: Duane Later",
+  "texts": {
+    "de": "Blaue Wesen mit finsteren Mienen sinken im Zickzack auf eine Raumstation herab und dürfen deren Energiezellen nicht erreichen. Sechs fest eingebaute Laser, je drei an den Seitenwänden, feuern quer über das Feld; jeder Schuss kostet Energie. Ein Versorgungsschiff liefert Nachschub, und ein Reparaturroboter kann Löcher in der Station flicken, was ebenfalls Energie verbraucht.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung, erschienen auf Kassette im VIC-20-Sechserpack von Commodore. Gesteuert wird über die Tastatur: Q, A, Z feuern die linken, E, D, C die rechten Laser; P, L, Semikolon und Schrägstrich bewegen den Roboter, mit dem Doppelpunkt baut er.\n\nCode: Duane Later",
+    "en": "Frowning blue creatures zigzag down toward a space station and must not reach its power cells. Six fixed lasers, three on each side wall, fire across the field, and every shot costs energy. A supply ship brings fresh power, and a repair robot can patch holes in the station, which also uses energy.\n\nBASIC program for the unexpanded VIC-20, released on cassette as part of Commodore's VIC-20 six pack. Controlled from the keyboard: Q, A, Z fire the left lasers and E, D, C the right ones; P, L, semicolon and slash move the robot, and the colon makes it build.\n\nCode: Duane Later"
+  },
+  "images": {
+    "ss": "images/53/534635a340c5f39097b22f50a77553c3cfd18fc7.png",
+    "sstitle": "images/24/242c390c68bbf9660ff1ab758d6cce7c220cdfd3.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

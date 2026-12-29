@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "d06dcc687aca11dc37f12d080e7401e0af7ff75c",
+  "md5": "d21b53b78756725bc57a9bba2546134b",
+  "crc32": "3abe5124",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "AE (1982)(Broderbund)[a][A000][multipart].crt"
+  ],
+  "title": "A.E.",
+  "year": "1983",
+  "publisher": "Broderbund",
+  "developer": "Steven Ohmert",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Rochenförmige Roboter, einst zur Bekämpfung der Umweltverschmutzung gebaut, sind außer Kontrolle geraten und greifen in geschwungenen Ketten an. Dabei fliegen sie vor und hinter Teilen der Landschaft vorbei und werden in der Ferne kleiner. Am unteren Bildrand fährt eine Raketenstellung nach links und rechts. Ihre Geschosse steigen, solange der Feuerknopf gehalten wird, und explodieren beim Loslassen; eine Explosion kann mehrere Gegner treffen.\n\nErschien als 16-KB-Steckmodul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick. Es gibt vier verschiedene Hintergründe. Das Original wurde für den Apple II und die Atari-Heimcomputer veröffentlicht.\n\nOriginal: Makoto Horai, Jun Wada · Code: Steven Ohmert (VC20)",
+  "texts": {
+    "de": "Rochenförmige Roboter, einst zur Bekämpfung der Umweltverschmutzung gebaut, sind außer Kontrolle geraten und greifen in geschwungenen Ketten an. Dabei fliegen sie vor und hinter Teilen der Landschaft vorbei und werden in der Ferne kleiner. Am unteren Bildrand fährt eine Raketenstellung nach links und rechts. Ihre Geschosse steigen, solange der Feuerknopf gehalten wird, und explodieren beim Loslassen; eine Explosion kann mehrere Gegner treffen.\n\nErschien als 16-KB-Steckmodul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick. Es gibt vier verschiedene Hintergründe. Das Original wurde für den Apple II und die Atari-Heimcomputer veröffentlicht.\n\nOriginal: Makoto Horai, Jun Wada · Code: Steven Ohmert (VC20)",
+    "en": "Ray-shaped robots, once built to fight pollution, have run out of control and attack in curving chains. They pass in front of and behind parts of the scenery and shrink into the distance. A missile battery moves left and right along the bottom of the screen. Its missiles climb for as long as the fire button is held and explode when it is released; one explosion can hit several enemies.\n\nReleased as a 16 KB cartridge for the unexpanded VIC-20, runs on PAL and NTSC. Played with a joystick. There are four different backgrounds. The original was published for the Apple II and the Atari home computers.\n\nOriginal: Makoto Horai, Jun Wada · Code: Steven Ohmert (VIC-20)"
+  },
+  "images": {
+    "ss": "images/58/58d0280514a81d1f3c1787bd4d107730ba4c1c43.png",
+    "sstitle": "images/2d/2dd972af663d37a2870fa5c30bc01258320a65a1.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

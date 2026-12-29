@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5559760814f72f839d4967b4010a9c49764fb8a9",
+  "md5": "a6a435c5a655b903f1f6fd8da308b31d",
+  "crc32": "e7576197",
+  "size": 204570,
+  "format": "TAP",
+  "files": [
+    "Great Adventure (1982)(CommData).tap"
+  ],
+  "title": "Great Adventure",
+  "year": "1982",
+  "publisher": "Comm*Data Computer House",
+  "genres": [
+    "Rollenspiele",
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Die Figur erkundet eine Landschaft mit Bergen, Höhlen und einem Gewässer, um einen Schatz zu finden, der in einer versiegelten Höhle liegt. Dafür braucht sie eine Schriftrolle, die sie per Boot zu einem Zauberer bringt, der den Bann löst. Unterwegs lauern Vipernnester, Trolle und ein Drache, gegen den man kämpfen oder mit Gold verhandeln kann. Alles muss innerhalb eines Jahres Spielzeit gelingen.\n\nKassette für den VC20 ohne Speichererweiterung. Vor Beginn wählt man, ob die Figur auf Stärke oder Überredung setzt. Gelaufen wird mit F1 (hoch), F7 (runter), F3 (links) und F5 (rechts), Q hält das Spiel an; in Begegnungen entscheidet F für Kampf oder B für Handel.",
+  "texts": {
+    "de": "Die Figur erkundet eine Landschaft mit Bergen, Höhlen und einem Gewässer, um einen Schatz zu finden, der in einer versiegelten Höhle liegt. Dafür braucht sie eine Schriftrolle, die sie per Boot zu einem Zauberer bringt, der den Bann löst. Unterwegs lauern Vipernnester, Trolle und ein Drache, gegen den man kämpfen oder mit Gold verhandeln kann. Alles muss innerhalb eines Jahres Spielzeit gelingen.\n\nKassette für den VC20 ohne Speichererweiterung. Vor Beginn wählt man, ob die Figur auf Stärke oder Überredung setzt. Gelaufen wird mit F1 (hoch), F7 (runter), F3 (links) und F5 (rechts), Q hält das Spiel an; in Begegnungen entscheidet F für Kampf oder B für Handel.",
+    "en": "The character explores a landscape with mountains, caves and a stretch of water to find a treasure hidden in a sealed cave. This takes a scroll that has to be carried by boat to a wizard, who lifts the spell. Vipers' nests, trolls and a dragon lie in wait; the dragon can be fought or bargained with for gold. Everything has to be done within one year of game time.\n\nCassette for the unexpanded VIC-20. Before starting, the player chooses whether the character relies on strength or persuasion. Move with F1 (up), F7 (down), F3 (left) and F5 (right); Q pauses the game. In encounters, F means fight and B means bargain."
+  },
+  "images": {
+    "ss": "images/dd/dd9079e3b54d5a0acb278c59251cbcd2d35bef93.png",
+    "sstitle": "images/9b/9b3723cb985b49f0bfc974bed90edda3713b5a61.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

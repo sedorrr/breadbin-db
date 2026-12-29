@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7642714a10a2625b3ca4d50d9e7ba01ba08a4fa3",
+  "md5": "6cb649adb5894073fdc39e012edfd605",
+  "crc32": "ac77913d",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Cosmic Cruncher (1982)(Commodore)(NTSC-PAL)[a][A000].crt"
+  ],
+  "title": "Cosmic Cruncher",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "In einem Labyrinth im Weltraum frisst ein Commodore-Logo alle Punkte auf und weicht dabei vier außerirdischen Verfolgern aus. Das Spielprinzip folgt Pac-Man. Ist ein Labyrinth leer, geht es in der nächsten Galaxie mit anderem Aufbau und anderen Farben weiter.\n\n8-KB-Modul (VIC-1922), läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. F1 startet, gesteuert wird mit dem Joystick. Commodore brachte das Spiel als Ersatz für Jelly Monsters heraus, die Pac-Man-Umsetzung von HAL Laboratory, die nach einem Rechtsstreit mit Atari vom Markt ging.",
+  "texts": {
+    "de": "In einem Labyrinth im Weltraum frisst ein Commodore-Logo alle Punkte auf und weicht dabei vier außerirdischen Verfolgern aus. Das Spielprinzip folgt Pac-Man. Ist ein Labyrinth leer, geht es in der nächsten Galaxie mit anderem Aufbau und anderen Farben weiter.\n\n8-KB-Modul (VIC-1922), läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. F1 startet, gesteuert wird mit dem Joystick. Commodore brachte das Spiel als Ersatz für Jelly Monsters heraus, die Pac-Man-Umsetzung von HAL Laboratory, die nach einem Rechtsstreit mit Atari vom Markt ging.",
+    "en": "In a maze set in space, a Commodore logo eats all the dots while avoiding four alien pursuers. The gameplay follows Pac-Man. Once a maze has been cleared, play continues in the next galaxy with a different layout and different colours.\n\n8 KB cartridge (VIC-1922) that runs without a memory expansion on PAL and NTSC machines. F1 starts the game, control is by joystick. Commodore released it as a replacement for Jelly Monsters, HAL Laboratory's Pac-Man conversion, which was withdrawn after a legal dispute with Atari."
+  },
+  "images": {
+    "ss": "images/75/753996781fa4fc06c79b3155e1e3041d9255df6d.png",
+    "sstitle": "images/3f/3f13a9217363e3f0a108e2c0cd78f10a884fded9.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

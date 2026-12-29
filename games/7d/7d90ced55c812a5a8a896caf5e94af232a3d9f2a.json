@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "7d90ced55c812a5a8a896caf5e94af232a3d9f2a",
+  "md5": "2d51626e151a5ec433ac38ac098231d6",
+  "crc32": "2308f80b",
+  "size": 467491,
+  "format": "TAP",
+  "files": [
+    "Number Chaser (1982)(ASK)[8k].tap"
+  ],
+  "title": "Number Chaser",
+  "year": "1982",
+  "publisher": "Applied Systems Knowledge (ASK)",
+  "developer": "Applied Systems Knowledge",
+  "genres": [
+    "Lernspiel",
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Ein Autorennen, bei dem Ergebnisse von Malaufgaben geschätzt werden. Über den vier Fahrspuren steht je eine Zahl; der eigene Wagen muss auf die Spur mit dem Wert, der dem richtigen Ergebnis am nächsten kommt. Gute Schätzungen machen ihn schneller, falsche bremsen ihn, und der Wagen des Computers holt auf. Vier Schwierigkeitsstufen bestimmen die Größe der Zahlen.\n\nBraucht auf dem VC20 eine Speichererweiterung von 8 KByte und erschien auf Kassette. Die Anzeige nennt die aktuelle und die bisher höchste Geschwindigkeit. Umsetzungen gab es unter anderem für BBC Micro, Dragon 32 und Commodore 16.",
+  "texts": {
+    "de": "Ein Autorennen, bei dem Ergebnisse von Malaufgaben geschätzt werden. Über den vier Fahrspuren steht je eine Zahl; der eigene Wagen muss auf die Spur mit dem Wert, der dem richtigen Ergebnis am nächsten kommt. Gute Schätzungen machen ihn schneller, falsche bremsen ihn, und der Wagen des Computers holt auf. Vier Schwierigkeitsstufen bestimmen die Größe der Zahlen.\n\nBraucht auf dem VC20 eine Speichererweiterung von 8 KByte und erschien auf Kassette. Die Anzeige nennt die aktuelle und die bisher höchste Geschwindigkeit. Umsetzungen gab es unter anderem für BBC Micro, Dragon 32 und Commodore 16.",
+    "en": "A car race built around estimating the answers to multiplication sums. Each of the four lanes is marked with a number, and you have to steer into the lane whose value is closest to the correct result. Good estimates speed your car up, wrong ones slow it down and let the computer's car catch up. Four skill levels determine the size of the numbers.\n\nNeeds an 8 KB memory expansion on the VIC-20 and was released on cassette. The display shows the current speed and the top speed so far. Versions followed for the BBC Micro, Dragon 32 and Commodore 16, among others."
+  },
+  "images": {
+    "ss": "images/89/898af17e5d8651a981a68dc86727a84cdc7cbc97.png",
+    "sstitle": "images/b2/b21f282b804e77a4113ba557866da30f633b4bfc.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

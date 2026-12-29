@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "36f25aa9afdcb0706e34205deb98e6bc71467adc",
+  "md5": "7a55ddc196eb64f2a307fd12334c805e",
+  "crc32": "450db796",
+  "size": 16384,
+  "format": "CRT",
+  "files": [
+    "Battlezone (1983)(Atari)(NTSC)[6000].crt"
+  ],
+  "title": "Battlezone",
+  "year": "1983",
+  "publisher": "Atarisoft",
+  "genres": [
+    "Shooter",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Atari-Automaten: Aus der Sicht eines Panzerfahrers geht es über eine Ebene, deren Hindernisse und Gegner als Drahtgittergrafik gezeichnet sind. Ein Radar und Textmeldungen geben an, in welcher Richtung ein Gegner steht. Über das Fadenkreuz wird gezielt, bevor der andere trifft.\n\n16-KB-Modul in NTSC-Fassung, läuft ohne Speichererweiterung. Gesteuert wird mit dem Joystick. Im Modul stehen das Datum 31.12.1983 und der Vermerk „(c) 1983 atari“.",
+  "texts": {
+    "de": "Umsetzung des Atari-Automaten: Aus der Sicht eines Panzerfahrers geht es über eine Ebene, deren Hindernisse und Gegner als Drahtgittergrafik gezeichnet sind. Ein Radar und Textmeldungen geben an, in welcher Richtung ein Gegner steht. Über das Fadenkreuz wird gezielt, bevor der andere trifft.\n\n16-KB-Modul in NTSC-Fassung, läuft ohne Speichererweiterung. Gesteuert wird mit dem Joystick. Im Modul stehen das Datum 31.12.1983 und der Vermerk „(c) 1983 atari“.",
+    "en": "A conversion of the Atari arcade game: seen from the driver's seat of a tank, the player crosses a plain whose obstacles and enemies are drawn as wireframes. A radar and text messages show which direction an enemy is in. The gunsight is used to aim before the opponent scores a hit.\n\n16 KB cartridge, NTSC version, runs without a memory expansion. Controlled by joystick. The ROM contains the date 31 December 1983 and the notice “(c) 1983 atari”."
+  },
+  "images": {
+    "ss": "images/36/36d8c1007abb61f495f1319d7fc994e9d2fbecd9.png",
+    "sstitle": "images/5e/5e54cc9b34415659c04615caa28ec5b01889d690.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

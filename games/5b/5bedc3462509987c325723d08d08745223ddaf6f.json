@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5bedc3462509987c325723d08d08745223ddaf6f",
+  "md5": "59c707cb69dbd3c71b82c840b0aca1a8",
+  "crc32": "ad217e63",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Arachnoid (1982)(UMI)[a][6000][multipart].crt"
+  ],
+  "title": "Arachnoid",
+  "year": "1982",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "Allen Pulsifer",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Vom unteren Bildschirmrand aus nimmt eine Spinne Insekten unter Beschuss, die von oben herabkommen. Das Spielprinzip entspricht dem Automatenspiel Centipede: Zwischen Spielfigur und Angreifern liegen Hindernisse über das Spielfeld verstreut.\n\nModul für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick. Laut Copyright-Vermerk im Programm entstand der Code bereits 1980. UMI brachte 1982 mit Video Vermin noch ein zweites Spiel nach dem Vorbild von Centipede heraus.\n\nCode: Allen Pulsifer",
+  "texts": {
+    "de": "Vom unteren Bildschirmrand aus nimmt eine Spinne Insekten unter Beschuss, die von oben herabkommen. Das Spielprinzip entspricht dem Automatenspiel Centipede: Zwischen Spielfigur und Angreifern liegen Hindernisse über das Spielfeld verstreut.\n\nModul für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick. Laut Copyright-Vermerk im Programm entstand der Code bereits 1980. UMI brachte 1982 mit Video Vermin noch ein zweites Spiel nach dem Vorbild von Centipede heraus.\n\nCode: Allen Pulsifer",
+    "en": "From the bottom of the screen, a spider fires at insects that come down from above. The game works like the arcade title Centipede: obstacles are scattered across the playfield between the player and the attackers.\n\nCartridge for the VIC-20 without memory expansion. Controlled with a joystick. According to a copyright notice inside the program, the code dates back to 1980. In 1982 UMI also released Video Vermin, a second game modelled on Centipede.\n\nCode: Allen Pulsifer"
+  },
+  "images": {
+    "ss": "images/a3/a3e403a25c4dcdbdc3ef5cc505e982dcf6724ccf.png",
+    "sstitle": "images/5f/5fbd8eb8aa9e9be343392b7e118a2a443f41b3a4.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

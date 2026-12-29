@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "d7695e88aa228db67b277a856e555ef573cf96ee",
+  "md5": "0221305843a45e6d0ce719bfd5cfed04",
+  "crc32": "3baf7f30",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Amok! (1981)(UMI)[o][A000].crt"
+  ],
+  "title": "Amok!",
+  "year": "1981",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "Roger L. Merritt",
+  "genres": [
+    "Shooter",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Auf einer Raumstation sind die Roboter außer Kontrolle geraten und müssen Raum für Raum abgeschossen werden. Das Spielprinzip folgt dem Automatenspiel Berzerk: Nicht nur die Roboter und ihre Schüsse sind tödlich, sondern auch jede Berührung der Wände. Hinter dem Spieler schließt sich die Tür, und im nächsten Raum warten Roboter in anderen Farben. Grüne bringen 5 Punkte, blaue 15, rote 25 und schwarze 35; bei 1.500 Punkten gibt es ein zusätzliches Leben.\n\nModul für den VC20 ohne Speichererweiterung; es gab das Spiel auch auf Kassette, in Großbritannien von Audiogenic. Neun Schwierigkeitsstufen. Gesteuert wird mit dem Joystick oder mit den Tasten U, H, J, N und Shift; F8 startet das Spiel. Als Nachfolger erschien Super Amok.\n\nCode: Roger L. Merritt",
+  "texts": {
+    "de": "Auf einer Raumstation sind die Roboter außer Kontrolle geraten und müssen Raum für Raum abgeschossen werden. Das Spielprinzip folgt dem Automatenspiel Berzerk: Nicht nur die Roboter und ihre Schüsse sind tödlich, sondern auch jede Berührung der Wände. Hinter dem Spieler schließt sich die Tür, und im nächsten Raum warten Roboter in anderen Farben. Grüne bringen 5 Punkte, blaue 15, rote 25 und schwarze 35; bei 1.500 Punkten gibt es ein zusätzliches Leben.\n\nModul für den VC20 ohne Speichererweiterung; es gab das Spiel auch auf Kassette, in Großbritannien von Audiogenic. Neun Schwierigkeitsstufen. Gesteuert wird mit dem Joystick oder mit den Tasten U, H, J, N und Shift; F8 startet das Spiel. Als Nachfolger erschien Super Amok.\n\nCode: Roger L. Merritt",
+    "en": "The robots on a space station have run out of control and must be shot, room by room. The game follows the arcade title Berzerk: not only the robots and their shots are deadly, but any contact with the walls as well. The door closes behind the player, and robots in other colours wait in the next room. Green ones score 5 points, blue 15, red 25 and black 35; an extra life is awarded at 1,500 points.\n\nCartridge for the VIC-20 without memory expansion; the game was also sold on cassette, in the UK by Audiogenic. Nine skill levels. Controlled with a joystick or the keys U, H, J, N and Shift; F8 starts the game. A sequel followed under the name Super Amok.\n\nCode: Roger L. Merritt"
+  },
+  "images": {
+    "ss": "images/ad/ad06e326a3cd0e4e1f030f7cc313f2697fe304f0.png",
+    "sstitle": "images/25/25785198d657ee6631fb37dd9ff53284f4ebba28.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "67f4c437f35ba58f7b6c5c251c7c4311627ad7d9",
+  "md5": "0a07c6ec096f9f7a70c08abbd53cbf86",
+  "crc32": "b0d8effb",
+  "size": 436197,
+  "format": "TAP",
+  "files": [
+    "Arcadia (1982)(Imagine)[a].tap"
+  ],
+  "title": "Arcadia",
+  "year": "1982",
+  "publisher": "Imagine Software",
+  "developer": "David H. Lawson",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Am unteren Bildrand steuert der Spieler ein Raumschiff und wehrt Wellen von Außerirdischen ab, die sich unregelmäßig über den Bildschirm bewegen. Deckung gibt es nicht, dafür darf das Schiff auch ein Stück nach oben fliegen. Jede der zwölf Wellen läuft gegen einen Zähler: Bis er abgelaufen ist, muss man alle Gegner abschießen oder überleben. Danach beginnt das Spiel wieder mit der ersten Welle.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, PAL. Das Spiel erschien auch für den ZX Spectrum; auf dem VC20 kommen die Wellen in anderer Reihenfolge.\n\nCode: David H. Lawson",
+  "texts": {
+    "de": "Am unteren Bildrand steuert der Spieler ein Raumschiff und wehrt Wellen von Außerirdischen ab, die sich unregelmäßig über den Bildschirm bewegen. Deckung gibt es nicht, dafür darf das Schiff auch ein Stück nach oben fliegen. Jede der zwölf Wellen läuft gegen einen Zähler: Bis er abgelaufen ist, muss man alle Gegner abschießen oder überleben. Danach beginnt das Spiel wieder mit der ersten Welle.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, PAL. Das Spiel erschien auch für den ZX Spectrum; auf dem VC20 kommen die Wellen in anderer Reihenfolge.\n\nCode: David H. Lawson",
+    "en": "At the bottom of the screen the player controls a spaceship and fends off waves of aliens that move erratically across the screen. There is no cover, but the ship can also fly part of the way up. Each of the twelve waves runs against a counter: until it expires, the player has to shoot all enemies or survive. After that the game starts again with the first wave.\n\nCassette game for the unexpanded VIC-20, PAL. The game was also released for the ZX Spectrum; on the VIC-20 the waves appear in a different order.\n\nCode: David H. Lawson"
+  },
+  "images": {
+    "ss": "images/fe/fec295f34666fdbf67ba501f190d5f155d6b43cb.png",
+    "sstitle": "images/69/69c21def03f1324398987fb5aaf5aa13badc2b2d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

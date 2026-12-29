@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "13959eab804ac107f1648d526951131ba7d9aaa6",
+  "md5": "64dd00a89843bbd3f0bcc211e7bc7d21",
+  "crc32": "a99b291e",
+  "size": 526750,
+  "format": "TAP",
+  "files": [
+    "Digger (19xx)(Mr. Micro)[8k].tap"
+  ],
+  "title": "Digger",
+  "year": "1983",
+  "publisher": "Mr. Micro",
+  "developer": "Jason Benham",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Grabspiel nach dem Vorbild von „Dig Dug“. Der Spieler gräbt Gänge durch das Erdreich, sammelt Edelsteine ein und entkommt den Monstern, die ihm durch die Tunnel folgen. Eine Runde endet, wenn alle Edelsteine geholt oder alle Monster besiegt sind; zeitweise erscheint außerdem ein Bonuspreis. Ein Extraleben gibt es bei 30.000 Punkten, die zehn besten Ergebnisse stehen in einer „Hall of Fame“.\n\nKassette für den VC20 mit mindestens 8-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit Y (hoch), N (runter), G (links), J (rechts) und Leertaste.\n\nCode: Jason Benham",
+  "texts": {
+    "de": "Ein Grabspiel nach dem Vorbild von „Dig Dug“. Der Spieler gräbt Gänge durch das Erdreich, sammelt Edelsteine ein und entkommt den Monstern, die ihm durch die Tunnel folgen. Eine Runde endet, wenn alle Edelsteine geholt oder alle Monster besiegt sind; zeitweise erscheint außerdem ein Bonuspreis. Ein Extraleben gibt es bei 30.000 Punkten, die zehn besten Ergebnisse stehen in einer „Hall of Fame“.\n\nKassette für den VC20 mit mindestens 8-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit Y (hoch), N (runter), G (links), J (rechts) und Leertaste.\n\nCode: Jason Benham",
+    "en": "A digging game modelled on “Dig Dug”. The player tunnels through the earth, collects gems and escapes the monsters that follow through the passages. A round ends when all gems have been collected or all monsters defeated; a bonus prize also appears for a while. An extra life is awarded at 30,000 points, and the ten best scores are listed in a “Hall of Fame”.\n\nCassette for the VIC-20 with at least 8 KB expansion. Played with a joystick or with Y (up), N (down), G (left), J (right) and space.\n\nCode: Jason Benham"
+  },
+  "images": {
+    "ss": "images/ac/ac002f0027cf604f89a40551f1fc9137101220b2.png",
+    "sstitle": "images/c5/c59415224c1cfb04e2462d1119d1f827c52f22cf.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

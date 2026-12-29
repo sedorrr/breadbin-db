@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f1ed2abe074f3c8176b35db9829c4935c2cc0a7b",
+  "md5": "827b2fe66a093ed673586fd2f84c2335",
+  "crc32": "8abfbe21",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "K-Star Patrol (1982)(CBS)(PAL)[6000][multipart].crt"
+  ],
+  "title": "K-Star Patrol",
+  "year": "1983",
+  "publisher": "CBS Software",
+  "developer": "Jim Stolzenfeld",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Staffel aus acht Raumschiffen fliegt von links nach rechts über die Oberfläche eines fremden Planeten und durchquert zehn Sektoren in Feindeshand. Gesteuert wird das Führungsschiff, das die nachfolgenden Schiffe vor Angreifern schützt; dabei helfen ein kurzzeitiger Schutzschild und ein kleiner Vorrat an Bomben, die alle Gegner auf dem Bildschirm beseitigen. Ein Weltraum-Egel lässt sich nur durch Beschuss vertreiben und blockiert die Bordwaffe, wenn er sich festsetzt. Wird das Führungsschiff getroffen, rückt das nächste Schiff der Staffel nach.\n\nModul für den VC20 ohne Speichererweiterung, PAL. Gespielt wird mit dem Joystick, zu zweit abwechselnd. Die Vorlage für Atari-8-Bit-Rechner erschien 1982, ebenfalls bei CBS Software.\n\nCode: Jim Stolzenfeld (VC20-Umsetzung), Keith Dreyer und Torre Meeder (Original)",
+  "texts": {
+    "de": "Eine Staffel aus acht Raumschiffen fliegt von links nach rechts über die Oberfläche eines fremden Planeten und durchquert zehn Sektoren in Feindeshand. Gesteuert wird das Führungsschiff, das die nachfolgenden Schiffe vor Angreifern schützt; dabei helfen ein kurzzeitiger Schutzschild und ein kleiner Vorrat an Bomben, die alle Gegner auf dem Bildschirm beseitigen. Ein Weltraum-Egel lässt sich nur durch Beschuss vertreiben und blockiert die Bordwaffe, wenn er sich festsetzt. Wird das Führungsschiff getroffen, rückt das nächste Schiff der Staffel nach.\n\nModul für den VC20 ohne Speichererweiterung, PAL. Gespielt wird mit dem Joystick, zu zweit abwechselnd. Die Vorlage für Atari-8-Bit-Rechner erschien 1982, ebenfalls bei CBS Software.\n\nCode: Jim Stolzenfeld (VC20-Umsetzung), Keith Dreyer und Torre Meeder (Original)",
+    "en": "A squadron of eight starships flies from left to right above the surface of an alien planet, crossing ten enemy-held sectors. The player steers the lead ship and protects the ones behind it, aided by a shield that can be raised briefly and a small supply of bombs that remove every enemy on screen. A space leech can only be driven off by gunfire and blocks the ship's weapon once it has latched on. When the lead ship is hit, the next one in the squadron takes its place.\n\nCartridge for the VIC-20 without memory expansion, PAL. Played with a joystick; two players take turns. The original for Atari 8-bit computers came out in 1982, also from CBS Software.\n\nCode: Jim Stolzenfeld (VIC-20 conversion), Keith Dreyer and Torre Meeder (original)"
+  },
+  "images": {
+    "ss": "images/63/63017d0b433c615e5598ad25de546c3d74dba9d6.png",
+    "sstitle": "images/48/4817808e64f900302f3d057c76eb8ba9e5bb57fa.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

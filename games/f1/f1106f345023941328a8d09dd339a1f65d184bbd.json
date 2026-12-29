@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f1106f345023941328a8d09dd339a1f65d184bbd",
+  "md5": "12a2cf98cc252cfd0137943442798fc8",
+  "crc32": "d0821322",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Mutant Herd (1982)(Thorn EMI)(PAL)[A000].crt"
+  ],
+  "title": "Mutant Herd",
+  "year": "1983",
+  "publisher": "Thorn EMI",
+  "developer": "Grahame Hampton-Matthews",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Aus vier Bauen in den Bildschirmecken kriechen Mutanten auf ein Kraftwerk in der Bildmitte zu. Mit einem waagerechten und einem senkrechten Laserstrahl drängt man sie zum Rand zurück. Zugleich gilt es, eine eigene Figur in einen der Baue zu lotsen: Dort weicht sie auf einer Leiter fallenden Steinen aus und legt Sprengladungen an die Eier und schließlich an die Mutantenkönigin. Mit jedem verschlossenen Bau werden die Strahlen lückenhafter; eine Runde ist geschafft, wenn alle vier zerstört sind.\n\nModul (THC 22004, 8 KByte) für den VC20 ohne Speichererweiterung, PAL; das Programm trägt einen Copyright-Vermerk von 1982, in den Handel kam es Anfang 1983. Gespielt wird mit Joystick oder Tastatur, mit gedrücktem Feuerknopf lassen die Strahlen die eigenen Figuren durch. F1 startet für einen, F3 für zwei Spieler.\n\nEntwurf: Jeremy Smith · Code: Grahame Hampton-Matthews",
+  "texts": {
+    "de": "Aus vier Bauen in den Bildschirmecken kriechen Mutanten auf ein Kraftwerk in der Bildmitte zu. Mit einem waagerechten und einem senkrechten Laserstrahl drängt man sie zum Rand zurück. Zugleich gilt es, eine eigene Figur in einen der Baue zu lotsen: Dort weicht sie auf einer Leiter fallenden Steinen aus und legt Sprengladungen an die Eier und schließlich an die Mutantenkönigin. Mit jedem verschlossenen Bau werden die Strahlen lückenhafter; eine Runde ist geschafft, wenn alle vier zerstört sind.\n\nModul (THC 22004, 8 KByte) für den VC20 ohne Speichererweiterung, PAL; das Programm trägt einen Copyright-Vermerk von 1982, in den Handel kam es Anfang 1983. Gespielt wird mit Joystick oder Tastatur, mit gedrücktem Feuerknopf lassen die Strahlen die eigenen Figuren durch. F1 startet für einen, F3 für zwei Spieler.\n\nEntwurf: Jeremy Smith · Code: Grahame Hampton-Matthews",
+    "en": "Mutants crawl from four burrows in the corners of the screen towards a powerhouse in the middle. A horizontal and a vertical laser beam are used to push them back to the edge. At the same time the player has to guide a figure of their own into one of the burrows, where it dodges falling rocks on a ladder and plants explosives next to the eggs and finally the mutant queen. With every burrow sealed the beams develop more gaps; a round is complete when all four are destroyed.\n\nCartridge (THC 22004, 8 KB) for the VIC-20 without a memory expansion, PAL; the program carries a 1982 copyright notice and went on sale in early 1983. It is played with joystick or keyboard, and holding the fire button lets the player's own figures pass through the beams. F1 starts a game for one player, F3 for two.\n\nDesign: Jeremy Smith · Code: Grahame Hampton-Matthews"
+  },
+  "images": {
+    "ss": "images/1c/1c17cb993ff6a553775fb4ce98c41b518db419fe.png",
+    "sstitle": "images/a2/a230e44440227d3cca6f9377685f096fcd0173e4.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

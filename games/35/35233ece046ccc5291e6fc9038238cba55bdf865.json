@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "35233ece046ccc5291e6fc9038238cba55bdf865",
+  "md5": "01272d446b4a287564331f67d8b9c793",
+  "crc32": "0cb9b80e",
+  "size": 2748,
+  "format": "PRG",
+  "files": [
+    "Seahunt (1981)(Creative).prg"
+  ],
+  "title": "Seahunt",
+  "year": "1981",
+  "publisher": "Creative Software",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Man steuert ein U-Boot am unteren Bildrand und schießt auf Schiffe, die waagerecht darüber hinwegfahren. Gespielt wird auf Zeit um Punkte, der Höchststand wird angezeigt. Vor dem Start wählt man eine von zwei Spielstufen.\n\nFür den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder über die Tastatur, gefeuert mit dem Feuerknopf bzw. der Leertaste.",
+  "texts": {
+    "de": "Man steuert ein U-Boot am unteren Bildrand und schießt auf Schiffe, die waagerecht darüber hinwegfahren. Gespielt wird auf Zeit um Punkte, der Höchststand wird angezeigt. Vor dem Start wählt man eine von zwei Spielstufen.\n\nFür den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder über die Tastatur, gefeuert mit dem Feuerknopf bzw. der Leertaste.",
+    "en": "The player controls a submarine at the bottom of the screen and fires at ships passing horizontally above it. It is a timed game played for points, with the high score shown. Before the start one of two levels is chosen.\n\nFor the unexpanded VIC-20. It is played with a joystick or the keyboard, firing with the fire button or the space bar."
+  },
+  "images": {
+    "ss": "images/53/5317cfd0bbb0c1de0eaa1fb0e1d2df500a8c94f6.png",
+    "sstitle": "images/6d/6d500a95aa682495b58757dcd2dbbcec67d9de36.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

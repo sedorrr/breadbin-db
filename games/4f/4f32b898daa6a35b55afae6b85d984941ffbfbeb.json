@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4f32b898daa6a35b55afae6b85d984941ffbfbeb",
+  "md5": "04474fa445ed59e87cb6d08c4b827a10",
+  "crc32": "b005ef9f",
+  "size": 2639,
+  "format": "PRG",
+  "files": [
+    "Break Out (1983)(Anirog).prg"
+  ],
+  "title": "Break Out",
+  "year": "1983",
+  "publisher": "Anirog",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Schläger am unteren Rand hält der Spieler den Ball im Feld und räumt damit mehrere Reihen farbiger Steine ab. Geht der Ball verloren, ist eines der Leben weg; für abgeräumte Steine gibt es zwischendurch einen Bonus. Punktestand und Höchstwert werden festgehalten.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung. Der Schläger wird mit den Tasten L (links) und Semikolon (rechts) bewegt.",
+  "texts": {
+    "de": "Mit einem Schläger am unteren Rand hält der Spieler den Ball im Feld und räumt damit mehrere Reihen farbiger Steine ab. Geht der Ball verloren, ist eines der Leben weg; für abgeräumte Steine gibt es zwischendurch einen Bonus. Punktestand und Höchstwert werden festgehalten.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung. Der Schläger wird mit den Tasten L (links) und Semikolon (rechts) bewegt.",
+    "en": "With a bat at the bottom of the screen the player keeps the ball in play and clears several rows of coloured bricks with it. Losing the ball costs one of the lives, and clearing bricks earns a bonus along the way. The score and high score are kept.\n\nBASIC program for the unexpanded VIC-20. The bat is moved with the keys L (left) and semicolon (right)."
+  },
+  "images": {
+    "ss": "images/68/687d266d2fe37498e9ce5347f0e5a683e0dc6e69.png",
+    "sstitle": "images/02/025118da78e44420e22153ee543ecfc812681af3.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

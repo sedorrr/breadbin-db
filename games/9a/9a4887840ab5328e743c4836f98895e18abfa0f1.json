@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "9a4887840ab5328e743c4836f98895e18abfa0f1",
+  "md5": "f08ea6f709dca435cc96fb69e03cd7d8",
+  "crc32": "5462a6d7",
+  "size": 1118132,
+  "format": "TAP",
+  "files": [
+    "Spiders of Mars (1982)(UMI)[8k].tap"
+  ],
+  "title": "Spiders of Mars",
+  "year": "1982",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "Peter Fokos",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Als Fliege verteidigt man den Mars gegen Spinnen und ihre geflügelten Verbündeten: Hornissen, Libellen und Fledermäuse. Die Landschaft scrollt waagerecht wie in „Defender“. Spinnen lassen sich an Fäden herab und schießen, einmal gelandet, ihre Netze senkrecht nach oben; dazu kommen Lenkraketen und Bomben. Ist eine Welle besiegt, wechseln die Hintergrundfarben und es wird schwieriger.\n\nSteckmodul (UMI 1604) für den VC20 ohne Speichererweiterung; es gibt Fassungen für PAL und NTSC. Gesteuert wird mit Joystick oder Tastatur, geschossen mit Feuerknopf oder Leertaste. Der Schwierigkeitsgrad ist wählbar, alle 10.000 Punkte gibt es eine zusätzliche Fliege.\n\nCode: Peter Fokos",
+  "texts": {
+    "de": "Als Fliege verteidigt man den Mars gegen Spinnen und ihre geflügelten Verbündeten: Hornissen, Libellen und Fledermäuse. Die Landschaft scrollt waagerecht wie in „Defender“. Spinnen lassen sich an Fäden herab und schießen, einmal gelandet, ihre Netze senkrecht nach oben; dazu kommen Lenkraketen und Bomben. Ist eine Welle besiegt, wechseln die Hintergrundfarben und es wird schwieriger.\n\nSteckmodul (UMI 1604) für den VC20 ohne Speichererweiterung; es gibt Fassungen für PAL und NTSC. Gesteuert wird mit Joystick oder Tastatur, geschossen mit Feuerknopf oder Leertaste. Der Schwierigkeitsgrad ist wählbar, alle 10.000 Punkte gibt es eine zusätzliche Fliege.\n\nCode: Peter Fokos",
+    "en": "Playing as a fly, you defend Mars against spiders and their winged allies: hornets, dragonflies and bats. The landscape scrolls horizontally as in “Defender”. Spiders lower themselves on threads and, once landed, shoot their webs straight up; homing missiles and bombs add to the threat. When a wave has been beaten, the background colours change and the game gets harder.\n\nCartridge (UMI 1604) for the unexpanded VIC-20; there are versions for PAL and NTSC. Played with joystick or keyboard, firing with the fire button or the space bar. The skill level can be selected, and an extra fly is awarded every 10,000 points.\n\nCode: Peter Fokos"
+  },
+  "images": {
+    "ss": "images/d4/d4e830ff72fcd34c3a61bd9938af68d4c0f3bc99.png",
+    "sstitle": "images/57/578b82327f90965c830dd0515002f9a5126030f2.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

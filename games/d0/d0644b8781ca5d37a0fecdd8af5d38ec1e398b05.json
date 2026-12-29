@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d0644b8781ca5d37a0fecdd8af5d38ec1e398b05",
+  "md5": "f2e020e8e8fe0ea7165ab007b75d68a9",
+  "crc32": "800462a7",
+  "size": 916263,
+  "format": "TAP",
+  "files": [
+    "Fire Galaxy (1983)(Anirog)[16k].tap"
+  ],
+  "title": "Fire Galaxy",
+  "year": "1983",
+  "publisher": "Kingsoft",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Raumschiff fliegt seitwärts durch eine Landschaft voller Mauern und Gegner und darf dabei den Treibstoffvorrat nicht leer werden lassen. Das Spiel folgt dem Muster des Automaten „Scramble“. Nach jeder dritten Runde gibt es ein zusätzliches Schiff.\n\nBenötigt 16 KByte Speichererweiterung. F1 startet für eine Person, F3 für zwei; gespielt wird mit dem Joystick. In Großbritannien erschien das Spiel bei Anirog.",
+  "texts": {
+    "de": "Ein Raumschiff fliegt seitwärts durch eine Landschaft voller Mauern und Gegner und darf dabei den Treibstoffvorrat nicht leer werden lassen. Das Spiel folgt dem Muster des Automaten „Scramble“. Nach jeder dritten Runde gibt es ein zusätzliches Schiff.\n\nBenötigt 16 KByte Speichererweiterung. F1 startet für eine Person, F3 für zwei; gespielt wird mit dem Joystick. In Großbritannien erschien das Spiel bei Anirog.",
+    "en": "A spaceship flies sideways through a landscape full of walls and enemies and must not let its fuel run out. The game follows the pattern of the arcade game “Scramble”. An extra ship is awarded after every third round.\n\nRequires a 16 KB memory expansion. F1 starts a one-player game, F3 a two-player game; played with a joystick. In the United Kingdom it was released by Anirog."
+  },
+  "images": {
+    "ss": "images/09/09692ab1272f94e578c908382c53f21c0ddbc72f.png",
+    "sstitle": "images/33/3348cd201a6fb36ebec476b954ffe06158dba16c.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

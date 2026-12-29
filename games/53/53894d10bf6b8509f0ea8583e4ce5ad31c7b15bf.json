@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "53894d10bf6b8509f0ea8583e4ce5ad31c7b15bf",
+  "md5": "69629dc127e87a42d65803b1495dc216",
+  "crc32": "e7cf1e41",
+  "size": 2641,
+  "format": "PRG",
+  "files": [
+    "Solarian-V (1983)(Hurst, Robert).prg"
+  ],
+  "title": "Solarian-V",
+  "year": "1983",
+  "publisher": "Videosoft",
+  "developer": "Robert Hurst",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Außerirdische kommen einzeln vom oberen Bildschirmrand herab, pendeln dabei seitwärts und schießen nach unten; der Spieler wehrt sie mit seinem Schiff ab. Mit der Zeit feuern die Angreifer häufiger. Bei 8.000 Punkten gibt es ein zusätzliches Schiff, und auch ein Mutterschiff tritt auf.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick; gestartet wird mit Feuer oder F7. Das Programm ist eine Mischung aus BASIC und Maschinensprache.\n\nCode: Robert Hurst",
+  "texts": {
+    "de": "Außerirdische kommen einzeln vom oberen Bildschirmrand herab, pendeln dabei seitwärts und schießen nach unten; der Spieler wehrt sie mit seinem Schiff ab. Mit der Zeit feuern die Angreifer häufiger. Bei 8.000 Punkten gibt es ein zusätzliches Schiff, und auch ein Mutterschiff tritt auf.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick; gestartet wird mit Feuer oder F7. Das Programm ist eine Mischung aus BASIC und Maschinensprache.\n\nCode: Robert Hurst",
+    "en": "Aliens come down from the top of the screen one at a time, swaying sideways and firing downwards, and the player fends them off with a ship. As the game goes on, the attackers fire more often. An extra ship is awarded at 8,000 points, and a mother ship also appears.\n\nFor the unexpanded VIC-20, played with a joystick; fire or F7 starts the game. The program is a mix of BASIC and machine language.\n\nCode: Robert Hurst"
+  },
+  "images": {
+    "ss": "images/bd/bd016f05e38d7f0acf9253ab2a42ebed4c5d49a3.png",
+    "sstitle": "images/44/441b21fbb0be85617e80c0bb5309d43770072a6a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

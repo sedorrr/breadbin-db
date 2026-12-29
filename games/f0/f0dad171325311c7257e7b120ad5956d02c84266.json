@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f0dad171325311c7257e7b120ad5956d02c84266",
+  "md5": "fe8240b3f92b67dda56c799287ffb0a9",
+  "crc32": "5b9bd027",
+  "size": 270567,
+  "format": "TAP",
+  "files": [
+    "Reversi (1983)(Terminal).tap"
+  ],
+  "title": "Reversi",
+  "year": "1983",
+  "publisher": "Terminal Software",
+  "developer": "C. Robinson",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des Brettspiels Reversi auf einem Feld mit 8 × 8 Kästchen gegen den Computer. Wer gegnerische Steine in einer Reihe an beiden Enden einschließt, waagerecht, senkrecht oder diagonal, erobert sie. Ziel ist es, am Ende den größeren Teil des Bretts zu besitzen.\n\nVC20 ohne Speichererweiterung, Kassette, Steuerung über die Tastatur. Der Spieler führt die schwarzen Steine, legt fest, ob er beginnt, und gibt Züge als Feldangabe wie „c4“ ein; bei vollem Brett ruft „00“ die Wertung auf. Ein Anleitungsprogramm lädt das Spiel nach. Es erschien zusammen mit „Line Up 4“ auf einer Kassette.\n\nCode: C. Robinson",
+  "texts": {
+    "de": "Umsetzung des Brettspiels Reversi auf einem Feld mit 8 × 8 Kästchen gegen den Computer. Wer gegnerische Steine in einer Reihe an beiden Enden einschließt, waagerecht, senkrecht oder diagonal, erobert sie. Ziel ist es, am Ende den größeren Teil des Bretts zu besitzen.\n\nVC20 ohne Speichererweiterung, Kassette, Steuerung über die Tastatur. Der Spieler führt die schwarzen Steine, legt fest, ob er beginnt, und gibt Züge als Feldangabe wie „c4“ ein; bei vollem Brett ruft „00“ die Wertung auf. Ein Anleitungsprogramm lädt das Spiel nach. Es erschien zusammen mit „Line Up 4“ auf einer Kassette.\n\nCode: C. Robinson",
+    "en": "A version of the board game Reversi on an 8 × 8 board, played against the computer. Trapping a line of opposing pieces at both ends, horizontally, vertically or diagonally, captures them. The aim is to own the larger part of the board at the end.\n\nUnexpanded VIC-20, cassette, played with the keyboard. The player has the black pieces, chooses whether to move first and enters moves as a square such as “c4”; once the board is full, “00” brings up the score. An instruction program loads the game. It was released on one cassette together with “Line Up 4”.\n\nCode: C. Robinson"
+  },
+  "images": {
+    "ss": "images/3d/3d8430bc3c7c55ee510fda5ecbee144c9c091d65.png",
+    "sstitle": "images/59/59ff62ce82a81025f684973e5892297d8581840f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

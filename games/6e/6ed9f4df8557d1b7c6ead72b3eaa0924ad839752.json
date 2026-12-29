@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "6ed9f4df8557d1b7c6ead72b3eaa0924ad839752",
+  "md5": "57571f1d634a13464ac0173071b251d5",
+  "crc32": "8b7c882c",
+  "size": 708079,
+  "format": "TAP",
+  "files": [
+    "Rat Man (1982)(Llamasoft)[8k].tap"
+  ],
+  "title": "Ratman",
+  "year": "1982",
+  "publisher": "Llamasoft",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Hammer bewaffnet läuft Ratman am Boden hin und her und erschlägt Ratten, die von oben herabkommen. Im Boden klafft ein Loch, das sich mit den eigenen Bewegungen verschiebt: Fällt eine Ratte hindurch, wird sie zum Teufel und stößt von unten mit dem Speer nach den Füßen. Außerdem fliegen gelegentlich Pfeile durchs Bild, und wer gegen eine Ratte läuft, sitzt fest, bis er sie erschlagen hat. Man hat drei Leben, die Ratten greifen in Wellen an.\n\nBenötigt einen VC20 mit 8 KByte Speichererweiterung und erschien für PAL-Geräte. Gesteuert wird mit den Tasten < und > für links und rechts und Shift für den Hammer oder mit dem Joystick. Eine mehrseitige Anleitung ist im Spiel enthalten.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Mit einem Hammer bewaffnet läuft Ratman am Boden hin und her und erschlägt Ratten, die von oben herabkommen. Im Boden klafft ein Loch, das sich mit den eigenen Bewegungen verschiebt: Fällt eine Ratte hindurch, wird sie zum Teufel und stößt von unten mit dem Speer nach den Füßen. Außerdem fliegen gelegentlich Pfeile durchs Bild, und wer gegen eine Ratte läuft, sitzt fest, bis er sie erschlagen hat. Man hat drei Leben, die Ratten greifen in Wellen an.\n\nBenötigt einen VC20 mit 8 KByte Speichererweiterung und erschien für PAL-Geräte. Gesteuert wird mit den Tasten < und > für links und rechts und Shift für den Hammer oder mit dem Joystick. Eine mehrseitige Anleitung ist im Spiel enthalten.\n\nCode: Jeff Minter",
+    "en": "Armed with a hammer, Ratman runs back and forth along the ground, whacking rats that descend from above. There is a hole in the floor that shifts with your own movements: any rat passing through it becomes a devil that thrusts its spear up at your feet. Arrows occasionally fly across the screen too, and walking into a rat leaves you stuck until you have hammered it. You have three lives, and the rats attack in waves.\n\nRequires a VIC-20 with 8 KB memory expansion and was released for PAL machines. Controls are the < and > keys for left and right and Shift for the hammer, or a joystick. The game includes several pages of instructions.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/48/485fa0b976f74879aa2046173cf392afe8c6b509.png",
+    "sstitle": "images/16/16c207f01c3cdc32737e90887606de4a19a999f5.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

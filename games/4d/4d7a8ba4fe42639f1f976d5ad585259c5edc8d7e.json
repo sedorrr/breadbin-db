@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4d7a8ba4fe42639f1f976d5ad585259c5edc8d7e",
+  "md5": "03c2f0477fe1bfc3f6bea4d01bf719bf",
+  "crc32": "81ce7e81",
+  "size": 9080,
+  "format": "PRG",
+  "files": [
+    "Flight Path 737 (1984)(Anirog)[16k].prg"
+  ],
+  "title": "Flight Path 737",
+  "year": "1984",
+  "publisher": "Anirog",
+  "developer": "Vaughan Dow",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Flugsimulation eines Verkehrsflugzeugs: Nach dem Start muss man eine Bergkette überqueren und die Maschine sanft auf der Landebahn aufsetzen. Dabei zählen Geschwindigkeit, Höhe, Kurs, Klappen, Fahrwerk und Treibstoff. Von sechs Stufen bringen die höheren höhere Anforderungen, Triebwerksbrände und Seitenwind.\n\nBenötigt eine Speichererweiterung von 16 KByte. Gelenkt wird mit dem Joystick; F1, F3, F5 und F7 ändern die Geschwindigkeit, A und Z fahren das Fahrwerk ein und aus, V und F setzen die Klappen aus und ein, R schaltet den Umkehrschub und E löscht ein brennendes Triebwerk.\n\nCode: Vaughan Dow",
+  "texts": {
+    "de": "Flugsimulation eines Verkehrsflugzeugs: Nach dem Start muss man eine Bergkette überqueren und die Maschine sanft auf der Landebahn aufsetzen. Dabei zählen Geschwindigkeit, Höhe, Kurs, Klappen, Fahrwerk und Treibstoff. Von sechs Stufen bringen die höheren höhere Anforderungen, Triebwerksbrände und Seitenwind.\n\nBenötigt eine Speichererweiterung von 16 KByte. Gelenkt wird mit dem Joystick; F1, F3, F5 und F7 ändern die Geschwindigkeit, A und Z fahren das Fahrwerk ein und aus, V und F setzen die Klappen aus und ein, R schaltet den Umkehrschub und E löscht ein brennendes Triebwerk.\n\nCode: Vaughan Dow",
+    "en": "A flight simulation of an airliner: after take-off a mountain range has to be crossed and the plane set down gently on the runway. Speed, altitude, heading, flaps, undercarriage and fuel all matter. There are six levels, the higher ones adding tougher demands, engine fires and crosswinds.\n\nRequires a 16 KB memory expansion. Steering is by joystick; F1, F3, F5 and F7 change the speed, A and Z raise and lower the undercarriage, V and F extend and retract the flaps, R engages reverse thrust and E puts out an engine fire.\n\nCode: Vaughan Dow"
+  },
+  "images": {
+    "ss": "images/5e/5ed1fa9a4263f4c4cd19bc214ee5c6d63c5702ae.png",
+    "sstitle": "images/c9/c9c683c040aa876e8015cb781b2649fc5a1ce7ad.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

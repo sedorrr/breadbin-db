@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "8fa6b0d683c06e52cec63e5857cc8311d7336f0b",
+  "md5": "23fa287f35ed666318a0a17bad00bc0c",
+  "crc32": "c8a2eac3",
+  "size": 269077,
+  "format": "TAP",
+  "files": [
+    "Crazy Climber (1982)(Lyversoft).tap"
+  ],
+  "title": "Crazy Climber",
+  "year": "1982",
+  "publisher": "Lyversoft",
+  "developer": "Peter Milligan",
+  "genres": [
+    "Plattform",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem verwinkelten Baugerüst müssen alle Flaggen eingesammelt werden, bevor die Zeit abläuft. Das Gerüst ist unsicher: Teile können jederzeit herabfallen und die Spielfigur erschlagen. Wer unter einen der Ballons springt, schwebt schnell nach unten und kann dabei seitlich absteigen. Sind alle zwölf Flaggen geholt, geht es in die nächste Runde.\n\nLäuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette. Die Anleitung steht in einem eigenen Programmteil vor dem Spiel. Gesteuert wird mit der Tastatur: W hoch, X runter, A links, D rechts.\n\nCode: Peter Milligan",
+  "texts": {
+    "de": "Auf einem verwinkelten Baugerüst müssen alle Flaggen eingesammelt werden, bevor die Zeit abläuft. Das Gerüst ist unsicher: Teile können jederzeit herabfallen und die Spielfigur erschlagen. Wer unter einen der Ballons springt, schwebt schnell nach unten und kann dabei seitlich absteigen. Sind alle zwölf Flaggen geholt, geht es in die nächste Runde.\n\nLäuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette. Die Anleitung steht in einem eigenen Programmteil vor dem Spiel. Gesteuert wird mit der Tastatur: W hoch, X runter, A links, D rechts.\n\nCode: Peter Milligan",
+    "en": "All the flags on a maze of scaffolding have to be collected before time runs out. The structure is unsafe: pieces can drop at any moment and crush the climber. Jumping up beneath one of the balloons lets you float down quickly and step off to the side on the way. Once all twelve flags are collected, the next round begins.\n\nRuns on an unexpanded VIC-20 and was released on cassette. The instructions are a separate program loaded before the game. Keyboard controls: W up, X down, A left, D right.\n\nCode: Peter Milligan"
+  },
+  "images": {
+    "ss": "images/91/91e5d51d1665db4d4ffe3bd5ab3e59ca23ece001.png",
+    "sstitle": "images/a9/a90a5c264920e95f9857eff78f119d8e50780c88.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

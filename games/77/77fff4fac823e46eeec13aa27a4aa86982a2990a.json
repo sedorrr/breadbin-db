@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "77fff4fac823e46eeec13aa27a4aa86982a2990a",
+  "md5": "058aec945808c337600f841687b62aca",
+  "crc32": "0299d890",
+  "size": 325009,
+  "format": "TAP",
+  "files": [
+    "Dracula (1983)(Anirog).tap"
+  ],
+  "title": "Dracula",
+  "year": "1982",
+  "publisher": "Anirog",
+  "developer": "Bob",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler soll dem Grafen Dracula den Pflock ins Herz treiben, bevor dieser aus dem Grab steigt. Auf dem Weg dorthin gibt es Schlüssel, Pflock, Schaufel und Leiter, außerdem Bäume, Gräber und Gruben. Das Böse ist am Werk, um den Grafen zu schützen.\n\nVC20 ohne Speichererweiterung, Kassette. Gesteuert wird mit den Tasten P, Punkt, L und Semikolon. Eine Anleitung mit Erklärung der Bildschirmzeichen ist im Spiel enthalten.\n\nCode: Bob",
+  "texts": {
+    "de": "Der Spieler soll dem Grafen Dracula den Pflock ins Herz treiben, bevor dieser aus dem Grab steigt. Auf dem Weg dorthin gibt es Schlüssel, Pflock, Schaufel und Leiter, außerdem Bäume, Gräber und Gruben. Das Böse ist am Werk, um den Grafen zu schützen.\n\nVC20 ohne Speichererweiterung, Kassette. Gesteuert wird mit den Tasten P, Punkt, L und Semikolon. Eine Anleitung mit Erklärung der Bildschirmzeichen ist im Spiel enthalten.\n\nCode: Bob",
+    "en": "The player has to drive a stake through Count Dracula's heart before he rises from his grave. Along the way there are a key, the stake, a shovel and a ladder, as well as trees, graves and pits. Evil is at work to protect the Count.\n\nCassette for the unexpanded VIC-20. Controlled with the P, full stop, L and semicolon keys. The game includes instructions explaining the on-screen symbols.\n\nCode: Bob"
+  },
+  "images": {
+    "ss": "images/69/694ab61ed1e6e7aeccb3e847e5eb17ddfb0dfe1f.png",
+    "sstitle": "images/fa/fa401778d538c4fc1958cba77969db6d9c6c5bdd.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

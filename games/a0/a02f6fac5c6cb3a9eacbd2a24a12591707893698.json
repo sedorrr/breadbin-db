@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "a02f6fac5c6cb3a9eacbd2a24a12591707893698",
+  "md5": "1116d31f1cc510bff007e619aadebd28",
+  "crc32": "00167fcb",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Gorf (1982)(Commodore)[A000].crt"
+  ],
+  "title": "Gorf",
+  "year": "1982",
+  "publisher": "Commodore",
+  "developer": "Commodore",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Das Reich der Gorfianer bedroht die Erde, und ein einzelner Raumjäger stellt sich ihm in vier Missionen entgegen. Auf eine Angriffswelle in Formation unter einem nachlassenden Schutzschirm folgen Gegner mit Laserstrahl, Angreifer, die spiralförmig aus der Bildmitte kommen, und zuletzt das Flaggschiff, dessen Reaktor getroffen werden muss. Danach wird man befördert und beginnt mit stärkeren Gegnern von vorn.\n\nSteckmodul (VIC-1923, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC, Steuerung per Joystick. Gegenüber dem Midway-Automaten fehlen die Sprachausgabe und der „Galaxian“-Abschnitt.\n\nIm Spiel genannt: Bill Hindorff, Andy Finkel, Jeff Bruette, Eric Cotton, Mark Scott, Jimmy Snyder",
+  "texts": {
+    "de": "Das Reich der Gorfianer bedroht die Erde, und ein einzelner Raumjäger stellt sich ihm in vier Missionen entgegen. Auf eine Angriffswelle in Formation unter einem nachlassenden Schutzschirm folgen Gegner mit Laserstrahl, Angreifer, die spiralförmig aus der Bildmitte kommen, und zuletzt das Flaggschiff, dessen Reaktor getroffen werden muss. Danach wird man befördert und beginnt mit stärkeren Gegnern von vorn.\n\nSteckmodul (VIC-1923, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC, Steuerung per Joystick. Gegenüber dem Midway-Automaten fehlen die Sprachausgabe und der „Galaxian“-Abschnitt.\n\nIm Spiel genannt: Bill Hindorff, Andy Finkel, Jeff Bruette, Eric Cotton, Mark Scott, Jimmy Snyder",
+    "en": "The Gorfian Empire threatens Earth, and a lone space fighter takes it on in four missions. A wave attacking in formation, faced from behind a weakening force field, is followed by enemies with a laser beam, attackers spiralling out from the centre of the screen and finally the flagship, whose reactor has to be hit. The player is then promoted and starts again against stronger opponents.\n\nCartridge (VIC-1923, 8 KB) for the unexpanded VIC-20, runs on PAL and NTSC, joystick control. Compared with the Midway arcade machine, the speech and the “Galaxian” section are missing.\n\nCredited in the game: Bill Hindorff, Andy Finkel, Jeff Bruette, Eric Cotton, Mark Scott, Jimmy Snyder"
+  },
+  "images": {
+    "ss": "images/e3/e35720e51f4e2cdc07624aabac877278257e611c.png",
+    "sstitle": "images/00/00e387efe8d1dc53b3c719eb0fdbc74495fa7998.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "d42890ad474cad56a02e60e4b488ff9424d8e13f",
+  "md5": "c87bed5e799f6ab530f06e64106db31f",
+  "crc32": "45bc699b",
+  "size": 1024,
+  "format": "PRG",
+  "files": [
+    "Vuokatti (2004)(Eeben, Aleksi).prg"
+  ],
+  "title": "Vuokatti",
+  "year": "2004",
+  "publisher": "Aleksi Eeben",
+  "developer": "Aleksi Eeben",
+  "genres": [
+    "Sport",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Abfahrtsskispiel, in dem man den Hang hinunterfährt und Bäumen und Felsen ausweicht. Bodenwellen geben einen kurzen Geschwindigkeitsschub. Nach einem Sturz werden der erreichte Wert und der Rekord angezeigt.\n\nVC20 ohne Speichererweiterung. Gelenkt wird mit den Tasten Komma und Punkt, die Leertaste startet eine neue Fahrt. Das nur 1 KByte große Programm kam beim MiniGame-Wettbewerb 2004 in der 1-KByte-Klasse auf den dritten Platz.\n\nCode: Aleksi Eeben",
+  "texts": {
+    "de": "Ein Abfahrtsskispiel, in dem man den Hang hinunterfährt und Bäumen und Felsen ausweicht. Bodenwellen geben einen kurzen Geschwindigkeitsschub. Nach einem Sturz werden der erreichte Wert und der Rekord angezeigt.\n\nVC20 ohne Speichererweiterung. Gelenkt wird mit den Tasten Komma und Punkt, die Leertaste startet eine neue Fahrt. Das nur 1 KByte große Programm kam beim MiniGame-Wettbewerb 2004 in der 1-KByte-Klasse auf den dritten Platz.\n\nCode: Aleksi Eeben",
+    "en": "A downhill skiing game in which the player races down the slope and dodges trees and rocks. Bumps give a short burst of speed. After a crash, the score and the high score are shown.\n\nFor the unexpanded VIC-20. Steering uses the comma and full stop keys, and the space bar starts a new run. The program, only 1 KB in size, took third place in the 1 KB category of the 2004 MiniGame Competition.\n\nCode: Aleksi Eeben"
+  },
+  "images": {
+    "ss": "images/89/89095c33571adf1c61a4567a92aa6fa61ef3f0b8.png",
+    "sstitle": "images/89/89095c33571adf1c61a4567a92aa6fa61ef3f0b8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

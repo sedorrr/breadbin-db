@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "28a0158a648bc319258a857b48f1c1f0f63c1a55",
+  "md5": "d8a0e835a4e91b562841c733eb4683dc",
+  "crc32": "2f37c682",
+  "size": 14388,
+  "format": "PRG",
+  "files": [
+    "PIT.prg"
+  ],
+  "title": "Caves",
+  "year": "2026",
+  "publisher": "VroomDev",
+  "developer": "Chris Busch",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Eine Sammlung von elf Höhlenspielen mit gemeinsamem Spielprinzip. Der Spieler läuft, springt und schießt sich durch seitlich scrollende Gänge, sucht Schlüssel für verschlossene Türen und nimmt am Ende die Schriftrolle, die ins nächste Level führt. Er kann immer nur einen Schlüssel tragen. Jede Datei ist ein eigenes Spiel mit eigenen Karten, darunter „Creepy Castle“, „Dune Buggy“, „Mr Dig!“ und „Deep Caves“. Vorlage sind Spiele des Autors für den Taschenrechner TI-85 aus den 1990er-Jahren.\n\nProgramme für den VC20 mit 32-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit M, Punkt und Komma, dazu Shift zum Schießen und der Commodore-Taste zum Springen.",
+  "texts": {
+    "de": "Eine Sammlung von elf Höhlenspielen mit gemeinsamem Spielprinzip. Der Spieler läuft, springt und schießt sich durch seitlich scrollende Gänge, sucht Schlüssel für verschlossene Türen und nimmt am Ende die Schriftrolle, die ins nächste Level führt. Er kann immer nur einen Schlüssel tragen. Jede Datei ist ein eigenes Spiel mit eigenen Karten, darunter „Creepy Castle“, „Dune Buggy“, „Mr Dig!“ und „Deep Caves“. Vorlage sind Spiele des Autors für den Taschenrechner TI-85 aus den 1990er-Jahren.\n\nProgramme für den VC20 mit 32-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit M, Punkt und Komma, dazu Shift zum Schießen und der Commodore-Taste zum Springen.",
+    "en": "A collection of eleven cave games sharing one set of rules. The player runs, jumps and shoots through sideways-scrolling tunnels, looks for keys to locked doors and finally takes the scroll that leads to the next level. Only one key can be carried at a time. Each file is a game of its own with its own maps, among them “Creepy Castle”, “Dune Buggy”, “Mr Dig!” and “Deep Caves”. They are based on the author's games for the TI-85 calculator from the 1990s.\n\nPrograms for the VIC-20 with 32 KB expansion. Played with a joystick or with M, full stop and comma, plus Shift to shoot and the Commodore key to jump."
+  },
+  "images": {
+    "ss": "images/fc/fc10939a470ff4830a9773336fdf5c34f609f0ef.png",
+    "sstitle": "images/6b/6bce8a322a6f9ce6b6148a781711d1995404bcc4.png"
+  },
+  "platform": "vc20",
+  "model": "32k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

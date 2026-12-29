@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d0301c30043fe2cad6da60d313d396ea3a57a3a0",
+  "md5": "889c8a0f296ec0fc9b6a7b89b87c5ac4",
+  "crc32": "1a3230b1",
+  "size": 434176,
+  "format": "TAP",
+  "files": [
+    "Pedes and Mutants (1983)(Romik).tap"
+  ],
+  "title": "Pedes and Mutants",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "developer": "Pete Bradley",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein Schiff am oberen Bildschirmrand kämpft gegen aufsteigende Tausendfüßler. Sechs davon sind mit je zehn Treffern zu zerstören; sie steuern das Schiff an, doch wer zu lange am Rand bleibt, lockt Flöhe oder Ameisen an. Felsen sind zu meiden, Landebasen bringen Bonuspunkte. Im zweiten Bild geht es gegen Eindringlinge, wobei kein Leben verloren gehen kann; erreicht einer den oberen Rand, beginnt wieder das erste Bild.\n\nVC20 ohne Speichererweiterung, Kassette. Alle 10.000 Punkte gibt es ein Extraleben, die Schwierigkeit reicht von 0 (schwer) bis 9 (leicht). Die Anleitung steckt im Programm.\n\nCode: Pete Bradley",
+  "texts": {
+    "de": "Ein Schiff am oberen Bildschirmrand kämpft gegen aufsteigende Tausendfüßler. Sechs davon sind mit je zehn Treffern zu zerstören; sie steuern das Schiff an, doch wer zu lange am Rand bleibt, lockt Flöhe oder Ameisen an. Felsen sind zu meiden, Landebasen bringen Bonuspunkte. Im zweiten Bild geht es gegen Eindringlinge, wobei kein Leben verloren gehen kann; erreicht einer den oberen Rand, beginnt wieder das erste Bild.\n\nVC20 ohne Speichererweiterung, Kassette. Alle 10.000 Punkte gibt es ein Extraleben, die Schwierigkeit reicht von 0 (schwer) bis 9 (leicht). Die Anleitung steckt im Programm.\n\nCode: Pete Bradley",
+    "en": "A ship at the top of the screen fights centipedes coming up from below. Six of them have to be destroyed with ten hits each; they home in on the ship, but staying too long at the sides draws a flea or an ant to attack. Rocks must be avoided, and landing bases give bonus points. The second screen is fought against invaders and no life can be lost there; if one reaches the top, play returns to the first screen.\n\nCassette for the unexpanded VIC-20. An extra life is awarded every 10,000 points, and the difficulty runs from 0 (hard) to 9 (easy). The instructions are built into the program.\n\nCode: Pete Bradley"
+  },
+  "images": {
+    "ss": "images/60/608969c92bfad6c41a9b6f4e962e120e588f6137.png",
+    "sstitle": "images/cf/cfa6014c0badf229123f8efe652007608482858e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

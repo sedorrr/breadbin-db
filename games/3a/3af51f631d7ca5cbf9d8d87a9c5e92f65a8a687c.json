@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3af51f631d7ca5cbf9d8d87a9c5e92f65a8a687c",
+  "md5": "496cd878b4054ade47eaf4f2e73c0b5a",
+  "crc32": "dabca4c0",
+  "size": 11295,
+  "format": "PRG",
+  "files": [
+    "Arrow of Death (1982)(Leisuresoft)[8k].prg"
+  ],
+  "title": "Arrow of Death",
+  "year": "1982",
+  "publisher": "Leisuresoft",
+  "developer": "Brian Howarth",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Ein Textabenteuer aus Brian Howarths Reihe „Mysterious Adventures“, der erste Teil von „Arrow of Death“. Eine Plage ist über die Heimat gekommen, und der Spieler muss die Quelle des Bösen aufspüren und vernichten. Gespielt wird mit kurzen englischen Befehlen; Orte, Gegenstände und Ausgänge werden als Text beschrieben, und im Dunkeln hilft nur eine Lichtquelle.\n\nVC20 mit 8 KByte Speichererweiterung, Steuerung über die Tastatur, Spieltexte auf Englisch. Spielstände lassen sich speichern und beim Start wieder laden. Die VC20-Fassung ist gegenüber dem Original gekürzt, damit sie in den kleineren Speicher passt.\n\nCode: Brian Howarth",
+  "texts": {
+    "de": "Ein Textabenteuer aus Brian Howarths Reihe „Mysterious Adventures“, der erste Teil von „Arrow of Death“. Eine Plage ist über die Heimat gekommen, und der Spieler muss die Quelle des Bösen aufspüren und vernichten. Gespielt wird mit kurzen englischen Befehlen; Orte, Gegenstände und Ausgänge werden als Text beschrieben, und im Dunkeln hilft nur eine Lichtquelle.\n\nVC20 mit 8 KByte Speichererweiterung, Steuerung über die Tastatur, Spieltexte auf Englisch. Spielstände lassen sich speichern und beim Start wieder laden. Die VC20-Fassung ist gegenüber dem Original gekürzt, damit sie in den kleineren Speicher passt.\n\nCode: Brian Howarth",
+    "en": "A text adventure from Brian Howarth's “Mysterious Adventures” series, the first part of “Arrow of Death”. A blight has fallen on the homeland, and the player has to track down the source of the evil and destroy it. The game is played with short English commands; locations, objects and exits are described in text, and in the dark only a light source helps.\n\nNeeds a VIC-20 with an 8 KB memory expansion; played with the keyboard, in English. Positions can be saved and reloaded at the start. The VIC-20 version was cut down from the original to fit the smaller memory.\n\nCode: Brian Howarth"
+  },
+  "images": {
+    "ss": "images/ad/adce621ea6d877cb81e993b82f08043c91ee3616.png",
+    "sstitle": "images/bb/bbfdaaab6fb917664603abb82654d153c1471cb2.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

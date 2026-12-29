@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "94679a32bd336c3faa4ab6a22df12291095a74a4",
+  "md5": "81bf4ceef84bfbed7a40077a6d92545a",
+  "crc32": "aadc8990",
+  "size": 787080,
+  "format": "TAP",
+  "files": [
+    "Encounter (1982)(Pixel)[16k].tap"
+  ],
+  "title": "Encounter",
+  "year": "1982",
+  "publisher": "Pixel Productions",
+  "developer": "Pixel Productions",
+  "genres": [
+    "Abenteuer",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "In einer warmen Sommernacht landet ein UFO, und der Spieler wird in das Raumschiff hineingezogen. Dort prüfen Außerirdische seine Intelligenz mit einer Reihe von Logikaufgaben, deren Regeln man selbst herausfinden muss. Eine längere, bebilderte Einleitung erzählt die Vorgeschichte dieser ersten Begegnung.\n\nDas Spiel benötigt 16 KByte Speichererweiterung und läuft auf PAL-Geräten; die Antworten werden über die Tastatur gegeben. Es erschien auf einer Kassette zusammen mit dem Weltraumspiel „Starquest“, vertrieben von Quicksilva. Fassungen gab es auch für ZX81 und ZX Spectrum.",
+  "texts": {
+    "de": "In einer warmen Sommernacht landet ein UFO, und der Spieler wird in das Raumschiff hineingezogen. Dort prüfen Außerirdische seine Intelligenz mit einer Reihe von Logikaufgaben, deren Regeln man selbst herausfinden muss. Eine längere, bebilderte Einleitung erzählt die Vorgeschichte dieser ersten Begegnung.\n\nDas Spiel benötigt 16 KByte Speichererweiterung und läuft auf PAL-Geräten; die Antworten werden über die Tastatur gegeben. Es erschien auf einer Kassette zusammen mit dem Weltraumspiel „Starquest“, vertrieben von Quicksilva. Fassungen gab es auch für ZX81 und ZX Spectrum.",
+    "en": "On a warm summer night a UFO lands and the player is drawn into the spacecraft. Inside, aliens test the player's intelligence with a series of logic problems whose rules you have to work out for yourself. A lengthy illustrated introduction tells how this first contact comes about.\n\nThe game needs a 16 KB memory expansion and runs on PAL machines; answers are given on the keyboard. It was released on one cassette together with the space game Starquest, marketed by Quicksilva. There were also versions for the ZX81 and ZX Spectrum."
+  },
+  "images": {
+    "ss": "images/35/350ff55ea7ec95f5735ce06d0f93c485c48ae55e.png",
+    "sstitle": "images/ac/ac89718abc636468aaa4825d04eaf083976257b7.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

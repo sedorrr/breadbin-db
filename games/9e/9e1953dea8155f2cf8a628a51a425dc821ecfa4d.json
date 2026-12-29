@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "9e1953dea8155f2cf8a628a51a425dc821ecfa4d",
+  "md5": "bfeb40fa16a5c26e34ada972624e3c09",
+  "crc32": "da01a054",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Garden Wars (1982)(Commodore)(NTSC)[A000].crt"
+  ],
+  "title": "Garden Wars",
+  "year": "1982",
+  "publisher": "Commodore",
+  "developer": "Rick Madge",
+  "genres": [
+    "Shooter",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Ein Nagetier läuft durch ein Gartenlabyrinth, das vollständig auf einen Bildschirm passt, und schießt in acht Richtungen auf Schlangen, Kröten, Tausendfüßer und Spinnen. Blinkende Gegenstände bringen beim Einsammeln Punkte. Aus gelben Eiern schlüpfen Spinnen, die sich weiterentwickeln: Blaue lassen sich nur lähmen, schwarze sind unverwundbar.\n\n8-KB-Modul (VIC-1932) in NTSC-Fassung, läuft ohne Speichererweiterung. Gesteuert wird mit dem Joystick.\n\nCode: Rick Madge",
+  "texts": {
+    "de": "Ein Nagetier läuft durch ein Gartenlabyrinth, das vollständig auf einen Bildschirm passt, und schießt in acht Richtungen auf Schlangen, Kröten, Tausendfüßer und Spinnen. Blinkende Gegenstände bringen beim Einsammeln Punkte. Aus gelben Eiern schlüpfen Spinnen, die sich weiterentwickeln: Blaue lassen sich nur lähmen, schwarze sind unverwundbar.\n\n8-KB-Modul (VIC-1932) in NTSC-Fassung, läuft ohne Speichererweiterung. Gesteuert wird mit dem Joystick.\n\nCode: Rick Madge",
+    "en": "A rodent runs through a garden maze that fits entirely on one screen, shooting in eight directions at snakes, toads, centipedes and spiders. Flashing items are worth points when collected. Yellow eggs hatch into spiders that keep developing: blue ones can only be paralysed, black ones cannot be harmed at all.\n\n8 KB cartridge (VIC-1932), NTSC version, runs without a memory expansion. Controlled by joystick.\n\nCode: Rick Madge"
+  },
+  "images": {
+    "ss": "images/39/39957b768a6ca7925496a184d5906fe4c6d1ae9c.png",
+    "sstitle": "images/f5/f5ed3aaa7bbe9a31c5d6b50ecae5db2ee90764c0.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

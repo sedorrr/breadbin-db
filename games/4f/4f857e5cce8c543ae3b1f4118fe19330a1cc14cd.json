@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "4f857e5cce8c543ae3b1f4118fe19330a1cc14cd",
+  "md5": "dc9b7b9eeb3c757e6a0deae396ac968a",
+  "crc32": "24cfb826",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Satellites and Meteorites (1982)(UMI)(NTSC)[o][6000][multipart].crt"
+  ],
+  "title": "Satellites and Meteorites",
+  "year": "1982",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "Roger L. Merritt",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Weltraumspiel nach dem Vorbild von Asteroids: Das eigene Schiff treibt zwischen Meteoriten, die bei Treffern in kleinere Brocken zerfallen. Dazu kommen vier Arten von Satelliten, die sich jeweils anders verhalten und mehr Punkte bringen. Nach einiger Zeit erscheint ein schwarzes Loch, das alles in seiner Nähe anzieht.\n\nModulspiel mit 8 KByte für den VC20, eine Speichererweiterung ist nicht nötig; es gibt Fassungen für NTSC und PAL. Gesteuert wird mit dem Joystick (nach vorn: Schub, links/rechts: drehen, Feuer: schießen) oder mit der Tastatur. Der Spieler beginnt mit drei Schiffen und erhält alle 10.000 Punkte ein weiteres.\n\nCode: Roger L. Merritt",
+  "texts": {
+    "de": "Ein Weltraumspiel nach dem Vorbild von Asteroids: Das eigene Schiff treibt zwischen Meteoriten, die bei Treffern in kleinere Brocken zerfallen. Dazu kommen vier Arten von Satelliten, die sich jeweils anders verhalten und mehr Punkte bringen. Nach einiger Zeit erscheint ein schwarzes Loch, das alles in seiner Nähe anzieht.\n\nModulspiel mit 8 KByte für den VC20, eine Speichererweiterung ist nicht nötig; es gibt Fassungen für NTSC und PAL. Gesteuert wird mit dem Joystick (nach vorn: Schub, links/rechts: drehen, Feuer: schießen) oder mit der Tastatur. Der Spieler beginnt mit drei Schiffen und erhält alle 10.000 Punkte ein weiteres.\n\nCode: Roger L. Merritt",
+    "en": "A space game modelled on Asteroids: the player's ship drifts among meteorites that break into smaller chunks when hit. Four kinds of satellites join in, each behaving differently and worth more points. After a while a black hole appears and pulls in everything around it.\n\nAn 8 KB cartridge game for the VIC-20 that needs no memory expansion; there are NTSC and PAL versions. It is controlled with the joystick (forward: thrust, left/right: turn, fire: shoot) or the keyboard. The player starts with three ships and earns another every 10,000 points.\n\nCode: Roger L. Merritt"
+  },
+  "images": {
+    "ss": "images/ab/ab057a18340392f804eeebfc0f0136967fc030d4.png",
+    "sstitle": "images/48/48e7c8f38002bc34b366679e77e7d6ea033a1b9c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

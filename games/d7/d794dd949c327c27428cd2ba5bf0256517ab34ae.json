@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d794dd949c327c27428cd2ba5bf0256517ab34ae",
+  "md5": "d300cdfc05b9ce5235b94a3d30422dc5",
+  "crc32": "865cfa7d",
+  "size": 5972,
+  "format": "PRG",
+  "files": [
+    "tfreax-v20-16k.prg"
+  ],
+  "title": "TFreax",
+  "year": "2026",
+  "publisher": "orac81",
+  "developer": "A. Millett (orac81)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel nach dem Muster von „Space Invaders“, in dem die Reihen der Angreifer je nach Level in verschiedene Richtungen ziehen. Violette Gegner brauchen zwei Treffer. Ein blauer Gegner, der gelegentlich oben vorbeifliegt, bringt Zusatzpunkte und hält die Angreifer eine Weile auf derselben Höhe. Tempo und Bewegungsart sind im Titelbild einstellbar.\n\nZwei Fassungen: für den VC20 ohne Speichererweiterung und mit 16 KByte. Gesteuert wird mit dem Joystick oder mit I, P und Shift; S schaltet den Ton um.",
+  "texts": {
+    "de": "Ein Spiel nach dem Muster von „Space Invaders“, in dem die Reihen der Angreifer je nach Level in verschiedene Richtungen ziehen. Violette Gegner brauchen zwei Treffer. Ein blauer Gegner, der gelegentlich oben vorbeifliegt, bringt Zusatzpunkte und hält die Angreifer eine Weile auf derselben Höhe. Tempo und Bewegungsart sind im Titelbild einstellbar.\n\nZwei Fassungen: für den VC20 ohne Speichererweiterung und mit 16 KByte. Gesteuert wird mit dem Joystick oder mit I, P und Shift; S schaltet den Ton um.",
+    "en": "A game after the pattern of “Space Invaders” in which the rows of attackers move in different directions depending on the level. Purple enemies need two hits. A blue enemy that occasionally crosses the top gives bonus points and keeps the attackers at the same height for a while. Speed and movement pattern can be set on the title screen.\n\nTwo versions: for the unexpanded VIC-20 and for 16 KB. Played with a joystick or with I, P and Shift; S toggles the sound."
+  },
+  "images": {
+    "ss": "images/67/671c4cea3c6ecab65143d3b01cca2ef708019521.png",
+    "sstitle": "images/d7/d7786a595205a20ce3945610a42a4f56de5cd025.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2f7b41e6cfae8d8391a4a92492e166d4f7a3d493",
+  "md5": "19c9760175721d952325d3ba2af5bffc",
+  "crc32": "85645ebe",
+  "size": 3577,
+  "format": "PRG",
+  "files": [
+    "Catcha Trooper (1983)(Abrasco).prg"
+  ],
+  "title": "Catcha Troopa",
+  "year": "1983",
+  "publisher": "Abrasco",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Fallschirmjäger springen aus einem Hubschrauber, und ein Ruderboot muss sie auffangen, bevor sie im Meer landen. Windböen treiben die Springer vom Kurs ab, unter Wasser wartet ein Hai. Wer doch ins Wasser fällt, lässt sich noch mit einer rasch ausgeworfenen Strickleiter retten; nach fünf vom Hai gefressenen Männern ist das Spiel vorbei.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick.",
+  "texts": {
+    "de": "Fallschirmjäger springen aus einem Hubschrauber, und ein Ruderboot muss sie auffangen, bevor sie im Meer landen. Windböen treiben die Springer vom Kurs ab, unter Wasser wartet ein Hai. Wer doch ins Wasser fällt, lässt sich noch mit einer rasch ausgeworfenen Strickleiter retten; nach fünf vom Hai gefressenen Männern ist das Spiel vorbei.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick.",
+    "en": "Paratroopers jump from a helicopter, and a rowing boat has to catch them before they end up in the sea. Gusts of wind blow them off course, and a shark waits below. A trooper who does fall in can still be saved by quickly casting a rope ladder overboard; the game is over once the shark has eaten five men.\n\nRuns on the unexpanded VIC-20 and is played with a joystick."
+  },
+  "images": {
+    "ss": "images/47/4734e6348dc721553c6229336dc1b88f664f3c4c.png",
+    "sstitle": "images/fa/fa2d495a5034c7d2d286cc2ba612f48cc6e6fab7.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "bfefbc88afee49090eecd61a63a43d2e9ef31e8e",
+  "md5": "6723597c87e7970299514a8edcef60d0",
+  "crc32": "76b30c23",
+  "size": 484893,
+  "format": "TAP",
+  "files": [
+    "Space Swarm (1983)(Software Projects)[a].tap"
+  ],
+  "title": "Space Swarm",
+  "year": "1983",
+  "publisher": "Software Projects",
+  "developer": "K. Lawrence",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraum-Schießspiel mit fünf unterschiedlichen Angriffswellen: Sky Skaters, Galags, Dodgers, Fireballs und Meteors. Eine Welle endet nach einer bestimmten Zeit, sie muss also nicht leergeschossen werden, um weiterzukommen.\n\nKassettenspiel für den VC20 ohne Speichererweiterung in englischer Sprache. Im Vorspann wird das Spiel mit F1 gestartet.",
+  "texts": {
+    "de": "Weltraum-Schießspiel mit fünf unterschiedlichen Angriffswellen: Sky Skaters, Galags, Dodgers, Fireballs und Meteors. Eine Welle endet nach einer bestimmten Zeit, sie muss also nicht leergeschossen werden, um weiterzukommen.\n\nKassettenspiel für den VC20 ohne Speichererweiterung in englischer Sprache. Im Vorspann wird das Spiel mit F1 gestartet.",
+    "en": "A space shooter with five different attack waves: Sky Skaters, Galags, Dodgers, Fireballs and Meteors. A wave ends after a set time, so it does not have to be cleared in order to progress.\n\nCassette game in English for the unexpanded VIC-20. The game is started with F1 from the intro."
+  },
+  "images": {
+    "ss": "images/79/79324899b77d4226e69bf28788f9c9ba3969668f.png",
+    "sstitle": "images/d3/d35973a3a046c110d70ccf9888802f1401a8a5d9.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

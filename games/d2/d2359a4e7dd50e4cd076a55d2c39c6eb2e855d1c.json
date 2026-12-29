@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "d2359a4e7dd50e4cd076a55d2c39c6eb2e855d1c",
+  "md5": "89c0425f65ea2a502dc7fe1561b8820c",
+  "crc32": "3f168bf0",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Scorpion (1983)(Tronix)(PAL)[a][A000].crt"
+  ],
+  "title": "Scorpion",
+  "year": "1983",
+  "publisher": "Tronix",
+  "developer": "Jimmy Huey",
+  "genres": [
+    "Action / Labyrinth",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler steuert einen Skorpion durch ein von oben gezeigtes Labyrinth, das in alle Richtungen scrollt. Der Skorpion jagt Frösche und Froscheier und trägt sie in sein Nest; mit Giftgeschossen betäubte Frösche lassen sich lebend heimbringen. Drachen, Würmer, Venusfliegenfallen und andere Gegner stellen ihm nach. In den 32 Stufen ändert sich das Labyrinth, und die Zahl der Verfolger wächst.\n\nDas Spiel erschien als 8-KByte-Steckmodul und läuft ohne Speichererweiterung auf dem PAL-VC20. Gesteuert wird mit dem Joystick; vor dem Start wählt man zwischen drei Schwierigkeitsgraden. Entstanden ist es beim Entwicklerteam Dragonfly.\n\nCode: Jimmy Huey",
+  "texts": {
+    "de": "Der Spieler steuert einen Skorpion durch ein von oben gezeigtes Labyrinth, das in alle Richtungen scrollt. Der Skorpion jagt Frösche und Froscheier und trägt sie in sein Nest; mit Giftgeschossen betäubte Frösche lassen sich lebend heimbringen. Drachen, Würmer, Venusfliegenfallen und andere Gegner stellen ihm nach. In den 32 Stufen ändert sich das Labyrinth, und die Zahl der Verfolger wächst.\n\nDas Spiel erschien als 8-KByte-Steckmodul und läuft ohne Speichererweiterung auf dem PAL-VC20. Gesteuert wird mit dem Joystick; vor dem Start wählt man zwischen drei Schwierigkeitsgraden. Entstanden ist es beim Entwicklerteam Dragonfly.\n\nCode: Jimmy Huey",
+    "en": "The player guides a scorpion through a maze seen from above that scrolls in all directions. The scorpion hunts frogs and frog eggs and carries them to its nest; frogs stunned with venom bolts can be brought home alive. Dragons, worms, Venus flytraps and other enemies are after it. Over the 32 levels the maze changes and the number of pursuers grows.\n\nThe game was released on an 8 KB cartridge and runs on the PAL VIC-20 without a memory expansion. It is controlled with the joystick; one of three difficulty settings is chosen before the start. It was created by the development team Dragonfly.\n\nCode: Jimmy Huey"
+  },
+  "images": {
+    "ss": "images/4d/4d8fb26b617acfebc55482cb4e151a7995f0adac.png",
+    "sstitle": "images/51/515b08b92ccea440bd394cfab14caf8ef66f9c66.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a99bac4238683a8e1da2cc8c35cb21d0dfb80f9f",
+  "md5": "2837289a7f567ea38ab546cdfbf670b6",
+  "crc32": "871e9b5d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "thehobbit-vic20.d64"
+  ],
+  "title": "The Hobbit",
+  "year": "2026",
+  "publisher": "gekka",
+  "developer": "gekka",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Textadventures von Melbourne House (1982) nach der Spectrum-Fassung 1.2. Als Bilbo reist der Spieler mit Gandalf und Thorin durch Mittelerde, um dem Drachen Smaug seinen Schatz abzunehmen. Befehle werden als englische Sätze eingegeben; die anderen Figuren handeln auch von sich aus. Viele Orte haben ein Bild.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC und lädt die Bilder nach. N schaltet die Bilder ab, SAVE und LOAD sichern und laden den Spielstand.\n\nOriginal: Philip Mitchell, Veronika Megler",
+  "texts": {
+    "de": "Eine Umsetzung des Textadventures von Melbourne House (1982) nach der Spectrum-Fassung 1.2. Als Bilbo reist der Spieler mit Gandalf und Thorin durch Mittelerde, um dem Drachen Smaug seinen Schatz abzunehmen. Befehle werden als englische Sätze eingegeben; die anderen Figuren handeln auch von sich aus. Viele Orte haben ein Bild.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC und lädt die Bilder nach. N schaltet die Bilder ab, SAVE und LOAD sichern und laden den Spielstand.\n\nOriginal: Philip Mitchell, Veronika Megler",
+    "en": "A conversion of the Melbourne House text adventure (1982) based on Spectrum version 1.2. As Bilbo the player travels through Middle-earth with Gandalf and Thorin to take the treasure from the dragon Smaug. Commands are typed as English sentences, and the other characters also act on their own. Many places have a picture.\n\nDisk for the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines and loads the pictures from disk. N turns the pictures off, SAVE and LOAD store and restore the game.\n\nOriginal: Philip Mitchell, Veronika Megler"
+  },
+  "images": {
+    "ss": "images/be/bebc96d4de3527d0e741e67aab76f19d8e51fd9f.png",
+    "sstitle": "images/14/14602c237d489d51c502494925553ce2374dc271.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

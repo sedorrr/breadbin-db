@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b8c5a3d4c5f4be9aeee163927433a1981cc28b91",
+  "md5": "25eb4bb0fc7f4874c26a1e585f3028b3",
+  "crc32": "56e5de1f",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "vpm.d64"
+  ],
+  "title": "VICpossible Mission",
+  "year": "2026",
+  "publisher": "Retrostell",
+  "developer": "Stell",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Angelehnt an Impossible Mission und Impossible Mission II von Epyx. In acht Türmen unter der Wüste sind die acht Teile einer Bombe versteckt. Der Spieler durchsucht in 48 Räumen die Möbel, findet Ziffern für die Schlösser zwischen den Türmen und weicht mit einem Salto Robotern, Laserstrahlen und Minen aus. Acht Stunden stehen zur Verfügung, jeder Tod kostet 15 Minuten. Räume, Zahlen und Verstecke wechseln von Spiel zu Spiel.\n\nDiskette für den PAL-VC20 mit 35-KByte-Erweiterung; jeder Turm wird beim Betreten geladen. Gesteuert wird mit dem Joystick, F1, F3 und F5 stellen die Schlösser ein. Eine englische Anleitung liegt als PDF bei.\n\nCode: Stell",
+  "texts": {
+    "de": "Angelehnt an Impossible Mission und Impossible Mission II von Epyx. In acht Türmen unter der Wüste sind die acht Teile einer Bombe versteckt. Der Spieler durchsucht in 48 Räumen die Möbel, findet Ziffern für die Schlösser zwischen den Türmen und weicht mit einem Salto Robotern, Laserstrahlen und Minen aus. Acht Stunden stehen zur Verfügung, jeder Tod kostet 15 Minuten. Räume, Zahlen und Verstecke wechseln von Spiel zu Spiel.\n\nDiskette für den PAL-VC20 mit 35-KByte-Erweiterung; jeder Turm wird beim Betreten geladen. Gesteuert wird mit dem Joystick, F1, F3 und F5 stellen die Schlösser ein. Eine englische Anleitung liegt als PDF bei.\n\nCode: Stell",
+    "en": "Based on Epyx's Impossible Mission and Impossible Mission II. The eight parts of a bomb are hidden in eight towers beneath the desert. In 48 rooms the player searches the furniture, finds digits for the locks between the towers and somersaults past robots, laser bolts and mines. Eight hours are available, and each death costs 15 minutes. Rooms, numbers and hiding places change from game to game.\n\nDisk for the PAL VIC-20 with 35 KB expansion; each tower is loaded on entry. Played with a joystick; F1, F3 and F5 set the locks. An English manual is included as a PDF.\n\nCode: Stell"
+  },
+  "images": {
+    "ss": "images/dd/dd5c0fd42bd96bb91f350990056c10a4bcc56b0b.png",
+    "sstitle": "images/52/52faf5fa8088971982e2c95cc71bdaf73b03903f.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

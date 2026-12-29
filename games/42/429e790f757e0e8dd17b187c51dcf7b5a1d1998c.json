@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "429e790f757e0e8dd17b187c51dcf7b5a1d1998c",
+  "md5": "2ea329f57f9d2e8c838d7a74321b824b",
+  "crc32": "17f95f8d",
+  "size": 3577,
+  "format": "PRG",
+  "files": [
+    "Ghost (2007)(Denial).prg"
+  ],
+  "title": "Ghost",
+  "year": "2007",
+  "publisher": "Denial",
+  "developer": "Jeffrey Daniels",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem Friedhof steigen Nacht für Nacht acht Zombies aus den Gräbern. Laufenden Zombies und dem umherspringenden Geist muss der Spieler ausweichen; stehen gebliebene Zombies bringt er durch Berühren zur Ruhe, bevor eine Anzeige am Rand voll ist. Fünf davon beenden die Nacht, danach wechselt der Aufbau des Friedhofs. Wer fünf Bonuszeichen einsammelt, kann ein verlorenes Leben zurückbekommen. Nach 16 Nächten ist das Spiel gewonnen.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick. Das Spiel ist die Weiterentwicklung von „Zombie Yard“ (2006).",
+  "texts": {
+    "de": "Auf einem Friedhof steigen Nacht für Nacht acht Zombies aus den Gräbern. Laufenden Zombies und dem umherspringenden Geist muss der Spieler ausweichen; stehen gebliebene Zombies bringt er durch Berühren zur Ruhe, bevor eine Anzeige am Rand voll ist. Fünf davon beenden die Nacht, danach wechselt der Aufbau des Friedhofs. Wer fünf Bonuszeichen einsammelt, kann ein verlorenes Leben zurückbekommen. Nach 16 Nächten ist das Spiel gewonnen.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick. Das Spiel ist die Weiterentwicklung von „Zombie Yard“ (2006).",
+    "en": "Night after night eight zombies climb out of the graves of a cemetery. The player has to dodge the walking ones and the ghost that keeps jumping about, while zombies that have stopped are laid to rest by touching them before a gauge at the edge is full. Five of them complete the night, after which the layout of the graveyard changes. Collecting five bonus symbols can restore a lost life. The game is won after 16 nights.\n\nWritten in BASIC for the unexpanded VIC-20. Played with a joystick. It is a further development of “Zombie Yard” (2006)."
+  },
+  "images": {
+    "ss": "images/73/73572bc832627225ebf94bb6abc36b50f1f43148.png",
+    "sstitle": "images/09/096af0c880c3b9e7106d825a122bfc5d88fc9d9d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

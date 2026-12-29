@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "b2a1c4fab066cee1a345cb8819f3cec5798c1e4a",
+  "md5": "aebc30842c6a01ccd155c964d369c330",
+  "crc32": "1ea48f7f",
+  "size": 8382,
+  "format": "CRT",
+  "files": [
+    "Videomania (1982)(Creative)(PAL)[o][A000].crt"
+  ],
+  "title": "Videomania",
+  "year": "1982",
+  "publisher": "Creative Software",
+  "developer": "Tom Griner",
+  "genres": [
+    "Action",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem einzigen Bildschirm bewegt sich die Spielfigur zwischen umherziehenden Gegnern, weicht ihnen aus und schießt sie ab. Das Titelbild stellt drei Arten von Feinden vor: Evil Eyes, Wolwokerz und Killerbox.\n\nDas Spiel erschien als Steckmodul und läuft ohne Speichererweiterung; das Programm selbst ist 4 KByte groß. Es gibt Fassungen für PAL und NTSC. Gesteuert wird mit dem Joystick.\n\nCode: Tom Griner",
+  "texts": {
+    "de": "Auf einem einzigen Bildschirm bewegt sich die Spielfigur zwischen umherziehenden Gegnern, weicht ihnen aus und schießt sie ab. Das Titelbild stellt drei Arten von Feinden vor: Evil Eyes, Wolwokerz und Killerbox.\n\nDas Spiel erschien als Steckmodul und läuft ohne Speichererweiterung; das Programm selbst ist 4 KByte groß. Es gibt Fassungen für PAL und NTSC. Gesteuert wird mit dem Joystick.\n\nCode: Tom Griner",
+    "en": "On a single screen, the player's character moves among roaming enemies, dodging them and shooting them down. The title screen introduces three kinds of foe: Evil Eyes, Wolwokerz and Killerbox.\n\nThe game was released on cartridge and runs without a memory expansion; the program itself is 4 KB in size. There are PAL and NTSC versions. It is controlled with the joystick.\n\nCode: Tom Griner"
+  },
+  "images": {
+    "ss": "images/2c/2c8fde9d9470090e67795abecc212ec4b982631b.png",
+    "sstitle": "images/3a/3a45f1ce3983eda27bdee6db602fbe21a73a33a5.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

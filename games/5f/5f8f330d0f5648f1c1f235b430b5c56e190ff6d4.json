@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "5f8f330d0f5648f1c1f235b430b5c56e190ff6d4",
+  "md5": "0ba6f9f26c0e46951551ea6ea7d46f5b",
+  "crc32": "97388973",
+  "size": 3577,
+  "format": "PRG",
+  "files": [
+    "Fly Snatcher v4.0 (1982)(Abrasco).prg"
+  ],
+  "title": "Fly Snatcher",
+  "year": "1982",
+  "publisher": "Abrasco",
+  "developer": "Stuart Hall",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem Spielfeld mit Hindernissen müssen Fliegen gefressen werden, während ein Wiesel Jagd auf die Spielfigur macht. Sind alle Fliegen verspeist, erscheinen neue, und das Wiesel zieht häufiger. Erwischt es die Figur, endet das Spiel mit der Anzahl der verschlungenen Fliegen.\n\nVC20 ohne Speichererweiterung. Vor dem Start wählt man zwischen Joystick (J) und Tastatur (K); auf der Tastatur lenken W, A, D und X.\n\nCode: Stuart Hall",
+  "texts": {
+    "de": "Auf einem Spielfeld mit Hindernissen müssen Fliegen gefressen werden, während ein Wiesel Jagd auf die Spielfigur macht. Sind alle Fliegen verspeist, erscheinen neue, und das Wiesel zieht häufiger. Erwischt es die Figur, endet das Spiel mit der Anzahl der verschlungenen Fliegen.\n\nVC20 ohne Speichererweiterung. Vor dem Start wählt man zwischen Joystick (J) und Tastatur (K); auf der Tastatur lenken W, A, D und X.\n\nCode: Stuart Hall",
+    "en": "Flies have to be eaten on a playfield dotted with obstacles while a weasel hunts the player's creature. Once all flies are gone, new ones appear and the weasel moves more often. If it catches you, the game ends with the number of flies you have devoured.\n\nRuns on the unexpanded VIC-20. Before the start you choose joystick (J) or keyboard (K); on the keyboard you steer with W, A, D and X.\n\nCode: Stuart Hall"
+  },
+  "images": {
+    "ss": "images/76/76937568ae04d1afe42cd8817a5e0d4c4ffbbcc2.png",
+    "sstitle": "images/b4/b44d0786d12e0ee3bc4124c642ee61f25f939ee3.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ed9a089b7026e132504dc42d64bf8f19f7ce847c",
+  "md5": "9160979264befc7df1ea1076a5d632f3",
+  "crc32": "147795bd",
+  "size": 16384,
+  "format": "CRT",
+  "files": [
+    "Sky Blazer (1983)(Broderbund)(NTSC)[6000].crt"
+  ],
+  "title": "Sky Blazer",
+  "year": "1983",
+  "publisher": "Broderbund",
+  "developer": "Jeff Silverman, Tony Suzuki",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Kampfflugzeug fliegt der Spieler nacheinander Einsätze gegen das Bungeling-Imperium, bis hin zum Angriff auf dessen Hauptquartier. Die Landschaft zieht waagerecht vorbei, die Bodenziele werden mit Bomben zerstört. Treibstoff und Bomben sind begrenzt, deshalb kommt es darauf an, dass das Versorgungsflugzeug rechtzeitig eintrifft.\n\nDas Spiel erschien als 16-KByte-Steckmodul und läuft ohne Speichererweiterung auf dem NTSC-VC20. Gesteuert wird mit dem Joystick. Vorlage ist Tony Suzukis Apple-II-Spiel „Star Blazer“ von 1982.\n\nCode: Jeff Silverman, Tony Suzuki",
+  "texts": {
+    "de": "Mit einem Kampfflugzeug fliegt der Spieler nacheinander Einsätze gegen das Bungeling-Imperium, bis hin zum Angriff auf dessen Hauptquartier. Die Landschaft zieht waagerecht vorbei, die Bodenziele werden mit Bomben zerstört. Treibstoff und Bomben sind begrenzt, deshalb kommt es darauf an, dass das Versorgungsflugzeug rechtzeitig eintrifft.\n\nDas Spiel erschien als 16-KByte-Steckmodul und läuft ohne Speichererweiterung auf dem NTSC-VC20. Gesteuert wird mit dem Joystick. Vorlage ist Tony Suzukis Apple-II-Spiel „Star Blazer“ von 1982.\n\nCode: Jeff Silverman, Tony Suzuki",
+    "en": "Flying a fighter plane, the player carries out one mission after another against the Bungeling Empire, leading up to an attack on its headquarters. The landscape scrolls by horizontally, and ground targets are destroyed with bombs. Fuel and bombs are limited, so a lot depends on the supply plane arriving in time.\n\nThe game was released on a 16 KB cartridge and runs on the NTSC VIC-20 without a memory expansion. It is controlled with the joystick. It is based on Tony Suzuki's 1982 Apple II game “Star Blazer”.\n\nCode: Jeff Silverman, Tony Suzuki"
+  },
+  "images": {
+    "ss": "images/39/39841a5cdfb84bd403cb5d45a12a4aa106126944.png",
+    "sstitle": "images/b3/b3ea9cc3f8e125ed697847c5aa9cd6137878a19c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

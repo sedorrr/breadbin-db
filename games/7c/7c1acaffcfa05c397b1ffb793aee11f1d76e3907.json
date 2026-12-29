@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "7c1acaffcfa05c397b1ffb793aee11f1d76e3907",
+  "md5": "ef0ae1b22af1f14a0ae0f1298204c450",
+  "crc32": "b4dd5f5c",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Medieval Joust (1983)(Thorn EMI)(NTSC-PAL)[A000].crt"
+  ],
+  "title": "Medieval Joust",
+  "year": "1983",
+  "publisher": "Thorn EMI",
+  "developer": "H. G. J. Ellis",
+  "genres": [
+    "Geschicklichkeit",
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Ein Lanzenturnier gegen den Computer: Zwei Ritter reiten aufeinander zu, eine Anzeige zählt die Entfernung herunter, und der Gegner wird im Bild immer größer. Bis zum Zusammenprall muss das Ziel der eigenen Lanze auf eine Stelle zeigen, die der gegnerische Schild nicht deckt; je besser der Treffer, desto mehr Punkte. Wer zuerst 100 Punkte hat, gewinnt. Mit jeder Stufe reagiert die Lanze träger, und die Ränge führen vom Schweinehirten bis zum Baron.\n\nErschien als Modul (THC 22007, 8 KByte) für PAL und NTSC und läuft ohne Speichererweiterung. Der Bildschirm ist geteilt und zeigt hochauflösende Grafik. Gesteuert wird mit dem Joystick.\n\nCode: H. G. J. Ellis",
+  "texts": {
+    "de": "Ein Lanzenturnier gegen den Computer: Zwei Ritter reiten aufeinander zu, eine Anzeige zählt die Entfernung herunter, und der Gegner wird im Bild immer größer. Bis zum Zusammenprall muss das Ziel der eigenen Lanze auf eine Stelle zeigen, die der gegnerische Schild nicht deckt; je besser der Treffer, desto mehr Punkte. Wer zuerst 100 Punkte hat, gewinnt. Mit jeder Stufe reagiert die Lanze träger, und die Ränge führen vom Schweinehirten bis zum Baron.\n\nErschien als Modul (THC 22007, 8 KByte) für PAL und NTSC und läuft ohne Speichererweiterung. Der Bildschirm ist geteilt und zeigt hochauflösende Grafik. Gesteuert wird mit dem Joystick.\n\nCode: H. G. J. Ellis",
+    "en": "A jousting tournament against the computer: two knights ride towards each other, a counter shows the shrinking distance, and the opponent grows larger on screen. By the moment of impact the player's lance target has to point at a spot that the opposing shield does not cover; the better the hit, the more points it earns. The first to reach 100 points wins. The lance responds more sluggishly on each higher level, and the ranks run from swineherd to baron.\n\nReleased on cartridge (THC 22007, 8 KB) for PAL and NTSC, running without a memory expansion. The screen is split and shows high-resolution graphics. It is controlled with the joystick.\n\nCode: H. G. J. Ellis"
+  },
+  "images": {
+    "ss": "images/ac/ac5fa18060e21639b3162e986600c2a915cc1888.png",
+    "sstitle": "images/44/444a4c78a28fe0d866904ad0b85f455253f13557.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

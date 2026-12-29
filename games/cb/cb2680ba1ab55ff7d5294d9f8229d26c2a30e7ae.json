@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "cb2680ba1ab55ff7d5294d9f8229d26c2a30e7ae",
+  "md5": "ca71f1d818f045b3c0a3249141adbddf",
+  "crc32": "9525f2a3",
+  "size": 278709,
+  "format": "TAP",
+  "files": [
+    "Creepers (1983)(Virgin)[3k].tap"
+  ],
+  "title": "Creepers",
+  "year": "1983",
+  "publisher": "Virgin Games",
+  "developer": "Nick Rowden",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein einsamer Jäger verteidigt die Energieblöcke der unterirdischen Städte. Außerirdische steigen herab, rauben Blöcke und schaffen sie in ihr grünes Lager; ist es voll, ist das Spiel verloren, deshalb gilt es, sie möglichst lange aufzuhalten. Finden die Angreifer in einem Bereich keine Blöcke mehr, werden sie zu gefährlichen Mutanten, und sogenannte Wächter räumen ganze Bereiche auf einen Schlag ab.\n\nAuf Kassette für den VC20 mit Speichererweiterung erschienen, mit Fassungen für 3 KByte und 8 KByte. Der Jäger bewegt sich nur auf und ab und kann nach links und rechts schießen. Gesteuert wird mit Joystick oder Tastatur (U hoch, Leertaste runter, H links, K rechts, RUN/STOP Feuer). Die Bildschirmtexte sind englisch.\n\nCode: Nick Rowden",
+  "texts": {
+    "de": "Ein einsamer Jäger verteidigt die Energieblöcke der unterirdischen Städte. Außerirdische steigen herab, rauben Blöcke und schaffen sie in ihr grünes Lager; ist es voll, ist das Spiel verloren, deshalb gilt es, sie möglichst lange aufzuhalten. Finden die Angreifer in einem Bereich keine Blöcke mehr, werden sie zu gefährlichen Mutanten, und sogenannte Wächter räumen ganze Bereiche auf einen Schlag ab.\n\nAuf Kassette für den VC20 mit Speichererweiterung erschienen, mit Fassungen für 3 KByte und 8 KByte. Der Jäger bewegt sich nur auf und ab und kann nach links und rechts schießen. Gesteuert wird mit Joystick oder Tastatur (U hoch, Leertaste runter, H links, K rechts, RUN/STOP Feuer). Die Bildschirmtexte sind englisch.\n\nCode: Nick Rowden",
+    "en": "A lone fighter defends the energy blocks of the underground cities. Aliens descend, steal blocks and carry them to their green store; once it is full the game is lost, so the aim is to delay them as long as possible. If the attackers find no blocks left in an area they turn into deadly mutants, and so-called watchers clear whole areas in one swoop.\n\nReleased on cassette for the VIC-20 with a memory expansion, in versions for 3 KB and 8 KB. The fighter only moves up and down and can fire to the left and right. Controlled with joystick or keyboard (U up, space down, H left, K right, RUN/STOP fire). The on-screen text is in English.\n\nCode: Nick Rowden"
+  },
+  "images": {
+    "ss": "images/e3/e33a15a25474e0644eea3228364b51068017e8be.png",
+    "sstitle": "images/d2/d2aefd72d2702fe3915f8de19634256ee679a71f.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

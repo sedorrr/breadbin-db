@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "929583110eac9b3de3031da696a42c7f0ec203a8",
+  "md5": "bffba5b19236881826c7ee245f3f1d8c",
+  "crc32": "df4a6f07",
+  "size": 855465,
+  "format": "TAP",
+  "files": [
+    "Dungeons, The (1983)(Anirog)[16k].tap"
+  ],
+  "title": "The Dungeons",
+  "year": "1983",
+  "publisher": "Anirog",
+  "developer": "Brian Clark / Marian Clark",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Ein Rollenspiel, in dem man als Kämpfer oder Magier durch Verliese voller Ungeheuer zieht. Gesucht wird ein magisches Kästchen mit dem Schlüssel zum Ausgang, das ein feuerspeiender Drache hütet. Für das Gold gibt es Ausrüstung, dazu kommen Zauber, Schriftrollen und Tränke. Wer 1.000 Punkte und den Schlüssel hat, kann in das Folgeprogramm „The Dark Dungeons“ weiterziehen.\n\nVC20 mit 16 KByte Speichererweiterung, Kassette. Die Befehle sind einzelne Buchstaben, etwa M zum Bewegen, A zum Angreifen und Q zum Speichern des Spielstands auf Kassette.\n\nCode: Brian Clark, Marian Clark",
+  "texts": {
+    "de": "Ein Rollenspiel, in dem man als Kämpfer oder Magier durch Verliese voller Ungeheuer zieht. Gesucht wird ein magisches Kästchen mit dem Schlüssel zum Ausgang, das ein feuerspeiender Drache hütet. Für das Gold gibt es Ausrüstung, dazu kommen Zauber, Schriftrollen und Tränke. Wer 1.000 Punkte und den Schlüssel hat, kann in das Folgeprogramm „The Dark Dungeons“ weiterziehen.\n\nVC20 mit 16 KByte Speichererweiterung, Kassette. Die Befehle sind einzelne Buchstaben, etwa M zum Bewegen, A zum Angreifen und Q zum Speichern des Spielstands auf Kassette.\n\nCode: Brian Clark, Marian Clark",
+    "en": "A role-playing game in which a fighter or magician explores dungeons full of monsters. The goal is a magic casket holding the key to the exit, guarded by a fire-breathing dragon. Gold buys equipment, and there are spells, scrolls and potions. With 1,000 points and the key the player can move on to the follow-up program “The Dark Dungeons”.\n\nCassette for the VIC-20 with 16 KB of expansion memory. Commands are single letters, such as M to move, A to attack and Q to save the game to tape.\n\nCode: Brian Clark, Marian Clark"
+  },
+  "images": {
+    "ss": "images/5a/5af85333e87bbed7e40de5ccdf2955b77f927ed8.png",
+    "sstitle": "images/50/506c0f067c596c2d0918db50329301d6a35c5d14.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

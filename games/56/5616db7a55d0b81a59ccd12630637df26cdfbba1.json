@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5616db7a55d0b81a59ccd12630637df26cdfbba1",
+  "md5": "e289fbeae7db162b7c5cbd662013b77d",
+  "crc32": "8eb198ea",
+  "size": 973424,
+  "format": "TAP",
+  "files": [
+    "Xeno II (1982)(Anirog).tap"
+  ],
+  "title": "Xeno II",
+  "year": "1982",
+  "publisher": "Anirog",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Angriff auf den Planeten Xeno II besteht aus vier verschiedenen Abschnitten. Zuerst muss ein Landefahrzeug zwischen quer fliegenden Meteoriten hindurch auf der Landefläche aufsetzen. Danach sind drei Wellen zielsuchender Minen abzuschießen, gefolgt von einem Angriff in Formation nach Art von „Space Invaders“. Zum Schluss schießt man sich an Wächtern vorbei durch ein Kraftfeld und zerstört die Energiequelle dahinter.\n\nFür den VC20 mit 16 KByte Speichererweiterung, PAL-Fassung, auf Kassette erschienen. Gesteuert wird mit dem Joystick, der Feuerknopf startet das Spiel. Anirog veröffentlichte unter demselben Titel auch ein Spiel für den ZX Spectrum.\n\nCode: Jeff (im Titelbild nur mit Vornamen genannt)",
+  "texts": {
+    "de": "Der Angriff auf den Planeten Xeno II besteht aus vier verschiedenen Abschnitten. Zuerst muss ein Landefahrzeug zwischen quer fliegenden Meteoriten hindurch auf der Landefläche aufsetzen. Danach sind drei Wellen zielsuchender Minen abzuschießen, gefolgt von einem Angriff in Formation nach Art von „Space Invaders“. Zum Schluss schießt man sich an Wächtern vorbei durch ein Kraftfeld und zerstört die Energiequelle dahinter.\n\nFür den VC20 mit 16 KByte Speichererweiterung, PAL-Fassung, auf Kassette erschienen. Gesteuert wird mit dem Joystick, der Feuerknopf startet das Spiel. Anirog veröffentlichte unter demselben Titel auch ein Spiel für den ZX Spectrum.\n\nCode: Jeff (im Titelbild nur mit Vornamen genannt)",
+    "en": "The attack on the planet Xeno II is made up of four different stages. First a landing craft has to pass between meteors flying across the screen and touch down on the pad. Then three waves of homing mines have to be shot down, followed by an attack in formation in the style of “Space Invaders”. Finally the player blasts past guardians and through a force field to destroy the power source behind it.\n\nFor the VIC-20 with 16 KB of memory expansion, PAL version, released on cassette. Played with a joystick; the fire button starts the game. Anirog also published a ZX Spectrum game under the same title.\n\nCode: Jeff (credited by first name only on the title screen)"
+  },
+  "images": {
+    "ss": "images/8d/8df7ff32383acf074221b2c91e27cf7a516dc8ae.png",
+    "sstitle": "images/38/38538a992ccb0de89914e3fc091a36617c9bb99b.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

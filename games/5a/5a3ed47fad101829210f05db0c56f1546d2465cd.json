@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "5a3ed47fad101829210f05db0c56f1546d2465cd",
+  "md5": "8680c2f9990a277ff819b678a84cd055",
+  "crc32": "91b1528f",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Final Orbit & Bumper Bash (1983)(Sirius)(NTSC)[a][A000].crt"
+  ],
+  "title": "Final Orbit & Bumper Bash",
+  "year": "1983",
+  "publisher": "Sirius Software",
+  "developer": "Leonard Bertoni",
+  "genres": [
+    "Sammlung",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Das Modul enthält zwei Spiele. Final Orbit ist ein Weltraum-Schießspiel, in dem ein Raumschiff die Erde gegen die Trillianer verteidigt, die Jäger und Kamikaze-Satelliten schicken. Bumper Bash ist eine Flippersimulation mit zwei Flipperhebeln.\n\nSteckmodul (8 KByte, je 4 KByte pro Spiel) für den VC20 ohne Speichererweiterung, NTSC. Die Commodore-Taste schaltet zwischen den beiden Spielen um. Final Orbit wird mit dem Joystick gesteuert, bei Bumper Bash bedienen die Tasten F und L die Flipperhebel: F legt die Kugel in die Abschussrampe, L stellt den Abschuss ein, beide zusammen schießen sie ab. Final Orbit erschien von Sirius auch als Modul für die Atari-Heimcomputer.\n\nSpielentwurf (Final Orbit): Dan Thompson · Code (Final Orbit): Leonard Bertoni",
+  "texts": {
+    "de": "Das Modul enthält zwei Spiele. Final Orbit ist ein Weltraum-Schießspiel, in dem ein Raumschiff die Erde gegen die Trillianer verteidigt, die Jäger und Kamikaze-Satelliten schicken. Bumper Bash ist eine Flippersimulation mit zwei Flipperhebeln.\n\nSteckmodul (8 KByte, je 4 KByte pro Spiel) für den VC20 ohne Speichererweiterung, NTSC. Die Commodore-Taste schaltet zwischen den beiden Spielen um. Final Orbit wird mit dem Joystick gesteuert, bei Bumper Bash bedienen die Tasten F und L die Flipperhebel: F legt die Kugel in die Abschussrampe, L stellt den Abschuss ein, beide zusammen schießen sie ab. Final Orbit erschien von Sirius auch als Modul für die Atari-Heimcomputer.\n\nSpielentwurf (Final Orbit): Dan Thompson · Code (Final Orbit): Leonard Bertoni",
+    "en": "The cartridge holds two games. Final Orbit is a space shooter in which a spaceship defends Earth against the Trillians, who send in fighters and kamikaze satellites. Bumper Bash is a pinball simulation with two flippers.\n\nCartridge (8 KB, 4 KB per game) for the unexpanded VIC-20, NTSC. The Commodore key switches between the two games. Final Orbit is played with a joystick; in Bumper Bash the F and L keys work the flippers: F loads the ball into the launch ramp, L adjusts the launch, and pressing both together fires it. Sirius also released Final Orbit as a cartridge for the Atari home computers.\n\nGame design (Final Orbit): Dan Thompson · Code (Final Orbit): Leonard Bertoni"
+  },
+  "images": {
+    "ss": "images/19/19232cc3cc6176aa2313bf5ef968243110d07c85.png",
+    "sstitle": "images/28/28ea43265be10cb0364f68a76e38ab13a0e693ea.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

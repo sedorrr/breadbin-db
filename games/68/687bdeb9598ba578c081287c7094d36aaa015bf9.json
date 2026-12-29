@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "687bdeb9598ba578c081287c7094d36aaa015bf9",
+  "md5": "fd98c38f1e9817eeaacf3019b453aa99",
+  "crc32": "0590269d",
+  "size": 16384,
+  "format": "CRT",
+  "files": [
+    "Robotron 2084 (1983)(Atarisoft)[b][A000].crt"
+  ],
+  "title": "Robotron: 2084",
+  "year": "1984",
+  "publisher": "Atarisoft",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automatenspiels von Williams. Auf einem einzigen Bildschirm kämpft man sich durch Wellen von Robotern und rettet nebenbei die letzten Menschen für Bonuspunkte. Grunts, Enforcer, Brains, Panzer und andere Gegner bringen unterschiedlich viele Punkte. Sind alle zerstörbaren Roboter einer Welle beseitigt, folgt die nächste.\n\nDas Modul belegt 12 KByte und läuft ohne Speichererweiterung. Der Automat hat zwei Joysticks, einen zum Laufen und einen zum Schießen; der VC20 besitzt nur einen Joystickanschluss. Geschossen wird trotzdem in acht Richtungen. Das Spiel führt eine Bestenliste mit Initialen, und es können auch zwei Spieler antreten.",
+  "texts": {
+    "de": "Umsetzung des Automatenspiels von Williams. Auf einem einzigen Bildschirm kämpft man sich durch Wellen von Robotern und rettet nebenbei die letzten Menschen für Bonuspunkte. Grunts, Enforcer, Brains, Panzer und andere Gegner bringen unterschiedlich viele Punkte. Sind alle zerstörbaren Roboter einer Welle beseitigt, folgt die nächste.\n\nDas Modul belegt 12 KByte und läuft ohne Speichererweiterung. Der Automat hat zwei Joysticks, einen zum Laufen und einen zum Schießen; der VC20 besitzt nur einen Joystickanschluss. Geschossen wird trotzdem in acht Richtungen. Das Spiel führt eine Bestenliste mit Initialen, und es können auch zwei Spieler antreten.",
+    "en": "Conversion of the Williams arcade game. On a single screen you fight your way through waves of robots and rescue the last humans for bonus points along the way. Grunts, Enforcers, Brains, tanks and other enemies are worth different amounts. Once every destructible robot in a wave is gone, the next one begins.\n\nThe cartridge holds 12 KB and runs without memory expansion. The arcade machine has two joysticks, one for running and one for shooting, whereas the VIC-20 has only one joystick port. Shots can still be fired in eight directions. The game keeps a high score table with initials and can also be played by two players."
+  },
+  "images": {
+    "ss": "images/0d/0dc982ae3efb3b551ee4b74148343f9243d0a17e.png",
+    "sstitle": "images/33/33a8549c16d67d42a3d607b97527f26425e231bc.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "585161b381b8c793fb12f4e89ea2d47f9d53fb4d",
+  "md5": "85e7137ad20f8f8e174b721811a48568",
+  "crc32": "7676d76c",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Realms of Quest 2 (2003)(System Four).d64"
+  ],
+  "title": "Realms of Quest II",
+  "year": "2004",
+  "publisher": "Systems IIII",
+  "developer": "Ghislain de Blois",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Der zweite Teil führt aus den reinen Verliesräumen hinaus auf eine Landkarte mit Bergen, Bäumen und Seen, wo jederzeit ein Hinterhalt droht. Es gibt eine Stadt zum Rasten, ein Schloss und ein Verlies, in dem man kämpft, stärker wird, Orbs sammelt und schließlich den Zauberer besiegen will. Hinweise, wohin man gehen soll, gibt das Spiel nur wenige.\n\nLäuft auf dem VC20 ohne Speichererweiterung, hier von Diskette. Die Figur hat die üblichen Rollenspielwerte, dazu Schwert, Rüstung, Schild, Heiltränke und Zaubersprüche; die Texte sind englisch. Das Spiel gehört auch zur kostenlosen Trilogie bei Psytronik.\n\nCode: Ghislain de Blois",
+  "texts": {
+    "de": "Der zweite Teil führt aus den reinen Verliesräumen hinaus auf eine Landkarte mit Bergen, Bäumen und Seen, wo jederzeit ein Hinterhalt droht. Es gibt eine Stadt zum Rasten, ein Schloss und ein Verlies, in dem man kämpft, stärker wird, Orbs sammelt und schließlich den Zauberer besiegen will. Hinweise, wohin man gehen soll, gibt das Spiel nur wenige.\n\nLäuft auf dem VC20 ohne Speichererweiterung, hier von Diskette. Die Figur hat die üblichen Rollenspielwerte, dazu Schwert, Rüstung, Schild, Heiltränke und Zaubersprüche; die Texte sind englisch. Das Spiel gehört auch zur kostenlosen Trilogie bei Psytronik.\n\nCode: Ghislain de Blois",
+    "en": "The second part leaves the plain dungeon rooms for an overworld with mountains, trees and lakes, where an ambush can happen at any time. There is a town to rest in, a castle and a dungeon where you fight, grow stronger, collect orbs and finally aim to defeat the wizard. The game gives few hints about where to go.\n\nRuns on the unexpanded VIC-20, here from disk. The character has the usual role-playing attributes plus sword, armour, shield, healing potions and spells; all text is in English. The game is also part of the free trilogy from Psytronik.\n\nCode: Ghislain de Blois"
+  },
+  "images": {
+    "ss": "images/d9/d9887f26a59ebad4a6ac243306f25328722baeec.png",
+    "sstitle": "images/d9/d9887f26a59ebad4a6ac243306f25328722baeec.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

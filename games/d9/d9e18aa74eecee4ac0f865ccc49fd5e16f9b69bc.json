@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d9e18aa74eecee4ac0f865ccc49fd5e16f9b69bc",
+  "md5": "5127ace23a582e3425dbd45d1054794b",
+  "crc32": "272cdb3a",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Super Slot (1981)(Commodore)(NTSC)[a][A000].crt"
+  ],
+  "title": "Super Slot",
+  "year": "1981",
+  "publisher": "Commodore",
+  "genres": [
+    "Gelegenheitsspiel"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spielautomat mit drehenden Walzen und Symbolen wie Kirschen, Zitronen und Pflaumen. Gestartet wird mit 80 Münzen, je Runde lassen sich bis zu fünf einsetzen; höhere Einsätze werten mehr Gewinnkombinationen. Sind die Münzen aufgebraucht, ist das Spiel vorbei.\n\n8-KByte-Steckmodul (VIC-1904, auch als „Slot“ geführt) für den VC20 ohne Speichererweiterung, NTSC. F1 startet; gespielt wird mit Joystick oder Tasten: Der Feuerknopf wirft Münzen ein, Joystick nach hinten zieht den Hebel. Die Tasten V, C und P zeigen die Gewinnkombinationen, werfen eine Münze ein und ziehen den Hebel.",
+  "texts": {
+    "de": "Ein Spielautomat mit drehenden Walzen und Symbolen wie Kirschen, Zitronen und Pflaumen. Gestartet wird mit 80 Münzen, je Runde lassen sich bis zu fünf einsetzen; höhere Einsätze werten mehr Gewinnkombinationen. Sind die Münzen aufgebraucht, ist das Spiel vorbei.\n\n8-KByte-Steckmodul (VIC-1904, auch als „Slot“ geführt) für den VC20 ohne Speichererweiterung, NTSC. F1 startet; gespielt wird mit Joystick oder Tasten: Der Feuerknopf wirft Münzen ein, Joystick nach hinten zieht den Hebel. Die Tasten V, C und P zeigen die Gewinnkombinationen, werfen eine Münze ein und ziehen den Hebel.",
+    "en": "A slot machine with spinning reels and symbols such as cherries, lemons and plums. The player starts with 80 coins and can bet up to five per round; higher bets count more winning combinations. When the coins are gone, the game is over.\n\n8 KB cartridge (VIC-1904, also listed as “Slot”) for the unexpanded VIC-20, NTSC. F1 starts the game; it is played with a joystick or keys: the fire button inserts coins and pulling the joystick back pulls the lever. The V, C and P keys show the winning combinations, insert a coin and pull the lever."
+  },
+  "images": {
+    "ss": "images/20/20c2cb1428c2c39531fbefb0905f6ae2faccb52d.png",
+    "sstitle": "images/4d/4d11d396385367129077d8a4d936728f39e43daa.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

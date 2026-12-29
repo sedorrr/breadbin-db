@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "9151c5246097bba1e8726ec2d79215fca7700cce",
+  "md5": "72a6110ed0fb540c7cbf8243a4369764",
+  "crc32": "3d048117",
+  "size": 313797,
+  "format": "TAP",
+  "files": [
+    "King's Ransom (1982)(Nufecop).tap"
+  ],
+  "title": "King's Ransom",
+  "year": "1983",
+  "publisher": "Nüfekop",
+  "developer": "Scott Elder",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine kleine Figur bewegt sich über Plattformen mit Lücken und sammelt Münzen ein, die von oben herabfallen. Von oben kommen blaue Ungeheuer, von unten rote Feuerkugeln, und am unteren Bildrand wartet Lava. Die Figur kann seitlich springen und mit einem kurzen Sprung nach oben höhere Plattformen erreichen.\n\nKassette für den VC20 ohne Speichererweiterung mit Ladeteil und Hauptprogramm. Zu Beginn stehen vier Leben zur Verfügung, jede Münze zählt zehn Punkte. Das Programm fragt Joystick und Tastatur ab.\n\nCode: Scott Elder",
+  "texts": {
+    "de": "Eine kleine Figur bewegt sich über Plattformen mit Lücken und sammelt Münzen ein, die von oben herabfallen. Von oben kommen blaue Ungeheuer, von unten rote Feuerkugeln, und am unteren Bildrand wartet Lava. Die Figur kann seitlich springen und mit einem kurzen Sprung nach oben höhere Plattformen erreichen.\n\nKassette für den VC20 ohne Speichererweiterung mit Ladeteil und Hauptprogramm. Zu Beginn stehen vier Leben zur Verfügung, jede Münze zählt zehn Punkte. Das Programm fragt Joystick und Tastatur ab.\n\nCode: Scott Elder",
+    "en": "A small figure moves across platforms with gaps and collects coins falling from above. Blue monsters come down from the top, red fireballs rise from below, and lava waits at the bottom of the screen. The figure can jump sideways and make a short jump upwards to reach higher platforms.\n\nCassette for the unexpanded VIC-20 with a loader and the main program. The game starts with four lives and each coin is worth ten points. The program reads both joystick and keyboard.\n\nCode: Scott Elder"
+  },
+  "images": {
+    "ss": "images/4a/4a0677645b61e637dd4694739ccee3c02d2c6f5e.png",
+    "sstitle": "images/31/319828e758d21ca344d69c40e022d7e235bc5096.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

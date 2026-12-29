@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "a12c94f48834546ca3b95291e9f511fc4a1f43a2",
+  "md5": "8505aafb749adedb5625218160c21c57",
+  "crc32": "1ba72400",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Lode Runner (1983)(Broderbund)(NTSC-PAL)[h][A000][multipart].crt"
+  ],
+  "title": "Lode Runner",
+  "year": "1983",
+  "publisher": "Broderbund",
+  "developer": "Mike Wise, Doug Smith",
+  "genres": [
+    "Plattform",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Ein Kommandokämpfer holt das vom Bungeling-Imperium gestohlene Gold zurück. Er läuft über Plattformen, klettert Leitern hinauf und hangelt sich an Stangen entlang, während ihn Wachen verfolgen. Springen kann er nicht, dafür brennt er links oder rechts neben sich Löcher in den Boden, in die Verfolger stürzen und die sich nach kurzer Zeit wieder schließen.\n\nSteckmodul mit 16 KByte (zwei Blöcke) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Spielbar mit Joystick oder Tastatur. Ein Editor zum Bauen eigener Spielstufen ist eingebaut.\n\nCode: Mike Wise (VC20-Fassung) · Originalspiel: Doug Smith",
+  "texts": {
+    "de": "Ein Kommandokämpfer holt das vom Bungeling-Imperium gestohlene Gold zurück. Er läuft über Plattformen, klettert Leitern hinauf und hangelt sich an Stangen entlang, während ihn Wachen verfolgen. Springen kann er nicht, dafür brennt er links oder rechts neben sich Löcher in den Boden, in die Verfolger stürzen und die sich nach kurzer Zeit wieder schließen.\n\nSteckmodul mit 16 KByte (zwei Blöcke) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Spielbar mit Joystick oder Tastatur. Ein Editor zum Bauen eigener Spielstufen ist eingebaut.\n\nCode: Mike Wise (VC20-Fassung) · Originalspiel: Doug Smith",
+    "en": "A commando fighter recovers the gold stolen by the Bungeling Empire. He runs across platforms, climbs ladders and moves hand over hand along bars while guards chase him. He cannot jump, but he can burn holes in the floor to his left or right; pursuers fall into them, and the holes close again after a short time.\n\n16 KB cartridge (two blocks) for the unexpanded VIC-20, runs on PAL and NTSC. Playable with joystick or keyboard. An editor for building custom levels is included.\n\nCode: Mike Wise (VIC-20 version) · Original game: Doug Smith"
+  },
+  "images": {
+    "ss": "images/f5/f5ab0947beef9f161ae14614765b0ff56a2133e8.png",
+    "sstitle": "images/fd/fd49076f658fbc6b5d6071f809ea638a15ddb283.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

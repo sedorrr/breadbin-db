@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "cd8cda02cf892fe0a97d87be9b8a4f01a2094440",
+  "md5": "7df691dcbfa925444da927b54758ccff",
+  "crc32": "5e44f6c8",
+  "size": 19969,
+  "format": "PRG",
+  "files": [
+    "Bongo (1984)(Kingsoft).prg"
+  ],
+  "title": "Bongo",
+  "year": "1984",
+  "publisher": "Kingsoft",
+  "developer": "Udo Gertz",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Der Zauberer Batrus hat Prinzessin Legia ihre Diamanten gestohlen, und die Supermaus Bongo soll sie zurückholen. In sechs Bildern sammelt Bongo je fünf Diamanten ein und weicht dabei den Gehilfen des Zauberers aus. Leitern führen nach oben und unten, dazu kommen Rutschen, Trampoline und Transporter. Herabfallende Buchstaben, die das Wort BONGO ergeben, bringen Bonuspunkte.\n\nBenötigt 16 KByte Speichererweiterung, PAL. Gesteuert wird mit dem Joystick; F1 startet ein Spiel für eine Person, F3 für zwei, F5 wählt eine von drei Schwierigkeitsstufen. Spieltexte auf Englisch. In Großbritannien erschien das Spiel bei Anirog. Weitere Fassungen gibt es unter anderem für den C64 und den Plus/4.\n\nCode: Udo Gertz",
+  "texts": {
+    "de": "Der Zauberer Batrus hat Prinzessin Legia ihre Diamanten gestohlen, und die Supermaus Bongo soll sie zurückholen. In sechs Bildern sammelt Bongo je fünf Diamanten ein und weicht dabei den Gehilfen des Zauberers aus. Leitern führen nach oben und unten, dazu kommen Rutschen, Trampoline und Transporter. Herabfallende Buchstaben, die das Wort BONGO ergeben, bringen Bonuspunkte.\n\nBenötigt 16 KByte Speichererweiterung, PAL. Gesteuert wird mit dem Joystick; F1 startet ein Spiel für eine Person, F3 für zwei, F5 wählt eine von drei Schwierigkeitsstufen. Spieltexte auf Englisch. In Großbritannien erschien das Spiel bei Anirog. Weitere Fassungen gibt es unter anderem für den C64 und den Plus/4.\n\nCode: Udo Gertz",
+    "en": "The sorcerer Batrus has stolen Princess Legia's diamonds, and Bongo the super mouse sets out to get them back. On each of six screens Bongo collects five diamonds while keeping away from the magician's assistants. Ladders lead up and down, and there are also slides, trampolines and transporters. Falling letters that spell the word BONGO are worth bonus points.\n\nNeeds a 16 KB memory expansion, PAL. Played with a joystick; F1 starts a one-player game, F3 a two-player game, and F5 selects one of three difficulty levels. In-game text is in English. In the United Kingdom the game was published by Anirog. Other versions exist for the C64 and the Plus/4, among others.\n\nCode: Udo Gertz"
+  },
+  "images": {
+    "ss": "images/1e/1e7ee23d20279b9faf1923ac7e4dfc1f6542d274.png",
+    "sstitle": "images/c6/c6d5dc915b6213cfe55140b840c73712c14a4a61.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

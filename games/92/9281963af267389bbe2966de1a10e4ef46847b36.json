@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9281963af267389bbe2966de1a10e4ef46847b36",
+  "md5": "f7868bdf90bc384545d8be0bd51a1282",
+  "crc32": "1673c2b7",
+  "size": 313868,
+  "format": "TAP",
+  "files": [
+    "Alien Panic (19xx)(Nufekop).tap"
+  ],
+  "title": "Alien Panic",
+  "year": "1981",
+  "publisher": "Nüfekop",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf mehreren Etagen, die durch Leitern verbunden sind, ist der Spieler hinter einem Außerirdischen her. Er gräbt Löcher in die Böden, wartet, bis der Gegner hineingerät, und schüttet das Loch zu, damit dieser nach unten stürzt, bis er ganz unten angekommen ist. Wer zu lange wartet, sieht ihn wieder herausklettern. Drei Außerirdische sind nacheinander loszuwerden, möglichst schnell, denn gemessen wird die Zeit. Das Prinzip entspricht dem Automaten „Space Panic“.\n\nKassette für den VC20 ohne Speichererweiterung, Steuerung mit dem Joystick: Feuerknopf und unten gräbt, Feuerknopf und oben schüttet zu.",
+  "texts": {
+    "de": "Auf mehreren Etagen, die durch Leitern verbunden sind, ist der Spieler hinter einem Außerirdischen her. Er gräbt Löcher in die Böden, wartet, bis der Gegner hineingerät, und schüttet das Loch zu, damit dieser nach unten stürzt, bis er ganz unten angekommen ist. Wer zu lange wartet, sieht ihn wieder herausklettern. Drei Außerirdische sind nacheinander loszuwerden, möglichst schnell, denn gemessen wird die Zeit. Das Prinzip entspricht dem Automaten „Space Panic“.\n\nKassette für den VC20 ohne Speichererweiterung, Steuerung mit dem Joystick: Feuerknopf und unten gräbt, Feuerknopf und oben schüttet zu.",
+    "en": "On several floors connected by ladders, the player is after an alien. The player digs holes into the floors, waits for the enemy to get stuck and fills the hole so that it drops down until it reaches the bottom. Waiting too long lets it climb out again. Three aliens have to be disposed of one after another, as quickly as possible, because the time is measured. The concept follows the arcade game “Space Panic”.\n\nCassette for the unexpanded VIC-20, played with a joystick: fire plus down digs, fire plus up fills."
+  },
+  "images": {
+    "ss": "images/af/affb187ec56bbf5f5930921012a50948e44c034e.png",
+    "sstitle": "images/af/affb187ec56bbf5f5930921012a50948e44c034e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

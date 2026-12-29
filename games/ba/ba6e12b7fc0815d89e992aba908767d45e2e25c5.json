@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ba6e12b7fc0815d89e992aba908767d45e2e25c5",
+  "md5": "c08c370796d6cedc8771168dc18b2d71",
+  "crc32": "20991751",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Sky is Falling, The (1981)(Commodore)[Paddles][A000].crt"
+  ],
+  "title": "The Sky Is Falling",
+  "year": "1981",
+  "publisher": "Commodore",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Am oberen Bildrand hängen mehrere Reihen runder Brocken, die nach und nach herabfallen. Mit einem breiten Schläger fängt man sie auf, bevor sie den Boden erreichen; drei Fehlschläge sind erlaubt. Im Lauf des Spiels wird der Schläger kleiner. Das Prinzip ähnelt dem Atari-Automaten „Avalanche“ und dem Atari-2600-Spiel „Kaboom!“.\n\nSteckmodul (VIC-1911, 8 KByte) für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Paddle, dessen Knopf auch die Brocken ins Rollen bringt; ein Joystick wird nicht unterstützt. Commodore führte den Titel in seiner Kinderreihe.",
+  "texts": {
+    "de": "Am oberen Bildrand hängen mehrere Reihen runder Brocken, die nach und nach herabfallen. Mit einem breiten Schläger fängt man sie auf, bevor sie den Boden erreichen; drei Fehlschläge sind erlaubt. Im Lauf des Spiels wird der Schläger kleiner. Das Prinzip ähnelt dem Atari-Automaten „Avalanche“ und dem Atari-2600-Spiel „Kaboom!“.\n\nSteckmodul (VIC-1911, 8 KByte) für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Paddle, dessen Knopf auch die Brocken ins Rollen bringt; ein Joystick wird nicht unterstützt. Commodore führte den Titel in seiner Kinderreihe.",
+    "en": "Several rows of round lumps hang at the top of the screen and drop down bit by bit. You catch them with a wide bat before they reach the ground, and three misses are allowed. The bat gets smaller as the game goes on. The idea resembles Atari's arcade game “Avalanche” and “Kaboom!” on the Atari 2600.\n\nCartridge (VIC-1911, 8 KB) for the unexpanded VIC-20. Controlled with a paddle, whose button also sets the lumps in motion; joysticks are not supported. Commodore listed the title in its children's series."
+  },
+  "images": {
+    "ss": "images/0a/0a1812b5ad13dc9c01aaba2ed111e79228454afb.png",
+    "sstitle": "images/d7/d7e1e1d200778635662c3cb067b3f4cc0f649777.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

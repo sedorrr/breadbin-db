@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "7c8cc5913e2719477f3e314f20b7af8e11a7cc24",
+  "md5": "45f4b4b207bb81bd4337e6e63723fa9a",
+  "crc32": "5b6dec8b",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Deadly Duck (1982)(Sirius)(PAL)[o][A000].crt"
+  ],
+  "title": "Deadly Duck",
+  "year": "1982",
+  "publisher": "Sirius Software",
+  "developer": "Jeremy A. Jones",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Ente schwimmt am unteren Bildrand hin und her und verteidigt ihren Teich mit einem Gewehr im Schnabel. Über ihr fliegen Krabben, die Ziegelsteine abwerfen. Steine, die im Teich landen, versperren der Ente eine Zeit lang den Weg. Sind alle Krabben abgeschossen, beginnt der nächste Level; ab dem zweiten kommen unverwundbare Libellen hinzu, die bei einem Treffer Bomben fallen lassen.\n\nVC20-Umsetzung des Atari-2600-Spiels von Ed Hodapp. Das Modul läuft ohne Speichererweiterung und wird mit Joystick oder Tastatur gespielt, geschossen wird mit dem Feuerknopf oder der Leertaste. F5 wählt höhere Level, RUN/STOP hält das Spiel an, RESTORE führt zurück zur Vorführung.\n\nCode: Jeremy A. Jones · Spielidee: Ed Hodapp",
+  "texts": {
+    "de": "Eine Ente schwimmt am unteren Bildrand hin und her und verteidigt ihren Teich mit einem Gewehr im Schnabel. Über ihr fliegen Krabben, die Ziegelsteine abwerfen. Steine, die im Teich landen, versperren der Ente eine Zeit lang den Weg. Sind alle Krabben abgeschossen, beginnt der nächste Level; ab dem zweiten kommen unverwundbare Libellen hinzu, die bei einem Treffer Bomben fallen lassen.\n\nVC20-Umsetzung des Atari-2600-Spiels von Ed Hodapp. Das Modul läuft ohne Speichererweiterung und wird mit Joystick oder Tastatur gespielt, geschossen wird mit dem Feuerknopf oder der Leertaste. F5 wählt höhere Level, RUN/STOP hält das Spiel an, RESTORE führt zurück zur Vorführung.\n\nCode: Jeremy A. Jones · Spielidee: Ed Hodapp",
+    "en": "A duck swims back and forth along the bottom of the screen, defending its pond with a gun built into its bill. Crabs fly overhead and drop bricks. Any brick that lands in the pond blocks the duck's path for a while. Shooting all the crabs leads to the next level; from the second level on they are joined by invulnerable dragonflies that release bombs when hit.\n\nVIC-20 conversion of Ed Hodapp's Atari 2600 game. The cartridge runs without memory expansion and is played with the joystick or keyboard, firing with the fire button or space bar. F5 selects higher levels, RUN/STOP pauses the game and RESTORE returns to the demo.\n\nCode: Jeremy A. Jones · Game design: Ed Hodapp"
+  },
+  "images": {
+    "ss": "images/7b/7bb7d3d2a99268116594734a3f9049bcf421a4f7.png",
+    "sstitle": "images/12/12ec9ced6f8666ba6ea4d60eb3246c8b87a29f67.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

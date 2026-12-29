@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a6ff23541163550bef6e136cca11f185983892ec",
+  "md5": "6061ef5c3b60f870af03c921bd7703f3",
+  "crc32": "a860a356",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "IFR - Flight Simulator (1983)(Academy)(NTSC-PAL)[a][A000].crt"
+  ],
+  "title": "IFR - Flight Simulator",
+  "year": "1983",
+  "publisher": "Academy Software",
+  "developer": "Ron Wanttaja",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Simulator für den Instrumentenflug mit einem einmotorigen Leichtflugzeug in der Art einer Cessna 172. Aus dem Cockpit ist keine Landschaft zu sehen, geflogen wird nach künstlichem Horizont, Geschwindigkeit, Höhe, Variometer, Kurs und Tankanzeige. Auf der Karte liegen vier Flugplätze und ein Gebirge mit zwei Pässen; harte Landungen, Strömungsabriss, zu hohe Geschwindigkeit oder leere Tanks beenden den Flug.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Vor dem Start werden Schwierigkeit und Turbulenz von 0 bis 9 eingegeben, T gibt den Startlauf frei. Gesteuert wird mit dem Joystick, der Feuerknopf verdoppelt die Ruderausschläge, E löst den Schleudersitz aus. Der Autor setzte das Programm auch auf den C64 und die Reihe C16/Plus/4 um.\n\nCode: Ron Wanttaja",
+  "texts": {
+    "de": "Simulator für den Instrumentenflug mit einem einmotorigen Leichtflugzeug in der Art einer Cessna 172. Aus dem Cockpit ist keine Landschaft zu sehen, geflogen wird nach künstlichem Horizont, Geschwindigkeit, Höhe, Variometer, Kurs und Tankanzeige. Auf der Karte liegen vier Flugplätze und ein Gebirge mit zwei Pässen; harte Landungen, Strömungsabriss, zu hohe Geschwindigkeit oder leere Tanks beenden den Flug.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Vor dem Start werden Schwierigkeit und Turbulenz von 0 bis 9 eingegeben, T gibt den Startlauf frei. Gesteuert wird mit dem Joystick, der Feuerknopf verdoppelt die Ruderausschläge, E löst den Schleudersitz aus. Der Autor setzte das Programm auch auf den C64 und die Reihe C16/Plus/4 um.\n\nCode: Ron Wanttaja",
+    "en": "An instrument flight simulator for a single-engine light aircraft in the style of a Cessna 172. There is no scenery to be seen from the cockpit; the flight is flown by artificial horizon, airspeed, altitude, vertical speed, heading and fuel gauge. The map holds four airports and a mountain range with two passes; hard landings, stalls, overspeed or empty tanks end the flight.\n\n8 KB cartridge for the unexpanded VIC-20, runs on PAL and NTSC. Before take-off the skill level and turbulence are entered from 0 to 9, and T clears the take-off. Flown with a joystick; the fire button doubles the control rate and E triggers ejection. The author also brought the program to the C64 and the C16/Plus/4 range.\n\nCode: Ron Wanttaja"
+  },
+  "images": {
+    "ss": "images/15/1553434555f54aed073a121c380c8a8415f89ec6.png",
+    "sstitle": "images/1f/1f9eb6ab853a940e1013b7132156bf1abe36637a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6af39698f9056e31cae185076dd11b6a7647ab81",
+  "md5": "085bf6f4098b75a98c5eca366892b714",
+  "crc32": "dea14651",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Home Babysitter (1982)(Commodore)(NTSC-PAL)[a][A000].crt"
+  ],
+  "title": "Home Babysitter",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Ein Programm für Kleinkinder mit drei einfachen Beschäftigungen. Im ersten Teil erscheinen die Buchstaben des Alphabets als bunte Bauklötze, bis das ganze ABC auf dem Bildschirm steht. Im zweiten werden Gegenstände gezählt, im dritten setzt man lustige Gesichter zusammen.\n\nModul für den VC20 ohne Speichererweiterung, läuft in PAL und NTSC. Das Titelbild nennt das Programm „Home Babysitter II“. F1, F3 und F5 wählen den Teil, RESTORE führt zurück zum Titelbild.",
+  "texts": {
+    "de": "Ein Programm für Kleinkinder mit drei einfachen Beschäftigungen. Im ersten Teil erscheinen die Buchstaben des Alphabets als bunte Bauklötze, bis das ganze ABC auf dem Bildschirm steht. Im zweiten werden Gegenstände gezählt, im dritten setzt man lustige Gesichter zusammen.\n\nModul für den VC20 ohne Speichererweiterung, läuft in PAL und NTSC. Das Titelbild nennt das Programm „Home Babysitter II“. F1, F3 und F5 wählen den Teil, RESTORE führt zurück zum Titelbild.",
+    "en": "A program for toddlers with three simple activities. In the first part the letters of the alphabet appear as colourful building blocks until the whole ABC is on the screen. In the second, objects are counted, and in the third funny faces are put together.\n\nCartridge for the unexpanded VIC-20, runs on PAL and NTSC machines. The title screen calls the program “Home Babysitter II”. F1, F3 and F5 select the part, and RESTORE returns to the title screen."
+  },
+  "images": {
+    "ss": "images/f8/f802e678a9382aa697fa996aac8d0d9a79b5a898.png",
+    "sstitle": "images/e8/e82ba6bdf0ecf9ed3bbf920f71a02886db36b41e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

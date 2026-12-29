@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "5c31e307095fbfc18ac30e71be19f6cce27aaa47",
+  "md5": "3cf6d1cecfa92161afadf76ba25cd1ab",
+  "crc32": "7cbe5443",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Creepy Corridors (1983)(Sierra)(NTSC)[a][A000].crt"
+  ],
+  "title": "Creepy Corridors",
+  "year": "1983",
+  "publisher": "Sierra On-Line",
+  "developer": "Don McGlauflin",
+  "genres": [
+    "Action / Labyrinth",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "In einem Labyrinth sammelt der Spieler Diamanten ein und wehrt sich mit Schüssen gegen Monster, die nach und nach auftauchen und ihn verfolgen, sobald sie ihn sehen. Es kann immer nur ein Schuss unterwegs sein. Sind alle Monster erledigt oder alle vier Diamanten eingesammelt, öffnet sich eine Tür zum nächsten Bild; für alle Diamanten gibt es ein Extraleben. Mit jedem Bild steigt das Tempo.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, NTSC. Gespielt wird mit Joystick oder Tastatur; die Tasten (Vorgabe I, K, J, L, Feuer mit E) lassen sich frei belegen. Umsetzung des Apple-II-Spiels von Chuck Bueche, das 1982 in der Sammlung „Laf Pak“ erschien. Der gesprochene Schrei des Originals fehlt auf dem VC20.\n\nOriginalspiel: Chuck Bueche · Code (VC20): Don McGlauflin",
+  "texts": {
+    "de": "In einem Labyrinth sammelt der Spieler Diamanten ein und wehrt sich mit Schüssen gegen Monster, die nach und nach auftauchen und ihn verfolgen, sobald sie ihn sehen. Es kann immer nur ein Schuss unterwegs sein. Sind alle Monster erledigt oder alle vier Diamanten eingesammelt, öffnet sich eine Tür zum nächsten Bild; für alle Diamanten gibt es ein Extraleben. Mit jedem Bild steigt das Tempo.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, NTSC. Gespielt wird mit Joystick oder Tastatur; die Tasten (Vorgabe I, K, J, L, Feuer mit E) lassen sich frei belegen. Umsetzung des Apple-II-Spiels von Chuck Bueche, das 1982 in der Sammlung „Laf Pak“ erschien. Der gesprochene Schrei des Originals fehlt auf dem VC20.\n\nOriginalspiel: Chuck Bueche · Code (VC20): Don McGlauflin",
+    "en": "The player collects diamonds in a maze and shoots at monsters, which appear one after another and give chase as soon as they see him. Only one shot can be in flight at a time. Once all monsters are dead or all four diamonds have been collected, a door to the next screen opens; collecting every diamond earns an extra life. The pace rises with each screen.\n\nCartridge (8 KB) for the unexpanded VIC-20, NTSC. Played with a joystick or the keyboard; the keys (I, K, J, L by default, E to fire) can be redefined. A conversion of Chuck Bueche's Apple II game, which appeared in the 1982 collection “Laf Pak”. The sampled scream of the original is missing on the VIC-20.\n\nOriginal game: Chuck Bueche · Code (VIC-20): Don McGlauflin"
+  },
+  "images": {
+    "ss": "images/f6/f6b1d7fe082d0cee14398c0ab4405f5a907b8446.png",
+    "sstitle": "images/2f/2ff3b912b675e51f77ac4c9509fbf33018f4237c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

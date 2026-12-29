@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "9fd24fb75f85746190d740fd895bff9b5ca704d7",
+  "md5": "909ecd851573486e9eef7bfccfd5cc48",
+  "crc32": "f7a9f922",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Sargon II Chess (1981)(Commodore)(NTSC)[a2][A000].crt"
+  ],
+  "title": "Sargon II Chess",
+  "year": "1982",
+  "publisher": "Commodore",
+  "developer": "Dan Spracklen, Kathe Spracklen",
+  "genres": [
+    "Brettspiele",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Schachprogramm mit sieben Spielstufen von 0 bis 6. Auf Stufe 0 antwortet der Rechner sofort, auf Stufe 1 nach durchschnittlich etwa 20 Sekunden, auf Stufe 6 kann ein Zug rund vier Stunden dauern. Die Farbe ist wählbar, Züge lassen sich zurücknehmen und Stellungen frei aufbauen. Auf Wunsch schlägt das Programm einen Zug vor.\n\nModul von Commodore (VIC-1919) nach dem Programm, das 1979 bei Hayden erschien. Läuft ohne Speichererweiterung, ausgelegt für NTSC. Züge werden in algebraischer Schreibweise eingetippt oder mit dem Joystick auf dem Brett ausgeführt. Ein umgewandelter Bauer wird immer zur Dame.\n\nCode: Dan Spracklen, Kathe Spracklen (Schachprogramm)",
+  "texts": {
+    "de": "Schachprogramm mit sieben Spielstufen von 0 bis 6. Auf Stufe 0 antwortet der Rechner sofort, auf Stufe 1 nach durchschnittlich etwa 20 Sekunden, auf Stufe 6 kann ein Zug rund vier Stunden dauern. Die Farbe ist wählbar, Züge lassen sich zurücknehmen und Stellungen frei aufbauen. Auf Wunsch schlägt das Programm einen Zug vor.\n\nModul von Commodore (VIC-1919) nach dem Programm, das 1979 bei Hayden erschien. Läuft ohne Speichererweiterung, ausgelegt für NTSC. Züge werden in algebraischer Schreibweise eingetippt oder mit dem Joystick auf dem Brett ausgeführt. Ein umgewandelter Bauer wird immer zur Dame.\n\nCode: Dan Spracklen, Kathe Spracklen (Schachprogramm)",
+    "en": "A chess program with seven levels of play, numbered 0 to 6. At level 0 the computer replies at once, at level 1 after about 20 seconds on average, and at level 6 a move can take around four hours. You can choose your colour, take moves back and set up any position. The program will suggest a move if asked.\n\nA Commodore cartridge (VIC-1919) based on the program Hayden published in 1979. It runs without a memory expansion and is designed for NTSC. Moves are typed in algebraic notation or made on the board with a joystick. A promoted pawn always becomes a queen.\n\nCode: Dan Spracklen, Kathe Spracklen (chess program)"
+  },
+  "images": {
+    "ss": "images/e8/e89f7fdea88fa0004bc5fff1251f0c398633b743.png",
+    "sstitle": "images/19/19b2ffcbde847728c885e0adc263c15339be678c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7980027b9f36a6081679e9721e2f68f62cf3bb1a",
+  "md5": "4acab87bdca5e1cc58ea09c8417a7410",
+  "crc32": "16243f47",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Sea Invasion (1983)(Romik).d64"
+  ],
+  "title": "Sea Invasion",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "developer": "Clifford Ramshaw",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Eine Variante von „Space Invaders“ unter Wasser: Mit einer Harpune schießt man auf heranrückende Kraken, Krabben und Seesterne, die sich wehren. Seepflanzen bieten Deckung, und ein am oberen Rand vorbeischwimmender Hai bringt Sonderpunkte. Jede abgeräumte Welle wird von einer schnelleren abgelöst, drei Leben stehen zur Verfügung.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Fünf Schwierigkeitsstufen; gesteuert wird mit dem Joystick oder mit A (links), D (rechts) und S (Feuer).\n\nCode: Clifford Ramshaw",
+  "texts": {
+    "de": "Eine Variante von „Space Invaders“ unter Wasser: Mit einer Harpune schießt man auf heranrückende Kraken, Krabben und Seesterne, die sich wehren. Seepflanzen bieten Deckung, und ein am oberen Rand vorbeischwimmender Hai bringt Sonderpunkte. Jede abgeräumte Welle wird von einer schnelleren abgelöst, drei Leben stehen zur Verfügung.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Fünf Schwierigkeitsstufen; gesteuert wird mit dem Joystick oder mit A (links), D (rechts) und S (Feuer).\n\nCode: Clifford Ramshaw",
+    "en": "An underwater take on “Space Invaders”: with a speargun you shoot at advancing octopuses, crabs and starfish, which fight back. Sea plants offer cover, and a shark swimming across the top of the screen is worth a bonus. Each cleared wave is followed by a faster one, and you have three lives.\n\nRuns on the unexpanded VIC-20. There are five skill levels; played with a joystick or with A (left), D (right) and S (fire).\n\nCode: Clifford Ramshaw"
+  },
+  "images": {
+    "ss": "images/be/be8cbd0da2f9e6dd1dd3a3f221822cb93cdde3d3.png",
+    "sstitle": "images/ce/ce1b7c7c7cab261cea4d03caee85781fe36bb631.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

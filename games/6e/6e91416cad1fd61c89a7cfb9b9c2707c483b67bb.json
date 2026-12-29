@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "6e91416cad1fd61c89a7cfb9b9c2707c483b67bb",
+  "md5": "9553915decae40c95ff985f407289110",
+  "crc32": "9f89cb17",
+  "size": 2752,
+  "format": "PRG",
+  "files": [
+    "Quirk (1982)(Nufekop).prg"
+  ],
+  "title": "Quirk",
+  "year": "1982",
+  "publisher": "Nüfekop",
+  "developer": "Scott Elder",
+  "genres": [
+    "Geschicklichkeit",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Fünf Ebenen mit Lücken ziehen abwechselnd nach links und rechts über den Bildschirm. Die Spielfigur springt durch die Lücken nach oben und versucht, ein rollendes Gesicht zu fangen, das von Ebene zu Ebene herabfällt. Wer vorher eines der Zeichen am oberen Rand berührt, bekommt für den nächsten Fang mehr Punkte. Ein Sturz in die Zacken am Boden kostet ein Leben, und nach fünf entwischten Gesichtern ist das Spiel vorbei.\n\nIn BASIC geschrieben, läuft auf dem VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick nach links und rechts, der Feuerknopf springt. Nach dem Ende startet die Leertaste neu.\n\nCode: Scott Elder",
+  "texts": {
+    "de": "Fünf Ebenen mit Lücken ziehen abwechselnd nach links und rechts über den Bildschirm. Die Spielfigur springt durch die Lücken nach oben und versucht, ein rollendes Gesicht zu fangen, das von Ebene zu Ebene herabfällt. Wer vorher eines der Zeichen am oberen Rand berührt, bekommt für den nächsten Fang mehr Punkte. Ein Sturz in die Zacken am Boden kostet ein Leben, und nach fünf entwischten Gesichtern ist das Spiel vorbei.\n\nIn BASIC geschrieben, läuft auf dem VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick nach links und rechts, der Feuerknopf springt. Nach dem Ende startet die Leertaste neu.\n\nCode: Scott Elder",
+    "en": "Five levels with gaps in them drift alternately left and right across the screen. The player's figure jumps up through the gaps and tries to catch a rolling face that drops from level to level. Touching one of the marks at the top first makes the next catch worth more. Falling onto the spikes at the bottom costs a life, and the game is over once five faces have got away.\n\nWritten in BASIC for the unexpanded VIC-20. The joystick moves left and right and the fire button jumps. The space bar restarts after the game is over.\n\nCode: Scott Elder"
+  },
+  "images": {
+    "ss": "images/b1/b1babd4e16bfd88a6bc31d65249405ccf233c7f1.png",
+    "sstitle": "images/2b/2b42b15d3d34a4d189d56420fef0ce767bde3364.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

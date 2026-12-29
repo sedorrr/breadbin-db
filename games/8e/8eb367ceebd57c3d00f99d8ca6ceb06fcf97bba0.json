@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8eb367ceebd57c3d00f99d8ca6ceb06fcf97bba0",
+  "md5": "a992c6f0b2545cbfee8605bf83d85c74",
+  "crc32": "2f34825e",
+  "size": 400693,
+  "format": "TAP",
+  "files": [
+    "Alphoids (1983)(Romik).tap"
+  ],
+  "title": "Alphoids",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Aus dem All greifen gegliederte Weltraumwürmer an, die abgeschossen werden müssen; wird ein Segment getroffen, bewegt sich der abgetrennte Teil selbstständig weiter. Pilze stehen im Weg und halten mehrere Treffer aus. Der Laser verbraucht Treibstoff, den ein am oberen Rand vorbeiziehender Tanker nachliefert, und darf nicht überhitzen.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Anzeigen an den beiden Seitenrändern geben über den Zustand des Lasers Auskunft, dazu erklingt die Titelmelodie von „Star Wars“.",
+  "texts": {
+    "de": "Aus dem All greifen gegliederte Weltraumwürmer an, die abgeschossen werden müssen; wird ein Segment getroffen, bewegt sich der abgetrennte Teil selbstständig weiter. Pilze stehen im Weg und halten mehrere Treffer aus. Der Laser verbraucht Treibstoff, den ein am oberen Rand vorbeiziehender Tanker nachliefert, und darf nicht überhitzen.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Anzeigen an den beiden Seitenrändern geben über den Zustand des Lasers Auskunft, dazu erklingt die Titelmelodie von „Star Wars“.",
+    "en": "Segmented space worms attack and have to be shot down; when a segment is hit, the severed part carries on moving by itself. Toadstools get in the way and withstand several hits. The laser uses up fuel, which a tanker crossing the top of the screen can replenish, and it must not overheat.\n\nRuns on the unexpanded VIC-20. Gauges at both sides of the screen show the state of the laser, and the “Star Wars” theme is played."
+  },
+  "images": {
+    "ss": "images/84/8447cc35a25b5d7d40968c4d13ef5d6189357730.png",
+    "sstitle": "images/84/8447cc35a25b5d7d40968c4d13ef5d6189357730.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

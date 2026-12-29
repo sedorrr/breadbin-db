@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "5495f8d5ea8434bf8f50128183a61fce8e4a1a66",
+  "md5": "00cb60d9097a83b9d9abf3c63cb4219e",
+  "crc32": "dbe0f866",
+  "size": 9946,
+  "format": "PRG",
+  "files": [
+    "Rescue at Rigel (1982)(Epyx)[16k].prg"
+  ],
+  "title": "Rescue at Rigel",
+  "year": "1982",
+  "publisher": "Epyx",
+  "developer": "Automated Simulations",
+  "genres": [
+    "Rollenspiele",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der Abenteurer Sudden Smith dringt in einen Stützpunkt der insektenartigen Tollah ein, um zehn gefangene Menschen zu befreien. Die Anlage hat sechs Stockwerke mit 60 Räumen und wird Raum für Raum durchsucht. Gefundene Gefangene beamt man in das Rettungsschiff; dafür bleiben 60 Minuten. Außer den Tollah stellen sich bewaffnete Roboter und außerirdische Kreaturen in den Weg.\n\nErschien auf Kassette und benötigt 16 KByte Speichererweiterung, läuft mit PAL und NTSC. Das Spiel verwendet das Spielsystem von „Temple of Apshai“ und kam 1980 zuerst für andere Rechner heraus.\n\nSpielentwurf: Jon Freeman",
+  "texts": {
+    "de": "Der Abenteurer Sudden Smith dringt in einen Stützpunkt der insektenartigen Tollah ein, um zehn gefangene Menschen zu befreien. Die Anlage hat sechs Stockwerke mit 60 Räumen und wird Raum für Raum durchsucht. Gefundene Gefangene beamt man in das Rettungsschiff; dafür bleiben 60 Minuten. Außer den Tollah stellen sich bewaffnete Roboter und außerirdische Kreaturen in den Weg.\n\nErschien auf Kassette und benötigt 16 KByte Speichererweiterung, läuft mit PAL und NTSC. Das Spiel verwendet das Spielsystem von „Temple of Apshai“ und kam 1980 zuerst für andere Rechner heraus.\n\nSpielentwurf: Jon Freeman",
+    "en": "The adventurer Sudden Smith enters a base of the insect-like Tollah to free ten human captives. The complex has six floors with 60 rooms and is searched room by room. Captives are beamed to the rescue ship once found, and there are 60 minutes to do it. Besides the Tollah, armed robots and alien creatures stand in the way.\n\nReleased on cassette, needs a 16 KB memory expansion and runs on PAL and NTSC. The game uses the game system of “Temple of Apshai” and first appeared on other computers in 1980.\n\nGame design: Jon Freeman"
+  },
+  "images": {
+    "ss": "images/74/746c318239320dd5a54681a1dea947776442528e.png",
+    "sstitle": "images/8f/8fe4b030d90a6e181a29dfeccc2e628ca1c1afe3.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

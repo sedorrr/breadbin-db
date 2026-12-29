@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "be8ee73c4a16773f8918f916269ec9e60ee2b9a3",
+  "md5": "f935487a685613a013d76976aafee414",
+  "crc32": "2e8159a7",
+  "size": 2189,
+  "format": "PRG",
+  "files": [
+    "Bomber Attack (1982)(Avalon Hill).prg"
+  ],
+  "title": "Bomber Attack",
+  "year": "1982",
+  "publisher": "Avalon Hill",
+  "genres": [
+    "Shoot'em Up",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Actionspiel, in dem der Spieler einen schnellen Bomber über feindliches Gebiet fliegt. Er soll 25 Bomben auf wichtige Ziele abwerfen, bevor die Maschine abgeschossen wird. Krankenhäuser dürfen nicht getroffen werden, und feindliche Jäger können die Verfolgung aufnehmen.\n\nFür den VC20 ohne Speichererweiterung, erschienen auf Kassette. Es gibt drei Schwierigkeitsstufen.",
+  "texts": {
+    "de": "Actionspiel, in dem der Spieler einen schnellen Bomber über feindliches Gebiet fliegt. Er soll 25 Bomben auf wichtige Ziele abwerfen, bevor die Maschine abgeschossen wird. Krankenhäuser dürfen nicht getroffen werden, und feindliche Jäger können die Verfolgung aufnehmen.\n\nFür den VC20 ohne Speichererweiterung, erschienen auf Kassette. Es gibt drei Schwierigkeitsstufen.",
+    "en": "An action game in which the player flies a fast bomber over enemy territory. The task is to drop 25 bombs on important targets before the plane is shot down. Hospitals must not be hit, and enemy fighters may give chase.\n\nFor the VIC-20 without memory expansion, released on cassette. There are three difficulty levels."
+  },
+  "images": {
+    "ss": "images/11/11fa1010ce8e705099b5a030c0067cacd313c52d.png",
+    "sstitle": "images/ca/ca628dc5c96f40c4b76030136c4cb77874a023b8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

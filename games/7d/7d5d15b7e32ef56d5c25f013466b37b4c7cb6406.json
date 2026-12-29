@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7d5d15b7e32ef56d5c25f013466b37b4c7cb6406",
+  "md5": "24fefeadbc07a130ef1400036e6740f6",
+  "crc32": "7a8bf017",
+  "size": 1293933,
+  "format": "TAP",
+  "files": [
+    "Zok's Kingdom (1983)(Anirog)[16k].tap"
+  ],
+  "title": "Zok's Kingdom",
+  "year": "1983",
+  "publisher": "Anirog",
+  "developer": "R. Grey",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Nach dem Absturz seines Raumschiffs steht der Spieler auf einem unbekannten Planeten. Dort soll Zok leben, ein entfernter Verwandter von Graf Dracula. In dessen Schloss geht es durch verbundene, labyrinthartige Räume, in denen Schlüssel, Schilde und Waffen zu finden sind. Gegner, Gräben und Gruben stehen im Weg; Ziel ist es, Zok zu besiegen.\n\nVC20 mit 16 KByte Speichererweiterung, Kassette. Gesteuert wird mit den Tasten P (hoch), Punkt (runter), L (links) und Semikolon (rechts) oder mit dem Joystick.\n\nCode: R. Grey",
+  "texts": {
+    "de": "Nach dem Absturz seines Raumschiffs steht der Spieler auf einem unbekannten Planeten. Dort soll Zok leben, ein entfernter Verwandter von Graf Dracula. In dessen Schloss geht es durch verbundene, labyrinthartige Räume, in denen Schlüssel, Schilde und Waffen zu finden sind. Gegner, Gräben und Gruben stehen im Weg; Ziel ist es, Zok zu besiegen.\n\nVC20 mit 16 KByte Speichererweiterung, Kassette. Gesteuert wird mit den Tasten P (hoch), Punkt (runter), L (links) und Semikolon (rechts) oder mit dem Joystick.\n\nCode: R. Grey",
+    "en": "After his starship crashes, the player is stranded on an uncharted planet. Zok, a distant relative of Count Dracula, is said to live there. His castle is a series of connected, maze-like rooms holding keys, shields and weapons. Enemies, moats and pits are in the way, and the aim is to defeat Zok.\n\nCassette for the VIC-20 with 16 KB of expansion memory. Controlled with the P (up), full stop (down), L (left) and semicolon (right) keys or with a joystick.\n\nCode: R. Grey"
+  },
+  "images": {
+    "ss": "images/af/af4e8d5ac86396371cfe2c82c0be5104641bf9de.png",
+    "sstitle": "images/68/68817469afd381bdf2bf452d44af062bed07c139.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

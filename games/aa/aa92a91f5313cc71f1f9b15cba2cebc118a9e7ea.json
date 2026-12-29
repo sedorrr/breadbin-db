@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "aa92a91f5313cc71f1f9b15cba2cebc118a9e7ea",
+  "md5": "2281671ec121d851d1bffecd74cef6f8",
+  "crc32": "c1ea77d5",
+  "size": 28161,
+  "format": "PRG",
+  "files": [
+    "RiverTrader_TPB1B2B3B5.prg"
+  ],
+  "title": "River Trader",
+  "year": "2026",
+  "publisher": "Antoon Pelsser",
+  "developer": "Antoon Pelsser",
+  "genres": [
+    "Simulation",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Ein Handelsspiel auf einem holländischen Fluss im Jahr 1601. Der Spieler steuert sein Boot an Sandbänken, Eis und Piraten vorbei, kauft in den Orten Waren günstig ein und verkauft sie anderswo teurer. Dazu versorgt er die Mannschaft, lässt das Boot ausbessern und muss vor dem Winter zurück sein. Vom Schipper steigt er über den Koopman zum Kapitein auf; als solcher gewinnt er mit einem Vermögen von 20.000.\n\nIn Assembler geschrieben, nur für PAL. Als Modul aus drei Teilen braucht das Spiel zusätzlich 8 KByte Speicher, als Programmdatei die volle Erweiterung auf 35 KByte. Das Boot fährt mit dem Joystick, an Land gibt man Buchstaben und Return ein. Ein Startcode bewahrt den Spielstand.",
+  "texts": {
+    "de": "Ein Handelsspiel auf einem holländischen Fluss im Jahr 1601. Der Spieler steuert sein Boot an Sandbänken, Eis und Piraten vorbei, kauft in den Orten Waren günstig ein und verkauft sie anderswo teurer. Dazu versorgt er die Mannschaft, lässt das Boot ausbessern und muss vor dem Winter zurück sein. Vom Schipper steigt er über den Koopman zum Kapitein auf; als solcher gewinnt er mit einem Vermögen von 20.000.\n\nIn Assembler geschrieben, nur für PAL. Als Modul aus drei Teilen braucht das Spiel zusätzlich 8 KByte Speicher, als Programmdatei die volle Erweiterung auf 35 KByte. Das Boot fährt mit dem Joystick, an Land gibt man Buchstaben und Return ein. Ein Startcode bewahrt den Spielstand.",
+    "en": "A trading game on a Dutch river in the year 1601. The player steers a boat past sandbanks, ice and pirates, buys goods cheaply in one place and sells them for more elsewhere. The crew has to be fed, the boat repaired, and everyone must be home before winter. The player rises from Schipper to Koopman to Kapitein, and as Kapitein wins with a fortune of 20,000.\n\nWritten in assembly language, PAL only. As a three-part cartridge the game needs an additional 8 KB of memory, as a program file the full 35 KB expansion. The boat is steered with a joystick; ashore you type letters and Return. A start code preserves the game."
+  },
+  "images": {
+    "ss": "images/2e/2ec5bbf3ab0fd54946e49bf059c2fcf0fc037903.png",
+    "sstitle": "images/57/57db701564cd69cb7242a53b0f747a8ed7b0a8c7.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

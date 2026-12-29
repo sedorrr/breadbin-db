@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e78705b9f56de630862a6991a97f0cedddec72a9",
+  "md5": "42351ed6bfff4acef86c3516f5078968",
+  "crc32": "e62e2491",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "sundown.d64"
+  ],
+  "title": "Seven Days to Sundown",
+  "year": "2026",
+  "publisher": "booyaa",
+  "developer": "booyaa",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Ein Western zum Entscheiden. Als Sheriff Jack Mercer hat der Spieler sieben Tage Zeit, um in Red Creek herauszufinden, warum Vieh verschwindet und Fremde Fragen stellen. Bei jeder Begegnung wählt er eine von vier Antworten, dazwischen kommt es zu Duellen. Je nach Verlauf endet die Geschichte auf eine von fünf Arten.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung; die Tage werden einzeln geladen. Gewählt wird mit den Tasten 1 bis 4 oder mit dem Joystick. Texte auf Englisch.",
+  "texts": {
+    "de": "Ein Western zum Entscheiden. Als Sheriff Jack Mercer hat der Spieler sieben Tage Zeit, um in Red Creek herauszufinden, warum Vieh verschwindet und Fremde Fragen stellen. Bei jeder Begegnung wählt er eine von vier Antworten, dazwischen kommt es zu Duellen. Je nach Verlauf endet die Geschichte auf eine von fünf Arten.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung; die Tage werden einzeln geladen. Gewählt wird mit den Tasten 1 bis 4 oder mit dem Joystick. Texte auf Englisch.",
+    "en": "A Western built on decisions. As Sheriff Jack Mercer the player has seven days to find out why cattle are vanishing in Red Creek and strangers are asking questions. At each encounter one of four answers is chosen, with duels in between. Depending on events the story ends in one of five ways.\n\nDisk for the VIC-20 with 35 KB expansion; each day is loaded separately. Choices are made with the keys 1 to 4 or the joystick. English text."
+  },
+  "images": {
+    "ss": "images/b3/b3f2b48139944996f37803ae24d2e90000dd46cf.png",
+    "sstitle": "images/ba/ba861115732d0470140adbed1eb48a0017000919.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

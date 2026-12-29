@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4d91acea4ebe0ceedbc3b896d0c2969a236c9b1d",
+  "md5": "2281dab889c672e8205366e8d4a6ad99",
+  "crc32": "f1028635",
+  "size": 600719,
+  "format": "TAP",
+  "files": [
+    "Cataclysm (198x)(Audiogenic).tap"
+  ],
+  "title": "Cataclysm",
+  "year": "1983",
+  "publisher": "Audiogenic",
+  "developer": "Patrick Edmond",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Erriam, die erste Mondstadt, wird vom Jupiter-Imperium angegriffen. Der Spieler befehligt den Laserposten am Stadtrand, führt das Fadenkreuz der Laserkanone über den Himmel und schießt die Angreifer ab, die in Wellen zu 80 heranfliegen und die Gebäude bombardieren. Für jede vollständig abgewehrte Welle gibt es einen Bonus von 1000 Punkten.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, Steuerung mit dem Joystick. Vor dem Start wird die Schwierigkeit durch Bewegen nach links und rechts gewählt, der Feuerknopf beginnt das Spiel, RUN/STOP hält an. Audiogenic bot den Titel auch für den C64 an.\n\nCode: Patrick Edmond",
+  "texts": {
+    "de": "Erriam, die erste Mondstadt, wird vom Jupiter-Imperium angegriffen. Der Spieler befehligt den Laserposten am Stadtrand, führt das Fadenkreuz der Laserkanone über den Himmel und schießt die Angreifer ab, die in Wellen zu 80 heranfliegen und die Gebäude bombardieren. Für jede vollständig abgewehrte Welle gibt es einen Bonus von 1000 Punkten.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, Steuerung mit dem Joystick. Vor dem Start wird die Schwierigkeit durch Bewegen nach links und rechts gewählt, der Feuerknopf beginnt das Spiel, RUN/STOP hält an. Audiogenic bot den Titel auch für den C64 an.\n\nCode: Patrick Edmond",
+    "en": "Erriam, the first lunar city, is under attack by the Jovian Empire. The player commands the laser outpost at the edge of the city, moves the sights of the laser cannon across the sky and shoots down the attackers, which arrive in waves of 80 and bomb the buildings. Destroying a complete wave earns a bonus of 1,000 points.\n\nCassette game for the unexpanded VIC-20, played with a joystick. Before the start the skill level is chosen by moving left and right, the fire button begins the game and RUN/STOP halts it. Audiogenic also offered the title for the C64.\n\nCode: Patrick Edmond"
+  },
+  "images": {
+    "ss": "images/89/893d2f93846c158b5910dd1c3084e41d93bd0ca7.png",
+    "sstitle": "images/23/23bd58db006e6d3ac7491e972ba36abeed0feaeb.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

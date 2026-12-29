@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "5b9d7a4c491cf85c58fdf1921f6123ac9f9f2c99",
+  "md5": "a71ba72c1902307fd9bf292bbbc15b12",
+  "crc32": "0ef948cd",
+  "size": 11777,
+  "format": "PRG",
+  "files": [
+    "Boss Chess v1.1 (19xx)(Audiogenic)[8k].prg"
+  ],
+  "title": "Boss Chess v1.5",
+  "year": "1983",
+  "publisher": "Audiogenic",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Schachprogramm gegen den Computer mit dem Brett auf dem Großteil des Bildschirms. Die Züge werden in Buchstaben-Zahlen-Notation über die Tastatur eingegeben. Die Spielstärke lässt sich auch während der Partie ändern, die Bedenkzeit reicht je nach Stufe von etwa einer Sekunde bis zu mehreren Stunden. Zwei Uhren halten die Zeit beider Seiten fest, und während der Rechner überlegt, zeigt er die Züge an, die er gerade prüft.\n\nKassettenspiel für den VC20 mit Speichererweiterung. Das Programm erschien auch unter dem kurzen Namen „Boss“.",
+  "texts": {
+    "de": "Schachprogramm gegen den Computer mit dem Brett auf dem Großteil des Bildschirms. Die Züge werden in Buchstaben-Zahlen-Notation über die Tastatur eingegeben. Die Spielstärke lässt sich auch während der Partie ändern, die Bedenkzeit reicht je nach Stufe von etwa einer Sekunde bis zu mehreren Stunden. Zwei Uhren halten die Zeit beider Seiten fest, und während der Rechner überlegt, zeigt er die Züge an, die er gerade prüft.\n\nKassettenspiel für den VC20 mit Speichererweiterung. Das Programm erschien auch unter dem kurzen Namen „Boss“.",
+    "en": "A chess program played against the computer, with the board filling most of the screen. Moves are typed in letter-and-number notation. The playing strength can be changed even during a game, and depending on the level the computer thinks for anything from about a second to several hours. Two clocks record the time of both sides, and while the machine is thinking it shows the moves it is considering.\n\nCassette release for the VIC-20 with a memory expansion. The program was also sold under the short name “Boss”."
+  },
+  "images": {
+    "ss": "images/26/26d454b685deabb7d3eb816c6b1fb263401131a5.png",
+    "sstitle": "images/26/26d454b685deabb7d3eb816c6b1fb263401131a5.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

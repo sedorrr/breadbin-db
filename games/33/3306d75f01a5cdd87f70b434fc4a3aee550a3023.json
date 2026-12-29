@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3306d75f01a5cdd87f70b434fc4a3aee550a3023",
+  "md5": "d6521b09f56972c994d15f4995101723",
+  "crc32": "b6adc2fd",
+  "size": 2581,
+  "format": "PRG",
+  "files": [
+    "Blackjack (1982)(Romik).prg"
+  ],
+  "title": "Blackjack",
+  "year": "1982",
+  "publisher": "P.R. Software",
+  "genres": [
+    "Kartenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Blackjack gegen die Bank: Der Spieler beginnt mit 1.000 Pfund und will auf 20.000 Pfund kommen, um die Bank zu sprengen. Nach jedem Einsatz zieht er Karten, bis er stehen bleibt oder 21 überschreitet; dann zieht die Bank, die auch bei Gleichstand gewinnt. Fünf Karten ohne Überschreiten gewinnen sofort.\n\nDas Programm läuft auf dem VC20 ohne Speichererweiterung. Der Einsatz wird als Zahl eingetippt, C zieht eine weitere Karte, S bleibt stehen.",
+  "texts": {
+    "de": "Blackjack gegen die Bank: Der Spieler beginnt mit 1.000 Pfund und will auf 20.000 Pfund kommen, um die Bank zu sprengen. Nach jedem Einsatz zieht er Karten, bis er stehen bleibt oder 21 überschreitet; dann zieht die Bank, die auch bei Gleichstand gewinnt. Fünf Karten ohne Überschreiten gewinnen sofort.\n\nDas Programm läuft auf dem VC20 ohne Speichererweiterung. Der Einsatz wird als Zahl eingetippt, C zieht eine weitere Karte, S bleibt stehen.",
+    "en": "Blackjack against the bank: the player starts with £1,000 and tries to reach £20,000 to break the bank. After placing a bet he draws cards until he sticks or goes over 21; then the bank draws, and it also wins ties. Five cards without going over win at once.\n\nThe program runs on the unexpanded VIC-20. The bet is typed in as a number, C takes another card, S sticks."
+  },
+  "images": {
+    "ss": "images/09/0967d7db152215d9aca8853d24dc16e7e5194993.png",
+    "sstitle": "images/06/06116860e3349d4c3e11af6159172733d0a034fd.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

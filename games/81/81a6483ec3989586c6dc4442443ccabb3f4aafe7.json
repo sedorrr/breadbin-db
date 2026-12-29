@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "81a6483ec3989586c6dc4442443ccabb3f4aafe7",
+  "md5": "118ab920bd299ec18917555b49abfa0e",
+  "crc32": "771eff92",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Ape Escape (1982)(Spectravideo)[a2][A000].crt"
+  ],
+  "title": "Ape Escape",
+  "year": "1982",
+  "publisher": "Spectravideo",
+  "developer": "Mike Riedel, Greg Carbonaro",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf dem Dach eines Hochhauses namens „Spectra-Tower“ sitzt ein riesiger Affe. Kleine Hubschrauber fliegen das Gebäude an und tragen es Stein für Stein ab; der Spieler schießt sie ab, bevor zu viel davon verschwindet. Erreicht der Affe den Boden, ist das Spiel vorbei. Das Prinzip erinnert an das Automatenspiel Cosmic Guerilla.\n\nModul für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick. Der Hersteller trat sowohl unter dem Namen Spectravision als auch unter Spectravideo auf.\n\nCode: Mike Riedel, Greg Carbonaro",
+  "texts": {
+    "de": "Auf dem Dach eines Hochhauses namens „Spectra-Tower“ sitzt ein riesiger Affe. Kleine Hubschrauber fliegen das Gebäude an und tragen es Stein für Stein ab; der Spieler schießt sie ab, bevor zu viel davon verschwindet. Erreicht der Affe den Boden, ist das Spiel vorbei. Das Prinzip erinnert an das Automatenspiel Cosmic Guerilla.\n\nModul für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick. Der Hersteller trat sowohl unter dem Namen Spectravision als auch unter Spectravideo auf.\n\nCode: Mike Riedel, Greg Carbonaro",
+    "en": "A giant ape sits on the roof of a high-rise called the “Spectra-Tower”. Small helicopters fly up to the building and carry it off brick by brick; the player shoots them down before too much of it is gone. If the ape reaches the ground, the game is over. The idea resembles the arcade game Cosmic Guerilla.\n\nCartridge for the VIC-20 without memory expansion. Controlled with a joystick. The company traded under both names, Spectravision and Spectravideo.\n\nCode: Mike Riedel, Greg Carbonaro"
+  },
+  "images": {
+    "ss": "images/88/88b59e9a1d032a254cd65a31d142335ec0d23c9e.png",
+    "sstitle": "images/c7/c78ace87eeb8302040981efd7d6d25c3570e9a4a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

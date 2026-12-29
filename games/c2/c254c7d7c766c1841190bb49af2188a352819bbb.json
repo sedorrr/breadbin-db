@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "c254c7d7c766c1841190bb49af2188a352819bbb",
+  "md5": "84a47cddcad6d97cb8a7cd9df26e9e41",
+  "crc32": "217a5c82",
+  "size": 238301,
+  "format": "TAP",
+  "files": [
+    "Scramble (1982)(Bug-Byte).tap"
+  ],
+  "title": "Scramble",
+  "year": "1982",
+  "publisher": "Bug-Byte",
+  "developer": "S. Munnery",
+  "genres": [
+    "Shoot'em Up",
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Ein seitwärts scrollendes Schießspiel nach dem Vorbild des Automaten Scramble. Der Spieler fliegt mit seinem Schiff über eine bergige Landschaft, in der Anlagen am Boden stehen und Objekte durch die Luft kommen. Am unteren Rand zeigt ein Balken den Treibstoffvorrat.\n\nFür den VC20 ohne Speichererweiterung, auf Kassette. Gestartet wird mit der Taste *, das Programm fragt den Joystick ab. Im Vorspann heißt es „VIC Scramble“.\n\nCode: S. Munnery",
+  "texts": {
+    "de": "Ein seitwärts scrollendes Schießspiel nach dem Vorbild des Automaten Scramble. Der Spieler fliegt mit seinem Schiff über eine bergige Landschaft, in der Anlagen am Boden stehen und Objekte durch die Luft kommen. Am unteren Rand zeigt ein Balken den Treibstoffvorrat.\n\nFür den VC20 ohne Speichererweiterung, auf Kassette. Gestartet wird mit der Taste *, das Programm fragt den Joystick ab. Im Vorspann heißt es „VIC Scramble“.\n\nCode: S. Munnery",
+    "en": "A sideways-scrolling shooter modelled on the arcade game Scramble. The player flies a ship over a mountainous landscape with installations on the ground and objects coming through the air. A bar at the bottom of the screen shows the fuel supply.\n\nFor the unexpanded VIC-20, on cassette. Started with the * key; the program reads the joystick. The loading screen calls it “VIC Scramble”.\n\nCode: S. Munnery"
+  },
+  "images": {
+    "ss": "images/43/4318449ce5ced02363f6930e9b151014b32da198.png",
+    "sstitle": "images/14/14a1372c367788544007cf7f5e08db929d23dd06.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

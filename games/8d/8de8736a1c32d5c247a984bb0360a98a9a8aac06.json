@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8de8736a1c32d5c247a984bb0360a98a9a8aac06",
+  "md5": "cab1beac47a7291201377c5f417ab735",
+  "crc32": "034d7d4e",
+  "size": 397454,
+  "format": "TAP",
+  "files": [
+    "Space Fortress (1983)(Romik).tap"
+  ],
+  "title": "Space Fortress",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein Computerfehler bringt das Raumschiff vom Kurs ab und führt es zur Raumfestung der Sistorianer, die es durch ihren Schild zieht und in den Hyperraum mitnimmt. Vier Angriffswellen müssen abgewehrt werden, dann folgt der Angriff auf die Festung selbst. Wird sie nicht zerstört, entkommt sie, und dieselbe Stufe beginnt erneut. Zu Beginn gibt es fünf Leben, jede zerstörte Festung bringt ein weiteres, höchstens neun.\n\nVC20 ohne Speichererweiterung, Kassette. In Nordamerika wurde das Spiel von Laing Marketing vertrieben.",
+  "texts": {
+    "de": "Ein Computerfehler bringt das Raumschiff vom Kurs ab und führt es zur Raumfestung der Sistorianer, die es durch ihren Schild zieht und in den Hyperraum mitnimmt. Vier Angriffswellen müssen abgewehrt werden, dann folgt der Angriff auf die Festung selbst. Wird sie nicht zerstört, entkommt sie, und dieselbe Stufe beginnt erneut. Zu Beginn gibt es fünf Leben, jede zerstörte Festung bringt ein weiteres, höchstens neun.\n\nVC20 ohne Speichererweiterung, Kassette. In Nordamerika wurde das Spiel von Laing Marketing vertrieben.",
+    "en": "A computer malfunction throws the spaceship off course and leads it to the Sistorian space fortress, which pulls it through its shield and jumps into hyperspace with it. Four waves of attackers have to be beaten before the assault on the fortress itself. If it is not destroyed, it escapes and the same level starts again. The game begins with five lives, and each destroyed fortress adds one, up to nine.\n\nCassette for the unexpanded VIC-20. In North America the game was distributed by Laing Marketing."
+  },
+  "images": {
+    "ss": "images/1e/1e463c5fa5d7cd20e123218108175fbd352b145f.png",
+    "sstitle": "images/a5/a50e1cc1f56b89c0bde4206697c7d4b01a47caef.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

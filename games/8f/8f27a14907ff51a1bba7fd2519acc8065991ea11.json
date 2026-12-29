@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8f27a14907ff51a1bba7fd2519acc8065991ea11",
+  "md5": "32daacb66fdc38b5ccb89aaf03b06efe",
+  "crc32": "99c03889",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Clowns (1982)(Commodore)[A000].crt"
+  ],
+  "title": "Clowns",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Midway-Automaten von 1978: Zwei Clowns schleudern sich mit einer Wippe abwechselnd in die Luft und lassen dort Ballons platzen, die in drei Reihen vorbeiziehen. Die Wippe muss rechtzeitig unter dem fallenden Clown stehen, sonst schlägt er auf dem Boden auf.\n\n8-KB-Modul (VIC-1931), läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Gespielt wird mit Paddles, F1 startet die Partie. Die Anzeige führt Punkte für zwei Spieler.",
+  "texts": {
+    "de": "Umsetzung des Midway-Automaten von 1978: Zwei Clowns schleudern sich mit einer Wippe abwechselnd in die Luft und lassen dort Ballons platzen, die in drei Reihen vorbeiziehen. Die Wippe muss rechtzeitig unter dem fallenden Clown stehen, sonst schlägt er auf dem Boden auf.\n\n8-KB-Modul (VIC-1931), läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Gespielt wird mit Paddles, F1 startet die Partie. Die Anzeige führt Punkte für zwei Spieler.",
+    "en": "A conversion of the 1978 Midway arcade game: two clowns use a seesaw to launch each other into the air in turn, bursting balloons that drift past in three rows. The seesaw has to be under the falling clown in time, or he hits the ground.\n\n8 KB cartridge (VIC-1931), runs without a memory expansion on PAL and NTSC machines. Played with paddles; F1 starts a game. The display keeps scores for two players."
+  },
+  "images": {
+    "ss": "images/80/80046a5c6b27ebc44a3f0999df70a122f56b1296.png",
+    "sstitle": "images/76/76b349907a0b24360a7d44fd68f913fa75d41e5c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

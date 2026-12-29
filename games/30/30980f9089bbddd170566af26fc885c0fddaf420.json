@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "30980f9089bbddd170566af26fc885c0fddaf420",
+  "md5": "77a4ef504f9bb67b7f09681e53ef715b",
+  "crc32": "3f8102dc",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "snakessnack_VIC20.d64"
+  ],
+  "title": "Snake's Snack",
+  "year": "2026",
+  "publisher": "Alberto Sgaggero",
+  "developer": "Alberto Sgaggero",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel nach Art von „Snake“: Der Spieler lenkt eine Schlange zu den Äpfeln und weicht dabei dem Rand und dem eigenen Schwanz aus. Auf Wunsch liegen zusätzlich Stacheln auf dem Feld. Das Spiel gibt es vom selben Autor auch für den C64.\n\nDiskette für den VC20 ohne Speichererweiterung. Gesteuert wird mit W, A, S und D, die Leertaste startet.",
+  "texts": {
+    "de": "Ein Spiel nach Art von „Snake“: Der Spieler lenkt eine Schlange zu den Äpfeln und weicht dabei dem Rand und dem eigenen Schwanz aus. Auf Wunsch liegen zusätzlich Stacheln auf dem Feld. Das Spiel gibt es vom selben Autor auch für den C64.\n\nDiskette für den VC20 ohne Speichererweiterung. Gesteuert wird mit W, A, S und D, die Leertaste startet.",
+    "en": "A game in the style of “Snake”: the player guides a snake to the apples while avoiding the border and its own tail. Spikes can be added to the field if wanted. The author has also released the game for the C64.\n\nDisk for the unexpanded VIC-20. Played with W, A, S and D; space starts the game."
+  },
+  "images": {
+    "ss": "images/b8/b83a0f651d7959fdf5e759c9e24941ff5ba9de8e.png",
+    "sstitle": "images/da/da27d454e4585eebfa9dbeadc7911e8787895a7b.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

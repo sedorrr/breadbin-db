@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4dd2671d0177b43586d6280d3537238c3a50917e",
+  "md5": "06e5473b769e8c6f233cedff13a1d9ef",
+  "crc32": "1beba5cf",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Pipes (1983)(Creative)(NTSC)[A000].crt"
+  ],
+  "title": "Pipes",
+  "year": "1983",
+  "publisher": "Creative Software",
+  "genres": [
+    "Puzzle",
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Arlo der Klempner soll die Häuser einer Siedlung an die Wasserversorgung anschließen. Aus der Rohrfabrik holt er gerade Rohre, Bögen, T-Stücke und Ventile, die jeweils vom knappen Budget abgehen. Ziel ist ein Netz ohne Lecks, das alle Häuser mit möglichst wenig Material erreicht. Am Ende zählen angeschlossene Häuser, Lecks, ausgegebenes Geld und verbaute Rohrlänge.\n\nDas Spiel erschien als 8-KByte-Steckmodul und läuft ohne Speichererweiterung auf dem NTSC-VC20. Gesteuert wird mit dem Joystick; zu Beginn wählt man ein bis fünf Häuser. Creative Software führte den Titel als Lernprogramm.",
+  "texts": {
+    "de": "Arlo der Klempner soll die Häuser einer Siedlung an die Wasserversorgung anschließen. Aus der Rohrfabrik holt er gerade Rohre, Bögen, T-Stücke und Ventile, die jeweils vom knappen Budget abgehen. Ziel ist ein Netz ohne Lecks, das alle Häuser mit möglichst wenig Material erreicht. Am Ende zählen angeschlossene Häuser, Lecks, ausgegebenes Geld und verbaute Rohrlänge.\n\nDas Spiel erschien als 8-KByte-Steckmodul und läuft ohne Speichererweiterung auf dem NTSC-VC20. Gesteuert wird mit dem Joystick; zu Beginn wählt man ein bis fünf Häuser. Creative Software führte den Titel als Lernprogramm.",
+    "en": "Arlo the plumber has to connect the houses of a neighbourhood to the water supply. From the pipe factory he fetches straight pipes, elbows, T-joints and valves, each of which is paid for from a tight budget. The aim is a network without leaks that reaches every house with as little material as possible. The final tally covers houses connected, leaks, cash spent and length of pipe used.\n\nThe game was released on an 8 KB cartridge and runs on the NTSC VIC-20 without a memory expansion. It is controlled with the joystick; at the start you choose between one and five houses. Creative Software marketed the title as an educational program."
+  },
+  "images": {
+    "ss": "images/a2/a2a97eb658e70964a8a94ad237555856e752fa4b.png",
+    "sstitle": "images/eb/eb6e7e760b98c29d11c95c20d4b976986b76ad1d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

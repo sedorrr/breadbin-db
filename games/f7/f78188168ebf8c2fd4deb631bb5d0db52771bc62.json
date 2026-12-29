@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f78188168ebf8c2fd4deb631bb5d0db52771bc62",
+  "md5": "7ab34da256edce1477412a9d63d57086",
+  "crc32": "036c30b9",
+  "size": 350908,
+  "format": "TAP",
+  "files": [
+    "Alpha Blaster (1983)(Sumlock).tap"
+  ],
+  "title": "Alpha Blaster",
+  "year": "1983",
+  "publisher": "LiveWire",
+  "developer": "Dave Aron",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Kampfkreuzer am unteren Bildrand wehrt der Spieler eine Invasionsflotte vom Planeten Alpha ab. Auf Angriffswellen fliegender Untertassen und anderer Schiffe folgt ein Meteoritengürtel; wer ihn übersteht, dockt am Versorgungsschiff an und tankt Energie und Treibstoff nach. Danach beginnt der Durchgang von vorn, schneller und mit veränderter Grafik.\n\nVC20 ohne Speichererweiterung. Gestartet wird mit F1, gesteuert unter anderem mit dem Joystick. LiveWire war eine Marke von Sumlock, unter dessen Namen das Spiel ebenfalls geführt wird.\n\nCode: Dave Aron",
+  "texts": {
+    "de": "Mit einem Kampfkreuzer am unteren Bildrand wehrt der Spieler eine Invasionsflotte vom Planeten Alpha ab. Auf Angriffswellen fliegender Untertassen und anderer Schiffe folgt ein Meteoritengürtel; wer ihn übersteht, dockt am Versorgungsschiff an und tankt Energie und Treibstoff nach. Danach beginnt der Durchgang von vorn, schneller und mit veränderter Grafik.\n\nVC20 ohne Speichererweiterung. Gestartet wird mit F1, gesteuert unter anderem mit dem Joystick. LiveWire war eine Marke von Sumlock, unter dessen Namen das Spiel ebenfalls geführt wird.\n\nCode: Dave Aron",
+    "en": "With a battle cruiser at the bottom of the screen the player fends off an invasion fleet from the planet Alpha. Attack waves of flying saucers and other craft are followed by a meteor belt; getting through it allows docking with a supply ship to restock energy and fuel. The cycle then starts again, faster and with changed graphics.\n\nFor the unexpanded VIC-20. F1 starts the game, which can be played with a joystick. LiveWire was a Sumlock label, and the game is also listed under Sumlock's name.\n\nCode: Dave Aron"
+  },
+  "images": {
+    "ss": "images/ea/ea79f5321b35e2d2f15299eacdada455d175a87d.png",
+    "sstitle": "images/04/04cb809c986150328e0a2d18bf21b091cc04da1f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

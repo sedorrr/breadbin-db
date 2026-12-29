@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "faf1394fd312bea03af7e8d6d4d8a92414b2c570",
+  "md5": "7601e538fe2e578cbeeb570b00c0a2af",
+  "crc32": "d29df176",
+  "size": 576899,
+  "format": "TAP",
+  "files": [
+    "Hopper (1982-07)(Rabbit).tap"
+  ],
+  "title": "Hopper",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "developer": "Thomas Kim",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Frosch muss nach Hause: erst über eine stark befahrene Straße zum Stadtstreifen in der Bildmitte, dann über den Fluss in eines von fünf Zielfeldern. Zusammenstöße mit Verkehr, Stämmen oder Gebäuden kosten ein Leben. Sind alle fünf Felder besetzt, beginnt die nächste Stufe.\n\nVC20 ohne Speichererweiterung, das Prinzip folgt „Frogger“.\n\nCode: Thomas Kim",
+  "texts": {
+    "de": "Ein Frosch muss nach Hause: erst über eine stark befahrene Straße zum Stadtstreifen in der Bildmitte, dann über den Fluss in eines von fünf Zielfeldern. Zusammenstöße mit Verkehr, Stämmen oder Gebäuden kosten ein Leben. Sind alle fünf Felder besetzt, beginnt die nächste Stufe.\n\nVC20 ohne Speichererweiterung, das Prinzip folgt „Frogger“.\n\nCode: Thomas Kim",
+    "en": "A frog has to get home: first across a busy highway to the city strip in the middle of the screen, then across the river into one of five home slots. Running into traffic, logs or buildings costs a life. Once all five slots are filled, the next level begins.\n\nUnexpanded VIC-20, following the idea of “Frogger”.\n\nCode: Thomas Kim"
+  },
+  "images": {
+    "ss": "images/e3/e3713b3ed209b30723f55fb68b417b67917e2576.png",
+    "sstitle": "images/50/50652b78fb1c117e5a16296fe636286e350874a7.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

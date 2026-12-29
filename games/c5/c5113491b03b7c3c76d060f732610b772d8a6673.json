@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c5113491b03b7c3c76d060f732610b772d8a6673",
+  "md5": "bc96973df8a7afb1fdc943c05f9aac3d",
+  "crc32": "7f0cd2f3",
+  "size": 238732,
+  "format": "TAP",
+  "files": [
+    "Beast of Eden (1985)(Livewire).tap"
+  ],
+  "title": "Beast of Eden",
+  "year": "1985",
+  "publisher": "Livewire",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler steuert Herbet, ein sanftmütiges Wesen, das in einem paradiesischen Garten die Ernte einsammelt. Satan setzt ihm dabei nach und versucht, die Ernte zu verhindern. Vor dem Start lässt sich die Spielstufe wählen.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, Texte in Englisch.",
+  "texts": {
+    "de": "Der Spieler steuert Herbet, ein sanftmütiges Wesen, das in einem paradiesischen Garten die Ernte einsammelt. Satan setzt ihm dabei nach und versucht, die Ernte zu verhindern. Vor dem Start lässt sich die Spielstufe wählen.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, Texte in Englisch.",
+    "en": "The player controls Herbet, a gentle creature gathering the harvest in a paradise garden. Satan goes after it and tries to stop the harvest. The level can be selected before the game starts.\n\nCassette game for the unexpanded VIC-20, texts in English."
+  },
+  "images": {
+    "ss": "images/eb/ebeb5efd0bc3cd57a88d1fbf4341cefa880f6390.png",
+    "sstitle": "images/c2/c2938fe33b8d6b492f2dac630f691c062fb393d0.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

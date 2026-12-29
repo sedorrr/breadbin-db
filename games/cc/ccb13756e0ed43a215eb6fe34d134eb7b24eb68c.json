@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "ccb13756e0ed43a215eb6fe34d134eb7b24eb68c",
+  "md5": "c4e8d8187394a2231fefc6d42571393d",
+  "crc32": "219e35c0",
+  "size": 3141,
+  "format": "PRG",
+  "files": [
+    "Artillery (1981)(Computermat).prg"
+  ],
+  "title": "Artillery",
+  "year": "1982",
+  "publisher": "Computermat",
+  "developer": "Cliff Dudzik",
+  "genres": [
+    "Strategie",
+    "Geschicklichkeit"
+  ],
+  "players": "2",
+  "synopsis": "Zwei Geschütze stehen sich beiderseits eines Berges gegenüber, und die Spieler schießen abwechselnd. Vor jedem Schuss werden Winkel und Pulvermenge eingestellt; dazu kommt der Wind, dessen Richtung eine Fahne auf dem Gipfel zeigt und dessen Stärke am unteren Rand steht. Nach einem Treffer gibt es einen Punkt und eine neue Landschaft.\n\nIn BASIC geschrieben, läuft auf dem VC20 ohne Speichererweiterung. F1 und F3 verstellen den Winkel, F5 und F7 die Pulvermenge, RETURN feuert.\n\nCode: Cliff Dudzik",
+  "texts": {
+    "de": "Zwei Geschütze stehen sich beiderseits eines Berges gegenüber, und die Spieler schießen abwechselnd. Vor jedem Schuss werden Winkel und Pulvermenge eingestellt; dazu kommt der Wind, dessen Richtung eine Fahne auf dem Gipfel zeigt und dessen Stärke am unteren Rand steht. Nach einem Treffer gibt es einen Punkt und eine neue Landschaft.\n\nIn BASIC geschrieben, läuft auf dem VC20 ohne Speichererweiterung. F1 und F3 verstellen den Winkel, F5 und F7 die Pulvermenge, RETURN feuert.\n\nCode: Cliff Dudzik",
+    "en": "Two guns face each other on either side of a mountain, and the players take turns to fire. Angle and amount of powder are set before each shot, and there is the wind to reckon with: a flag on the summit shows its direction, the line at the bottom its strength. A hit scores a point and brings a new landscape.\n\nWritten in BASIC for the unexpanded VIC-20. F1 and F3 change the angle, F5 and F7 the powder, and RETURN fires.\n\nCode: Cliff Dudzik"
+  },
+  "images": {
+    "ss": "images/49/4936bbaceac6b4ec231b05cbbf3d8ba9996a9735.png",
+    "sstitle": "images/5a/5a0d8a538cd4bb454c9e8e337c3bfb714325bc5a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

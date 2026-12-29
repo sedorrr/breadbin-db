@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d0566337559ba245db519c7caa6db12f3e457c8a",
+  "md5": "9857e77f317250077658ddb7a543fb95",
+  "crc32": "a872a7ef",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "crunch.prg"
+  ],
+  "title": "Crunch",
+  "year": "2026",
+  "publisher": "VroomDev",
+  "developer": "Chris Busch",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem kleinen Spielfeld aus Bäumen und Mauern sammelt der Spieler alle Münzen ein, während ihn drei Arten von Monstern mit unterschiedlichem Verhalten verfolgen. Für jedes Monster, das am Ende noch lebt, gibt es Zusatzpunkte. Acht Level, die nach und nach schneller werden. Vorlage ist ein Spiel des Autors für den Taschenrechner TI-85 von 1996.\n\nProgramm für den VC20 ohne Speichererweiterung, gesteuert mit dem Joystick oder der Tastatur.",
+  "texts": {
+    "de": "Auf einem kleinen Spielfeld aus Bäumen und Mauern sammelt der Spieler alle Münzen ein, während ihn drei Arten von Monstern mit unterschiedlichem Verhalten verfolgen. Für jedes Monster, das am Ende noch lebt, gibt es Zusatzpunkte. Acht Level, die nach und nach schneller werden. Vorlage ist ein Spiel des Autors für den Taschenrechner TI-85 von 1996.\n\nProgramm für den VC20 ohne Speichererweiterung, gesteuert mit dem Joystick oder der Tastatur.",
+    "en": "On a small playfield of trees and walls the player collects all the coins while three kinds of monsters with different behaviour give chase. Each monster still alive at the end earns bonus points. There are eight levels that gradually get faster. It is based on the author's 1996 game for the TI-85 calculator.\n\nProgram for the unexpanded VIC-20, played with a joystick or the keyboard."
+  },
+  "images": {
+    "ss": "images/d0/d0962979b306f93cd74301e3a11f0c29a6cd308f.png",
+    "sstitle": "images/18/18ebc7ac70dadb90a8902ec784dac49362ea8a87.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

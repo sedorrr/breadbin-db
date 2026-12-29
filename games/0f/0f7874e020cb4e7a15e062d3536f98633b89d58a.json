@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0f7874e020cb4e7a15e062d3536f98633b89d58a",
+  "md5": "071e993bc62d13b6d4ca82666610fadf",
+  "crc32": "aefdb3af",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Robin Hood (1983)(Xonox)(NTSC)[a][A000].crt"
+  ],
+  "title": "Robin Hood",
+  "year": "1983",
+  "publisher": "Xonox",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Robin Hood will Maid Marian aus der Gewalt des Sheriffs von Nottingham befreien. Im Sherwood Forest tauchen zwischen den Bäumen die Männer des Sheriffs auf, mit denen er sich Pfeilgefechte liefert. Vorrat an Pfeilen und Leben sind begrenzt und werden am oberen Bildrand angezeigt.\n\nSteckmodul mit 8 KByte für den VC20 ohne Speichererweiterung, NTSC, gesteuert mit dem Joystick; im Spiel läuft Hintergrundmusik. Xonox veröffentlichte das Spiel auch für Atari 2600, ColecoVision und C64.",
+  "texts": {
+    "de": "Robin Hood will Maid Marian aus der Gewalt des Sheriffs von Nottingham befreien. Im Sherwood Forest tauchen zwischen den Bäumen die Männer des Sheriffs auf, mit denen er sich Pfeilgefechte liefert. Vorrat an Pfeilen und Leben sind begrenzt und werden am oberen Bildrand angezeigt.\n\nSteckmodul mit 8 KByte für den VC20 ohne Speichererweiterung, NTSC, gesteuert mit dem Joystick; im Spiel läuft Hintergrundmusik. Xonox veröffentlichte das Spiel auch für Atari 2600, ColecoVision und C64.",
+    "en": "Robin Hood sets out to free Maid Marian from the Sheriff of Nottingham. In Sherwood Forest the Sheriff's men appear among the trees and trade arrows with him. Arrows and lives are limited and shown at the top of the screen.\n\n8 KB cartridge for the unexpanded VIC-20, NTSC, controlled with a joystick; background music plays during the game. Xonox also released the game for the Atari 2600, ColecoVision and C64."
+  },
+  "images": {
+    "ss": "images/cf/cf76e00917c204f1310d69c32a99f7eb52396261.png",
+    "sstitle": "images/ae/aec4e9474a92d31b159739cbcbd87b80477157f2.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "139e342e0ce40733945ca89c39fcde06eea94df8",
+  "md5": "a1c0ce42996603f7f053907dbf97fe25",
+  "crc32": "1dca721a",
+  "size": 20330,
+  "format": "PRG",
+  "files": [
+    "bullethell.prg"
+  ],
+  "title": "Bullet Hell",
+  "year": "2026",
+  "publisher": "Mahna Mahna",
+  "developer": "Mahna Mahna",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein Raumschiff am unteren Bildrand kämpft gegen Wellen kreisender Formationen, die das Bild mit Geschossen füllen. Abgeworfene Symbole bringen stärkere Schüsse, Laser, Schild, Bombe, mehr Tempo oder ein zusätzliches Schiff.\n\nFür den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick. Vom selben Autor gibt es auch eine C64-Fassung.",
+  "texts": {
+    "de": "Ein Raumschiff am unteren Bildrand kämpft gegen Wellen kreisender Formationen, die das Bild mit Geschossen füllen. Abgeworfene Symbole bringen stärkere Schüsse, Laser, Schild, Bombe, mehr Tempo oder ein zusätzliches Schiff.\n\nFür den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick. Vom selben Autor gibt es auch eine C64-Fassung.",
+    "en": "A ship at the bottom of the screen fights waves of circling formations that fill the screen with bullets. Dropped symbols bring stronger shots, a laser, a shield, a bomb, more speed or an extra ship.\n\nFor the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines. Played with a joystick. The same author also made a C64 version."
+  },
+  "images": {
+    "ss": "images/e8/e8ff2b0b9823d9d69c6f13574a7c34ca3a2d5b08.png",
+    "sstitle": "images/e1/e158161ae758ffc591ffb33361b92c900b337a66.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

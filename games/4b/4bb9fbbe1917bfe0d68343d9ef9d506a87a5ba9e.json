@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4bb9fbbe1917bfe0d68343d9ef9d506a87a5ba9e",
+  "md5": "3ec8d377b9b628e304ff25d84612ec14",
+  "crc32": "fec2d6d6",
+  "size": 16179,
+  "format": "PRG",
+  "files": [
+    "gg-pal.prg"
+  ],
+  "title": "Ghastly Gorilla",
+  "year": "2026",
+  "publisher": "worif80",
+  "developer": "worif80",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Ein Kletterspiel nach dem Vorbild des Automaten „Donkey Kong“. Ein Gorilla trägt seine Gefangene auf das Gerüst; der Spieler steigt über Träger und Leitern hinterher und springt über rollende Fässer.\n\nFür PAL-VC20 mit 35-KByte-Erweiterung. Feuer startet das Spiel. Mit den Cursortasten lässt sich das Bild verschieben.",
+  "texts": {
+    "de": "Ein Kletterspiel nach dem Vorbild des Automaten „Donkey Kong“. Ein Gorilla trägt seine Gefangene auf das Gerüst; der Spieler steigt über Träger und Leitern hinterher und springt über rollende Fässer.\n\nFür PAL-VC20 mit 35-KByte-Erweiterung. Feuer startet das Spiel. Mit den Cursortasten lässt sich das Bild verschieben.",
+    "en": "A climbing game modelled on the arcade game “Donkey Kong”. A gorilla carries its captive up the scaffolding; the player follows across girders and ladders and jumps over rolling barrels.\n\nFor PAL VIC-20s with 35 KB expansion. Fire starts the game. The cursor keys shift the picture."
+  },
+  "images": {
+    "ss": "images/ee/eec0cb1b82c1094ee068ae4d74736e1d209e7b35.png",
+    "sstitle": "images/d8/d8c2f291703466166af666f458fa8184af324f42.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "029041734ee8a7629625412abd2255ee4fb51821",
+  "md5": "9bcf1889bc69110fa9fbfd56188c704b",
+  "crc32": "6162666e",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "ma skeleton v51.d64"
+  ],
+  "title": "Mega Apocalypse",
+  "year": "2026",
+  "publisher": "Victragic",
+  "developer": "Victragic",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des C64-Spiels von Simon Nicol, das 1987 bei Martech erschien. Der Spieler steuert ein Raumschiff durch heranfliegende Planeten und Kometen und schießt sie ab, bevor sie ihn treffen. Getroffene Planeten bringen Punkte, abgeworfene Extras verbessern das Schiff. Sprachausgabe und Musik nach Rob Hubbard sind übernommen.\n\nDiskette für PAL-Geräte mit 35-KByte-Erweiterung, gesteuert mit dem Joystick.",
+  "texts": {
+    "de": "Eine Umsetzung des C64-Spiels von Simon Nicol, das 1987 bei Martech erschien. Der Spieler steuert ein Raumschiff durch heranfliegende Planeten und Kometen und schießt sie ab, bevor sie ihn treffen. Getroffene Planeten bringen Punkte, abgeworfene Extras verbessern das Schiff. Sprachausgabe und Musik nach Rob Hubbard sind übernommen.\n\nDiskette für PAL-Geräte mit 35-KByte-Erweiterung, gesteuert mit dem Joystick.",
+    "en": "A conversion of the C64 game by Simon Nicol, published by Martech in 1987. The player steers a spaceship among approaching planets and comets and shoots them before they hit. Destroyed planets score points and released extras improve the ship. The digitised speech and the music after Rob Hubbard have been carried over.\n\nDisk for PAL machines with 35 KB expansion, played with a joystick."
+  },
+  "images": {
+    "ss": "images/19/1988074cfedf565ce1928e19fffbe23bdfb84039.png",
+    "sstitle": "images/cc/ccbf35afe21a0a0ba9a11d3213aaefcfd6fc5574.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

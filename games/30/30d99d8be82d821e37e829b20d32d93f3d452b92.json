@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "30d99d8be82d821e37e829b20d32d93f3d452b92",
+  "md5": "cd5c6d9ef43e0e650d9c0ef3a1ce9e87",
+  "crc32": "2bf69088",
+  "size": 2611,
+  "format": "PRG",
+  "files": [
+    "Cavern Fighter (1982)(Anirog)[multipart].prg"
+  ],
+  "title": "Cavern Fighter",
+  "year": "1982",
+  "publisher": "Anirog",
+  "developer": "Darrell Etherington",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Mit drei Raumschiffen geht es über feindliches Gelände zur Hauptbasis des Gegners. Vier Wellen folgen aufeinander: aufsteigende Raketen, angreifende Untertassen, Feuerbälle und schließlich die Basis selbst. Der Treibstoff geht schnell zur Neige und wird durch den Abschuss der blauen Treibstofflager aufgefüllt; nach der vierten Welle beginnt das Spiel mit höherem Verbrauch von vorn.\n\nVC20 ohne Speichererweiterung, Steuerung über die Tastatur. Eine Taste feuert zugleich die Rakete und wirft die Bombe ab. Das Vorbild ist der Automat „Scramble“.\n\nCode: Darrell Etherington",
+  "texts": {
+    "de": "Mit drei Raumschiffen geht es über feindliches Gelände zur Hauptbasis des Gegners. Vier Wellen folgen aufeinander: aufsteigende Raketen, angreifende Untertassen, Feuerbälle und schließlich die Basis selbst. Der Treibstoff geht schnell zur Neige und wird durch den Abschuss der blauen Treibstofflager aufgefüllt; nach der vierten Welle beginnt das Spiel mit höherem Verbrauch von vorn.\n\nVC20 ohne Speichererweiterung, Steuerung über die Tastatur. Eine Taste feuert zugleich die Rakete und wirft die Bombe ab. Das Vorbild ist der Automat „Scramble“.\n\nCode: Darrell Etherington",
+    "en": "With three ships the player flies over enemy terrain towards the main base. Four waves follow one another: rising rockets, attacking saucers, fireballs and finally the base itself. Fuel runs out quickly and is replenished by hitting the blue fuel dumps; after the fourth wave the game starts over with faster fuel consumption.\n\nRuns on the unexpanded VIC-20 and is played from the keyboard. A single key fires the missile and drops the bomb at the same time. The model is the arcade game “Scramble”.\n\nCode: Darrell Etherington"
+  },
+  "images": {
+    "ss": "images/35/35aae67999ded8a5ef0049da0bb8996a41a52004.png",
+    "sstitle": "images/3c/3c0dedb08a2c9c415fb2caa271144b8a6163d9f9.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

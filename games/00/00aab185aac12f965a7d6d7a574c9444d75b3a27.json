@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "00aab185aac12f965a7d6d7a574c9444d75b3a27",
+  "md5": "04cb2b44b28a97de04c2fd1205c9c646",
+  "crc32": "74908fbd",
+  "size": 279486,
+  "format": "TAP",
+  "files": [
+    "Bullet (1984)(Mastertronic).tap"
+  ],
+  "title": "Bullet",
+  "year": "1984",
+  "publisher": "Mastertronic",
+  "developer": "David Darling",
+  "genres": [
+    "Action / Labyrinth",
+    "Fahren"
+  ],
+  "players": "1",
+  "synopsis": "Als Bankräuber im Fluchtauto sammelt man auf den Straßen einer Stadt alle Münzen ein, während ein Polizeiwagen entgegenkommt; durch Spurwechsel weicht man ihm aus. Sind alle Münzen eingesammelt, folgt der zweite Teil: Nacheinander müssen vier Banken angefahren werden, wobei das Auto eine Spur hinterlässt, die man nicht berühren darf. Eine Münze bringt 5, eine Bank 50 Punkte.\n\nLäuft auf dem VC20 ohne Speichererweiterung, erschienen auf Kassette, PAL. Gesteuert wird mit dem Joystick oder den Tasten Z, C, F1 und F3. Das Spiel ist eine überarbeitete Neuauflage von „Robot Mouse“ der Firma Galactic Software von Richard und David Darling.\n\nCode: David Darling",
+  "texts": {
+    "de": "Als Bankräuber im Fluchtauto sammelt man auf den Straßen einer Stadt alle Münzen ein, während ein Polizeiwagen entgegenkommt; durch Spurwechsel weicht man ihm aus. Sind alle Münzen eingesammelt, folgt der zweite Teil: Nacheinander müssen vier Banken angefahren werden, wobei das Auto eine Spur hinterlässt, die man nicht berühren darf. Eine Münze bringt 5, eine Bank 50 Punkte.\n\nLäuft auf dem VC20 ohne Speichererweiterung, erschienen auf Kassette, PAL. Gesteuert wird mit dem Joystick oder den Tasten Z, C, F1 und F3. Das Spiel ist eine überarbeitete Neuauflage von „Robot Mouse“ der Firma Galactic Software von Richard und David Darling.\n\nCode: David Darling",
+    "en": "As a bank robber in a getaway car you collect all the coins on the streets of a city while a police car comes the other way; you avoid it by switching lanes. Once every coin is gone, the second part begins: four banks have to be reached one after another, with the car leaving a trail that must not be touched. A coin is worth 5 points, a bank 50.\n\nRuns on a VIC-20 without memory expansion, released on cassette, PAL. It is controlled by joystick or with the keys Z, C, F1 and F3. The game is a revised reissue of “Robot Mouse” from Galactic Software, the company run by Richard and David Darling.\n\nCode: David Darling"
+  },
+  "images": {
+    "ss": "images/58/58012fa42cde6c4e0b2146231d82fb7b8a8183e5.png",
+    "sstitle": "images/28/28d9034ec14b90077e4e1904caf34ef7d614c6d0.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

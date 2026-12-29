@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "1ea5f6ba0fc4a6b7fbe91f4ee00363a42fbd2503",
+  "md5": "47ca268c7226178633f6d465ca708a28",
+  "crc32": "6a1eebc9",
+  "size": 315263,
+  "format": "TAP",
+  "files": [
+    "Cops 'n Robbers (1983)(Abrasco).tap"
+  ],
+  "title": "Cops 'n' Robbers",
+  "year": "1983",
+  "publisher": "Abrasco",
+  "developer": "Mike Davis",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Als Dieb will man die Acme Diamond Company ausräumen. Die Diamanten liegen in kleinen Häufchen in den oberen Stockwerken und im Bergwerk unter dem Haus und müssen zum eigenen Wagen gebracht werden. Die Polizei versucht das zu verhindern; gegen sie hilft ein Magnum-Revolver mit begrenzter Munition, die man am Auto nachfüllt. Zwischen den Etagen fährt man mit Aufzügen, sobald ein Pfeil die Richtung anzeigt. Es gibt fünf Spielstufen.\n\nVC20 ohne Speichererweiterung, Kassette, Maschinensprache, Steuerung mit dem Joystick. Das Spiel erschien zuerst bei Abrasco und später bei Atlantis.\n\nCode: Mike Davis",
+  "texts": {
+    "de": "Als Dieb will man die Acme Diamond Company ausräumen. Die Diamanten liegen in kleinen Häufchen in den oberen Stockwerken und im Bergwerk unter dem Haus und müssen zum eigenen Wagen gebracht werden. Die Polizei versucht das zu verhindern; gegen sie hilft ein Magnum-Revolver mit begrenzter Munition, die man am Auto nachfüllt. Zwischen den Etagen fährt man mit Aufzügen, sobald ein Pfeil die Richtung anzeigt. Es gibt fünf Spielstufen.\n\nVC20 ohne Speichererweiterung, Kassette, Maschinensprache, Steuerung mit dem Joystick. Das Spiel erschien zuerst bei Abrasco und später bei Atlantis.\n\nCode: Mike Davis",
+    "en": "The player is a thief out to clean out the Acme Diamond Company. The diamonds lie in small clusters on the upper floors and in the mine below the building and have to be carried to the getaway car. The police try to stop this; a Magnum with limited ammunition, restocked at the car, keeps them off. Lifts connect the floors and can be used once an arrow shows the direction. There are five levels.\n\nFor the unexpanded VIC-20, on cassette, in machine code, played with a joystick. The game was first published by Abrasco and later by Atlantis.\n\nCode: Mike Davis"
+  },
+  "images": {
+    "ss": "images/d7/d70a9d9f21cefa7ecb96b107b718f980c220b71f.png",
+    "sstitle": "images/87/87e5c947d40e5e1265e4f6c56229a4645ea64a71.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

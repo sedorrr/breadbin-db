@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "25bad441967b4d6e4b8e547a5a0a04f406e8062c",
+  "md5": "b298fee816ca45053039712a3f8cdf2d",
+  "crc32": "e858400c",
+  "size": 26836,
+  "format": "PRG",
+  "files": [
+    "preppie.prg"
+  ],
+  "title": "Preppie!",
+  "year": "2026",
+  "publisher": "Beamrider",
+  "developer": "Beamrider",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Atari-Spiels von Russ Wetmore (Adventure International, 1982), im Aufbau mit „Frogger“ verwandt. Der Spieler holt Golfbälle von der anderen Seite des Platzes: zuerst zwischen Rasenmähern hindurch, dann auf Kanus über den Fluss. Er trägt immer nur einen Ball und muss alle zurückbringen, bevor die Zeit abläuft.\n\nProgramm für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick, mit gedrücktem Feuerknopf springt die Figur; die Cursortasten rücken das Bild zurecht.",
+  "texts": {
+    "de": "Eine Umsetzung des Atari-Spiels von Russ Wetmore (Adventure International, 1982), im Aufbau mit „Frogger“ verwandt. Der Spieler holt Golfbälle von der anderen Seite des Platzes: zuerst zwischen Rasenmähern hindurch, dann auf Kanus über den Fluss. Er trägt immer nur einen Ball und muss alle zurückbringen, bevor die Zeit abläuft.\n\nProgramm für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick, mit gedrücktem Feuerknopf springt die Figur; die Cursortasten rücken das Bild zurecht.",
+    "en": "A conversion of the Atari game by Russ Wetmore (Adventure International, 1982), related in design to “Frogger”. The player fetches golf balls from the far side of the course: first between lawn mowers, then across the river on canoes. Only one ball can be carried at a time, and all have to be returned before time runs out.\n\nProgram for the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines. Played with a joystick, holding fire makes the character jump; the cursor keys adjust the screen position."
+  },
+  "images": {
+    "ss": "images/4a/4a46a4e62569f7922d73aa662e5b7471b04c961f.png",
+    "sstitle": "images/0b/0b18c2912965025bd2b4f5b9ed4f3bbfc02f40b1.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

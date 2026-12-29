@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b86cc65366bc7202207a6fb543a568abacdc5543",
+  "md5": "972f98cd246e4df134ac348cabf6bf6a",
+  "crc32": "cad6f222",
+  "size": 269325,
+  "format": "TAP",
+  "files": [
+    "Bewitched (1983)(Imagine).tap"
+  ],
+  "title": "Bewitched",
+  "year": "1983",
+  "publisher": "Imagine Software",
+  "developer": "Chris Lancaster",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Ein böser Zauberer hat den Spieler in einen Schlüssel verwandelt und in ein verwinkeltes Verlies gesperrt. Türen öffnen sich nur, wenn der Schlüssel dieselbe Farbe hat; umgefärbt wird er, indem man ihn durch das passende Schlüsselloch führt, was oft lange Rückwege bedeutet. Manche Türen führen in eine Sackgasse. Unterwegs jagen Geister den Schlüssel, und jede Berührung kann eines der fünf Leben kosten.\n\nLäuft auf dem VC20 ohne Speichererweiterung, PAL. Imagine veröffentlichte das Spiel auf Kassette, dazu gibt es eine mit 1995 datierte Modulfassung. Gesteuert wird mit Joystick oder Tastatur. Vor dem Spiel wird gefragt, ob Musik laufen soll; während des Spiels lässt sie sich nicht abschalten.\n\nCode: Chris Lancaster",
+  "texts": {
+    "de": "Ein böser Zauberer hat den Spieler in einen Schlüssel verwandelt und in ein verwinkeltes Verlies gesperrt. Türen öffnen sich nur, wenn der Schlüssel dieselbe Farbe hat; umgefärbt wird er, indem man ihn durch das passende Schlüsselloch führt, was oft lange Rückwege bedeutet. Manche Türen führen in eine Sackgasse. Unterwegs jagen Geister den Schlüssel, und jede Berührung kann eines der fünf Leben kosten.\n\nLäuft auf dem VC20 ohne Speichererweiterung, PAL. Imagine veröffentlichte das Spiel auf Kassette, dazu gibt es eine mit 1995 datierte Modulfassung. Gesteuert wird mit Joystick oder Tastatur. Vor dem Spiel wird gefragt, ob Musik laufen soll; während des Spiels lässt sie sich nicht abschalten.\n\nCode: Chris Lancaster",
+    "en": "An evil wizard has turned the player into a key and locked it in a winding dungeon. Doors only open if the key is the same colour; it is recoloured by passing it through the matching keyhole, which often means a long walk back. Some doors lead to a dead end. Ghosts chase the key along the way, and being caught can cost one of five lives.\n\nRuns on a VIC-20 without memory expansion, PAL. Imagine released the game on cassette, and there is also a cartridge version dated 1995. It is controlled by joystick or keyboard. Before play the game asks whether you want music; it cannot be switched off during the game.\n\nCode: Chris Lancaster"
+  },
+  "images": {
+    "ss": "images/6e/6e53b796c555c20ca042e727fd070cb4e16aa920.png",
+    "sstitle": "images/a6/a6ba365f0b5d9e47e9c1156a386622a0d792facd.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

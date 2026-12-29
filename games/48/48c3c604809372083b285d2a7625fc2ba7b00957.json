@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "48c3c604809372083b285d2a7625fc2ba7b00957",
+  "md5": "5968e36ad96d41ad5fe9ba30f702ff49",
+  "crc32": "93146911",
+  "size": 184592,
+  "format": "TAP",
+  "files": [
+    "Race Fun (1983)(Rabbit)[a].tap"
+  ],
+  "title": "Race Fun",
+  "year": "1982",
+  "publisher": "Nüfekop",
+  "genres": [
+    "Rennen",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Autorennen in der Draufsicht: Auf einer senkrecht verlaufenden Strecke ist der eigene Wagen zwischen anderen Fahrzeugen unterwegs, denen er ausweichen muss. Am linken Rand werden Tempo, Punkte, Höchstwert und die verbleibenden Leben angezeigt.\n\nFür den VC20 ohne Speichererweiterung. Das Spiel stammt vom US-Hersteller Nüfekop aus Oregon; in Großbritannien erschien es 1983 bei Rabbit Software.",
+  "texts": {
+    "de": "Ein Autorennen in der Draufsicht: Auf einer senkrecht verlaufenden Strecke ist der eigene Wagen zwischen anderen Fahrzeugen unterwegs, denen er ausweichen muss. Am linken Rand werden Tempo, Punkte, Höchstwert und die verbleibenden Leben angezeigt.\n\nFür den VC20 ohne Speichererweiterung. Das Spiel stammt vom US-Hersteller Nüfekop aus Oregon; in Großbritannien erschien es 1983 bei Rabbit Software.",
+    "en": "A car race seen from above: on a vertically running track the player's car drives among other vehicles and has to avoid them. The left edge shows speed, points, high score and remaining lives.\n\nFor the unexpanded VIC-20. The game comes from the US company Nüfekop of Oregon; in the United Kingdom it was released by Rabbit Software in 1983."
+  },
+  "images": {
+    "ss": "images/f7/f730ce7e0598edaf5ceef76f85a822030c946692.png",
+    "sstitle": "images/21/21fca1e314adfcadb20fce851dbff909e0cf85c1.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

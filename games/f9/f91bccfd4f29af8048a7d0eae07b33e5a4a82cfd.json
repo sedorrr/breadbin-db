@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f91bccfd4f29af8048a7d0eae07b33e5a4a82cfd",
+  "md5": "6a49e7e831ce3e54e2c44a4b87343e97",
+  "crc32": "2a11d1ac",
+  "size": 723848,
+  "format": "TAP",
+  "files": [
+    "Castlemath (1982)(Audiogenic)[16k].tap"
+  ],
+  "title": "Castlemath",
+  "year": "1982",
+  "publisher": "Audiogenic",
+  "genres": [
+    "Lernspiel",
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Rechenspiel in der Burg des verrückten Mathemeisters („Calculation Castle“). Sechs Malaufgaben öffnen das Tor, danach wählt man eine von drei Türen und läuft durch perspektivisch gezeichnete Gänge. Unterwegs stellen Wesen wie Plusrobot, Minuscat und Multipet Aufgaben aus Addition, Subtraktion und Multiplikation. Manche verraten ein Passwort, das andere später abfragen. Am Ende verteilt der Mathemeister Rubine, Gold und Smaragde.\n\nKassettenspiel für den VC20 mit 16 KByte Speichererweiterung, Texte englisch. Gespielt wird mit der Tastatur; schriftliche Aufgaben löst man Ziffer für Ziffer von rechts, samt Übertrag. Vor dem Start lassen sich die Rechenart festlegen und ein kurzes Spiel wählen.",
+  "texts": {
+    "de": "Rechenspiel in der Burg des verrückten Mathemeisters („Calculation Castle“). Sechs Malaufgaben öffnen das Tor, danach wählt man eine von drei Türen und läuft durch perspektivisch gezeichnete Gänge. Unterwegs stellen Wesen wie Plusrobot, Minuscat und Multipet Aufgaben aus Addition, Subtraktion und Multiplikation. Manche verraten ein Passwort, das andere später abfragen. Am Ende verteilt der Mathemeister Rubine, Gold und Smaragde.\n\nKassettenspiel für den VC20 mit 16 KByte Speichererweiterung, Texte englisch. Gespielt wird mit der Tastatur; schriftliche Aufgaben löst man Ziffer für Ziffer von rechts, samt Übertrag. Vor dem Start lassen sich die Rechenart festlegen und ein kurzes Spiel wählen.",
+    "en": "An arithmetic game set in the castle of the Mad Maths Master (“Calculation Castle”). Six multiplication sums open the gate, after which the player picks one of three doorways and walks along passages drawn in perspective. On the way, creatures such as Plusrobot, Minuscat and Multipet set addition, subtraction and multiplication sums. Some reveal a password that others ask for later. At the end the Maths Master hands out rubies, gold and emeralds.\n\nCassette game for the VIC-20 with 16 KB memory expansion, texts in English. It is played on the keyboard; written sums are solved digit by digit from the right, including the carry. The type of sum and a short game can be chosen before starting."
+  },
+  "images": {
+    "ss": "images/64/64bd118512c8d0b856447bbcf02d562978a6c60e.png",
+    "sstitle": "images/11/11dc068fa1287611fec83d729a20566de37a705c.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f1e82aad3c6897892c25733a2980668c90c24f7d",
+  "md5": "01bc2949f260f5921c3ec01b9c1a00fd",
+  "crc32": "1f123be4",
+  "size": 266972,
+  "format": "TAP",
+  "files": [
+    "Falcon Fighter (1983)(Interceptor)[a].tap"
+  ],
+  "title": "Falcon Fighter",
+  "year": "1983",
+  "publisher": "Interceptor Micros",
+  "developer": "Mark Moore",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler fliegt ein Kampfflugzeug in Seitenansicht über eine hügelige, scrollende Landschaft und bekämpft Gegner in der Luft und am Boden. Treibstoff und Munition sind begrenzt, beides wird am oberen Bildrand angezeigt. Nachschub bringt das Zerstören der entsprechenden Depots. Zu Beginn stehen drei Leben zur Verfügung.\n\nAuf Kassette für den VC20 ohne Speichererweiterung erschienen. Die Geschwindigkeit wählt man im Titelbild mit den Funktionstasten, gestartet wird mit dem Feuerknopf.\n\nCode: Mark Moore",
+  "texts": {
+    "de": "Der Spieler fliegt ein Kampfflugzeug in Seitenansicht über eine hügelige, scrollende Landschaft und bekämpft Gegner in der Luft und am Boden. Treibstoff und Munition sind begrenzt, beides wird am oberen Bildrand angezeigt. Nachschub bringt das Zerstören der entsprechenden Depots. Zu Beginn stehen drei Leben zur Verfügung.\n\nAuf Kassette für den VC20 ohne Speichererweiterung erschienen. Die Geschwindigkeit wählt man im Titelbild mit den Funktionstasten, gestartet wird mit dem Feuerknopf.\n\nCode: Mark Moore",
+    "en": "The player flies a fighter, seen from the side, over a hilly scrolling landscape and takes on enemies in the air and on the ground. Fuel and ammunition are limited, and both are shown at the top of the screen. Destroying the corresponding depots replenishes them. The game starts with three lives.\n\nReleased on cassette for the unexpanded VIC-20. The speed is chosen on the title screen with the function keys, and the fire button starts the game.\n\nCode: Mark Moore"
+  },
+  "images": {
+    "ss": "images/49/493bf2964d0bdb374a00762250fca49901843d29.png",
+    "sstitle": "images/20/20a01425438c1236020bb173399b2cae9f53f9bb.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

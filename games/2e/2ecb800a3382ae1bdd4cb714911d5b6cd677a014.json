@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2ecb800a3382ae1bdd4cb714911d5b6cd677a014",
+  "md5": "486de8613499febefefad16d077812d4",
+  "crc32": "a9b4a33c",
+  "size": 365608,
+  "format": "TAP",
+  "files": [
+    "Mars Mission (19xx)(Bubble Bus)[16k].tap"
+  ],
+  "title": "Mars Mission",
+  "year": "1982",
+  "publisher": "Bubble Bus",
+  "developer": "The Computer Room",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Ein Raumschiff fliegt an der zerklüfteten Marsoberfläche entlang, schießt auf Ziele und darf dabei das Gelände nicht berühren. Später greift zusätzlich eine fliegende Untertasse an. Am Ende wartet ein Basiskomplex, in dem das Schiff zwischen Mauern hindurch zum Ziel manövriert werden muss; für dessen Zerstörung gibt es Bonuspunkte und ein weiteres Schiff.\n\nKassette für den VC20 mit 16-KByte-Erweiterung, Steuerung mit dem Joystick.",
+  "texts": {
+    "de": "Ein Raumschiff fliegt an der zerklüfteten Marsoberfläche entlang, schießt auf Ziele und darf dabei das Gelände nicht berühren. Später greift zusätzlich eine fliegende Untertasse an. Am Ende wartet ein Basiskomplex, in dem das Schiff zwischen Mauern hindurch zum Ziel manövriert werden muss; für dessen Zerstörung gibt es Bonuspunkte und ein weiteres Schiff.\n\nKassette für den VC20 mit 16-KByte-Erweiterung, Steuerung mit dem Joystick.",
+    "en": "A spaceship flies along the rugged surface of Mars, shooting at targets without touching the terrain. Later a flying saucer joins the attack. At the end there is a base complex where the ship has to be manoeuvred between walls to its target; destroying it earns bonus points and an extra ship.\n\nCassette for the VIC-20 with 16 KB expansion, played with a joystick."
+  },
+  "images": {
+    "ss": "images/2c/2c175eb10cd964fed5b1e67cfef217cd1cab6e4a.png",
+    "sstitle": "images/08/084322e34defca2dcf712b04f73abeb158b17c74.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "414f3a5a875efd57f512cfdad7a911af13780010",
+  "md5": "e777797a8f5681e9d64372226416b1a3",
+  "crc32": "05421ef8",
+  "size": 1015965,
+  "format": "TAP",
+  "files": [
+    "Shifty (19xx)(Audiogenic)[8k].tap"
+  ],
+  "title": "Shifty",
+  "year": "1983",
+  "publisher": "Audiogenic",
+  "developer": "Kavan Software",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Labyrinthspiel in der Art von „Pac-Man“, bei dem man Punkte sammelt und vor Geistern flieht. Kraftpillen und Seitenausgänge gibt es nicht; dafür stehen Drehtüren in den Gängen, durch die nur die Spielfigur kommt, nicht aber die Geister. Zu Beginn jagen drei Geister, später kommt ein vierter dazu, und sie werden immer schneller.\n\nKassette für den VC20 mit 8-KByte-Erweiterung. Vor dem Spiel rückt man das Spielfeld mit den Cursortasten in die Bildmitte und startet mit P oder dem Feuerknopf. Gesteuert wird mit dem Joystick oder mit P (hoch), Punkt (runter), L (links) und Strichpunkt (rechts).",
+  "texts": {
+    "de": "Ein Labyrinthspiel in der Art von „Pac-Man“, bei dem man Punkte sammelt und vor Geistern flieht. Kraftpillen und Seitenausgänge gibt es nicht; dafür stehen Drehtüren in den Gängen, durch die nur die Spielfigur kommt, nicht aber die Geister. Zu Beginn jagen drei Geister, später kommt ein vierter dazu, und sie werden immer schneller.\n\nKassette für den VC20 mit 8-KByte-Erweiterung. Vor dem Spiel rückt man das Spielfeld mit den Cursortasten in die Bildmitte und startet mit P oder dem Feuerknopf. Gesteuert wird mit dem Joystick oder mit P (hoch), Punkt (runter), L (links) und Strichpunkt (rechts).",
+    "en": "A maze game in the style of “Pac-Man” in which you collect dots and flee from ghosts. There are no power pills and no side exits; instead there are revolving doors in the corridors that the player can pass through but the ghosts cannot. Three ghosts start the chase, a fourth joins later, and they keep getting faster.\n\nCassette for the VIC-20 with 8 KB expansion. Before playing, the field is moved to the centre of the screen with the cursor keys, then P or the fire button starts. Played with a joystick or with P (up), full stop (down), L (left) and semicolon (right)."
+  },
+  "images": {
+    "ss": "images/d9/d95b950ad2cf59e36255fb2694eddb3fe20b3302.png",
+    "sstitle": "images/8c/8c91866b90cbc0f5f746a30831df4391a7fb85ed.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "2d0dc14d2089e44ce92201acfa0cc8525b5d4193",
+  "md5": "9e67b87fee3a71e970cbd59f1ac322ee",
+  "crc32": "4454243e",
+  "size": 273873,
+  "format": "TAP",
+  "files": [
+    "Another Vic in the Wall (1982)(Bug-Byte).tap"
+  ],
+  "title": "Another Vic in the Wall",
+  "year": "1982",
+  "publisher": "Bug-Byte",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Eine Breakout-Variante: Mit einem Schläger am unteren Rand hält der Spieler den Ball im Spiel und bricht Stein für Stein aus farbigen Mauern. Es rücken immer neue Mauern nach, gespielt wird also auf möglichst viele Punkte. Je nachdem, wo der Ball den Schläger trifft, ändern sich Richtung und Tempo.\n\nFür den VC20 ohne Speichererweiterung, auf Kassette. Gesteuert wird mit den Tasten A, S, L und Doppelpunkt oder mit dem Joystick. Das Programm hat außerdem einen Modus, in dem es sich selbst spielt.",
+  "texts": {
+    "de": "Eine Breakout-Variante: Mit einem Schläger am unteren Rand hält der Spieler den Ball im Spiel und bricht Stein für Stein aus farbigen Mauern. Es rücken immer neue Mauern nach, gespielt wird also auf möglichst viele Punkte. Je nachdem, wo der Ball den Schläger trifft, ändern sich Richtung und Tempo.\n\nFür den VC20 ohne Speichererweiterung, auf Kassette. Gesteuert wird mit den Tasten A, S, L und Doppelpunkt oder mit dem Joystick. Das Programm hat außerdem einen Modus, in dem es sich selbst spielt.",
+    "en": "A Breakout variant: with a bat at the bottom of the screen the player keeps the ball in play and knocks bricks out of coloured walls one by one. New walls keep arriving, so the aim is simply to score as many points as possible. Where the ball hits the bat changes its direction and speed.\n\nFor the unexpanded VIC-20, on cassette. Controlled with the A, S, L and colon keys or with a joystick. The program also has a mode in which it plays itself."
+  },
+  "images": {
+    "ss": "images/8e/8e5f63a402de4eb85eac55b486eba04897554eb7.png",
+    "sstitle": "images/76/760b3131d7e1ac21ff1366ca7a2a7921b57e8e16.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

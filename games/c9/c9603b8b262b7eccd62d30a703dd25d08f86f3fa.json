@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c9603b8b262b7eccd62d30a703dd25d08f86f3fa",
+  "md5": "b6e5c3cde821f0baa1be4174954e13d1",
+  "crc32": "631679f0",
+  "size": 282608,
+  "format": "TAP",
+  "files": [
+    "Minitron (1984)(Anirog).tap"
+  ],
+  "title": "Minitron",
+  "year": "1984",
+  "publisher": "Anirog",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel nach dem Muster von „Robotron“: Auf einem einzelnen Bildschirm verfolgen Roboter die eigene Figur und die Menschen, die dort herumlaufen. Geschossen wird selbsttätig in die Richtung, in die man sich bewegt, sodass Ausweichen und Zielen zusammenfallen.\n\nVC20 ohne Speichererweiterung, Start mit dem Feuerknopf des Joysticks.",
+  "texts": {
+    "de": "Ein Spiel nach dem Muster von „Robotron“: Auf einem einzelnen Bildschirm verfolgen Roboter die eigene Figur und die Menschen, die dort herumlaufen. Geschossen wird selbsttätig in die Richtung, in die man sich bewegt, sodass Ausweichen und Zielen zusammenfallen.\n\nVC20 ohne Speichererweiterung, Start mit dem Feuerknopf des Joysticks.",
+    "en": "A game in the mould of “Robotron”: on a single screen robots chase the player's figure and the humans wandering about. Shots are fired automatically in the direction of movement, so dodging and aiming are one and the same.\n\nRuns on the unexpanded VIC-20; started with the joystick fire button."
+  },
+  "images": {
+    "ss": "images/ea/ea9d8a8f664c6d9c4a36f1040160827e59e38d75.png",
+    "sstitle": "images/c2/c2f134115e67eecc0214c1592056fc0b1f116225.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

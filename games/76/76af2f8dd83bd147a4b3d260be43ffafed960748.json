@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "76af2f8dd83bd147a4b3d260be43ffafed960748",
+  "md5": "f512f4540b8bebd7cce22e05b047dcaf",
+  "crc32": "c836e93a",
+  "size": 586717,
+  "format": "TAP",
+  "files": [
+    "Psycho Shopper (1984)(Mastertronic)[a][16k].tap"
+  ],
+  "title": "Psycho Shopper",
+  "year": "1984",
+  "publisher": "Mastertronic",
+  "developer": "Andrew Wright",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Arthur will zum Einkaufen und muss dafür erst lebend den Supermarkt erreichen. Der Weg führt über einen Fußgängerüberweg, eine mehrspurige Hauptstraße und eine Bahnstrecke, ähnlich wie in „Frogger“. Unterwegs sammelt er Münzen ein, weicht Fahrzeugen, Zügen und der rabiaten Oma Gladys aus und achtet auf die Zeit. Nach dem Supermarkt mit seiner Kasse beginnt alles auf der nächsten Schwierigkeitsstufe von vorn.\n\nKassettenspiel für den VC20 mit mindestens 8 KByte Speichererweiterung, PAL. Gesteuert wird mit dem Joystick.\n\nCode: Andrew Wright (im Spiel: „A.R.W“)",
+  "texts": {
+    "de": "Arthur will zum Einkaufen und muss dafür erst lebend den Supermarkt erreichen. Der Weg führt über einen Fußgängerüberweg, eine mehrspurige Hauptstraße und eine Bahnstrecke, ähnlich wie in „Frogger“. Unterwegs sammelt er Münzen ein, weicht Fahrzeugen, Zügen und der rabiaten Oma Gladys aus und achtet auf die Zeit. Nach dem Supermarkt mit seiner Kasse beginnt alles auf der nächsten Schwierigkeitsstufe von vorn.\n\nKassettenspiel für den VC20 mit mindestens 8 KByte Speichererweiterung, PAL. Gesteuert wird mit dem Joystick.\n\nCode: Andrew Wright (im Spiel: „A.R.W“)",
+    "en": "Arthur wants to go shopping, but first he has to reach the supermarket alive. The way there crosses a pedestrian crossing, a main road with several lanes and a railway line, much as in “Frogger”. He collects coins, avoids vehicles, trains and the fierce granny Gladys, and keeps an eye on the time. After the supermarket and its checkout, everything starts again at the next difficulty level.\n\nCassette game for the VIC-20 with at least 8 KB of memory expansion, PAL. Joystick control.\n\nCode: Andrew Wright (credited in the game as “A.R.W”)"
+  },
+  "images": {
+    "ss": "images/66/669949dee8919defb65c3af36e77371d35dc26c0.png",
+    "sstitle": "images/85/859a090dfd1b3e0a0f3ef8484d42daabc3292a84.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

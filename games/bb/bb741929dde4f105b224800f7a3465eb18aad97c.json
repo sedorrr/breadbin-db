@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "bb741929dde4f105b224800f7a3465eb18aad97c",
+  "md5": "26f7a231da7aa99e4cd6a42163a2d079",
+  "crc32": "61a13f3a",
+  "size": 275006,
+  "format": "TAP",
+  "files": [
+    "Get Lost (1983)(Terminal).tap"
+  ],
+  "title": "Get Lost",
+  "year": "1983",
+  "publisher": "Terminal Software",
+  "developer": "R. W. Stevens",
+  "genres": [
+    "Action / Labyrinth",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Ein Labyrinthspiel in 3D-Ansicht: Von der linken oberen Ecke aus muss der Weg zur rechten unteren Ecke gefunden werden, und zwar mit möglichst wenigen Zügen. Sechs Schwierigkeitsstufen stehen zur Wahl; in den leichten wird neben der 3D-Ansicht auch ein Grundriss gezeigt. Nach jedem gelösten oder abgebrochenen Durchgang entsteht ein neues Labyrinth.\n\nVC20 ohne Speichererweiterung, Kassette. Gesteuert wird mit den Tasten L (links), R (rechts) und F (vorwärts), Q bricht ab. Zugzähler und bisherige Bestleistung werden angezeigt.\n\nCode: R. W. Stevens",
+  "texts": {
+    "de": "Ein Labyrinthspiel in 3D-Ansicht: Von der linken oberen Ecke aus muss der Weg zur rechten unteren Ecke gefunden werden, und zwar mit möglichst wenigen Zügen. Sechs Schwierigkeitsstufen stehen zur Wahl; in den leichten wird neben der 3D-Ansicht auch ein Grundriss gezeigt. Nach jedem gelösten oder abgebrochenen Durchgang entsteht ein neues Labyrinth.\n\nVC20 ohne Speichererweiterung, Kassette. Gesteuert wird mit den Tasten L (links), R (rechts) und F (vorwärts), Q bricht ab. Zugzähler und bisherige Bestleistung werden angezeigt.\n\nCode: R. W. Stevens",
+    "en": "A maze game with a 3D view: starting in the top left corner, the way to the bottom right corner has to be found in as few moves as possible. There are six difficulty levels; the easy ones show a plan of the maze alongside the 3D view. A new maze is generated after each one solved or abandoned.\n\nUnexpanded VIC-20, cassette. Controls are the keys L (left), R (right) and F (forward), Q quits. A move counter and the best result so far are displayed.\n\nCode: R. W. Stevens"
+  },
+  "images": {
+    "ss": "images/83/83cf2686cf53fc659db7f3977e982b0314065cab.png",
+    "sstitle": "images/93/9349b90b50094460ebfe44af33295b73e47b25e6.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

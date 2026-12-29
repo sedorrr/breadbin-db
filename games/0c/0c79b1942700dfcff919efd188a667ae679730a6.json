@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "0c79b1942700dfcff919efd188a667ae679730a6",
+  "md5": "62f93e60e6e58749679283526611fb33",
+  "crc32": "448773dc",
+  "size": 868272,
+  "format": "TAP",
+  "files": [
+    "Cave Fighter (1985)(Bubble Bus).tap"
+  ],
+  "title": "Cave Fighter",
+  "year": "1985",
+  "publisher": "Bubble Bus",
+  "developer": "Richard Clark",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler sucht seinen Weg aus den verlorenen Höhlen von Kralcar. Er klettert an Seilen hinab, springt über Abgründe und schießt auf die Höhlenbewohner, deren Berührung tödlich ist und die immer wieder auftauchen. Je länger der Feuerknopf gedrückt bleibt, desto höher fällt der Sprung aus.\n\nKassette für den VC20 ohne Speichererweiterung; die einzelnen Höhlen werden nacheinander von Kassette nachgeladen. Gesteuert wird mit dem Joystick. Das Spiel ist eine Umsetzung der C64-Fassung.\n\nCode: Richard Clark",
+  "texts": {
+    "de": "Der Spieler sucht seinen Weg aus den verlorenen Höhlen von Kralcar. Er klettert an Seilen hinab, springt über Abgründe und schießt auf die Höhlenbewohner, deren Berührung tödlich ist und die immer wieder auftauchen. Je länger der Feuerknopf gedrückt bleibt, desto höher fällt der Sprung aus.\n\nKassette für den VC20 ohne Speichererweiterung; die einzelnen Höhlen werden nacheinander von Kassette nachgeladen. Gesteuert wird mit dem Joystick. Das Spiel ist eine Umsetzung der C64-Fassung.\n\nCode: Richard Clark",
+    "en": "The player looks for a way out of the lost caves of Kralcar, climbing down ropes, jumping across chasms and shooting at the cave creatures, which kill on contact and keep coming back. The longer the fire button is held, the higher the jump.\n\nCassette for the unexpanded VIC-20; the caves are loaded from tape one after another. Played with a joystick. The game is a conversion of the C64 version.\n\nCode: Richard Clark"
+  },
+  "images": {
+    "ss": "images/2d/2d0cea418d37fa6d9da59e45bde1ff3aa9f23c02.png",
+    "sstitle": "images/98/98ae27f2090e85a75b1c064afbc2caa32b88dc97.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

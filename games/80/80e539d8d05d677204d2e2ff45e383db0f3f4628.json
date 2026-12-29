@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "80e539d8d05d677204d2e2ff45e383db0f3f4628",
+  "md5": "92844f0e80294ca715cb4dae1f3d2286",
+  "crc32": "63a4ee2d",
+  "size": 184658,
+  "format": "TAP",
+  "files": [
+    "Krazy Kong (1982)(Nufekop).tap"
+  ],
+  "title": "Krazy Kong",
+  "year": "1982",
+  "publisher": "Nüfekop",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Nach dem Vorbild von „Donkey Kong“ klettert der Spieler auf einem Gerüst nach oben, während der Affe an der Spitze Fässer herunterschickt. Drei unterschiedliche Aufbauten sind nacheinander zu schaffen, dabei läuft ein Energievorrat ab. Schon ein Fehler oder leere Energie beenden das Spiel.\n\nKassette für den VC20 ohne Speichererweiterung. Am Titelbild wählt man mit F1, F3, F5 oder F7 eine von vier Spielstufen; gesteuert wird mit dem Joystick.",
+  "texts": {
+    "de": "Nach dem Vorbild von „Donkey Kong“ klettert der Spieler auf einem Gerüst nach oben, während der Affe an der Spitze Fässer herunterschickt. Drei unterschiedliche Aufbauten sind nacheinander zu schaffen, dabei läuft ein Energievorrat ab. Schon ein Fehler oder leere Energie beenden das Spiel.\n\nKassette für den VC20 ohne Speichererweiterung. Am Titelbild wählt man mit F1, F3, F5 oder F7 eine von vier Spielstufen; gesteuert wird mit dem Joystick.",
+    "en": "Modelled on “Donkey Kong”, the player climbs a scaffold while the ape at the top sends barrels down. Three different structures have to be completed one after another while a supply of energy runs down. A single mistake or running out of energy ends the game.\n\nCassette for the unexpanded VIC-20. On the title screen F1, F3, F5 or F7 selects one of four levels; the game is played with a joystick."
+  },
+  "images": {
+    "ss": "images/1b/1b98f25388856cf103951dbf439d887011e8a28f.png",
+    "sstitle": "images/1b/1b98f25388856cf103951dbf439d887011e8a28f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

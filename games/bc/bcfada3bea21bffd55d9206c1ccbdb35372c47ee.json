@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "bcfada3bea21bffd55d9206c1ccbdb35372c47ee",
+  "md5": "f2b8d4fbdf01d9c3401af59c5495a692",
+  "crc32": "419369a8",
+  "size": 2683,
+  "format": "PRG",
+  "files": [
+    "Scare City Motel (1982)(Commodore).prg"
+  ],
+  "title": "Scare City Motel",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Simulation",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler führt ein Motel mit 100 Zimmern und legt jeden Tag den Zimmerpreis zwischen 1 und 99 Dollar fest. Je nach Preis füllt sich das Haus; Ziel ist, möglichst viel einzunehmen und dabei alle Zimmer zu belegen. Nach zehn Tagen zeigt das Programm die Gesamteinnahmen und den Preis, der am meisten gebracht hätte.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung. Der Preis wird als Zahl eingetippt, mit RETURN geht es weiter.",
+  "texts": {
+    "de": "Der Spieler führt ein Motel mit 100 Zimmern und legt jeden Tag den Zimmerpreis zwischen 1 und 99 Dollar fest. Je nach Preis füllt sich das Haus; Ziel ist, möglichst viel einzunehmen und dabei alle Zimmer zu belegen. Nach zehn Tagen zeigt das Programm die Gesamteinnahmen und den Preis, der am meisten gebracht hätte.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung. Der Preis wird als Zahl eingetippt, mit RETURN geht es weiter.",
+    "en": "The player runs a motel with 100 rooms and sets the room rate, between 1 and 99 dollars, every day. The rate decides how many rooms get filled; the aim is to take in as much money as possible while filling the whole house. After ten days the program shows the total takings and the rate that would have earned the most.\n\nBASIC program for the unexpanded VIC-20. The rate is typed in as a number, and RETURN moves the game on."
+  },
+  "images": {
+    "ss": "images/55/555b71339448db267ad6e2ee451b2958c9fd4f3e.png",
+    "sstitle": "images/78/789902ff598b799a758f670cbaa6681321674290.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

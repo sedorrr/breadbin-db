@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "3d8331eaac92cdc42cb2e3d4ebe021329fb26eb2",
+  "md5": "9f184075d6f885277e1a8f62efe4f840",
+  "crc32": "b0f2b6bc",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Choplifter (1982)(Creative)(NTSC)[a3][A000].crt"
+  ],
+  "title": "Choplifter",
+  "year": "1982",
+  "publisher": "Creative Software",
+  "developer": "Tom Griner",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Hubschrauber werden Geiseln hinter den feindlichen Linien abgeholt und zum eigenen Stützpunkt geflogen. Insgesamt warten 64 Menschen auf Rettung, höchstens 16 passen gleichzeitig an Bord. Gezählt wird nur, wer lebend ankommt; Abschüsse sind Nebensache. Panzer, Düsenjäger und Satelliten greifen an, und wer unvorsichtig landet, trifft die Geiseln selbst.\n\nUmsetzung des Apple-II-Spiels von Dan Gorlin, von Creative Software unter Lizenz von Brøderbund als Modul veröffentlicht. Läuft ohne Speichererweiterung, gesteuert wird mit dem Joystick. Es gibt Fassungen für PAL und NTSC. Während der Vorführung vor dem Spiel ändern die Funktionstasten die Farben.\n\nCode: Tom Griner",
+  "texts": {
+    "de": "Mit einem Hubschrauber werden Geiseln hinter den feindlichen Linien abgeholt und zum eigenen Stützpunkt geflogen. Insgesamt warten 64 Menschen auf Rettung, höchstens 16 passen gleichzeitig an Bord. Gezählt wird nur, wer lebend ankommt; Abschüsse sind Nebensache. Panzer, Düsenjäger und Satelliten greifen an, und wer unvorsichtig landet, trifft die Geiseln selbst.\n\nUmsetzung des Apple-II-Spiels von Dan Gorlin, von Creative Software unter Lizenz von Brøderbund als Modul veröffentlicht. Läuft ohne Speichererweiterung, gesteuert wird mit dem Joystick. Es gibt Fassungen für PAL und NTSC. Während der Vorführung vor dem Spiel ändern die Funktionstasten die Farben.\n\nCode: Tom Griner",
+    "en": "You fly a helicopter behind enemy lines, pick up hostages and bring them back to your base. There are 64 people to rescue, and no more than 16 fit on board at a time. Only those who get home alive count; shooting things down is secondary. Tanks, jets and satellites attack, and a careless landing can kill the hostages themselves.\n\nA conversion of Dan Gorlin's Apple II game, released on cartridge by Creative Software under licence from Brøderbund. It runs without a memory expansion and is played with a joystick. There are versions for PAL and NTSC. During the demo before the game, the function keys change the colours.\n\nCode: Tom Griner"
+  },
+  "images": {
+    "ss": "images/2f/2fff5df1403b55d9303cd35b4aebc03a3c0f776c.png",
+    "sstitle": "images/ef/ef7818c64a76ada68d53373504fd1633f5d79f97.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

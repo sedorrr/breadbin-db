@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "ea07cae3ffef7981fae694bd0f865648967999ad",
+  "md5": "66312cc78d744606107fcef84eb9dbfd",
+  "crc32": "92258905",
+  "size": 480579,
+  "format": "TAP",
+  "files": [
+    "Myriad (1982)(Rabbit)[a][8k].tap"
+  ],
+  "title": "Myriad",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "developer": "Steve Clark",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Raumschiff im unteren Bildbereich lässt sich in vier Richtungen bewegen und schießt auf Wellen von Außerirdischen, die oben umherfliegen und Bomben abwerfen. Die Angreifer verhalten sich unterschiedlich, manche werfen die eigenen Schüsse zurück; dazu kommen Meteoritenschauer und Asteroiden. Eine begrenzte Zahl von Schutzschilden macht für wenige Sekunden unverwundbar, sodass man Gegner rammen kann.\n\nErschien auf Kassette und benötigt eine Speichererweiterung von 8 KByte; für PAL. Das Spielfeld ist größer als der normale VC20-Bildschirm, eine Leiste unten zeigt Punkte, Leben, Schilde und Level. F1 startet das Spiel.\n\nCode: Steve Clark",
+  "texts": {
+    "de": "Ein Raumschiff im unteren Bildbereich lässt sich in vier Richtungen bewegen und schießt auf Wellen von Außerirdischen, die oben umherfliegen und Bomben abwerfen. Die Angreifer verhalten sich unterschiedlich, manche werfen die eigenen Schüsse zurück; dazu kommen Meteoritenschauer und Asteroiden. Eine begrenzte Zahl von Schutzschilden macht für wenige Sekunden unverwundbar, sodass man Gegner rammen kann.\n\nErschien auf Kassette und benötigt eine Speichererweiterung von 8 KByte; für PAL. Das Spielfeld ist größer als der normale VC20-Bildschirm, eine Leiste unten zeigt Punkte, Leben, Schilde und Level. F1 startet das Spiel.\n\nCode: Steve Clark",
+    "en": "A spaceship in the lower part of the screen moves in four directions and fires at waves of aliens that fly about above and drop bombs. The attackers behave differently, and some reflect the player's own shots; meteorite storms and asteroids add to the danger. A limited number of shields makes the ship invulnerable for a few seconds, long enough to ram enemies.\n\nReleased on cassette, requires an 8 KB memory expansion; for PAL. The playfield is larger than the normal VIC-20 screen, and a bar at the bottom shows score, lives, shields and level. F1 starts the game.\n\nCode: Steve Clark"
+  },
+  "images": {
+    "ss": "images/60/60a5a9b41fea6d1436d774b6af9861cbf9ab56e3.png",
+    "sstitle": "images/e4/e4ea30f50a357a7865daa64c5d6e4bffedcd0c64.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

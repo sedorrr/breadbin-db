@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5213d7f6fdf5fee115f8762852db867b545ec187",
+  "md5": "87b3fa4da95ed1cebd234fa47386222b",
+  "crc32": "305a5e23",
+  "size": 253506,
+  "format": "TAP",
+  "files": [
+    "Neutron Zapper (1984)(Mastertronic)[a].tap"
+  ],
+  "title": "Neutron Zapper",
+  "year": "1983",
+  "publisher": "Galactic Software",
+  "developer": "David Darling",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Das eigene Raumschiff bewegt sich am unteren Bildschirmrand nach links und rechts und schießt auf alles, was ihm entgegenkommt. Große Brocken zerfallen bei einem Treffer in zwei schnelle Teile, dazu kommen kleinere Objekte und große fremde Schiffe. Statt fester Angriffswellen gibt es einen endlosen Ansturm, der mit der Zeit dichter und schneller wird; zur Verfügung stehen drei Leben.\n\nVC20 ohne Speichererweiterung, ohne Bildlauf, Steuerung mit Joystick oder Tastatur. Mastertronic übernahm das Spiel von Galactic Software, der frühen Firma von Richard und David Darling, und brachte es 1984 neu heraus.\n\nCode: David Darling",
+  "texts": {
+    "de": "Das eigene Raumschiff bewegt sich am unteren Bildschirmrand nach links und rechts und schießt auf alles, was ihm entgegenkommt. Große Brocken zerfallen bei einem Treffer in zwei schnelle Teile, dazu kommen kleinere Objekte und große fremde Schiffe. Statt fester Angriffswellen gibt es einen endlosen Ansturm, der mit der Zeit dichter und schneller wird; zur Verfügung stehen drei Leben.\n\nVC20 ohne Speichererweiterung, ohne Bildlauf, Steuerung mit Joystick oder Tastatur. Mastertronic übernahm das Spiel von Galactic Software, der frühen Firma von Richard und David Darling, und brachte es 1984 neu heraus.\n\nCode: David Darling",
+    "en": "The player's ship moves left and right along the bottom of the screen and fires at everything coming towards it. Large rocks split into two fast pieces when hit, and there are smaller objects and big alien craft as well. Instead of set attack waves there is an endless onslaught that grows denser and faster; the player has three lives.\n\nRuns on the unexpanded VIC-20, without scrolling, played with a joystick or the keyboard. Mastertronic took the game over from Galactic Software, the early company of Richard and David Darling, and reissued it in 1984.\n\nCode: David Darling"
+  },
+  "images": {
+    "ss": "images/c5/c5fbd1498983123f227897b8e794a51a80d6df26.png",
+    "sstitle": "images/df/df376f5a155d0303c7742b8c98e99f33e41c6046.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

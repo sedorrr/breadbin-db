@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "49ec89e380289cb1851e1c79d6d3e0ca943dc10e",
+  "md5": "75aec10f3a5aafdce4014c86951b8c7a",
+  "crc32": "f1364c32",
+  "size": 2901,
+  "format": "PRG",
+  "files": [
+    "Shark Attack (1982)(Romik).prg"
+  ],
+  "title": "Shark Attack",
+  "year": "1982",
+  "publisher": "Romik Software",
+  "developer": "Clifford Ramshaw",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Taucher ist mit vier Haien eingeschlossen, die sich nicht töten lassen. Er zieht beim Schwimmen ein Netz hinter sich her, grenzt die Haie damit ein und vergrößert so den sicheren Bereich; sind rund 85 Prozent des Bildschirms gesichert, folgt die nächste Stufe. Die Haie greifen aus der Nähe an und beißen sich durch die Netze, später sind sie schneller und wittern den Taucher von weiter weg. Mit jeder Stufe kommen außerdem zwei Kraken hinzu, deren Fangarme bei Berührung tödlich sind.\n\nLäuft auf dem VC20 ohne Speichererweiterung, PAL-Fassung. Gesteuert wird mit dem Joystick. In Nordamerika erschien das Spiel bei Brøderbund als „Shark Trap“. Romik brachte unter demselben Namen auch Spiele für den ZX Spectrum und den Acorn Electron heraus.\n\nCode: Clifford Ramshaw",
+  "texts": {
+    "de": "Ein Taucher ist mit vier Haien eingeschlossen, die sich nicht töten lassen. Er zieht beim Schwimmen ein Netz hinter sich her, grenzt die Haie damit ein und vergrößert so den sicheren Bereich; sind rund 85 Prozent des Bildschirms gesichert, folgt die nächste Stufe. Die Haie greifen aus der Nähe an und beißen sich durch die Netze, später sind sie schneller und wittern den Taucher von weiter weg. Mit jeder Stufe kommen außerdem zwei Kraken hinzu, deren Fangarme bei Berührung tödlich sind.\n\nLäuft auf dem VC20 ohne Speichererweiterung, PAL-Fassung. Gesteuert wird mit dem Joystick. In Nordamerika erschien das Spiel bei Brøderbund als „Shark Trap“. Romik brachte unter demselben Namen auch Spiele für den ZX Spectrum und den Acorn Electron heraus.\n\nCode: Clifford Ramshaw",
+    "en": "A diver is shut in with four sharks that cannot be killed. He trails a net as he swims, using it to pen the sharks in and enlarge the safe area; once about 85 per cent of the screen is secured, the next level begins. The sharks attack at close range and bite through the nets, and later on they are faster and sense the diver from further away. Each level also adds two octopuses whose tentacles are deadly to the touch.\n\nRuns on the unexpanded VIC-20, PAL version. Played with a joystick. In North America the game was released by Brøderbund as “Shark Trap”. Romik also published games of the same name for the ZX Spectrum and the Acorn Electron.\n\nCode: Clifford Ramshaw"
+  },
+  "images": {
+    "ss": "images/2f/2f89dc5e06b1a114a6fe4fa07e5cc8ecd5088acc.png",
+    "sstitle": "images/b8/b835c0c850a6044741338a42cd2377b0c51429a2.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

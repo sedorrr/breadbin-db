@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "429daffd8b58b1d5e2fdc13bf34996eedd550fe8",
+  "md5": "1f9b49b9e7ca81252e5e7d80478ecf8d",
+  "crc32": "a02d5863",
+  "size": 11689,
+  "format": "PRG",
+  "files": [
+    "flaschbier-final8k.prg"
+  ],
+  "title": "FlaschBier",
+  "year": "2026",
+  "publisher": "derceto80",
+  "developer": "derceto80",
+  "genres": [
+    "Puzzle",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des C64-Spiels von Ulrich Schulz (1985) nach Art von „Boulder Dash“. Werner gräbt sich durch Höhlen, sammelt Bierflaschen ein und achtet auf herabfallende Steine; danach geht es zum Ausgang. Alle 44 Level des Vorbilds sind enthalten.\n\nFür den VC20 mit 8-KByte-Erweiterung, erkennt PAL und NTSC selbst. Gesteuert wird mit dem Joystick. Feuer ohne Bewegung opfert ein Leben, falls der Weg versperrt ist.",
+  "texts": {
+    "de": "Eine Umsetzung des C64-Spiels von Ulrich Schulz (1985) nach Art von „Boulder Dash“. Werner gräbt sich durch Höhlen, sammelt Bierflaschen ein und achtet auf herabfallende Steine; danach geht es zum Ausgang. Alle 44 Level des Vorbilds sind enthalten.\n\nFür den VC20 mit 8-KByte-Erweiterung, erkennt PAL und NTSC selbst. Gesteuert wird mit dem Joystick. Feuer ohne Bewegung opfert ein Leben, falls der Weg versperrt ist.",
+    "en": "A conversion of the C64 game by Ulrich Schulz (1985) in the style of “Boulder Dash”. Werner digs through caves, collects beer bottles and watches out for falling rocks before heading for the exit. All 44 levels of the original are included.\n\nFor the VIC-20 with 8 KB expansion, detects PAL and NTSC itself. Played with a joystick. Fire without a direction gives up a life if the way is blocked."
+  },
+  "images": {
+    "ss": "images/93/932919661100ce8631c4142d7c1602a6e0262a49.png",
+    "sstitle": "images/aa/aa2625ba345950b8405cef92348d8bfa33be5d50.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

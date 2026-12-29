@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "fb796ba91e6d2cf36540ff7409f6d065b830741d",
+  "md5": "be290560b241d89a5ba12478606d8167",
+  "crc32": "252a8383",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Quadrant (1983)(Romik).d64"
+  ],
+  "title": "Quadrant",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "developer": "Des Phillips",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Auf der Station Synlac, wo die Erde den Rohstoff Bariox abbaut, erproben außerirdische Arcturaner ihre neue Waffe, die Trak-Bombe. Als Boris läuft man durch den nördlichen Quadranten über eine vorbeiziehende Gebirgslandschaft, springt über Krater, weicht den Bomben aus und schießt die Angreifer ab. Jeder Abschuss bringt 50 Dollar, in höheren Stufen mehr.\n\nLäuft auf dem VC20 ohne Speichererweiterung und lädt in zwei Teilen. Vordergrund und Hintergrund scrollen verschieden schnell. Gesteuert wird mit dem Joystick (vorwärts springt) oder mit A (langsamer), D (schneller), S (Feuer) und RETURN (Sprung); die Leertaste hält das Spiel an.\n\nCode: Des Phillips",
+  "texts": {
+    "de": "Auf der Station Synlac, wo die Erde den Rohstoff Bariox abbaut, erproben außerirdische Arcturaner ihre neue Waffe, die Trak-Bombe. Als Boris läuft man durch den nördlichen Quadranten über eine vorbeiziehende Gebirgslandschaft, springt über Krater, weicht den Bomben aus und schießt die Angreifer ab. Jeder Abschuss bringt 50 Dollar, in höheren Stufen mehr.\n\nLäuft auf dem VC20 ohne Speichererweiterung und lädt in zwei Teilen. Vordergrund und Hintergrund scrollen verschieden schnell. Gesteuert wird mit dem Joystick (vorwärts springt) oder mit A (langsamer), D (schneller), S (Feuer) und RETURN (Sprung); die Leertaste hält das Spiel an.\n\nCode: Des Phillips",
+    "en": "At Synlac station, where Earth mines the mineral Bariox, alien Arcturans are testing their new weapon, the Trak-Bomb. As Boris you run through the northern quadrant across a scrolling mountain landscape, jump over craters, dodge the bombs and shoot the attackers. Each alien is worth 50 dollars, more on later levels.\n\nRuns on the unexpanded VIC-20 and loads in two parts. Foreground and background scroll at different speeds. Played with a joystick (push forward to jump) or with A (slower), D (faster), S (fire) and RETURN (jump); Space freezes the game.\n\nCode: Des Phillips"
+  },
+  "images": {
+    "ss": "images/9a/9a7e1c223bfdb204dd1f14b6edbe8d31969e2bd8.png",
+    "sstitle": "images/85/85474a092a0aaf86463b689da17e9d7dd697e14f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

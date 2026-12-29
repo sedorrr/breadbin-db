@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f78fece59b9ff2f281489211cadef7d459c209b2",
+  "md5": "a79ae7afc49fb0d2a9a05bde7a9a8f68",
+  "crc32": "b53d9458",
+  "size": 4096,
+  "format": "CRT",
+  "files": [
+    "Alien Blitz (1981)(UMI)(NTSC)[a][A000].crt"
+  ],
+  "title": "Alien Blitz",
+  "year": "1981",
+  "publisher": "Audiogenic",
+  "developer": "Peter Fokos, Thomas A. Giguere",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach dem Vorbild von „Space Invaders“: Fünf Reihen Außerirdischer ziehen seitwärts über den Bildschirm, rücken am Rand jeweils ein Stück tiefer und werden schneller, je weniger übrig sind. Die eigene Geschützstellung fährt am unteren Rand hin und her und kann hinter vier Schutzschilden Deckung suchen, die mit jedem Treffer bröckeln. Ein gelegentlich vorbeifliegendes UFO bringt Zusatzpunkte, bei 1000 Punkten gibt es eine weitere Stellung.\n\nLäuft auf dem VC20 ohne Speichererweiterung. In den USA erschien das Spiel als Steckmodul bei United Microware Industries (Nr. 1619), entwickelt von Tensor Technology; Audiogenic brachte die PAL-Fassung heraus.\n\nCode: Peter Fokos, Thomas A. Giguere",
+  "texts": {
+    "de": "Spiel nach dem Vorbild von „Space Invaders“: Fünf Reihen Außerirdischer ziehen seitwärts über den Bildschirm, rücken am Rand jeweils ein Stück tiefer und werden schneller, je weniger übrig sind. Die eigene Geschützstellung fährt am unteren Rand hin und her und kann hinter vier Schutzschilden Deckung suchen, die mit jedem Treffer bröckeln. Ein gelegentlich vorbeifliegendes UFO bringt Zusatzpunkte, bei 1000 Punkten gibt es eine weitere Stellung.\n\nLäuft auf dem VC20 ohne Speichererweiterung. In den USA erschien das Spiel als Steckmodul bei United Microware Industries (Nr. 1619), entwickelt von Tensor Technology; Audiogenic brachte die PAL-Fassung heraus.\n\nCode: Peter Fokos, Thomas A. Giguere",
+    "en": "A game modelled on “Space Invaders”: five rows of aliens march sideways across the screen, drop a little lower at each edge and speed up as their numbers shrink. The player's missile base moves along the bottom and can take cover behind four shields that crumble with every hit. A UFO passing now and then is worth bonus points, and an extra base is awarded at 1,000 points.\n\nRuns on the unexpanded VIC-20. In the USA the game was released on cartridge by United Microware Industries (no. 1619), developed by Tensor Technology; Audiogenic released the PAL version.\n\nCode: Peter Fokos, Thomas A. Giguere"
+  },
+  "images": {
+    "ss": "images/ae/ae61faa31dad4b77ee7874517209f047cf3a3eb7.png",
+    "sstitle": "images/b2/b211cd36b0e3d5c46ee5cda2a5fcd4b0cd538e11.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

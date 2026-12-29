@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "5ccb5d3e708c315f9e5801e2b9cebc373e237383",
+  "md5": "263a2ef79aae4fbd74c19a88399f35c6",
+  "crc32": "cc7a18a0",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Predator (1983)(HES)(NTSC)[A000].crt"
+  ],
+  "title": "Predator",
+  "year": "1982",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Tom Griner",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Raubvogel hält sich durch Flügelschlagen in der Luft, schießt feindliche Vögel ab und fängt deren Eier auf. Ein Wurm verändert die Eier. Für ein Ei gibt es 100 Punkte, für einen Vogel 50, für den Wurm 70 und für ein Blatt 10. Das Spielgeschehen bleibt auf einem Bildschirm.\n\nErschien als Steckmodul für den VC20 ohne Speichererweiterung, NTSC-Fassung. Gespielt wird mit Joystick oder Tastatur: S und D bewegen den Vogel nach links und rechts, K oder Leertaste schlägt mit den Flügeln, L schießt und startet das Spiel. Die Leertaste zeigt im Titelbild die Bestenliste.\n\nCode: Tom Griner",
+  "texts": {
+    "de": "Ein Raubvogel hält sich durch Flügelschlagen in der Luft, schießt feindliche Vögel ab und fängt deren Eier auf. Ein Wurm verändert die Eier. Für ein Ei gibt es 100 Punkte, für einen Vogel 50, für den Wurm 70 und für ein Blatt 10. Das Spielgeschehen bleibt auf einem Bildschirm.\n\nErschien als Steckmodul für den VC20 ohne Speichererweiterung, NTSC-Fassung. Gespielt wird mit Joystick oder Tastatur: S und D bewegen den Vogel nach links und rechts, K oder Leertaste schlägt mit den Flügeln, L schießt und startet das Spiel. Die Leertaste zeigt im Titelbild die Bestenliste.\n\nCode: Tom Griner",
+    "en": "A bird of prey stays in the air by flapping its wings, shoots enemy birds and catches their eggs. A worm mutates the eggs. An egg is worth 100 points, a bird 50, the worm 70 and a leaf 10. The action takes place on a single screen.\n\nReleased on cartridge for the unexpanded VIC-20, NTSC version. It is played with a joystick or the keyboard: S and D move the bird left and right, K or space flaps the wings, L fires and starts the game. On the title screen, space shows the high scores.\n\nCode: Tom Griner"
+  },
+  "images": {
+    "ss": "images/54/542ad35a0f4fd0077c66b97960faa8df222d5805.png",
+    "sstitle": "images/bb/bb4560129de63d348800c79487b1ef57ba7338e5.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

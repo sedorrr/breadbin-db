@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "57d81f239c22694c417b2b28812e05364cd50dc5",
+  "md5": "bb3b15f84575f411156209ebb525a5f2",
+  "crc32": "6265df9a",
+  "size": 3577,
+  "format": "PRG",
+  "files": [
+    "TenTen (2009)(Denial).prg"
+  ],
+  "title": "TenTen",
+  "year": "2009",
+  "publisher": "Denial",
+  "developer": "Jeffrey Daniels",
+  "genres": [
+    "Puzzle",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Zwei Figuren stehen in zwei nebeneinanderliegenden Labyrinthen, einem blauen und einem roten, und folgen beide denselben Steuerbefehlen. Da die Wände unterschiedlich verlaufen, bleibt die eine oft hängen, während die andere weiterzieht. Ziel ist es, beide gleichzeitig auf ihr jeweiliges Zielfeld zu bringen, bevor der Zeitbalken in der Mitte abgelaufen ist. Nach drei gelösten Aufgaben entstehen neue Labyrinthe, und die Zeit läuft schneller ab.\n\nLäuft auf dem VC20 ohne Speichererweiterung, mit PAL und NTSC, und ist überwiegend in BASIC geschrieben. Gesteuert wird mit dem Joystick, die Labyrinthe werden per Zufall erzeugt. Der Autor hat das Spiel später unter dem Namen „Ten Ten“ weiterentwickelt; eine Fassung 6.0 von 2021 hat neun eigene Stufen und eine Pausenfunktion.\n\nCode: Jeffrey Daniels",
+  "texts": {
+    "de": "Zwei Figuren stehen in zwei nebeneinanderliegenden Labyrinthen, einem blauen und einem roten, und folgen beide denselben Steuerbefehlen. Da die Wände unterschiedlich verlaufen, bleibt die eine oft hängen, während die andere weiterzieht. Ziel ist es, beide gleichzeitig auf ihr jeweiliges Zielfeld zu bringen, bevor der Zeitbalken in der Mitte abgelaufen ist. Nach drei gelösten Aufgaben entstehen neue Labyrinthe, und die Zeit läuft schneller ab.\n\nLäuft auf dem VC20 ohne Speichererweiterung, mit PAL und NTSC, und ist überwiegend in BASIC geschrieben. Gesteuert wird mit dem Joystick, die Labyrinthe werden per Zufall erzeugt. Der Autor hat das Spiel später unter dem Namen „Ten Ten“ weiterentwickelt; eine Fassung 6.0 von 2021 hat neun eigene Stufen und eine Pausenfunktion.\n\nCode: Jeffrey Daniels",
+    "en": "Two figures stand in two mazes side by side, one blue and one red, and both obey the same control input. Because the walls differ, one often gets stuck while the other moves on. The aim is to bring both onto their target squares at the same time before the time bar in the middle runs out. After three solved tasks new mazes are generated and the time runs down faster.\n\nRuns on the unexpanded VIC-20, on PAL and NTSC, and is mostly written in BASIC. Played with a joystick; the mazes are generated at random. The author later developed the game further under the name “Ten Ten”; version 6.0 from 2021 has nine distinct levels and a pause function.\n\nCode: Jeffrey Daniels"
+  },
+  "images": {
+    "ss": "images/41/41f66af61f53b88a6b7799e6d355e666ee2cc80f.png",
+    "sstitle": "images/26/26dfcd9bfb887c7435eb617d80969102f56fed82.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

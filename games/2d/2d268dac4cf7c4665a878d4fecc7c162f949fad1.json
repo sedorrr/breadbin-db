@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2d268dac4cf7c4665a878d4fecc7c162f949fad1",
+  "md5": "360e9dfd7cc2b2d32f3acce9e1887dc9",
+  "crc32": "61095b54",
+  "size": 238004,
+  "format": "TAP",
+  "files": [
+    "Jupiter Defender (1983)(Interceptor)[a].tap"
+  ],
+  "title": "Jupiter Defender",
+  "year": "1983",
+  "publisher": "Interceptor Micros",
+  "developer": "Justin Tolson",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Raumschiff fliegt man von links nach rechts über eine Gebirgslandschaft und schießt Schwärme außerirdischer Flugkörper ab. Mit der Zeit kommen neue Gegnerarten hinzu, und das Spiel läuft weiter, bis alle Schiffe verloren sind. Vorbild ist der Automat Defender.\n\nDas Kassettenspiel läuft ohne Speichererweiterung und ist für PAL-Geräte ausgelegt. Eine Leiste am oberen Rand zeigt die verbliebenen Schiffe und den Punktestand.\n\nCode: Justin Tolson",
+  "texts": {
+    "de": "Mit einem Raumschiff fliegt man von links nach rechts über eine Gebirgslandschaft und schießt Schwärme außerirdischer Flugkörper ab. Mit der Zeit kommen neue Gegnerarten hinzu, und das Spiel läuft weiter, bis alle Schiffe verloren sind. Vorbild ist der Automat Defender.\n\nDas Kassettenspiel läuft ohne Speichererweiterung und ist für PAL-Geräte ausgelegt. Eine Leiste am oberen Rand zeigt die verbliebenen Schiffe und den Punktestand.\n\nCode: Justin Tolson",
+    "en": "You fly a spaceship from left to right over a mountainous landscape, shooting down swarms of alien craft. New types of enemy join in as time goes on, and the game continues until all your ships are lost. It is based on the arcade game Defender.\n\nThe cassette game runs without a memory expansion and is designed for PAL machines. A bar along the top shows the ships remaining and the score.\n\nCode: Justin Tolson"
+  },
+  "images": {
+    "ss": "images/4d/4d1b4dcebd10a35b4be28b374990921555a9fea2.png",
+    "sstitle": "images/1c/1c88a9ec9c24e78c89e1ec43ac15c91d5b90a836.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

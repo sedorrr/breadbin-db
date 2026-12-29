@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0645cce04b1bf3da35d507b08adf6da377670cd0",
+  "md5": "2e551f065c5b7e02d014036ffe9d5226",
+  "crc32": "61efc340",
+  "size": 3407,
+  "format": "PRG",
+  "files": [
+    "Gobang (1982)(Commodore)[3k].prg"
+  ],
+  "title": "Gobang",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Brettspiele",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Fünf in eine Reihe (Gomoku) gegen den Computer. Beide Seiten setzen abwechselnd Steine auf ein großes Spielfeld. Wer zuerst fünf eigene Steine waagerecht, senkrecht oder diagonal in einer Linie hat, gewinnt.\n\nFür den VC20 mit 3 KByte Speichererweiterung, Texte deutsch. Den Cursor bewegt man mit den Funktionstasten (F1 hoch, F7 runter, F3 rechts, F5 links), RETURN setzt den Stein. Mit C zu Beginn überlässt man dem Computer den ersten Zug. Das Spiel ist auch unter dem Titel „Blokit“ verzeichnet.",
+  "texts": {
+    "de": "Fünf in eine Reihe (Gomoku) gegen den Computer. Beide Seiten setzen abwechselnd Steine auf ein großes Spielfeld. Wer zuerst fünf eigene Steine waagerecht, senkrecht oder diagonal in einer Linie hat, gewinnt.\n\nFür den VC20 mit 3 KByte Speichererweiterung, Texte deutsch. Den Cursor bewegt man mit den Funktionstasten (F1 hoch, F7 runter, F3 rechts, F5 links), RETURN setzt den Stein. Mit C zu Beginn überlässt man dem Computer den ersten Zug. Das Spiel ist auch unter dem Titel „Blokit“ verzeichnet.",
+    "en": "Five in a row (gomoku) against the computer. Both sides take turns placing pieces on a large board. The first to get five of their own pieces in a line horizontally, vertically or diagonally wins.\n\nFor the VIC-20 with 3 KB memory expansion, texts in German. The cursor is moved with the function keys (F1 up, F7 down, F3 right, F5 left), and RETURN places a piece. Pressing C at the start gives the computer the first move. The game is also listed under the title “Blokit”."
+  },
+  "images": {
+    "ss": "images/bd/bde1d9401cf628aae07f4505136c3218e464ed00.png",
+    "sstitle": "images/b5/b50aa3cb245f8d69ce715d3cf0b382d2c84b71ee.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

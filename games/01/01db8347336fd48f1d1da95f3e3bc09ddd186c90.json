@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "01db8347336fd48f1d1da95f3e3bc09ddd186c90",
+  "md5": "7ba9e0fdf896a60953ebb4e7c0b606f0",
+  "crc32": "3c169d8e",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Safari (1982)(The Code Works).prg"
+  ],
+  "title": "Safari",
+  "year": "1982",
+  "publisher": "The Code Works",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Schießspiel mit Fadenkreuz in einer Savannenlandschaft. Elefanten, Büffel, Löwen, Tiger und Giraffen ziehen im Hintergrund oder vorn durchs Bild und bringen je nach Art 5 bis 10 Punkte, eine menschliche Figur 15. Eine Runde dauert knapp eine Minute, danach zählt die höchste Punktzahl.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Gesteuert wird mit der Tastatur: Q, W, E, A, D, Z, X und C bewegen das Fadenkreuz in acht Richtungen, S schießt. Zwischen zwei Schüssen vergeht eine kurze Pause.",
+  "texts": {
+    "de": "Ein Schießspiel mit Fadenkreuz in einer Savannenlandschaft. Elefanten, Büffel, Löwen, Tiger und Giraffen ziehen im Hintergrund oder vorn durchs Bild und bringen je nach Art 5 bis 10 Punkte, eine menschliche Figur 15. Eine Runde dauert knapp eine Minute, danach zählt die höchste Punktzahl.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Gesteuert wird mit der Tastatur: Q, W, E, A, D, Z, X und C bewegen das Fadenkreuz in acht Richtungen, S schießt. Zwischen zwei Schüssen vergeht eine kurze Pause.",
+    "en": "A crosshair shooting game set in a savannah landscape. Elephants, buffaloes, lions, tigers and giraffes cross the screen in the background or foreground and score 5 to 10 points depending on the animal, while a human figure scores 15. A round lasts just under a minute, and the highest score is kept.\n\nRuns on an unexpanded VIC-20. Keyboard controls: Q, W, E, A, D, Z, X and C move the crosshair in eight directions, S fires. There is a short delay between shots."
+  },
+  "images": {
+    "ss": "images/c0/c0e6b5d08408f7a304c36e7582ab21f3ee8758bb.png",
+    "sstitle": "images/f4/f48621be55dff3aa1cfd360d37ef12aa54d2f558.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

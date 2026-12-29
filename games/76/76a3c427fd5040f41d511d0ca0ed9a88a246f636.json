@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "76a3c427fd5040f41d511d0ca0ed9a88a246f636",
+  "md5": "bf4f9c2347c75cc7c0f89306b5c7b087",
+  "crc32": "617d904b",
+  "size": 278327,
+  "format": "TAP",
+  "files": [
+    "Valley Bomber (19xx)(Bubble Bus).tap"
+  ],
+  "title": "Valley Bomber",
+  "year": "1981",
+  "publisher": "Nüfekop",
+  "developer": "Scott Elder",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Flugzeuge ziehen in verschiedenen Höhen von beiden Seiten über ein Tal, und der Spieler löst im richtigen Augenblick ihre Bomben aus, um die Ziele am Boden zu treffen. Drei Flugzeugtypen sind unterschiedlich schnell. Eine Runde dauert zwei Minuten. Mit F7 lässt sich die Schwerkraft umschalten, wovon abhängt, ob eine Bombe nur ein Ziel oder mehrere zerstören kann.\n\nKassette für den VC20 ohne Speichererweiterung. Zum Spielen genügt eine einzige Taste oder der Feuerknopf. Das Spiel stammt von Nufekop, wo es auch als „Bomber“ geführt wird, und erschien ebenso bei Bubble Bus.\n\nCode: Scott Elder",
+  "texts": {
+    "de": "Flugzeuge ziehen in verschiedenen Höhen von beiden Seiten über ein Tal, und der Spieler löst im richtigen Augenblick ihre Bomben aus, um die Ziele am Boden zu treffen. Drei Flugzeugtypen sind unterschiedlich schnell. Eine Runde dauert zwei Minuten. Mit F7 lässt sich die Schwerkraft umschalten, wovon abhängt, ob eine Bombe nur ein Ziel oder mehrere zerstören kann.\n\nKassette für den VC20 ohne Speichererweiterung. Zum Spielen genügt eine einzige Taste oder der Feuerknopf. Das Spiel stammt von Nufekop, wo es auch als „Bomber“ geführt wird, und erschien ebenso bei Bubble Bus.\n\nCode: Scott Elder",
+    "en": "Aircraft cross a valley from both sides at different heights, and the player releases their bombs at the right moment to hit the targets on the ground. There are three types of aircraft with different speeds. A round lasts two minutes. F7 toggles gravity, which decides whether one bomb can destroy only one target or several.\n\nCassette for the unexpanded VIC-20. A single key or the fire button is all it takes to play. The game comes from Nufekop, where it is also listed as “Bomber”, and was published by Bubble Bus as well.\n\nCode: Scott Elder"
+  },
+  "images": {
+    "ss": "images/dc/dcf87e0c4dc62f9f2b73db25aec75b8a0ac4e387.png",
+    "sstitle": "images/66/66f63abe44470b8f23dee09c2ad132bec8da8d25.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

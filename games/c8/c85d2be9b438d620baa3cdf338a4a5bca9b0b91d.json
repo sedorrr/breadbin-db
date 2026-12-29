@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "c85d2be9b438d620baa3cdf338a4a5bca9b0b91d",
+  "md5": "95725aaa96ca8085d55399d4fd388817",
+  "crc32": "8b65c0e7",
+  "size": 607130,
+  "format": "TAP",
+  "files": [
+    "Demon Knight (1983)(ASP)[16k].tap"
+  ],
+  "title": "Demon Knight",
+  "year": "1983",
+  "publisher": "ASP Software",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Ein Textadventure, in dem der Dämon Beelzebub gefunden und besiegt und die Tochter des Königs gerettet werden soll. Dazu erkundet man Straßen, Höhlen, eine Burg und einen Palast, sammelt Gegenstände und löst Rätsel. Mit bloßem Schwert ist dem Dämon nicht beizukommen, es braucht Magie.\n\nVC20 mit 16 KByte Speichererweiterung. Befehle werden auf Englisch in zwei Wörtern eingegeben; daneben gibt es QUIT, HELP und INVENTORY. Der Spielstand lässt sich auf Kassette speichern.",
+  "texts": {
+    "de": "Ein Textadventure, in dem der Dämon Beelzebub gefunden und besiegt und die Tochter des Königs gerettet werden soll. Dazu erkundet man Straßen, Höhlen, eine Burg und einen Palast, sammelt Gegenstände und löst Rätsel. Mit bloßem Schwert ist dem Dämon nicht beizukommen, es braucht Magie.\n\nVC20 mit 16 KByte Speichererweiterung. Befehle werden auf Englisch in zwei Wörtern eingegeben; daneben gibt es QUIT, HELP und INVENTORY. Der Spielstand lässt sich auf Kassette speichern.",
+    "en": "A text adventure in which you have to find and defeat the demon Beelzebub and rescue the king's daughter. Along the way you explore roads, caves, a castle and a palace, collect objects and solve puzzles. A sword alone is no match for the demon; magic is needed.\n\nRequires a VIC-20 with 16 KB of memory expansion. Commands are typed in English as two words, in addition to QUIT, HELP and INVENTORY. Your progress can be saved to tape."
+  },
+  "images": {
+    "ss": "images/30/302ccfcbc2cf17462a20838c9a783d3eb4229b7a.png",
+    "sstitle": "images/22/225f3f360768e517e30e7f6c4cb8da801d746476.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

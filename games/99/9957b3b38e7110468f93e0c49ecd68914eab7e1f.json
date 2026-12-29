@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9957b3b38e7110468f93e0c49ecd68914eab7e1f",
+  "md5": "d09c38dd85e53f3aee83bbe164d3807a",
+  "crc32": "9f122010",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Speed Math & Bingo Math (1982)(Commodore)(NTSC)[A000].crt"
+  ],
+  "title": "Speed Math & Bingo Math",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Lernspiel",
+    "Sammlung"
+  ],
+  "players": "1-2",
+  "synopsis": "Zwei Rechenspiele auf einem Modul. In „Speed Math“ fehlt in jeder Gleichung eine Zahl, die eingetippt werden muss, bevor die ablaufenden Punkte bei null sind; nach 30 Aufgaben sind höchstens 300 Punkte möglich. „Bingo Math“ ist für zwei Spieler: Beide suchen die Lösung auf einer Bingotafel, und wer innerhalb von fünf Sekunden zuerst antwortet, darf das Feld markieren. Fünf Felder in einer Reihe gewinnen.\n\nModul für den VC20 ohne Speichererweiterung, ausgelegt auf NTSC, mit englischer Anleitung auf dem Bildschirm. F1 und F3 wählen das Spiel; geübt werden Addition, Subtraktion, Multiplikation und Division oder alles gemischt. Beide Spiele werden mit der Tastatur gespielt, bei „Bingo Math“ teilen sich zwei Spieler die Tasten.",
+  "texts": {
+    "de": "Zwei Rechenspiele auf einem Modul. In „Speed Math“ fehlt in jeder Gleichung eine Zahl, die eingetippt werden muss, bevor die ablaufenden Punkte bei null sind; nach 30 Aufgaben sind höchstens 300 Punkte möglich. „Bingo Math“ ist für zwei Spieler: Beide suchen die Lösung auf einer Bingotafel, und wer innerhalb von fünf Sekunden zuerst antwortet, darf das Feld markieren. Fünf Felder in einer Reihe gewinnen.\n\nModul für den VC20 ohne Speichererweiterung, ausgelegt auf NTSC, mit englischer Anleitung auf dem Bildschirm. F1 und F3 wählen das Spiel; geübt werden Addition, Subtraktion, Multiplikation und Division oder alles gemischt. Beide Spiele werden mit der Tastatur gespielt, bei „Bingo Math“ teilen sich zwei Spieler die Tasten.",
+    "en": "Two arithmetic games on one cartridge. In “Speed Math” each equation has a missing number that must be typed in before the points counting down reach zero; after 30 problems the maximum score is 300 points. “Bingo Math” is for two players: both look for the solution on a bingo board, and whoever answers first within five seconds may mark the square. Five squares in a row win.\n\nCartridge for the unexpanded VIC-20, designed for NTSC, with instructions on the screen. F1 and F3 select the game; addition, subtraction, multiplication and division can be practised separately or mixed. Both games are played on the keyboard, which two players share in “Bingo Math”."
+  },
+  "images": {
+    "ss": "images/0e/0e58e093c3bc69b1848d05036a6b8620dda7c0f3.png",
+    "sstitle": "images/39/39df449d401359ad5dcd15dbaf067ce15d35e50d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

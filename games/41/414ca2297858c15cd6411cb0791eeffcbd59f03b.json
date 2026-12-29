@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "414ca2297858c15cd6411cb0791eeffcbd59f03b",
+  "md5": "454dddf0fec411b7b2a5fbbcaaac1437",
+  "crc32": "85b1750b",
+  "size": 350791,
+  "format": "TAP",
+  "files": [
+    "Gridtrap (1982)(Livewire).tap"
+  ],
+  "title": "Gridtrap",
+  "year": "1982",
+  "publisher": "Livewire",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem Gitterfeld müssen Bomben entschärft werden, indem die Spielfigur über sie läuft, bevor die Zeit abgelaufen ist. Totenköpfe liegen verstreut im Weg, und Stiefel verfolgen die Figur, später bis zu vier. Die zurückgelegte Spur lässt sich nicht erneut betreten; durch Verschieben des Hintergrunds kommt man an Lücken vorbei. Flaggen bringen Zusatzpunkte.\n\nKassettenspiel für den VC20 ohne Speichererweiterung. Gesteuert wird mit den Tasten Komma (hoch), Schrägstrich (runter), Z (links) und C (rechts); X und Punkt verschieben das Feld nach rechts bzw. links. Home Computing Weekly führte 1983 Sumlock als Anbieter.",
+  "texts": {
+    "de": "Auf einem Gitterfeld müssen Bomben entschärft werden, indem die Spielfigur über sie läuft, bevor die Zeit abgelaufen ist. Totenköpfe liegen verstreut im Weg, und Stiefel verfolgen die Figur, später bis zu vier. Die zurückgelegte Spur lässt sich nicht erneut betreten; durch Verschieben des Hintergrunds kommt man an Lücken vorbei. Flaggen bringen Zusatzpunkte.\n\nKassettenspiel für den VC20 ohne Speichererweiterung. Gesteuert wird mit den Tasten Komma (hoch), Schrägstrich (runter), Z (links) und C (rechts); X und Punkt verschieben das Feld nach rechts bzw. links. Home Computing Weekly führte 1983 Sumlock als Anbieter.",
+    "en": "Bombs on a grid have to be defused by moving over them before time runs out. Skulls are scattered in the way and boots chase the player, up to four later on. The trail left behind cannot be crossed again; scrolling the background gets the player past gaps. Flags earn bonus points.\n\nCassette game for the unexpanded VIC-20. The controls are comma (up), slash (down), Z (left) and C (right); X and full stop scroll the field right and left. Home Computing Weekly listed Sumlock as the supplier in 1983."
+  },
+  "images": {
+    "ss": "images/8e/8e39a26177ea1e1c01d647bf9190fcf3bc962333.png",
+    "sstitle": "images/70/70c56c4c8095b8103549a4131ac5c12497a01a2b.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

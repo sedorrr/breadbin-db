@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "cb775df6876a57e79321dda7242297cc8d181495",
+  "md5": "1c76475d49d30b1b0b2ada9cd11ea3a0",
+  "crc32": "a495ac51",
+  "size": 310720,
+  "format": "TAP",
+  "files": [
+    "Cavern Run (1982)(Bubble Bus).tap"
+  ],
+  "title": "Cavern Run",
+  "year": "1982",
+  "publisher": "Bubble Bus",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler steuert sein Fahrzeug durch eine Höhle, die nach oben durchläuft, und muss Wänden und Hindernissen ausweichen. Unterwegs eingesammelte Behälter füllen den Treibstoff auf, der ständig abnimmt. Ein Zusammenstoß oder ein leerer Tank beenden den Flug; gewertet wird die zurückgelegte Strecke in Meilen.\n\nKassette für den VC20 ohne Speichererweiterung. Vor dem Start wählt man mit F1, F3, F5 oder F7 eine von vier Schwierigkeitsstufen, gesteuert wird mit dem Joystick.",
+  "texts": {
+    "de": "Der Spieler steuert sein Fahrzeug durch eine Höhle, die nach oben durchläuft, und muss Wänden und Hindernissen ausweichen. Unterwegs eingesammelte Behälter füllen den Treibstoff auf, der ständig abnimmt. Ein Zusammenstoß oder ein leerer Tank beenden den Flug; gewertet wird die zurückgelegte Strecke in Meilen.\n\nKassette für den VC20 ohne Speichererweiterung. Vor dem Start wählt man mit F1, F3, F5 oder F7 eine von vier Schwierigkeitsstufen, gesteuert wird mit dem Joystick.",
+    "en": "The player steers a craft through a cave that scrolls up the screen and has to avoid walls and obstacles. Canisters collected on the way refill the fuel, which keeps running down. A crash or an empty tank ends the run; the score is the distance covered in miles.\n\nCassette for the unexpanded VIC-20. Before starting, F1, F3, F5 or F7 selects one of four difficulty levels; the game is played with a joystick."
+  },
+  "images": {
+    "ss": "images/5a/5ae1366194a46e8a183f2fc52eea17de0eafc22b.png",
+    "sstitle": "images/e0/e042970bc39213dfbb6f8acfc27095334245c1b1.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

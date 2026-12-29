@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7337c58925eca661d51e3e8c108d21aa543ab1e8",
+  "md5": "4717722321b696167fd2042deb02d934",
+  "crc32": "74248e04",
+  "size": 316513,
+  "format": "TAP",
+  "files": [
+    "Ten Pin Bowls (1981)(VIC-Soft).tap"
+  ],
+  "title": "Ten Pin Bowls",
+  "year": "1981",
+  "publisher": "VIC-Soft",
+  "developer": "Deemar",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Bowling für einen oder zwei Spieler: Die Kugel wandert am Anfang der Bahn auf und ab, und im richtigen Moment lässt man sie auf die zehn Kegel los. Je Durchgang stehen fünf Kugeln bereit; wer mit dreien alles abräumt, erhält 10 Zusatzpunkte. Nach zehn Durchgängen steht das Ergebnis fest.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC geschrieben. Die Leertaste gibt die Kugel frei, drei Stufen bestimmen das Tempo. VIC-Soft saß in Gosnells in Westaustralien.\n\nCode: Deemar",
+  "texts": {
+    "de": "Bowling für einen oder zwei Spieler: Die Kugel wandert am Anfang der Bahn auf und ab, und im richtigen Moment lässt man sie auf die zehn Kegel los. Je Durchgang stehen fünf Kugeln bereit; wer mit dreien alles abräumt, erhält 10 Zusatzpunkte. Nach zehn Durchgängen steht das Ergebnis fest.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC geschrieben. Die Leertaste gibt die Kugel frei, drei Stufen bestimmen das Tempo. VIC-Soft saß in Gosnells in Westaustralien.\n\nCode: Deemar",
+    "en": "Bowling for one or two players: the ball moves up and down at the head of the alley and has to be released at the right moment towards the ten pins. Five balls are available per frame, and clearing everything with three earns 10 bonus points. The result is decided after ten frames.\n\nCassette for the unexpanded VIC-20, written in BASIC. The space bar releases the ball, and three levels set the speed. VIC-Soft was based in Gosnells, Western Australia.\n\nCode: Deemar"
+  },
+  "images": {
+    "ss": "images/63/635bd1a26ad44ea81a33bd63bb4c2e85dfd1ac55.png",
+    "sstitle": "images/b5/b59edf86d1668af93bde2e8eefd8a27b24516a55.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "832ddbf825f7d8ffdd53bc042a3f6cd21681aa1e",
+  "md5": "7a50e5a4e1b12989076e24ce73c32331",
+  "crc32": "5024ecb8",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Monkey Kong (1993)(System Four).d64"
+  ],
+  "title": "Monkey Kong",
+  "year": "1993",
+  "publisher": "Systems-IIII",
+  "developer": "Ghislain de Blois",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Parodie auf Donkey Kong: Die Spielfigur klettert über Leitern zu einem großen Affen hinauf und springt dabei über rollende Fässer. Auf dem zweiten Bild sind acht Nieten im Gerüst zu entfernen, während Gegner auf den Ebenen umherlaufen. Ein Zähler für den Zeitbonus läuft mit, bei 40.000 Punkten gibt es ein Extraleben.\n\nVC20 ohne Speichererweiterung, Laden von Diskette, Steuerung mit dem Joystick (Feuer springt).\n\nCode: Ghislain de Blois",
+  "texts": {
+    "de": "Eine Parodie auf Donkey Kong: Die Spielfigur klettert über Leitern zu einem großen Affen hinauf und springt dabei über rollende Fässer. Auf dem zweiten Bild sind acht Nieten im Gerüst zu entfernen, während Gegner auf den Ebenen umherlaufen. Ein Zähler für den Zeitbonus läuft mit, bei 40.000 Punkten gibt es ein Extraleben.\n\nVC20 ohne Speichererweiterung, Laden von Diskette, Steuerung mit dem Joystick (Feuer springt).\n\nCode: Ghislain de Blois",
+    "en": "A parody of Donkey Kong: the player character climbs ladders towards a huge ape and jumps over rolling barrels on the way. On the second screen eight rivets have to be removed from the girders while enemies wander the platforms. A time bonus counts down, and there is an extra life at 40,000 points.\n\nRuns on the unexpanded VIC-20, loaded from disk, played with a joystick (fire jumps).\n\nCode: Ghislain de Blois"
+  },
+  "images": {
+    "ss": "images/73/73f91b7242640df6c185fc800344eee9d1031034.png",
+    "sstitle": "images/39/39121819820c299b6acbcd94e76f0c9851655862.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

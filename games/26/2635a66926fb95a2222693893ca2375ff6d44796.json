@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2635a66926fb95a2222693893ca2375ff6d44796",
+  "md5": "56c9de07ffedbe544f1b63eccf6952eb",
+  "crc32": "9fd9d6d8",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Paratroopers (1982)(Rabbit)[h].d64"
+  ],
+  "title": "Paratroopers",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "developer": "Nic Dudzik",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Geschütz wehrt der Spieler einen Luftangriff ab und schießt auf Hubschrauber, Fallschirme und Fallschirmjäger. Drei gelandete Soldaten genügen, um einen Panzer zu bemannen. Vor dem Spiel wird eine von vier Geschwindigkeiten gewählt und entschieden, ob die Geschosse lenkbar sein sollen.\n\nDas Spiel läuft ohne Speichererweiterung; die Modulabbilder sind nachträglich angepasste Fassungen. Die Leertaste feuert, die rechte Shift-Taste und eine der Cursortasten bewegen das Geschütz. Ein Joystick geht auch, reagiert laut Spielanleitung aber weniger fein als die Tastatur. RESTORE beginnt ein neues Spiel.\n\nCode: Nic Dudzik",
+  "texts": {
+    "de": "Mit einem Geschütz wehrt der Spieler einen Luftangriff ab und schießt auf Hubschrauber, Fallschirme und Fallschirmjäger. Drei gelandete Soldaten genügen, um einen Panzer zu bemannen. Vor dem Spiel wird eine von vier Geschwindigkeiten gewählt und entschieden, ob die Geschosse lenkbar sein sollen.\n\nDas Spiel läuft ohne Speichererweiterung; die Modulabbilder sind nachträglich angepasste Fassungen. Die Leertaste feuert, die rechte Shift-Taste und eine der Cursortasten bewegen das Geschütz. Ein Joystick geht auch, reagiert laut Spielanleitung aber weniger fein als die Tastatur. RESTORE beginnt ein neues Spiel.\n\nCode: Nic Dudzik",
+    "en": "Using a gun, the player fends off an air attack, shooting at helicopters, parachutes and paratroopers. Three landed soldiers are enough to man a tank. Before play one of four speeds is chosen, along with whether the bullets are guided.\n\nThe game runs without memory expansion; the cartridge images are later adaptations. The space bar fires, and the right Shift key and one of the cursor keys move the gun. A joystick works too, but according to the in-game instructions it is less sensitive than the keyboard. RESTORE starts a new game.\n\nCode: Nic Dudzik"
+  },
+  "images": {
+    "ss": "images/01/01677b9f4df2aebc322945b421085a144bf1c664.png",
+    "sstitle": "images/9a/9a083cbce023c20ae98867d60f994964655ff856.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

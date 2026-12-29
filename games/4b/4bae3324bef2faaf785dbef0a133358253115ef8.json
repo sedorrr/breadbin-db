@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4bae3324bef2faaf785dbef0a133358253115ef8",
+  "md5": "1ad068e956e5033cecf7e43d165ee324",
+  "crc32": "bd9467c6",
+  "size": 349624,
+  "format": "TAP",
+  "files": [
+    "Rescue from Nufon (1982)(Nufekop).tap"
+  ],
+  "title": "Rescue from Nufon",
+  "year": "1982",
+  "publisher": "Nüfekop",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "In einer Anlage der Außerirdischen auf dem Planeten Nufon werden 30 Gefangene festgehalten. Der Spieler durchsucht fünf Stockwerke Raum für Raum, wechselt mit dem Aufzug die Ebene, wehrt vier Arten von Außerirdischen ab und holt die Gefangenen heraus. Schüsse, Wege und Berührungen kosten Energie, und vor Ablauf der Zeit muss alles erledigt sein, sonst wird der Planet zerstört.\n\nKassette für den VC20 ohne Speichererweiterung, Steuerung über die Tastatur: N, S, W und E für die Himmelsrichtungen, U und D im Aufzug, F zum Schießen, T zum Retten eines Gefangenen.",
+  "texts": {
+    "de": "In einer Anlage der Außerirdischen auf dem Planeten Nufon werden 30 Gefangene festgehalten. Der Spieler durchsucht fünf Stockwerke Raum für Raum, wechselt mit dem Aufzug die Ebene, wehrt vier Arten von Außerirdischen ab und holt die Gefangenen heraus. Schüsse, Wege und Berührungen kosten Energie, und vor Ablauf der Zeit muss alles erledigt sein, sonst wird der Planet zerstört.\n\nKassette für den VC20 ohne Speichererweiterung, Steuerung über die Tastatur: N, S, W und E für die Himmelsrichtungen, U und D im Aufzug, F zum Schießen, T zum Retten eines Gefangenen.",
+    "en": "Thirty prisoners are held in an alien installation on the planet Nufon. The player searches five floors room by room, changes levels by elevator, fends off four kinds of aliens and gets the prisoners out. Shooting, moving and contact cost energy, and everything has to be done before time runs out, or the planet is destroyed.\n\nCassette for the unexpanded VIC-20, played on the keyboard: N, S, W and E for the compass directions, U and D in the elevator, F to fire, T to rescue a prisoner."
+  },
+  "images": {
+    "ss": "images/93/93ad33f233342f0da995aaabce4f986ecffccbc6.png",
+    "sstitle": "images/8c/8c7c665457d2908098e1c10a9bfb93789a77987a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

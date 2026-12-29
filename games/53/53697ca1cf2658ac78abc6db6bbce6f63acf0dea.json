@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "53697ca1cf2658ac78abc6db6bbce6f63acf0dea",
+  "md5": "4734580f00203805aa6c92ba96da70c2",
+  "crc32": "017da454",
+  "size": 774548,
+  "format": "TAP",
+  "files": [
+    "Wizard and the Princess, The (1982)(Melbourne House).tap"
+  ],
+  "title": "The Wizard and the Princess",
+  "year": "1982",
+  "publisher": "Melbourne House",
+  "developer": "Clifford Ramshaw",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Ein böser Zauberer hält eine Prinzessin in seiner Burg gefangen, und der Spieler macht sich auf, sie zu befreien. Das Abenteuer mit Geschicklichkeitsprüfungen ist in fünf Teile gegliedert: Der Weg führt zur Burg, an Ungeheuern und einem Labyrinth vorbei, und mit der befreiten Prinzessin wieder hinaus.\n\nVC20 ohne Speichererweiterung, Kassette. Die fünf Teile werden nacheinander nachgeladen (jeweils Shift und Run/Stop), die Spieltexte sind englisch. Das Spiel erschien später auch für die 264er-Reihe von Commodore.\n\nCode: Clifford Ramshaw",
+  "texts": {
+    "de": "Ein böser Zauberer hält eine Prinzessin in seiner Burg gefangen, und der Spieler macht sich auf, sie zu befreien. Das Abenteuer mit Geschicklichkeitsprüfungen ist in fünf Teile gegliedert: Der Weg führt zur Burg, an Ungeheuern und einem Labyrinth vorbei, und mit der befreiten Prinzessin wieder hinaus.\n\nVC20 ohne Speichererweiterung, Kassette. Die fünf Teile werden nacheinander nachgeladen (jeweils Shift und Run/Stop), die Spieltexte sind englisch. Das Spiel erschien später auch für die 264er-Reihe von Commodore.\n\nCode: Clifford Ramshaw",
+    "en": "An evil wizard holds a princess captive in his castle, and the player sets out to free her. The adventure with action tests is split into five parts: the way leads to the castle, past monsters and through a labyrinth, and back out again with the rescued princess.\n\nRuns on the unexpanded VIC-20, from cassette. The five parts are loaded one after another (Shift and Run/Stop each time); the game text is in English. The game later also appeared for Commodore's 264 series.\n\nCode: Clifford Ramshaw"
+  },
+  "images": {
+    "ss": "images/72/72f8a2346e783da825ab548bcbf73bcb8b5aa7d3.png",
+    "sstitle": "images/72/72f8a2346e783da825ab548bcbf73bcb8b5aa7d3.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

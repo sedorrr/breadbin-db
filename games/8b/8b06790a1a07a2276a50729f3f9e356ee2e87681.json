@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8b06790a1a07a2276a50729f3f9e356ee2e87681",
+  "md5": "e300f2ef04a0a7f018ead68cea647dbc",
+  "crc32": "3ec88da0",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "City Bomber (1982)(Creative).prg"
+  ],
+  "title": "City Bomber",
+  "year": "1982",
+  "publisher": "Creative Software",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein Flugzeug überquert eine Stadt und sinkt mit jedem Überflug eine Stufe tiefer. Mit Bomben trägt man die Hochhäuser ab, um eine Landebahn freizuräumen, bevor das Flugzeug gegen eines prallt. Nach geglückter Landung gibt es Bonuspunkte und das nächste Bild.\n\nFür den VC20 ohne Speichererweiterung. Die Leertaste wirft eine Bombe. Das Spiel erschien bei Creative Software in Lizenz von Vic-Soft, auf Kassette zusammen mit „Minefield“.",
+  "texts": {
+    "de": "Ein Flugzeug überquert eine Stadt und sinkt mit jedem Überflug eine Stufe tiefer. Mit Bomben trägt man die Hochhäuser ab, um eine Landebahn freizuräumen, bevor das Flugzeug gegen eines prallt. Nach geglückter Landung gibt es Bonuspunkte und das nächste Bild.\n\nFür den VC20 ohne Speichererweiterung. Die Leertaste wirft eine Bombe. Das Spiel erschien bei Creative Software in Lizenz von Vic-Soft, auf Kassette zusammen mit „Minefield“.",
+    "en": "An aeroplane crosses a city and sinks one step lower with every pass. Bombs are used to take down the tower blocks and clear a runway before the plane hits one of them. A successful landing earns bonus points and leads to the next screen.\n\nFor the unexpanded VIC-20. The space bar drops a bomb. The game was released by Creative Software under licence from Vic-Soft, on cassette together with „Minefield“."
+  },
+  "images": {
+    "ss": "images/81/81bf3e0a0d240019a1c7223de145588c2db7d09f.png",
+    "sstitle": "images/2c/2cdaa4a1dce3533dea7748f07d1d2fe09e0a6bd6.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

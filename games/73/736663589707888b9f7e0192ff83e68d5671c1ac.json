@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "736663589707888b9f7e0192ff83e68d5671c1ac",
+  "md5": "054bc40728d883bcc70a3ff81d3459b1",
+  "crc32": "bd2bc202",
+  "size": 11765,
+  "format": "PRG",
+  "files": [
+    "vic-20-2085.prg"
+  ],
+  "title": "2085",
+  "year": "2026",
+  "publisher": "ZeroPage Studios",
+  "developer": "MilaSoft",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Ein Arena-Shooter nach Art von „Robotron: 2084“. Maschinen drängen von allen Seiten heran, der Spieler schießt in acht Richtungen und sammelt nebenbei verstreute Familienmitglieder ein. Aufeinanderfolgende Rettungen bringen mehr Punkte, ein verlorenes Leben setzt die Kette zurück. Die Gegner verhalten sich verschieden: Einige verwandeln die Menschen, andere bauen neue Gegner, und die Hulks sind unzerstörbar.\n\nProgramm für den VC20 mit 16-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit zwei Tastenfeldern, eines zum Laufen und eines zum Schießen.",
+  "texts": {
+    "de": "Ein Arena-Shooter nach Art von „Robotron: 2084“. Maschinen drängen von allen Seiten heran, der Spieler schießt in acht Richtungen und sammelt nebenbei verstreute Familienmitglieder ein. Aufeinanderfolgende Rettungen bringen mehr Punkte, ein verlorenes Leben setzt die Kette zurück. Die Gegner verhalten sich verschieden: Einige verwandeln die Menschen, andere bauen neue Gegner, und die Hulks sind unzerstörbar.\n\nProgramm für den VC20 mit 16-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit zwei Tastenfeldern, eines zum Laufen und eines zum Schießen.",
+    "en": "An arena shooter in the manner of “Robotron: 2084”. Machines close in from all sides while the player fires in eight directions and picks up scattered family members. Consecutive rescues score more, and losing a life resets the chain. The enemies behave differently: some transform the humans, others build new enemies, and the Hulks cannot be destroyed.\n\nProgram for the VIC-20 with 16 KB expansion. Played with a joystick or with two groups of keys, one for moving and one for firing."
+  },
+  "images": {
+    "ss": "images/01/0147bfba79c176fc09234fb8b2e808127e37ecc6.png",
+    "sstitle": "images/da/dad8e84fd498fd88eab102b0aff3a8737c17958b.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

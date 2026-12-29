@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "9b68960b7eabdf3faa4c3b82b5255eebb7e4ea77",
+  "md5": "efe50b2b8c3b6f87695a7cefcab9a916",
+  "crc32": "6165cb0a",
+  "size": 204574,
+  "format": "TAP",
+  "files": [
+    "Dragons and Treasure (1982)(CommData).tap"
+  ],
+  "title": "Dragons and Treasure",
+  "year": "1982",
+  "publisher": "Comm*Data Computer House",
+  "developer": "B & D Houck",
+  "genres": [
+    "Action / Labyrinth",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "In einem zufällig erzeugten Höhlengewirr sucht ein Krieger nach Schätzen und muss sich gegen Drachen wehren, die ihn durch die Gänge verfolgen. Mit dem Schwert lassen sie sich von der Seite treffen. Die zu Beginn gewählte Stufe legt fest, wie viele Treffer ein Drache aushält.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC geschrieben. Nach Eingabe der Stufe wird mit dem Joystick gelaufen, der Feuerknopf führt den Schwerthieb aus. Nach dem Spielende startet ein Tastendruck neu.\n\nCode: B & D Houck",
+  "texts": {
+    "de": "In einem zufällig erzeugten Höhlengewirr sucht ein Krieger nach Schätzen und muss sich gegen Drachen wehren, die ihn durch die Gänge verfolgen. Mit dem Schwert lassen sie sich von der Seite treffen. Die zu Beginn gewählte Stufe legt fest, wie viele Treffer ein Drache aushält.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC geschrieben. Nach Eingabe der Stufe wird mit dem Joystick gelaufen, der Feuerknopf führt den Schwerthieb aus. Nach dem Spielende startet ein Tastendruck neu.\n\nCode: B & D Houck",
+    "en": "In a randomly generated maze of caverns a warrior hunts for treasure and has to fend off dragons that chase him through the passages. They can be struck with the sword from the side. The level chosen at the start sets how many hits a dragon can take.\n\nCassette for the unexpanded VIC-20, written in BASIC. After entering the level, move with a joystick and strike with the fire button. After the game is over a key press restarts it.\n\nCode: B & D Houck"
+  },
+  "images": {
+    "ss": "images/f7/f7a77e5485b59f3cbe632ae09f7e74fca9a47f88.png",
+    "sstitle": "images/42/420ef9d5b9871849a3ffb5ffd98ecd45fd660d51.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

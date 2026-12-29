@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "39b79e0d40ef39813f407d8da3ba69b736625775",
+  "md5": "7213fa641ab3bd5dccbde12bf9fbd9bc",
+  "crc32": "0d312a18",
+  "size": 678527,
+  "format": "TAP",
+  "files": [
+    "Salmon Run (1983)(Synapse).tap"
+  ],
+  "title": "Salmon Run",
+  "year": "1983",
+  "publisher": "Showcase Software",
+  "developer": "David Barbour",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Lachs Sam schwimmt flussaufwärts zu seiner Partnerin. Der Fluss wird von oben gezeigt und zieht senkrecht vorbei; Sam weicht Ufern und Felsen aus und überspringt Stromschnellen. Bären, Fischer und Möwen haben es auf ihn abgesehen, doch er kann unter Wasser abtauchen. Am Ziel wartet Samantha, danach folgt ein schwierigerer Abschnitt.\n\nDie Bandfassung läuft ohne Speichererweiterung, eine verbreitete Programmdatei braucht 3 KByte; PAL und NTSC. Umsetzung des 1982 über das Atari Program Exchange erschienenen Atari-Spiels von Bill Williams; Synapse brachte die VC20-Fassung unter dem Label Showcase Software heraus.\n\nCode: David Barbour · Originalspiel: Bill Williams",
+  "texts": {
+    "de": "Der Lachs Sam schwimmt flussaufwärts zu seiner Partnerin. Der Fluss wird von oben gezeigt und zieht senkrecht vorbei; Sam weicht Ufern und Felsen aus und überspringt Stromschnellen. Bären, Fischer und Möwen haben es auf ihn abgesehen, doch er kann unter Wasser abtauchen. Am Ziel wartet Samantha, danach folgt ein schwierigerer Abschnitt.\n\nDie Bandfassung läuft ohne Speichererweiterung, eine verbreitete Programmdatei braucht 3 KByte; PAL und NTSC. Umsetzung des 1982 über das Atari Program Exchange erschienenen Atari-Spiels von Bill Williams; Synapse brachte die VC20-Fassung unter dem Label Showcase Software heraus.\n\nCode: David Barbour · Originalspiel: Bill Williams",
+    "en": "Sam the salmon swims upriver to reach his mate. The river is seen from above and scrolls vertically; Sam avoids the banks and rocks and leaps over rapids. Bears, fishermen and seagulls are after him, but he can dive underwater. Samantha waits at the end, after which a harder stretch follows.\n\nThe tape version runs without a memory expansion, while a program file in circulation needs 3 KB; PAL and NTSC. A conversion of Bill Williams's Atari game, released in 1982 through the Atari Program Exchange; Synapse published the VIC-20 version under the Showcase Software label.\n\nCode: David Barbour · Original game: Bill Williams"
+  },
+  "images": {
+    "ss": "images/9a/9a63c6ab695b064839386f54cb098b1b7b8bc077.png",
+    "sstitle": "images/78/78552bf412028b184b1259d60fda94900de53a64.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

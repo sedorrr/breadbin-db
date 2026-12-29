@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2d2ae32a1ed2a2e228bcf851f0dd3e9c13eccae7",
+  "md5": "6489bc7e0fabc0864e634b6f7d86d8d0",
+  "crc32": "ca320164",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "pitfall2-vic20-1.5.d64"
+  ],
+  "title": "Pitfall II: Lost Caverns",
+  "year": "2026",
+  "publisher": "gekka",
+  "developer": "gekka",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Activision-Spiels von David Crane (1984). Pitfall Harry sucht unter der Erde nach seiner Nichte Rhonda, dem Tier Quickclaw und dem Raj-Diamanten. Der Weg führt über Leitern, durch Wasser und an Ballons durch ein großes Höhlensystem mit Fledermäusen, Skorpionen und Aalen. Ein Zusammenstoß kostet kein Leben, sondern setzt Harry an den letzten Rettungspunkt zurück. Enthalten ist auch das zweite Level der Atari-5200-Fassung.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick oder der Tastatur.",
+  "texts": {
+    "de": "Eine Umsetzung des Activision-Spiels von David Crane (1984). Pitfall Harry sucht unter der Erde nach seiner Nichte Rhonda, dem Tier Quickclaw und dem Raj-Diamanten. Der Weg führt über Leitern, durch Wasser und an Ballons durch ein großes Höhlensystem mit Fledermäusen, Skorpionen und Aalen. Ein Zusammenstoß kostet kein Leben, sondern setzt Harry an den letzten Rettungspunkt zurück. Enthalten ist auch das zweite Level der Atari-5200-Fassung.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick oder der Tastatur.",
+    "en": "A conversion of the Activision game by David Crane (1984). Pitfall Harry searches underground for his niece Rhonda, the animal Quickclaw and the Raj diamond. The way leads over ladders, through water and by balloon through a large cave system with bats, scorpions and eels. A collision does not cost a life but takes Harry back to the last healing point. The second level of the Atari 5200 version is included.\n\nDisk for the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines. Played with a joystick or the keyboard."
+  },
+  "images": {
+    "ss": "images/55/55c981da8d395e7e4c1c3b9ad9dd81bab1459f99.png",
+    "sstitle": "images/ca/ca581d5d3b89616cbbe2d42588c8ac1ecff70c59.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

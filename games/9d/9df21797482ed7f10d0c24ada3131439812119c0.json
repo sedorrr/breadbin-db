@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9df21797482ed7f10d0c24ada3131439812119c0",
+  "md5": "6c26618f9d9425b584b35342cabbabde",
+  "crc32": "86692a79",
+  "size": 3180,
+  "format": "PRG",
+  "files": [
+    "Skymath (1981)(UMI)[8k].prg"
+  ],
+  "title": "Sky Math",
+  "year": "1981",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "D. Ballinger",
+  "genres": [
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Ein Rechenprogramm für Dezimalzahlen: Zwei Geschütze auf einer Gebirgskette schießen in den Nachthimmel, wo sich aus den Treffern eine Additions- oder Subtraktionsaufgabe mit zwei Nachkommastellen zusammensetzt. Der Spieler trägt das Ergebnis wie beim schriftlichen Rechnen von rechts nach links Stelle für Stelle ein, samt Dezimalpunkt. Bei einem Fehler erscheint ein Flugobjekt und löscht die bereits gesetzten Ziffern wieder.\n\nIn BASIC für den VC20 mit 3 oder 8 KByte Speichererweiterung. A wählt die Addition, S die Subtraktion; die Antwort wird über die Zifferntasten eingegeben, Return führt zurück zur Auswahl.",
+  "texts": {
+    "de": "Ein Rechenprogramm für Dezimalzahlen: Zwei Geschütze auf einer Gebirgskette schießen in den Nachthimmel, wo sich aus den Treffern eine Additions- oder Subtraktionsaufgabe mit zwei Nachkommastellen zusammensetzt. Der Spieler trägt das Ergebnis wie beim schriftlichen Rechnen von rechts nach links Stelle für Stelle ein, samt Dezimalpunkt. Bei einem Fehler erscheint ein Flugobjekt und löscht die bereits gesetzten Ziffern wieder.\n\nIn BASIC für den VC20 mit 3 oder 8 KByte Speichererweiterung. A wählt die Addition, S die Subtraktion; die Antwort wird über die Zifferntasten eingegeben, Return führt zurück zur Auswahl.",
+    "en": "An arithmetic program for decimal numbers: two guns on a mountain range fire into the night sky, where the hits build up an addition or subtraction problem with two decimal places. The player enters the result digit by digit from right to left, as in written arithmetic, including the decimal point. After a mistake a flying object appears and wipes out the digits already placed.\n\nWritten in BASIC for the VIC-20 with 3 or 8 KB memory expansion. A selects addition and S subtraction; the answer is typed with the number keys, and Return leads back to the selection."
+  },
+  "images": {
+    "ss": "images/d1/d152b63e82f89d312f833c2965aeb99eb1f0458f.png",
+    "sstitle": "images/87/877ab9e78eec4341ba670111d3c87c735b1eb15a.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

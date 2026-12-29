@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "0694654c759db18fb2716f4d1ff87f8412875bac",
+  "md5": "e863b4365b6102d87f84440b245431e5",
+  "crc32": "4c7e8ec9",
+  "size": 2387,
+  "format": "PRG",
+  "files": [
+    "Mini Kong (1983)(Anirog)[multipart].prg"
+  ],
+  "title": "Mini Kong",
+  "year": "1983",
+  "publisher": "Anirog",
+  "developer": "Darrell Etherington",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Gorilla Gus hat eine junge Frau an die Spitze seines Baus verschleppt. Als Zimmermann Mario klettert man über Leitern und einen Aufzug nach oben, springt über die rollenden Fässer und sammelt für Zusatzpunkte die verlorenen Handtaschen ein. Ein Bonuszähler läuft dabei rückwärts; erreicht er null, kostet das ein Leben, und alle 10.000 Punkte gibt es ein neues.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick (Feuer springt) oder mit den Tasten P, Punkt, L und Semikolon sowie Shift zum Springen. Die kleinere Ausgabe von Anirogs Donkey-Kong-Variante hat nur ein Bild, das nach dem Erreichen der Spitze schwieriger neu beginnt.\n\nCode: Darrell Etherington",
+  "texts": {
+    "de": "Der Gorilla Gus hat eine junge Frau an die Spitze seines Baus verschleppt. Als Zimmermann Mario klettert man über Leitern und einen Aufzug nach oben, springt über die rollenden Fässer und sammelt für Zusatzpunkte die verlorenen Handtaschen ein. Ein Bonuszähler läuft dabei rückwärts; erreicht er null, kostet das ein Leben, und alle 10.000 Punkte gibt es ein neues.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick (Feuer springt) oder mit den Tasten P, Punkt, L und Semikolon sowie Shift zum Springen. Die kleinere Ausgabe von Anirogs Donkey-Kong-Variante hat nur ein Bild, das nach dem Erreichen der Spitze schwieriger neu beginnt.\n\nCode: Darrell Etherington",
+    "en": "Gus the gorilla has carried a maiden off to the top of his lair. As Mario the carpenter the player climbs ladders and rides a lift upwards, jumps over the rolling barrels and collects dropped handbags for bonus points. A bonus counter runs down meanwhile; if it reaches zero a life is lost, and every 10,000 points earn an extra one.\n\nRuns on the unexpanded VIC-20. Played with a joystick (fire jumps) or with the keys P, full stop, L and semicolon plus Shift to jump. This smaller version of Anirog's Donkey Kong variant has a single screen, which restarts at a higher difficulty once the top is reached.\n\nCode: Darrell Etherington"
+  },
+  "images": {
+    "ss": "images/8d/8da6c47bf807435f116d5db39f7938e12aa87694.png",
+    "sstitle": "images/0b/0bdbdd33e545d7de434d8ede363066e6b6d3bb42.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "1ca5bc2048efcca4fb104cd789365bcb3fe13755",
+  "md5": "1c404b9b4caccae9d2cae36f348052e9",
+  "crc32": "f34199b9",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Jelly Monsters v2 (1981)(Commodore)[f][A000].crt"
+  ],
+  "title": "Jelly Monsters",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "HAL Laboratory",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Labyrinthspiel nach dem Vorbild von „Pac-Man“: Man frisst alle Punkte in den Gängen und weicht dabei den Geistern aus. Die großen Kraftpillen in den Ecken drehen den Spieß für kurze Zeit um, dann lassen sich die Verfolger selbst fressen.\n\nSteckmodul (VIC-1905, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gespielt wird mit Joystick oder Tastatur, gestartet mit F1 und danach P; beim Start lässt sich das Bild mit den Cursortasten zentrieren. HAL Laboratory entwickelte das Spiel als „Pac-Man“-Umsetzung für Commodore Japan, außerhalb Japans erschien es unter dem Namen „Jelly Monsters“.",
+  "texts": {
+    "de": "Ein Labyrinthspiel nach dem Vorbild von „Pac-Man“: Man frisst alle Punkte in den Gängen und weicht dabei den Geistern aus. Die großen Kraftpillen in den Ecken drehen den Spieß für kurze Zeit um, dann lassen sich die Verfolger selbst fressen.\n\nSteckmodul (VIC-1905, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gespielt wird mit Joystick oder Tastatur, gestartet mit F1 und danach P; beim Start lässt sich das Bild mit den Cursortasten zentrieren. HAL Laboratory entwickelte das Spiel als „Pac-Man“-Umsetzung für Commodore Japan, außerhalb Japans erschien es unter dem Namen „Jelly Monsters“.",
+    "en": "A maze game modelled on “Pac-Man”: the player eats all the dots in the corridors while avoiding the ghosts. The large power pills in the corners turn the tables for a short time, letting the player eat the pursuers.\n\nCartridge (VIC-1905, 8 KB) for the unexpanded VIC-20, runs on PAL and NTSC. Played with joystick or keyboard and started with F1 and then P; the cursor keys centre the picture at startup. HAL Laboratory developed the game as a “Pac-Man” conversion for Commodore Japan; outside Japan it was released as “Jelly Monsters”."
+  },
+  "images": {
+    "ss": "images/fe/fe2847a76241f2a2ace89bf542098975bf0a65b4.png",
+    "sstitle": "images/ca/ca0dbd2a0a0135997cdca4e2db8e2e88cb398e6a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

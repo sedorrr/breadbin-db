@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "74807056acbcb2315b216385897d27236d0c2bc3",
+  "md5": "648de667ae480c0d66802e94788ed478",
+  "crc32": "ee6d810b",
+  "size": 736294,
+  "format": "TAP",
+  "files": [
+    "Weetabix vs The Titchies, The (1984)(Romik)[8k].tap"
+  ],
+  "title": "Weetabix Versus the Titchies",
+  "year": "1984",
+  "publisher": "Romik Software",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Die Titchies greifen die Weetabix an, und Dunk aus ihren Reihen hält dagegen. Er sammelt am unteren Bildschirmrand Raketen auf und schleudert sie den Angreifern entgegen, die in Formation herabstoßen und Blitze abwerfen. Ein Schutzschild fängt Treffer ab, doch Laufen, Werfen und Abschirmen kosten Energie. Jede abgeräumte Welle bringt eine schnellere, deren Gegner mehr Punkte zählen.\n\nRomik produzierte das Kassettenspiel als Werbespiel für die Frühstücksflocken-Marke Weetabix. Es braucht eine Speichererweiterung mit 8 KByte und ist für PAL-Geräte ausgelegt. Mit dem Joystick läuft Dunk nach links und rechts, Feuer wirft eine Rakete, nach oben drücken schaltet den Schild ein. Die Tasten 1 bis 5 wählen die Anfangsstufe. Fassungen gab es unter anderem auch für ZX Spectrum, C64 und BBC Micro.",
+  "texts": {
+    "de": "Die Titchies greifen die Weetabix an, und Dunk aus ihren Reihen hält dagegen. Er sammelt am unteren Bildschirmrand Raketen auf und schleudert sie den Angreifern entgegen, die in Formation herabstoßen und Blitze abwerfen. Ein Schutzschild fängt Treffer ab, doch Laufen, Werfen und Abschirmen kosten Energie. Jede abgeräumte Welle bringt eine schnellere, deren Gegner mehr Punkte zählen.\n\nRomik produzierte das Kassettenspiel als Werbespiel für die Frühstücksflocken-Marke Weetabix. Es braucht eine Speichererweiterung mit 8 KByte und ist für PAL-Geräte ausgelegt. Mit dem Joystick läuft Dunk nach links und rechts, Feuer wirft eine Rakete, nach oben drücken schaltet den Schild ein. Die Tasten 1 bis 5 wählen die Anfangsstufe. Fassungen gab es unter anderem auch für ZX Spectrum, C64 und BBC Micro.",
+    "en": "The Titchies are attacking the Weetabix, and Dunk, one of their number, fights back. He picks up rockets at the bottom of the screen and hurls them at the attackers, which swoop down in formation and drop lightning bolts. A shield absorbs hits, but running, throwing and shielding all use up energy. Each wave cleared brings a faster one whose enemies are worth more points.\n\nRomik produced the cassette game as a promotional title for the breakfast cereal brand Weetabix. It needs an 8 KB memory expansion and is designed for PAL machines. The joystick moves Dunk left and right, fire throws a rocket, and pushing up switches on the shield. Keys 1 to 5 select the starting level. Versions also appeared for the ZX Spectrum, C64 and BBC Micro, among others."
+  },
+  "images": {
+    "ss": "images/26/26d9b7c890a3a28620e5b822b8b3faf410409b55.png",
+    "sstitle": "images/0e/0e1b4ca09fae1b3c15e6f21790971cecd0ffa026.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

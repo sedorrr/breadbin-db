@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "abba239a1b555aa8586c62cd942b301b03259a86",
+  "md5": "70050726e3f8422b63feada4a49a69d6",
+  "crc32": "e3902433",
+  "size": 4098,
+  "format": "CRT",
+  "files": [
+    "Demon Attack (1983)(Imagic)(PAL)[A000].crt"
+  ],
+  "title": "Demon Attack",
+  "year": "1983",
+  "publisher": "Imagic",
+  "developer": "Bruce Pedersen",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "synopsis": "Am unteren Bildrand steht eine Laserkanone, über ihr erscheinen geflügelte Dämonen, die umherflattern und Schüsse herabregnen lassen. Welle für Welle werden die Angreifer schwieriger. In späteren Wellen teilen sich getroffene Dämonen in zwei kleinere, die einzeln erledigt werden müssen.\n\nUmsetzung des Atari-2600-Spiels von Rob Fulop, erschienen als Modul. Läuft ohne Speichererweiterung und wird mit dem Joystick gesteuert. Es gibt Fassungen für PAL und NTSC.\n\nCode: Bruce Pedersen",
+  "texts": {
+    "de": "Am unteren Bildrand steht eine Laserkanone, über ihr erscheinen geflügelte Dämonen, die umherflattern und Schüsse herabregnen lassen. Welle für Welle werden die Angreifer schwieriger. In späteren Wellen teilen sich getroffene Dämonen in zwei kleinere, die einzeln erledigt werden müssen.\n\nUmsetzung des Atari-2600-Spiels von Rob Fulop, erschienen als Modul. Läuft ohne Speichererweiterung und wird mit dem Joystick gesteuert. Es gibt Fassungen für PAL und NTSC.\n\nCode: Bruce Pedersen",
+    "en": "A laser cannon stands at the bottom of the screen while winged demons appear above it, fluttering about and raining down shots. The attackers get harder wave by wave. In later waves a demon that is hit splits into two smaller ones, which have to be dealt with separately.\n\nA conversion of Rob Fulop's Atari 2600 game, released on cartridge. It runs without a memory expansion and is played with a joystick. There are versions for PAL and NTSC.\n\nCode: Bruce Pedersen"
+  },
+  "images": {
+    "ss": "images/71/712eba4bc6f26f6ac791751f7cd5b2668f9c606d.png",
+    "sstitle": "images/09/097fdf5b64debd574ae5b3f050e390075eb56b44.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

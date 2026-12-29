@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "dcc95207b522102bd737085095c78d806ff145de",
+  "md5": "dc802081ebd573e542afa605f8b6f2b8",
+  "crc32": "38720c6f",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "xmas 1984 v20.d64"
+  ],
+  "title": "Xmas 1984",
+  "year": "2026",
+  "publisher": "Victragic",
+  "developer": "Victragic",
+  "genres": [
+    "Sammlung"
+  ],
+  "players": "1",
+  "synopsis": "Eine Weihnachtsdiskette mit vier Teilen: „Xmas 1984“ erzählt eine Geschichte, „Octopus“ ist ein animiertes Spielzeug, „Club Noel“ eine kleine Simulation mit Zwischenrufen im Klub. Ein Geschicklichkeitsspiel ist „Icicle Works“ nach dem Plus/4-Titel von 1985: Darin gräbt sich der Weihnachtsmann durch Schnee und sammelt Geschenkteile ein.\n\nFür den VC20 mit 35-KByte-Erweiterung und Laufwerk. Im Menü wählen die Tasten 1 bis 4 den Teil, F1 stellt PAL oder NTSC und F3 das Ladetempo ein.",
+  "texts": {
+    "de": "Eine Weihnachtsdiskette mit vier Teilen: „Xmas 1984“ erzählt eine Geschichte, „Octopus“ ist ein animiertes Spielzeug, „Club Noel“ eine kleine Simulation mit Zwischenrufen im Klub. Ein Geschicklichkeitsspiel ist „Icicle Works“ nach dem Plus/4-Titel von 1985: Darin gräbt sich der Weihnachtsmann durch Schnee und sammelt Geschenkteile ein.\n\nFür den VC20 mit 35-KByte-Erweiterung und Laufwerk. Im Menü wählen die Tasten 1 bis 4 den Teil, F1 stellt PAL oder NTSC und F3 das Ladetempo ein.",
+    "en": "A Christmas disk in four parts: “Xmas 1984” tells a story, “Octopus” is an animated toy and “Club Noel” a small simulation about heckling in a club. “Icicle Works” is an action game based on the 1985 Plus/4 title, in which Santa Claus digs through snow and collects parts of presents.\n\nFor the VIC-20 with 35 KB expansion and disk drive. In the menu the keys 1 to 4 pick a part, F1 selects PAL or NTSC and F3 the loading speed."
+  },
+  "images": {
+    "ss": "images/4b/4bf7ad85f8c0c207edfce0c2994e4023110fe186.png",
+    "sstitle": "images/fa/fab065e2fc2aef741eb899954109bbaf184fe678.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

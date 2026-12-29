@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "124a6fd689a36b488e34656bcab69861d65bcb67",
+  "md5": "aed45aaa33f4d01eed407cda5886183d",
+  "crc32": "eef818c1",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Iowa Jack and the Temple of Gloom VIC 20 +16K.d64"
+  ],
+  "title": "Iowa Jack and the Temple of Gloom",
+  "year": "2026",
+  "publisher": "Ricky Derocher",
+  "developer": "Ricky Derocher",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Südamerika 1936: Der Abenteurer Iowa Jack sucht in einem alten Tempel nach Schätzen. In jedem Raum liegen Fallen, und Schlangen kriechen umher; ein Biss kostet ein Leben. Mit begrenzter Munition kann er sich wehren. Ziel ist die Krone am oberen Rand des Raums.\n\nDiskette für den VC20 mit 16-KByte-Erweiterung, gesteuert mit dem Joystick.",
+  "texts": {
+    "de": "Südamerika 1936: Der Abenteurer Iowa Jack sucht in einem alten Tempel nach Schätzen. In jedem Raum liegen Fallen, und Schlangen kriechen umher; ein Biss kostet ein Leben. Mit begrenzter Munition kann er sich wehren. Ziel ist die Krone am oberen Rand des Raums.\n\nDiskette für den VC20 mit 16-KByte-Erweiterung, gesteuert mit dem Joystick.",
+    "en": "South America, 1936: the adventurer Iowa Jack searches an old temple for treasure. Every room contains traps, and snakes crawl about; a bite costs a life. He can defend himself with limited ammunition. The goal is the crown at the top of the room.\n\nDisk for the VIC-20 with 16 KB expansion, played with a joystick."
+  },
+  "images": {
+    "ss": "images/b5/b536b356544766d1c0e80a0d307fd5d8aad3f649.png",
+    "sstitle": "images/ba/baf96e150b50309ba7017aaba618891660b34f1b.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

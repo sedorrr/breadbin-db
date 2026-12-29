@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e2e73511c1e0d8ee50af9308f61a77eea1de08cd",
+  "md5": "d856ecafe751e20d43d54eb796b6f3a3",
+  "crc32": "d43d2859",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Temple of Apshai, The (1983)(Epyx)[16k].d64"
+  ],
+  "title": "The Temple of Apshai",
+  "year": "1983",
+  "publisher": "Epyx",
+  "developer": "Automated Simulations",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Rollenspiel aus der Reihe „Dunjonquest“: Beim Gastwirt erschafft man eine Figur mit sechs Eigenschaften und feilscht um Waffen und Rüstung. Danach geht es in die Gewölbe des Tempels, wo Monster, Fallen, Geheimtüren und Schätze warten. Gegner handeln auch dann, wenn man selbst nichts tut, und Erschöpfung zwingt zu Pausen. Die Räume sind nummeriert und werden im gedruckten Handbuch beschrieben.\n\nErschien auf Kassette und benötigt 16 KByte Speichererweiterung, läuft mit PAL und NTSC. Der Teil beim Gastwirt und der Teil im Verlies sind getrennte Programme, zwischen denen die Kassette gewendet wird. Die Ladezeit beträgt knapp eine halbe Stunde. Texte auf Englisch.\n\nSpielentwurf: Jon Freeman, Jeff Johnson",
+  "texts": {
+    "de": "Rollenspiel aus der Reihe „Dunjonquest“: Beim Gastwirt erschafft man eine Figur mit sechs Eigenschaften und feilscht um Waffen und Rüstung. Danach geht es in die Gewölbe des Tempels, wo Monster, Fallen, Geheimtüren und Schätze warten. Gegner handeln auch dann, wenn man selbst nichts tut, und Erschöpfung zwingt zu Pausen. Die Räume sind nummeriert und werden im gedruckten Handbuch beschrieben.\n\nErschien auf Kassette und benötigt 16 KByte Speichererweiterung, läuft mit PAL und NTSC. Der Teil beim Gastwirt und der Teil im Verlies sind getrennte Programme, zwischen denen die Kassette gewendet wird. Die Ladezeit beträgt knapp eine halbe Stunde. Texte auf Englisch.\n\nSpielentwurf: Jon Freeman, Jeff Johnson",
+    "en": "Role-playing game from the “Dunjonquest” series: at the innkeeper's the player creates a character with six attributes and haggles over weapons and armour. Then it is down into the vaults of the temple, where monsters, traps, secret doors and treasure await. Enemies act even when the player does nothing, and fatigue makes it necessary to rest. The rooms are numbered and described in the printed manual.\n\nReleased on cassette, needs a 16 KB memory expansion and runs on PAL and NTSC. The innkeeper part and the dungeon part are separate programs, and the tape is turned over between them. Loading takes just under half an hour. Text in English.\n\nGame design: Jon Freeman, Jeff Johnson"
+  },
+  "images": {
+    "ss": "images/1e/1ed8c6386531caa0da742716a96c8fc7796e2bb9.png",
+    "sstitle": "images/42/4286a269511dc2d7be8d1a1aab09722d0483c7e6.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

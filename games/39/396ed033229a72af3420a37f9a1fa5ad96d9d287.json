@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "396ed033229a72af3420a37f9a1fa5ad96d9d287",
+  "md5": "0d590f7e496216b1776c776252f7666a",
+  "crc32": "7ba6bde6",
+  "size": 3094,
+  "format": "PRG",
+  "files": [
+    "Big Bad Wolf (1982)(Rabbit).prg"
+  ],
+  "title": "Big Bad Wolf",
+  "year": "1982",
+  "publisher": "Victory Software",
+  "developer": "Bruce Robinson",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Der große böse Wolf nähert sich dem Haus und will hineinpusten und -klettern. Während seine Entfernung ständig abnimmt, muss der Spieler Türen sichern, die Räume durchsuchen und dem Angreifer eine Falle stellen.\n\nTextabenteuer für den VC20 ohne Speichererweiterung; die Befehle werden auf Englisch über die Tastatur eingegeben. Das Spiel war auch Teil einer Abenteuersammlung von Victory, und eine Ausgabe wird dem britischen Label Rabbit zugeschrieben.\n\nCode: Bruce Robinson",
+  "texts": {
+    "de": "Der große böse Wolf nähert sich dem Haus und will hineinpusten und -klettern. Während seine Entfernung ständig abnimmt, muss der Spieler Türen sichern, die Räume durchsuchen und dem Angreifer eine Falle stellen.\n\nTextabenteuer für den VC20 ohne Speichererweiterung; die Befehle werden auf Englisch über die Tastatur eingegeben. Das Spiel war auch Teil einer Abenteuersammlung von Victory, und eine Ausgabe wird dem britischen Label Rabbit zugeschrieben.\n\nCode: Bruce Robinson",
+    "en": "The big bad wolf is approaching the house, intent on huffing, puffing and climbing his way in. While his distance keeps shrinking, the player has to secure the doors, search the rooms and set a trap for the intruder.\n\nText adventure for the unexpanded VIC-20; commands are typed in English on the keyboard. The game was also part of an adventure collection by Victory, and one release is attributed to the British label Rabbit.\n\nCode: Bruce Robinson"
+  },
+  "images": {
+    "ss": "images/a5/a51c7dc625d3b670749e79b210888835512a7bf7.png",
+    "sstitle": "images/31/31b3df586a299c91eea9886cb093857c558fc45b.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

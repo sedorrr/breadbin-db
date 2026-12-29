@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "bdb9791c05fd9d0232a91dbb820729bd09f9fd8e",
+  "md5": "4353074891ba736f2ebe0cf3a76e8f79",
+  "crc32": "74c9cce0",
+  "size": 10324,
+  "format": "PRG",
+  "files": [
+    "jawbreaker_24k.prg"
+  ],
+  "title": "VICTARI VCS",
+  "year": "2026",
+  "publisher": "booyaa",
+  "developer": "booyaa",
+  "genres": [
+    "Sammlung"
+  ],
+  "players": "1",
+  "synopsis": "Eine Sammlung von zehn Umsetzungen nach Spielen der Atari-VCS-Konsole, aus einem gemeinsamen Menü gestartet: Adventure, Asteroids, Berzerk, Combat, Defender II, Donkey Kong, Jawbreaker, Megamania, Mouse Trap und Space Invaders.\n\nDie Diskette braucht einen VC20 mit 35-KByte-Erweiterung. Die Spiele gibt es auch einzeln: Adventure und Space Invaders für 16 KByte, Donkey Kong für 35 KByte, die übrigen für 24 KByte. Gesteuert wird nur mit dem Joystick; Feuer oder links lange gehalten führt ins Menü zurück.",
+  "texts": {
+    "de": "Eine Sammlung von zehn Umsetzungen nach Spielen der Atari-VCS-Konsole, aus einem gemeinsamen Menü gestartet: Adventure, Asteroids, Berzerk, Combat, Defender II, Donkey Kong, Jawbreaker, Megamania, Mouse Trap und Space Invaders.\n\nDie Diskette braucht einen VC20 mit 35-KByte-Erweiterung. Die Spiele gibt es auch einzeln: Adventure und Space Invaders für 16 KByte, Donkey Kong für 35 KByte, die übrigen für 24 KByte. Gesteuert wird nur mit dem Joystick; Feuer oder links lange gehalten führt ins Menü zurück.",
+    "en": "A collection of ten conversions of games from the Atari VCS console, started from a common menu: Adventure, Asteroids, Berzerk, Combat, Defender II, Donkey Kong, Jawbreaker, Megamania, Mouse Trap and Space Invaders.\n\nThe disk needs a VIC-20 with 35 KB expansion. The games are also available separately: Adventure and Space Invaders for 16 KB, Donkey Kong for 35 KB and the others for 24 KB. Played with the joystick only; holding fire or left returns to the menu."
+  },
+  "images": {
+    "ss": "images/14/1429c276e4cb41d44f6c16e36fe290040202a475.png",
+    "sstitle": "images/65/65eaf5e2a12df94f7106da45424a40f1b876f05b.png"
+  },
+  "platform": "vc20",
+  "model": "24k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

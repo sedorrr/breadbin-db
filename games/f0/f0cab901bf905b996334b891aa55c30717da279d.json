@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f0cab901bf905b996334b891aa55c30717da279d",
+  "md5": "8340dae9cc3ab49fa71570a400833038",
+  "crc32": "a4943895",
+  "size": 146143,
+  "format": "TAP",
+  "files": [
+    "Journey (1982)(Nufekop).tap"
+  ],
+  "title": "Journey",
+  "year": "1982",
+  "publisher": "Nüfekop",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Raumschiff dringt immer tiefer in eine Höhle ein. Der Spieler weicht nach links und rechts den Wänden und Hindernissen aus und sammelt unterwegs Treibstoff ein. Ein Zusammenstoß oder ein leerer Tank beenden den Flug; gewertet wird die erreichte Tiefe.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick. Nach dem Ende startet die Leertaste neu.",
+  "texts": {
+    "de": "Ein Raumschiff dringt immer tiefer in eine Höhle ein. Der Spieler weicht nach links und rechts den Wänden und Hindernissen aus und sammelt unterwegs Treibstoff ein. Ein Zusammenstoß oder ein leerer Tank beenden den Flug; gewertet wird die erreichte Tiefe.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick. Nach dem Ende startet die Leertaste neu.",
+    "en": "A spaceship descends deeper and deeper into a cavern. The player dodges walls and obstacles to the left and right and picks up fuel on the way. A collision or an empty tank ends the flight; the depth reached is the score.\n\nRuns on the unexpanded VIC-20, played with a joystick. After the game ends, the space bar restarts it."
+  },
+  "images": {
+    "ss": "images/17/17d402f9d9482e8e6dc09885f5da22b03b16b8e1.png",
+    "sstitle": "images/48/48c7318c650f8df4c28fb125875e74f26252d3c2.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "73243157264bc2d5fa4b95decdc7fdafaa4a9cee",
+  "md5": "669494059a77e541fd799d3df873c141",
+  "crc32": "7344efe7",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Draw Poker (1981)(Commodore)[a][A000].crt"
+  ],
+  "title": "Draw Poker",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "S. Matsuoka (HAL Laboratory)",
+  "genres": [
+    "Kartenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Videopoker wie am Spielautomaten: Der Spieler setzt Münzen, erhält fünf Karten, hält die gewünschten fest und zieht den Rest neu. Gewertet wird ab einem Paar Buben, der Royal Flush zahlt 500 zu 1. Einen Gewinn kann man auszahlen lassen oder beim Raten auf hohe oder niedrige Karte verdoppeln.\n\n8-KByte-Steckmodul (VIC-1908) für den VC20 ohne Speichererweiterung. F1 startet, B setzt, C löscht den Einsatz, RETURN gibt die Karten, die Tasten 1 bis 5 halten Karten fest, D verdoppelt, H und L stehen für hoch und niedrig. Laut Spiel kann auch der Joystick benutzt werden. Die Listen führen das Modul auch unter dem Namen Poker.\n\nCode: S. Matsuoka (HAL Laboratory, Tokio)",
+  "texts": {
+    "de": "Videopoker wie am Spielautomaten: Der Spieler setzt Münzen, erhält fünf Karten, hält die gewünschten fest und zieht den Rest neu. Gewertet wird ab einem Paar Buben, der Royal Flush zahlt 500 zu 1. Einen Gewinn kann man auszahlen lassen oder beim Raten auf hohe oder niedrige Karte verdoppeln.\n\n8-KByte-Steckmodul (VIC-1908) für den VC20 ohne Speichererweiterung. F1 startet, B setzt, C löscht den Einsatz, RETURN gibt die Karten, die Tasten 1 bis 5 halten Karten fest, D verdoppelt, H und L stehen für hoch und niedrig. Laut Spiel kann auch der Joystick benutzt werden. Die Listen führen das Modul auch unter dem Namen Poker.\n\nCode: S. Matsuoka (HAL Laboratory, Tokio)",
+    "en": "Video poker as on a gaming machine: the player bets coins, receives five cards, holds the ones wanted and draws new ones for the rest. Payouts start at a pair of jacks, and a royal flush pays 500 to 1. A win can be collected or doubled by guessing whether a card is high or low.\n\n8 KB cartridge (VIC-1908) for the unexpanded VIC-20. F1 starts, B places a bet, C clears it, RETURN deals, keys 1 to 5 hold cards, D doubles, and H and L stand for high and low. According to the game a joystick can be used as well. Cartridge lists also call it Poker.\n\nCode: S. Matsuoka (HAL Laboratory, Tokyo)"
+  },
+  "images": {
+    "ss": "images/1c/1c4cc7387d9c9c24fe685a1dbcd8ea34d3c7b0bf.png",
+    "sstitle": "images/56/562d92d179ca23f242f62727f0c5c4fb50eebaca.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

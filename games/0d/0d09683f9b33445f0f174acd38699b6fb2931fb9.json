@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "0d09683f9b33445f0f174acd38699b6fb2931fb9",
+  "md5": "5449cdc6232e1e44f81955466866ba56",
+  "crc32": "391883fe",
+  "size": 8968,
+  "format": "PRG",
+  "files": [
+    "High Noon (1984)(Anirog)[8k].prg"
+  ],
+  "title": "High Noon",
+  "year": "1984",
+  "publisher": "Anirog",
+  "developer": "Andreas Nübel, Gerhard Nübel",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "players": "1-2",
+  "synopsis": "Zwei Revolverhelden stehen sich in einer Westernlandschaft mit Kakteen gegenüber, bewegen sich auf und ab und schießen aufeinander. Gespielt wird allein gegen den Computer oder zu zweit gegeneinander. Das Spielprinzip entspricht dem Automaten „Boot Hill“.\n\nBenötigt 8 KByte Speichererweiterung. F1 startet das Spiel für zwei, F3 für eine Person; gesteuert wird über die Tastatur, im Einzelspiel wahlweise mit dem Joystick. Omega brachte das Spiel in Lizenz auch unter dem Namen „Gunslinger“ heraus.\n\nCode: Andreas & Gerhard Nübel",
+  "texts": {
+    "de": "Zwei Revolverhelden stehen sich in einer Westernlandschaft mit Kakteen gegenüber, bewegen sich auf und ab und schießen aufeinander. Gespielt wird allein gegen den Computer oder zu zweit gegeneinander. Das Spielprinzip entspricht dem Automaten „Boot Hill“.\n\nBenötigt 8 KByte Speichererweiterung. F1 startet das Spiel für zwei, F3 für eine Person; gesteuert wird über die Tastatur, im Einzelspiel wahlweise mit dem Joystick. Omega brachte das Spiel in Lizenz auch unter dem Namen „Gunslinger“ heraus.\n\nCode: Andreas & Gerhard Nübel",
+    "en": "Two gunfighters face each other in a Western landscape dotted with cacti, move up and down and shoot at one another. It can be played alone against the computer or by two players against each other. The idea follows the arcade game “Boot Hill”.\n\nRequires an 8 KB memory expansion. F1 starts a two-player game, F3 a one-player game; it is controlled from the keyboard, or optionally with a joystick when playing alone. Omega also released the game under licence as “Gunslinger”.\n\nCode: Andreas & Gerhard Nübel"
+  },
+  "images": {
+    "ss": "images/01/01d643bfd1b259e561761ac91bb641bf973c98da.png",
+    "sstitle": "images/68/684d7b1167ed1e41b6b2067d61070b5d93cc42ed.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

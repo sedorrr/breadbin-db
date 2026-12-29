@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "355e5b02bdb39314d250cd184f130c62e95c6a82",
+  "md5": "ffdbcf0428e1a47b3c41e39a659ade00",
+  "crc32": "99ce3bab",
+  "size": 2429,
+  "format": "PRG",
+  "files": [
+    "Supavaders (1983)(K-Tel).prg"
+  ],
+  "title": "Supavaders",
+  "year": "1983",
+  "publisher": "K-Tel",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Eine Spielart von „Space Invaders“ mit seitlich scrollendem Spielfeld: Die Außerirdischen rücken auch außerhalb des sichtbaren Ausschnitts an, sodass man ihnen hinterherfahren muss. Ab und zu bricht einer aus der Formation aus und stürzt herab; erreicht er den Boden, hinterlässt er dort Nachwuchs.\n\nVC20 ohne Speichererweiterung, Steuerung mit der Tastatur: < und > zum Bewegen, vier weitere Tasten (W, R, 3, D) zum Schießen in verschiedene Richtungen. K-Tel verkaufte das Spiel zusammen mit „Bomber Run“ auf einer Kassette.",
+  "texts": {
+    "de": "Eine Spielart von „Space Invaders“ mit seitlich scrollendem Spielfeld: Die Außerirdischen rücken auch außerhalb des sichtbaren Ausschnitts an, sodass man ihnen hinterherfahren muss. Ab und zu bricht einer aus der Formation aus und stürzt herab; erreicht er den Boden, hinterlässt er dort Nachwuchs.\n\nVC20 ohne Speichererweiterung, Steuerung mit der Tastatur: < und > zum Bewegen, vier weitere Tasten (W, R, 3, D) zum Schießen in verschiedene Richtungen. K-Tel verkaufte das Spiel zusammen mit „Bomber Run“ auf einer Kassette.",
+    "en": "A variation on “Space Invaders” with a sideways-scrolling playfield: the aliens also advance outside the visible area, so the player has to go after them. Now and then one breaks formation and drops down; if it reaches the ground, it leaves its young behind there.\n\nRuns on the unexpanded VIC-20 and is played with the keyboard: < and > to move, four further keys (W, R, 3, D) to fire in different directions. K-Tel sold the game together with “Bomber Run” on one cassette."
+  },
+  "images": {
+    "ss": "images/c8/c815dfabf1eafb7779b381692d0f56d49d611fb3.png",
+    "sstitle": "images/17/17b825c22dc09727409a7b509a4fc0557e85667b.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

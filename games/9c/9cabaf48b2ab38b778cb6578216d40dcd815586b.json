@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "9cabaf48b2ab38b778cb6578216d40dcd815586b",
+  "md5": "c4b131fc4e947d8a00636f5ce7f9a8f4",
+  "crc32": "83f3897d",
+  "size": 230188,
+  "format": "TAP",
+  "files": [
+    "Max (1984)(Kingsoft).tap"
+  ],
+  "title": "Max",
+  "year": "1984",
+  "publisher": "Kingsoft",
+  "developer": "Christian-A. Bohn",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Max, ein kleines Pelzwesen, hüpft über eine Pyramide aus 28 Feldern und färbt sie beim Betreten um. Einer Schlange muss Max dabei ausweichen. In späteren Bildern kann ein erneuter Sprung die Farbe wieder zurücksetzen. Das Spielprinzip entspricht „Q*bert“.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten I, J, K und M. In Großbritannien erschien das Spiel bei Anirog.\n\nCode: Christian-A. Bohn",
+  "texts": {
+    "de": "Max, ein kleines Pelzwesen, hüpft über eine Pyramide aus 28 Feldern und färbt sie beim Betreten um. Einer Schlange muss Max dabei ausweichen. In späteren Bildern kann ein erneuter Sprung die Farbe wieder zurücksetzen. Das Spielprinzip entspricht „Q*bert“.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten I, J, K und M. In Großbritannien erschien das Spiel bei Anirog.\n\nCode: Christian-A. Bohn",
+    "en": "Max, a small furry creature, hops around a pyramid of 28 squares and changes their colour as he lands on them. He has to stay clear of a snake that hunts him. On later screens a second jump can turn the colour back again. The idea is that of “Q*bert”.\n\nRuns on the unexpanded VIC-20. Controlled with a joystick or the keys I, J, K and M. In the United Kingdom it was released by Anirog.\n\nCode: Christian-A. Bohn"
+  },
+  "images": {
+    "ss": "images/85/85b90c8021ecb9f94703278dcd448d0a02222959.png",
+    "sstitle": "images/33/3305ee9ec2a097ad5801e8d76b4b620d6ae5d35c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

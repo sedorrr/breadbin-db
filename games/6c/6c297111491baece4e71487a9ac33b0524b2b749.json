@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6c297111491baece4e71487a9ac33b0524b2b749",
+  "md5": "ea9e26406205992397cc01f30aa9268a",
+  "crc32": "29b4620f",
+  "size": 3519,
+  "format": "PRG",
+  "files": [
+    "MegaBombarda.prg"
+  ],
+  "title": "MegaBombarda",
+  "year": "2026",
+  "publisher": "Massimo Bonucchi",
+  "developer": "Massimo Bonucchi",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ritter Orazio zieht mit seiner Kanone von Burg zu Burg und schießt die Banner von den Masten. Der Spieler stellt Winkel und Stärke ein und achtet auf den Wind, den die Fahnen der Burg anzeigen. Mit 20 Kugeln müssen alle drei Banner fallen.\n\nFür den VC20 ohne Speichererweiterung, in Assembler geschrieben. Joystick auf und ab ändert den Winkel, links und rechts die Stärke, Feuer schießt. Entstanden für einen Wettbewerb von Retro Programmers Inside und Phaze101.",
+  "texts": {
+    "de": "Ritter Orazio zieht mit seiner Kanone von Burg zu Burg und schießt die Banner von den Masten. Der Spieler stellt Winkel und Stärke ein und achtet auf den Wind, den die Fahnen der Burg anzeigen. Mit 20 Kugeln müssen alle drei Banner fallen.\n\nFür den VC20 ohne Speichererweiterung, in Assembler geschrieben. Joystick auf und ab ändert den Winkel, links und rechts die Stärke, Feuer schießt. Entstanden für einen Wettbewerb von Retro Programmers Inside und Phaze101.",
+    "en": "The knight Orazio takes his cannon from castle to castle and shoots the banners off their poles. The player sets angle and power and watches the wind, shown by the castle's flags. All three banners have to fall within 20 cannonballs.\n\nFor the unexpanded VIC-20, written in assembly language. Joystick up and down changes the angle, left and right the power, and fire shoots. Made for a game jam by Retro Programmers Inside and Phaze101."
+  },
+  "images": {
+    "ss": "images/cd/cd1faf447085ec4515d61fb1b59dddd81b75e47b.png",
+    "sstitle": "images/18/18c0d3c5f8539d4bd893140819f1cdb4486af7ff.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

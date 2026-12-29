@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "daa3343acc193b23c52ea6a39024e007444c496b",
+  "md5": "96d43eefaace0ab9bbdc2fd34bf48e4d",
+  "crc32": "0832b899",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Bomber Run (1983)(K-Tel).d64"
+  ],
+  "title": "Bomber Run",
+  "year": "1983",
+  "publisher": "K-Tel",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Ein Schießspiel nach Art von „Scramble“: Der Spieler steuert ein Fluggerät über eine Landschaft mit einer Stadt und schießt auf die Gegner, die ihm entgegenkommen.\n\nVC20 ohne Speichererweiterung, Steuerung mit der Tastatur (I, N, F, Leertaste, *). Das Programm lädt in zwei Teilen. K-Tel verkaufte es zusammen mit „Supavaders“ auf einer beidseitig bespielten Kassette.",
+  "texts": {
+    "de": "Ein Schießspiel nach Art von „Scramble“: Der Spieler steuert ein Fluggerät über eine Landschaft mit einer Stadt und schießt auf die Gegner, die ihm entgegenkommen.\n\nVC20 ohne Speichererweiterung, Steuerung mit der Tastatur (I, N, F, Leertaste, *). Das Programm lädt in zwei Teilen. K-Tel verkaufte es zusammen mit „Supavaders“ auf einer beidseitig bespielten Kassette.",
+    "en": "A shooter in the style of “Scramble”: the player flies a craft over a landscape with a city and fires at the enemies coming towards it.\n\nRuns on the unexpanded VIC-20 and is played with the keyboard (I, N, F, Space, *). The program loads in two parts. K-Tel sold it together with “Supavaders” on a double-sided cassette."
+  },
+  "images": {
+    "ss": "images/33/3357b1357a79204b3e7cea065cc0cb4f39d46c1d.png",
+    "sstitle": "images/9f/9f2461ab6d902ba22d622a732db4d9d8ae30451e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "240b89d48ee14e01835d26fb08c41b1cb297474e",
+  "md5": "b0c3da0b3ba1a3057dc66bb1c9ce137c",
+  "crc32": "cea4b3ad",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Pharaoh's Curse (1983)(HES)[a][6000][multipart].crt"
+  ],
+  "title": "Pharaoh's Curse",
+  "year": "1983",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Alick Dziabczenko",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "In einer weit verzweigten Grabanlage liegen in den einzelnen Räumen Schätze, die ein bewaffneter Schatzsucher einsammeln soll. Seile, Aufzüge, Gruben und verborgene Fallen bestimmen den Weg, Schlüssel öffnen versperrte Durchgänge. Der Pharao und seine Mumie tauchen unvermittelt auf und schießen; Treffer vertreiben sie nur kurz. Ein geflügeltes Wesen verletzt den Spieler nicht, trägt ihn aber in einen anderen Raum.\n\nErschien als Steckmodul (16 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick, der Feuerknopf schießt in Blickrichtung. Umsetzung des Atari-Spiels von Synapse Software. Die Zeitschrift „Personal Computer Games“ wählte die Fassung zum VC20-Spiel des Jahres.\n\nOriginal: Steve Coleman · Code: Alick Dziabczenko (VC20)",
+  "texts": {
+    "de": "In einer weit verzweigten Grabanlage liegen in den einzelnen Räumen Schätze, die ein bewaffneter Schatzsucher einsammeln soll. Seile, Aufzüge, Gruben und verborgene Fallen bestimmen den Weg, Schlüssel öffnen versperrte Durchgänge. Der Pharao und seine Mumie tauchen unvermittelt auf und schießen; Treffer vertreiben sie nur kurz. Ein geflügeltes Wesen verletzt den Spieler nicht, trägt ihn aber in einen anderen Raum.\n\nErschien als Steckmodul (16 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick, der Feuerknopf schießt in Blickrichtung. Umsetzung des Atari-Spiels von Synapse Software. Die Zeitschrift „Personal Computer Games“ wählte die Fassung zum VC20-Spiel des Jahres.\n\nOriginal: Steve Coleman · Code: Alick Dziabczenko (VC20)",
+    "en": "The rooms of a sprawling tomb hold treasures for an armed treasure hunter to collect. Ropes, lifts, pits and hidden traps shape the route, and keys open barred passages. The pharaoh and his mummy appear without warning and shoot; hitting them only drives them off briefly. A winged creature does the player no harm but carries him off to another room.\n\nReleased on cartridge (16 KB) for the unexpanded VIC-20, runs on PAL and NTSC. Joystick control, with the fire button shooting in the direction the figure faces. A conversion of the Atari game by Synapse Software. The magazine “Personal Computer Games” named this version VIC-20 game of the year.\n\nOriginal: Steve Coleman · Code: Alick Dziabczenko (VIC-20)"
+  },
+  "images": {
+    "ss": "images/36/362752ea69829e50279d4ab38b69cde6c296fce0.png",
+    "sstitle": "images/a9/a946625a64a3624ec5039f0eb089fee334b92059.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

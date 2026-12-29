@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f0c7740c85221d51c232494da904ad75de4efd20",
+  "md5": "29a5463354f78b48bf9b56f4fe04697d",
+  "crc32": "cb69bb2a",
+  "size": 19031,
+  "format": "PRG",
+  "files": [
+    "Dark Dungeons, The (1983)(Anirog).prg"
+  ],
+  "title": "The Dark Dungeons",
+  "year": "1983",
+  "publisher": "Anirog",
+  "developer": "Brian Clark, Marian Clark",
+  "genres": [
+    "Rollenspiele",
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Rollenspiel in einem Labyrinth aus Kellern, Höhlen und Gängen. Der Spieler wählt Kämpfer oder Magier, verteilt Werte wie Stärke und Weisheit und kauft beim Zwerg Ausrüstung, um deren Preis er feilschen kann. Unterwegs warten Monster von der Riesenspinne bis zum Drachen. Ziel ist eine magische Schriftrolle: Mit mindestens 1.000 Punkten muss sie im richtigen Raum gelesen und ihr Rätsel gelöst werden.\n\nKassettenspiel für den VC20 mit 16 KByte Speichererweiterung, PAL. Alle Befehle sind einzelne Buchstaben, etwa M für Bewegen, A für Angreifen und S für Zaubern. Mit Q lässt sich der Spielstand auf Kassette sichern. Das Spiel setzt „The Dungeons“ fort und führt zu „Catacombs“ weiter.\n\nCode: Brian Clark, Marian Clark",
+  "texts": {
+    "de": "Rollenspiel in einem Labyrinth aus Kellern, Höhlen und Gängen. Der Spieler wählt Kämpfer oder Magier, verteilt Werte wie Stärke und Weisheit und kauft beim Zwerg Ausrüstung, um deren Preis er feilschen kann. Unterwegs warten Monster von der Riesenspinne bis zum Drachen. Ziel ist eine magische Schriftrolle: Mit mindestens 1.000 Punkten muss sie im richtigen Raum gelesen und ihr Rätsel gelöst werden.\n\nKassettenspiel für den VC20 mit 16 KByte Speichererweiterung, PAL. Alle Befehle sind einzelne Buchstaben, etwa M für Bewegen, A für Angreifen und S für Zaubern. Mit Q lässt sich der Spielstand auf Kassette sichern. Das Spiel setzt „The Dungeons“ fort und führt zu „Catacombs“ weiter.\n\nCode: Brian Clark, Marian Clark",
+    "en": "A role-playing game set in a maze of cellars, caverns and passages. The player chooses a fighter or a magician, sets attributes such as strength and wisdom, and buys equipment from a dwarf whose prices are open to haggling. Monsters from a giant spider to a dragon lie in wait. The goal is a magic scroll: with at least 1,000 points it has to be read in the right room and its riddle solved.\n\nA cassette game for the VIC-20 with a 16 KB memory expansion, PAL. All commands are single letters, such as M to move, A to attack and S to cast a spell. Q saves the game to cassette. The game continues “The Dungeons” and leads on to “Catacombs”.\n\nCode: Brian Clark, Marian Clark"
+  },
+  "images": {
+    "ss": "images/1d/1d391f8cb617947757d0301894f400e39526013e.png",
+    "sstitle": "images/9e/9ee91ca425b69df45e99c3866e13bbb26ded700c.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

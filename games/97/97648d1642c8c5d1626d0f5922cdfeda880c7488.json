@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "97648d1642c8c5d1626d0f5922cdfeda880c7488",
+  "md5": "80c7374f3c8508cdf87560f3ae2ae9b7",
+  "crc32": "10296409",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Realms of Quest 1 (1992)(System Four).d64"
+  ],
+  "title": "Realms of Quest",
+  "year": "1992",
+  "publisher": "Systems IIII",
+  "developer": "Ghislain de Blois",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Der böse Erzmagier Nikaedor hat das Unendlichkeitsamulett gestohlen und seine vier Teile im Verlies des Untergangs verstreut. Die Spielfigur steigt hinab, um die Teile zu finden und den Magier zu vernichten. Unterwegs warten Kämpfe gegen Monster, Zaubersprüche, Erfahrungsstufen und Läden für Waffen und Schriftrollen.\n\nKommt mit dem VC20 ohne Speichererweiterung aus und wird von Diskette nachgeladen. Der erste Teil der Reihe bietet ein raumweise angelegtes Verlies mit 20 Ebenen und ist von „Telengard“ angeregt. Spielstände lassen sich fortsetzen; die Texte sind englisch. Später war er auch in der kostenlosen Trilogie bei Psytronik enthalten.\n\nCode: Ghislain de Blois",
+  "texts": {
+    "de": "Der böse Erzmagier Nikaedor hat das Unendlichkeitsamulett gestohlen und seine vier Teile im Verlies des Untergangs verstreut. Die Spielfigur steigt hinab, um die Teile zu finden und den Magier zu vernichten. Unterwegs warten Kämpfe gegen Monster, Zaubersprüche, Erfahrungsstufen und Läden für Waffen und Schriftrollen.\n\nKommt mit dem VC20 ohne Speichererweiterung aus und wird von Diskette nachgeladen. Der erste Teil der Reihe bietet ein raumweise angelegtes Verlies mit 20 Ebenen und ist von „Telengard“ angeregt. Spielstände lassen sich fortsetzen; die Texte sind englisch. Später war er auch in der kostenlosen Trilogie bei Psytronik enthalten.\n\nCode: Ghislain de Blois",
+    "en": "The evil archmage Nikaedor has stolen the Infinity Amulet and scattered its four pieces in the Dungeon of Doom. The player character descends to find the pieces and destroy the wizard. Along the way there are fights with monsters, spells, experience levels and shops for weapons and scrolls.\n\nRuns on the unexpanded VIC-20 and loads further parts from disk. The first part of the series offers a room-based dungeon with 20 levels and was inspired by “Telengard”. Games can be continued; all text is in English. It was later also included in the free trilogy from Psytronik.\n\nCode: Ghislain de Blois"
+  },
+  "images": {
+    "ss": "images/58/58d239c7b0bf5fb04ab68ed49c2a67a25df23973.png",
+    "sstitle": "images/b5/b56b5eb7bb099d2b6789e72125487123f560f3f3.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

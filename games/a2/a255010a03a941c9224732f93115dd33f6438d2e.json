@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a255010a03a941c9224732f93115dd33f6438d2e",
+  "md5": "8f767bb100d9062f7717a7841e6c76ac",
+  "crc32": "da471219",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Q-Bert (1983)(Parker)[a][A000].crt"
+  ],
+  "title": "Q*bert",
+  "year": "1983",
+  "publisher": "Parker Brothers",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automatenspiels von Gottlieb. Q*bert hüpft schräg über eine Pyramide aus Würfeln und färbt mit jedem Sprung die Oberseite um, bis alle Würfel die Zielfarbe haben. Dabei muss er unter anderem der Schlange Coily ausweichen. Wer über den Rand der Pyramide springt, verliert ein Leben.\n\nDas Modul mit 8 KByte läuft ohne Speichererweiterung. Gesteuert wird mit dem Joystick, und zwar nur in den Diagonalen. Im Startmenü legt F3 die Spielerzahl fest, außerdem wird dort der Anfangslevel angezeigt.",
+  "texts": {
+    "de": "Umsetzung des Automatenspiels von Gottlieb. Q*bert hüpft schräg über eine Pyramide aus Würfeln und färbt mit jedem Sprung die Oberseite um, bis alle Würfel die Zielfarbe haben. Dabei muss er unter anderem der Schlange Coily ausweichen. Wer über den Rand der Pyramide springt, verliert ein Leben.\n\nDas Modul mit 8 KByte läuft ohne Speichererweiterung. Gesteuert wird mit dem Joystick, und zwar nur in den Diagonalen. Im Startmenü legt F3 die Spielerzahl fest, außerdem wird dort der Anfangslevel angezeigt.",
+    "en": "Conversion of the Gottlieb arcade game. Q*bert hops diagonally across a pyramid of cubes, changing the colour of the top face with every jump until all the cubes show the target colour. Among other things, he has to avoid the snake Coily. Jumping off the edge of the pyramid costs a life.\n\nThe 8 KB cartridge runs without memory expansion. It is controlled with the joystick, using the diagonals only. In the start menu, F3 sets the number of players, and the starting level is shown there as well."
+  },
+  "images": {
+    "ss": "images/0a/0a3f9dd6e4457574fc0774a6e80af5505e14d115.png",
+    "sstitle": "images/f1/f177281549ebd68e56502dbcbe2c82a8469af3ed.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b470d3e4c7d3bc5bf135d37461783294dbaf8f9b",
+  "md5": "9698b70298adf28489ef95843857b211",
+  "crc32": "aebcf94f",
+  "size": 336741,
+  "format": "TAP",
+  "files": [
+    "Insector (1983)(Romik).tap"
+  ],
+  "title": "Insector",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "developer": "Mark Conway",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Insektenwesen vom Terron setzen Käfer auf einem Planeten ab, die Menschen fangen und ins All verschleppen. Als Kommandant der Patrouille schützt der Spieler die Menschen mit sechs Schiffen, die nacheinander starten und nur in der Atmosphäre fliegen. Wird ein Käfer mitsamt Opfer abgeschossen, fällt der Mensch unversehrt zurück. Die meisten halten sich in einem Bunker auf, zu dem ein nicht immer offener Tunnel führt, den auch die Käfer nutzen.\n\nVC20 ohne Speichererweiterung, Kassette. F1 startet, F3 hält an, F5 und F7 verstellen das Tempo, das von 0 (schnell) bis 15 (sehr langsam) reicht. In Nordamerika wurde das Spiel von Laing Marketing vertrieben.\n\nCode: Mark Conway",
+  "texts": {
+    "de": "Insektenwesen vom Terron setzen Käfer auf einem Planeten ab, die Menschen fangen und ins All verschleppen. Als Kommandant der Patrouille schützt der Spieler die Menschen mit sechs Schiffen, die nacheinander starten und nur in der Atmosphäre fliegen. Wird ein Käfer mitsamt Opfer abgeschossen, fällt der Mensch unversehrt zurück. Die meisten halten sich in einem Bunker auf, zu dem ein nicht immer offener Tunnel führt, den auch die Käfer nutzen.\n\nVC20 ohne Speichererweiterung, Kassette. F1 startet, F3 hält an, F5 und F7 verstellen das Tempo, das von 0 (schnell) bis 15 (sehr langsam) reicht. In Nordamerika wurde das Spiel von Laing Marketing vertrieben.\n\nCode: Mark Conway",
+    "en": "Insect creatures from Terron release bugs on a planet which catch humanoids and carry them off into space. As commander of the surface patrol the player protects them with six ships, sent in one at a time, which can only fly within the atmosphere. If a bug is shot while holding a humanoid, the victim falls safely back. Most humanoids stay in a bunker reached by a tunnel that is not always open and that the bugs can use too.\n\nCassette for the unexpanded VIC-20. F1 starts, F3 freezes, F5 and F7 change the speed, which runs from 0 (fast) to 15 (very slow). In North America the game was distributed by Laing Marketing.\n\nCode: Mark Conway"
+  },
+  "images": {
+    "ss": "images/d5/d55ec92a6673bb44f41f1f19e070cc324341763b.png",
+    "sstitle": "images/b6/b6bd7f2f0844535aff40acc44b1212c2c78f32d7.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

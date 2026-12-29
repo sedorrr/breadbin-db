@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "bfd758c52aff92cefbd0a1fea678ebae2b23d3a6",
+  "md5": "0e9987566748c81309df026409ac9240",
+  "crc32": "1af6727c",
+  "size": 183641,
+  "format": "TAP",
+  "files": [
+    "Connect 4 (19xx)(Artic).tap"
+  ],
+  "title": "Connect 4",
+  "year": "1983",
+  "publisher": "Artic Computing",
+  "genres": [
+    "Brettspiele",
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Umsetzung des Brettspiels „Vier gewinnt“. Zwei Seiten lassen abwechselnd Spielsteine in sieben Spalten fallen; wer zuerst vier in einer Reihe hat, gewinnt. Gespielt wird gegen den Computer oder zu zweit.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC geschrieben. Die Zifferntasten 1 bis 7 wählen die Spalte, S bricht die Partie ab.",
+  "texts": {
+    "de": "Eine Umsetzung des Brettspiels „Vier gewinnt“. Zwei Seiten lassen abwechselnd Spielsteine in sieben Spalten fallen; wer zuerst vier in einer Reihe hat, gewinnt. Gespielt wird gegen den Computer oder zu zweit.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC geschrieben. Die Zifferntasten 1 bis 7 wählen die Spalte, S bricht die Partie ab.",
+    "en": "A version of the board game “Connect Four”. Two sides take turns dropping counters into seven columns, and the first to line up four wins. It can be played against the computer or by two players.\n\nCassette for the unexpanded VIC-20, written in BASIC. Number keys 1 to 7 choose the column and S abandons the game."
+  },
+  "images": {
+    "ss": "images/f4/f4f578372282b2bf848d966da2f1bfd2cc84685c.png",
+    "sstitle": "images/eb/ebf533571d98967ff849f404d4a7220e026037ab.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "a2cb8dd97fe8eaf8df25a38201c6477e1ab77b83",
+  "md5": "4bed6eccf23dbf5bf3cc6b222ecc7629",
+  "crc32": "b51a8a47",
+  "size": 4098,
+  "format": "CRT",
+  "files": [
+    "Mosquito Infestation (1982)(HES)[A000].crt"
+  ],
+  "title": "Mosquito Infestation",
+  "year": "1982",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Tom Griner",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Mücken fallen über einen Arm her, der am unteren Bildrand liegt, und müssen mit Insektenspray vertrieben werden. Der Spray geht mit der Zeit zur Neige und wird am oberen Bildrand nachgefüllt; währenddessen können die Mücken weiter Blut saugen. Verbleibender Spray und Blutdruck werden angezeigt.\n\nErschien als Steckmodul für den VC20 ohne Speichererweiterung. Das Programm selbst ist nur 4 KByte groß. Gesteuert wird mit dem Joystick. Im Modul ist eine Nachricht des Programmierers mit dem Hinweis „This space for rent“ versteckt.\n\nCode: Tom Griner",
+  "texts": {
+    "de": "Mücken fallen über einen Arm her, der am unteren Bildrand liegt, und müssen mit Insektenspray vertrieben werden. Der Spray geht mit der Zeit zur Neige und wird am oberen Bildrand nachgefüllt; währenddessen können die Mücken weiter Blut saugen. Verbleibender Spray und Blutdruck werden angezeigt.\n\nErschien als Steckmodul für den VC20 ohne Speichererweiterung. Das Programm selbst ist nur 4 KByte groß. Gesteuert wird mit dem Joystick. Im Modul ist eine Nachricht des Programmierers mit dem Hinweis „This space for rent“ versteckt.\n\nCode: Tom Griner",
+    "en": "Mosquitoes attack an arm lying at the bottom of the screen and have to be driven off with insect spray. The spray runs low over time and is refilled at the top of the screen; meanwhile the mosquitoes can go on sucking blood. The remaining spray and the blood pressure are displayed.\n\nReleased on cartridge for the unexpanded VIC-20. The program itself is only 4 KB in size. Played with a joystick. A message from the programmer containing the words “This space for rent” is hidden in the cartridge.\n\nCode: Tom Griner"
+  },
+  "images": {
+    "ss": "images/07/07180c1a0b52b128a7b5238fef70d676667d81ca.png",
+    "sstitle": "images/1a/1ac24f23f6a66687a01b62c281dd42f8c9924142.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7d4dcc1c9b81778c9c05e7c24ee0eab11352751c",
+  "md5": "e3b5019ac49be49a18d90d171f69c1d1",
+  "crc32": "99f0f3ab",
+  "size": 282380,
+  "format": "TAP",
+  "files": [
+    "Dustman Dan (1983)(Cascade).tap"
+  ],
+  "title": "Dustman Dan",
+  "year": "1983",
+  "publisher": "Cascade Games",
+  "genres": [
+    "Plattform",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Müllmann Dan soll Mülltonnen aus einem mehrstöckigen Gebäude zum Müllwagen bringen. Er überquert zuerst auf einem beweglichen Bodenstück eine Lücke, steigt dann die Leiter zu dem Stockwerk mit der blinkenden Tonne hinauf und trägt sie zurück. Das Trinkgeld beginnt bei 99 Pence und sinkt laufend; was bei der Ankunft am Wagen übrig ist, wird als Punkte gutgeschrieben. Ein Sturz oder aufgebrauchtes Trinkgeld beendet das Spiel.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Das Hauptprogramm wird nach Titelbild und Anleitung nachgeladen. Gesteuert wird mit Joystick oder Tastatur: W hoch, X runter, A links, D rechts.",
+  "texts": {
+    "de": "Müllmann Dan soll Mülltonnen aus einem mehrstöckigen Gebäude zum Müllwagen bringen. Er überquert zuerst auf einem beweglichen Bodenstück eine Lücke, steigt dann die Leiter zu dem Stockwerk mit der blinkenden Tonne hinauf und trägt sie zurück. Das Trinkgeld beginnt bei 99 Pence und sinkt laufend; was bei der Ankunft am Wagen übrig ist, wird als Punkte gutgeschrieben. Ein Sturz oder aufgebrauchtes Trinkgeld beendet das Spiel.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Das Hauptprogramm wird nach Titelbild und Anleitung nachgeladen. Gesteuert wird mit Joystick oder Tastatur: W hoch, X runter, A links, D rechts.",
+    "en": "Dustman Dan has to carry dustbins from a multi-storey building to the dustcart. He first crosses a gap on a moving piece of ground, then climbs the ladder to the floor with the flashing bin and brings it back. His tip starts at 99 pence and keeps falling; whatever is left on reaching the cart is added to the score. A fall or an exhausted tip ends the game.\n\nRuns on an unexpanded VIC-20. The main program loads after the title screen and instructions. Controls are joystick or keyboard: W up, X down, A left, D right."
+  },
+  "images": {
+    "ss": "images/ac/acff66e89df9ebb43a8ba833b9424fdcb225d027.png",
+    "sstitle": "images/d2/d2589f54b3158d69253b5975245b576fbd56a80c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

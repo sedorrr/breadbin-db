@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "03528d3c2b25284d88550afac83691833de2df0c",
+  "md5": "e9835d6ca85f8a42291e4a79dd5464c8",
+  "crc32": "92143600",
+  "size": 675994,
+  "format": "TAP",
+  "files": [
+    "Vixplode (1983)(Abrasco).tap"
+  ],
+  "title": "Vixplode",
+  "year": "1983",
+  "publisher": "Abrasco",
+  "developer": "Mark Trotter",
+  "genres": [
+    "Strategie",
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Ein Brettspiel gegen den Computer auf 6 mal 6 Feldern. Abwechselnd setzt man einen Stein auf ein freies oder ein eigenes Feld. Liegen auf einem Feld so viele Steine, wie es Nachbarfelder hat, platzt es: Die Steine verteilen sich auf die Nachbarn, die damit den Besitzer wechseln, was ganze Kettenreaktionen auslösen kann. Ziel ist, den Gegner vom Brett zu fegen.\n\nVC20 ohne Speichererweiterung, Kassette. Die Züge gibt man über die Tastatur mit Buchstabe (A–F) und Ziffer (1–6) ein. Es gibt sechs Stufen; die höchste spielt wie die fünfte, zeigt aber den letzten Zug des Computers nicht an.\n\nCode: Mark Trotter",
+  "texts": {
+    "de": "Ein Brettspiel gegen den Computer auf 6 mal 6 Feldern. Abwechselnd setzt man einen Stein auf ein freies oder ein eigenes Feld. Liegen auf einem Feld so viele Steine, wie es Nachbarfelder hat, platzt es: Die Steine verteilen sich auf die Nachbarn, die damit den Besitzer wechseln, was ganze Kettenreaktionen auslösen kann. Ziel ist, den Gegner vom Brett zu fegen.\n\nVC20 ohne Speichererweiterung, Kassette. Die Züge gibt man über die Tastatur mit Buchstabe (A–F) und Ziffer (1–6) ein. Es gibt sechs Stufen; die höchste spielt wie die fünfte, zeigt aber den letzten Zug des Computers nicht an.\n\nCode: Mark Trotter",
+    "en": "A board game against the computer on a grid of 6 by 6 squares. The two sides take turns placing a counter on an empty square or one of their own. When a square holds as many counters as it has neighbours, it explodes: the counters spread to the neighbouring squares, which change owner, and this can set off chain reactions. The aim is to wipe the opponent off the board.\n\nFor the unexpanded VIC-20, on cassette. Moves are typed as a letter (A–F) and a number (1–6). There are six levels; the highest plays like the fifth but does not show the computer's last move.\n\nCode: Mark Trotter"
+  },
+  "images": {
+    "ss": "images/b6/b60f77e7780e55b1b8069cd7deed50443074ce0d.png",
+    "sstitle": "images/47/47f9f1a3850075ed30a2f6c3b417e68614da18b0.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

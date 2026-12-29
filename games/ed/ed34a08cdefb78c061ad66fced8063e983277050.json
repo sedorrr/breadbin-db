@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "ed34a08cdefb78c061ad66fced8063e983277050",
+  "md5": "3548d56be85d4bc17d7605f1ee37939b",
+  "crc32": "d4e58da5",
+  "size": 18866,
+  "format": "PRG",
+  "files": [
+    "Omega Fury (2009)(Hurst, Robert)[16k].prg"
+  ],
+  "title": "Omega Fury",
+  "year": "2009",
+  "publisher": "Robert Hurst",
+  "developer": "Robert Hurst",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Im Jahr 2010 hat sich das Omega-System bis an die Grenze der Thargoiden ausgedehnt, die nun eine Invasionsflotte sammeln. Ein neuer, leichterer Sternenjäger stellt sich ihnen entgegen. Wie in „Omega Race“ kreist er um ein Anzeigefeld in der Bildmitte und prallt an den Rändern des Spielfelds ab. Seine Schüsse zehren vom Energievorrat: Wer feuert, bevor der Energiespeicher voll geladen ist, richtet weniger Schaden an.\n\nAls Hobbyprojekt entstandene Fortsetzung von „Omega Race“. Benötigt 16 KByte Speichererweiterung und läuft mit PAL und NTSC. Vor dem Spiel erzählt ein Vorspann die Geschichte, gestartet wird mit dem Feuerknopf des Joysticks. Der Autor veröffentlichte auch den Quelltext.\n\nCode: Robert Hurst · Musik: Carlsson (Titelmelodie)",
+  "texts": {
+    "de": "Im Jahr 2010 hat sich das Omega-System bis an die Grenze der Thargoiden ausgedehnt, die nun eine Invasionsflotte sammeln. Ein neuer, leichterer Sternenjäger stellt sich ihnen entgegen. Wie in „Omega Race“ kreist er um ein Anzeigefeld in der Bildmitte und prallt an den Rändern des Spielfelds ab. Seine Schüsse zehren vom Energievorrat: Wer feuert, bevor der Energiespeicher voll geladen ist, richtet weniger Schaden an.\n\nAls Hobbyprojekt entstandene Fortsetzung von „Omega Race“. Benötigt 16 KByte Speichererweiterung und läuft mit PAL und NTSC. Vor dem Spiel erzählt ein Vorspann die Geschichte, gestartet wird mit dem Feuerknopf des Joysticks. Der Autor veröffentlichte auch den Quelltext.\n\nCode: Robert Hurst · Musik: Carlsson (Titelmelodie)",
+    "en": "In the year 2010 the Omegan system has expanded as far as the border of the Thargoids, who are now massing an invasion force. A new, lighter star fighter is sent against them. As in “Omega Race” it circles a panel in the middle of the screen and bounces off the edges of the playfield. Its shots draw on an energy supply: firing before the energizer is fully charged does less damage.\n\nA sequel to “Omega Race” created as a hobby project. Needs 16 KB of memory expansion and runs on PAL and NTSC. An introduction tells the story before play, and the joystick's fire button starts the game. The author also released the source code.\n\nCode: Robert Hurst · Music: Carlsson (theme tune)"
+  },
+  "images": {
+    "ss": "images/a8/a80c6e6ceff49063bf6ab38086cb5fc62f74e33e.png",
+    "sstitle": "images/8e/8e7c96e6d71cbb840135b26724d02140c7664a47.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

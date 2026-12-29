@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "6cf8b6ce847a98864a3df5a18b057f97892f34ce",
+  "md5": "0f2c0c7e4826e81f08276a986f39e031",
+  "crc32": "57ee3dfa",
+  "size": 578017,
+  "format": "TAP",
+  "files": [
+    "Ace (1985)(Cascade)[8k].tap"
+  ],
+  "title": "ACE: Air Combat Emulator",
+  "year": "1985",
+  "publisher": "Cascade Games",
+  "developer": "Ian Martin",
+  "genres": [
+    "Simulation",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Luftkampf aus der Sicht des Piloten: Über dem Instrumentenbrett liegt der Blick nach draußen, bei dem sich der Horizont mit jeder Rolle und jedem Steigflug neigt. Darunter zeigen Anzeigen Schub, Treibstoff, Geschwindigkeit, Höhe, Fluglage und Schäden, ein Radar hilft bei der Suche nach den Gegnern. Der Raketenvorrat ist begrenzt, und die Schwierigkeit ist in Stufen eingeteilt.\n\nErschien 1985 auf Kassette und braucht auf dem VC20 eine Speichererweiterung von 8 KByte; PAL. Ohne Eingabe läuft eine Vorführung. Die Fassungen für VC20 und C16 waren die ersten des Spiels, die erweiterte C64-Fassung „ACE“ folgte im September 1985.\n\nCode: Ian Martin",
+  "texts": {
+    "de": "Luftkampf aus der Sicht des Piloten: Über dem Instrumentenbrett liegt der Blick nach draußen, bei dem sich der Horizont mit jeder Rolle und jedem Steigflug neigt. Darunter zeigen Anzeigen Schub, Treibstoff, Geschwindigkeit, Höhe, Fluglage und Schäden, ein Radar hilft bei der Suche nach den Gegnern. Der Raketenvorrat ist begrenzt, und die Schwierigkeit ist in Stufen eingeteilt.\n\nErschien 1985 auf Kassette und braucht auf dem VC20 eine Speichererweiterung von 8 KByte; PAL. Ohne Eingabe läuft eine Vorführung. Die Fassungen für VC20 und C16 waren die ersten des Spiels, die erweiterte C64-Fassung „ACE“ folgte im September 1985.\n\nCode: Ian Martin",
+    "en": "Air combat seen from the pilot's seat: above the instrument panel is the view outside, with a horizon that tilts with every roll and climb. The gauges below show thrust, fuel, speed, altitude, attitude and damage, and a radar helps to find the enemy. The supply of rockets is limited, and the difficulty is divided into levels.\n\nReleased on cassette in 1985, it needs an 8 KB memory expansion on the VIC-20; PAL. A demonstration runs when nothing is pressed. The VIC-20 and C16 versions were the first of the game; the expanded C64 version “ACE” followed in September 1985.\n\nCode: Ian Martin"
+  },
+  "images": {
+    "ss": "images/73/73a64007f66f75c741971c3a619fabe9e1693fee.png",
+    "sstitle": "images/81/81c4057e9c0e16bcd05e6ea5af616f5c3a7ebf92.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

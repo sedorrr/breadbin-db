@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "1ea9376f0e5d7b8df39724819e11b000a7c2f64d",
+  "md5": "fe0381cbd98fdf50fe044d0efbe277c3",
+  "crc32": "60b85b67",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "lords-of-midnight-vic20.d64"
+  ],
+  "title": "The Lords of Midnight",
+  "year": "2026",
+  "publisher": "gekka",
+  "developer": "gekka",
+  "genres": [
+    "Strategie",
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Spectrum-Spiels von Mike Singleton (1984). Luxor, Morkin, Corleth und Rorthron stellen sich dem Hexenkönig Doomdark. Der Spieler gewinnt, indem er ein Heer sammelt und Doomdarks Festung einnimmt oder Morkin die Eiskrone vernichten lässt. Das Land erscheint aus Sicht der gewählten Figur.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Tasten: 1 bis 8 Blickrichtung, Q gehen, E schauen, R denken, T handeln, U Nacht, S und D sichern und laden, H Hilfe.",
+  "texts": {
+    "de": "Eine Umsetzung des Spectrum-Spiels von Mike Singleton (1984). Luxor, Morkin, Corleth und Rorthron stellen sich dem Hexenkönig Doomdark. Der Spieler gewinnt, indem er ein Heer sammelt und Doomdarks Festung einnimmt oder Morkin die Eiskrone vernichten lässt. Das Land erscheint aus Sicht der gewählten Figur.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Tasten: 1 bis 8 Blickrichtung, Q gehen, E schauen, R denken, T handeln, U Nacht, S und D sichern und laden, H Hilfe.",
+    "en": "A conversion of the Spectrum game by Mike Singleton (1984). Luxor, Morkin, Corleth and Rorthron stand against the Witchking Doomdark. The player wins by raising an army and taking Doomdark's citadel or by having Morkin destroy the Ice Crown. The land is shown from the chosen character's point of view.\n\nDisk for the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines. Keys: 1 to 8 direction, Q move, E look, R think, T choose, U night, S and D save and load, H help."
+  },
+  "images": {
+    "ss": "images/27/278fab65162d3ee28e11477bf2874cb8c23e59f1.png",
+    "sstitle": "images/ae/aef8cdaf90beda3f73ce83ddd54125de1827e791.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

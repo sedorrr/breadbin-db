@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2e8e42f284b122fa65dbef6e61b854e2da392a19",
+  "md5": "0b66375f1baab61444c90efa6cfe596c",
+  "crc32": "b3853467",
+  "size": 4865,
+  "format": "PRG",
+  "files": [
+    "3-Deep Space (1983)(Postern)[8k].prg"
+  ],
+  "title": "3-Deep Space",
+  "year": "1983",
+  "publisher": "Postern",
+  "developer": "Mike Singleton",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Weltraum-Schießspiel, das räumliche Tiefe durch stereoskopische Darstellung erzeugt, die man mit einer farbigen 3D-Brille betrachtet. Der Spieler steuert einen Abfangjäger der Erdflotte am linken Bildrand, bewegt ihn auf und ab sowie in die Tiefe und schießt auf anfliegende Schiffe aus Andromeda. Ein Zusammenstoß oder ein großes Drachenschiff, das den linken Rand erreicht, beendet das Spiel.\n\nDer VC20 benötigt eine Erweiterung um 8 KByte. Gestartet wird mit der Taste S.",
+  "texts": {
+    "de": "Weltraum-Schießspiel, das räumliche Tiefe durch stereoskopische Darstellung erzeugt, die man mit einer farbigen 3D-Brille betrachtet. Der Spieler steuert einen Abfangjäger der Erdflotte am linken Bildrand, bewegt ihn auf und ab sowie in die Tiefe und schießt auf anfliegende Schiffe aus Andromeda. Ein Zusammenstoß oder ein großes Drachenschiff, das den linken Rand erreicht, beendet das Spiel.\n\nDer VC20 benötigt eine Erweiterung um 8 KByte. Gestartet wird mit der Taste S.",
+    "en": "A space shooter that creates depth with a stereoscopic display viewed through coloured 3D glasses. The player flies an Earth fleet interceptor at the left edge of the screen, moves it up, down, into and out of the screen, and fires at approaching ships from Andromeda. A collision, or a large Dragon ship reaching the left edge, ends the game.\n\nThe VIC-20 needs an 8 KB expansion. The S key starts the game."
+  },
+  "images": {
+    "ss": "images/77/77a8e4de6ffa7ca0596b201688e34b79fe855091.png",
+    "sstitle": "images/10/1074bde02b74b674d4ff04c01981c928faf6fd49.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

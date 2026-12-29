@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b21b17020020de06aaed7f0c8973b5f479c6514b",
+  "md5": "ca3b98a6a6868e7f8fbc47ba650e98cc",
+  "crc32": "6e443950",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "victennis.d64"
+  ],
+  "title": "VIC Tennis",
+  "year": "2026",
+  "publisher": "gekka",
+  "developer": "gekka",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-2",
+  "synopsis": "Tennis aus der Sicht hinter der Grundlinie. Der Spieler läuft über den Platz, schlägt auf und spielt den Ball übers Netz zurück, gegen den Computer oder gegen einen Mitspieler. Vor dem Spiel wählt man unter anderem Spielart, Zahl der Spiele und Belag; ein Übungsmodus erklärt die Schläge.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung. Gesteuert wird mit dem Joystick, zu zweit spielt einer über die Tastatur.",
+  "texts": {
+    "de": "Tennis aus der Sicht hinter der Grundlinie. Der Spieler läuft über den Platz, schlägt auf und spielt den Ball übers Netz zurück, gegen den Computer oder gegen einen Mitspieler. Vor dem Spiel wählt man unter anderem Spielart, Zahl der Spiele und Belag; ein Übungsmodus erklärt die Schläge.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung. Gesteuert wird mit dem Joystick, zu zweit spielt einer über die Tastatur.",
+    "en": "Tennis seen from behind the baseline. The player runs across the court, serves and returns the ball over the net, against the computer or another player. Mode, number of games and court surface are among the choices before a match, and a practice mode explains the strokes.\n\nDisk for the VIC-20 with 35 KB expansion. Played with a joystick; with two players, one of them uses the keyboard."
+  },
+  "images": {
+    "ss": "images/11/1158e28a36e2c1e2f9595a8ff11c8612d702b79f.png",
+    "sstitle": "images/89/89eadcb83b95180d08e83b937ffe8323512f8314.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

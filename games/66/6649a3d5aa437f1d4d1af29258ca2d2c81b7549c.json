@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6649a3d5aa437f1d4d1af29258ca2d2c81b7549c",
+  "md5": "115fd6b4a432139cfa6ea8d159826ecf",
+  "crc32": "1a6b4fe1",
+  "size": 289190,
+  "format": "TAP",
+  "files": [
+    "Laser Blitz (1982)(HES).tap"
+  ],
+  "title": "Laser Blitz",
+  "year": "1982",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Gunter Koch",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Ufo schwebt der Spieler über einer Landschaft und schießt auf die Roboterjäger, die ihn verfolgen. Wer stillsteht, wird selbst beschossen. Der Laser überhitzt bei Dauerfeuer und fällt dann eine Weile aus, und jeder Schuss zehrt an den Energiezellen, sodass das Ufo nach und nach an Höhe verliert. Kommt es den Jägern zu nahe, zerstört es sich selbst. Es gibt drei Ufos, bei 5.000 Punkten ein weiteres.\n\nIn BASIC auf Kassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit O, K, L und Komma, geschossen mit Feuerknopf oder Leertaste. Im Titelbild heißt das Spiel „Laser Blast“.",
+  "texts": {
+    "de": "Mit einem Ufo schwebt der Spieler über einer Landschaft und schießt auf die Roboterjäger, die ihn verfolgen. Wer stillsteht, wird selbst beschossen. Der Laser überhitzt bei Dauerfeuer und fällt dann eine Weile aus, und jeder Schuss zehrt an den Energiezellen, sodass das Ufo nach und nach an Höhe verliert. Kommt es den Jägern zu nahe, zerstört es sich selbst. Es gibt drei Ufos, bei 5.000 Punkten ein weiteres.\n\nIn BASIC auf Kassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit O, K, L und Komma, geschossen mit Feuerknopf oder Leertaste. Im Titelbild heißt das Spiel „Laser Blast“.",
+    "en": "In a UFO, the player hovers above a landscape and shoots at the robot fighters in pursuit. Standing still draws their fire. The laser overheats when fired continuously and then fails for a while, and every shot drains the power cells, so that the UFO gradually loses altitude. If it gets too close to the fighters it self-destructs. There are three UFOs, with another one at 5,000 points.\n\nWritten in BASIC on cassette for the unexpanded VIC-20. Played with a joystick or with O, K, L and comma, firing with the button or space. On the title screen the game is called “Laser Blast”."
+  },
+  "images": {
+    "ss": "images/6e/6e99957d17120c8bef20b3946dc817141a089a24.png",
+    "sstitle": "images/3e/3e57260fc3f6629b44d33b188038ea95fd2149cd.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

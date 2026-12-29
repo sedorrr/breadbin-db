@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "827ecbf61e2864d60c2a347d3fbc9802d19142a1",
+  "md5": "9e891aa04cfac71a6f56d6be11f9f6c8",
+  "crc32": "1fe91f69",
+  "size": 3579,
+  "format": "PRG",
+  "files": [
+    "Kongo Kong (1982)(Victory Software).prg"
+  ],
+  "title": "Kongo Kong",
+  "year": "1982",
+  "publisher": "Victory Software",
+  "developer": "Bruce Robinson",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Affe hält eine junge Frau gefangen und rollt Fässer die Gerüste hinunter. Der Spieler klettert über Leitern nach oben, springt über die Fässer und rettet die Gefangene. Für je drei Rettungen gibt es ein zusätzliches Leben.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick (Feuer springt) oder mit den Tasten F und G (links, rechts), K und M (hoch, runter) und Shift (Sprung). Victory Software bot das Spiel auch für den C64 an.\n\nCode: Bruce Robinson",
+  "texts": {
+    "de": "Ein Affe hält eine junge Frau gefangen und rollt Fässer die Gerüste hinunter. Der Spieler klettert über Leitern nach oben, springt über die Fässer und rettet die Gefangene. Für je drei Rettungen gibt es ein zusätzliches Leben.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick (Feuer springt) oder mit den Tasten F und G (links, rechts), K und M (hoch, runter) und Shift (Sprung). Victory Software bot das Spiel auch für den C64 an.\n\nCode: Bruce Robinson",
+    "en": "An ape holds a damsel captive and rolls barrels down the scaffolding. The player climbs ladders, jumps over the barrels and rescues her. Every three rescues earn an extra life.\n\nRuns on the unexpanded VIC-20. Played with a joystick (fire jumps) or with the keys F and G (left, right), K and M (up, down) and Shift (jump). Victory Software also offered the game for the C64.\n\nCode: Bruce Robinson"
+  },
+  "images": {
+    "ss": "images/4b/4bd8708c7e93ffdf852769ea79da3eb9dee7c51a.png",
+    "sstitle": "images/d8/d84b64b31e387f01d88892c8f89b7c4e640edbb2.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

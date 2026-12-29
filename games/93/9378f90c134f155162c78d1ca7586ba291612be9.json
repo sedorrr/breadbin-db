@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9378f90c134f155162c78d1ca7586ba291612be9",
+  "md5": "563d49a0a48224cd54e6fab74635668b",
+  "crc32": "eb9daaef",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "pyjamarama-vic20-1.5.d64"
+  ],
+  "title": "Pyjamarama",
+  "year": "2026",
+  "publisher": "gekka",
+  "developer": "gekka",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Spectrum-Spiels von Mikro-Gen (1984). Der schlafwandelnde Wally sucht im Traum den Schlüssel, um seinen Wecker aufzuziehen. Dazu läuft er durch die Räume des Hauses, trägt höchstens zwei Gegenstände und setzt sie an der richtigen Stelle ein, während Hindernisse an seiner Kraft zehren. Alle Räume und Rätsel des Vorbilds sind enthalten.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, erkennt PAL und NTSC selbst. A und D oder der Joystick bewegen Wally, Leertaste oder Feuer lässt ihn springen.",
+  "texts": {
+    "de": "Eine Umsetzung des Spectrum-Spiels von Mikro-Gen (1984). Der schlafwandelnde Wally sucht im Traum den Schlüssel, um seinen Wecker aufzuziehen. Dazu läuft er durch die Räume des Hauses, trägt höchstens zwei Gegenstände und setzt sie an der richtigen Stelle ein, während Hindernisse an seiner Kraft zehren. Alle Räume und Rätsel des Vorbilds sind enthalten.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, erkennt PAL und NTSC selbst. A und D oder der Joystick bewegen Wally, Leertaste oder Feuer lässt ihn springen.",
+    "en": "A conversion of the Spectrum game by Mikro-Gen (1984). Sleepwalking Wally is dreaming and looks for the key to wind his alarm clock. He wanders through the rooms of the house, carries at most two objects and uses them in the right place while obstacles sap his strength. All rooms and puzzles of the original are included.\n\nDisk for the VIC-20 with 35 KB expansion, detects PAL and NTSC itself. A and D or the joystick move Wally, space or fire makes him jump."
+  },
+  "images": {
+    "ss": "images/59/5986cdc51fb6d74e575b9189dd29b4f0edaf9c62.png",
+    "sstitle": "images/2a/2a02a612ef4ce2cda19b09d5d640fd76c53b2e13.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

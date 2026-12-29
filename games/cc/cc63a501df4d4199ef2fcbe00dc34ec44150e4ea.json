@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "cc63a501df4d4199ef2fcbe00dc34ec44150e4ea",
+  "md5": "d661999f83a486379b1e8f9ece76df51",
+  "crc32": "a92bfff2",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Jawbreaker II (1983)(Sierra)(PAL)[a][A000].crt"
+  ],
+  "title": "Jawbreaker II",
+  "year": "1983",
+  "publisher": "Sierra On-Line",
+  "developer": "Doug Whittaker",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler steuert ein Gebiss, das in waagerecht übereinanderliegenden Reihen alle Punkte frisst. Verfolger rollen durch die Reihen und dürfen es nicht erwischen. Zwischen den Reihen liegen Wände mit beweglichen Durchgängen, durch die das Gebiss die Reihe wechselt, während die Verfolger in ihrer Reihe bleiben. In der Bildmitte erscheinen Süßigkeiten für Zusatzpunkte.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gespielt wird mit Joystick oder Tastatur; die Tasten (Vorgabe I, K, J, L) lassen sich frei belegen, und vor dem Spiel wird eine Schwierigkeitsstufe von 0 bis 5 gewählt. Das Spiel erschien auch für Atari-Heimcomputer, Apple II, C64 und TI-99/4A.\n\nOriginalspiel: Chuck Bueche · Code (VC20): Doug Whittaker",
+  "texts": {
+    "de": "Der Spieler steuert ein Gebiss, das in waagerecht übereinanderliegenden Reihen alle Punkte frisst. Verfolger rollen durch die Reihen und dürfen es nicht erwischen. Zwischen den Reihen liegen Wände mit beweglichen Durchgängen, durch die das Gebiss die Reihe wechselt, während die Verfolger in ihrer Reihe bleiben. In der Bildmitte erscheinen Süßigkeiten für Zusatzpunkte.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gespielt wird mit Joystick oder Tastatur; die Tasten (Vorgabe I, K, J, L) lassen sich frei belegen, und vor dem Spiel wird eine Schwierigkeitsstufe von 0 bis 5 gewählt. Das Spiel erschien auch für Atari-Heimcomputer, Apple II, C64 und TI-99/4A.\n\nOriginalspiel: Chuck Bueche · Code (VC20): Doug Whittaker",
+    "en": "The player controls a set of teeth that eats all the dots in rows stacked one above the other. Pursuers roll through the rows and must not catch it. The rows are separated by walls with moving openings, which the teeth use to change rows while the pursuers stay in theirs. Sweets appear in the middle of the screen for bonus points.\n\nCartridge (8 KB) for the unexpanded VIC-20, runs on PAL and NTSC. Played with a joystick or the keyboard; the keys (I, K, J, L by default) can be redefined, and a skill level from 0 to 5 is chosen before the game. The game was also released for Atari home computers, Apple II, C64 and TI-99/4A.\n\nOriginal game: Chuck Bueche · Code (VIC-20): Doug Whittaker"
+  },
+  "images": {
+    "ss": "images/06/060f312b2c18b9d5bd5ff5fc013bd0eb5d0b62a2.png",
+    "sstitle": "images/44/4410b936c2149479decb2f68f27f0069df1b9177.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

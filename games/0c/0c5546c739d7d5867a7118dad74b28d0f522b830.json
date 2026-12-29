@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0c5546c739d7d5867a7118dad74b28d0f522b830",
+  "md5": "58e6644962d30f40ad562512c0dd7498",
+  "crc32": "020f6da7",
+  "size": 7114,
+  "format": "PRG",
+  "files": [
+    "Mille Bornes (2008)(Ubiali, Alessandro)[8k].prg"
+  ],
+  "title": "Mille Bornes",
+  "year": "2008",
+  "publisher": "Alessandro Ubiali",
+  "developer": "Alessandro Ubiali",
+  "genres": [
+    "Kartenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung des französischen Autorennen-Kartenspiels gegen den Computer. Mit Entfernungskarten versuchen beide Seiten, genau 1.000 Kilometer zurückzulegen. Pannen, Unfälle, Stoppschilder und Tempolimits bremsen den Gegner, passende Hilfskarten beheben den Schaden, Sicherheitskarten schützen dauerhaft. Nach jeder Runde wird abgerechnet, gespielt wird bis über 5.000 Punkte.\n\nIn BASIC für den VC20 mit 8 KByte Speichererweiterung, in englischer Sprache. Eingegeben wird über die Tastatur: P und die Kartennummer spielen eine Karte aus, D und die Nummer werfen sie ab.",
+  "texts": {
+    "de": "Umsetzung des französischen Autorennen-Kartenspiels gegen den Computer. Mit Entfernungskarten versuchen beide Seiten, genau 1.000 Kilometer zurückzulegen. Pannen, Unfälle, Stoppschilder und Tempolimits bremsen den Gegner, passende Hilfskarten beheben den Schaden, Sicherheitskarten schützen dauerhaft. Nach jeder Runde wird abgerechnet, gespielt wird bis über 5.000 Punkte.\n\nIn BASIC für den VC20 mit 8 KByte Speichererweiterung, in englischer Sprache. Eingegeben wird über die Tastatur: P und die Kartennummer spielen eine Karte aus, D und die Nummer werfen sie ab.",
+    "en": "An adaptation of the French motor-racing card game, played against the computer. Using distance cards, both sides try to cover exactly 1,000 kilometres. Breakdowns, accidents, stop signs and speed limits hold up the opponent, matching remedy cards repair the damage, and safety cards give lasting protection. Points are totalled after each round, and play continues until someone passes 5,000.\n\nWritten in BASIC for the VIC-20 with 8 KB memory expansion, in English. Input is by keyboard: P plus the card number plays a card, D plus the number discards it."
+  },
+  "images": {
+    "ss": "images/ea/ea9588860474ae9c6309a67992d9e2e1cb5603e4.png",
+    "sstitle": "images/f4/f470ff756cc59e832c05c6f32da0665d765385ed.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

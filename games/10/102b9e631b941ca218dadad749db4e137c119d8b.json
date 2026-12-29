@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "102b9e631b941ca218dadad749db4e137c119d8b",
+  "md5": "e072a2a8f2c798d750857a95aeea01a5",
+  "crc32": "68211c0d",
+  "size": 2708,
+  "format": "PRG",
+  "files": [
+    "Dare Devil (1983)(Anirog).prg"
+  ],
+  "title": "Dare Devil",
+  "year": "1983",
+  "publisher": "Anirog",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Fallschirmspringer soll auf einer Plattform landen, während ihn der Wind hin und her treibt. Der Spieler lenkt beim Sinken dagegen; wer danebenkommt, verpasst die Landung. Nach zehn Sprüngen wird gezählt, wie oft sie geglückt ist.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung. Gelenkt wird mit den Tasten L (links) und Semikolon (rechts), F1 startet.",
+  "texts": {
+    "de": "Ein Fallschirmspringer soll auf einer Plattform landen, während ihn der Wind hin und her treibt. Der Spieler lenkt beim Sinken dagegen; wer danebenkommt, verpasst die Landung. Nach zehn Sprüngen wird gezählt, wie oft sie geglückt ist.\n\nBASIC-Programm für den VC20 ohne Speichererweiterung. Gelenkt wird mit den Tasten L (links) und Semikolon (rechts), F1 startet.",
+    "en": "A parachutist has to land on a platform while the wind pushes him to and fro. The player steers against it on the way down; drift off course and the landing is missed. After ten jumps the game counts how many succeeded.\n\nBASIC program for the unexpanded VIC-20. Steered with the keys L (left) and semicolon (right); F1 starts."
+  },
+  "images": {
+    "ss": "images/d6/d67069f34fa25cef5099d491ea84a82da219d772.png",
+    "sstitle": "images/b6/b6ad73f6c46b926ce80baf4a108ae1f5b9bc0ab8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "a675150050a521cc2dc0bd89778ec1040d827468",
+  "md5": "568bc89be66580f901d2b4bc0bdb7508",
+  "crc32": "07fa7d07",
+  "size": 1856,
+  "format": "PRG",
+  "files": [
+    "Lunar Lander (1981)(Hi-Tech).prg"
+  ],
+  "title": "Lunar Lander",
+  "year": "1981",
+  "publisher": "Addcom Electronics",
+  "developer": "H. Nakano",
+  "genres": [
+    "Simulation",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Eine Mondlandefähre muss sicher auf dem vorgegebenen Landepunkt aufgesetzt werden. Der Spieler steuert den Sinkflug mit Schubstößen und behält dabei Treibstoff und Zeit im Blick. Gelungene Landungen bringen Punkte, ein Höchststand wird angezeigt.\n\nFür den VC20 ohne Speichererweiterung. Gesteuert wird über die Tastatur: J lenkt nach links, K gibt Schub nach oben, L lenkt nach rechts. Verbreitet wurde das Spiel auch unter dem Namen Hi-Tech.\n\nCode: H. Nakano",
+  "texts": {
+    "de": "Eine Mondlandefähre muss sicher auf dem vorgegebenen Landepunkt aufgesetzt werden. Der Spieler steuert den Sinkflug mit Schubstößen und behält dabei Treibstoff und Zeit im Blick. Gelungene Landungen bringen Punkte, ein Höchststand wird angezeigt.\n\nFür den VC20 ohne Speichererweiterung. Gesteuert wird über die Tastatur: J lenkt nach links, K gibt Schub nach oben, L lenkt nach rechts. Verbreitet wurde das Spiel auch unter dem Namen Hi-Tech.\n\nCode: H. Nakano",
+    "en": "A lunar module has to be set down safely on the marked landing point. The player controls the descent with bursts of thrust while keeping an eye on fuel and time. Successful landings score points, and a high score is shown.\n\nFor the unexpanded VIC-20. Controlled from the keyboard: J steers left, K fires the thruster upwards, L steers right. The game was also distributed under the Hi-Tech name.\n\nCode: H. Nakano"
+  },
+  "images": {
+    "ss": "images/c9/c91d0cfcf23ab9f2e32bf2101632304a48618d06.png",
+    "sstitle": "images/c6/c61ee1540d5c03b8720f52e7b69eee78495fae81.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

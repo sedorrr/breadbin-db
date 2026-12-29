@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "aa8ac5ca22c4aa429e49925a2f7f96eb14263744",
+  "md5": "16d88ba2d103a7289c7421f3fe0ed414",
+  "crc32": "e019a8e0",
+  "size": 3569,
+  "format": "PRG",
+  "files": [
+    "Game Theory (2007)(Denial).prg"
+  ],
+  "title": "Game Theory",
+  "year": "2007",
+  "publisher": "Denial",
+  "developer": "Jeffrey Daniels",
+  "genres": [
+    "Geschicklichkeit",
+    "Sammlung"
+  ],
+  "players": "1",
+  "synopsis": "Eine Folge kurzer Minispiele, die jeweils nur einen Knopfdruck im richtigen Moment oder schnelles Drücken verlangen. Dazu gehören ein Elfmeter, ein Pistolenduell, ein Autorennen, Gewichtheben, eine Geisterfalle und das Zerplatzen von Ballons. Ein Fehler beendet die Partie; gezählt wird, wie viele Aufgaben gelingen.\n\nDas in BASIC geschriebene Spiel kommt ohne Speichererweiterung aus und läuft auf PAL-Geräten. Gebraucht wird nur der Feuerknopf des Joysticks. Die ersten Minispiele folgen in fester Reihenfolge, danach wählt das Programm zufällig aus. 2008 erschien der Nachfolger „Game Theory 2“.\n\nCode: Jeffrey Daniels",
+  "texts": {
+    "de": "Eine Folge kurzer Minispiele, die jeweils nur einen Knopfdruck im richtigen Moment oder schnelles Drücken verlangen. Dazu gehören ein Elfmeter, ein Pistolenduell, ein Autorennen, Gewichtheben, eine Geisterfalle und das Zerplatzen von Ballons. Ein Fehler beendet die Partie; gezählt wird, wie viele Aufgaben gelingen.\n\nDas in BASIC geschriebene Spiel kommt ohne Speichererweiterung aus und läuft auf PAL-Geräten. Gebraucht wird nur der Feuerknopf des Joysticks. Die ersten Minispiele folgen in fester Reihenfolge, danach wählt das Programm zufällig aus. 2008 erschien der Nachfolger „Game Theory 2“.\n\nCode: Jeffrey Daniels",
+    "en": "A sequence of short minigames, each asking only for a button press at the right moment or for rapid pressing. They include a penalty kick, a pistol duel, a car race, weightlifting, a ghost trap and popping balloons. A mistake ends the game; the score is the number of tasks completed.\n\nWritten in BASIC, the game needs no memory expansion and runs on PAL machines. Only the joystick's fire button is used. The first minigames come in a fixed order, after which the program picks them at random. A sequel, Game Theory 2, followed in 2008.\n\nCode: Jeffrey Daniels"
+  },
+  "images": {
+    "ss": "images/05/05146d18edca455817c0b69636775ea6d3ba1eb3.png",
+    "sstitle": "images/af/afbfe782833ad0fedec07f8d8767116b1c6faa54.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

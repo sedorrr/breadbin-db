@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "354f8cf2010d5eba8220b702e4f75b95d0959bf1",
+  "md5": "3c491e18ffcb128698024d0b5df9696a",
+  "crc32": "59b01445",
+  "size": 386262,
+  "format": "TAP",
+  "files": [
+    "Compusport Baseball (1983)(K-Tel)[8k].tap"
+  ],
+  "title": "Compusport Baseball",
+  "year": "1983",
+  "publisher": "K-Tel",
+  "developer": "P&R Russo",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Eine Baseballpartie über neun Innings gegen den Computer. Für sich und für den Gegner wählt man je eine von vier historischen Mannschaften: die Giants von 1962, die Yankees von 1961 oder 1927 und die Dodgers von 1965. Die Spieler treten mit Namen an, und ihre Schlagdurchschnitte und Werferwerte fließen in die Ergebnisse ein.\n\nVC20 mit 8-KByte-Speichererweiterung, Kassette, Steuerung mit dem Joystick. Beim Schlagen bestimmt man mit dem Feuerknopf den Zeitpunkt des Schwungs, beim Werfen wählt man mit der Hebelrichtung eine von vier Wurfarten.\n\nCode: P&R Russo",
+  "texts": {
+    "de": "Eine Baseballpartie über neun Innings gegen den Computer. Für sich und für den Gegner wählt man je eine von vier historischen Mannschaften: die Giants von 1962, die Yankees von 1961 oder 1927 und die Dodgers von 1965. Die Spieler treten mit Namen an, und ihre Schlagdurchschnitte und Werferwerte fließen in die Ergebnisse ein.\n\nVC20 mit 8-KByte-Speichererweiterung, Kassette, Steuerung mit dem Joystick. Beim Schlagen bestimmt man mit dem Feuerknopf den Zeitpunkt des Schwungs, beim Werfen wählt man mit der Hebelrichtung eine von vier Wurfarten.\n\nCode: P&R Russo",
+    "en": "A nine-inning game of baseball against the computer. The player picks one of four historical teams for each side: the 1962 Giants, the 1961 or 1927 Yankees and the 1965 Dodgers. The players appear by name, and their batting averages and pitching figures affect the outcome.\n\nFor the VIC-20 with an 8 KB memory expansion, on cassette, played with a joystick. When batting, the fire button times the swing; when pitching, the direction of the stick selects one of four kinds of throw.\n\nCode: P&R Russo"
+  },
+  "images": {
+    "ss": "images/7c/7c6c1ddcecf64787abe987f15684ee43f10b5b56.png",
+    "sstitle": "images/71/718141ae07557521067f6e3c05946a76c1370b8e.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

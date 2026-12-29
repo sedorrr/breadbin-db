@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "758f02a1b1bcadc67e5300dbc04a81c8d10f7917",
+  "md5": "4022b486782188e641567065a16b5ad5",
+  "crc32": "cb904845",
+  "size": 718713,
+  "format": "TAP",
+  "files": [
+    "Starship Escape (1982)(Sumlock)[16k].tap"
+  ],
+  "title": "Starship Escape",
+  "year": "1982",
+  "publisher": "Sumlock",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Das eigene Raumschiff wurde von einem fremden Schiff eingefangen und zerlegt. Der Spieler durchsucht dessen Räume nach den Einzelteilen, bringt sie zur Luftschleuse und setzt das Schiff dort wieder zusammen. Androiden, Roboter und Weltraumspinnen stehen im Weg; viele lassen sich mit dem Laser abschießen, anderen muss man ausweichen. Der Roboterhund K9 hilft dabei.\n\nBenötigt eine Speichererweiterung von 16 KByte. Zu Beginn wählt man eine von vier Stufen (Genius, Pro, Gifted, Amateur) und ob mit Joystick gespielt wird. Nach gelungener Flucht wird die benötigte Zeit angezeigt.",
+  "texts": {
+    "de": "Das eigene Raumschiff wurde von einem fremden Schiff eingefangen und zerlegt. Der Spieler durchsucht dessen Räume nach den Einzelteilen, bringt sie zur Luftschleuse und setzt das Schiff dort wieder zusammen. Androiden, Roboter und Weltraumspinnen stehen im Weg; viele lassen sich mit dem Laser abschießen, anderen muss man ausweichen. Der Roboterhund K9 hilft dabei.\n\nBenötigt eine Speichererweiterung von 16 KByte. Zu Beginn wählt man eine von vier Stufen (Genius, Pro, Gifted, Amateur) und ob mit Joystick gespielt wird. Nach gelungener Flucht wird die benötigte Zeit angezeigt.",
+    "en": "The player's own spaceship has been captured by an alien craft and dismantled. The player searches its rooms for the parts, carries them to the air lock and reassembles the ship there. Androids, robots and space spiders are in the way; many can be shot with a laser, others have to be avoided. The robot dog K9 lends a hand.\n\nRequires a 16 KB memory expansion. At the start one of four levels is chosen (Genius, Pro, Gifted, Amateur) and whether to play with a joystick. After a successful escape the time taken is shown."
+  },
+  "images": {
+    "ss": "images/c0/c0abf664223c198f595fcf13088a4d01ed3e1114.png",
+    "sstitle": "images/08/086f9c36fc8a8cee0dbb8eb12781928ba80c02da.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "aec4be822ea36d0556cbb1f1eb085985f00713d8",
+  "md5": "93db1a2ae54b25b7e7f45c0931f8d574",
+  "crc32": "803b1cb0",
+  "size": 317178,
+  "format": "TAP",
+  "files": [
+    "Monster Maze (1981)(Creative).tap"
+  ],
+  "title": "Monster Maze",
+  "year": "1981",
+  "publisher": "Creative Software",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Eine kleine Figur sucht von links oben den Weg durch ein Labyrinth zum Ausgang rechts unten, während ein Monster umherstreift. Die Wände sind anfangs unsichtbar: Es wird immer nur der Teil des Labyrinths sichtbar, dem sich die Figur schon genähert hat. Gespielt wird in nummerierten Runden um Punkte.\n\nMaschinenprogramm auf Kassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten I (hoch), M (runter), J (links) und K (rechts), eine beliebige Taste startet. Das Spiel erschien zusammen mit „Math Hurdler“.",
+  "texts": {
+    "de": "Eine kleine Figur sucht von links oben den Weg durch ein Labyrinth zum Ausgang rechts unten, während ein Monster umherstreift. Die Wände sind anfangs unsichtbar: Es wird immer nur der Teil des Labyrinths sichtbar, dem sich die Figur schon genähert hat. Gespielt wird in nummerierten Runden um Punkte.\n\nMaschinenprogramm auf Kassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten I (hoch), M (runter), J (links) und K (rechts), eine beliebige Taste startet. Das Spiel erschien zusammen mit „Math Hurdler“.",
+    "en": "Starting at the top left, a small figure looks for the way through a maze to the exit at the bottom right while a monster roams about. The walls are invisible at first: only the parts of the maze the figure has already approached are shown. The game is played for points in numbered rounds.\n\nA machine code program on cassette for the unexpanded VIC-20. Played with a joystick or with the keys I (up), M (down), J (left) and K (right); any key starts the game. It was released together with “Math Hurdler”."
+  },
+  "images": {
+    "ss": "images/e7/e73f86b96bddc51506f029c2b4513243a156c338.png",
+    "sstitle": "images/ee/ee5965190b92ec150c1fb305e25df5dfab2ded1a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

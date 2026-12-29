@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "18e9803e6a4975936a882a3811939fc6dc4c9317",
+  "md5": "d20925b4d8c87f924b3d85c43748d2e0",
+  "crc32": "615d5ef9",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "escape-from-london_vic20.d64"
+  ],
+  "title": "Escape from London",
+  "year": "2026",
+  "publisher": "8bitSquad",
+  "developer": "Daz",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Ein Textadventure in englischer Sprache. Der Außerirdische Alf sucht einen Weg aus London und bewegt sich dabei durch 30 Stationen der U-Bahn. Unterwegs trifft er auf Leute und Gegenstände, mit denen er sich weiterhelfen muss. Das Spiel erschien 2013 für den C64, die VC20-Fassung kam 2026.\n\nDiskette für den VC20 mit 24-KByte-Erweiterung. Befehle werden als englische Wörter eingetippt; auf der Diskette liegt zusätzlich die Vorgeschichte.",
+  "texts": {
+    "de": "Ein Textadventure in englischer Sprache. Der Außerirdische Alf sucht einen Weg aus London und bewegt sich dabei durch 30 Stationen der U-Bahn. Unterwegs trifft er auf Leute und Gegenstände, mit denen er sich weiterhelfen muss. Das Spiel erschien 2013 für den C64, die VC20-Fassung kam 2026.\n\nDiskette für den VC20 mit 24-KByte-Erweiterung. Befehle werden als englische Wörter eingetippt; auf der Diskette liegt zusätzlich die Vorgeschichte.",
+    "en": "A text adventure in English. The alien Alf is looking for a way out of London and travels through 30 underground stations. On the way he meets people and finds objects that have to help him along. The game appeared for the C64 in 2013, the VIC-20 version followed in 2026.\n\nDisk for the VIC-20 with 24 KB expansion. Commands are typed as English words; the disk also contains the background story."
+  },
+  "images": {
+    "ss": "images/e7/e720412df12a8bd29928afe6f5fe04476f665854.png",
+    "sstitle": "images/31/314c5875127e00b7dda7c4da74b837fc7dbd6d47.png"
+  },
+  "platform": "vc20",
+  "model": "24k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

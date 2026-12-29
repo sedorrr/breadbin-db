@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "cdb3896e8612b758cdb46cc1d175e16b198f7482",
+  "md5": "824cfe22465a8e111fc8af2698441b88",
+  "crc32": "0b2f00a2",
+  "size": 487545,
+  "format": "TAP",
+  "files": [
+    "Krell (1982)(Rabitt).tap"
+  ],
+  "title": "Krell",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "developer": "Stuart Barnes",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Eine Abwandlung von „Space Invaders“: Vom unteren Bildrand aus schießt man, nach links und rechts beweglich, auf die Formationen der Außerirdischen. Schutzbunker für den Spieler gibt es nicht, dafür liegt eine Barriere oberhalb der Angreifer.\n\nVC20 ohne Speichererweiterung. L bewegt nach links, die Semikolon-Taste nach rechts, A feuert; alternativ Joystick. F1 startet.\n\nCode: Stuart Barnes",
+  "texts": {
+    "de": "Eine Abwandlung von „Space Invaders“: Vom unteren Bildrand aus schießt man, nach links und rechts beweglich, auf die Formationen der Außerirdischen. Schutzbunker für den Spieler gibt es nicht, dafür liegt eine Barriere oberhalb der Angreifer.\n\nVC20 ohne Speichererweiterung. L bewegt nach links, die Semikolon-Taste nach rechts, A feuert; alternativ Joystick. F1 startet.\n\nCode: Stuart Barnes",
+    "en": "A variation on “Space Invaders”: moving left and right along the bottom of the screen, the player shoots at the alien formations. There are no shelters for the player; instead a barrier lies above the attackers.\n\nUnexpanded VIC-20. L moves left, the semicolon key moves right, A fires; a joystick can be used instead. F1 starts.\n\nCode: Stuart Barnes"
+  },
+  "images": {
+    "ss": "images/c6/c6997231081d84d160cf3e4a427e950480d7dfd7.png",
+    "sstitle": "images/08/080d13c469030e71928084fbca0d0682de32c755.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

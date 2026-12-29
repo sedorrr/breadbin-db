@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d5195d8f2123ea9525c377bb1fbd680676b9c41a",
+  "md5": "05f3ca8f315d92141649f69edf36f19d",
+  "crc32": "8e7814be",
+  "size": 885439,
+  "format": "TAP",
+  "files": [
+    "Bomber Mission (1984)(Commodore)[16k].tap"
+  ],
+  "title": "Bomber Mission",
+  "year": "1984",
+  "publisher": "Commodore",
+  "developer": "Cybergram Designs",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Als Pilot eines Jagdbombers fliegt man einen Angriff im Feindgebiet. Vorab wählt man eines von drei angebotenen Zielen, die Waffen und die Treibstoffmenge für Hin- und Rückflug. Dann muss man rechtzeitig starten, das Ziel anfliegen, sich gegen feindliche Treffer behaupten und die Maschine wieder sicher landen.\n\nBenötigt den VC20 mit 16 KByte Speichererweiterung; erschienen auf Kassette. Die Fluglage wird mit dem Joystick gesteuert, der Feuerknopf löst Bordkanone und Waffen aus, F5 und F7 regeln den Schub, weitere Tasten bedienen Klappen und Fahrwerk. Die Texte sind englisch.\n\nCode: Jan Kaliciak",
+  "texts": {
+    "de": "Als Pilot eines Jagdbombers fliegt man einen Angriff im Feindgebiet. Vorab wählt man eines von drei angebotenen Zielen, die Waffen und die Treibstoffmenge für Hin- und Rückflug. Dann muss man rechtzeitig starten, das Ziel anfliegen, sich gegen feindliche Treffer behaupten und die Maschine wieder sicher landen.\n\nBenötigt den VC20 mit 16 KByte Speichererweiterung; erschienen auf Kassette. Die Fluglage wird mit dem Joystick gesteuert, der Feuerknopf löst Bordkanone und Waffen aus, F5 und F7 regeln den Schub, weitere Tasten bedienen Klappen und Fahrwerk. Die Texte sind englisch.\n\nCode: Jan Kaliciak",
+    "en": "As the pilot of a fighter-bomber you fly a strike in enemy territory. Beforehand you choose one of three offered targets, the weapons and the amount of fuel for the trip out and back. Then you have to take off in time, approach the target, survive enemy hits and land the aircraft safely again.\n\nRequires a VIC-20 with 16 KB memory expansion; released on cassette. The joystick controls the attitude, the button fires the cannon and weapons, F5 and F7 set the throttle, and further keys operate flaps and wheels. All text is in English.\n\nCode: Jan Kaliciak"
+  },
+  "images": {
+    "ss": "images/bc/bcc94d0de988aaab2feef4e79e57d487f4830cda.png",
+    "sstitle": "images/bc/bcc94d0de988aaab2feef4e79e57d487f4830cda.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

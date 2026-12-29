@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "34113241ab1a7b82bd6dfa027521abd5ae22000e",
+  "md5": "eb5041b9286ff07b0affc5a898997520",
+  "crc32": "4ceb474e",
+  "size": 2758,
+  "format": "PRG",
+  "files": [
+    "Tetris (2007)(Porcino, Antonino - Di Battista, Nicola)[Alternate Version].prg"
+  ],
+  "title": "Tetris",
+  "year": "2007",
+  "publisher": "NBLA000, nippur72",
+  "developer": "Nicola Di Battista (NBLA000), Antonino Porcino (nippur72)",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Fallende Steine werden so gedreht und abgelegt, dass vollständige Reihen entstehen, die dann verschwinden. Jeder gesetzte Stein bringt einen Punkt, eine bis vier Reihen auf einmal 5, 15, 40 oder 90 Punkte.\n\nAbgewandelte Fassung von NBLA000 nach dem Tetris von nippur72 (2006) für den VC20 ohne Speichererweiterung. Gespielt wird mit Joystick oder den Tasten J, K, L, M, die Leertaste lässt den Stein fallen. Im Menü startet F1, F3 zeigt die Anleitung, F5 wählt den Level, F7 schaltet die Wand ein oder aus.\n\nCode: NBLA000, nippur72",
+  "texts": {
+    "de": "Fallende Steine werden so gedreht und abgelegt, dass vollständige Reihen entstehen, die dann verschwinden. Jeder gesetzte Stein bringt einen Punkt, eine bis vier Reihen auf einmal 5, 15, 40 oder 90 Punkte.\n\nAbgewandelte Fassung von NBLA000 nach dem Tetris von nippur72 (2006) für den VC20 ohne Speichererweiterung. Gespielt wird mit Joystick oder den Tasten J, K, L, M, die Leertaste lässt den Stein fallen. Im Menü startet F1, F3 zeigt die Anleitung, F5 wählt den Level, F7 schaltet die Wand ein oder aus.\n\nCode: NBLA000, nippur72",
+    "en": "Falling pieces are rotated and placed so that complete rows are formed, which then disappear. Every piece placed earns one point, and clearing one to four rows at once earns 5, 15, 40 or 90 points.\n\nAlternate version by NBLA000 of nippur72's Tetris (2006) for the unexpanded VIC-20. Played with a joystick or the keys J, K, L and M; Space drops the piece. In the menu F1 starts, F3 shows the instructions, F5 selects the level and F7 turns the wall on or off.\n\nCode: NBLA000, nippur72"
+  },
+  "images": {
+    "ss": "images/4a/4a01e0ee42e5eedf2258384af09a3040efbea599.png",
+    "sstitle": "images/6d/6de39b65ad871d0c6d87ec9d5b903cc3360ec0b9.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

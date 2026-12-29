@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "20cf3e8d85e31307ae5e46dae4df594a351f040b",
+  "md5": "5fc8e591207d17b82d641ed07c2385ba",
+  "crc32": "d6be15c9",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Crossfire (1981)(Sierra)(PAL)[a][A000].crt"
+  ],
+  "title": "Crossfire",
+  "year": "1981",
+  "publisher": "Sierra On-Line",
+  "genres": [
+    "Shoot'em Up",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "In einem Raster aus Häuserblöcken steuert der Spieler ein Schiff, das nur an den Kreuzungen anhalten kann. Von den Rändern rücken Gegner in die Straßen vor und müssen abgeschossen werden, wobei stets nur ein eigener Schuss unterwegs ist. Die Munition ist begrenzt. Bonusgegenstände in der Mitte des Spielfelds bringen zusätzliche Punkte.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC; das Spiel gab es außerdem auf Kassette. Gesteuert wird mit dem Joystick. Umsetzung des Apple-II-Spiels von Jay Sullivan. Punkte, Schiffe und verbleibende Schüsse stehen am rechten Bildrand.",
+  "texts": {
+    "de": "In einem Raster aus Häuserblöcken steuert der Spieler ein Schiff, das nur an den Kreuzungen anhalten kann. Von den Rändern rücken Gegner in die Straßen vor und müssen abgeschossen werden, wobei stets nur ein eigener Schuss unterwegs ist. Die Munition ist begrenzt. Bonusgegenstände in der Mitte des Spielfelds bringen zusätzliche Punkte.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC; das Spiel gab es außerdem auf Kassette. Gesteuert wird mit dem Joystick. Umsetzung des Apple-II-Spiels von Jay Sullivan. Punkte, Schiffe und verbleibende Schüsse stehen am rechten Bildrand.",
+    "en": "The player steers a ship through a grid of city blocks and can stop only at the intersections. Enemies move into the streets from the edges and have to be shot, with only one of the player's shots in flight at a time. Ammunition is limited. Bonus items in the middle of the playfield are worth extra points.\n\nCartridge (8 KB) for the unexpanded VIC-20, runs on PAL and NTSC; the game was also sold on cassette. Played with a joystick. A conversion of Jay Sullivan's Apple II game. Score, ships and remaining shots are shown on the right-hand side of the screen."
+  },
+  "images": {
+    "ss": "images/ea/ea8f17c655a7f335924d1917d2010ee9f4693de3.png",
+    "sstitle": "images/42/4269e1252f9a63fab8cad07e92596b021d716454.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

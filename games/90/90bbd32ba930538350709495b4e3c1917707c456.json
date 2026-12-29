@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "90bbd32ba930538350709495b4e3c1917707c456",
+  "md5": "3eeaeac8a749797c1ed4994f52af47a8",
+  "crc32": "8d7b1e27",
+  "size": 3577,
+  "format": "PRG",
+  "files": [
+    "Spy Mouse (2006)(Denial).prg"
+  ],
+  "title": "Spy Mouse",
+  "year": "2006",
+  "publisher": "Denial",
+  "developer": "Jeffrey Daniels",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Eine Maus als Spion: Die Bombe ist scharf, und bis zur Explosion bleiben rund 500 Sekunden. Der Spieler läuft von Raum zu Raum, sucht die acht nummerierten Räume mit den gesuchten Gegenständen und schnappt sich dort jeweils das Fundstück, bevor die Zeit im Raum abläuft. Verfolger beenden das Spiel bei Berührung. Wer die Rettungsrakete erreicht, entkommt; angezeigt wird, wie viele der acht Gegenstände gefunden wurden.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick.",
+  "texts": {
+    "de": "Eine Maus als Spion: Die Bombe ist scharf, und bis zur Explosion bleiben rund 500 Sekunden. Der Spieler läuft von Raum zu Raum, sucht die acht nummerierten Räume mit den gesuchten Gegenständen und schnappt sich dort jeweils das Fundstück, bevor die Zeit im Raum abläuft. Verfolger beenden das Spiel bei Berührung. Wer die Rettungsrakete erreicht, entkommt; angezeigt wird, wie viele der acht Gegenstände gefunden wurden.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick.",
+    "en": "A mouse turned spy: the bomb is set and roughly 500 seconds remain until it goes off. The player moves from room to room, looks for the eight numbered rooms that hold the wanted objects and has to grab each find before the time in that room runs out. Being caught by a pursuer ends the game. Reaching the escape rocket means getting away, and the game shows how many of the eight objects were found.\n\nWritten in BASIC for the unexpanded VIC-20. Played with a joystick."
+  },
+  "images": {
+    "ss": "images/50/5041d0e65c08b14a8c5259312934262839d6b013.png",
+    "sstitle": "images/9c/9c29fb67b7b3fc3210afc4ce06aac0c3fc0f7382.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

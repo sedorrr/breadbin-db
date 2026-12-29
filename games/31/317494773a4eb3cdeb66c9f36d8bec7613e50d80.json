@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "317494773a4eb3cdeb66c9f36d8bec7613e50d80",
+  "md5": "9d05834c3f72584239af91bd3cab1baf",
+  "crc32": "c521d02f",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Rat Hotel (1982)(Creative)[a2][A000].crt"
+  ],
+  "title": "Rat Hotel",
+  "year": "1982",
+  "publisher": "Creative Software",
+  "developer": "Joanne Lee (Tensor Technology)",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Die Ratte Ermine will im Hotel Paradisio aus dem obersten Stock in den Keller, wo ein riesiger Käse wartet. Auf jedem der sechs Stockwerke muss sie erst allen Käse fressen, bevor sie mit dem Aufzug am Bildrand weiter nach unten fahren darf. Hausmeister Waldo macht mit der Flinte Jagd auf sie, dazu sind Fallen aufgestellt, und schwarzer Käse lähmt für kurze Zeit. Ein Durchgang dauert höchstens drei Minuten; im Keller angekommen, beginnt das Spiel auf einer schwereren Stufe von vorn.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung; es gibt Fassungen für PAL und NTSC. Gespielt wird mit dem Joystick, fünf Schwierigkeitsstufen stehen zur Wahl. Den Aufzug ruft man, indem man die Ratte ganz an den linken oder rechten Rand und dann nach unten steuert.\n\nCode: Joanne Lee („Jolee“)",
+  "texts": {
+    "de": "Die Ratte Ermine will im Hotel Paradisio aus dem obersten Stock in den Keller, wo ein riesiger Käse wartet. Auf jedem der sechs Stockwerke muss sie erst allen Käse fressen, bevor sie mit dem Aufzug am Bildrand weiter nach unten fahren darf. Hausmeister Waldo macht mit der Flinte Jagd auf sie, dazu sind Fallen aufgestellt, und schwarzer Käse lähmt für kurze Zeit. Ein Durchgang dauert höchstens drei Minuten; im Keller angekommen, beginnt das Spiel auf einer schwereren Stufe von vorn.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung; es gibt Fassungen für PAL und NTSC. Gespielt wird mit dem Joystick, fünf Schwierigkeitsstufen stehen zur Wahl. Den Aufzug ruft man, indem man die Ratte ganz an den linken oder rechten Rand und dann nach unten steuert.\n\nCode: Joanne Lee („Jolee“)",
+    "en": "Ermine the rat wants to get from the top floor of the Hotel Paradisio to the basement, where a giant cheese awaits. On each of the six floors she has to eat all the cheese before the elevator at the edge of the screen will take her further down. Waldo the maintenance man hunts her with a gun, traps have been set, and black cheese paralyses her for a moment. Each attempt lasts three minutes at most; once the basement is reached, the game starts over at a harder level.\n\nCartridge (8 KB) for the unexpanded VIC-20; there are versions for PAL and NTSC. Played with a joystick, with five skill levels to choose from. The elevator is called by steering the rat to the far left or right edge and then down.\n\nCode: Joanne Lee (“Jolee”)"
+  },
+  "images": {
+    "ss": "images/cd/cdf30100223da4dbd7e395d9c66c7682129b1454.png",
+    "sstitle": "images/0d/0df1c1ef1b5575f26e1d25b5c4e8835c84b741a9.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

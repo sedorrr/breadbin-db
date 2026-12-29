@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4805eb925b1896588c47fea01cdd4c04eedbf7d6",
+  "md5": "6bf2253625a4aa2ad2a1875cb2704560",
+  "crc32": "02c22764",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Monster Maze (1982)(Epyx)[A000].crt"
+  ],
+  "title": "Monster Maze",
+  "year": "1982",
+  "publisher": "Epyx",
+  "developer": "Robert A. Schilling",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler läuft in Ich-Perspektive durch ein Labyrinth aus Strichgrafik-Gängen, sammelt Goldbarren und weicht Monstern aus, die sich in Echtzeit nähern. Das Labyrinth hat mehrere Stockwerke, die durch Gruben verbunden sind; Vitaminpillen erlauben für eine begrenzte Zahl von Schritten den Angriff auf die Monster. Eine Übersichtskarte lässt sich einblenden.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung. Vor dem Spiel wird gefragt, ob die Schwierigkeit mit dem Punktestand steigen soll, außerdem lässt sich die Startstufe von 0 bis 8 wählen. Gesteuert wird mit dem Joystick (vorwärts gehen, drehen, Sprung über Gruben durch Ziehen nach hinten); die Rahmenfarbe zeigt die Blickrichtung an.\n\nCode: R. A. Schilling",
+  "texts": {
+    "de": "Der Spieler läuft in Ich-Perspektive durch ein Labyrinth aus Strichgrafik-Gängen, sammelt Goldbarren und weicht Monstern aus, die sich in Echtzeit nähern. Das Labyrinth hat mehrere Stockwerke, die durch Gruben verbunden sind; Vitaminpillen erlauben für eine begrenzte Zahl von Schritten den Angriff auf die Monster. Eine Übersichtskarte lässt sich einblenden.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung. Vor dem Spiel wird gefragt, ob die Schwierigkeit mit dem Punktestand steigen soll, außerdem lässt sich die Startstufe von 0 bis 8 wählen. Gesteuert wird mit dem Joystick (vorwärts gehen, drehen, Sprung über Gruben durch Ziehen nach hinten); die Rahmenfarbe zeigt die Blickrichtung an.\n\nCode: R. A. Schilling",
+    "en": "The player walks in first person through a maze of line-drawn corridors, collecting gold bars and avoiding monsters that close in in real time. The maze has several floors connected by pits; vitamin pills allow the player to attack the monsters for a limited number of steps. An overview map can be called up.\n\n8 KB cartridge for the unexpanded VIC-20. Before play the game asks whether the difficulty should rise with the score, and a starting level from 0 to 8 can be chosen. Played with a joystick (walk forward, turn, pull back to jump a pit); the border colour shows the direction the player is facing.\n\nCode: R. A. Schilling"
+  },
+  "images": {
+    "ss": "images/73/73a068ba6f610065eb4b35f3fbf99f307143b1a9.png",
+    "sstitle": "images/be/bea15c19ed678f0fe477742603ee0896943c83ee.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

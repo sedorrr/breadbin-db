@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "baafdeec93f30c38e4f624b0ae9c1bd7d5cbd9e9",
+  "md5": "186f6a5a7666009e366613896871f933",
+  "crc32": "1773e228",
+  "size": 3582,
+  "format": "PRG",
+  "files": [
+    "Rockman.prg"
+  ],
+  "title": "Rockman Remastered",
+  "year": "2026",
+  "publisher": "Xerra",
+  "developer": "Tony Brice (Xerra)",
+  "genres": [
+    "Puzzle",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Eine überarbeitete Fassung des Mastertronic-Spiels „Rockman“ von 1984. In 20 Höhlenräumen gräbt sich der Spieler durch die Erde und sammelt je acht Diamanten ein. Felsen fallen, sobald sie den Halt verlieren, und lassen sich mit dem Feuerknopf seitlich schieben; Monster graben sich durch die Gänge, und die Zeit ist begrenzt. Mit vier Diamanten im Raum kann eine Falle zerstört werden. Neu sind eine berichtigte Fassung der Melodie „Popcorn“ und feste Tasten; der Vorlader entfällt.\n\nProgramm für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit Q, A, O und P; F1 hält an, F3 beginnt neu, M schaltet die Musik um.",
+  "texts": {
+    "de": "Eine überarbeitete Fassung des Mastertronic-Spiels „Rockman“ von 1984. In 20 Höhlenräumen gräbt sich der Spieler durch die Erde und sammelt je acht Diamanten ein. Felsen fallen, sobald sie den Halt verlieren, und lassen sich mit dem Feuerknopf seitlich schieben; Monster graben sich durch die Gänge, und die Zeit ist begrenzt. Mit vier Diamanten im Raum kann eine Falle zerstört werden. Neu sind eine berichtigte Fassung der Melodie „Popcorn“ und feste Tasten; der Vorlader entfällt.\n\nProgramm für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit Q, A, O und P; F1 hält an, F3 beginnt neu, M schaltet die Musik um.",
+    "en": "A revised version of the 1984 Mastertronic game “Rockman”. In 20 cave rooms the player digs through the earth and collects eight diamonds each. Rocks fall as soon as they lose their support and can be pushed sideways with the fire button; monsters dig through the tunnels, and time is limited. With four diamonds collected in a room a trap can be destroyed. New are a corrected version of the tune “Popcorn” and fixed keys, and the separate loader is gone.\n\nProgram for the unexpanded VIC-20. Played with a joystick or with Q, A, O and P; F1 pauses, F3 starts again and M toggles the music."
+  },
+  "images": {
+    "ss": "images/7b/7b960399dee6f49a001b15dd03555c980b83e8b8.png",
+    "sstitle": "images/16/1642339983a9cfca6e85196cf27c5ce6097818ea.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

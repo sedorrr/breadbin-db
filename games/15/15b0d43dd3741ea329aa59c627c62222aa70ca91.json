@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "15b0d43dd3741ea329aa59c627c62222aa70ca91",
+  "md5": "f0b94ab9d8eb407d07025b20a7b860a9",
+  "crc32": "62f7f4a3",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Pac-Man (1983)(Atarisoft)[a2][A000].crt"
+  ],
+  "title": "Pac-Man",
+  "year": "1983",
+  "publisher": "Atarisoft",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Pac-Man frisst sich durch ein Labyrinth voller Punkte und wird dabei von vier Geistern verfolgt. Große Kraftpillen drehen das Verhältnis für kurze Zeit um: Dann kann er die Geister selbst fressen. Ist das Labyrinth leer, beginnt die nächste Runde.\n\nSteckmodul (RX8501, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Lizenzierte Umsetzung des Namco-Automaten. Gesteuert wird mit dem Joystick; F3 wählt ein oder zwei Spieler, F5 den Schwierigkeitsgrad, F1 oder der Feuerknopf startet und F7 setzt das Spiel zurück.",
+  "texts": {
+    "de": "Pac-Man frisst sich durch ein Labyrinth voller Punkte und wird dabei von vier Geistern verfolgt. Große Kraftpillen drehen das Verhältnis für kurze Zeit um: Dann kann er die Geister selbst fressen. Ist das Labyrinth leer, beginnt die nächste Runde.\n\nSteckmodul (RX8501, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Lizenzierte Umsetzung des Namco-Automaten. Gesteuert wird mit dem Joystick; F3 wählt ein oder zwei Spieler, F5 den Schwierigkeitsgrad, F1 oder der Feuerknopf startet und F7 setzt das Spiel zurück.",
+    "en": "Pac-Man eats his way through a maze full of dots while four ghosts chase him. Large power pellets briefly turn the tables and let him eat the ghosts instead. Once the maze is empty, the next round begins.\n\nCartridge (RX8501, 8 KB) for the unexpanded VIC-20, runs on PAL and NTSC. A licensed conversion of the Namco arcade game. Played with a joystick; F3 selects one or two players, F5 the skill level, F1 or the fire button starts and F7 resets the game."
+  },
+  "images": {
+    "ss": "images/e9/e9ace7d35b4b0444d34632b4bf9e1b6bca0203ee.png",
+    "sstitle": "images/b3/b303ac06396360a381467eadfe468507531c8071.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

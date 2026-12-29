@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "683844bfba520840df629132091509b7cc64df85",
+  "md5": "a01734c8c741a1728976f9d3755725e2",
+  "crc32": "f036ea9f",
+  "size": 7969,
+  "format": "PRG",
+  "files": [
+    "Sword of Fargoal (1982)(Epyx)[16k].prg"
+  ],
+  "title": "Sword of Fargoal",
+  "year": "1982",
+  "publisher": "Epyx",
+  "developer": "Jeff McCord",
+  "genres": [
+    "Rollenspiele",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Ein Krieger steigt in einen Kerker hinab, um das Schwert von Fargoal zu finden. Die Stockwerke werden für jedes Spiel zufällig erzeugt, liegen im Dunkeln und werden erst beim Erkunden sichtbar. Unterwegs warten Monster, Fallen, Schätze, Heiltränke und Zauber wie Unsichtbarkeit, Teleport oder Schild; Kämpfe bringen Erfahrung. Mit dem Schwert in der Hand muss der Krieger vor Ablauf einer Frist wieder hinaus.\n\nKassettenspiel für den VC20 mit 16 KB Speichererweiterung, PAL und NTSC. Bewegt wird die Figur mit dem Joystick, Befehle wie Heiltrank, Zauber oder Treppe liegen auf der Tastatur. Die VC20-Fassung ist die ursprüngliche, 1983 folgte die für den C64. Vorläufer war McCords BASIC-Spiel Gammaquest II.\n\nCode: Jeff McCord",
+  "texts": {
+    "de": "Ein Krieger steigt in einen Kerker hinab, um das Schwert von Fargoal zu finden. Die Stockwerke werden für jedes Spiel zufällig erzeugt, liegen im Dunkeln und werden erst beim Erkunden sichtbar. Unterwegs warten Monster, Fallen, Schätze, Heiltränke und Zauber wie Unsichtbarkeit, Teleport oder Schild; Kämpfe bringen Erfahrung. Mit dem Schwert in der Hand muss der Krieger vor Ablauf einer Frist wieder hinaus.\n\nKassettenspiel für den VC20 mit 16 KB Speichererweiterung, PAL und NTSC. Bewegt wird die Figur mit dem Joystick, Befehle wie Heiltrank, Zauber oder Treppe liegen auf der Tastatur. Die VC20-Fassung ist die ursprüngliche, 1983 folgte die für den C64. Vorläufer war McCords BASIC-Spiel Gammaquest II.\n\nCode: Jeff McCord",
+    "en": "A warrior descends into a dungeon to find the Sword of Fargoal. The floors are generated at random for each game, lie in darkness and only become visible as they are explored. Monsters, traps, treasure, healing potions and spells such as invisibility, teleport or shield await along the way, and combat brings experience. With the sword in hand, the warrior has to get out again before a time limit expires.\n\nCassette game for the VIC-20 with a 16K memory expansion, PAL and NTSC. The character is moved by joystick, while commands such as healing potion, spells or stairs are on the keyboard. The VIC-20 version is the original one; the C64 version followed in 1983. Its predecessor was McCord's BASIC game Gammaquest II.\n\nCode: Jeff McCord"
+  },
+  "images": {
+    "ss": "images/75/75732f93f3c581c2f202839fa2e80b539b3fc02d.png",
+    "sstitle": "images/19/1980f035715acdca7caddc47959f0c9dd382eede.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

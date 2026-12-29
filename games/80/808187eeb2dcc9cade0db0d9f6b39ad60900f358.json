@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "808187eeb2dcc9cade0db0d9f6b39ad60900f358",
+  "md5": "3a6b95c82001a18e391db26ba67b3492",
+  "crc32": "a8af828a",
+  "size": 204574,
+  "format": "TAP",
+  "files": [
+    "VIC Bowling (1982)(CommData).tap"
+  ],
+  "title": "VIC Bowling",
+  "year": "1982",
+  "publisher": "Comm*Data Computer House",
+  "developer": "B & D Houck",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Bowling von oben gesehen, mit zehn Pins am rechten Ende der Bahn. Vor jedem Wurf legt der Spieler fest, auf welcher Linie die Kugel startet und wo sie ankommen soll; während sie rollt, kann er ihr noch einen Drall nach oben oder unten geben. Gespielt werden zehn Durchgänge, Strikes, Spares und Bonuswürfe rechnet das Programm auf dem Punktezettel ab.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC geschrieben. Start und Ziel werden mit den Tasten 1 bis 7 eingegeben, F1 und F7 lenken die rollende Kugel ab. Nach dem Ende startet F1 neu.\n\nCode: B & D Houck",
+  "texts": {
+    "de": "Bowling von oben gesehen, mit zehn Pins am rechten Ende der Bahn. Vor jedem Wurf legt der Spieler fest, auf welcher Linie die Kugel startet und wo sie ankommen soll; während sie rollt, kann er ihr noch einen Drall nach oben oder unten geben. Gespielt werden zehn Durchgänge, Strikes, Spares und Bonuswürfe rechnet das Programm auf dem Punktezettel ab.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC geschrieben. Start und Ziel werden mit den Tasten 1 bis 7 eingegeben, F1 und F7 lenken die rollende Kugel ab. Nach dem Ende startet F1 neu.\n\nCode: B & D Houck",
+    "en": "Bowling seen from above, with ten pins at the right-hand end of the lane. Before each throw the player sets the line on which the ball starts and the one it should reach; while it is rolling it can still be given a hook up or down. A game has ten frames, and the program keeps the score sheet including strikes, spares and bonus throws.\n\nCassette for the unexpanded VIC-20, written in BASIC. Start and finish are entered with the keys 1 to 7, and F1 and F7 bend the path of the rolling ball. F1 starts a new game at the end.\n\nCode: B & D Houck"
+  },
+  "images": {
+    "ss": "images/ff/ff2420139d112cf8de1e4b106611b4d6a5a2536e.png",
+    "sstitle": "images/20/20fa8952c8558f80ab30108181da9a56f97f173e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

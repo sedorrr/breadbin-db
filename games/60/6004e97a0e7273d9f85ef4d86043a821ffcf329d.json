@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "6004e97a0e7273d9f85ef4d86043a821ffcf329d",
+  "md5": "6633f71d9ee0303383971c2d79a802e2",
+  "crc32": "d9db78aa",
+  "size": 4098,
+  "format": "CRT",
+  "files": [
+    "Close Encounters of the Worst Kind (1983)(OEM)(NTSC)[A000][soft reset to start].crt"
+  ],
+  "title": "Close Encounters of the Worst Kind",
+  "year": "1983",
+  "publisher": "O.E.M.",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1-2",
+  "synopsis": "Am unteren Bildrand steuert der Spieler ein kleines Schiff seitwärts und schießt nach oben auf rasch anfliegende fremde Raumschiffe. Ganz oben zieht außerdem ein Schiff hin und her, das auf den Spieler feuert. Zu zweit treten beide gleichzeitig mit je eigenem Schiff an.\n\nSteckmodul (4 KByte) für den VC20 ohne Speichererweiterung, NTSC. Zu Beginn wird das Spieltempo von 1 bis 9 gewählt; die Punkte werden für beide Spieler getrennt gezählt.",
+  "texts": {
+    "de": "Am unteren Bildrand steuert der Spieler ein kleines Schiff seitwärts und schießt nach oben auf rasch anfliegende fremde Raumschiffe. Ganz oben zieht außerdem ein Schiff hin und her, das auf den Spieler feuert. Zu zweit treten beide gleichzeitig mit je eigenem Schiff an.\n\nSteckmodul (4 KByte) für den VC20 ohne Speichererweiterung, NTSC. Zu Beginn wird das Spieltempo von 1 bis 9 gewählt; die Punkte werden für beide Spieler getrennt gezählt.",
+    "en": "At the bottom of the screen the player moves a small ship sideways and fires upwards at fast-approaching alien craft. Another ship travels back and forth along the top and shoots at the player. Two players can take part at the same time, each with their own ship.\n\n4 KB cartridge for the unexpanded VIC-20, NTSC. At the start the game speed is chosen from 1 to 9, and points are counted separately for both players."
+  },
+  "images": {
+    "ss": "images/ba/ba14217e3443b9b5316cfec1d0d41b9b8b9727aa.png",
+    "sstitle": "images/32/3233c76d9aac6f17c8d552306826e83f73dcf485.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

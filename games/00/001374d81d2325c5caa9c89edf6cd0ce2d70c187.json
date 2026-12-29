@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "001374d81d2325c5caa9c89edf6cd0ce2d70c187",
+  "md5": "1ea45a98a7476981ce0978661cc85b93",
+  "crc32": "d769ab2e",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Number Crunch (1982)(Spectravision)(NTSC)[a][A000].crt"
+  ],
+  "title": "Number Crunch",
+  "year": "1982",
+  "publisher": "Spectravideo",
+  "developer": "Greg Carbonaro",
+  "genres": [
+    "Lernspiel",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Rechenspiel mit einem Tausendfüßler. Über das Spielfeld sind Ziffern und Rechenzeichen verstreut, unten steht das Ergebnis einer Gleichung, deren linke Seite fehlt. Der Tausendfüßler sammelt die Zeichen ein, mit denen die Rechnung aufgeht; drei weitere Tiere stehen als Reserve bereit.\n\nModul für den VC20 ohne Speichererweiterung, ausgelegt auf NTSC. Es gibt vier Schwierigkeitsstufen.\n\nCode: Greg Carbonaro",
+  "texts": {
+    "de": "Ein Rechenspiel mit einem Tausendfüßler. Über das Spielfeld sind Ziffern und Rechenzeichen verstreut, unten steht das Ergebnis einer Gleichung, deren linke Seite fehlt. Der Tausendfüßler sammelt die Zeichen ein, mit denen die Rechnung aufgeht; drei weitere Tiere stehen als Reserve bereit.\n\nModul für den VC20 ohne Speichererweiterung, ausgelegt auf NTSC. Es gibt vier Schwierigkeitsstufen.\n\nCode: Greg Carbonaro",
+    "en": "An arithmetic game starring a centipede. Digits and operators are scattered across the playfield, and at the bottom is the result of an equation whose left-hand side is missing. The centipede collects the characters that make the sum work out; three more creatures wait in reserve.\n\nCartridge for the unexpanded VIC-20, designed for NTSC. There are four difficulty levels.\n\nCode: Greg Carbonaro"
+  },
+  "images": {
+    "ss": "images/cb/cb501ceb04083c84189c9ecb2705cc78009911ac.png",
+    "sstitle": "images/1f/1f0c72805d6dcbe28be51793447c912042ebdde8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

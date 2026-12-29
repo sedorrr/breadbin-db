@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "901c22e7c7e960f9122cadaa2d41b062555c4759",
+  "md5": "a4680dbd6c6fe672a1fb762659bc1ebf",
+  "crc32": "5c7ef6b7",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Realms of Quest 3 (2009)(de Blois, Ghislain)[32k].d64"
+  ],
+  "title": "Realms of Quest III",
+  "year": "2009",
+  "publisher": "Psytronik Software",
+  "developer": "Ghislain de Blois",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Der totgeglaubte Dämonenzauberer Nikaedor ist zurück und fordert Tribut vom Land Rivar. Man stellt eine Gruppe aus sechs Abenteurern zusammen, wählt aus acht Völkern und acht Klassen und zieht über eine große Weltkarte, auf Wunsch auch mit dem eigenen Schiff. In den Verliesen wechselt die Ansicht in die Ich-Perspektive. Gekämpft wird rundenweise gegen mehr als 70 Monsterarten, dazu gibt es 40 Zaubersprüche; in der Stadt wird gehandelt, geheilt und wiederbelebt.\n\nBenötigt den VC20 mit 32 KByte Speichererweiterung und ein Diskettenlaufwerk, läuft mit PAL und NTSC. Gespielt wird mit der Tastatur, ein Joystick ist möglich; auf der Diskette ist Platz für neun Spielstände. Das Spiel erschien als kostenlose Fassung und als Verkaufsfassung auf Diskette, der zusätzlich eine kleinere Ausgabe für 16 KByte („Dunjon Crawler“) beiliegt.\n\nCode: Ghislain de Blois",
+  "texts": {
+    "de": "Der totgeglaubte Dämonenzauberer Nikaedor ist zurück und fordert Tribut vom Land Rivar. Man stellt eine Gruppe aus sechs Abenteurern zusammen, wählt aus acht Völkern und acht Klassen und zieht über eine große Weltkarte, auf Wunsch auch mit dem eigenen Schiff. In den Verliesen wechselt die Ansicht in die Ich-Perspektive. Gekämpft wird rundenweise gegen mehr als 70 Monsterarten, dazu gibt es 40 Zaubersprüche; in der Stadt wird gehandelt, geheilt und wiederbelebt.\n\nBenötigt den VC20 mit 32 KByte Speichererweiterung und ein Diskettenlaufwerk, läuft mit PAL und NTSC. Gespielt wird mit der Tastatur, ein Joystick ist möglich; auf der Diskette ist Platz für neun Spielstände. Das Spiel erschien als kostenlose Fassung und als Verkaufsfassung auf Diskette, der zusätzlich eine kleinere Ausgabe für 16 KByte („Dunjon Crawler“) beiliegt.\n\nCode: Ghislain de Blois",
+    "en": "The demon wizard Nikaedor, believed dead, has returned and demands tribute from the Land of Rivar. The player assembles a party of six adventurers, choosing from eight races and eight classes, and travels across a large world map, by ship too if one is bought. In the dungeons the view switches to first person. Combat is turn-based against more than 70 kinds of monster, with 40 spells available; the town is the place to trade, heal and resurrect.\n\nRequires a VIC-20 with 32 KB of memory expansion and a disk drive, runs on PAL and NTSC. Played on the keyboard, with an optional joystick; the disk holds nine saved games. The game was released as a free version and as a commercial disk edition, which also contains a smaller 16 KB game (“Dunjon Crawler”).\n\nCode: Ghislain de Blois"
+  },
+  "images": {
+    "ss": "images/06/06a03437795087cd52f69b4f02f951420b2d87bd.png",
+    "sstitle": "images/6d/6df9bfc3631294d7d656f807ce42608800466094.png"
+  },
+  "platform": "vc20",
+  "model": "32k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

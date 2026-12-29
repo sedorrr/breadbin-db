@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "790930ceb66a17763a25e790b7ef0e2cc399bae3",
+  "md5": "e107de498700d779b533b5c06f621bc5",
+  "crc32": "b41d0e2b",
+  "size": 165885,
+  "format": "TAP",
+  "files": [
+    "Submarine (1981)(VIC-Soft).tap"
+  ],
+  "title": "Submarine",
+  "year": "1981",
+  "publisher": "VIC-Soft",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Schiff fährt an der Wasseroberfläche hin und her und wirft Wasserbomben auf U-Boote, die in verschiedenen Tiefen vorbeiziehen. Je tiefer das Ziel, desto mehr Punkte gibt es: 100 bis 600, ganz am Grund 1.000 bis 3.000. Die U-Boote lassen Minen aufsteigen; ein Treffer am Schiff halbiert den Punktestand. Gespielt wird gegen die Uhr, und wer genug Punkte sammelt, bekommt zusätzliche Zeit.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC geschrieben. Das Schiff wird mit den Tasten Komma (links) und Punkt (rechts) bewegt, Z wirft eine Wasserbombe. Bis zu fünf Bomben können gleichzeitig unterwegs sein.",
+  "texts": {
+    "de": "Ein Schiff fährt an der Wasseroberfläche hin und her und wirft Wasserbomben auf U-Boote, die in verschiedenen Tiefen vorbeiziehen. Je tiefer das Ziel, desto mehr Punkte gibt es: 100 bis 600, ganz am Grund 1.000 bis 3.000. Die U-Boote lassen Minen aufsteigen; ein Treffer am Schiff halbiert den Punktestand. Gespielt wird gegen die Uhr, und wer genug Punkte sammelt, bekommt zusätzliche Zeit.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC geschrieben. Das Schiff wird mit den Tasten Komma (links) und Punkt (rechts) bewegt, Z wirft eine Wasserbombe. Bis zu fünf Bomben können gleichzeitig unterwegs sein.",
+    "en": "A ship moves back and forth on the surface and drops depth charges on submarines passing at various depths. The deeper the target, the higher the reward: 100 to 600 points, and 1,000 to 3,000 right at the bottom. The submarines release mines that float upwards, and a hit on the ship halves the score. The game is played against the clock, and scoring enough points earns extra time.\n\nCassette for the unexpanded VIC-20, written in BASIC. The ship is moved with the comma (left) and full stop (right) keys, and Z drops a depth charge. Up to five charges can be under way at once."
+  },
+  "images": {
+    "ss": "images/f2/f2a385044f1d8756c5b683f4a5ff1c2f0a881323.png",
+    "sstitle": "images/14/14bb9e5396d81a1b8d0c588661164916d176d0a3.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

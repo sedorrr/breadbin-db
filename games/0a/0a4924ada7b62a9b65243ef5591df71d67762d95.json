@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "0a4924ada7b62a9b65243ef5591df71d67762d95",
+  "md5": "5cc376f7b5f01ccfdc1c6e362c676441",
+  "crc32": "9d9989d7",
+  "size": 8382,
+  "format": "CRT",
+  "files": [
+    "Cosmic Jailbreak (1982)(Commodore)[o][a][A000].crt"
+  ],
+  "title": "Cosmic Jailbreak",
+  "year": "1982",
+  "publisher": "Commodore",
+  "developer": "Commodore UK",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "In einem Gefängnis in der Bildmitte sitzen Außerirdische, und ihre Artgenossen versuchen, sie zu befreien. Die Angreifer kommen von den Seiten und haben es nicht auf die eigene Kanone abgesehen, sondern auf die Zelle. Mit der Laserkanone am unteren Bildrand müssen sie rechtzeitig abgeschossen werden.\n\nErschien als 8-KByte-Steckmodul (VIC-1927) für den VC20 ohne Speichererweiterung. Gespielt wird mit Joystick oder Tastatur: L bewegt nach links, das Semikolon nach rechts, A schießt, F1 startet. Bei 2.000 Punkten gibt es eine zusätzliche Kanone. Das Spielprinzip geht auf den Automaten „Cosmic Guerilla“ von Universal (1979) zurück.",
+  "texts": {
+    "de": "In einem Gefängnis in der Bildmitte sitzen Außerirdische, und ihre Artgenossen versuchen, sie zu befreien. Die Angreifer kommen von den Seiten und haben es nicht auf die eigene Kanone abgesehen, sondern auf die Zelle. Mit der Laserkanone am unteren Bildrand müssen sie rechtzeitig abgeschossen werden.\n\nErschien als 8-KByte-Steckmodul (VIC-1927) für den VC20 ohne Speichererweiterung. Gespielt wird mit Joystick oder Tastatur: L bewegt nach links, das Semikolon nach rechts, A schießt, F1 startet. Bei 2.000 Punkten gibt es eine zusätzliche Kanone. Das Spielprinzip geht auf den Automaten „Cosmic Guerilla“ von Universal (1979) zurück.",
+    "en": "Aliens are held in a prison in the middle of the screen, and their comrades are trying to free them. The attackers come in from the sides and are after the cell rather than the player's cannon. They have to be shot in time with the laser cannon at the bottom of the screen.\n\nReleased as an 8 KB cartridge (VIC-1927) for the unexpanded VIC-20. It is played with a joystick or the keyboard: L moves left, semicolon moves right, A fires and F1 starts the game. An extra cannon is awarded at 2,000 points. The concept goes back to Universal's arcade game “Cosmic Guerilla” (1979)."
+  },
+  "images": {
+    "ss": "images/02/0296bfdfed8b6af3c3af44a015759972c5746c53.png",
+    "sstitle": "images/f7/f77e7b1fe6edaa129535202b4e7b96e8c843d029.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

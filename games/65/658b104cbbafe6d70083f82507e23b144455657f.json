@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "658b104cbbafe6d70083f82507e23b144455657f",
+  "md5": "c2d645cfbfebdf86be15e002dbdb4dfb",
+  "crc32": "8d808388",
+  "size": 8195,
+  "format": "CRT",
+  "files": [
+    "Count, The (1981)(Commodore)[SYS 32592][4000][multipart].crt"
+  ],
+  "title": "The Count",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Scott Adams, Andy Finkel",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textabenteuer in einem Schloss in Transsilvanien: Man erwacht in einem Messingbett und soll im Auftrag der Dorfbewohner den Grafen Dracula besiegen. Die Handlung läuft über drei Tage. Manche Aufgaben lassen sich nur an einem bestimmten Tag lösen, und in den Nächten muss man sich vor Angriffen schützen. Befehle bestehen aus einem oder zwei englischen Wörtern. Es ist der fünfte Teil der Adventure-Reihe von Scott Adams.\n\nErschien als 16-KB-Steckmodul (VIC-1917), das ohne Speichererweiterung mit PAL und NTSC läuft. Nach dem Einschalten wird es mit SYS 32592 gestartet. Bedienung über die Tastatur, Texte auf Englisch; ein gespeicherter Spielstand kann beim Start geladen werden.\n\nOriginal: Scott Adams · Code: Andy Finkel (VC20)",
+  "texts": {
+    "de": "Textabenteuer in einem Schloss in Transsilvanien: Man erwacht in einem Messingbett und soll im Auftrag der Dorfbewohner den Grafen Dracula besiegen. Die Handlung läuft über drei Tage. Manche Aufgaben lassen sich nur an einem bestimmten Tag lösen, und in den Nächten muss man sich vor Angriffen schützen. Befehle bestehen aus einem oder zwei englischen Wörtern. Es ist der fünfte Teil der Adventure-Reihe von Scott Adams.\n\nErschien als 16-KB-Steckmodul (VIC-1917), das ohne Speichererweiterung mit PAL und NTSC läuft. Nach dem Einschalten wird es mit SYS 32592 gestartet. Bedienung über die Tastatur, Texte auf Englisch; ein gespeicherter Spielstand kann beim Start geladen werden.\n\nOriginal: Scott Adams · Code: Andy Finkel (VC20)",
+    "en": "Text adventure set in a castle in Transylvania: the player wakes up in a brass bed and has been sent by the villagers to defeat Count Dracula. The story runs over three days. Some problems can only be solved on a particular day, and at night the player has to guard against attacks. Commands consist of one or two English words. It is the fifth part of Scott Adams' Adventure series.\n\nReleased as a 16 KB cartridge (VIC-1917) that runs without a memory expansion on PAL and NTSC. After switching on, it is started with SYS 32592. Keyboard control, text in English; a saved game can be restored at the start.\n\nOriginal: Scott Adams · Code: Andy Finkel (VIC-20)"
+  },
+  "images": {
+    "ss": "images/27/2798ded977f4c8c50cd1d87587cf26482ed1eae2.png",
+    "sstitle": "images/74/7428d2f0c6f95fe449ee04e89cd2e8a5d9278584.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "2d741f532c1e36c51ea3316b11725c3a13e9b412",
+  "md5": "360e302c9dcc8246460bbbcb4b46213c",
+  "crc32": "e2392705",
+  "size": 4098,
+  "format": "CRT",
+  "files": [
+    "Lunar Leeper (1981)(Sierra)(NTSC)[2000][multipart].crt"
+  ],
+  "title": "Lunar Leeper",
+  "year": "1982",
+  "publisher": "Sierra On-Line",
+  "developer": "Robert Rassmussen",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Im Tal der Leeper sitzen Besatzungsmitglieder auf der Mondoberfläche fest, umgeben von einäugigen Wesen, die nach allem springen, was über sie hinwegfliegt. Mit dem Raumschiff nimmt man die Gestrandeten einzeln auf und bringt sie in Sicherheit; die Leeper kann man abschießen oder umfliegen. Danach geht es in eine Höhle mit Laseranlagen, an deren Ende ein riesiges Auge zerstört werden muss. Beide Abschnitte wiederholen sich mit steigender Schwierigkeit.\n\nErschien als Steckmodul für den VC20 ohne Speichererweiterung, NTSC. Gesteuert wird mit dem Joystick. Umsetzung des Apple-II-Spiels von Chuck Bueche.\n\nOriginal: Chuck Bueche · Code: Robert Rassmussen (VC20)",
+  "texts": {
+    "de": "Im Tal der Leeper sitzen Besatzungsmitglieder auf der Mondoberfläche fest, umgeben von einäugigen Wesen, die nach allem springen, was über sie hinwegfliegt. Mit dem Raumschiff nimmt man die Gestrandeten einzeln auf und bringt sie in Sicherheit; die Leeper kann man abschießen oder umfliegen. Danach geht es in eine Höhle mit Laseranlagen, an deren Ende ein riesiges Auge zerstört werden muss. Beide Abschnitte wiederholen sich mit steigender Schwierigkeit.\n\nErschien als Steckmodul für den VC20 ohne Speichererweiterung, NTSC. Gesteuert wird mit dem Joystick. Umsetzung des Apple-II-Spiels von Chuck Bueche.\n\nOriginal: Chuck Bueche · Code: Robert Rassmussen (VC20)",
+    "en": "In the Valley of the Leepers, crew members are stranded on the lunar surface among one-eyed creatures that leap at anything flying overhead. The player picks up the castaways one at a time by spaceship and carries them to safety, shooting the leepers or steering around them. Next comes a cave fitted with lasers, at the end of which a giant eye has to be destroyed. The two sections repeat with rising difficulty.\n\nReleased on cartridge for the unexpanded VIC-20, NTSC. Joystick control. A conversion of the Apple II game by Chuck Bueche.\n\nOriginal: Chuck Bueche · Code: Robert Rassmussen (VIC-20)"
+  },
+  "images": {
+    "ss": "images/bf/bfff6562d24bff64beda471460b6db0afa13b03b.png",
+    "sstitle": "images/9b/9b53d94f43822c383981a1697d6ec1788a935d13.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

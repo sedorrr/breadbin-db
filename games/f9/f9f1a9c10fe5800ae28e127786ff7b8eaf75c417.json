@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "f9f1a9c10fe5800ae28e127786ff7b8eaf75c417",
+  "md5": "653687a09bf67d1204ce6a9608e8ccb6",
+  "crc32": "361be7c5",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "DoodleBug.prg"
+  ],
+  "title": "Doodlebug Remastered",
+  "year": "2026",
+  "publisher": "Xerra",
+  "developer": "Tony Brice (Xerra)",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Eine überarbeitete Fassung des Mastertronic-Spiels „Doodle Bug“. Der Käfer frisst in einem Labyrinth alle Punkte auf und wird dabei von Teufeln verfolgt. Drehtüren versperren Verfolgern den Weg, Sprühwolken schalten sie aus, sind aber auch für den Käfer gefährlich. Neu gegenüber dem Original sind zwei weitere Labyrinthe, Musik, eine Levelanzeige und behobene Fehler.\n\nProgramm für den VC20 ohne Speichererweiterung, gesteuert mit dem Joystick. F1 legt die Zahl der Teufel fest, F3 das Tempo.",
+  "texts": {
+    "de": "Eine überarbeitete Fassung des Mastertronic-Spiels „Doodle Bug“. Der Käfer frisst in einem Labyrinth alle Punkte auf und wird dabei von Teufeln verfolgt. Drehtüren versperren Verfolgern den Weg, Sprühwolken schalten sie aus, sind aber auch für den Käfer gefährlich. Neu gegenüber dem Original sind zwei weitere Labyrinthe, Musik, eine Levelanzeige und behobene Fehler.\n\nProgramm für den VC20 ohne Speichererweiterung, gesteuert mit dem Joystick. F1 legt die Zahl der Teufel fest, F3 das Tempo.",
+    "en": "A revised version of the Mastertronic game “Doodle Bug”. The bug eats all the dots in a maze while devils give chase. Revolving doors block pursuers, and spray clouds kill them but are dangerous to the bug as well. New compared with the original are two more mazes, music, a level display and bug fixes.\n\nProgram for the unexpanded VIC-20, played with a joystick. F1 sets the number of devils and F3 the speed."
+  },
+  "images": {
+    "ss": "images/b9/b9b4781ad7d931401126b88d3aa9003ec0a770a5.png",
+    "sstitle": "images/a5/a588f36b9a04ca6cb506e58350347b51f81f6d79.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3275a7dc7a8b66fbeb96a2b87248d8f14da193e9",
+  "md5": "682affd450f5bfc2d08ebc5dd5f8aeed",
+  "crc32": "e8ed6da7",
+  "size": 9800,
+  "format": "PRG",
+  "files": [
+    "Football Manager (1984)(Addictive Games)[16k].prg"
+  ],
+  "title": "Football Manager",
+  "year": "1984",
+  "publisher": "Addictive Games",
+  "genres": [
+    "Sport",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Als Trainer und Manager übernimmt man einen englischen Fußballverein und führt ihn durch Liga und F.A. Cup. Man stellt die Mannschaft auf, achtet auf Verletzte, bietet auf neue Spieler und verkauft eigene. Eintrittsgelder, laufende Kosten und Kredite bestimmen den finanziellen Spielraum. Am Saisonende stehen Aufstieg, Abstieg oder Meisterschaft an, dazu gibt es eine Bewertung der eigenen Arbeit.\n\nDas Spiel benötigt eine Speichererweiterung mit 16 KByte und ist für PAL-Geräte ausgelegt. Bedient wird es über die Tastatur mit Menübuchstaben und Nummern; Spielstände werden auf Kassette gesichert. Vorlage ist das 1982 erschienene Football Manager von Kevin Toms.",
+  "texts": {
+    "de": "Als Trainer und Manager übernimmt man einen englischen Fußballverein und führt ihn durch Liga und F.A. Cup. Man stellt die Mannschaft auf, achtet auf Verletzte, bietet auf neue Spieler und verkauft eigene. Eintrittsgelder, laufende Kosten und Kredite bestimmen den finanziellen Spielraum. Am Saisonende stehen Aufstieg, Abstieg oder Meisterschaft an, dazu gibt es eine Bewertung der eigenen Arbeit.\n\nDas Spiel benötigt eine Speichererweiterung mit 16 KByte und ist für PAL-Geräte ausgelegt. Bedient wird es über die Tastatur mit Menübuchstaben und Nummern; Spielstände werden auf Kassette gesichert. Vorlage ist das 1982 erschienene Football Manager von Kevin Toms.",
+    "en": "You take charge of an English football club as its manager and lead it through the league and the F.A. Cup. You pick the team, keep an eye on injuries, bid for new players and sell your own. Gate receipts, running costs and loans determine how much money there is to work with. The end of the season brings promotion, relegation or the championship, and your own work is given a managerial rating.\n\nThe game requires a 16 KB memory expansion and is designed for PAL machines. It is operated from the keyboard using menu letters and numbers, and saved games are stored on cassette. It is based on Kevin Toms' Football Manager, first released in 1982."
+  },
+  "images": {
+    "ss": "images/14/140d26651ce32b44174b59a3aaebeea3d1c1d1da.png",
+    "sstitle": "images/f2/f2c3343fd76153b7f72178fc1755a2284ef5bc6d.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

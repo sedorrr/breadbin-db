@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "101bb46e531308c046d3e092ad9bdfc64bdbdfd4",
+  "md5": "58b03f92f3cce2647dd0de51706e88b8",
+  "crc32": "9995dd15",
+  "size": 464794,
+  "format": "TAP",
+  "files": [
+    "Magic Mirror, The (1983)(Terminal)[16k].tap"
+  ],
+  "title": "The Magic Mirror",
+  "year": "1983",
+  "publisher": "Terminal Software",
+  "developer": "Mike Taylor",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure, in dem der magische Spiegel gefunden und in den dafür vorgesehenen Lagerraum gebracht werden muss. Die Suche beginnt bei einem Haus und führt über den Garten mit seinem Teich in unterirdische Höhlen. Befehle werden auf Englisch eingetippt und dürfen abgekürzt werden.\n\nVC20 mit mindestens 8 KByte Speichererweiterung, Kassette, Steuerung über die Tastatur; ein Spielstand lässt sich speichern und beim Start wieder laden. Es war Mike Taylors erstes kommerzielles Programm, in BASIC geschrieben und von den Adventures von Scott Adams beeinflusst.\n\nCode: Mike Taylor",
+  "texts": {
+    "de": "Textadventure, in dem der magische Spiegel gefunden und in den dafür vorgesehenen Lagerraum gebracht werden muss. Die Suche beginnt bei einem Haus und führt über den Garten mit seinem Teich in unterirdische Höhlen. Befehle werden auf Englisch eingetippt und dürfen abgekürzt werden.\n\nVC20 mit mindestens 8 KByte Speichererweiterung, Kassette, Steuerung über die Tastatur; ein Spielstand lässt sich speichern und beim Start wieder laden. Es war Mike Taylors erstes kommerzielles Programm, in BASIC geschrieben und von den Adventures von Scott Adams beeinflusst.\n\nCode: Mike Taylor",
+    "en": "A text adventure in which the magic mirror has to be found and brought to the storeroom meant for it. The search starts at a house and leads through the garden with its pond into underground caves. Commands are typed in English and may be abbreviated.\n\nVIC-20 with at least 8 KB of memory expansion, cassette, played with the keyboard; a game can be saved and loaded again at the start. It was Mike Taylor's first commercial program, written in BASIC and influenced by Scott Adams' adventures.\n\nCode: Mike Taylor"
+  },
+  "images": {
+    "ss": "images/e3/e32a27918ea7992e23f5d2fb2217fc96639c3733.png",
+    "sstitle": "images/e2/e26432183403fd1e80b2a0617b254bcdd47d8bc2.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

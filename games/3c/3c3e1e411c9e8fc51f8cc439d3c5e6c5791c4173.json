@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "3c3e1e411c9e8fc51f8cc439d3c5e6c5791c4173",
+  "md5": "4cb86cf6713779bf5b007e216a74ddd3",
+  "crc32": "c71cb384",
+  "size": 3584,
+  "format": "PRG",
+  "files": [
+    "Ludwig's Lemon Lazers (1983)(Mogul).prg"
+  ],
+  "title": "Ludwig's Lemon Lazers",
+  "year": "1983",
+  "publisher": "Mogul",
+  "developer": "Alan Stankiewicz",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Ansturm von Zitronen muss aufgehalten werden: Mit Lasern schießt man die Früchte ab, bevor sie durchkommen. Allein oder zu zweit; der zweite Spieler steuert ein eigenes Geschütz, das sich nach links und rechts bewegt, während das erste hinauf und hinunter fährt. Die Schwierigkeit und der Punktestand werden angezeigt.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Spieler 1 nutzt F5 (hoch) und F7 (runter) oder den Joystick, Spieler 2 die Commodore-Taste (links) und die linke Shift-Taste (rechts).\n\nCode: Alan Stankiewicz",
+  "texts": {
+    "de": "Ein Ansturm von Zitronen muss aufgehalten werden: Mit Lasern schießt man die Früchte ab, bevor sie durchkommen. Allein oder zu zweit; der zweite Spieler steuert ein eigenes Geschütz, das sich nach links und rechts bewegt, während das erste hinauf und hinunter fährt. Die Schwierigkeit und der Punktestand werden angezeigt.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Spieler 1 nutzt F5 (hoch) und F7 (runter) oder den Joystick, Spieler 2 die Commodore-Taste (links) und die linke Shift-Taste (rechts).\n\nCode: Alan Stankiewicz",
+    "en": "An onslaught of lemons has to be held back: lasers shoot the fruit down before it gets through. It can be played alone or by two; the second player controls a separate gun that moves left and right, while the first one moves up and down. Difficulty and score are shown on screen.\n\nRuns on the unexpanded VIC-20. Player 1 uses F5 (up) and F7 (down) or a joystick, player 2 the Commodore key (left) and the left Shift key (right).\n\nCode: Alan Stankiewicz"
+  },
+  "images": {
+    "ss": "images/d2/d25fd2088a621c1152654cdf6e72a18632ec545c.png",
+    "sstitle": "images/47/471e7a6265ebc6cd57cb9274dda76dff4d1c2e8d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

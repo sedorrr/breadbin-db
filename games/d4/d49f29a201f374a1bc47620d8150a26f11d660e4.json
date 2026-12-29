@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d49f29a201f374a1bc47620d8150a26f11d660e4",
+  "md5": "56ab97c4e3a2f815bafd1138f2c03989",
+  "crc32": "39c98e80",
+  "size": 561919,
+  "format": "TAP",
+  "files": [
+    "Time Machine, The (1983)(Leisuresoft)[8k].tap"
+  ],
+  "title": "The Time Machine",
+  "year": "1982",
+  "publisher": "Leisuresoft",
+  "developer": "Brian Howarth",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textabenteuer: Als Zeitungsreporter soll man den verschrobenen Wissenschaftler Dr. Potter befragen, dessen altes Haus im Moor den Dorfbewohnern unheimlich geworden ist. Im dichten Nebel beginnt die Suche, die schließlich zu seiner Zeitmaschine führt. Erst wenn alle drei Glasprismen eingesetzt sind, reist sie zuverlässig. Es ist der zweite Teil der „Mysterious Adventures“.\n\nVC20 mit 8 oder 16 KByte Speichererweiterung. Die Befehle werden in einfachem Englisch getippt, der Spielstand lässt sich auf Kassette sichern.\n\nCode: Brian Howarth",
+  "texts": {
+    "de": "Textabenteuer: Als Zeitungsreporter soll man den verschrobenen Wissenschaftler Dr. Potter befragen, dessen altes Haus im Moor den Dorfbewohnern unheimlich geworden ist. Im dichten Nebel beginnt die Suche, die schließlich zu seiner Zeitmaschine führt. Erst wenn alle drei Glasprismen eingesetzt sind, reist sie zuverlässig. Es ist der zweite Teil der „Mysterious Adventures“.\n\nVC20 mit 8 oder 16 KByte Speichererweiterung. Die Befehle werden in einfachem Englisch getippt, der Spielstand lässt sich auf Kassette sichern.\n\nCode: Brian Howarth",
+    "en": "A text adventure: as a newspaper reporter you are to interview the eccentric scientist Dr. Potter, whose old house on the moor has been worrying the villagers. The search begins in thick fog and eventually leads to his time machine. It only travels reliably once all three glass prisms are in place. This is the second part of the “Mysterious Adventures”.\n\nVIC-20 with an 8 or 16 KB memory expansion. Commands are typed in simple English and the game can be saved to tape.\n\nCode: Brian Howarth"
+  },
+  "images": {
+    "ss": "images/dc/dcc27422bf96b36e4c7cdef6a63263e5c767cfe8.png",
+    "sstitle": "images/bb/bbfdaaab6fb917664603abb82654d153c1471cb2.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

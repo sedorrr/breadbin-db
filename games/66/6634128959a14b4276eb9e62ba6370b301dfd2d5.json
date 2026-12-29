@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "6634128959a14b4276eb9e62ba6370b301dfd2d5",
+  "md5": "1f856896a585ae5c66333c91fd997d2b",
+  "crc32": "39a15cb6",
+  "size": 3583,
+  "format": "PRG",
+  "files": [
+    "Blue Star (2008)(Kweepa).prg"
+  ],
+  "title": "Blue Star",
+  "year": "2008",
+  "publisher": "Kweepa",
+  "developer": "Steve McCrea (Kweepa)",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Ziel ist es, in eine Basis der Außerirdischen einzudringen und deren Zentralrechner zu zerstören. Die Räume lassen sich frei erkunden; unterwegs findet man Ausrüstung wie ein Jetpack für den Doppelsprung oder einen Raketenwerfer, mit der weitere Bereiche erreichbar werden. Umherziehende Gegner kosten Energie, eingesammelte Gegenstände füllen sie wieder auf. Im Sprung lässt sich die Figur steuern.\n\nLäuft auf dem VC20 ohne Speichererweiterung, PAL. Gesteuert wird mit dem Joystick oder den Tasten X (links), C (rechts) und L (Sprung). Der Autor bot das Spiel kostenlos zum Herunterladen an, später brachte Cronosoft es auf Kassette heraus. Entwickelt wurde es mit dem Assembler ACME und dem Emulator VICE.\n\nCode: Steve McCrea",
+  "texts": {
+    "de": "Ziel ist es, in eine Basis der Außerirdischen einzudringen und deren Zentralrechner zu zerstören. Die Räume lassen sich frei erkunden; unterwegs findet man Ausrüstung wie ein Jetpack für den Doppelsprung oder einen Raketenwerfer, mit der weitere Bereiche erreichbar werden. Umherziehende Gegner kosten Energie, eingesammelte Gegenstände füllen sie wieder auf. Im Sprung lässt sich die Figur steuern.\n\nLäuft auf dem VC20 ohne Speichererweiterung, PAL. Gesteuert wird mit dem Joystick oder den Tasten X (links), C (rechts) und L (Sprung). Der Autor bot das Spiel kostenlos zum Herunterladen an, später brachte Cronosoft es auf Kassette heraus. Entwickelt wurde es mit dem Assembler ACME und dem Emulator VICE.\n\nCode: Steve McCrea",
+    "en": "The aim is to infiltrate an alien base and destroy its central computer. The rooms can be explored freely; along the way you find equipment such as a jet pack for double jumps or a rocket launcher, which opens up further areas. Roaming enemies drain your energy, and items you pick up restore it. The character can be steered in mid-air.\n\nRuns on a VIC-20 without memory expansion, PAL. It is controlled by joystick or with the keys X (left), C (right) and L (jump). The author offered the game as a free download, and Cronosoft later released it on cassette. It was developed with the ACME assembler and the VICE emulator.\n\nCode: Steve McCrea"
+  },
+  "images": {
+    "ss": "images/db/db18c9f4eb05a99f55d0ddebcc3d12e06a162b98.png",
+    "sstitle": "images/ed/edaf2f145fb65622f6c1450ebc1d7dec6e3b9b93.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

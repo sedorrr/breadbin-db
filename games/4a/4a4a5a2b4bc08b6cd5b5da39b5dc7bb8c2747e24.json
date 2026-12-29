@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4a4a5a2b4bc08b6cd5b5da39b5dc7bb8c2747e24",
+  "md5": "fd9992d20bfd3296b4211774c4ea8595",
+  "crc32": "d6c393ab",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Cyclon (1983)(Boone)(NTSC-PAL)[a][A000].crt"
+  ],
+  "title": "Cyclon",
+  "year": "1983",
+  "publisher": "Boone",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler verteidigt eine Raumbasis gegen feindliche Sternenkreuzer und Satelliten. Die Basis feuert mit Lasern in alle vier Richtungen und verfügt über einige Antimateriebomben, die alle Gegner auf dem Bildschirm vernichten; Schutzschilde verbrauchen Energie. Das Prinzip ähnelt dem Automaten Space Zap.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Zu Beginn stehen drei Basen bereit, für jeden abgeschlossenen Level kommt eine hinzu.",
+  "texts": {
+    "de": "Der Spieler verteidigt eine Raumbasis gegen feindliche Sternenkreuzer und Satelliten. Die Basis feuert mit Lasern in alle vier Richtungen und verfügt über einige Antimateriebomben, die alle Gegner auf dem Bildschirm vernichten; Schutzschilde verbrauchen Energie. Das Prinzip ähnelt dem Automaten Space Zap.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Zu Beginn stehen drei Basen bereit, für jeden abgeschlossenen Level kommt eine hinzu.",
+    "en": "The player defends a space base against enemy star cruisers and satellites. The base fires lasers in all four directions and carries a few antimatter bombs that destroy every enemy on screen; shields use up energy. The game is similar to the arcade title Space Zap.\n\n8 KB cartridge for the unexpanded VIC-20, runs on PAL and NTSC. The game starts with three bases, and each completed level adds another."
+  },
+  "images": {
+    "ss": "images/8b/8b6152eee452ced3a8866ca82465ecf7ad461437.png",
+    "sstitle": "images/9f/9fb9fd899f7bdb29583d5571af7ccb3529508bc5.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

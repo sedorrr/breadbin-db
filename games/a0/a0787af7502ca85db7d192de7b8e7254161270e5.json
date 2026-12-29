@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a0787af7502ca85db7d192de7b8e7254161270e5",
+  "md5": "57ed5941b61a2b434a09a393d73f90d2",
+  "crc32": "ddf9a70c",
+  "size": 1597215,
+  "format": "TAP",
+  "files": [
+    "Quest, The (1983)(Commodore)[16k].tap"
+  ],
+  "title": "The Quest",
+  "year": "1983",
+  "publisher": "Commodore",
+  "developer": "A. D. Ives",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Ein Textabenteuer in einem weitläufigen Höhlensystem. Der Spieler soll den „Maker“ finden und ihn mit der Quelle seiner Macht vereinen. Er beginnt bei strömendem Regen am Eingang einer Höhle, erkundet Gänge und Kristallkammern und braucht für die Rätsel die passenden Gegenstände. Das Spiel umfasst 120 Räume und 53 Gegenstände.\n\nKassette für den VC20 mit 16-KByte-Erweiterung, Texte auf Englisch. Befehle werden über die Tastatur eingetippt; RULES zeigt die Aufgabe. Eine Fassung für den C64 erschien ebenfalls bei Commodore.\n\nCode: A. D. Ives",
+  "texts": {
+    "de": "Ein Textabenteuer in einem weitläufigen Höhlensystem. Der Spieler soll den „Maker“ finden und ihn mit der Quelle seiner Macht vereinen. Er beginnt bei strömendem Regen am Eingang einer Höhle, erkundet Gänge und Kristallkammern und braucht für die Rätsel die passenden Gegenstände. Das Spiel umfasst 120 Räume und 53 Gegenstände.\n\nKassette für den VC20 mit 16-KByte-Erweiterung, Texte auf Englisch. Befehle werden über die Tastatur eingetippt; RULES zeigt die Aufgabe. Eine Fassung für den C64 erschien ebenfalls bei Commodore.\n\nCode: A. D. Ives",
+    "en": "A text adventure set in a large cave system. The player has to find the “Maker” and reunite him with the source of his power. Starting at the mouth of a cave in heavy rain, the player explores passages and crystal chambers and needs the right objects to solve the puzzles. The game has 120 rooms and 53 objects.\n\nCassette for the VIC-20 with 16 KB expansion, text in English. Commands are typed in; RULES explains the task. Commodore also released a version for the C64.\n\nCode: A. D. Ives"
+  },
+  "images": {
+    "ss": "images/5a/5ad32017b472427821f4983f9b0d61e77af024fc.png",
+    "sstitle": "images/7c/7cf196dd63449315c5e25afc7360a45cbc26b0c4.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0a775cd657685a965c254490e8bbffa3123ecc63",
+  "md5": "5c3175dd29a37b67d27766e2db80d186",
+  "crc32": "55fb5912",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Typo (1983)(Romox)(NTSC)[a][A000].crt"
+  ],
+  "title": "Typo",
+  "year": "1983",
+  "publisher": "Romox",
+  "developer": "TJS Industries",
+  "genres": [
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Ein Lernspiel zum Üben von Tippen und Rechtschreibung. Geübt wird mit einzelnen Buchstaben, Wörtern oder ganzen Sätzen, wahlweise auch mit einer selbst eingegebenen Wortliste. Die Übung ist mit einem Weltraum-Labyrinth verbunden.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, NTSC, in englischer Sprache. Gespielt wird über die Tastatur: F7 startet, F5 ändert das Tempo in Wörtern pro Minute, F3 die Übungsart und H zeigt die Hilfe. Romox brachte das Spiel auch für Atari und TI-99/4A heraus.",
+  "texts": {
+    "de": "Ein Lernspiel zum Üben von Tippen und Rechtschreibung. Geübt wird mit einzelnen Buchstaben, Wörtern oder ganzen Sätzen, wahlweise auch mit einer selbst eingegebenen Wortliste. Die Übung ist mit einem Weltraum-Labyrinth verbunden.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, NTSC, in englischer Sprache. Gespielt wird über die Tastatur: F7 startet, F5 ändert das Tempo in Wörtern pro Minute, F3 die Übungsart und H zeigt die Hilfe. Romox brachte das Spiel auch für Atari und TI-99/4A heraus.",
+    "en": "An educational game for practising typing and spelling. The drill uses single letters, words or whole sentences, or a word list typed in by the player. It is combined with a space maze.\n\nCartridge (8 KB) for the unexpanded VIC-20, NTSC, in English. Played on the keyboard: F7 starts, F5 changes the speed in words per minute, F3 the drill mode, and H shows the help screen. Romox also released the game for Atari and the TI-99/4A."
+  },
+  "images": {
+    "ss": "images/2f/2fdf18d7d847151c8e8094553b26d99c54533ac7.png",
+    "sstitle": "images/f9/f9ca5892a9775e8b2501630b8008d464fd3160c2.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

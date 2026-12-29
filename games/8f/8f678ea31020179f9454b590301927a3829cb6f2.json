@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8f678ea31020179f9454b590301927a3829cb6f2",
+  "md5": "0a6b4a9249ab4780784717d25aceeb53",
+  "crc32": "be03f518",
+  "size": 247055,
+  "format": "TAP",
+  "files": [
+    "Ski Run (1982)(Rabbit).tap"
+  ],
+  "title": "Ski Run",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "genres": [
+    "Sport",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Eine Skiabfahrt gegen die Uhr auf einer von oben gezeigten, nach oben laufenden Piste. Zur Wahl stehen Slalom, Riesenslalom und Abfahrt mit je neun Schwierigkeitsstufen. Bäume und Schneewehen beenden den Lauf mit einem Sturz; wer im Slalom oder Riesenslalom Tore auslässt, wird disqualifiziert. Die Bestzeit wird bis zum Ausschalten behalten.\n\nLäuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette. Ein eigenes Anleitungsprogramm richtet die Grafik ein und muss vor dem Spiel geladen werden. Gesteuert wird mit der Tastatur: A links, D rechts.",
+  "texts": {
+    "de": "Eine Skiabfahrt gegen die Uhr auf einer von oben gezeigten, nach oben laufenden Piste. Zur Wahl stehen Slalom, Riesenslalom und Abfahrt mit je neun Schwierigkeitsstufen. Bäume und Schneewehen beenden den Lauf mit einem Sturz; wer im Slalom oder Riesenslalom Tore auslässt, wird disqualifiziert. Die Bestzeit wird bis zum Ausschalten behalten.\n\nLäuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette. Ein eigenes Anleitungsprogramm richtet die Grafik ein und muss vor dem Spiel geladen werden. Gesteuert wird mit der Tastatur: A links, D rechts.",
+    "en": "A ski run against the clock on a scrolling slope seen from above. You can choose slalom, giant slalom or downhill, each with nine skill levels. Trees and snowdrifts end the run in a crash, and missing gates in slalom or giant slalom means disqualification. The best time is kept until the machine is switched off.\n\nRuns on an unexpanded VIC-20 and was released on cassette. A separate instruction program sets up the graphics and has to be loaded before the game. Keyboard controls: A left, D right."
+  },
+  "images": {
+    "ss": "images/6c/6c3b22958817930432300e2b179cbc71b6a0d542.png",
+    "sstitle": "images/25/25f9753cf0dd055105c78818e3066147c26ccb1d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

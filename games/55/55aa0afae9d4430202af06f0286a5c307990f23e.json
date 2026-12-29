@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "55aa0afae9d4430202af06f0286a5c307990f23e",
+  "md5": "2855724198a7b72cb09bfce41615dec5",
+  "crc32": "09bf44ee",
+  "size": 894835,
+  "format": "TAP",
+  "files": [
+    "Golf (1982)(Audiogenic)[3k].tap"
+  ],
+  "title": "Golf",
+  "year": "1982",
+  "publisher": "Audiogenic",
+  "developer": "Trevor Pitts",
+  "genres": [
+    "Sport",
+    "Simulation"
+  ],
+  "players": "1-2",
+  "synopsis": "Golf über neun Löcher mit Par 36 für eine oder zwei Personen. Jede Bahn wird von oben gezeigt, mit Rough, Bunkern, Wasser, Abschlag und Grün. Für jeden Schlag wählt man Schläger und Winkel; Länge und Richtung weichen dabei zufällig etwas ab. Auf dem Grün wechselt das Spiel in eine vergrößerte Ansicht zum Putten. Ein Handicap bis 24 gleicht Unterschiede zwischen zwei Spielern aus.\n\nKassettenspiel für den VC20 mit 3 KByte Speichererweiterung, die Bahnen werden einzeln vom Band nachgeladen. Eingaben über die Tastatur: Schläger W1 bis W4, I3 bis I9, PW und SI, dazu der Winkel in Grad (0 = rechts, 90 = oben). Texte englisch.\n\nCode: Trevor Pitts",
+  "texts": {
+    "de": "Golf über neun Löcher mit Par 36 für eine oder zwei Personen. Jede Bahn wird von oben gezeigt, mit Rough, Bunkern, Wasser, Abschlag und Grün. Für jeden Schlag wählt man Schläger und Winkel; Länge und Richtung weichen dabei zufällig etwas ab. Auf dem Grün wechselt das Spiel in eine vergrößerte Ansicht zum Putten. Ein Handicap bis 24 gleicht Unterschiede zwischen zwei Spielern aus.\n\nKassettenspiel für den VC20 mit 3 KByte Speichererweiterung, die Bahnen werden einzeln vom Band nachgeladen. Eingaben über die Tastatur: Schläger W1 bis W4, I3 bis I9, PW und SI, dazu der Winkel in Grad (0 = rechts, 90 = oben). Texte englisch.\n\nCode: Trevor Pitts",
+    "en": "Golf over nine holes with a par of 36 for one or two players. Each hole is shown from above with rough, bunkers, water, tee and green. For every shot the player chooses a club and an angle; distance and direction then vary slightly at random. On the green the game switches to an enlarged view for putting. A handicap of up to 24 evens out differences between two players.\n\nCassette game for the VIC-20 with 3 KB memory expansion; the holes are loaded from tape one at a time. Everything is entered on the keyboard: clubs W1 to W4, I3 to I9, PW and SI, plus the angle in degrees (0 = right, 90 = up). Texts in English.\n\nCode: Trevor Pitts"
+  },
+  "images": {
+    "ss": "images/d8/d82c0742d055c8e91aeb5a3dd880901b1356063d.png",
+    "sstitle": "images/04/04c6fbdde387bf4bf91b639e5d110b7d3d13b628.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

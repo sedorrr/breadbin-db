@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "616e9f26135653061b36cddb77e2e2da12660f22",
+  "md5": "7c16199590d7a93aeedfe58abfc1b386",
+  "crc32": "b2625ec5",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Titan (1981)(Commodore)(NTSC-PAL)[a][A000].crt"
+  ],
+  "title": "Titan",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Jack Martinelli",
+  "genres": [
+    "Shoot'em Up",
+    "Action / Labyrinth"
+  ],
+  "players": "1-2",
+  "synopsis": "Der Spieler steuert ein kleines Raumschiff durch ein Labyrinth und beschießt gegnerische Schiffe. Wer alle Punkte eines Labyrinths einsammelt, kommt in eine schwierigere Runde. Zu Beginn stehen fünf Schiffe zur Verfügung.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick oder über die Tastatur (unter anderem P für oben, Schrägstrich für unten, A zum Feuern). F1 wählt das Spiel für eine, F3 für zwei Personen.\n\nCode: Jack Martinelli",
+  "texts": {
+    "de": "Der Spieler steuert ein kleines Raumschiff durch ein Labyrinth und beschießt gegnerische Schiffe. Wer alle Punkte eines Labyrinths einsammelt, kommt in eine schwierigere Runde. Zu Beginn stehen fünf Schiffe zur Verfügung.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick oder über die Tastatur (unter anderem P für oben, Schrägstrich für unten, A zum Feuern). F1 wählt das Spiel für eine, F3 für zwei Personen.\n\nCode: Jack Martinelli",
+    "en": "The player steers a small spaceship through a maze and fires at enemy ships. Collecting all the dots in a maze leads to a harder round. The game starts with five ships.\n\nCartridge (8 KB) for the unexpanded VIC-20, runs on PAL and NTSC. Played with a joystick or the keyboard (among others P for up, slash for down, A to fire). F1 selects the one-player game, F3 the two-player game.\n\nCode: Jack Martinelli"
+  },
+  "images": {
+    "ss": "images/81/81c32c49e3d2dae4950281899fded199ecb816af.png",
+    "sstitle": "images/d7/d70a5a1bad6e3be4e3dd0b1914f0de69d62efb27.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7585293d8398de505a75b1ce29a760dea404f57c",
+  "md5": "d6e8314a137f4916a77cc50bb74a41f7",
+  "crc32": "9b8e5416",
+  "size": 2032,
+  "format": "PRG",
+  "files": [
+    "Duck Shoot (1982)(Anirog).prg"
+  ],
+  "title": "Duck Shoot",
+  "year": "1982",
+  "publisher": "Anirog",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Schießbude auf Zeit: Innerhalb einer Minute sollen möglichst viele Enten getroffen werden. Das Gewehr lässt sich nach links, gerade nach oben oder nach rechts richten; der beste Wert wird festgehalten.\n\nVC20 ohne Speichererweiterung. Gezielt wird mit den Tasten A, S und D, geschossen mit F1.",
+  "texts": {
+    "de": "Schießbude auf Zeit: Innerhalb einer Minute sollen möglichst viele Enten getroffen werden. Das Gewehr lässt sich nach links, gerade nach oben oder nach rechts richten; der beste Wert wird festgehalten.\n\nVC20 ohne Speichererweiterung. Gezielt wird mit den Tasten A, S und D, geschossen mit F1.",
+    "en": "A shooting gallery against the clock: the aim is to hit as many ducks as possible within one minute. The gun can be pointed left, straight up or right, and the best score is kept.\n\nRuns on the unexpanded VIC-20. Aim with the keys A, S and D and fire with F1."
+  },
+  "images": {
+    "ss": "images/9e/9ef576fb0cf88d001d90faaead955c5d9636f90d.png",
+    "sstitle": "images/9a/9a21b02f1c3a206673f8240591c0f31049116c91.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

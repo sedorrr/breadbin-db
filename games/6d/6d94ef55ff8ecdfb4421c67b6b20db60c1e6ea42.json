@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6d94ef55ff8ecdfb4421c67b6b20db60c1e6ea42",
+  "md5": "79a36b0ba9d394b578de78fc63aff1ec",
+  "crc32": "f54dbfe8",
+  "size": 289248,
+  "format": "TAP",
+  "files": [
+    "Stocks and Bonds (1983)(Avalon Hill).tap"
+  ],
+  "title": "Stocks and Bonds",
+  "year": "1983",
+  "publisher": "Avalon Hill",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "1-4",
+  "synopsis": "Börsenspiel für bis zu vier Personen nach einem Brettspiel. Über zehn Runden, die jeweils ein Jahr darstellen, kaufen die Beteiligten Aktien und Anleihen mit unterschiedlichem Risiko. Die Kurse ändern sich jährlich, dazu kommen Marktmeldungen, Aktiensplits, ausfallende Dividenden und Pleiten. Es gewinnt, wer am Ende das größte Vermögen besitzt.\n\nKassettenspiel für den VC20 ohne Speichererweiterung in englischer Sprache. Zu Beginn wird die Zahl der Mitspielenden eingegeben, gespielt wird über die Tastatur. Avalon Hill brachte den Titel auch für andere Heimcomputer heraus.",
+  "texts": {
+    "de": "Börsenspiel für bis zu vier Personen nach einem Brettspiel. Über zehn Runden, die jeweils ein Jahr darstellen, kaufen die Beteiligten Aktien und Anleihen mit unterschiedlichem Risiko. Die Kurse ändern sich jährlich, dazu kommen Marktmeldungen, Aktiensplits, ausfallende Dividenden und Pleiten. Es gewinnt, wer am Ende das größte Vermögen besitzt.\n\nKassettenspiel für den VC20 ohne Speichererweiterung in englischer Sprache. Zu Beginn wird die Zahl der Mitspielenden eingegeben, gespielt wird über die Tastatur. Avalon Hill brachte den Titel auch für andere Heimcomputer heraus.",
+    "en": "A stock market game for up to four people, based on a board game. Over ten rounds, each representing one year, the players buy stocks and bonds that carry different levels of risk. Prices change every year, accompanied by market reports, stock splits, missed dividends and bankruptcies. Whoever owns the most at the end wins.\n\nCassette game in English for the unexpanded VIC-20. The number of players is entered at the start and the game is played on the keyboard. Avalon Hill also released the title for other home computers."
+  },
+  "images": {
+    "ss": "images/13/13a8894367c921a3da80ba1d230a03ffa7f06679.png",
+    "sstitle": "images/d3/d3ae6695043dc6b24b8d513bf923ae1b47d5e8b4.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

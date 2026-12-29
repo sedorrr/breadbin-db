@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "39ee5cf7eb3e775be1f9b8e29be305d8e0dbcb26",
+  "md5": "0da265f80e672986b478f7d74059957c",
+  "crc32": "142d245a",
+  "size": 7633,
+  "format": "PRG",
+  "files": [
+    "Kosmic Kamikaze (1982)(Audiogenic).prg"
+  ],
+  "title": "Kosmic Kamikaze",
+  "year": "1982",
+  "publisher": "United Microware Industries (UMI)",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Angreifer stürzen sich von oben auf das Schiff des Spielers, das am Boden nach links und rechts ausweicht und zurückschießt. Von Zeit zu Zeit fliegt ein UFO vorbei, das gezielt feuert, wenn man stehen bleibt. Die Gegner werden mit der Zeit schneller, und bei ausreichend Punkten gibt es ein zusätzliches Leben.\n\nVC20 mit 8-KByte-Erweiterung. Laut Titelbild wird mit den beiden Cursortasten nach links und rechts gesteuert und mit der Leertaste geschossen. In Großbritannien wurde das Spiel von Audiogenic vertrieben.",
+  "texts": {
+    "de": "Angreifer stürzen sich von oben auf das Schiff des Spielers, das am Boden nach links und rechts ausweicht und zurückschießt. Von Zeit zu Zeit fliegt ein UFO vorbei, das gezielt feuert, wenn man stehen bleibt. Die Gegner werden mit der Zeit schneller, und bei ausreichend Punkten gibt es ein zusätzliches Leben.\n\nVC20 mit 8-KByte-Erweiterung. Laut Titelbild wird mit den beiden Cursortasten nach links und rechts gesteuert und mit der Leertaste geschossen. In Großbritannien wurde das Spiel von Audiogenic vertrieben.",
+    "en": "Attackers dive from above at the player's ship, which dodges left and right along the ground and fires back. Now and then a UFO flies past and takes aim if you stay still. The enemies get faster as the game goes on, and enough points earn an extra life.\n\nRuns on the VIC-20 with 8 KB expansion. According to the title screen the two cursor keys move left and right and the space bar fires. In Britain the game was distributed by Audiogenic."
+  },
+  "images": {
+    "ss": "images/2c/2c8affad94f7d7a838d9e84ff8ef132c18d062bc.png",
+    "sstitle": "images/fd/fd56ff1cf6719b5b7f2e9a339d9a530b378f8303.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

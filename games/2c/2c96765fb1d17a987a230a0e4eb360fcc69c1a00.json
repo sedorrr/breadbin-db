@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2c96765fb1d17a987a230a0e4eb360fcc69c1a00",
+  "md5": "f489cfd7560684b9ebca85eaa4a9e2ff",
+  "crc32": "2b64d814",
+  "size": 5492,
+  "format": "PRG",
+  "files": [
+    "Owerri (1982)(Commodore)(de)[aka African Beads][3k].prg"
+  ],
+  "title": "Owerri",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Brettspiele",
+    "Denkspiel"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung eines afrikanischen Bohnenspiels aus der Mancala-Familie. Auf jeder Seite des Bretts liegen vier Schalen mit je vier Kugeln. Man leert eine eigene Schale und verteilt die Kugeln reihum auf die folgenden. Enthält eine gegnerische Schale dadurch zwei oder drei Kugeln, wandern sie in den eigenen Vorrat. Wer am Ende mehr Kugeln besitzt, gewinnt.\n\nFür den VC20, als Programm mit 3 KByte Speichererweiterung und auf Kassette für 8 KByte. „Owerri“ hat deutsche Texte, auf Englisch heißt das Spiel „African Beads“. Man spielt zu zweit oder gegen den Computer in neun Spielstärken. Die Schalen wählt man mit den Zifferntasten; der Ton lässt sich abschalten.",
+  "texts": {
+    "de": "Umsetzung eines afrikanischen Bohnenspiels aus der Mancala-Familie. Auf jeder Seite des Bretts liegen vier Schalen mit je vier Kugeln. Man leert eine eigene Schale und verteilt die Kugeln reihum auf die folgenden. Enthält eine gegnerische Schale dadurch zwei oder drei Kugeln, wandern sie in den eigenen Vorrat. Wer am Ende mehr Kugeln besitzt, gewinnt.\n\nFür den VC20, als Programm mit 3 KByte Speichererweiterung und auf Kassette für 8 KByte. „Owerri“ hat deutsche Texte, auf Englisch heißt das Spiel „African Beads“. Man spielt zu zweit oder gegen den Computer in neun Spielstärken. Die Schalen wählt man mit den Zifferntasten; der Ton lässt sich abschalten.",
+    "en": "A version of an African bean game from the mancala family. Each side of the board has four bowls holding four beads each. The player empties one of their own bowls and distributes the beads one by one around the following bowls. If this leaves two or three beads in an opposing bowl, they go into the player's own store. Whoever owns more beads at the end wins.\n\nFor the VIC-20, as a program with 3 KB memory expansion and on cassette for 8 KB. “Owerri” has German texts; in English the game is called “African Beads”. It can be played by two people or against the computer at nine skill levels. Bowls are chosen with the number keys, and the sound can be switched off."
+  },
+  "images": {
+    "ss": "images/e7/e7c19971031e413f5676e93e0eecd1a9678bfc98.png",
+    "sstitle": "images/7d/7db816b3673b1a025fbbc168b7a675709e6f9534.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

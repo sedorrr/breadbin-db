@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "adaa9cf2f7fab3fea3d7c340f14ed50e47512545",
+  "md5": "086cfb09f6a60f1886b2818e818b5f7a",
+  "crc32": "2bc4b231",
+  "size": 4354,
+  "format": "CRT",
+  "files": [
+    "Frantic (19xx)(Imagine)[A000][for sd-card].crt"
+  ],
+  "title": "Frantic",
+  "year": "1983",
+  "publisher": "Imagine Software",
+  "developer": "Eugene Evans",
+  "genres": [
+    "Shoot'em Up",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Als einzelner Weltraumschürfer sinkt man durch das Schwerefeld eines Riesenplaneten, um an die Bodenschätze in seinem Kern zu kommen, und wird dabei von den Bewohnern angegriffen. Zwei Radarleisten am linken und unteren Bildrand zeigen, wo sich ein Gegner befindet; das Schiff muss so ausgerichtet werden, dass er ins Schussfeld gerät. Jeder Schub verbraucht Treibstoff, und der Vorrat nimmt ständig ab.\n\nErschien für den VC20 ohne Speichererweiterung, PAL. Gesteuert wird mit Joystick oder Tastatur.\n\nCode: Eugene Evans",
+  "texts": {
+    "de": "Als einzelner Weltraumschürfer sinkt man durch das Schwerefeld eines Riesenplaneten, um an die Bodenschätze in seinem Kern zu kommen, und wird dabei von den Bewohnern angegriffen. Zwei Radarleisten am linken und unteren Bildrand zeigen, wo sich ein Gegner befindet; das Schiff muss so ausgerichtet werden, dass er ins Schussfeld gerät. Jeder Schub verbraucht Treibstoff, und der Vorrat nimmt ständig ab.\n\nErschien für den VC20 ohne Speichererweiterung, PAL. Gesteuert wird mit Joystick oder Tastatur.\n\nCode: Eugene Evans",
+    "en": "As a lone space miner the player descends through the gravity well of a giant planet to reach the minerals in its core, under attack from the local inhabitants. Two radar strips along the left and bottom edges show where an enemy is, and the ship has to be lined up to bring it into the field of fire. Every thrust uses fuel, and the supply keeps running down.\n\nReleased for the unexpanded VIC-20, PAL. Played with joystick or keyboard.\n\nCode: Eugene Evans"
+  },
+  "images": {
+    "ss": "images/31/31638cdb98946bf1acecaba647025a54d0742a37.png",
+    "sstitle": "images/f6/f6a6aa6c4cd863c464409c889977c96f37e38359.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "873c2039ecf099dfaadfd03e4592b00f0414669b",
+  "md5": "ea7f5787de9d6c86571935cfdcf0a256",
+  "crc32": "27a9fa7c",
+  "size": 584651,
+  "format": "TAP",
+  "files": [
+    "Alien, The (1982)(UMI)[3k].tap"
+  ],
+  "title": "The Alien",
+  "year": "1982",
+  "publisher": "United Microware Industries (UMI)",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "In einem Labyrinth aus Blöcken und Gängen wird die Spielfigur von mehreren Kreaturen verfolgt. Der Spieler legt Fallen in die Gänge und lockt die Verfolger hinein; ein gefangenes Wesen bleibt stecken, bis man es unschädlich macht. Entkommt es vorher, bewegt es sich schneller. Sind alle beseitigt, folgt ein schwierigeres Labyrinth. Je Fang gibt es 100 bis 1.000 Punkte, zu Beginn stehen fünf Leben bereit.\n\nIn Maschinensprache auf Kassette für den VC20 mit 3-KByte-Erweiterung. Gesteuert wird mit I, J, K und M, die Fallen bedient man mit A oder S; auch der Joystick wird abgefragt.",
+  "texts": {
+    "de": "In einem Labyrinth aus Blöcken und Gängen wird die Spielfigur von mehreren Kreaturen verfolgt. Der Spieler legt Fallen in die Gänge und lockt die Verfolger hinein; ein gefangenes Wesen bleibt stecken, bis man es unschädlich macht. Entkommt es vorher, bewegt es sich schneller. Sind alle beseitigt, folgt ein schwierigeres Labyrinth. Je Fang gibt es 100 bis 1.000 Punkte, zu Beginn stehen fünf Leben bereit.\n\nIn Maschinensprache auf Kassette für den VC20 mit 3-KByte-Erweiterung. Gesteuert wird mit I, J, K und M, die Fallen bedient man mit A oder S; auch der Joystick wird abgefragt.",
+    "en": "In a maze of blocks and corridors the player’s figure is chased by several creatures. The player sets traps in the corridors and lures the pursuers into them; a captured creature stays stuck until it is dealt with. If it escapes first, it moves faster. Once all are gone, a more difficult maze follows. Each capture is worth 100 to 1,000 points, and the game starts with five lives.\n\nMachine-code cassette program for the VIC-20 with 3 KB expansion. Played with I, J, K and M, with A or S working the traps; the joystick is read as well."
+  },
+  "images": {
+    "ss": "images/71/714fd0de9ed79296e727f94fd60dc9c47f58b632.png",
+    "sstitle": "images/b6/b66166d0c184f8dc38e8e413a44a7c6575fa3233.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

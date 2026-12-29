@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8be858de8e4eb72b54e807a602165e989ff8b8dc",
+  "md5": "e391f71c35a9a25a275a9873508fabed",
+  "crc32": "73091084",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Bank Robber (1981)(Commodore)(NTSC-PAL)[A000].crt"
+  ],
+  "title": "Bank Robber",
+  "year": "1981",
+  "publisher": "Commodore",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Als Bankräuber bewegt sich der Spieler durch ein Labyrinth, holt Beute aus der Bank und weicht den Wachen aus, deren Zahl von Runde zu Runde steigt. Jede Einzahlung bringt 10 Dollar, und wer den Tresor leert, erhält einen Bonus von 100 Dollar je Wache.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick oder mit den Tasten P (hoch), / (runter), L (links) und ; (rechts). Commodore brachte das Spiel später, abgesehen von den Farben nahezu unverändert, als Raid on Fort Knox heraus.",
+  "texts": {
+    "de": "Als Bankräuber bewegt sich der Spieler durch ein Labyrinth, holt Beute aus der Bank und weicht den Wachen aus, deren Zahl von Runde zu Runde steigt. Jede Einzahlung bringt 10 Dollar, und wer den Tresor leert, erhält einen Bonus von 100 Dollar je Wache.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick oder mit den Tasten P (hoch), / (runter), L (links) und ; (rechts). Commodore brachte das Spiel später, abgesehen von den Farben nahezu unverändert, als Raid on Fort Knox heraus.",
+    "en": "As a bank robber the player moves through a maze, takes loot from the bank and avoids the guards, whose number rises from round to round. Each deposit is worth 10 dollars, and clearing the vault earns a bonus of 100 dollars per guard.\n\n8 KB cartridge for the unexpanded VIC-20, runs on PAL and NTSC. Played with a joystick or with the keys P (up), / (down), L (left) and ; (right). Commodore later released the game, practically unchanged apart from the colours, as Raid on Fort Knox."
+  },
+  "images": {
+    "ss": "images/50/505000a9de6ec4639c771c896c7322a4d388699f.png",
+    "sstitle": "images/c1/c1a60474ef8c1c7a2b083bfa219c86bc52ae3713.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

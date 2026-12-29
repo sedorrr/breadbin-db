@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "335ea85d9a7995076dde0a0c475bfff79a1fc77a",
+  "md5": "41167b07b14ad3a92154520ff93d9409",
+  "crc32": "5dbba818",
+  "size": 3578,
+  "format": "PRG",
+  "files": [
+    "Hospital Adventure (1982)(Rabbit).prg"
+  ],
+  "title": "Hospital Adventure",
+  "year": "1982",
+  "publisher": "Victory Software",
+  "developer": "Bruce Robinson, Alan Stankiewicz",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Als Spion der freien Welt soll der Spieler ein misslungenes Attentat auf den Diktator von Gvench zu Ende bringen. Der liegt schwer bewacht in einem Krankenhaus, dessen Stationen, Küche und Labor erkundet werden müssen.\n\nTextabenteuer für den VC20 ohne Speichererweiterung; die Befehle werden auf Englisch über die Tastatur eingegeben. Victory Software bot es in einer Sammlung mit drei Abenteuern an.\n\nCode: Bruce Robinson, Alan Stankiewicz",
+  "texts": {
+    "de": "Als Spion der freien Welt soll der Spieler ein misslungenes Attentat auf den Diktator von Gvench zu Ende bringen. Der liegt schwer bewacht in einem Krankenhaus, dessen Stationen, Küche und Labor erkundet werden müssen.\n\nTextabenteuer für den VC20 ohne Speichererweiterung; die Befehle werden auf Englisch über die Tastatur eingegeben. Victory Software bot es in einer Sammlung mit drei Abenteuern an.\n\nCode: Bruce Robinson, Alan Stankiewicz",
+    "en": "As a spy of the free world the player is to finish a bungled assassination attempt on the dictator of Gvench. He lies under heavy guard in a hospital whose wards, kitchen and lab have to be explored.\n\nText adventure for the unexpanded VIC-20; commands are typed in English on the keyboard. Victory Software offered it in a pack of three adventures.\n\nCode: Bruce Robinson, Alan Stankiewicz"
+  },
+  "images": {
+    "ss": "images/e0/e046300f4a190d507ee3c59907985b1e689a8772.png",
+    "sstitle": "images/0b/0b6b8c22c7526d5193faaa34456b2b2cee817eca.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c47078a6335b4ce37a76a041bc4dddf7fa104ca9",
+  "md5": "3130a511f176e299d5da88ad64d7333d",
+  "crc32": "bf4b678d",
+  "size": 3590,
+  "format": "PRG",
+  "files": [
+    "Lighthouse (1982)(Commodore)[3k].prg"
+  ],
+  "title": "Lighthouse",
+  "year": "1982",
+  "publisher": "Commodore",
+  "developer": "D. F. Gatehouse",
+  "genres": [
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Rechenübung mit Leuchtturm: Zehn Aufgaben, abwechselnd Plus und Minus, wandern vor dem Turm nach unten und müssen gelöst sein, bevor sie unten ankommen. Bei einer richtigen Antwort dreht sich das Licht des Leuchtturms. Die Zahlen werden je nach Erfolg größer oder kleiner, und nach vielen richtigen Antworten bleibt weniger Zeit. Zum Schluss nennt das Programm, wie viele der zehn Aufgaben richtig waren.\n\nFür den VC20 mit 3 KByte Speichererweiterung, die Kassettenfassung ist für 16 KByte ausgelegt. Texte englisch. Die Schwierigkeit wählt man mit F1, F3, F5 oder F7; das Ergebnis wird ohne RETURN eingetippt.\n\nCode: D. F. Gatehouse",
+  "texts": {
+    "de": "Rechenübung mit Leuchtturm: Zehn Aufgaben, abwechselnd Plus und Minus, wandern vor dem Turm nach unten und müssen gelöst sein, bevor sie unten ankommen. Bei einer richtigen Antwort dreht sich das Licht des Leuchtturms. Die Zahlen werden je nach Erfolg größer oder kleiner, und nach vielen richtigen Antworten bleibt weniger Zeit. Zum Schluss nennt das Programm, wie viele der zehn Aufgaben richtig waren.\n\nFür den VC20 mit 3 KByte Speichererweiterung, die Kassettenfassung ist für 16 KByte ausgelegt. Texte englisch. Die Schwierigkeit wählt man mit F1, F3, F5 oder F7; das Ergebnis wird ohne RETURN eingetippt.\n\nCode: D. F. Gatehouse",
+    "en": "An arithmetic drill with a lighthouse: ten sums, alternating between addition and subtraction, move down in front of the tower and must be solved before they reach the bottom. A correct answer makes the lighthouse beam turn. The numbers grow or shrink depending on how the player is doing, and after many correct answers there is less time. At the end the program shows how many of the ten sums were right.\n\nFor the VIC-20 with 3 KB memory expansion; the cassette version is designed for 16 KB. Texts in English. Difficulty is chosen with F1, F3, F5 or F7, and answers are typed without pressing RETURN.\n\nCode: D. F. Gatehouse"
+  },
+  "images": {
+    "ss": "images/bf/bf3c8b2820788a10d18911bf4aba461c3567a04b.png",
+    "sstitle": "images/8c/8cf6b7772ceae409cfa4881c29111293881026b7.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

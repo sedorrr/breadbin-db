@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "41f32871e9feef502aaf53738b40ab52db6b8356",
+  "md5": "364ac0f553a31501070e60b579e9f661",
+  "crc32": "e1b294e2",
+  "size": 348113,
+  "format": "TAP",
+  "files": [
+    "Jumpin' Jack (1982)(Livewire).tap"
+  ],
+  "title": "Jumpin' Jack",
+  "year": "1982",
+  "publisher": "Livewire",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Spiel nach dem Muster von Frogger: Die Spielfigur muss eine befahrene Straße und ein Gewässer mit Baumstämmen überqueren. Mit jeder Stufe werden die Autos schneller, die großen Stämme seltener und die Zeit knapper.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, vollständig in Maschinensprache. Gesteuert wird mit dem Joystick oder den Tasten Z (links), C (rechts), Komma und Schrägstrich (vor und zurück); F1 startet.",
+  "texts": {
+    "de": "Spiel nach dem Muster von Frogger: Die Spielfigur muss eine befahrene Straße und ein Gewässer mit Baumstämmen überqueren. Mit jeder Stufe werden die Autos schneller, die großen Stämme seltener und die Zeit knapper.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, vollständig in Maschinensprache. Gesteuert wird mit dem Joystick oder den Tasten Z (links), C (rechts), Komma und Schrägstrich (vor und zurück); F1 startet.",
+    "en": "A game in the style of Frogger: the character has to cross a busy road and a stretch of water with logs. With every stage the cars get faster, the large logs rarer and the time limit shorter.\n\nCassette game for the unexpanded VIC-20, written entirely in machine code. Controlled with a joystick or the keys Z (left), C (right), comma and slash (forward and back); F1 starts."
+  },
+  "images": {
+    "ss": "images/46/460554e9928db52e1317e7dc93fe746c651255ed.png",
+    "sstitle": "images/0a/0a6d3cda0b334d2bf6edfc09bc0866437513a3e2.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

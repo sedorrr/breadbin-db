@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "ffd9e74141929911717336448bf0b43e806e72d3",
+  "md5": "5722bd551af63ab45457e8aaaee5691c",
+  "crc32": "a5bf65b7",
+  "size": 356319,
+  "format": "TAP",
+  "files": [
+    "Mushroom Alley (1983)(Mogul)[8k].tap"
+  ],
+  "title": "Mushroom Alley",
+  "year": "1983",
+  "publisher": "Mogul",
+  "developer": "Victory Software",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Variante des Spielautomaten „Centipede“: Ein Tausendfüßler schlängelt sich durch ein Feld voller Pilze nach unten, und der Spieler schießt ihn vom unteren Bildschirmbereich aus in Stücke, bevor er ankommt.\n\nVC20 mit 8-KByte-Erweiterung. Das Spiel beginnt mit F1. Es erschien auch für den C64.",
+  "texts": {
+    "de": "Variante des Spielautomaten „Centipede“: Ein Tausendfüßler schlängelt sich durch ein Feld voller Pilze nach unten, und der Spieler schießt ihn vom unteren Bildschirmbereich aus in Stücke, bevor er ankommt.\n\nVC20 mit 8-KByte-Erweiterung. Das Spiel beginnt mit F1. Es erschien auch für den C64.",
+    "en": "A take on the arcade game “Centipede”: a centipede winds its way down through a field of mushrooms, and the player shoots it to pieces from the bottom of the screen before it gets there.\n\nVIC-20 with 8 KB expansion. F1 starts the game. It was also released for the C64."
+  },
+  "images": {
+    "ss": "images/87/87ad19103fbe39e43ae39dcd7e214d99855b0aa3.png",
+    "sstitle": "images/24/240e990cccc943b4be616e41c6d2369d6fca2363.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

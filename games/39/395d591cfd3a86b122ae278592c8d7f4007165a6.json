@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "395d591cfd3a86b122ae278592c8d7f4007165a6",
+  "md5": "47227f5eaa0fa64557097edd58cd8d5c",
+  "crc32": "2c2074ba",
+  "size": 27905,
+  "format": "PRG",
+  "files": [
+    "mrrobot.prg"
+  ],
+  "title": "Mr. Robot and his Robot Factory",
+  "year": "2026",
+  "publisher": "ComAndi",
+  "developer": "ComAndi",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des C64-Spiels von Ron Rosen (Datamost, 1983). Mr. Robot läuft über Plattformen, Leitern, Förderbänder und Trampoline, sammelt alle Energiepillen ein und weicht den Feuerwesen aus. Mit leerer Energieanzeige verliert er ein Leben.\n\nFür den VC20 mit 35-KByte-Erweiterung. Am Titelbild lassen sich das Startbild und unbegrenzte Leben wählen, eine Pausentaste gibt es ebenfalls. Der Leveleditor des Vorbilds fehlt.",
+  "texts": {
+    "de": "Eine Umsetzung des C64-Spiels von Ron Rosen (Datamost, 1983). Mr. Robot läuft über Plattformen, Leitern, Förderbänder und Trampoline, sammelt alle Energiepillen ein und weicht den Feuerwesen aus. Mit leerer Energieanzeige verliert er ein Leben.\n\nFür den VC20 mit 35-KByte-Erweiterung. Am Titelbild lassen sich das Startbild und unbegrenzte Leben wählen, eine Pausentaste gibt es ebenfalls. Der Leveleditor des Vorbilds fehlt.",
+    "en": "A conversion of the C64 game by Ron Rosen (Datamost, 1983). Mr. Robot moves across platforms, ladders, conveyor belts and trampolines, collects all the energy pills and avoids the fire creatures. When the energy runs out he loses a life.\n\nFor the VIC-20 with 35 KB expansion. The title screen offers a choice of starting screen and unlimited lives, and there is a pause key. The level editor of the original is missing."
+  },
+  "images": {
+    "ss": "images/e1/e16453acb4e299eb2943a70858eaba13927fb620.png",
+    "sstitle": "images/93/937169a27da1f3e54f03d0744eac0c10fc25b019.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

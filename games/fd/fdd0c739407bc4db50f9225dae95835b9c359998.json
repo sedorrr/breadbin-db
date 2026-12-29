@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "fdd0c739407bc4db50f9225dae95835b9c359998",
+  "md5": "6dc3e41acc6e3554f078ad9e5240c302",
+  "crc32": "08b48a23",
+  "size": 1765,
+  "format": "PRG",
+  "files": [
+    "Splatform (2007)(Harbron, Robin)[8k].prg"
+  ],
+  "title": "Splatform",
+  "year": "2007",
+  "publisher": "Robin Harbron",
+  "developer": "Robin Harbron",
+  "genres": [
+    "Geschicklichkeit",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Ein ständig hüpfender Kopf wird von Plattform zu Plattform gelenkt und darf dabei nicht abstürzen. Das Spiel ist in Abschnitte („Phasen“) gegliedert, zählt die Sprünge mit und gewährt nur eine begrenzte Zahl von Leben.\n\nVC20 mit 8 KByte Speichererweiterung, Steuerung mit dem Joystick. Die Vorlage ist Harbrons C64-Spiel von 2002, das mit neun Levels in nur 1 KByte die C64-Klasse des MiniGame-Wettbewerbs gewann; die VC20-Umsetzung folgte 2007.\n\nCode: Robin Harbron · Grafik: Vanja Utne · Musik: Steve Judd, VC20-Anpassung: Anders Carlsson",
+  "texts": {
+    "de": "Ein ständig hüpfender Kopf wird von Plattform zu Plattform gelenkt und darf dabei nicht abstürzen. Das Spiel ist in Abschnitte („Phasen“) gegliedert, zählt die Sprünge mit und gewährt nur eine begrenzte Zahl von Leben.\n\nVC20 mit 8 KByte Speichererweiterung, Steuerung mit dem Joystick. Die Vorlage ist Harbrons C64-Spiel von 2002, das mit neun Levels in nur 1 KByte die C64-Klasse des MiniGame-Wettbewerbs gewann; die VC20-Umsetzung folgte 2007.\n\nCode: Robin Harbron · Grafik: Vanja Utne · Musik: Steve Judd, VC20-Anpassung: Anders Carlsson",
+    "en": "A constantly bouncing head is steered from platform to platform and must not fall. The game is divided into stages (“phases”), counts the jumps and grants only a limited number of lives.\n\nRequires a VIC-20 with an 8 KB memory expansion and is played with a joystick. It is based on Harbron's C64 game of 2002, which packed nine levels into just 1 KB and won the C64 category of the MiniGame Competition; the VIC-20 version followed in 2007.\n\nCode: Robin Harbron · Graphics: Vanja Utne · Music: Steve Judd, VIC-20 port: Anders Carlsson"
+  },
+  "images": {
+    "ss": "images/03/0392b2dc0cf1016ff9e3c003897fc6eb4421c145.png",
+    "sstitle": "images/73/7357e9a66c0497c98957e4b96e4fc2b3f0f536c2.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

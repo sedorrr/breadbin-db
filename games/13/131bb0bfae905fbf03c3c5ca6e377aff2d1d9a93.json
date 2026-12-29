@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "131bb0bfae905fbf03c3c5ca6e377aff2d1d9a93",
+  "md5": "42929034a6fa8e578ee3a051ee0a423a",
+  "crc32": "599be0e1",
+  "size": 12290,
+  "format": "CRT",
+  "files": [
+    "ZZZ-UNK-BALDOR'S CASTLE (1983)(DAEDALUS DIGITAL)[16K][SYS 20182][2000].crt"
+  ],
+  "title": "Baldor's Castle",
+  "year": "1983",
+  "publisher": "Daedalus Digital",
+  "developer": "Martin Kennedy",
+  "genres": [
+    "Rollenspiele",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Ein Rollenspiel in einer Burg mit drei Stockwerken. Der Spieler erkundet die Gänge, die auch in räumlicher Ansicht erscheinen, kämpft mit Schwert und Pfeilen gegen Skelette, Schleim, Riesenspinnen und andere Gegner und sammelt Gold, Tränke, Pfeile und Karten. Ziel ist es, die Burg lebend zu verlassen; Gold und Kampferfahrung ergeben die Punktzahl.\n\nFür den VC20 mit 16 KByte Speichererweiterung, in englischer Sprache; gestartet wird mit SYS 20182. Gesteuert wird mit dem Joystick oder über die Tastatur, F schaltet in den Kampfmodus, H zeigt die Befehle. Der Charakter lässt sich auf Kassette speichern und wieder laden. Das Programm ist überwiegend in BASIC mit einigen Maschinenroutinen geschrieben.\n\nCode: Martin Kennedy",
+  "texts": {
+    "de": "Ein Rollenspiel in einer Burg mit drei Stockwerken. Der Spieler erkundet die Gänge, die auch in räumlicher Ansicht erscheinen, kämpft mit Schwert und Pfeilen gegen Skelette, Schleim, Riesenspinnen und andere Gegner und sammelt Gold, Tränke, Pfeile und Karten. Ziel ist es, die Burg lebend zu verlassen; Gold und Kampferfahrung ergeben die Punktzahl.\n\nFür den VC20 mit 16 KByte Speichererweiterung, in englischer Sprache; gestartet wird mit SYS 20182. Gesteuert wird mit dem Joystick oder über die Tastatur, F schaltet in den Kampfmodus, H zeigt die Befehle. Der Charakter lässt sich auf Kassette speichern und wieder laden. Das Programm ist überwiegend in BASIC mit einigen Maschinenroutinen geschrieben.\n\nCode: Martin Kennedy",
+    "en": "A role-playing game set in a castle with three floors. The player explores the passages, which are also shown in a three-dimensional view, fights skeletons, slime, giant spiders and other enemies with sword and arrows, and collects gold, potions, arrows and maps. The goal is to leave the castle alive; gold and combat experience make up the score.\n\nFor the VIC-20 with 16 KB memory expansion, in English; it is started with SYS 20182. Played with a joystick or the keyboard, F switches to combat mode and H shows the commands. The character can be saved to tape and loaded again. The program is written mostly in BASIC with some machine code routines.\n\nCode: Martin Kennedy"
+  },
+  "images": {
+    "ss": "images/9a/9a0b1c2dcb8672221652fcdb07b380380ee8e050.png",
+    "sstitle": "images/9a/9a0b1c2dcb8672221652fcdb07b380380ee8e050.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

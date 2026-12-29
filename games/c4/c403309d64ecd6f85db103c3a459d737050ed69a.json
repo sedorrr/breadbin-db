@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "c403309d64ecd6f85db103c3a459d737050ed69a",
+  "md5": "3e9a792a32f190e83e678ec7971f9065",
+  "crc32": "f46561f7",
+  "size": 4098,
+  "format": "CRT",
+  "files": [
+    "Skibbereen (1982)(UMI)(NTSC)[A000].crt"
+  ],
+  "title": "Skibbereen",
+  "year": "1982",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "Joanne Lee",
+  "genres": [
+    "Action / Breakout Spiele",
+    "Arcade"
+  ],
+  "players": "2",
+  "synopsis": "Zwei Spieler verteidigen je eine Mauer aus sechs Ziegelreihen, hinter der ein Topf voll Gold steht. Mit ihren Schlägern lenken sie einen Ball so ab, dass er sich durch die gegnerische Mauer arbeitet; wer das Gold der anderen Seite erreicht, gewinnt. Gelegentlich taucht vor einem Schläger eine Schlange auf, die dem Ball in die Quere kommt. Das Spiel verbindet damit Elemente von Breakout und Pong.\n\nModul für den VC20 ohne Speichererweiterung, Fassungen für PAL und NTSC. Gespielt wird mit Paddles und nur zu zweit, einen Computergegner gibt es nicht. Das Titelbild nennt neben UMI auch Tensor Technology.\n\nCode: Joanne Lee („Jolee“)",
+  "texts": {
+    "de": "Zwei Spieler verteidigen je eine Mauer aus sechs Ziegelreihen, hinter der ein Topf voll Gold steht. Mit ihren Schlägern lenken sie einen Ball so ab, dass er sich durch die gegnerische Mauer arbeitet; wer das Gold der anderen Seite erreicht, gewinnt. Gelegentlich taucht vor einem Schläger eine Schlange auf, die dem Ball in die Quere kommt. Das Spiel verbindet damit Elemente von Breakout und Pong.\n\nModul für den VC20 ohne Speichererweiterung, Fassungen für PAL und NTSC. Gespielt wird mit Paddles und nur zu zweit, einen Computergegner gibt es nicht. Das Titelbild nennt neben UMI auch Tensor Technology.\n\nCode: Joanne Lee („Jolee“)",
+    "en": "Two players each defend a wall of six rows of bricks with a pot of gold behind it. Using their paddles, they deflect a ball so that it works its way through the opposing wall; whoever reaches the other side's gold wins. Now and then a snake appears in front of a paddle and gets in the way of the ball. The game thus combines elements of Breakout and Pong.\n\nCartridge for the VIC-20 without memory expansion, with versions for PAL and NTSC. It is played with paddle controllers and by two players only; there is no computer opponent. Besides UMI, the title screen also names Tensor Technology.\n\nCode: Joanne Lee (“Jolee”)"
+  },
+  "images": {
+    "ss": "images/de/dec81d6e868b5bc296f13eb6581dfd1b0d17f5fd.png",
+    "sstitle": "images/96/9603f0af79fc213956d28598cec18b61972defd3.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

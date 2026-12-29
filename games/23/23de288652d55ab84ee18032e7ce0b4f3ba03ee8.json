@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "23de288652d55ab84ee18032e7ce0b4f3ba03ee8",
+  "md5": "c23ff4ccd0d2cd1bb2a004559c2499b4",
+  "crc32": "b5758fdb",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Topper (1983)(Romox)(NTSC)[A000].crt"
+  ],
+  "title": "Topper",
+  "year": "1983",
+  "publisher": "Romox",
+  "developer": "Tim Schmidt (TJS Industries)",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Variante von Q*bert: Die Schildkröte Topper springt diagonal über ein Feld aus Kacheln und färbt sie dabei um. Manche Kacheln blinken und verschwinden, außerdem sorgen Dynamit und Hasen für Gefahr.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, NTSC. Gesteuert wird mit dem Joystick in den Diagonalen. F5 wählt die Zahl der Spieler, die abwechselnd antreten, F3 die Schwierigkeit und F7 startet das Spiel.\n\nCode: Tim Schmidt",
+  "texts": {
+    "de": "Eine Variante von Q*bert: Die Schildkröte Topper springt diagonal über ein Feld aus Kacheln und färbt sie dabei um. Manche Kacheln blinken und verschwinden, außerdem sorgen Dynamit und Hasen für Gefahr.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, NTSC. Gesteuert wird mit dem Joystick in den Diagonalen. F5 wählt die Zahl der Spieler, die abwechselnd antreten, F3 die Schwierigkeit und F7 startet das Spiel.\n\nCode: Tim Schmidt",
+    "en": "A variation on Q*bert: Topper the turtle hops diagonally across a field of tiles, changing their colour. Some tiles blink and disappear, and dynamite and rabbits add further danger.\n\nCartridge (8 KB) for the unexpanded VIC-20, NTSC. Played with the joystick on the diagonals. F5 selects the number of players, who take turns, F3 the difficulty, and F7 starts the game.\n\nCode: Tim Schmidt"
+  },
+  "images": {
+    "ss": "images/b6/b6f25a1ff102988e77f2d4eb82d0debd268f21ee.png",
+    "sstitle": "images/ff/ff3dd7c9ecd239f30779a2541db834ae40a83003.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

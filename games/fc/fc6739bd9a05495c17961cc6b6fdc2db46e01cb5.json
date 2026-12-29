@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "fc6739bd9a05495c17961cc6b6fdc2db46e01cb5",
+  "md5": "977b5258c5f48d96ee5751cbd69acec9",
+  "crc32": "ec46f8c8",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "commando bsi.d64"
+  ],
+  "title": "VIC Commando",
+  "year": "2026",
+  "publisher": "Victragic",
+  "developer": "Victragic",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Capcom-Automaten „Commando“ von 1985, angelehnt an die C64-Fassung von Elite. Ein einzelner Soldat rückt von unten nach oben durch feindliches Gebiet vor, schießt auf Gegner und wirft Granaten über Deckungen. Enthalten sind vier Level, auch das in der C64-Fassung fehlende; dazu die Musik nach Rob Hubbard.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Es ist die Trainer-Ausgabe des Autors, die sich im Vorspann „Budgiesoft Inc.“ nennt. Im Startmenü werden Fernsehnorm und Ladeart gewählt, Return startet; den Vorspann beendet Feuer. Gesteuert wird mit dem Joystick; ein längerer Druck auf Feuer wirft auf Wunsch eine Granate.",
+  "texts": {
+    "de": "Eine Umsetzung des Capcom-Automaten „Commando“ von 1985, angelehnt an die C64-Fassung von Elite. Ein einzelner Soldat rückt von unten nach oben durch feindliches Gebiet vor, schießt auf Gegner und wirft Granaten über Deckungen. Enthalten sind vier Level, auch das in der C64-Fassung fehlende; dazu die Musik nach Rob Hubbard.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Es ist die Trainer-Ausgabe des Autors, die sich im Vorspann „Budgiesoft Inc.“ nennt. Im Startmenü werden Fernsehnorm und Ladeart gewählt, Return startet; den Vorspann beendet Feuer. Gesteuert wird mit dem Joystick; ein längerer Druck auf Feuer wirft auf Wunsch eine Granate.",
+    "en": "A conversion of the 1985 Capcom arcade game “Commando”, modelled on the C64 version by Elite. A lone soldier advances up the screen through enemy territory, shooting at opponents and throwing grenades over cover. There are four levels, including the one missing from the C64 version, and the music after Rob Hubbard.\n\nDisk for the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines. This is the author's own trainer release, which calls itself “Budgiesoft Inc.” in its intro. The start menu sets the TV standard and loading method and Return starts; fire ends the intro. Played with a joystick; holding fire longer can be set to throw a grenade."
+  },
+  "images": {
+    "ss": "images/1c/1c70d79feddb46ac30dd1125578dec47b5c1afc2.png",
+    "sstitle": "images/d9/d995d817b8f3c9f77fe4cbc0a236051ce5246e4c.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "47a939196a1710d076328afca5f9d51fcbac2929",
+  "md5": "c260db62c3544da3a4bf75f4ae24eb9c",
+  "crc32": "6648c8af",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Omega Race (1982)(Commodore)[A000].crt"
+  ],
+  "title": "Omega Race",
+  "year": "1982",
+  "publisher": "Commodore",
+  "developer": "Andy Finkel, Eric Cotton",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Im Jahr 2003 trainieren die Krieger des Omega-Systems gegen ferngelenkte Droiden. Ein Raumschiff kreist auf einer rechteckigen Bahn um das Anzeigefeld in der Bildmitte, prallt an den Kraftfeldern des Randes ab und schießt auf Droidenschiffe und Minen. Die Droiden werden mit der Zeit gefährlicher: Aus ihnen können Kommandoschiffe und schnell kreisende Todesschiffe werden.\n\nSteckmodul (VIC-1924, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Umsetzung des Midway-Automaten, dessen Schwarzweiß-Optik beibehalten wurde. Gesteuert wird mit Joystick (Start mit F1) oder Paddle (Start mit F3); mit gedrückter Shift-Taste beginnt das Spiel mit fünf statt drei Schiffen.\n\nCode: Andy Finkel, Eric Cotton",
+  "texts": {
+    "de": "Im Jahr 2003 trainieren die Krieger des Omega-Systems gegen ferngelenkte Droiden. Ein Raumschiff kreist auf einer rechteckigen Bahn um das Anzeigefeld in der Bildmitte, prallt an den Kraftfeldern des Randes ab und schießt auf Droidenschiffe und Minen. Die Droiden werden mit der Zeit gefährlicher: Aus ihnen können Kommandoschiffe und schnell kreisende Todesschiffe werden.\n\nSteckmodul (VIC-1924, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Umsetzung des Midway-Automaten, dessen Schwarzweiß-Optik beibehalten wurde. Gesteuert wird mit Joystick (Start mit F1) oder Paddle (Start mit F3); mit gedrückter Shift-Taste beginnt das Spiel mit fünf statt drei Schiffen.\n\nCode: Andy Finkel, Eric Cotton",
+    "en": "In the year 2003 the warriors of the Omegan system train against remote-controlled droids. A spaceship circles a rectangular track around the score panel in the middle of the screen, bounces off the force fields at the edges and fires at droid ships and mines. The droids grow more dangerous over time and can turn into command ships and fast-spinning death ships.\n\nCartridge (VIC-1924, 8 KB) for the unexpanded VIC-20, runs on PAL and NTSC. A conversion of the Midway arcade game that keeps its black-and-white look. Played with a joystick (start with F1) or a paddle (start with F3); holding Shift while starting gives five ships instead of three.\n\nCode: Andy Finkel, Eric Cotton"
+  },
+  "images": {
+    "ss": "images/1f/1fc42929764c44cced06d727cba4d425d9ae53a7.png",
+    "sstitle": "images/c3/c38fea312ebf0ee45717dd5d1b2489dcec340789.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

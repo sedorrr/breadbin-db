@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "04f9130a34ff0681a87440372921757ef81f109c",
+  "md5": "a103a8a02f9f02a1a1a77c8e306d3297",
+  "crc32": "3f47da5d",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Menagerie (1982)(Commodore)(NTSC-PAL)[a2][A000].crt"
+  ],
+  "title": "Menagerie",
+  "year": "1982",
+  "publisher": "Commodore",
+  "developer": "D. W. Johnson",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Eine Spielart von Frogger mit anderen Tieren: Die Spielfigur, eine Spinne, muss sich zwischen Reihen vorbeiziehender Tiere hindurch bis zu den Zielfeldern am oberen Rand bewegen. In der Bildmitte trennt ein Streifen die beiden Hälften des Weges.\n\n8-KByte-Steckmodul (VIC-1926) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. F1 startet das Spiel; gesteuert wird mit dem Joystick oder mit den Tasten L (links), Semikolon (rechts), P (hoch) und Schrägstrich (runter).\n\nCode: D. W. Johnson (Cimarron)",
+  "texts": {
+    "de": "Eine Spielart von Frogger mit anderen Tieren: Die Spielfigur, eine Spinne, muss sich zwischen Reihen vorbeiziehender Tiere hindurch bis zu den Zielfeldern am oberen Rand bewegen. In der Bildmitte trennt ein Streifen die beiden Hälften des Weges.\n\n8-KByte-Steckmodul (VIC-1926) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. F1 startet das Spiel; gesteuert wird mit dem Joystick oder mit den Tasten L (links), Semikolon (rechts), P (hoch) und Schrägstrich (runter).\n\nCode: D. W. Johnson (Cimarron)",
+    "en": "A variation on Frogger with different animals: the player's figure, a spider, has to make its way between rows of passing animals to the goals at the top of the screen. A strip across the middle separates the two halves of the route.\n\n8 KB cartridge (VIC-1926) for the unexpanded VIC-20, runs on PAL and NTSC. F1 starts the game; it is played with a joystick or with the keys L (left), semicolon (right), P (up) and slash (down).\n\nCode: D. W. Johnson (Cimarron)"
+  },
+  "images": {
+    "ss": "images/6b/6bd7371110543f6e9c5abcdce9b2c7f77b2b3bbb.png",
+    "sstitle": "images/2e/2e3116c5232d495f3541751303d229b607f03f88.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

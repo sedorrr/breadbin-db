@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f537e8153622a8a828bedf39f8c436538818ec73",
+  "md5": "4041c1102dbed2a037306e886280c63b",
+  "crc32": "ee529ef2",
+  "size": 16384,
+  "format": "CRT",
+  "files": [
+    "Defender (1983)(Atari)(NTSC-PAL)[6000].crt"
+  ],
+  "title": "Defender",
+  "year": "1983",
+  "publisher": "Atarisoft",
+  "developer": "Greg Omi",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automatenspiels von Williams. Mit einem Raumschiff fliegt man in beide Richtungen über eine Berglandschaft und schützt die Menschen am Boden vor den Landern, die sie entführen wollen. Dazu kommen Bomber, Pods mit ihren Swarmern und die Baiter, die auftauchen, wenn man sich zu viel Zeit lässt. Eine Übersichtskarte am oberen Bildrand zeigt das Gelände; in Bedrängnis helfen Smartbombs und der Sprung in den Hyperraum.\n\nDas Modul läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten und belegt 16 KByte. Geflogen wird mit dem Joystick, Smartbomb und Hyperraum liegen auf der Tastatur. Im Optionsmenü wählt man einen oder zwei Spieler und die Stufen leicht, normal oder schwer.\n\nCode: Greg Omi",
+  "texts": {
+    "de": "Umsetzung des Automatenspiels von Williams. Mit einem Raumschiff fliegt man in beide Richtungen über eine Berglandschaft und schützt die Menschen am Boden vor den Landern, die sie entführen wollen. Dazu kommen Bomber, Pods mit ihren Swarmern und die Baiter, die auftauchen, wenn man sich zu viel Zeit lässt. Eine Übersichtskarte am oberen Bildrand zeigt das Gelände; in Bedrängnis helfen Smartbombs und der Sprung in den Hyperraum.\n\nDas Modul läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten und belegt 16 KByte. Geflogen wird mit dem Joystick, Smartbomb und Hyperraum liegen auf der Tastatur. Im Optionsmenü wählt man einen oder zwei Spieler und die Stufen leicht, normal oder schwer.\n\nCode: Greg Omi",
+    "en": "Conversion of the Williams arcade game. You fly a spaceship in either direction over a mountainous landscape and protect the humans on the ground from the Landers trying to abduct them. Bombers, Pods with their Swarmers and Baiters, which turn up when you take too long, add to the threat. A map at the top of the screen shows the terrain, while smart bombs and a jump into hyperspace help in tight spots.\n\nThe cartridge runs without memory expansion on PAL and NTSC machines and holds 16 KB. The ship is flown with the joystick, with smart bombs and hyperspace on the keyboard. The options menu offers one or two players and easy, normal or hard difficulty.\n\nCode: Greg Omi"
+  },
+  "images": {
+    "ss": "images/69/69a43caaf92bf18ebe0d4fe93431ce67bae51da5.png",
+    "sstitle": "images/21/2118618bd0e3d11001a88c14d048c8cb15534646.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

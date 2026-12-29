@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e7cb9d9668f88376324b9de0b58c8993495977cd",
+  "md5": "04e45458a72b63f67036a77bd3356e8f",
+  "crc32": "489361a9",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "VICtoria - Gold Edition (2008)(Ubiali, Alessandro)[16k].d64"
+  ],
+  "title": "VICtoria",
+  "year": "2008",
+  "publisher": "Alessandro Ubiali",
+  "developer": "Alessandro Ubiali, Michael Kircher",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Rundenbasiertes Strategiespiel über das Römische Reich von etwa 200 v. Chr. bis 800 n. Chr. Der Spieler verlegt Kohorten zwischen den Provinzen, greift Nachbarreiche an und legt den Steuersatz fest, von dem die Gefahr von Aufständen abhängt. Zwischen den Zügen kommt es zu Revolten und Einfällen fremder Völker. Mit dem Verlust Italiens ist das Spiel verloren, mit der Eroberung aller Gebiete gewonnen.\n\nIn BASIC geschrieben, auf Diskette und mit der Tastatur zu spielen; Spielstände lassen sich sichern. Die ursprüngliche Fassung braucht einen VC20 mit 8 KByte Speichererweiterung. Die im selben Jahr erschienene Gold Edition verlangt 16 KByte und bringt ein hochauflösendes Titelbild, eine mehrfarbige Karte, Hibernia als 23. Region und Hunneneinfälle mit.\n\nCode: Alessandro Ubiali, Michael Kircher (Gold Edition)",
+  "texts": {
+    "de": "Rundenbasiertes Strategiespiel über das Römische Reich von etwa 200 v. Chr. bis 800 n. Chr. Der Spieler verlegt Kohorten zwischen den Provinzen, greift Nachbarreiche an und legt den Steuersatz fest, von dem die Gefahr von Aufständen abhängt. Zwischen den Zügen kommt es zu Revolten und Einfällen fremder Völker. Mit dem Verlust Italiens ist das Spiel verloren, mit der Eroberung aller Gebiete gewonnen.\n\nIn BASIC geschrieben, auf Diskette und mit der Tastatur zu spielen; Spielstände lassen sich sichern. Die ursprüngliche Fassung braucht einen VC20 mit 8 KByte Speichererweiterung. Die im selben Jahr erschienene Gold Edition verlangt 16 KByte und bringt ein hochauflösendes Titelbild, eine mehrfarbige Karte, Hibernia als 23. Region und Hunneneinfälle mit.\n\nCode: Alessandro Ubiali, Michael Kircher (Gold Edition)",
+    "en": "A turn-based strategy game about the Roman Empire from around 200 BC to AD 800. The player moves cohorts between provinces, attacks neighbouring empires and sets the tax rate, which affects the risk of uprisings. Revolts and invasions by foreign peoples occur between turns. Losing Italy loses the game; conquering every region wins it.\n\nWritten in BASIC, supplied on disk and played with the keyboard; games can be saved. The original version needs a VIC-20 with an 8 KB memory expansion. The Gold Edition, released the same year, requires 16 KB and adds a high-resolution title picture, a multicolour map, Hibernia as the 23rd region and invasions by the Huns.\n\nCode: Alessandro Ubiali, Michael Kircher (Gold Edition)"
+  },
+  "images": {
+    "ss": "images/29/297e92ab9291b0a7b88cbc61ba2c1bbb01bd2c12.png",
+    "sstitle": "images/e2/e272a641d7b09ea0219b54deec768b78fadcec5f.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

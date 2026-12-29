@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "b9c6d131a212d0ed4412b179f1eb9c58cd149ba9",
+  "md5": "4b1c6314578c2839d54146b56a8c4876",
+  "crc32": "565bfe5b",
+  "size": 1999,
+  "format": "PRG",
+  "files": [
+    "Space Zap (1982)(VIC-Soft)[intro].prg"
+  ],
+  "title": "Space Zap",
+  "year": "1982",
+  "publisher": "VICsoft Software",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Als Bordschütze eines Lasersatelliten in der Bildmitte verteidigt der Spieler einen verbündeten Außerirdischen. Rund um den Satelliten sitzen acht Laseröffnungen, von denen jeweils eine feuerbereit ist. Angreifer nähern sich vom Rand; Untertassen verwandeln sich unterwegs oft in Zacschiffe. Jede Welle beginnt mit 400 zusätzlichen Energieeinheiten: Ein Schuss kostet 10, der Superzapper, der ohne Zielen trifft, 200. Wird der Schützling getroffen, ist das Spiel vorbei.\n\nFür den VC20 ohne Speichererweiterung, auf Kassette mit vorgeschalteter Anleitung. N und M drehen die Laseröffnung, Shift schießt, Ctrl löst den Superzapper aus.",
+  "texts": {
+    "de": "Als Bordschütze eines Lasersatelliten in der Bildmitte verteidigt der Spieler einen verbündeten Außerirdischen. Rund um den Satelliten sitzen acht Laseröffnungen, von denen jeweils eine feuerbereit ist. Angreifer nähern sich vom Rand; Untertassen verwandeln sich unterwegs oft in Zacschiffe. Jede Welle beginnt mit 400 zusätzlichen Energieeinheiten: Ein Schuss kostet 10, der Superzapper, der ohne Zielen trifft, 200. Wird der Schützling getroffen, ist das Spiel vorbei.\n\nFür den VC20 ohne Speichererweiterung, auf Kassette mit vorgeschalteter Anleitung. N und M drehen die Laseröffnung, Shift schießt, Ctrl löst den Superzapper aus.",
+    "en": "As the gunner of a laser satellite in the middle of the screen, the player defends an allied alien. Eight laser ports surround the satellite, one of which is ready to fire at a time. Attackers close in from the edges, and saucers often mutate into Zacships on the way. Each wave starts with 400 additional units of energy: a bolt costs 10, the superzapper, which hits without aiming, costs 200. If the ally is hit, the game is over.\n\nFor the unexpanded VIC-20, on cassette with an instruction program loaded first. N and M rotate the laser port, Shift fires and Ctrl triggers the superzapper."
+  },
+  "images": {
+    "ss": "images/94/949f0e4ab10f112eff7e09b68e81b7f715f3752a.png",
+    "sstitle": "images/b2/b2598244ec0e4c9ed7f4f223aa91bb4049d9e877.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

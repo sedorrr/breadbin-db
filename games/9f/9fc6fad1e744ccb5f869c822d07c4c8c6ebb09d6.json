@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "9fc6fad1e744ccb5f869c822d07c4c8c6ebb09d6",
+  "md5": "66921456cf19cc4a23240ddb76776c96",
+  "crc32": "2441dd3e",
+  "size": 485904,
+  "format": "TAP",
+  "files": [
+    "Rapier Punch (1983)(Commodore).tap"
+  ],
+  "title": "Rapier Punch",
+  "year": "1984",
+  "publisher": "Commodore",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Ein Ritter sucht in abgedunkelten Räumen nach einer Schatztruhe, bevor die Zeit abläuft. Sichtbar ist nur, was er beim Umhergehen aufgedeckt hat; im Dunkeln warten Drachen, Dracheneier, rotierende Kreuze und Barrieren. Dagegen helfen Wurfdolche und, solange ein Signalton erklingt, das Rapier. Trifft ein Dolch ein Ei, schlüpft daraus ein Drache. Nach jeder gefundenen Truhe geht es in den nächsten von 100 Räumen, und alle 10.000 Punkte gibt es ein Extraleben.\n\nKassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick.",
+  "texts": {
+    "de": "Ein Ritter sucht in abgedunkelten Räumen nach einer Schatztruhe, bevor die Zeit abläuft. Sichtbar ist nur, was er beim Umhergehen aufgedeckt hat; im Dunkeln warten Drachen, Dracheneier, rotierende Kreuze und Barrieren. Dagegen helfen Wurfdolche und, solange ein Signalton erklingt, das Rapier. Trifft ein Dolch ein Ei, schlüpft daraus ein Drache. Nach jeder gefundenen Truhe geht es in den nächsten von 100 Räumen, und alle 10.000 Punkte gibt es ein Extraleben.\n\nKassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick.",
+    "en": "A knight searches darkened rooms for a treasure chest before time runs out. Only the parts he has already walked through are visible; dragons, dragons’ eggs, spinning crosses and barriers wait in the dark. He fights back with thrown daggers and, while a tone is sounding, with his rapier. An egg hit by a dagger hatches into a dragon. Each chest found leads to the next of 100 rooms, and every 10,000 points bring an extra life.\n\nCassette for the unexpanded VIC-20. Played with a joystick."
+  },
+  "images": {
+    "ss": "images/94/941b4d0874db4c97f57dc4e515ead9d299384c36.png",
+    "sstitle": "images/8b/8b6473c24ce18abcac5cdb3686e2ce7e4ae98a6c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

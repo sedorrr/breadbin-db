@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d80ce3b6eb74904778868ba2e4c1d76cda166179",
+  "md5": "4b53850284b96141d0e79daf7febff9a",
+  "crc32": "0d5ef96c",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "K-razy Antiks (1982)(CBS)(PAL)[A000][multipart].crt"
+  ],
+  "title": "K-razy Antiks",
+  "year": "1983",
+  "publisher": "CBS Software",
+  "developer": "Steve Adams",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "In den Gängen eines Ameisenhügels muss eine weiße Ameise ihre feindlichen Artgenossen loswerden. Dabei helfen Gefahren, die auch ihr selbst drohen: Regen überflutet die unteren Gänge, und ein Ameisenbär schiebt von oben seine Zunge in den Bau. Beide Seiten legen Eier, aus denen getötete Ameisen wieder schlüpfen; deshalb müssen auch die Eier der Gegner verschwinden. Ist der Hügel geräumt, folgt ein weiteres Labyrinth.\n\nModul für den VC20 ohne Speichererweiterung, PAL. Gesteuert wird mit dem Joystick. Die Vorlage entstand bei K-Byte für Atari-8-Bit-Rechner und erschien 1982, ebenfalls bei CBS Software.\n\nCode: Steve Adams (VC20-Umsetzung), Kenneth Otto und Merrilee Otto (Original)",
+  "texts": {
+    "de": "In den Gängen eines Ameisenhügels muss eine weiße Ameise ihre feindlichen Artgenossen loswerden. Dabei helfen Gefahren, die auch ihr selbst drohen: Regen überflutet die unteren Gänge, und ein Ameisenbär schiebt von oben seine Zunge in den Bau. Beide Seiten legen Eier, aus denen getötete Ameisen wieder schlüpfen; deshalb müssen auch die Eier der Gegner verschwinden. Ist der Hügel geräumt, folgt ein weiteres Labyrinth.\n\nModul für den VC20 ohne Speichererweiterung, PAL. Gesteuert wird mit dem Joystick. Die Vorlage entstand bei K-Byte für Atari-8-Bit-Rechner und erschien 1982, ebenfalls bei CBS Software.\n\nCode: Steve Adams (VC20-Umsetzung), Kenneth Otto und Merrilee Otto (Original)",
+    "en": "In the tunnels of an anthill, a white ant has to get rid of its hostile rivals. It can turn hazards to its advantage that are just as dangerous to itself: rain floods the lower passages, and an anteater pushes its tongue into the nest from above. Both sides lay eggs from which killed ants hatch again, so the enemy eggs have to go as well. Once the hill is cleared, another maze follows.\n\nCartridge for the VIC-20 without memory expansion, PAL. Controlled with a joystick. The original was made by K-Byte for Atari 8-bit computers and was released in 1982, also by CBS Software.\n\nCode: Steve Adams (VIC-20 conversion), Kenneth Otto and Merrilee Otto (original)"
+  },
+  "images": {
+    "ss": "images/14/14b9f63091b9a5013239ba150a53365199d10dfc.png",
+    "sstitle": "images/47/47bbe1d6909c8a0e803da16b6617835a6fe68ef6.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

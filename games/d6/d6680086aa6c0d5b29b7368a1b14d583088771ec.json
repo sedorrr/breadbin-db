@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "d6680086aa6c0d5b29b7368a1b14d583088771ec",
+  "md5": "4ff023da5de47f11cc2f2fee026fb939",
+  "crc32": "fff6a4a7",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Money Wars (1982)(Commodore)(NTSC)[a3][A000].crt"
+  ],
+  "title": "Money Wars",
+  "year": "1982",
+  "publisher": "Commodore",
+  "developer": "HAL Laboratory",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Die Spielfigur holt Geldsäcke und bringt sie einzeln auf die linke Seite des Bildschirms, während von oben Pfeile herabfallen. Schutz bieten drei Mauern, die nach und nach zerbröckeln, und vorbeiziehende Kometen, die Pfeile abfangen. Schnelles Laufen und ein Kraftfeld, das Pfeile zerstört, verbrauchen Energie; was davon übrig bleibt, bringt Bonuspunkte. Nach fünf Säcken folgt die nächste Runde mit mehr und schnelleren Pfeilen.\n\nErschien als 8-KByte-Steckmodul (VIC-1925) für den VC20 ohne Speichererweiterung, NTSC-Fassung. Bedient wird es über die Tastatur: L und Semikolon bewegen die Figur, A lässt sie schneller laufen, D schaltet das Kraftfeld ein. F1 startet ein Spiel für einen, F3 für zwei Spieler; bei 30.000 Punkten gibt es eine zusätzliche Figur. Das Spiel erschien auch für den Commodore MAX.",
+  "texts": {
+    "de": "Die Spielfigur holt Geldsäcke und bringt sie einzeln auf die linke Seite des Bildschirms, während von oben Pfeile herabfallen. Schutz bieten drei Mauern, die nach und nach zerbröckeln, und vorbeiziehende Kometen, die Pfeile abfangen. Schnelles Laufen und ein Kraftfeld, das Pfeile zerstört, verbrauchen Energie; was davon übrig bleibt, bringt Bonuspunkte. Nach fünf Säcken folgt die nächste Runde mit mehr und schnelleren Pfeilen.\n\nErschien als 8-KByte-Steckmodul (VIC-1925) für den VC20 ohne Speichererweiterung, NTSC-Fassung. Bedient wird es über die Tastatur: L und Semikolon bewegen die Figur, A lässt sie schneller laufen, D schaltet das Kraftfeld ein. F1 startet ein Spiel für einen, F3 für zwei Spieler; bei 30.000 Punkten gibt es eine zusätzliche Figur. Das Spiel erschien auch für den Commodore MAX.",
+    "en": "The player's character fetches money bags and carries them one at a time to the left side of the screen while arrows fall from above. Three walls that gradually crumble offer cover, as do passing comets, which stop arrows. Running fast and using a force field that destroys arrows both cost energy; whatever is left earns bonus points. After five bags the next round begins, with more and faster arrows.\n\nReleased as an 8 KB cartridge (VIC-1925) for the unexpanded VIC-20, NTSC version. It is controlled from the keyboard: L and semicolon move the character, A makes it run faster and D switches on the force field. F1 starts a one-player game and F3 a two-player game; an extra character is awarded at 30,000 points. The game was also released for the Commodore MAX."
+  },
+  "images": {
+    "ss": "images/37/3777ee24a9a75353325fdc4ad633d3230a57b1cc.png",
+    "sstitle": "images/80/80ca9f1b379c9d203135b13af83a6f6fa6a5dbe5.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

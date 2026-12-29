@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "2a7f9cbce55921a81c230c86030d0f17b04159da",
+  "md5": "a3eb27b01f63f7e3bb0c0d4ca0dbb45f",
+  "crc32": "e30077e8",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Spider City (1983)(Sirius)(PAL)[o].crt"
+  ],
+  "title": "Spider City",
+  "year": "1983",
+  "publisher": "Sirius Software",
+  "developer": "Leonard Bertoni",
+  "genres": [
+    "Shoot'em Up",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "In den Gängen von Spider City sind Raumfahrer verschollen. Der Spieler fliegt mit seinem Schiff durch das Tunnelsystem, sammelt sie durch Berührung ein und zerstört die Brutkapseln, aus denen feindliche Krieger schlüpfen. Unterwegs stören Patrouillenschiffe und Generatoren, die schnelle Trümmer ausstoßen. Wer an einer Kapsel fünf Krieger abschießt, erhält vorübergehend einen Schutzschild, für jede eroberte Stadt gibt es ein zusätzliches Schiff.\n\nSteckmodul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Der Bildschirm ist geteilt: Oben läuft das Geschehen in Nahansicht ab, unten zeigt eine Karte die Gänge, die Kapseln und das eigene Schiff. Gesteuert wird mit dem Joystick. Sirius veröffentlichte das Spiel auch für die Atari-Heimcomputer.\n\nSpielentwurf: David Lubar · Code: Leonard Bertoni",
+  "texts": {
+    "de": "In den Gängen von Spider City sind Raumfahrer verschollen. Der Spieler fliegt mit seinem Schiff durch das Tunnelsystem, sammelt sie durch Berührung ein und zerstört die Brutkapseln, aus denen feindliche Krieger schlüpfen. Unterwegs stören Patrouillenschiffe und Generatoren, die schnelle Trümmer ausstoßen. Wer an einer Kapsel fünf Krieger abschießt, erhält vorübergehend einen Schutzschild, für jede eroberte Stadt gibt es ein zusätzliches Schiff.\n\nSteckmodul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Der Bildschirm ist geteilt: Oben läuft das Geschehen in Nahansicht ab, unten zeigt eine Karte die Gänge, die Kapseln und das eigene Schiff. Gesteuert wird mit dem Joystick. Sirius veröffentlichte das Spiel auch für die Atari-Heimcomputer.\n\nSpielentwurf: David Lubar · Code: Leonard Bertoni",
+    "en": "Spacemen have gone missing in the passages of Spider City. The player flies a ship through the tunnel system, picks them up by touching them and destroys the pods from which hostile warriors hatch. Patrol ships and generators that throw out fast-moving debris get in the way. Shooting five warriors at one pod earns a temporary shield, and every conquered city brings an extra ship.\n\nCartridge for the unexpanded VIC-20, runs on PAL and NTSC. The screen is split: the upper part shows the action close up, the lower part is a map of the tunnels, the pods and the player's ship. Played with a joystick. Sirius also released the game for the Atari home computers.\n\nGame design: David Lubar · Code: Leonard Bertoni"
+  },
+  "images": {
+    "ss": "images/ea/ea86ff70ae6098748c6df4214619d17ae0a15bd0.png",
+    "sstitle": "images/30/30edff2f6609dcf882abf2c3e38265f2c0d7bd51.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

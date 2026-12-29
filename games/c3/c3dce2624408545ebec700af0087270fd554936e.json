@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c3dce2624408545ebec700af0087270fd554936e",
+  "md5": "448bab14dcbbe8bd2159e6e250d7df51",
+  "crc32": "54546c38",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "amcvic20.d64"
+  ],
+  "title": "Attack of the Mutant Camels",
+  "year": "2026",
+  "publisher": "booyaa",
+  "developer": "booyaa",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Umsetzung des Llamasoft-Spiels von Jeff Minter nach der Atari-Fassung von 1984. Außerirdische haben Kamele in haushohe, Laser spuckende Riesen verwandelt. Der Spieler fliegt mit einem kleinen Jäger über eine Berglandschaft und muss sie abschießen, bevor sie die Festung der Menschen erreichen.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung. Das Startmenü führt direkt ins Spiel oder zu einem Menü mit Anleitung, Tipps, Testberichten und Klangeffekten. Bestwerte werden gespeichert. Gesteuert wird mit dem Joystick. In VICE muss die genaue Laufwerksemulation (True Drive Emulation) eingeschaltet sein.",
+  "texts": {
+    "de": "Eine Umsetzung des Llamasoft-Spiels von Jeff Minter nach der Atari-Fassung von 1984. Außerirdische haben Kamele in haushohe, Laser spuckende Riesen verwandelt. Der Spieler fliegt mit einem kleinen Jäger über eine Berglandschaft und muss sie abschießen, bevor sie die Festung der Menschen erreichen.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung. Das Startmenü führt direkt ins Spiel oder zu einem Menü mit Anleitung, Tipps, Testberichten und Klangeffekten. Bestwerte werden gespeichert. Gesteuert wird mit dem Joystick. In VICE muss die genaue Laufwerksemulation (True Drive Emulation) eingeschaltet sein.",
+    "en": "A conversion of the Llamasoft game by Jeff Minter, based on the 1984 Atari version. Aliens have turned camels into towering, laser-spitting giants. The player flies a small fighter over a mountain landscape and has to shoot them down before they reach the human stronghold.\n\nDisk for the VIC-20 with 35 KB expansion. The start menu leads straight into the game or to a menu with instructions, hints, reviews and sound effects. High scores are saved. Played with a joystick. In VICE, True Drive Emulation has to be switched on."
+  },
+  "images": {
+    "ss": "images/e5/e5d98616099ad42071415573b7ff0f6f6dd653ef.png",
+    "sstitle": "images/f9/f9ca96c43bdd4090f548be57779e2b6afb2bccc3.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

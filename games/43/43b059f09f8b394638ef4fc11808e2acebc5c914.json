@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "43b059f09f8b394638ef4fc11808e2acebc5c914",
+  "md5": "eb80cadc42143cfb8a22ff80daee6902",
+  "crc32": "843c2f8c",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Sokoban (2009)(Kircher, Michael).d64"
+  ],
+  "title": "Sokoban",
+  "year": "2009",
+  "publisher": "Michael Kircher",
+  "developer": "Michael Kircher",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Ein Lagerarbeiter muss in verwinkelten Räumen alle Kisten auf die markierten Zielplätze schieben. Kisten lassen sich nur schieben, nicht ziehen, und immer nur einzeln, sodass ein falscher Zug die Lösung verbauen kann. Die Fassung enthält 90 Level nach den ursprünglichen Entwürfen von Hiroyuki Imabayashi (1982).\n\nVC20 ohne Speichererweiterung, mit Diskettenlaufwerk, von dem die Level nachgeladen werden. Gesteuert wird mit dem Joystick, der Startlevel ist frei wählbar.\n\nCode: Michael Kircher",
+  "texts": {
+    "de": "Ein Lagerarbeiter muss in verwinkelten Räumen alle Kisten auf die markierten Zielplätze schieben. Kisten lassen sich nur schieben, nicht ziehen, und immer nur einzeln, sodass ein falscher Zug die Lösung verbauen kann. Die Fassung enthält 90 Level nach den ursprünglichen Entwürfen von Hiroyuki Imabayashi (1982).\n\nVC20 ohne Speichererweiterung, mit Diskettenlaufwerk, von dem die Level nachgeladen werden. Gesteuert wird mit dem Joystick, der Startlevel ist frei wählbar.\n\nCode: Michael Kircher",
+    "en": "A warehouse keeper has to push all the crates in convoluted rooms onto the marked target squares. Crates can only be pushed, not pulled, and only one at a time, so a wrong move can make a level unsolvable. This version contains 90 levels after the original designs by Hiroyuki Imabayashi (1982).\n\nRuns on the unexpanded VIC-20 with a disk drive, from which the levels are loaded. Controlled with a joystick; the starting level can be chosen freely.\n\nCode: Michael Kircher"
+  },
+  "images": {
+    "ss": "images/1c/1c90cd2d357e8df913b96434131f23eb0a9ea612.png",
+    "sstitle": "images/1e/1e61e1b8a368bb83ed295a4f27bbfc3d46ba3ab4.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

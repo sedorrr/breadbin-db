@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0b29bb9814fcc42e64ca0093a8eea97a8985a131",
+  "md5": "abdfe4437f4db2e5cf3b71aa76ff48a1",
+  "crc32": "c6bb259c",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "D'Fuse (1983)(Tymac)[A000].crt"
+  ],
+  "title": "D'Fuse",
+  "year": "1983",
+  "publisher": "Tymac",
+  "developer": "Neil Chriss",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Ganz oben auf dem Bildschirm tickt eine Bombe, die rechtzeitig entschärft werden muss. Vorher sammelt die Spielfigur alle Werkzeuge ein; dabei läuft sie, klettert Leitern hinauf, springt kurze Strecken und nutzt senkrecht fahrende Plattformen. Schon ein Sturz aus geringer Höhe kostet ein Leben.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung. Der Titelbildschirm nennt Micro-Ware und das Jahr 1983.\n\nCode: Neil Chriss",
+  "texts": {
+    "de": "Ganz oben auf dem Bildschirm tickt eine Bombe, die rechtzeitig entschärft werden muss. Vorher sammelt die Spielfigur alle Werkzeuge ein; dabei läuft sie, klettert Leitern hinauf, springt kurze Strecken und nutzt senkrecht fahrende Plattformen. Schon ein Sturz aus geringer Höhe kostet ein Leben.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung. Der Titelbildschirm nennt Micro-Ware und das Jahr 1983.\n\nCode: Neil Chriss",
+    "en": "A bomb is ticking at the top of the screen and has to be defused in time. First the character collects all the tools, walking, climbing ladders, making short jumps and riding vertically moving platforms. Even a fall from a small height costs a life.\n\n8 KB cartridge for the unexpanded VIC-20. The title screen names Micro-Ware and the year 1983.\n\nCode: Neil Chriss"
+  },
+  "images": {
+    "ss": "images/a5/a5235fdc043363dda405ffc6e23681f2b6d94bd8.png",
+    "sstitle": "images/d6/d6bfda480a0b2e0a340affcaf9fe46d369afd96c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

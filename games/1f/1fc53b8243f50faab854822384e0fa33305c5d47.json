@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1fc53b8243f50faab854822384e0fa33305c5d47",
+  "md5": "d91f8540016a467ff6e31191fcdb67ac",
+  "crc32": "1339092b",
+  "size": 237520,
+  "format": "TAP",
+  "files": [
+    "Fantazia (1983)(Interceptor)[a].tap"
+  ],
+  "title": "Fantazia",
+  "year": "1983",
+  "publisher": "Interceptor Software",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein Weltraum-Schießspiel: Der Spieler bewegt sein Raumschiff am unteren Bildschirmrand und schießt auf außerirdische Schiffe, die sich darüber bewegen und Geschosse abwerfen. Jeder Treffer kostet eines der Schiffe in Reserve. Punktestand und Bestwert stehen am oberen Rand.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, gesteuert mit dem Joystick.",
+  "texts": {
+    "de": "Ein Weltraum-Schießspiel: Der Spieler bewegt sein Raumschiff am unteren Bildschirmrand und schießt auf außerirdische Schiffe, die sich darüber bewegen und Geschosse abwerfen. Jeder Treffer kostet eines der Schiffe in Reserve. Punktestand und Bestwert stehen am oberen Rand.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, gesteuert mit dem Joystick.",
+    "en": "A space shooter: the player moves a spaceship along the bottom of the screen and fires at alien ships that move about above and drop projectiles. Each hit costs one of the reserve ships. Score and high score are shown at the top.\n\nCassette game for the unexpanded VIC-20, played with a joystick."
+  },
+  "images": {
+    "ss": "images/1d/1d41c6085b9f3c06babfaee9ad2f444be022ea34.png",
+    "sstitle": "images/f9/f91e911815e5df78a5849b9fd9d3e97428356132.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

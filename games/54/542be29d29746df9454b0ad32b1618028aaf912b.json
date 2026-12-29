@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "542be29d29746df9454b0ad32b1618028aaf912b",
+  "md5": "5b638e26cd78956615b6e8f5e4da8f54",
+  "crc32": "1840fc6b",
+  "size": 1012,
+  "format": "PRG",
+  "files": [
+    "VIQ-Bert (2002)(Carlsson, Anders).prg"
+  ],
+  "title": "VIQ-Bert",
+  "year": "2002",
+  "publisher": "Anders Carlsson",
+  "developer": "Anders Carlsson",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Nach dem Vorbild von „Q*bert“ hüpft die Figur über eine Pyramide aus Würfeln und färbt jedes Feld um, auf dem sie landet. Sind alle Felder in der Zielfarbe, ist die Stufe geschafft. Gegner wandern über die Pyramide, und ein Sprung über den Rand kostet ein Leben; spätere Stufen verlangen, Felder mehrfach zu besuchen.\n\nDas Spiel ist kleiner als 1 KByte, entstand für die MiniGame Compo 2002 und läuft auf dem VC20 ohne Speichererweiterung. Gesprungen wird über die Tastatur mit U, H, N und J.\n\nCode: Anders Carlsson",
+  "texts": {
+    "de": "Nach dem Vorbild von „Q*bert“ hüpft die Figur über eine Pyramide aus Würfeln und färbt jedes Feld um, auf dem sie landet. Sind alle Felder in der Zielfarbe, ist die Stufe geschafft. Gegner wandern über die Pyramide, und ein Sprung über den Rand kostet ein Leben; spätere Stufen verlangen, Felder mehrfach zu besuchen.\n\nDas Spiel ist kleiner als 1 KByte, entstand für die MiniGame Compo 2002 und läuft auf dem VC20 ohne Speichererweiterung. Gesprungen wird über die Tastatur mit U, H, N und J.\n\nCode: Anders Carlsson",
+    "en": "Modelled on “Q*bert”, the character hops across a pyramid of cubes and changes the colour of every square it lands on. Once all squares have the target colour, the level is complete. Enemies roam the pyramid, and jumping off the edge costs a life; later levels require visiting squares more than once.\n\nThe game is smaller than 1 KB, was made for the 2002 MiniGame Compo and runs on the unexpanded VIC-20. Jumps are made from the keyboard with U, H, N and J.\n\nCode: Anders Carlsson"
+  },
+  "images": {
+    "ss": "images/1b/1bd71cb5ce28b350ac6212abf4e4cfd39b148f39.png",
+    "sstitle": "images/b8/b8655a7745e0ab7e0a44230e9f665d7c7c807ba7.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

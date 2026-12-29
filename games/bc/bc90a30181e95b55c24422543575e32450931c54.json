@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "bc90a30181e95b55c24422543575e32450931c54",
+  "md5": "75747bfbcacd679edc7d8c5ef95528fb",
+  "crc32": "d7317d08",
+  "size": 351662,
+  "format": "TAP",
+  "files": [
+    "Electra Sport Soccer (1983)(K-Tel)[8k].tap"
+  ],
+  "title": "Electra Sport Soccer",
+  "year": "1983",
+  "publisher": "K-Tel",
+  "developer": "Henry Behar",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1",
+  "synopsis": "Ein Torschussspiel für einen Spieler: Man läuft mit der Figur an den Ball und schießt ihn in die Richtung der eigenen Bewegung, wobei er von den Banden abprallt. Je länger der Anlauf, desto kräftiger der Schuss. Nach fünf Toren ist die Runde vorbei; gewertet werden die Schüsse je Tor, und der beste Wert wird gemerkt.\n\nVC20 mit 8-KByte-Speichererweiterung, Kassette, Steuerung mit dem Joystick. Vier Spielstufen werden mit den Tasten 1 bis 4 gewählt.\n\nCode: Henry Behar",
+  "texts": {
+    "de": "Ein Torschussspiel für einen Spieler: Man läuft mit der Figur an den Ball und schießt ihn in die Richtung der eigenen Bewegung, wobei er von den Banden abprallt. Je länger der Anlauf, desto kräftiger der Schuss. Nach fünf Toren ist die Runde vorbei; gewertet werden die Schüsse je Tor, und der beste Wert wird gemerkt.\n\nVC20 mit 8-KByte-Speichererweiterung, Kassette, Steuerung mit dem Joystick. Vier Spielstufen werden mit den Tasten 1 bis 4 gewählt.\n\nCode: Henry Behar",
+    "en": "A shooting game for one player: run the figure into the ball to kick it in the direction of travel, with the ball bouncing off the boards. The longer the run-up, the harder the shot. A round ends after five goals; it is scored by shots per goal, and the best figure is remembered.\n\nFor the VIC-20 with an 8 KB memory expansion, on cassette, played with a joystick. Four levels of play are chosen with the keys 1 to 4.\n\nCode: Henry Behar"
+  },
+  "images": {
+    "ss": "images/a1/a13f552b538318aa9aeb983deb108dd69e93ecb9.png",
+    "sstitle": "images/5d/5dadb06ff5ef91cab3bd1e1bc45b3110b1dc812f.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

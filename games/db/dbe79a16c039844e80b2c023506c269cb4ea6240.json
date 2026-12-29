@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "dbe79a16c039844e80b2c023506c269cb4ea6240",
+  "md5": "97ff7de9d124d23dc5d84eefd0ce7cdd",
+  "crc32": "a483e305",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Martian Raider (1982)(Romik).prg"
+  ],
+  "title": "Martian Raider",
+  "year": "1982",
+  "publisher": "Romik Software",
+  "developer": "Clifford Ramshaw",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Im Tiefflug geht es von links nach rechts über die Marsoberfläche. Städte, Raketen und Treibstofflager werden mit Bomben und Laser angegriffen, während Bodenraketen, UFOs und Meteoriten das eigene Schiff bedrohen. Getroffene Treibstofflager verlängern die Flugzeit, die ein Balken am oberen Bildrand anzeigt.\n\nDas Spiel läuft ohne Speichererweiterung auf PAL-Geräten und wird mit Joystick oder Tastatur gesteuert. Drei Schiffe stehen zur Verfügung. In Nordamerika erschien es 1982 bei Brøderbund.\n\nCode: Clifford Ramshaw",
+  "texts": {
+    "de": "Im Tiefflug geht es von links nach rechts über die Marsoberfläche. Städte, Raketen und Treibstofflager werden mit Bomben und Laser angegriffen, während Bodenraketen, UFOs und Meteoriten das eigene Schiff bedrohen. Getroffene Treibstofflager verlängern die Flugzeit, die ein Balken am oberen Bildrand anzeigt.\n\nDas Spiel läuft ohne Speichererweiterung auf PAL-Geräten und wird mit Joystick oder Tastatur gesteuert. Drei Schiffe stehen zur Verfügung. In Nordamerika erschien es 1982 bei Brøderbund.\n\nCode: Clifford Ramshaw",
+    "en": "You fly low over the surface of Mars from left to right, attacking cities, missiles and fuel dumps with bombs and lasers, while ground missiles, UFOs and meteorites threaten your own ship. Hitting fuel dumps extends the flying time, which is shown as a bar at the top of the screen.\n\nThe game runs without a memory expansion on PAL machines and is controlled by joystick or keyboard. You have three ships. In North America it was released by Brøderbund in 1982.\n\nCode: Clifford Ramshaw"
+  },
+  "images": {
+    "ss": "images/1f/1febdcf9ce7c71a31caebc996b83592aa54c6e95.png",
+    "sstitle": "images/b5/b5f40128346d5ecd4affbe1589075d23595b3d19.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

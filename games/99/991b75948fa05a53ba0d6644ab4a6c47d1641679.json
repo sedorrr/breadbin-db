@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "991b75948fa05a53ba0d6644ab4a6c47d1641679",
+  "md5": "6376d945fe9fd9be203bce4b446598a8",
+  "crc32": "d2b0535f",
+  "size": 350083,
+  "format": "TAP",
+  "files": [
+    "Grave Robbers (1982)(Rabbit).tap"
+  ],
+  "title": "Grave Robbers",
+  "year": "1982",
+  "publisher": "Victory Software",
+  "developer": "Bruce Robinson",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Ein Abenteuer mit Bildern: Auf einem verlassenen Friedhof, dem „Diamond Cemetery“, ist ein versteckter Diamant zu finden. Der Spieler erkundet Tor, Wege und Gräber, sammelt Dinge wie Dynamit, Streichhölzer und ein Radio und setzt sie ein. Befehle werden auf Englisch eingetippt.\n\nVC20 ohne Speichererweiterung, Kassette, Steuerung über die Tastatur. Das Spiel besteht aus zwei Teilen, die nacheinander geladen werden. Es stammt von Victory Software, in Großbritannien erschien es bei Rabbit Software; eine Fassung gab es auch für den C64.\n\nCode: Bruce Robinson",
+  "texts": {
+    "de": "Ein Abenteuer mit Bildern: Auf einem verlassenen Friedhof, dem „Diamond Cemetery“, ist ein versteckter Diamant zu finden. Der Spieler erkundet Tor, Wege und Gräber, sammelt Dinge wie Dynamit, Streichhölzer und ein Radio und setzt sie ein. Befehle werden auf Englisch eingetippt.\n\nVC20 ohne Speichererweiterung, Kassette, Steuerung über die Tastatur. Das Spiel besteht aus zwei Teilen, die nacheinander geladen werden. Es stammt von Victory Software, in Großbritannien erschien es bei Rabbit Software; eine Fassung gab es auch für den C64.\n\nCode: Bruce Robinson",
+    "en": "An adventure with pictures: a hidden diamond has to be found in a deserted graveyard, the “Diamond Cemetery”. The player explores gate, paths and graves, collects things such as dynamite, matches and a radio, and puts them to use. Commands are typed in English.\n\nFor the unexpanded VIC-20, on cassette, played on the keyboard. The game comes in two parts that are loaded one after the other. It originates from Victory Software and was released in Britain by Rabbit Software; there was also a C64 version.\n\nCode: Bruce Robinson"
+  },
+  "images": {
+    "ss": "images/90/90edf74406a26d14f505d307f74d9801f812c1db.png",
+    "sstitle": "images/a1/a1a27b1c15d3650890a4de7f532a8bef74275c19.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

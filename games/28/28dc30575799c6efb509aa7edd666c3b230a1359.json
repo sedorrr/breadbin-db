@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "28dc30575799c6efb509aa7edd666c3b230a1359",
+  "md5": "d421b07cef5116a28d94380698a7cb8a",
+  "crc32": "82ee6de2",
+  "size": 16384,
+  "format": "CRT",
+  "files": [
+    "Ms. Pac-Man (1983)(Atarisoft)(NTSC)[6000].crt"
+  ],
+  "title": "Ms. Pac-Man",
+  "year": "1984",
+  "publisher": "Atarisoft",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automatenspiels. Ms. Pac-Man frisst in wechselnden Labyrinthen alle Punkte und weicht dabei vier Geistern aus. Kraftpillen drehen den Spieß um: Für kurze Zeit darf sie die Geister fressen. Anders als bei Pac-Man wandern die Bonusfrüchte durch das Labyrinth.\n\nDas Modul belegt 16 KByte und läuft ohne Speichererweiterung auf NTSC-Geräten. Gesteuert wird mit dem Joystick; im Optionsmenü lässt sich die Schwierigkeitsstufe einstellen, auch zwei Spieler können antreten. Das Titelbild trägt das Copyright 1983, ein Vermerk im Programm das Datum 31. Dezember 1983.",
+  "texts": {
+    "de": "Umsetzung des Automatenspiels. Ms. Pac-Man frisst in wechselnden Labyrinthen alle Punkte und weicht dabei vier Geistern aus. Kraftpillen drehen den Spieß um: Für kurze Zeit darf sie die Geister fressen. Anders als bei Pac-Man wandern die Bonusfrüchte durch das Labyrinth.\n\nDas Modul belegt 16 KByte und läuft ohne Speichererweiterung auf NTSC-Geräten. Gesteuert wird mit dem Joystick; im Optionsmenü lässt sich die Schwierigkeitsstufe einstellen, auch zwei Spieler können antreten. Das Titelbild trägt das Copyright 1983, ein Vermerk im Programm das Datum 31. Dezember 1983.",
+    "en": "Conversion of the arcade game. Ms. Pac-Man eats all the dots in a series of different mazes while avoiding four ghosts. Energizers turn the tables and let her eat the ghosts for a short time. Unlike in Pac-Man, the bonus fruit travels through the maze.\n\nThe cartridge holds 16 KB and runs without memory expansion on NTSC machines. It is controlled with the joystick; the options menu includes a skill level setting, and two players can take part. The title screen carries a 1983 copyright, and a note inside the program is dated 31 December 1983."
+  },
+  "images": {
+    "ss": "images/fa/fa1219cb2515687bef225ccd638412e3c220e1f0.png",
+    "sstitle": "images/07/0729c7a88ae42cf48720a7de997de549827d570e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

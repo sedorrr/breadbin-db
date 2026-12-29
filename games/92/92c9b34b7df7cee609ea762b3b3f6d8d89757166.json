@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "92c9b34b7df7cee609ea762b3b3f6d8d89757166",
+  "md5": "c4e10e67a76394801208252c049021a2",
+  "crc32": "67e69640",
+  "size": 330121,
+  "format": "TAP",
+  "files": [
+    "3D MAN (198x)(Bubble Bus)[3k].tap"
+  ],
+  "title": "3D Man",
+  "year": "1982",
+  "publisher": "Nüfekop",
+  "developer": "Scott Elder",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Punktefresser-Spiel aus der Ich-Perspektive: Man läuft durch die Gänge eines Labyrinths, sammelt alle 178 Punkte ein und muss dabei den Geistern aus dem Weg gehen. Neben der räumlichen Ansicht zeigt eine kleine Übersichtskarte den Standort, dazu werden Punktestand, restliche Punkte und Leben angezeigt.\n\nKassette für den VC20 mit 3-KByte-Erweiterung, Steuerung mit dem Joystick relativ zur Blickrichtung. Das Spiel erschien bei Nufekop und in Großbritannien bei Bubble Bus.\n\nCode: Scott Elder",
+  "texts": {
+    "de": "Ein Punktefresser-Spiel aus der Ich-Perspektive: Man läuft durch die Gänge eines Labyrinths, sammelt alle 178 Punkte ein und muss dabei den Geistern aus dem Weg gehen. Neben der räumlichen Ansicht zeigt eine kleine Übersichtskarte den Standort, dazu werden Punktestand, restliche Punkte und Leben angezeigt.\n\nKassette für den VC20 mit 3-KByte-Erweiterung, Steuerung mit dem Joystick relativ zur Blickrichtung. Das Spiel erschien bei Nufekop und in Großbritannien bei Bubble Bus.\n\nCode: Scott Elder",
+    "en": "A dot-eating maze game seen from the player's point of view: you move through the corridors, collect all 178 dots and keep away from the ghosts. Next to the three-dimensional view a small map shows your position, along with the score, the dots left and the remaining lives.\n\nCassette for the VIC-20 with 3 KB expansion, controlled with a joystick relative to the direction you are facing. The game was published by Nufekop and in Britain by Bubble Bus.\n\nCode: Scott Elder"
+  },
+  "images": {
+    "ss": "images/52/522762bb5d633d5da86bfdd624a30404c7d20df0.png",
+    "sstitle": "images/52/522762bb5d633d5da86bfdd624a30404c7d20df0.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

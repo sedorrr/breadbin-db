@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "3610c64b7ad207868e25709180a0bffee5d6b8c8",
+  "md5": "33d0a2b4b0eb2dbe399f1ae3d14c9820",
+  "crc32": "481d6194",
+  "size": 277316,
+  "format": "TAP",
+  "files": [
+    "Tank Trap (1982)(HES).tap"
+  ],
+  "title": "Tank Trap",
+  "year": "1982",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Gunter Koch",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler fährt mit seinem Panzer über ein umrandetes Feld und legt dabei Sperren aus, um einen feindlichen Panzer einzukesseln, der ihn verfolgt. Kann der Gegner nicht mehr weiter, ist die Runde gewonnen, und je nach Zeit gibt es einen Rang vom General bis zum Laborversuchstier. Ab Stufe 2 stehen Zivilisten auf dem Feld, die nicht überfahren werden dürfen, ab Stufe 3 halten manche Sperren den Gegner nicht zuverlässig auf, und in Stufe 4 fehlt die Umrandung.\n\nIn BASIC auf Kassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick; der Feuerknopf schaltet das Auslegen der Sperren ein und aus.",
+  "texts": {
+    "de": "Der Spieler fährt mit seinem Panzer über ein umrandetes Feld und legt dabei Sperren aus, um einen feindlichen Panzer einzukesseln, der ihn verfolgt. Kann der Gegner nicht mehr weiter, ist die Runde gewonnen, und je nach Zeit gibt es einen Rang vom General bis zum Laborversuchstier. Ab Stufe 2 stehen Zivilisten auf dem Feld, die nicht überfahren werden dürfen, ab Stufe 3 halten manche Sperren den Gegner nicht zuverlässig auf, und in Stufe 4 fehlt die Umrandung.\n\nIn BASIC auf Kassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick; der Feuerknopf schaltet das Auslegen der Sperren ein und aus.",
+    "en": "The player drives a tank across a walled field and lays pylons to box in an enemy tank that is in pursuit. When the enemy can no longer move the round is won, and depending on the time taken a rank is awarded, from general down to laboratory rat. From level 2 there are civilians on the field who must not be run over, from level 3 some pylons do not reliably stop the enemy, and level 4 has no border.\n\nWritten in BASIC on cassette for the unexpanded VIC-20. Played with a joystick; the fire button switches the laying of pylons on and off."
+  },
+  "images": {
+    "ss": "images/19/197b1e4da78f1716583e840ccc2af19386d2888f.png",
+    "sstitle": "images/13/13608dd7dad5bbdea1dce609679998a2e0855987.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0655d4c84f7d83ac3b800e6818e449be9bd531f3",
+  "md5": "15fce5df109c2ee9edf1c328afeb50ee",
+  "crc32": "4997a875",
+  "size": 3511,
+  "format": "PRG",
+  "files": [
+    "Tetris Deluxe (2007)(Porcino, Antonino - Di Battista, Nicola)[3k].prg"
+  ],
+  "title": "Tetris Deluxe",
+  "year": "2007",
+  "publisher": "NBLA000, nippur72",
+  "developer": "Nicola Di Battista (NBLA000), Antonino Porcino (nippur72)",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Fallende Steine werden so gedreht und abgelegt, dass vollständige Reihen entstehen, die dann verschwinden. Jeder gesetzte Stein bringt einen Punkt, eine bis vier Reihen auf einmal 5, 15, 40 oder 90 Punkte. Die Deluxe-Fassung bietet zusätzlich Musik und eine Wahl des Spielmodus.\n\nErweiterte Fassung des Tetris von nippur72, benötigt 3 KByte Speichererweiterung. Gestartet wird mit S oder Feuer; F1 zeigt die Anleitung, F3 schaltet die Musik, F5 wählt den Level, F7 den Modus. Gespielt wird mit Joystick oder den Tasten J, K, L, M, die Leertaste lässt den Stein fallen.\n\nCode: NBLA000, nippur72 · Musik: Carlsson",
+  "texts": {
+    "de": "Fallende Steine werden so gedreht und abgelegt, dass vollständige Reihen entstehen, die dann verschwinden. Jeder gesetzte Stein bringt einen Punkt, eine bis vier Reihen auf einmal 5, 15, 40 oder 90 Punkte. Die Deluxe-Fassung bietet zusätzlich Musik und eine Wahl des Spielmodus.\n\nErweiterte Fassung des Tetris von nippur72, benötigt 3 KByte Speichererweiterung. Gestartet wird mit S oder Feuer; F1 zeigt die Anleitung, F3 schaltet die Musik, F5 wählt den Level, F7 den Modus. Gespielt wird mit Joystick oder den Tasten J, K, L, M, die Leertaste lässt den Stein fallen.\n\nCode: NBLA000, nippur72 · Musik: Carlsson",
+    "en": "Falling pieces are rotated and placed so that complete rows are formed, which then disappear. Every piece placed earns one point, and clearing one to four rows at once earns 5, 15, 40 or 90 points. The Deluxe version adds music and a choice of game mode.\n\nExpanded version of nippur72's Tetris; it needs a 3 KB memory expansion. S or fire starts; F1 shows the instructions, F3 toggles the music, F5 selects the level and F7 the mode. Played with a joystick or the keys J, K, L and M; Space drops the piece.\n\nCode: NBLA000, nippur72 · Music: Carlsson"
+  },
+  "images": {
+    "ss": "images/d0/d05f79918e9a7438baec4bb016ffb49d0ee8c5f5.png",
+    "sstitle": "images/b4/b473a8aee3968f25a7f5b93355259a6dbd596a8f.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

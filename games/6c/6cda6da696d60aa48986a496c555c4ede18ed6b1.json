@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6cda6da696d60aa48986a496c555c4ede18ed6b1",
+  "md5": "27e4408eba943f964d7de01b560c96cb",
+  "crc32": "f424cb64",
+  "size": 493192,
+  "format": "TAP",
+  "files": [
+    "Xerus (1983)(Electronic Leisure).tap"
+  ],
+  "title": "Xerus",
+  "year": "1983",
+  "publisher": "Electronic Leisure",
+  "developer": "Anton Hinxman",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein Schiff am unteren Bildrand bewegt sich nach links und rechts und schießt nach oben auf Wellen von Außerirdischen, die im Zickzack herabsteigen. Erreicht ein Gegner den Boden, wird er zur explodierenden Untertasse. Treffer durch die abgeworfenen Geschosse oder eine Explosion kosten ein Leben.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit Z (links), C (rechts) und der Commodore-Taste (Feuer); F7 startet das Spiel. Am Bildrand stehen Stufe, Leben, Punkte und die Zahl der verbliebenen Gegner.\n\nCode: Anton Hinxman",
+  "texts": {
+    "de": "Ein Schiff am unteren Bildrand bewegt sich nach links und rechts und schießt nach oben auf Wellen von Außerirdischen, die im Zickzack herabsteigen. Erreicht ein Gegner den Boden, wird er zur explodierenden Untertasse. Treffer durch die abgeworfenen Geschosse oder eine Explosion kosten ein Leben.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit Z (links), C (rechts) und der Commodore-Taste (Feuer); F7 startet das Spiel. Am Bildrand stehen Stufe, Leben, Punkte und die Zahl der verbliebenen Gegner.\n\nCode: Anton Hinxman",
+    "en": "A ship at the bottom of the screen moves left and right and fires upwards at waves of aliens that zigzag down. An alien that reaches the ground turns into an exploding saucer. Being hit by the projectiles they drop, or caught in an explosion, costs a life.\n\nRuns on the unexpanded VIC-20. Played with a joystick or with Z (left), C (right) and the Commodore key (fire); F7 starts the game. The screen shows level, lives, score and the number of aliens left.\n\nCode: Anton Hinxman"
+  },
+  "images": {
+    "ss": "images/10/10711417655eef71f4dd59a8daf338560a698ded.png",
+    "sstitle": "images/f7/f75e8824f224b8a00d53aa09cc9631b7bac09918.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "c4a6b193b11cd42af49d29c211d527a3b89d5666",
+  "md5": "c2a52f92c79427477cc2119c616f04cc",
+  "crc32": "556b6a05",
+  "size": 401884,
+  "format": "TAP",
+  "files": [
+    "Slap Dab (1983)(Anirog).tap"
+  ],
+  "title": "Slap Dab",
+  "year": "1983",
+  "publisher": "Anirog",
+  "developer": "Darrell Etherington",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der kleine Maler Sam soll eine große, eingezäunte Fläche streichen. Sein Topf fasst nur wenig Farbe, deshalb muss er immer wieder zum Farbeimer am Tor zurück. Dabei verfolgen ihn Holzwürmer, die sich nur auf bereits gestrichenen Stellen bewegen können und sich durch geschicktes Streichen einsperren lassen. Mit jeder fertigen Fläche werden die Würmer schlauer.\n\nErschien auf Kassette für den VC20 ohne Speichererweiterung, für PAL. Ein Balken neben dem Spielfeld zeigt den Farbvorrat an.\n\nCode: Darrell Etherington",
+  "texts": {
+    "de": "Der kleine Maler Sam soll eine große, eingezäunte Fläche streichen. Sein Topf fasst nur wenig Farbe, deshalb muss er immer wieder zum Farbeimer am Tor zurück. Dabei verfolgen ihn Holzwürmer, die sich nur auf bereits gestrichenen Stellen bewegen können und sich durch geschicktes Streichen einsperren lassen. Mit jeder fertigen Fläche werden die Würmer schlauer.\n\nErschien auf Kassette für den VC20 ohne Speichererweiterung, für PAL. Ein Balken neben dem Spielfeld zeigt den Farbvorrat an.\n\nCode: Darrell Etherington",
+    "en": "Sam, a little painter, has to paint a large fenced-in area. His pot holds only a small amount of paint, so he keeps having to return to the paint drum by the gate. He is chased by woodworms that can move only over painted ground and can be trapped by painting carefully. The worms get cleverer with every area completed.\n\nReleased on cassette for the unexpanded VIC-20, for PAL. A bar next to the playfield shows how much paint is left.\n\nCode: Darrell Etherington"
+  },
+  "images": {
+    "ss": "images/65/651baf44c5e7f99d727cb13c6692142d4c3b29d6.png",
+    "sstitle": "images/f4/f4652f26e2a71dd224351f286d455502e6118c3a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

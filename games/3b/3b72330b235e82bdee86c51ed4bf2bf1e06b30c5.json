@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "3b72330b235e82bdee86c51ed4bf2bf1e06b30c5",
+  "md5": "7d71c2a8cf5a06b956f9d23e74e56116",
+  "crc32": "bf1b40b7",
+  "size": 679396,
+  "format": "TAP",
+  "files": [
+    "Tomb of Drewan, The (1982)(Audiogenic)[16k].tap"
+  ],
+  "title": "The Tomb of Drewan",
+  "year": "1982",
+  "publisher": "Audiogenic",
+  "developer": "Trevor Pitts",
+  "genres": [
+    "Action / Abenteuer",
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Die Götter der dunklen Welt bedrohen die Erde, und nur das Amulett von Kartos mit seinen vier Runensteinen (Erde, Feuer, Wasser, Luft) kann sie aufhalten. Es liegt im Grab des Fürsten Drewan, das aus 400 Kammern in einem Raster von 20 × 20 besteht. In jeder Kammer gibt es vier Schätze und vier Wächter: Sterbliche greifen aus der Nähe an, magische auch aus der Entfernung. Gekämpft wird in Echtzeit mit Schwert, Pfeilen und Zaubersprüchen; Gold zehrt an der Stärke, kann beim Herrn der Gruft aber eine Wiederbelebung erkaufen.\n\nKassette für den VC20 mit mindestens 16 KByte Speichererweiterung, PAL. Das Hauptprogramm wird nach dem ersten Teil automatisch nachgeladen, Spielstände lassen sich sichern. Gespielt wird über die Tastatur: @ und / für oben und unten, Doppelpunkt und Semikolon für links und rechts, dazu eine eigene Taste je Aktion. 1983 folgte eine C64-Fassung.\n\nCode: Trevor Pitts",
+  "texts": {
+    "de": "Die Götter der dunklen Welt bedrohen die Erde, und nur das Amulett von Kartos mit seinen vier Runensteinen (Erde, Feuer, Wasser, Luft) kann sie aufhalten. Es liegt im Grab des Fürsten Drewan, das aus 400 Kammern in einem Raster von 20 × 20 besteht. In jeder Kammer gibt es vier Schätze und vier Wächter: Sterbliche greifen aus der Nähe an, magische auch aus der Entfernung. Gekämpft wird in Echtzeit mit Schwert, Pfeilen und Zaubersprüchen; Gold zehrt an der Stärke, kann beim Herrn der Gruft aber eine Wiederbelebung erkaufen.\n\nKassette für den VC20 mit mindestens 16 KByte Speichererweiterung, PAL. Das Hauptprogramm wird nach dem ersten Teil automatisch nachgeladen, Spielstände lassen sich sichern. Gespielt wird über die Tastatur: @ und / für oben und unten, Doppelpunkt und Semikolon für links und rechts, dazu eine eigene Taste je Aktion. 1983 folgte eine C64-Fassung.\n\nCode: Trevor Pitts",
+    "en": "The gods of the Dark World threaten the Earth, and only the Amulet of Kartos with its four runestones (earth, fire, water and air) can stop them. It lies in the tomb of Prince Drewan, which consists of 400 chambers in a 20 × 20 grid. Each chamber holds four treasures and four guards: mortal ones attack at close quarters, magical ones from a distance as well. Combat takes place in real time with sword, arrows and spells; gold saps the hero's strength but can buy a resurrection from the Tomb Lord.\n\nCassette for the VIC-20 with at least 16 KB of memory expansion, PAL. The main program loads automatically after the first part, and games can be saved. Played on the keyboard: @ and / for up and down, colon and semicolon for left and right, plus a separate key for each action. A C64 version followed in 1983.\n\nCode: Trevor Pitts"
+  },
+  "images": {
+    "ss": "images/44/44946a3c578f6461bb74282f38b5989c5afa7eb7.png",
+    "sstitle": "images/71/71f85dc2e5e28f52e89869d9d0a8ed261d76a042.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

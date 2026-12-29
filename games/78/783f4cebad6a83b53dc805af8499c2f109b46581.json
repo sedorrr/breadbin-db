@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "783f4cebad6a83b53dc805af8499c2f109b46581",
+  "md5": "6d72628a8cc2d23a36eeabe609d424ff",
+  "crc32": "1bf40d81",
+  "size": 442197,
+  "format": "TAP",
+  "files": [
+    "Emmet Attack (1983)(Commodore)[joystick].tap"
+  ],
+  "title": "Emmet Attack",
+  "year": "1982",
+  "publisher": "Commodore",
+  "developer": "J&J Gilmour",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Bei Tagesanbruch bereiten die „Emmets“ (ein englisches Dialektwort für Ameisen) einen Angriff vor. In einer Gebirgslandschaft zielt man mit einem Fadenkreuz und versucht, die Angreifer abzuschießen, bevor sie durchkommen. Die Anzeige oben zeigt die noch erwarteten Gegner und die Runde; es gibt bis zu neun Runden.\n\nLäuft ohne Speichererweiterung und erschien auf Kassette, in getrennten Fassungen für Joystick und Tastatur. Mit Q beginnt man wieder bei Runde 1, die Leertaste wiederholt die Runde.",
+  "texts": {
+    "de": "Bei Tagesanbruch bereiten die „Emmets“ (ein englisches Dialektwort für Ameisen) einen Angriff vor. In einer Gebirgslandschaft zielt man mit einem Fadenkreuz und versucht, die Angreifer abzuschießen, bevor sie durchkommen. Die Anzeige oben zeigt die noch erwarteten Gegner und die Runde; es gibt bis zu neun Runden.\n\nLäuft ohne Speichererweiterung und erschien auf Kassette, in getrennten Fassungen für Joystick und Tastatur. Mit Q beginnt man wieder bei Runde 1, die Leertaste wiederholt die Runde.",
+    "en": "At daybreak the “Emmets” (an English dialect word for ants) prepare an assault. In a mountain landscape the player aims with a crosshair and tries to shoot the attackers before they get through. The display at the top shows the enemies still to come and the round; there are up to nine rounds.\n\nRuns without memory expansion and was released on cassette, in separate joystick and keyboard versions. Q restarts from round 1, the space bar replays the round."
+  },
+  "images": {
+    "ss": "images/f4/f4431c821812dec51535c9b082a025d2dbaa0413.png",
+    "sstitle": "images/f4/f4431c821812dec51535c9b082a025d2dbaa0413.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

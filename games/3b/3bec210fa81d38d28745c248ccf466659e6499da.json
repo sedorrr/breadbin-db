@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3bec210fa81d38d28745c248ccf466659e6499da",
+  "md5": "0702caf632a91909c7d80b1647afb9fd",
+  "crc32": "66820ace",
+  "size": 581354,
+  "format": "TAP",
+  "files": [
+    "Quasimodo (1984)(ACE)[a][8k].tap"
+  ],
+  "title": "Quasimodo",
+  "year": "1984",
+  "publisher": "Ace",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Quasimodo startet links im Bild und muss hüpfend und springend nach rechts gelangen, um Esmeraldas Glocke zu läuten. Wachen in drei Löchern werfen Speere, in späteren Abschnitten kommen Pfeile, unsichtbare Mauern, bewegliche Speere und Feuerbälle hinzu. Wer die Glocke fünfmal nacheinander erreicht, erhält einen Sonderbonus; insgesamt gibt es fünfzehn Stufen.\n\nVC20 mit 8 KByte Speichererweiterung. Gesteuert wird mit Tasten für links, rechts und Sprung; nach dem Start lässt sich eine Anleitung aufrufen.",
+  "texts": {
+    "de": "Quasimodo startet links im Bild und muss hüpfend und springend nach rechts gelangen, um Esmeraldas Glocke zu läuten. Wachen in drei Löchern werfen Speere, in späteren Abschnitten kommen Pfeile, unsichtbare Mauern, bewegliche Speere und Feuerbälle hinzu. Wer die Glocke fünfmal nacheinander erreicht, erhält einen Sonderbonus; insgesamt gibt es fünfzehn Stufen.\n\nVC20 mit 8 KByte Speichererweiterung. Gesteuert wird mit Tasten für links, rechts und Sprung; nach dem Start lässt sich eine Anleitung aufrufen.",
+    "en": "Quasimodo starts on the left of the screen and has to hop and jump his way to the right to ring Esmeralda's bell. Guards in three holes throw spears, and later stages add arrows, invisible walls, moving spears and fireballs. Reaching the bell five times in a row earns a special bonus; there are fifteen levels in total.\n\nRequires a VIC-20 with 8 KB of memory expansion. The game is played with keys for left, right and jump; instructions can be called up after starting."
+  },
+  "images": {
+    "ss": "images/7f/7fda8092cd5790ac28870a2ff923f36ffcdbd308.png",
+    "sstitle": "images/12/12823439c738eb64fce5ddd9a8266ff58acbe039.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

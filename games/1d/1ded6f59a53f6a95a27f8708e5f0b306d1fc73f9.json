@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1ded6f59a53f6a95a27f8708e5f0b306d1fc73f9",
+  "md5": "ab48f7df585e26b7b90a1d0ac79fbc96",
+  "crc32": "40ea73fd",
+  "size": 309408,
+  "format": "TAP",
+  "files": [
+    "Penny Slot (1982)(Interceptor).tap"
+  ],
+  "title": "Penny Slot",
+  "year": "1982",
+  "publisher": "Interceptor Software",
+  "genres": [
+    "Gelegenheitsspiel"
+  ],
+  "players": "1",
+  "synopsis": "Ein Geldspielautomat mit drei Walzen und Fruchtsymbolen. Man beginnt mit 20 Pence, jede Drehung kostet einen Penny, und Gewinnkombinationen zahlen 2 bis 10 Pence. Gelegentlich lassen sich Walzen halten oder stückweise weiterdrehen. Ist das Geld verbraucht, endet das Spiel.\n\nLäuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette. Eine Gewinntabelle erscheint vor dem Nachladen des Hauptprogramms. Bedient wird mit der Tastatur: RETURN dreht die Walzen, 1 bis 3 wählen eine Walze zum Halten oder Weiterdrehen, 4 hebt das Halten auf.",
+  "texts": {
+    "de": "Ein Geldspielautomat mit drei Walzen und Fruchtsymbolen. Man beginnt mit 20 Pence, jede Drehung kostet einen Penny, und Gewinnkombinationen zahlen 2 bis 10 Pence. Gelegentlich lassen sich Walzen halten oder stückweise weiterdrehen. Ist das Geld verbraucht, endet das Spiel.\n\nLäuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette. Eine Gewinntabelle erscheint vor dem Nachladen des Hauptprogramms. Bedient wird mit der Tastatur: RETURN dreht die Walzen, 1 bis 3 wählen eine Walze zum Halten oder Weiterdrehen, 4 hebt das Halten auf.",
+    "en": "A fruit machine with three reels. You start with 20 pence, each spin costs one penny, and winning combinations pay 2 to 10 pence. Now and then reels can be held or nudged. The game ends when the money is gone.\n\nRuns on an unexpanded VIC-20 and was released on cassette. A table of winning combinations is shown before the main program loads. Keyboard controls: RETURN spins the reels, 1 to 3 select a reel to hold or nudge, 4 cancels the holds."
+  },
+  "images": {
+    "ss": "images/79/79feea29e31846e94ea229a821112578b240ab83.png",
+    "sstitle": "images/59/594f5b18b1fe07b90232edce0f48c2b318f3c170.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

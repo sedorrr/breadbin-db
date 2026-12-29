@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "55aa3d89a4dbf8c3bf303f0df66398e3ea04e865",
+  "md5": "195aff121f7cf4340eac1d91521da122",
+  "crc32": "550500f7",
+  "size": 158627,
+  "format": "TAP",
+  "files": [
+    "Exterminator (1982)(Nufekop).tap"
+  ],
+  "title": "Exterminator",
+  "year": "1982",
+  "publisher": "Nüfekop",
+  "developer": "Ken Grant",
+  "genres": [
+    "Shoot'em Up / Vertikal",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Tausendfüßler schlängelt sich durch ein Feld voller Hindernisse nach unten. Der Spieler bewegt sich im unteren Bildbereich und schießt auf ihn; mit jedem Treffer wird er kürzer. Die Hindernisse halten mehrere Schüsse aus, weitere Gegner und ein gelegentlich auftauchender Phönix bringen zusätzliche Punkte. Das Prinzip entspricht dem Automaten „Centipede“.\n\nMaschinenprogramm auf Kassette für den VC20 ohne Speichererweiterung. Laut Titelbild bewegt man sich mit den Tasten Q, W, E, A, D, Z, X und C in acht Richtungen und feuert mit Shift; F1 startet. Zu Beginn stehen drei Leben bereit.\n\nCode: Ken Grant",
+  "texts": {
+    "de": "Ein Tausendfüßler schlängelt sich durch ein Feld voller Hindernisse nach unten. Der Spieler bewegt sich im unteren Bildbereich und schießt auf ihn; mit jedem Treffer wird er kürzer. Die Hindernisse halten mehrere Schüsse aus, weitere Gegner und ein gelegentlich auftauchender Phönix bringen zusätzliche Punkte. Das Prinzip entspricht dem Automaten „Centipede“.\n\nMaschinenprogramm auf Kassette für den VC20 ohne Speichererweiterung. Laut Titelbild bewegt man sich mit den Tasten Q, W, E, A, D, Z, X und C in acht Richtungen und feuert mit Shift; F1 startet. Zu Beginn stehen drei Leben bereit.\n\nCode: Ken Grant",
+    "en": "A centipede winds its way down through a field full of obstacles. The player moves in the lower part of the screen and shoots at it; every hit makes it shorter. The obstacles withstand several shots, and further enemies and an occasional phoenix bring extra points. The concept follows the arcade game “Centipede”.\n\nMachine code program on cassette for the unexpanded VIC-20. According to the title screen, the keys Q, W, E, A, D, Z, X and C move in eight directions and Shift fires; F1 starts the game. There are three lives at the start.\n\nCode: Ken Grant"
+  },
+  "images": {
+    "ss": "images/c5/c54090ef1e750feb77572e987310b8d19a554e6b.png",
+    "sstitle": "images/7e/7ed1d73cb4f4e93ad45193f890ff7b2342cda153.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

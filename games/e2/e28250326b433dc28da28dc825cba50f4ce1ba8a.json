@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e28250326b433dc28da28dc825cba50f4ce1ba8a",
+  "md5": "a2928e80ca2eb468c9f325ca32641f07",
+  "crc32": "7164299a",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Terminal Invaders (1982)(Terminal).prg"
+  ],
+  "title": "Terminal Invaders",
+  "year": "1982",
+  "publisher": "Terminal Software",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Variante von „Space Invaders“: Eine Laserkanone am unteren Bildrand bewegt sich nach links und rechts und schießt auf die Reihen der von oben anrückenden Angreifer. Das Titelbild zeigt den letzten und den höchsten Punktestand.\n\nVC20 ohne Speichererweiterung. Gesteuert wird über die Tastatur: „.“ nach links, „/“ nach rechts, die Commodore-Taste feuert den Laser.",
+  "texts": {
+    "de": "Eine Variante von „Space Invaders“: Eine Laserkanone am unteren Bildrand bewegt sich nach links und rechts und schießt auf die Reihen der von oben anrückenden Angreifer. Das Titelbild zeigt den letzten und den höchsten Punktestand.\n\nVC20 ohne Speichererweiterung. Gesteuert wird über die Tastatur: „.“ nach links, „/“ nach rechts, die Commodore-Taste feuert den Laser.",
+    "en": "A take on “Space Invaders”: a laser cannon at the bottom of the screen moves left and right and fires at the rows of attackers advancing from above. The title screen shows the last score and the high score.\n\nRuns on the unexpanded VIC-20. Played on the keyboard: “.” moves left, “/” moves right and the Commodore key fires the laser."
+  },
+  "images": {
+    "ss": "images/2e/2e804bb87fe9d3f59134406f341498401d34c8b4.png",
+    "sstitle": "images/f4/f4b6e39b289753a52000d30b080bb1bca472f0a6.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

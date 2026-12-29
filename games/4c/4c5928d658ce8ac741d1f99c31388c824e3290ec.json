@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "4c5928d658ce8ac741d1f99c31388c824e3290ec",
+  "md5": "aa1aacd5a8ba9ac19e07ff504c2d2b27",
+  "crc32": "10191cbe",
+  "size": 2278,
+  "format": "PRG",
+  "files": [
+    "Math Hurdler (1981)(Creative).prg"
+  ],
+  "title": "Math Hurdler",
+  "year": "1981",
+  "publisher": "Creative Software",
+  "genres": [
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Ein Hürdenlauf mit Kopfrechnen: Eine Figur läuft auf eine Hürde zu, während oben eine Rechenaufgabe steht. Nur wer rechtzeitig das richtige Ergebnis eintippt, kommt hinüber; sonst stürzt der Läufer, und die Lösung wird angezeigt. Nach zehn Hürden wird abgerechnet, höhere Stufen und höheres Tempo bringen mehr Punkte.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Vor dem Start wählt man die Schwierigkeit (1 bis 3), das Tempo (1 bis 5) und die Rechenart (+, -, * oder /). Antworten werden über die Tastatur eingegeben und mit RETURN bestätigt. Das Spiel erschien zusammen mit „Monster Maze“.",
+  "texts": {
+    "de": "Ein Hürdenlauf mit Kopfrechnen: Eine Figur läuft auf eine Hürde zu, während oben eine Rechenaufgabe steht. Nur wer rechtzeitig das richtige Ergebnis eintippt, kommt hinüber; sonst stürzt der Läufer, und die Lösung wird angezeigt. Nach zehn Hürden wird abgerechnet, höhere Stufen und höheres Tempo bringen mehr Punkte.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Vor dem Start wählt man die Schwierigkeit (1 bis 3), das Tempo (1 bis 5) und die Rechenart (+, -, * oder /). Antworten werden über die Tastatur eingegeben und mit RETURN bestätigt. Das Spiel erschien zusammen mit „Monster Maze“.",
+    "en": "A hurdles race with mental arithmetic: a figure runs towards a hurdle while a sum is shown at the top. Only typing the right result in time gets the runner across; otherwise he falls and the solution is displayed. The score is settled after ten hurdles, and higher levels and speeds earn more points.\n\nRuns on the unexpanded VIC-20. Before the start the player chooses the difficulty (1 to 3), the speed (1 to 5) and the type of sum (+, -, * or /). Answers are typed on the keyboard and confirmed with RETURN. The game was released together with “Monster Maze”."
+  },
+  "images": {
+    "ss": "images/d6/d61bc8bfa3c2bc0455063a1c821f7a8b62bc931e.png",
+    "sstitle": "images/54/54ea718b85c98b36829b1798539330195941c604.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

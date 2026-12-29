@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e452dc65cbf2a2c9f9b3cbeab708df38eab1a6f6",
+  "md5": "d7f11a8cc32e4fc19cf7ca207422a0e1",
+  "crc32": "1538df90",
+  "size": 10162,
+  "format": "PRG",
+  "files": [
+    "Punchy (1984)(Mr. Micro)[16k].prg"
+  ],
+  "title": "Punchy",
+  "year": "1984",
+  "publisher": "Mr. Micro",
+  "genres": [
+    "Plattform",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Punch hat Judy in der Kasperlebude eingesperrt, und der Polizist Bobby soll sie befreien. Bildschirm für Bildschirm läuft er über die Bühne, springt über Gruben, in denen Punch und ein Alligator lauern, und weicht heranfliegenden Esswaren aus. Sechzehn Bilder liegen vor dem Ziel. Fängt er eine Wurst, die Judy ihm schickt, bringt sie ihn ohne weitere Gefahr ins nächste Bild.\n\nDas Spiel erschien auf Kassette und braucht eine Speichererweiterung mit 16 KByte. Es ist für PAL-Geräte ausgelegt. Am Anfang läuft eine Vorführung, die besten Ergebnisse stehen in einer Bestenliste. Fassungen gab es unter anderem auch für den ZX Spectrum und den C64.",
+  "texts": {
+    "de": "Punch hat Judy in der Kasperlebude eingesperrt, und der Polizist Bobby soll sie befreien. Bildschirm für Bildschirm läuft er über die Bühne, springt über Gruben, in denen Punch und ein Alligator lauern, und weicht heranfliegenden Esswaren aus. Sechzehn Bilder liegen vor dem Ziel. Fängt er eine Wurst, die Judy ihm schickt, bringt sie ihn ohne weitere Gefahr ins nächste Bild.\n\nDas Spiel erschien auf Kassette und braucht eine Speichererweiterung mit 16 KByte. Es ist für PAL-Geräte ausgelegt. Am Anfang läuft eine Vorführung, die besten Ergebnisse stehen in einer Bestenliste. Fassungen gab es unter anderem auch für den ZX Spectrum und den C64.",
+    "en": "Punch has locked Judy in the puppet booth, and Bobby the policeman has to free her. He crosses the stage one screen at a time, jumping pits where Punch and an alligator lie in wait and dodging food that comes flying at him. There are sixteen screens to get through. Catching a sausage sent by Judy carries him safely to the next screen.\n\nThe game came on cassette and needs a 16 KB memory expansion. It is designed for PAL machines. A demonstration runs at the start, and the best results are kept in a high-score table. Versions also appeared for the ZX Spectrum and the C64, among others."
+  },
+  "images": {
+    "ss": "images/5f/5f98baf2f0a2fc0e11b1b63bd19be5ec45e5074c.png",
+    "sstitle": "images/b9/b97a2611b5103655bb34ba4c5b53faa2cfb96490.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

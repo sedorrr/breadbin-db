@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a40d6b087b183ec30b4df5831373e70f0f3eac06",
+  "md5": "7b13e617c7a9e230e1fbf06f1473e7b7",
+  "crc32": "f762f96d",
+  "size": 308483,
+  "format": "TAP",
+  "files": [
+    "Scram 20 (1983)(Artic)[a].tap"
+  ],
+  "title": "Scram 20",
+  "year": "1983",
+  "publisher": "Artic Computing",
+  "developer": "Nalin Sharma",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Ein Ballerspiel nach dem Vorbild von Scramble. Der Spieler fliegt ein kleines Raumschiff durch eine gebirgige Höhlenlandschaft, schießt Ziele in der Luft ab und bombardiert Anlagen und Treibstofflager am Boden. Der eigene Treibstoff geht dabei ständig zur Neige. Nach fünf Abschnitten wartet die feindliche Basis.\n\nFür den VC20 ohne Speichererweiterung.\n\nCode: Nalin Sharma",
+  "texts": {
+    "de": "Ein Ballerspiel nach dem Vorbild von Scramble. Der Spieler fliegt ein kleines Raumschiff durch eine gebirgige Höhlenlandschaft, schießt Ziele in der Luft ab und bombardiert Anlagen und Treibstofflager am Boden. Der eigene Treibstoff geht dabei ständig zur Neige. Nach fünf Abschnitten wartet die feindliche Basis.\n\nFür den VC20 ohne Speichererweiterung.\n\nCode: Nalin Sharma",
+    "en": "A shooter modelled on Scramble. The player flies a small spaceship through a mountainous cave landscape, shoots targets in the air and bombs installations and fuel depots on the ground, while the ship's own fuel keeps running down. After five sections the enemy base awaits.\n\nFor the unexpanded VIC-20.\n\nCode: Nalin Sharma"
+  },
+  "images": {
+    "ss": "images/3f/3f5a301431c9fba930a8f2af50b71811191986bc.png",
+    "sstitle": "images/3f/3f5a301431c9fba930a8f2af50b71811191986bc.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "b7844e9343d122003794131e6ce2e03173e8ec9c",
+  "md5": "6dbe95b27b57d9d6320b876f2f7af3a2",
+  "crc32": "9e7122e0",
+  "size": 307575,
+  "format": "TAP",
+  "files": [
+    "A-maz-ing (1981)(Audiogenic)[3k].tap"
+  ],
+  "title": "A-maz-ing",
+  "year": "1981",
+  "publisher": "Audiogenic",
+  "developer": "Hamid Daroui",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Labyrinthspiel nach dem Muster von „Pac-Man“: Die Spielfigur frisst alle Punkte in den Gängen und wird dabei von Geistern verfolgt. Besondere Kraftpillen drehen den Spieß für kurze Zeit um, sodass man die Geister selbst jagen kann. Ist das Labyrinth leer gefressen, geht es im nächsten weiter.\n\nKassette für den VC20 mit 3-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder über die Tasten P, L, Punkt und Strichpunkt.\n\nCode: Hamid Daroui",
+  "texts": {
+    "de": "Ein Labyrinthspiel nach dem Muster von „Pac-Man“: Die Spielfigur frisst alle Punkte in den Gängen und wird dabei von Geistern verfolgt. Besondere Kraftpillen drehen den Spieß für kurze Zeit um, sodass man die Geister selbst jagen kann. Ist das Labyrinth leer gefressen, geht es im nächsten weiter.\n\nKassette für den VC20 mit 3-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder über die Tasten P, L, Punkt und Strichpunkt.\n\nCode: Hamid Daroui",
+    "en": "A maze game in the mould of “Pac-Man”: the player's character eats all the dots in the corridors while ghosts give chase. Special power pills turn the tables for a short while so that the ghosts can be hunted instead. Once a maze has been cleared, play moves on to the next one.\n\nCassette for the VIC-20 with 3 KB expansion. Played with a joystick or with the keys P, L, full stop and semicolon.\n\nCode: Hamid Daroui"
+  },
+  "images": {
+    "ss": "images/cc/ccd79e99c155b820dbe73fa1edb85ef41ba6fd7b.png",
+    "sstitle": "images/c5/c534ef68b4a0df8759ca128c7bd12260aba98598.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

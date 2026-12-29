@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "1fd4b16757304b774ca64e33f3e920d924f59f20",
+  "md5": "c6d1b0a9e0cc817a96cdece908c8ad3d",
+  "crc32": "3824b8a9",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Pitfall (1993)(System Four).d64"
+  ],
+  "title": "Pitfall",
+  "year": "1993",
+  "publisher": "Systems-IIII",
+  "developer": "Ghislain de Blois",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung von Activisions „Pitfall!“ (David Crane, 1982): Ein Abenteurer läuft durch den Dschungel, springt über Hindernisse, schwingt an Lianen und sammelt Schätze ein. Über Leitern geht es in unterirdische Gänge. Jeder Schatz bringt 100 Punkte, mit 2400 Punkten ist das Ziel erreicht; es stehen drei Leben zur Verfügung.\n\nVC20 ohne Speichererweiterung, Laden in mehreren Teilen von Diskette. Ein Joystick ist erforderlich, gestartet wird mit F1. Die Texte im Spiel sind englisch.\n\nCode: Ghislain de Blois",
+  "texts": {
+    "de": "Umsetzung von Activisions „Pitfall!“ (David Crane, 1982): Ein Abenteurer läuft durch den Dschungel, springt über Hindernisse, schwingt an Lianen und sammelt Schätze ein. Über Leitern geht es in unterirdische Gänge. Jeder Schatz bringt 100 Punkte, mit 2400 Punkten ist das Ziel erreicht; es stehen drei Leben zur Verfügung.\n\nVC20 ohne Speichererweiterung, Laden in mehreren Teilen von Diskette. Ein Joystick ist erforderlich, gestartet wird mit F1. Die Texte im Spiel sind englisch.\n\nCode: Ghislain de Blois",
+    "en": "A conversion of Activision's “Pitfall!” (David Crane, 1982): an adventurer runs through the jungle, jumps over obstacles, swings on vines and collects treasures. Ladders lead down into underground tunnels. Each treasure is worth 100 points, the goal is reached at 2400 points, and there are three lives.\n\nRuns on the unexpanded VIC-20 and loads in several parts from disk. A joystick is required, F1 starts the game. In-game texts are in English.\n\nCode: Ghislain de Blois"
+  },
+  "images": {
+    "ss": "images/e9/e97c1b09b97ca67f0ada2b56ed9d45a5229a15ee.png",
+    "sstitle": "images/cf/cfdcd55435ad7b247457bc80eecd424fe167ac6f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

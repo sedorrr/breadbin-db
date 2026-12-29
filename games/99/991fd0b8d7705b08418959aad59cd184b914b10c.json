@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "991fd0b8d7705b08418959aad59cd184b914b10c",
+  "md5": "fd9c133de55ebdb142057ae284e8b89a",
+  "crc32": "6312e863",
+  "size": 1033022,
+  "format": "TAP",
+  "files": [
+    "Space Escort (1983)(Romik).tap"
+  ],
+  "title": "Space Escort",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "developer": "Darren Hall",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Die Fortsetzung von „Space Fortress“: Die Sonne des Heimatplaneten dehnt sich aus, und Raumliner bringen die Bevölkerung nach Sistoria. Mit neun Jägern schützt der Spieler die Liner, die von A bis Z bezeichnet sind und jeweils sieben Schilde haben. Auf dem Weg greifen vier Wellen an; zufällig erscheinen auch ein Asteroid und ein Mutterschiff, die Zusatzpunkte bringen.\n\nVC20 ohne Speichererweiterung, Kassette. Gesteuert wird mit A und D (links, rechts), F1 und F5 (hoch, runter) und S (Feuer) oder mit dem Joystick. P hält an, 0 startet neu. In Nordamerika wurde das Spiel von Laing Marketing vertrieben.\n\nCode: Darren Hall",
+  "texts": {
+    "de": "Die Fortsetzung von „Space Fortress“: Die Sonne des Heimatplaneten dehnt sich aus, und Raumliner bringen die Bevölkerung nach Sistoria. Mit neun Jägern schützt der Spieler die Liner, die von A bis Z bezeichnet sind und jeweils sieben Schilde haben. Auf dem Weg greifen vier Wellen an; zufällig erscheinen auch ein Asteroid und ein Mutterschiff, die Zusatzpunkte bringen.\n\nVC20 ohne Speichererweiterung, Kassette. Gesteuert wird mit A und D (links, rechts), F1 und F5 (hoch, runter) und S (Feuer) oder mit dem Joystick. P hält an, 0 startet neu. In Nordamerika wurde das Spiel von Laing Marketing vertrieben.\n\nCode: Darren Hall",
+    "en": "The sequel to “Space Fortress”: the home planet's sun is expanding, and space liners carry the people to Sistoria. With nine fighters the player protects the liners, which are labelled A to Z and have seven shields each. Four waves attack on the way; an asteroid and a mother ship also appear at random and are worth extra points.\n\nCassette for the unexpanded VIC-20. Controlled with A and D (left, right), F1 and F5 (up, down) and S (fire) or with a joystick. P pauses, 0 restarts. In North America the game was distributed by Laing Marketing.\n\nCode: Darren Hall"
+  },
+  "images": {
+    "ss": "images/0b/0bc4792b21ede976a46cfd68666754714a46964e.png",
+    "sstitle": "images/0b/0bc4792b21ede976a46cfd68666754714a46964e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

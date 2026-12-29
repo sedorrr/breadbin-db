@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "bee27642ca9e18e953bec63f48e68c4302fd4e1a",
+  "md5": "287f0e686e2e0fd1c2e51e7e2db84008",
+  "crc32": "9eb8a255",
+  "size": 417694,
+  "format": "TAP",
+  "files": [
+    "Tank Commander (1984)(Thorn EMI)[8k].tap"
+  ],
+  "title": "Tank Commander",
+  "year": "1984",
+  "publisher": "Creative Sparks",
+  "developer": "Peter Hayward",
+  "genres": [
+    "Action",
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Mit einem einzelnen Panzer dringt man von Westen her in feindliches Gebiet ein, um Treibstoff- und Munitionslager zu zerstören. Die Landschaft mit Bergen, Wäldern, Sümpfen und zwei Flüssen scrollt in alle Richtungen. Die Straße ist der schnellste Weg, wird aber von Flugzeugen beschossen; an den Brücken stehen gegnerische Panzer, dazu kommen Minen. Granaten sind knapp, sodass es mehr auf Planung als auf Dauerfeuer ankommt.\n\nKassettenspiel für den VC20 mit 8 KByte Speichererweiterung (PAL), veröffentlicht unter dem Thorn-EMI-Label Creative Sparks. Im Menü wählt man einen oder zwei Spieler sowie Joystick oder Tastatur (A, D, I, P und Leertaste); ein Interlace-Modus verringert das Flimmern.\n\nCode: Peter Hayward",
+  "texts": {
+    "de": "Mit einem einzelnen Panzer dringt man von Westen her in feindliches Gebiet ein, um Treibstoff- und Munitionslager zu zerstören. Die Landschaft mit Bergen, Wäldern, Sümpfen und zwei Flüssen scrollt in alle Richtungen. Die Straße ist der schnellste Weg, wird aber von Flugzeugen beschossen; an den Brücken stehen gegnerische Panzer, dazu kommen Minen. Granaten sind knapp, sodass es mehr auf Planung als auf Dauerfeuer ankommt.\n\nKassettenspiel für den VC20 mit 8 KByte Speichererweiterung (PAL), veröffentlicht unter dem Thorn-EMI-Label Creative Sparks. Im Menü wählt man einen oder zwei Spieler sowie Joystick oder Tastatur (A, D, I, P und Leertaste); ein Interlace-Modus verringert das Flimmern.\n\nCode: Peter Hayward",
+    "en": "With a single tank the player enters enemy territory from the west to destroy fuel and ammunition dumps. The landscape of mountains, woods, swamps and two rivers scrolls in all directions. The road is the quickest route but comes under attack from aircraft; enemy tanks guard the bridges, and there are mines as well. Shells are in short supply, so planning matters more than constant firing.\n\nCassette game for the VIC-20 with an 8 KB memory expansion (PAL), released on Thorn EMI's Creative Sparks label. The menu offers one or two players and a choice of joystick or keyboard (A, D, I, P and space); an interlace mode reduces flicker.\n\nCode: Peter Hayward"
+  },
+  "images": {
+    "ss": "images/2e/2e5149b077c959934f2fe9caa5c0c8246c862ea5.png",
+    "sstitle": "images/54/547c2fb063a1cc0299076792d37ed31e3b8053a6.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

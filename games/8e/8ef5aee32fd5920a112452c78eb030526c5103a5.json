@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8ef5aee32fd5920a112452c78eb030526c5103a5",
+  "md5": "b8f4d9bf7ca40eb32a652f45c8e2307c",
+  "crc32": "9beef03e",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Video Vermin (1982)(Umi)(NTSC-PAL)[A000].crt"
+  ],
+  "title": "Video Vermin",
+  "year": "1982",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "Mike Wacker",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Ein Gärtner verteidigt sein Pilzbeet gegen Ungeziefer, das von oben einfällt und an jedem Pilz und am Bildschirmrand eine Reihe tiefer rückt. Er bewegt sich im unteren Drittel des Bildschirms und schießt nach oben. Hinzu kommen eine springende Spinne, Schmetterlinge, die neue Pilze hinterlassen, und in späteren Runden eine Schnecke, deren Spur die Schädlinge schneller nach unten bringt. Vorbild ist das Automatenspiel Centipede.\n\nModul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick, F1 startet das Spiel. Zu Beginn stehen drei Gärtner bereit, alle 10.000 Punkte kommt einer hinzu.\n\nCode: Mike Wacker",
+  "texts": {
+    "de": "Ein Gärtner verteidigt sein Pilzbeet gegen Ungeziefer, das von oben einfällt und an jedem Pilz und am Bildschirmrand eine Reihe tiefer rückt. Er bewegt sich im unteren Drittel des Bildschirms und schießt nach oben. Hinzu kommen eine springende Spinne, Schmetterlinge, die neue Pilze hinterlassen, und in späteren Runden eine Schnecke, deren Spur die Schädlinge schneller nach unten bringt. Vorbild ist das Automatenspiel Centipede.\n\nModul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick, F1 startet das Spiel. Zu Beginn stehen drei Gärtner bereit, alle 10.000 Punkte kommt einer hinzu.\n\nCode: Mike Wacker",
+    "en": "A gardener defends his mushroom patch against vermin that invade from above and drop down a row at every mushroom and at the edge of the screen. He moves within the bottom third of the screen and shoots upwards. He also has to deal with a bouncing spider, butterflies that leave new mushrooms behind and, in later rounds, a snail whose trail brings the pests down faster. The game is modelled on the arcade title Centipede.\n\nCartridge for the VIC-20 without memory expansion, runs on PAL and NTSC. Controlled with a joystick; F1 starts the game. There are three gardeners to begin with, and another is added every 10,000 points.\n\nCode: Mike Wacker"
+  },
+  "images": {
+    "ss": "images/c8/c8e9f9d3afebaeba86a52ddeadf76c940ae293fc.png",
+    "sstitle": "images/bf/bfe0f5bd947f447fddd2ac722c5d9b10072d26cf.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

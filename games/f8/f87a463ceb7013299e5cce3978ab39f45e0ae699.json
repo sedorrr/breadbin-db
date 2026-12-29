@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f87a463ceb7013299e5cce3978ab39f45e0ae699",
+  "md5": "d59a5e139ddc09dd72e7cff8ae39e0d2",
+  "crc32": "55bba79a",
+  "size": 1780439,
+  "format": "TAP",
+  "files": [
+    "Zorgon's Kingdom (19xx)(Romik)[8k].tap"
+  ],
+  "title": "Zorgon's Kingdom",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "developer": "Chris Stamp",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Fünf Bildschirme führen zum Versteck des Zorgon. Unterwegs klettert man Leitern hoch und weicht Bomben aus, springt zwischen fahrenden Liften, kommt an wandelbaren Gorgoiden und Kraken vorbei und muss Drähte und Tunnel überwinden. Am Ende wird der Zorgon in die Nase geschossen, während sein Maul offen steht.\n\nBenötigt eine 8-KByte-Speichererweiterung; das Spiel lädt in mehreren Teilen. Die Zahl der Leben lässt sich von 1 bis 6 wählen, außerdem wird die benötigte Zeit angezeigt. Gesteuert wird mit der Tastatur oder dem Joystick.\n\nCode: Chris Stamp",
+  "texts": {
+    "de": "Fünf Bildschirme führen zum Versteck des Zorgon. Unterwegs klettert man Leitern hoch und weicht Bomben aus, springt zwischen fahrenden Liften, kommt an wandelbaren Gorgoiden und Kraken vorbei und muss Drähte und Tunnel überwinden. Am Ende wird der Zorgon in die Nase geschossen, während sein Maul offen steht.\n\nBenötigt eine 8-KByte-Speichererweiterung; das Spiel lädt in mehreren Teilen. Die Zahl der Leben lässt sich von 1 bis 6 wählen, außerdem wird die benötigte Zeit angezeigt. Gesteuert wird mit der Tastatur oder dem Joystick.\n\nCode: Chris Stamp",
+    "en": "Five screens lead to the lair of the Zorgon. On the way you climb ladders while avoiding bombs, jump between moving lifts, get past mutating Gorgoids and octopuses, and negotiate wires and tunnels. At the end you shoot the Zorgon on the nose while its mouth is open.\n\nRequires an 8 KB memory expansion; the game loads in several parts. You can choose between 1 and 6 lives, and the time taken is displayed. Played with the keyboard or a joystick.\n\nCode: Chris Stamp"
+  },
+  "images": {
+    "ss": "images/b4/b40e0b5057d4dbb892297e67e2b2111180e58212.png",
+    "sstitle": "images/40/4028d13c2dd43b897b37ae18d7375275bcc5e64a.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

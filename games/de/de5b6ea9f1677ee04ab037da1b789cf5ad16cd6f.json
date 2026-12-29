@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "de5b6ea9f1677ee04ab037da1b789cf5ad16cd6f",
+  "md5": "433c036587aedf546c4b938ea9dffd93",
+  "crc32": "96665c58",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Galactic Crossfire (1982)(Rabbit).prg"
+  ],
+  "title": "Galactic Crossfire",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Man steuert einen Panzer, den ein Schutzschild umgibt. Aus Büschen auf gegenüberliegenden Seiten kommen verschiedene Gegner, die schießen, den Schild zerstören und Verstärkung rufen können. Die eigenen Schüsse räumen auch die Büsche weg; sind keine Gegner mehr da, folgt die nächste Stufe.\n\nVC20 ohne Speichererweiterung, für einen oder zwei Spieler. Das Titelbild nennt ein Copyright von MIS aus dem Jahr 1982.",
+  "texts": {
+    "de": "Man steuert einen Panzer, den ein Schutzschild umgibt. Aus Büschen auf gegenüberliegenden Seiten kommen verschiedene Gegner, die schießen, den Schild zerstören und Verstärkung rufen können. Die eigenen Schüsse räumen auch die Büsche weg; sind keine Gegner mehr da, folgt die nächste Stufe.\n\nVC20 ohne Speichererweiterung, für einen oder zwei Spieler. Das Titelbild nennt ein Copyright von MIS aus dem Jahr 1982.",
+    "en": "The player controls a tank surrounded by a shield. Various enemies emerge from bushes on opposite sides; they shoot, can destroy the shield and call in reinforcements. The player's shots also clear the bushes, and once no enemies are left the next level begins.\n\nUnexpanded VIC-20, for one or two players. The title screen carries a 1982 copyright by MIS."
+  },
+  "images": {
+    "ss": "images/8d/8d946f5cb22b775737a32e6807d9a396a743a8dc.png",
+    "sstitle": "images/8d/8d946f5cb22b775737a32e6807d9a396a743a8dc.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

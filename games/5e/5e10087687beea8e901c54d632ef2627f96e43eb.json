@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5e10087687beea8e901c54d632ef2627f96e43eb",
+  "md5": "c567fcfa3ec0dbd1487fd1335e0a8180",
+  "crc32": "f712e7ce",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "fist dual v34.d64"
+  ],
+  "title": "The Way of the Exploding Fist",
+  "year": "2026",
+  "publisher": "Victragic",
+  "developer": "Victragic",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Umsetzung des Karatespiels von Melbourne House (1985). Zwei Kämpfer stehen sich gegenüber; Schläge, Tritte und Sprünge bringen je nach Ausführung einen halben oder ganzen Punkt. Auf der Diskette sind zwei Fassungen: eine nahe am C64-Vorbild und eine mit größeren, neu gezeichneten Figuren („Chunky“).\n\nFür den VC20 mit 35-KByte-Erweiterung und Laufwerk, PAL und NTSC im Menü wählbar. Gesteuert wird mit dem Joystick oder mit W, A, S, D und Leertaste; F1 startet für einen, F3 für zwei Spieler.\n\nOriginal: Gregg Barnett",
+  "texts": {
+    "de": "Eine Umsetzung des Karatespiels von Melbourne House (1985). Zwei Kämpfer stehen sich gegenüber; Schläge, Tritte und Sprünge bringen je nach Ausführung einen halben oder ganzen Punkt. Auf der Diskette sind zwei Fassungen: eine nahe am C64-Vorbild und eine mit größeren, neu gezeichneten Figuren („Chunky“).\n\nFür den VC20 mit 35-KByte-Erweiterung und Laufwerk, PAL und NTSC im Menü wählbar. Gesteuert wird mit dem Joystick oder mit W, A, S, D und Leertaste; F1 startet für einen, F3 für zwei Spieler.\n\nOriginal: Gregg Barnett",
+    "en": "A conversion of the Melbourne House karate game (1985). Two fighters face each other; punches, kicks and jumps score half or full points depending on how well they land. The disk holds two versions: one close to the C64 original and one with larger, redrawn figures (“Chunky”).\n\nFor the VIC-20 with 35 KB expansion and disk drive, PAL or NTSC can be chosen in the menu. Played with a joystick or with W, A, S, D and space; F1 starts a one-player and F3 a two-player game.\n\nOriginal: Gregg Barnett"
+  },
+  "images": {
+    "ss": "images/94/941bb70d52d0c52f9f137208514ce5a53037575c.png",
+    "sstitle": "images/61/61e211c98e7d7b9a7535afa5151c5de14a58b0d1.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

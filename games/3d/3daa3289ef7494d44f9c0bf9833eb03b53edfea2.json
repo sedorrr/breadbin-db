@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3daa3289ef7494d44f9c0bf9833eb03b53edfea2",
+  "md5": "dc603dfdc92806c8a3e484fcc885fa85",
+  "crc32": "7c6b2d03",
+  "size": 369287,
+  "format": "TAP",
+  "files": [
+    "Meteor Blaster (1982)(Terminal).tap"
+  ],
+  "title": "Meteor Blaster",
+  "year": "1982",
+  "publisher": "Terminal Software",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Raumschiff am unteren Bildrand wehrt mit seinem Laser Meteore ab, die auf es zusteuern. Außerdem tauchen UFOs, weitere Raumschiffe und Tanker auf. Jeder Treffer kostet Schildenergie, und nach zu vielen Treffern ist das Spiel vorbei.\n\nVC20 ohne Speichererweiterung. Laut Titelbild lenken die Tasten „.“ (links) und „/“ (rechts), die Commodore-Taste feuert; das Programm fragt außerdem den Joystick ab.",
+  "texts": {
+    "de": "Ein Raumschiff am unteren Bildrand wehrt mit seinem Laser Meteore ab, die auf es zusteuern. Außerdem tauchen UFOs, weitere Raumschiffe und Tanker auf. Jeder Treffer kostet Schildenergie, und nach zu vielen Treffern ist das Spiel vorbei.\n\nVC20 ohne Speichererweiterung. Laut Titelbild lenken die Tasten „.“ (links) und „/“ (rechts), die Commodore-Taste feuert; das Programm fragt außerdem den Joystick ab.",
+    "en": "A spaceship at the bottom of the screen uses its laser to fend off meteors that home in on it. UFOs, other spaceships and tankers appear as well. Every hit drains shield energy, and after too many hits the game is over.\n\nRuns on the unexpanded VIC-20. According to the title screen the keys “.” (left) and “/” (right) steer and the Commodore key fires; the program also reads the joystick."
+  },
+  "images": {
+    "ss": "images/48/48ab1f13710f656b5ea9a190b25561d20a356436.png",
+    "sstitle": "images/84/84028612eabefee66c5e17fd493a0d16613a80e9.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

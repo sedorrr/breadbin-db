@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "42d1917bbc632d0c458e633cb3924033cf6130d0",
+  "md5": "dcfffe782f0cb1553b075d4752f040f8",
+  "crc32": "4bc7de6d",
+  "size": 342004,
+  "format": "TAP",
+  "files": [
+    "Muncher (1982)(The Wizard's Magic Toy Box).tap"
+  ],
+  "title": "Muncher",
+  "year": "1982",
+  "publisher": "The Wizard’s Magic Toy Box",
+  "developer": "Ray Mitchell",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Schießspiel nach dem Prinzip von „Centipede“. Als Biene am unteren Bildrand verteidigt der Spieler den Honig gegen gefräßige Muncher, die sich im Zickzack durch ein Feld aus Hindernissen nach unten arbeiten. Kommt einer unten an, reißt er ein Stück aus der Schutzmauer; erreicht er den Honig, ist das Spiel vorbei. Ein Muncher bringt 500 Punkte, ein Hindernis 10, und alle 3.000 Punkte kommt eine Biene hinzu.\n\nFür den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit L (links), Semikolon (rechts) und A (schießen).\n\nCode: Ray Mitchell",
+  "texts": {
+    "de": "Ein Schießspiel nach dem Prinzip von „Centipede“. Als Biene am unteren Bildrand verteidigt der Spieler den Honig gegen gefräßige Muncher, die sich im Zickzack durch ein Feld aus Hindernissen nach unten arbeiten. Kommt einer unten an, reißt er ein Stück aus der Schutzmauer; erreicht er den Honig, ist das Spiel vorbei. Ein Muncher bringt 500 Punkte, ein Hindernis 10, und alle 3.000 Punkte kommt eine Biene hinzu.\n\nFür den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit L (links), Semikolon (rechts) und A (schießen).\n\nCode: Ray Mitchell",
+    "en": "A shooter in the style of “Centipede”. As a bee at the bottom of the screen, the player defends the honey against greedy munchers zigzagging down through a field of obstacles. Any that reach the bottom tear a piece out of the protective wall; if one gets to the honey, the game is over. A muncher is worth 500 points, an obstacle 10, and every 3,000 points bring an extra bee.\n\nFor the unexpanded VIC-20. Played with a joystick or with L (left), semicolon (right) and A (fire).\n\nCode: Ray Mitchell"
+  },
+  "images": {
+    "ss": "images/70/707ede9edc97a805f4a92d91c1bd03a94cb3df11.png",
+    "sstitle": "images/51/511dfd3f242448119fb188157da722f2cb2081e3.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

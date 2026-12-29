@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "2d0030e255df426ea3f5180112b5b916ecd57d5a",
+  "md5": "96d44616056617649a6b7e0374e841c3",
+  "crc32": "ad92086f",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Robot Panic (1982)(HES)(NTSC-PAL)[A000].crt"
+  ],
+  "title": "Robot Panic",
+  "year": "1982",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Steve Clark",
+  "genres": [
+    "Shoot'em Up / Vertikal",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "In diesem Weltraumspiel verteidigt eine Roboterdrohne die Erde als letzte ihrer Art gegen angreifende Gegnerschwärme. Das eigene Schiff fliegt am unteren Bildrand, während von oben viele schnelle Objekte zugleich herankommen. Ziel ist es, möglichst viele Angreifer abzuschießen; das Spiel umfasst 20 Stufen.\n\nErschien als 8-KByte-Steckmodul (C310) für den VC20 ohne Speichererweiterung und läuft mit PAL und NTSC. HES veröffentlichte es in Lizenz der britischen Firma Rabbit Software. Gestartet wird mit F1, gesteuert mit dem Joystick.\n\nCode: Steve Clark",
+  "texts": {
+    "de": "In diesem Weltraumspiel verteidigt eine Roboterdrohne die Erde als letzte ihrer Art gegen angreifende Gegnerschwärme. Das eigene Schiff fliegt am unteren Bildrand, während von oben viele schnelle Objekte zugleich herankommen. Ziel ist es, möglichst viele Angreifer abzuschießen; das Spiel umfasst 20 Stufen.\n\nErschien als 8-KByte-Steckmodul (C310) für den VC20 ohne Speichererweiterung und läuft mit PAL und NTSC. HES veröffentlichte es in Lizenz der britischen Firma Rabbit Software. Gestartet wird mit F1, gesteuert mit dem Joystick.\n\nCode: Steve Clark",
+    "en": "In this space game a robot drone, the last of its kind, defends Earth against attacking swarms of enemies. The player's ship flies at the bottom of the screen while many fast objects approach from above at the same time. The aim is to shoot down as many attackers as possible; the game has 20 levels.\n\nReleased as an 8 KB cartridge (C310) for the unexpanded VIC-20, running on both PAL and NTSC. HES published it under licence from the British company Rabbit Software. F1 starts the game, which is played with a joystick.\n\nCode: Steve Clark"
+  },
+  "images": {
+    "ss": "images/47/473fb74b774f0845c15ced2dad7ab6c3ba4950ad.png",
+    "sstitle": "images/88/88c1c3f4bfa8c723ac87e53f9e4aef33e49474bc.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

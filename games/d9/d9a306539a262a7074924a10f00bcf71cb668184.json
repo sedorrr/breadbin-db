@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d9a306539a262a7074924a10f00bcf71cb668184",
+  "md5": "ae4596de67f02aff814d0feecf2619cf",
+  "crc32": "041536d2",
+  "size": 13653,
+  "format": "PRG",
+  "files": [
+    "purple-turtles.prg"
+  ],
+  "title": "Purple Turtles",
+  "year": "2026",
+  "publisher": "Beamrider",
+  "developer": "Beamrider",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des C64-Spiels, das bei Quicksilva erschien. Die Spielfigur überquert einen Fluss auf den Rücken von Schildkröten, die zwischendurch abtauchen, holt am anderen Ufer etwas ab und bringt es zurück. Wer ins Wasser fällt oder zu lange braucht, verliert ein Leben.\n\nProgramm für PAL-Geräte mit 35-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder der Tastatur, I zeigt im Titelbild die Hilfe.",
+  "texts": {
+    "de": "Eine Umsetzung des C64-Spiels, das bei Quicksilva erschien. Die Spielfigur überquert einen Fluss auf den Rücken von Schildkröten, die zwischendurch abtauchen, holt am anderen Ufer etwas ab und bringt es zurück. Wer ins Wasser fällt oder zu lange braucht, verliert ein Leben.\n\nProgramm für PAL-Geräte mit 35-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder der Tastatur, I zeigt im Titelbild die Hilfe.",
+    "en": "A conversion of the C64 game published by Quicksilva. The character crosses a river on the backs of turtles that dive from time to time, picks something up on the far bank and brings it back. Falling into the water or taking too long costs a life.\n\nProgram for PAL machines with 35 KB expansion. Played with a joystick or the keyboard; I shows the help on the title screen."
+  },
+  "images": {
+    "ss": "images/3f/3f22c1ab71d8158877b779550ad976ab4bf2a28a.png",
+    "sstitle": "images/2b/2bf89ccffa316292d4acd3201e0afcb1620f7f77.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

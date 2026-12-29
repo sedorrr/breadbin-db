@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "bce0c531f80f22012542d96ea139ba7436666d59",
+  "md5": "0a30b80fa73edd9824d439adf3c7e220",
+  "crc32": "c371808b",
+  "size": 1188561,
+  "format": "TAP",
+  "files": [
+    "Golden Apples of Zeus, The (19xx)(Romik)[8k].tap"
+  ],
+  "title": "The Golden Apples of Zeus",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "developer": "Simon Clark, Richard Sleep, Chris Whitehouse",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Ein Textabenteuer rund um die griechische Sage: Die erste Aufgabe ist, die goldenen Äpfel zu holen, die der Höllenhund Cerberus bewacht. Befehle werden auf Englisch mit ein oder zwei Wörtern eingegeben, etwa Verb und Gegenstand. Die Frage nach Hilfe liefert Hinweise, und das Untersuchen von Dingen bringt weiter.\n\nVC20 mit 8 KByte Speichererweiterung, Kassette, Steuerung über die Tastatur. Vor dem Abenteuer kann eine ausführliche Anleitung zum Spielen von Textabenteuern gelesen werden. Ein Spielstand lässt sich auf Kassette sichern und wieder laden.\n\nCode: Simon Clark, Richard Sleep, Chris Whitehouse",
+  "texts": {
+    "de": "Ein Textabenteuer rund um die griechische Sage: Die erste Aufgabe ist, die goldenen Äpfel zu holen, die der Höllenhund Cerberus bewacht. Befehle werden auf Englisch mit ein oder zwei Wörtern eingegeben, etwa Verb und Gegenstand. Die Frage nach Hilfe liefert Hinweise, und das Untersuchen von Dingen bringt weiter.\n\nVC20 mit 8 KByte Speichererweiterung, Kassette, Steuerung über die Tastatur. Vor dem Abenteuer kann eine ausführliche Anleitung zum Spielen von Textabenteuern gelesen werden. Ein Spielstand lässt sich auf Kassette sichern und wieder laden.\n\nCode: Simon Clark, Richard Sleep, Chris Whitehouse",
+    "en": "A text adventure built on Greek legend: the first task is to get the golden apples, which are guarded by the dog Cerberus. Commands are typed in English as one or two words, such as a verb and an object. Asking for help gives hints, and examining things moves you forward.\n\nFor the VIC-20 with an 8 KB memory expansion, on cassette, played on the keyboard. Before the adventure you can read detailed instructions on how to play text adventures. A game position can be saved to cassette and loaded again.\n\nCode: Simon Clark, Richard Sleep, Chris Whitehouse"
+  },
+  "images": {
+    "ss": "images/4e/4e2f2c13d54cecf994eb780a7e15b15921b4700e.png",
+    "sstitle": "images/4e/4e2f2c13d54cecf994eb780a7e15b15921b4700e.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

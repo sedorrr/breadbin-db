@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "1c10078ba66777cc2f3260c12a8d928dbd64e572",
+  "md5": "16965c8c2c5b4a19fa0a9fe93e7facf8",
+  "crc32": "6a445252",
+  "size": 493809,
+  "format": "TAP",
+  "files": [
+    "Whodunnit (1983)(Sophisticated Games)[8k].tap"
+  ],
+  "title": "Whodunnit",
+  "year": "1983",
+  "publisher": "Sophisticated Games",
+  "developer": "R. Hill",
+  "genres": [
+    "Strategie",
+    "Brettspiele"
+  ],
+  "players": "1-6",
+  "synopsis": "Ein Kriminalspiel: Zwölf Gäste treffen sich zu Drinks, doch noch am selben Abend wird einer von ihnen tot aufgefunden. Als Inspector Hard von Scotland Yard befragt man die Verdächtigen nach Aufenthaltsort, Beobachtungen, Waffen und Motiven. Wer sich sicher ist, nimmt jemanden fest, worauf im Old Bailey die Geschworenen über die Anklage entscheiden.\n\nVC20 mit 8 KByte Speichererweiterung, Bedienung über die Tastatur. Bis zu sechs Spieler ermitteln abwechselnd mit einem Punktekonto, von dem jede Frage etwas abzieht. Die Namen der Personen lassen sich vor Beginn ändern.\n\nCode: R. Hill",
+  "texts": {
+    "de": "Ein Kriminalspiel: Zwölf Gäste treffen sich zu Drinks, doch noch am selben Abend wird einer von ihnen tot aufgefunden. Als Inspector Hard von Scotland Yard befragt man die Verdächtigen nach Aufenthaltsort, Beobachtungen, Waffen und Motiven. Wer sich sicher ist, nimmt jemanden fest, worauf im Old Bailey die Geschworenen über die Anklage entscheiden.\n\nVC20 mit 8 KByte Speichererweiterung, Bedienung über die Tastatur. Bis zu sechs Spieler ermitteln abwechselnd mit einem Punktekonto, von dem jede Frage etwas abzieht. Die Namen der Personen lassen sich vor Beginn ändern.\n\nCode: R. Hill",
+    "en": "A murder mystery: twelve guests meet for drinks, but that very evening one of them is found dead. As Inspector Hard of the Yard you question the suspects about their whereabouts, what they saw, weapons and motives. Once you are sure, you make an arrest, and a jury at the Old Bailey decides on the charge.\n\nRequires a VIC-20 with 8 KB of memory expansion and is operated from the keyboard. Up to six players investigate in turn, each with a stock of points from which every question takes some. The names of the characters can be changed before the game begins.\n\nCode: R. Hill"
+  },
+  "images": {
+    "ss": "images/4b/4b6fdb5cedd06245ffd94093a970d07261528c50.png",
+    "sstitle": "images/4b/4b6fdb5cedd06245ffd94093a970d07261528c50.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

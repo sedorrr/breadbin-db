@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "669c66f890dc0a5e0582f2dcff5965e276219639",
+  "md5": "cc8cf643c31c96808c73647a4e1edc29",
+  "crc32": "fa562df5",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "nebulus-vic20-1.0.d64"
+  ],
+  "title": "Nebulus",
+  "year": "2026",
+  "publisher": "gekka",
+  "developer": "gekka",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Umsetzung des Spiels von John M. Phillips (Hewson, 1987). Der Spieler führt eine kleine Figur an runden Türmen im Meer nach oben. Der Turm dreht sich dabei unter ihr; Türen, Aufzüge, rollende Kugeln und bröckelnde Stufen bestimmen den Weg, und die Zeit ist begrenzt.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC und lädt die Türme nach. Zwei Spieler wechseln sich ab. Gesteuert wird mit dem Joystick oder über Tasten. In VICE muss die genaue Laufwerksemulation (True Drive Emulation) eingeschaltet sein.",
+  "texts": {
+    "de": "Eine Umsetzung des Spiels von John M. Phillips (Hewson, 1987). Der Spieler führt eine kleine Figur an runden Türmen im Meer nach oben. Der Turm dreht sich dabei unter ihr; Türen, Aufzüge, rollende Kugeln und bröckelnde Stufen bestimmen den Weg, und die Zeit ist begrenzt.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC und lädt die Türme nach. Zwei Spieler wechseln sich ab. Gesteuert wird mit dem Joystick oder über Tasten. In VICE muss die genaue Laufwerksemulation (True Drive Emulation) eingeschaltet sein.",
+    "en": "A conversion of the game by John M. Phillips (Hewson, 1987). The player guides a small creature up round towers standing in the sea. The tower turns beneath it; doors, lifts, rolling balls and crumbling steps shape the route, and time is limited.\n\nDisk for the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines and loads the towers from disk. Two players take turns. Played with a joystick or the keyboard. In VICE, True Drive Emulation has to be switched on."
+  },
+  "images": {
+    "ss": "images/70/70e842a31503e6f8d4244c6e1a4d086fc71bbfad.png",
+    "sstitle": "images/14/14b0874eb4556c540bdeeec5f93edfe99664db7c.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

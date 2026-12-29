@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "311b61a3f677ff49c263b72cdaefa6426eee8639",
+  "md5": "9d44334ae86c3c124bff231f008d833c",
+  "crc32": "c2c1ed34",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "calico_v173.d64"
+  ],
+  "title": "Calico & Klaxon",
+  "year": "2026",
+  "publisher": "Victragic",
+  "developer": "Victragic",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Zwei Weltraumspiele auf einer Diskette. „Calico“ lehnt sich an „Galaga“ an: Bienen, Schmetterlinge und Bosse fliegen in Formation ein und stürzen sich auf das Schiff des Spielers. „Klaxon“ folgt dem Vorbild „Galaxian“ mit Schwärmen, aus denen einzelne Gegner ausscheren.\n\nFür PAL-VC20 mit 35-KByte-Erweiterung und Laufwerk. Im Menü wählt F1 das Spiel, F5 die Zahl der Schiffe und F7 den Schwierigkeitsgrad; gespielt wird mit dem Joystick. Die Taste Cursor abwärts verschiebt das Bild.",
+  "texts": {
+    "de": "Zwei Weltraumspiele auf einer Diskette. „Calico“ lehnt sich an „Galaga“ an: Bienen, Schmetterlinge und Bosse fliegen in Formation ein und stürzen sich auf das Schiff des Spielers. „Klaxon“ folgt dem Vorbild „Galaxian“ mit Schwärmen, aus denen einzelne Gegner ausscheren.\n\nFür PAL-VC20 mit 35-KByte-Erweiterung und Laufwerk. Im Menü wählt F1 das Spiel, F5 die Zahl der Schiffe und F7 den Schwierigkeitsgrad; gespielt wird mit dem Joystick. Die Taste Cursor abwärts verschiebt das Bild.",
+    "en": "Two space games on one disk. “Calico” takes after “Galaga”: bees, butterflies and bosses fly in as a formation and dive at the player's ship. “Klaxon” follows “Galaxian”, with swarms from which single enemies break away.\n\nFor PAL VIC-20s with 35 KB expansion and disk drive. In the menu F1 picks the game, F5 the number of ships and F7 the difficulty; played with a joystick. Cursor down shifts the picture."
+  },
+  "images": {
+    "ss": "images/59/59cf310a8d80506ac5db069842102b21f0d7bde4.png",
+    "sstitle": "images/b9/b94af096f47e1e9984e902be6f0da8551d31e220.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

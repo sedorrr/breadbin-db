@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6516480a3db48611315af9486d9a255371e795af",
+  "md5": "427badac52a2fde420c2a2e2d2620524",
+  "crc32": "7a2a580b",
+  "size": 552787,
+  "format": "TAP",
+  "files": [
+    "Night Flight (1982)(Rabbit)[3k].tap"
+  ],
+  "title": "Night Flight",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "developer": "Steven Brill",
+  "genres": [
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Eine Boeing 747 soll bei Nacht sicher gelandet werden. Das Spiel beginnt im Geradeausflug in 2500 Fuß Höhe, und die Bodenkontrolle gibt am unteren Bildschirmrand Anweisungen. Zu beachten sind Kurs, Geschwindigkeit, Sinkrate und Treibstoff: Unter 75 mph reißt die Strömung ab, ein zu schnelles Aufsetzen lässt die Maschine springen, und am Ende der Landebahn steht ein Hügel.\n\nVC20 mit 3-KByte-Erweiterung, Kassette. Gesteuert wird mit der Tastatur: U und I für Nase hoch und runter, O und P für mehr und weniger Schub, 1, 2 und 3 für links, geradeaus und rechts. Eine Anleitung ist eingebaut.\n\nCode: Steven Brill",
+  "texts": {
+    "de": "Eine Boeing 747 soll bei Nacht sicher gelandet werden. Das Spiel beginnt im Geradeausflug in 2500 Fuß Höhe, und die Bodenkontrolle gibt am unteren Bildschirmrand Anweisungen. Zu beachten sind Kurs, Geschwindigkeit, Sinkrate und Treibstoff: Unter 75 mph reißt die Strömung ab, ein zu schnelles Aufsetzen lässt die Maschine springen, und am Ende der Landebahn steht ein Hügel.\n\nVC20 mit 3-KByte-Erweiterung, Kassette. Gesteuert wird mit der Tastatur: U und I für Nase hoch und runter, O und P für mehr und weniger Schub, 1, 2 und 3 für links, geradeaus und rechts. Eine Anleitung ist eingebaut.\n\nCode: Steven Brill",
+    "en": "A Boeing 747 has to be landed safely at night. The game starts in level flight at 2,500 feet, and ground control gives instructions at the bottom of the screen. Heading, speed, descent rate and fuel need watching: the plane stalls below 75 mph, touching down too fast makes it bounce, and there is a hill at the far end of the runway.\n\nFor the VIC-20 with a 3 KB expansion, on cassette. It is played on the keyboard: U and I for nose up and down, O and P for more and less power, 1, 2 and 3 for left, straight and right. Instructions are built in.\n\nCode: Steven Brill"
+  },
+  "images": {
+    "ss": "images/16/16adfea6f8728797da7b4e0e33d59c6ebac88c8c.png",
+    "sstitle": "images/14/1409f1d4c6b7ddc385393827a05747ee3112c1c0.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "28eb58db44fa397350a3af3e568ee3fb06a33cdf",
+  "md5": "edb6bfdf491b1f78e72339146a8984e2",
+  "crc32": "560c2926",
+  "size": 11393,
+  "format": "PRG",
+  "files": [
+    "Time Destroyers (1983)(Romik).prg"
+  ],
+  "title": "Time Destroyers",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "developer": "Clifford Ramshaw",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Ein waagerecht scrollendes Actionspiel nach dem Vorbild von „Defender“: Man fliegt über die Landschaft und schießt Außerirdische ab. Ziel ist es, den Angreifern das Material zu entziehen, das sie zum Mutieren brauchen.\n\nBenötigt eine 8-KByte-Speichererweiterung. Vor dem Start wählt man eine von drei Schwierigkeitsstufen; gesteuert wird mit dem Joystick.\n\nCode: Clifford Ramshaw",
+  "texts": {
+    "de": "Ein waagerecht scrollendes Actionspiel nach dem Vorbild von „Defender“: Man fliegt über die Landschaft und schießt Außerirdische ab. Ziel ist es, den Angreifern das Material zu entziehen, das sie zum Mutieren brauchen.\n\nBenötigt eine 8-KByte-Speichererweiterung. Vor dem Start wählt man eine von drei Schwierigkeitsstufen; gesteuert wird mit dem Joystick.\n\nCode: Clifford Ramshaw",
+    "en": "A horizontally scrolling action game modelled on “Defender”: you fly over the landscape and shoot aliens. The aim is to deny the attackers the material they need to mutate.\n\nRequires an 8 KB memory expansion. Before starting you choose one of three skill levels; played with a joystick.\n\nCode: Clifford Ramshaw"
+  },
+  "images": {
+    "ss": "images/cb/cb1e1d74db809d13e06eb4a2116bafe2b8a70419.png",
+    "sstitle": "images/cb/cb12823f8d599a79834449a8f72c2ebba70f960f.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

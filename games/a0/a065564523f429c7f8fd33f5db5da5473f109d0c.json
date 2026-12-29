@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a065564523f429c7f8fd33f5db5da5473f109d0c",
+  "md5": "2aab4c384a6690853dbaff144352d98e",
+  "crc32": "294bd076",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "sout classics v16.d64"
+  ],
+  "title": "Sout Classics",
+  "year": "2026",
+  "publisher": "Victragic",
+  "developer": "Victragic",
+  "genres": [
+    "Sammlung"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Sammlung von zwölf Umsetzungen nach C16-Spielen von Shaun Southern. Im Menü stehen „Trailblazer“, „Kikstart“, „Bandits at Zero“, „Formula 1“, „Dizasterblaster“, „Tutti Frutti“, „Arthur Noid“, „P.O.D.“, „Dingbat“, „Jet-Brix“, „Laza“ und „Speed King“ zur Wahl, also Rennspiele, Shooter und Geschicklichkeitsspiele.\n\nDiskette für PAL-Geräte mit 16-KByte-Erweiterung, gesteuert mit dem Joystick. Die Restore-Taste führt zurück ins Menü.",
+  "texts": {
+    "de": "Eine Sammlung von zwölf Umsetzungen nach C16-Spielen von Shaun Southern. Im Menü stehen „Trailblazer“, „Kikstart“, „Bandits at Zero“, „Formula 1“, „Dizasterblaster“, „Tutti Frutti“, „Arthur Noid“, „P.O.D.“, „Dingbat“, „Jet-Brix“, „Laza“ und „Speed King“ zur Wahl, also Rennspiele, Shooter und Geschicklichkeitsspiele.\n\nDiskette für PAL-Geräte mit 16-KByte-Erweiterung, gesteuert mit dem Joystick. Die Restore-Taste führt zurück ins Menü.",
+    "en": "A collection of twelve conversions of C16 games by Shaun Southern. The menu offers “Trailblazer”, “Kikstart”, “Bandits at Zero”, “Formula 1”, “Dizasterblaster”, “Tutti Frutti”, “Arthur Noid”, “P.O.D.”, “Dingbat”, “Jet-Brix”, “Laza” and “Speed King”: racing games, shooters and games of skill.\n\nDisk for PAL machines with 16 KB expansion, played with a joystick. The Restore key returns to the menu."
+  },
+  "images": {
+    "ss": "images/f1/f1e65b1b1bdb1f8c4ed0b7c3c3cfc7721882acb6.png",
+    "sstitle": "images/72/72a413297cbc9ba20dc788cc7661abc04bf550b1.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

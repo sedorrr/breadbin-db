@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "ea525d2337cb70fe60a0d556c6145b38c29952a1",
+  "md5": "3cf67eb3a2c65775fc1b3abeaeb6bcae",
+  "crc32": "6622ef0c",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Fast Eddie (1982)(Sirius)[A000].crt"
+  ],
+  "title": "Fast Eddie",
+  "year": "1982",
+  "publisher": "Sirius Software",
+  "developer": "Kathy Bradley",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eddie läuft und klettert durch ein mehrstöckiges Gebäude und holt sich die Preise, die unter den Decken schweben. Dabei muss er den Sneakers ausweichen, die auf den Etagen Wache halten: Er kann sie überspringen, ihnen davonlaufen oder über eine Leiter entkommen. Nach neun Preisen erscheint ganz oben über dem Wächter High-Top ein Schlüssel, der zum nächsten Bildschirm führt. Acht Level zu je fünf Bildschirmen bringen immer mehr und breitere Sneakers.\n\nDas Modul läuft ohne Speichererweiterung und wird mit dem Joystick gespielt, der Feuerknopf lässt Eddie springen. Mit F5 wählt man den Anfangslevel. Den Entwurf des Spiels, das auch für das Atari 2600 erschien, machte Mark Turmell.\n\nCode: Kathy Bradley · Spielidee: Mark Turmell",
+  "texts": {
+    "de": "Eddie läuft und klettert durch ein mehrstöckiges Gebäude und holt sich die Preise, die unter den Decken schweben. Dabei muss er den Sneakers ausweichen, die auf den Etagen Wache halten: Er kann sie überspringen, ihnen davonlaufen oder über eine Leiter entkommen. Nach neun Preisen erscheint ganz oben über dem Wächter High-Top ein Schlüssel, der zum nächsten Bildschirm führt. Acht Level zu je fünf Bildschirmen bringen immer mehr und breitere Sneakers.\n\nDas Modul läuft ohne Speichererweiterung und wird mit dem Joystick gespielt, der Feuerknopf lässt Eddie springen. Mit F5 wählt man den Anfangslevel. Den Entwurf des Spiels, das auch für das Atari 2600 erschien, machte Mark Turmell.\n\nCode: Kathy Bradley · Spielidee: Mark Turmell",
+    "en": "Eddie runs and climbs through a multi-storey building, grabbing the prizes that float below the ceilings. He has to avoid the Sneakers guarding the floors: he can jump over them, outrun them or escape up or down a ladder. After nine prizes a key appears at the very top above the guard High-Top, and it leads to the next screen. Eight levels of five screens each bring more and wider Sneakers.\n\nThe cartridge runs without memory expansion and is played with the joystick, with the fire button making Eddie jump. F5 selects the starting level. The game, which was also released for the Atari 2600, was designed by Mark Turmell.\n\nCode: Kathy Bradley · Game design: Mark Turmell"
+  },
+  "images": {
+    "ss": "images/90/9084b585aeeda0706abfc2bff1b79b85823a2931.png",
+    "sstitle": "images/80/80bedad93c088f1f99f7818010926f42d21d28af.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

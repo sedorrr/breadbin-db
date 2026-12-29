@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8545bd63b36c9c41b98aafadc77aa9cf8e75f247",
+  "md5": "4446e17332c55109ecbe737e919421ce",
+  "crc32": "46c3c6ce",
+  "size": 1216028,
+  "format": "TAP",
+  "files": [
+    "Pharoah's Tomb (1983)(Anirog)[a][16k].tap"
+  ],
+  "title": "Pharoah's Tomb",
+  "year": "1982",
+  "publisher": "Anirog",
+  "developer": "D. R. Gamon",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Ein Abenteurer sucht in einer Pyramide die vier Teile des Pharaonenschlüssels, um in das magische Dreieck der Götter zu gelangen. Eidechsen, Fledermäuse und Spinnen fügen ihm Wunden zu, die sich summieren, und er muss rechtzeitig Früchte essen, um nicht zu verhungern. Daneben lauern Fallen wie Löcher, Treibsand und ein Burggraben.\n\nVC20 mit 16 KByte Speichererweiterung, Kassette. Gesteuert wird mit den Tasten P (hoch), Punkt (runter), L (links) und Semikolon (rechts). Nach der Anleitung lädt der Hauptteil nach; das Spiel nennt dafür 8 Minuten.\n\nCode: D. R. Gamon",
+  "texts": {
+    "de": "Ein Abenteurer sucht in einer Pyramide die vier Teile des Pharaonenschlüssels, um in das magische Dreieck der Götter zu gelangen. Eidechsen, Fledermäuse und Spinnen fügen ihm Wunden zu, die sich summieren, und er muss rechtzeitig Früchte essen, um nicht zu verhungern. Daneben lauern Fallen wie Löcher, Treibsand und ein Burggraben.\n\nVC20 mit 16 KByte Speichererweiterung, Kassette. Gesteuert wird mit den Tasten P (hoch), Punkt (runter), L (links) und Semikolon (rechts). Nach der Anleitung lädt der Hauptteil nach; das Spiel nennt dafür 8 Minuten.\n\nCode: D. R. Gamon",
+    "en": "An adventurer searches a pyramid for the four parts of the Pharaoh's key in order to enter the magical triangle of the gods. Lizards, bats and spiders inflict wounds that add up, and fruit has to be eaten in time to avoid starving. There are also traps such as holes, quicksand and a moat.\n\nCassette for the VIC-20 with 16 KB of expansion memory. Controlled with the P (up), full stop (down), L (left) and semicolon (right) keys. After the instructions the main part loads; the game quotes 8 minutes for this.\n\nCode: D. R. Gamon"
+  },
+  "images": {
+    "ss": "images/f5/f5c488e188aa4717d34592f200792e1a3d7b2d73.png",
+    "sstitle": "images/fa/fa4d581fb82d1a496b99b213d516496d8a59319d.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

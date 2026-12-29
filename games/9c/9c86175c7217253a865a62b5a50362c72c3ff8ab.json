@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9c86175c7217253a865a62b5a50362c72c3ff8ab",
+  "md5": "e9560f6b0ca37bd840a49ad40b02c341",
+  "crc32": "d551fb5e",
+  "size": 12346,
+  "format": "PRG",
+  "files": [
+    "Crypt, The (1984)(Argus Press)[16k].prg"
+  ],
+  "title": "The Crypt",
+  "year": "1984",
+  "publisher": "Argus Press Software",
+  "developer": "K. Bing Taylor",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textabenteuer in einem unheimlichen Haus, in dem unter anderem ein Sarg, ein Safe und eine Bibliothek warten. Welchen Auftrag man hat, wird zu Beginn nicht verraten – er zeigt sich unterwegs, und Kenner der passenden Filme ahnen ihn früher. Die Kräfte der Spielfigur schwinden mit der Zeit, Essen hilft, und getragen werden kann nur begrenzt viel Gewicht.\n\nVC20 mit 16 KByte Speichererweiterung. Die Befehle werden auf Englisch getippt, meist aus zwei Wörtern wie „go up“; „words“ zeigt den Wortschatz, „help“ gibt gelegentlich einen Hinweis.\n\nCode: K. Bing Taylor",
+  "texts": {
+    "de": "Textabenteuer in einem unheimlichen Haus, in dem unter anderem ein Sarg, ein Safe und eine Bibliothek warten. Welchen Auftrag man hat, wird zu Beginn nicht verraten – er zeigt sich unterwegs, und Kenner der passenden Filme ahnen ihn früher. Die Kräfte der Spielfigur schwinden mit der Zeit, Essen hilft, und getragen werden kann nur begrenzt viel Gewicht.\n\nVC20 mit 16 KByte Speichererweiterung. Die Befehle werden auf Englisch getippt, meist aus zwei Wörtern wie „go up“; „words“ zeigt den Wortschatz, „help“ gibt gelegentlich einen Hinweis.\n\nCode: K. Bing Taylor",
+    "en": "A text adventure in an eerie house where, among other things, a coffin, a safe and a library await. The mission is not revealed at the start – it becomes clear along the way, and those who have watched the right films will guess it sooner. The character's strength fades over time, food helps, and only a limited weight can be carried.\n\nVIC-20 with a 16 KB memory expansion. Commands are typed in English, usually two words such as “go up”; “words” lists the vocabulary and “help” occasionally gives a clue.\n\nCode: K. Bing Taylor"
+  },
+  "images": {
+    "ss": "images/f0/f0e5e1c01c50fc60a37844300b352a269450c0dc.png",
+    "sstitle": "images/4c/4ce6733f53224e787dfa91ba42ac86144d8b81b3.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

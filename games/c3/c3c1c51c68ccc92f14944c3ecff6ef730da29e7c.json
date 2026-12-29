@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "c3c1c51c68ccc92f14944c3ecff6ef730da29e7c",
+  "md5": "766b24c922b9d46ce4e9337a740fd6cf",
+  "crc32": "24c8615d",
+  "size": 2242,
+  "format": "PRG",
+  "files": [
+    "Lunar Blitz (2006)(Cosine).prg"
+  ],
+  "title": "Lunar Blitz",
+  "year": "2006",
+  "publisher": "Cosine",
+  "developer": "Jason Kelk",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Raumschiff muss auf einer alten Mondstadt notlanden, doch die Gebäude stehen im Weg. Bei jedem Überflug sinkt es ein Stück tiefer, während man Bomben abwirft und so eine Landebahn freiräumt. Weil meist nur eine Bombe je Überflug fällt, kommt es auf den richtigen Zeitpunkt an und darauf, die höchsten Bauten zuerst abzutragen. Ist alles eingeebnet, folgt die nächste Stadt.\n\nDas Spiel läuft ohne Speichererweiterung und ist für PAL-Geräte ausgelegt. Abgeworfen wird mit dem Feuerknopf oder der Leertaste. Vorbild ist das VC20-Spiel Blitz; Cosine veröffentlichte Lunar Blitz auch für den Plus/4 und den C64.\n\nCode: Jason Kelk · Grafik: Jason Kelk · Musik: Jason Kelk",
+  "texts": {
+    "de": "Ein Raumschiff muss auf einer alten Mondstadt notlanden, doch die Gebäude stehen im Weg. Bei jedem Überflug sinkt es ein Stück tiefer, während man Bomben abwirft und so eine Landebahn freiräumt. Weil meist nur eine Bombe je Überflug fällt, kommt es auf den richtigen Zeitpunkt an und darauf, die höchsten Bauten zuerst abzutragen. Ist alles eingeebnet, folgt die nächste Stadt.\n\nDas Spiel läuft ohne Speichererweiterung und ist für PAL-Geräte ausgelegt. Abgeworfen wird mit dem Feuerknopf oder der Leertaste. Vorbild ist das VC20-Spiel Blitz; Cosine veröffentlichte Lunar Blitz auch für den Plus/4 und den C64.\n\nCode: Jason Kelk · Grafik: Jason Kelk · Musik: Jason Kelk",
+    "en": "A spacecraft has to make an emergency landing on an old lunar city, but the buildings are in the way. It sinks a little lower with each pass while you drop bombs to clear a runway. As a rule only one bomb can be dropped per pass, so timing matters, as does taking down the tallest buildings first. Once everything has been levelled, the next city follows.\n\nThe game runs without a memory expansion and is designed for PAL machines. Bombs are released with the fire button or the space bar. It is modelled on the VIC-20 game Blitz; Cosine also released Lunar Blitz for the Plus/4 and the C64.\n\nCode: Jason Kelk · Graphics: Jason Kelk · Music: Jason Kelk"
+  },
+  "images": {
+    "ss": "images/c0/c03368c007718dd374f0b4d2b8c400e5758cfc54.png",
+    "sstitle": "images/25/25e070aff8fead1397e69a7b3c9fab0bb514f659.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

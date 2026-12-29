@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c65f70fb0fd407c2e96f618b069ca9c5fb46886b",
+  "md5": "5d67f7d9be1850c8ab208e0a1b4f823b",
+  "crc32": "741c970b",
+  "size": 12273,
+  "format": "PRG",
+  "files": [
+    "Mystery Of Silver Mountain, The (1984)(Usborne Publishing)[24k].prg"
+  ],
+  "title": "The Mystery of Silver Mountain",
+  "year": "1984",
+  "publisher": "Usborne Publishing",
+  "developer": "Chris Oxlade, Judy Tatchell",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Das Volk der Sylvani wird vom Tyrannen Ogban und seinen Grarg-Soldaten unterdrückt, die den Stein des Schicksals an sich gebracht haben. In diesem Textadventure zieht man durch das Land am Silberberg, sucht die versteckten magischen Gegenstände und versucht, Ogbans Herrschaft zu beenden. Frühere Suchende, darunter Prinz Kylar, sind daran gescheitert.\n\nDas Programm stammt als Listing zum Abtippen aus dem gleichnamigen Buch, dessen Bilder Hinweise enthalten. Auf dem VC20 braucht es eine Speichererweiterung von 24 KByte. Befehle werden in Englisch eingetippt, ein gespeicherter Spielstand lässt sich beim Start fortsetzen.",
+  "texts": {
+    "de": "Das Volk der Sylvani wird vom Tyrannen Ogban und seinen Grarg-Soldaten unterdrückt, die den Stein des Schicksals an sich gebracht haben. In diesem Textadventure zieht man durch das Land am Silberberg, sucht die versteckten magischen Gegenstände und versucht, Ogbans Herrschaft zu beenden. Frühere Suchende, darunter Prinz Kylar, sind daran gescheitert.\n\nDas Programm stammt als Listing zum Abtippen aus dem gleichnamigen Buch, dessen Bilder Hinweise enthalten. Auf dem VC20 braucht es eine Speichererweiterung von 24 KByte. Befehle werden in Englisch eingetippt, ein gespeicherter Spielstand lässt sich beim Start fortsetzen.",
+    "en": "The Sylvani people are oppressed by the tyrant Ogban and his Grarg soldiers, who hold the Stone of Destiny. In this text adventure you travel the land around Silver Mountain, search for hidden magic objects and try to end Ogban's rule. Earlier seekers, among them Prince Kylar, have failed.\n\nThe program is a type-in listing from the book of the same name, whose pictures contain clues. On the VIC-20 it needs a 24 KB memory expansion. Commands are typed in English, and a saved game can be continued from the opening menu."
+  },
+  "images": {
+    "ss": "images/bd/bd98b27e56a985c4aa9acafb11182c5e631b24d5.png",
+    "sstitle": "images/09/09dcaed873dbff6da5f97e760a91ad0d64a9d78c.png"
+  },
+  "platform": "vc20",
+  "model": "24k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

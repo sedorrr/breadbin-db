@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3761bb1d3292f8c57b0da597ec8861da347025a2",
+  "md5": "68452e9f2eb6ab2b385db82b80c13d9b",
+  "crc32": "5f717b0f",
+  "size": 455929,
+  "format": "TAP",
+  "files": [
+    "Earthquake (1983)(Mogul)[8k].tap"
+  ],
+  "title": "Earthquake",
+  "year": "1983",
+  "publisher": "Aardvark",
+  "developer": "Bob Anderson, Rodger Olsen",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textabenteuer in einem Einkaufszentrum, das gerade von einem Erdbeben getroffen wurde. Um selbst hinauszukommen, muss man zuerst andere Verschüttete und Verletzte retten, die sich dann anschließen und beim Aufrichten eines umgestürzten Lastwagens helfen. Gleichzeitig füllt sich das Gebäude mit giftigem Gas. Aardvark beschrieb es als Abenteuer für Kinder.\n\nVC20 mit 8-KByte-Erweiterung, in BASIC geschrieben, Bedienung über englische Textbefehle. Das Programm von Aardvark wurde auch von Mogul vertrieben.\n\nCode: Bob Anderson, Rodger Olsen",
+  "texts": {
+    "de": "Textabenteuer in einem Einkaufszentrum, das gerade von einem Erdbeben getroffen wurde. Um selbst hinauszukommen, muss man zuerst andere Verschüttete und Verletzte retten, die sich dann anschließen und beim Aufrichten eines umgestürzten Lastwagens helfen. Gleichzeitig füllt sich das Gebäude mit giftigem Gas. Aardvark beschrieb es als Abenteuer für Kinder.\n\nVC20 mit 8-KByte-Erweiterung, in BASIC geschrieben, Bedienung über englische Textbefehle. Das Programm von Aardvark wurde auch von Mogul vertrieben.\n\nCode: Bob Anderson, Rodger Olsen",
+    "en": "A text adventure set in a shopping centre that has just been hit by an earthquake. To get out yourself you first have to rescue others who are trapped or injured; they then join you and help to set an overturned truck upright. Meanwhile the building is filling with deadly gas. Aardvark described it as an adventure for children.\n\nVIC-20 with 8 KB expansion, written in BASIC, controlled with English text commands. Aardvark's program was also distributed by Mogul.\n\nCode: Bob Anderson, Rodger Olsen"
+  },
+  "images": {
+    "ss": "images/13/137c7260a8e15daa59466dc8a8445ba83a948dbb.png",
+    "sstitle": "images/c4/c439dc8c84b27b37312245dec92e93be49f412cd.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

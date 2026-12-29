@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "601462c82a6e0cc86f3c7ebefb2aa6d198b7626c",
+  "md5": "443118ebd550dc4d70afe82e0b32fd90",
+  "crc32": "26f9090c",
+  "size": 243777,
+  "format": "TAP",
+  "files": [
+    "Sub Hunt (1984)(Mastertronic)[a].tap"
+  ],
+  "title": "Sub Hunt",
+  "year": "1984",
+  "publisher": "Mastertronic",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem kleinen U-Boot taucht man durch ein Meer voller gefährlicher Fische und feindlicher Boote, die man mit Torpedos abschießt, aber nicht rammen darf. Nebenbei sind Taucher zu retten: Hat man sechs an Bord genommen und bringt sie an die Oberfläche, bevor der Sauerstoff ausgeht, beginnt die nächste Stufe.\n\nVC20 ohne Speichererweiterung, Kassette. Der Joystick bewegt das Boot in vier Richtungen, der Feuerknopf schießt Torpedos.",
+  "texts": {
+    "de": "Mit einem kleinen U-Boot taucht man durch ein Meer voller gefährlicher Fische und feindlicher Boote, die man mit Torpedos abschießt, aber nicht rammen darf. Nebenbei sind Taucher zu retten: Hat man sechs an Bord genommen und bringt sie an die Oberfläche, bevor der Sauerstoff ausgeht, beginnt die nächste Stufe.\n\nVC20 ohne Speichererweiterung, Kassette. Der Joystick bewegt das Boot in vier Richtungen, der Feuerknopf schießt Torpedos.",
+    "en": "The player takes a small submarine through a sea full of dangerous fish and enemy subs, which can be torpedoed but must not be rammed. There are also divers to rescue: pick up six and take them to the surface before the oxygen runs out to reach the next level.\n\nFor the unexpanded VIC-20, on cassette. The joystick moves the sub in four directions and the fire button launches torpedoes."
+  },
+  "images": {
+    "ss": "images/1e/1eeaf02822266e513e0acff42bcaf51d48344815.png",
+    "sstitle": "images/1e/1eeaf02822266e513e0acff42bcaf51d48344815.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

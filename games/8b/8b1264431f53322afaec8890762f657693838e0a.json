@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8b1264431f53322afaec8890762f657693838e0a",
+  "md5": "fea286d0e2da2874ceb1f59e0fd6c596",
+  "crc32": "05bbe42e",
+  "size": 799628,
+  "format": "TAP",
+  "files": [
+    "Curse of the Werewolf, The (1983)(Terminal)[16k].tap"
+  ],
+  "title": "The Curse of the Werewolf",
+  "year": "1983",
+  "publisher": "Terminal Software",
+  "developer": "C. Robinson",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Das Dorf Kallowstein wird von einem Werwolf heimgesucht. Der Spieler muss durch den Wald und über den Fluss in das Schloss gelangen, das Untier aufspüren und töten und anschließend ein Mädchen retten. Auf dem Weg warten Gegner wie Kobold und Zombie, außerdem Geister, Gegenstände und Zaubersprüche.\n\nVC20 mit 16-KByte-Speichererweiterung, Kassette, Steuerung über die Tastatur. Eingegeben werden englische Befehle aus zwei Wörtern, „HELP“ zeigt die Anleitung; Punktestand und Verfassung der Spielfigur werden mitgeführt.\n\nCode: C. Robinson",
+  "texts": {
+    "de": "Das Dorf Kallowstein wird von einem Werwolf heimgesucht. Der Spieler muss durch den Wald und über den Fluss in das Schloss gelangen, das Untier aufspüren und töten und anschließend ein Mädchen retten. Auf dem Weg warten Gegner wie Kobold und Zombie, außerdem Geister, Gegenstände und Zaubersprüche.\n\nVC20 mit 16-KByte-Speichererweiterung, Kassette, Steuerung über die Tastatur. Eingegeben werden englische Befehle aus zwei Wörtern, „HELP“ zeigt die Anleitung; Punktestand und Verfassung der Spielfigur werden mitgeführt.\n\nCode: C. Robinson",
+    "en": "The village of Kallowstein is plagued by a werewolf. The player has to get through the forest and across the river into the castle, track down the beast and kill it, and then rescue a girl. Along the way there are foes such as a goblin and a zombie, as well as ghosts, objects and spells.\n\nVIC-20 with 16 KB memory expansion, cassette, played with the keyboard. Commands are two English words, “HELP” shows the instructions; the game keeps track of the score and the character's constitution.\n\nCode: C. Robinson"
+  },
+  "images": {
+    "ss": "images/e1/e1f391b5320bf90f70752d31884b70f8dc4fbb60.png",
+    "sstitle": "images/4a/4a7cc5ab0445e2392788cfbb8720c83d0ecdaed6.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

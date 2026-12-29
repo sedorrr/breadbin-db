@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "cc5406571063dd2b5dd2778dfce8646b68308b17",
+  "md5": "c81d800c7a4e963b3bb3f304a05519b0",
+  "crc32": "2d79fa3e",
+  "size": 350369,
+  "format": "TAP",
+  "files": [
+    "Master Wits (1981)(Audiogenic).tap"
+  ],
+  "title": "Master Wits",
+  "year": "1981",
+  "publisher": "Audiogenic",
+  "developer": "Mark Finkelstein",
+  "genres": [
+    "Denkspiel",
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Knobelspiel nach Art von Mastermind: Der Computer legt eine geheime Reihe aus vier Farbblöcken fest, ausgewählt aus sechs Farben, die sich wiederholen dürfen. Nach jedem Versuch zeigen schwarze Pfeile, wie viele Farben an der richtigen Stelle stehen, und weiße, wie viele zwar vorkommen, aber falsch liegen. Vier schwarze Pfeile bedeuten den Sieg.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, mit englischer Anleitung im Programm. Die Farben gibt man mit den Tasten 1 bis 6 ein, DEL löscht, RETURN bestätigt.\n\nCode: Mark Finkelstein",
+  "texts": {
+    "de": "Knobelspiel nach Art von Mastermind: Der Computer legt eine geheime Reihe aus vier Farbblöcken fest, ausgewählt aus sechs Farben, die sich wiederholen dürfen. Nach jedem Versuch zeigen schwarze Pfeile, wie viele Farben an der richtigen Stelle stehen, und weiße, wie viele zwar vorkommen, aber falsch liegen. Vier schwarze Pfeile bedeuten den Sieg.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, mit englischer Anleitung im Programm. Die Farben gibt man mit den Tasten 1 bis 6 ein, DEL löscht, RETURN bestätigt.\n\nCode: Mark Finkelstein",
+    "en": "A logic game in the style of Mastermind: the computer sets a secret row of four coloured blocks chosen from six colours, which may be repeated. After each guess, black arrows show how many colours are in the right position, and white ones how many occur but are in the wrong place. Four black arrows mean victory.\n\nCassette game for the unexpanded VIC-20, with instructions in English inside the program. Colours are entered with keys 1 to 6, DEL deletes and RETURN confirms.\n\nCode: Mark Finkelstein"
+  },
+  "images": {
+    "ss": "images/c2/c28cb94fc5c3b6d95ead898e1dc3dc42cca7dd83.png",
+    "sstitle": "images/b9/b99f9deab7eafabca624c18c19b962ae4c12df2f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

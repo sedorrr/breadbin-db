@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "7dd21ad31e85886dea4414b9ef91f62c775de5bc",
+  "md5": "2ea8eb8ee0646332c08f6907eb9d86b8",
+  "crc32": "d9579f2f",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "In The Chips (1983)(Creative)(NTSC)[6000][multipart].crt"
+  ],
+  "title": "In the Chips",
+  "year": "1983",
+  "publisher": "Creative Software",
+  "developer": "Gene Genoar",
+  "genres": [
+    "Simulation",
+    "Strategie"
+  ],
+  "players": "1-2",
+  "synopsis": "Zwei Softwarefirmen im Silicon Valley kämpfen um denselben Markt. Jede beginnt mit 100.000 Dollar und entscheidet Quartal für Quartal über Entwicklung, Produktion, Preise und Werbung. Es gewinnt, wer den Markt am besten einschätzt und den höchsten Gewinn erzielt. Der Gegner ist ein zweiter Spieler oder der Computer; einstellbar sind außerdem die Zahl der Quartale und ein Monopol-Modus.\n\nDas Spiel erschien als 16-KByte-Steckmodul und läuft ohne Speichererweiterung auf dem NTSC-VC20. Gesteuert wird mit dem Joystick. Creative Software führte den Titel als Lernprogramm.\n\nCode: Gene Genoar",
+  "texts": {
+    "de": "Zwei Softwarefirmen im Silicon Valley kämpfen um denselben Markt. Jede beginnt mit 100.000 Dollar und entscheidet Quartal für Quartal über Entwicklung, Produktion, Preise und Werbung. Es gewinnt, wer den Markt am besten einschätzt und den höchsten Gewinn erzielt. Der Gegner ist ein zweiter Spieler oder der Computer; einstellbar sind außerdem die Zahl der Quartale und ein Monopol-Modus.\n\nDas Spiel erschien als 16-KByte-Steckmodul und läuft ohne Speichererweiterung auf dem NTSC-VC20. Gesteuert wird mit dem Joystick. Creative Software führte den Titel als Lernprogramm.\n\nCode: Gene Genoar",
+    "en": "Two software companies in Silicon Valley compete for the same market. Each starts with $100,000 and decides on development, production, prices and advertising quarter by quarter. The winner is whoever reads the market best and makes the largest profit. The opponent is either a second player or the computer; the number of quarters and a monopoly mode can also be set.\n\nThe game was released on a 16 KB cartridge and runs on the NTSC VIC-20 without a memory expansion. It is controlled with the joystick. Creative Software marketed the title as an educational program.\n\nCode: Gene Genoar"
+  },
+  "images": {
+    "ss": "images/e3/e3d1fa023c0e4f9b9a989923717aebd60f7cad5f.png",
+    "sstitle": "images/3a/3a69995759c235c104fff399782cf23510943394.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

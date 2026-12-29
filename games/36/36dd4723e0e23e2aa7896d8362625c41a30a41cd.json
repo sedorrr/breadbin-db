@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "36dd4723e0e23e2aa7896d8362625c41a30a41cd",
+  "md5": "c0a9709b97a1fdadbc0d73d613e9e1c9",
+  "crc32": "85bbd543",
+  "size": 5315,
+  "format": "PRG",
+  "files": [
+    "Aztec Challenge (1982)(Cosmi)[8k].prg"
+  ],
+  "title": "Aztec Challenge",
+  "year": "1982",
+  "publisher": "Cosmi",
+  "developer": "Robert T. Bonifacio",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Die Spielfigur läuft von selbst durch eine Aztekenanlage voller Hindernisse und Fallen; der Spieler bestimmt, wann und wie hoch sie springt. Drei Sprunghöhen stehen zur Wahl. Nach fünf Abschnitten (Grounds, Rocks, Gold, Stakes und Fire Caves) beginnt die Folge in höherem Tempo von vorn.\n\nFür den VC20 mit 8 KByte Speichererweiterung, gesteuert mit dem Joystick. Mit F1 wird neu begonnen, mit F3 fortgesetzt. Die Vorlage ist das Atari-Spiel von Robert Tegel Bonifacio; die VC20-Umsetzung scrollt in ganzen Zeichen. Das gleichnamige C64-Spiel von Cosmi ist ein anderes Programm.\n\nCode: Robert T. Bonifacio",
+  "texts": {
+    "de": "Die Spielfigur läuft von selbst durch eine Aztekenanlage voller Hindernisse und Fallen; der Spieler bestimmt, wann und wie hoch sie springt. Drei Sprunghöhen stehen zur Wahl. Nach fünf Abschnitten (Grounds, Rocks, Gold, Stakes und Fire Caves) beginnt die Folge in höherem Tempo von vorn.\n\nFür den VC20 mit 8 KByte Speichererweiterung, gesteuert mit dem Joystick. Mit F1 wird neu begonnen, mit F3 fortgesetzt. Die Vorlage ist das Atari-Spiel von Robert Tegel Bonifacio; die VC20-Umsetzung scrollt in ganzen Zeichen. Das gleichnamige C64-Spiel von Cosmi ist ein anderes Programm.\n\nCode: Robert T. Bonifacio",
+    "en": "The character runs on its own through an Aztec site full of obstacles and traps; the player decides when and how high it jumps. There are three jump heights. After five stages (Grounds, Rocks, Gold, Stakes and Fire Caves) the sequence starts over at a faster pace.\n\nFor the VIC-20 with an 8 KB memory expansion, played with a joystick. F1 restarts, F3 continues. It is based on the Atari game by Robert Tegel Bonifacio; the VIC-20 conversion scrolls in whole characters. Cosmi's C64 game of the same name is a different program.\n\nCode: Robert T. Bonifacio"
+  },
+  "images": {
+    "ss": "images/d9/d9464f3d8ff7f8dd705161deca3c93e582e942e3.png",
+    "sstitle": "images/aa/aad642feafc5cdb2312982800a555990b2c34dc2.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

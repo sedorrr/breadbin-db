@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "456a26c12e8e7c3f02a933a1f3780b525dc0923c",
+  "md5": "8167a33dfacaa081b035538dd51b31e3",
+  "crc32": "1c9b20a7",
+  "size": 1851,
+  "format": "PRG",
+  "files": [
+    "Bounce Out (1981)(Creative).prg"
+  ],
+  "title": "Bounce Out",
+  "year": "1981",
+  "publisher": "Creative Software",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel im Stil von Breakout: Mit einem Schläger am unteren Rand hält man den Ball im Feld und räumt damit die Mauersteine darüber ab. Die Zahl der verbleibenden Bälle und der Punktestand werden angezeigt. Vor dem Start wählt man zwischen zwei Schlägerbreiten.\n\nFür den VC20 ohne Speichererweiterung. Der Schläger wird mit dem Joystick bewegt, ersatzweise mit den Tasten F (links) und J (rechts). Creative Software brachte das Spiel auf einer Kassette zusammen mit „VIC Trap“ und einem U-Boot-Spiel heraus.",
+  "texts": {
+    "de": "Ein Spiel im Stil von Breakout: Mit einem Schläger am unteren Rand hält man den Ball im Feld und räumt damit die Mauersteine darüber ab. Die Zahl der verbleibenden Bälle und der Punktestand werden angezeigt. Vor dem Start wählt man zwischen zwei Schlägerbreiten.\n\nFür den VC20 ohne Speichererweiterung. Der Schläger wird mit dem Joystick bewegt, ersatzweise mit den Tasten F (links) und J (rechts). Creative Software brachte das Spiel auf einer Kassette zusammen mit „VIC Trap“ und einem U-Boot-Spiel heraus.",
+    "en": "A Breakout-style game: a paddle at the bottom keeps the ball in play and uses it to clear the bricks above. The number of balls left and the score are shown. Before the start the player picks one of two paddle widths.\n\nFor the unexpanded VIC-20. The paddle is moved with a joystick, or alternatively with the F (left) and J (right) keys. Creative Software released the game on one cassette together with „VIC Trap“ and a submarine game."
+  },
+  "images": {
+    "ss": "images/6a/6a455620028d64d912745f347eeaf2264807872e.png",
+    "sstitle": "images/cf/cf91df91be391513df867ede5ffd687680c06065.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

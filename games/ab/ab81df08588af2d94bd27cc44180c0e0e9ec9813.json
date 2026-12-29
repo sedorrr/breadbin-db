@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "ab81df08588af2d94bd27cc44180c0e0e9ec9813",
+  "md5": "460e629d8ed438908c272726f8661f3e",
+  "crc32": "e4016a89",
+  "size": 3070,
+  "format": "PRG",
+  "files": [
+    "VARGOL.PRG"
+  ],
+  "title": "The Last Beer of Vargol",
+  "year": "2026",
+  "publisher": "nanoflite",
+  "developer": "nanoflite",
+  "genres": [
+    "Strategie",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Eine rundenweise Verfolgungsjagd in einer dunklen Abtei. Ein Pilger sucht auf drei Etagen je drei Seiten eines Rezepts, holt dann den Schlüssel und steigt die Treppe hinab, bis er im Keller das letzte Bier findet. Mit jedem Schritt sind auch die beiden Mönche an der Reihe. Zu sehen ist nur die nahe Umgebung; ein Blitz erhellt kurz die ganze Etage.\n\nProgramm für den VC20 ohne Speichererweiterung, läuft in PAL und NTSC. Gesteuert wird mit W, A, S, D, den Cursortasten oder dem Joystick; Leertaste oder Feuer wartet eine Runde ab, R beginnt neu. Das Spiel verwendet Lichtblitze.",
+  "texts": {
+    "de": "Eine rundenweise Verfolgungsjagd in einer dunklen Abtei. Ein Pilger sucht auf drei Etagen je drei Seiten eines Rezepts, holt dann den Schlüssel und steigt die Treppe hinab, bis er im Keller das letzte Bier findet. Mit jedem Schritt sind auch die beiden Mönche an der Reihe. Zu sehen ist nur die nahe Umgebung; ein Blitz erhellt kurz die ganze Etage.\n\nProgramm für den VC20 ohne Speichererweiterung, läuft in PAL und NTSC. Gesteuert wird mit W, A, S, D, den Cursortasten oder dem Joystick; Leertaste oder Feuer wartet eine Runde ab, R beginnt neu. Das Spiel verwendet Lichtblitze.",
+    "en": "A turn-based chase through a dark abbey. On each of three floors a pilgrim looks for three pages of a recipe, then takes the key and goes down the stairs until he finds the last beer in the cellar. Every step also gives the two monks a turn. Only the immediate surroundings are visible; a flash of lightning briefly shows the whole floor.\n\nProgram for the unexpanded VIC-20, runs on PAL and NTSC machines. Played with W, A, S, D, the cursor keys or a joystick; space or fire waits one turn and R starts again. The game uses flashing lights."
+  },
+  "images": {
+    "ss": "images/86/86e86e61802eb006e5fcf46b5e7e38f59a82cf94.png",
+    "sstitle": "images/0e/0ec39b3c247c5a8144b8df7cb475733e8971d3c2.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

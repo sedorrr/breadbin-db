@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "82a1bcf58503a6ae85aa0f506c27d610d6ab4d19",
+  "md5": "6450a0f5a97ee592926817507e9d28be",
+  "crc32": "562c6b8e",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Type Attack (1982)(Sirius)(NTSC)[A000].crt"
+  ],
+  "title": "Type Attack",
+  "year": "1982",
+  "publisher": "Sirius Software",
+  "developer": "Ernie Brock, Jim Hauser",
+  "genres": [
+    "Lernspiel",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein Tipptrainer in Form eines Schießspiels. In der ersten Hälfte jeder Lektion rücken Spalten aus Buchstaben von oben an; die passende Taste schießt das jeweils unterste Zeichen ab, Fehlgriffe kosten Energie. Danach ziehen ganze Wörter über den Bildschirm, die vollständig getippt und mit der Leertaste abgeschossen werden. Ein Balken am Rand zeigt die Anschläge als Wörter pro Minute.\n\nModul für den VC20 ohne Speichererweiterung, ausgelegt auf NTSC. Im Menü lassen sich die Geschwindigkeit von 1 bis 99 und eine von 15 Lektionen wählen, außerdem kann man eigene Lektionen anlegen. Gespielt wird mit der Tastatur; RUN/STOP bricht ab.",
+  "texts": {
+    "de": "Ein Tipptrainer in Form eines Schießspiels. In der ersten Hälfte jeder Lektion rücken Spalten aus Buchstaben von oben an; die passende Taste schießt das jeweils unterste Zeichen ab, Fehlgriffe kosten Energie. Danach ziehen ganze Wörter über den Bildschirm, die vollständig getippt und mit der Leertaste abgeschossen werden. Ein Balken am Rand zeigt die Anschläge als Wörter pro Minute.\n\nModul für den VC20 ohne Speichererweiterung, ausgelegt auf NTSC. Im Menü lassen sich die Geschwindigkeit von 1 bis 99 und eine von 15 Lektionen wählen, außerdem kann man eigene Lektionen anlegen. Gespielt wird mit der Tastatur; RUN/STOP bricht ab.",
+    "en": "A typing tutor in the form of a shooting game. In the first half of each lesson columns of letters advance from the top; the matching key shoots the lowest character, and wrong keys cost energy. After that whole words cross the screen, which have to be typed in full and fired at with the space bar. A bar at the edge shows the typing speed in words per minute.\n\nCartridge for the unexpanded VIC-20, designed for NTSC. The menu offers speeds from 1 to 99 and a choice of 15 lessons, and players can create lessons of their own. Played on the keyboard; RUN/STOP quits."
+  },
+  "images": {
+    "ss": "images/33/333fd7c1f69b31c06ea80ab14cc266a74f6d5306.png",
+    "sstitle": "images/85/85dd7b65e0da11890e602a7d9cf940a8fbe5db9f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

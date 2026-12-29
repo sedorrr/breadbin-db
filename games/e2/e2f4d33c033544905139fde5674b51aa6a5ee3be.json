@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e2f4d33c033544905139fde5674b51aa6a5ee3be",
+  "md5": "7e8bdff87d34be64ee8fdc061b3887b7",
+  "crc32": "911740cc",
+  "size": 3062,
+  "format": "PRG",
+  "files": [
+    "Computer Adventure (1982)(Rabbit).prg"
+  ],
+  "title": "Computer Adventure",
+  "year": "1982",
+  "publisher": "Victory Software",
+  "developer": "Bruce Robinson",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Das Abenteuer spielt den Weg zum ersten eigenen Heimcomputer nach: Man braucht Geld, einen funktionierenden Fernseher, einen Computer und ein Programm, das schließlich laufen soll. Unterwegs drohen Verhaftung wegen Ladendiebstahls und ein gebrochenes Bein.\n\nTextabenteuer für den VC20 ohne Speichererweiterung; die Befehle werden auf Englisch über die Tastatur eingegeben. Victory Software bot es in einer Sammlung mit drei Abenteuern an; auch Rabbit Software soll es in Großbritannien veröffentlicht haben.\n\nCode: Bruce Robinson",
+  "texts": {
+    "de": "Das Abenteuer spielt den Weg zum ersten eigenen Heimcomputer nach: Man braucht Geld, einen funktionierenden Fernseher, einen Computer und ein Programm, das schließlich laufen soll. Unterwegs drohen Verhaftung wegen Ladendiebstahls und ein gebrochenes Bein.\n\nTextabenteuer für den VC20 ohne Speichererweiterung; die Befehle werden auf Englisch über die Tastatur eingegeben. Victory Software bot es in einer Sammlung mit drei Abenteuern an; auch Rabbit Software soll es in Großbritannien veröffentlicht haben.\n\nCode: Bruce Robinson",
+    "en": "The adventure re-enacts getting your first home computer: you need money, a working TV set, a computer and a program that has to run in the end. Along the way there is the risk of being arrested for shoplifting or breaking a leg.\n\nText adventure for the unexpanded VIC-20; commands are typed in English on the keyboard. Victory Software offered it in a pack of three adventures; Rabbit Software is also said to have released it in the United Kingdom.\n\nCode: Bruce Robinson"
+  },
+  "images": {
+    "ss": "images/41/41c568faef1e5c50670165b2c556d662a63a87b8.png",
+    "sstitle": "images/3b/3b2f1208da980ea1e412b550019177a4ea43de44.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

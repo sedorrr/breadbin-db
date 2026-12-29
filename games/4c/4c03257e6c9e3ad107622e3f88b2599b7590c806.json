@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "4c03257e6c9e3ad107622e3f88b2599b7590c806",
+  "md5": "fcab4bf335c960b034740887be7e91c0",
+  "crc32": "9cb72b12",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "elite sunlit.d64"
+  ],
+  "title": "Elite Sunlit",
+  "year": "2026",
+  "publisher": "Victragic",
+  "developer": "Victragic",
+  "genres": [
+    "Simulation",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Weltraumspiels von Ian Bell und David Braben nach der BBC-Micro-Kassettenfassung von 1984. Der Spieler handelt zwischen Planetensystemen mit Waren, rüstet sein Schiff aus und wehrt Piraten ab. In dieser Fassung sind Schiffe und Planeten ausgefüllt gezeichnet und werden von der Sonne des jeweiligen Systems beleuchtet. Auf der Diskette liegen außerdem zwei Fassungen mit Drahtgittergrafik. Spielstände werden auf Diskette gespeichert.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung.",
+  "texts": {
+    "de": "Eine Umsetzung des Weltraumspiels von Ian Bell und David Braben nach der BBC-Micro-Kassettenfassung von 1984. Der Spieler handelt zwischen Planetensystemen mit Waren, rüstet sein Schiff aus und wehrt Piraten ab. In dieser Fassung sind Schiffe und Planeten ausgefüllt gezeichnet und werden von der Sonne des jeweiligen Systems beleuchtet. Auf der Diskette liegen außerdem zwei Fassungen mit Drahtgittergrafik. Spielstände werden auf Diskette gespeichert.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung.",
+    "en": "A conversion of the space game by Ian Bell and David Braben, based on the 1984 BBC Micro cassette version. The player trades goods between planetary systems, equips the ship and fights off pirates. In this version ships and planets are drawn solid and lit by the sun of the system. The disk also holds two versions with wire-frame graphics. Games are saved to disk.\n\nDisk for the VIC-20 with 35 KB expansion."
+  },
+  "images": {
+    "ss": "images/30/3024d64e47f4b38b714b3f80274dae652d44fd2d.png",
+    "sstitle": "images/f2/f27fd91ccc996108767d43a67193b1b8830aa060.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

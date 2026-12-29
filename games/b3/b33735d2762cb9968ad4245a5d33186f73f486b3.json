@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "b33735d2762cb9968ad4245a5d33186f73f486b3",
+  "md5": "857246f97ba757a91a23e4a11878d2bf",
+  "crc32": "f956c5d6",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Computer War (1983)(Thorn EMI)(NTSC-PAL)[a][A000].crt"
+  ],
+  "title": "Computer War",
+  "year": "1983",
+  "publisher": "Thorn EMI",
+  "developer": "Trevor Brice",
+  "genres": [
+    "Strategie",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Angelehnt an den Film „WarGames“: Jemand hat im Computer der US-Luftverteidigung ein Atomkriegsprogramm gestartet, und auf der Karte der USA tauchen Raketen auf. Mit einem Cursor fängt man die Leuchtpunkte ab und schießt die Raketen anschließend in einer Nahansicht über einer Berglandschaft ab. Danach folgt ein Musterrätsel, bei dem ein kleines Feld einem Ausschnitt des großen entsprechen muss, um den Code einer Raketenbasis zu knacken. Fehlschläge senken die DEFCON-Stufe; bei DEFCON 1 bricht der Krieg aus.\n\nAls Modul (THC 22006, 8 KByte) für PAL und NTSC erschienen, das ohne Speichererweiterung läuft; daneben gibt es eine Programmfassung zum Laden, die 8 KByte Erweiterung braucht. Gesteuert wird mit dem Joystick, F1 startet das Spiel. Später wurde es auch unter dem Thorn-EMI-Label Creative Sparks geführt. Fassungen gab es außerdem für Atari-Computer und den TI-99/4A.\n\nCode: Trevor Brice",
+  "texts": {
+    "de": "Angelehnt an den Film „WarGames“: Jemand hat im Computer der US-Luftverteidigung ein Atomkriegsprogramm gestartet, und auf der Karte der USA tauchen Raketen auf. Mit einem Cursor fängt man die Leuchtpunkte ab und schießt die Raketen anschließend in einer Nahansicht über einer Berglandschaft ab. Danach folgt ein Musterrätsel, bei dem ein kleines Feld einem Ausschnitt des großen entsprechen muss, um den Code einer Raketenbasis zu knacken. Fehlschläge senken die DEFCON-Stufe; bei DEFCON 1 bricht der Krieg aus.\n\nAls Modul (THC 22006, 8 KByte) für PAL und NTSC erschienen, das ohne Speichererweiterung läuft; daneben gibt es eine Programmfassung zum Laden, die 8 KByte Erweiterung braucht. Gesteuert wird mit dem Joystick, F1 startet das Spiel. Später wurde es auch unter dem Thorn-EMI-Label Creative Sparks geführt. Fassungen gab es außerdem für Atari-Computer und den TI-99/4A.\n\nCode: Trevor Brice",
+    "en": "Modelled on the film “WarGames”: someone has started a nuclear war program in the computer of the US air defence, and missiles begin to appear on a map of the USA. The player intercepts the blips with a cursor and then shoots the missiles down in a close-up view above a mountain landscape. A pattern puzzle follows, in which a small panel has to match part of the large one to crack the code of a missile base. Failures lower the DEFCON level, and at DEFCON 1 war breaks out.\n\nReleased on cartridge (THC 22006, 8 KB) for PAL and NTSC, running without a memory expansion; there is also a loadable program version that needs an 8 KB expansion. It is played with the joystick, and F1 starts the game. It was later also listed under Thorn EMI's Creative Sparks label. Other versions were made for Atari computers and the TI-99/4A.\n\nCode: Trevor Brice"
+  },
+  "images": {
+    "ss": "images/c8/c8289c01d3efe599ebbd8323834a1a765df92ed1.png",
+    "sstitle": "images/42/42ffd6fee655e8a265f7f0c366dadee2e23fa6a7.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

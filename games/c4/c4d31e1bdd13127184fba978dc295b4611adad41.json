@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c4d31e1bdd13127184fba978dc295b4611adad41",
+  "md5": "3ae320a93ad1f18c65e156d4eab22853",
+  "crc32": "bc7408e1",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Tooth Invaders (1983)(Commodore)(NTSC)[A000].crt"
+  ],
+  "title": "Tooth Invaders",
+  "year": "1983",
+  "publisher": "Commodore",
+  "genres": [
+    "Action",
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Als „Plaqueman“ putzt man acht Zähne, die der Zahnbelag-Keim D.K. laufend neu verschmutzt. Für die Zahnflächen dient die Bürste, für die Zwischenräume die Zahnseide. Ist ein Zahn ganz sauber, darf man D.K. zehn Sekunden lang für Bonuspunkte jagen; sonst kostet jede Berührung ein Leben. Verfallen vier Zähne, ist das Spiel zu Ende.\n\nSteckmodul (VIC-1938, 8 KByte) für den VC20 ohne Speichererweiterung, NTSC. Der Joystick bewegt die Figur, der Feuerknopf wechselt zwischen Bürste und Zahnseide. Auf dem Titelbild wählt man eine von neun Schwierigkeitsstufen, dazu kommt eine „Super Skill“-Stufe. Laut Anleitung wurde das Spiel vom amerikanischen Zahnärzteverband geprüft. Es gibt auch eine Fassung für den C64.",
+  "texts": {
+    "de": "Als „Plaqueman“ putzt man acht Zähne, die der Zahnbelag-Keim D.K. laufend neu verschmutzt. Für die Zahnflächen dient die Bürste, für die Zwischenräume die Zahnseide. Ist ein Zahn ganz sauber, darf man D.K. zehn Sekunden lang für Bonuspunkte jagen; sonst kostet jede Berührung ein Leben. Verfallen vier Zähne, ist das Spiel zu Ende.\n\nSteckmodul (VIC-1938, 8 KByte) für den VC20 ohne Speichererweiterung, NTSC. Der Joystick bewegt die Figur, der Feuerknopf wechselt zwischen Bürste und Zahnseide. Auf dem Titelbild wählt man eine von neun Schwierigkeitsstufen, dazu kommt eine „Super Skill“-Stufe. Laut Anleitung wurde das Spiel vom amerikanischen Zahnärzteverband geprüft. Es gibt auch eine Fassung für den C64.",
+    "en": "As “Plaqueman” you clean eight teeth that the plaque germ D.K. keeps soiling again. The brush takes care of the tooth surfaces, the floss of the gaps between them. Once a tooth is completely clean you may chase D.K. for ten seconds to earn bonus points; at any other time touching him costs a life. If four teeth decay, the game is over.\n\nCartridge (VIC-1938, 8 KB) for the unexpanded VIC-20, NTSC. The joystick moves the character and the fire button switches between brush and floss. One of nine skill levels is picked on the title screen, and there is an additional “Super Skill” level. According to the manual the game was reviewed by the American Dental Association. A C64 version exists as well."
+  },
+  "images": {
+    "ss": "images/65/6576e9a831a0fe803f6488fd6278cd5c2d12feac.png",
+    "sstitle": "images/41/4196a485b10165db1c7d566d334c6be13d5fb556.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "90818f09ee4827c57d060af64b28af440a36db88",
+  "md5": "d9957032ddb86291a97cdcbe93470b9f",
+  "crc32": "6a09698e",
+  "size": 360103,
+  "format": "TAP",
+  "files": [
+    "Pit (19xx)(Audiogenic).tap"
+  ],
+  "title": "Pit",
+  "year": "1982",
+  "publisher": "Audiogenic",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Spielfigur läuft auf dem Boden hin und her, während von oben immer mehr Felsbrocken herabfallen. Drei Blöcke in der Bildmitte bieten Deckung, werden von den Einschlägen aber nach und nach abgetragen. Am rechten Rand liegt ein Gegenstand, zu dem man sich zwischen den Brocken durchschlagen muss. Jeder Treffer kostet eines von drei Leben.\n\nLäuft auf dem VC20 ohne Speichererweiterung, PAL. Gesteuert wird nur nach links und rechts, mit dem Joystick oder den Tasten L und Semikolon. Nicht mit dem Automaten „The Pit“ verwandt, dessen VC20-Umsetzung bei Interceptor erschien.",
+  "texts": {
+    "de": "Eine Spielfigur läuft auf dem Boden hin und her, während von oben immer mehr Felsbrocken herabfallen. Drei Blöcke in der Bildmitte bieten Deckung, werden von den Einschlägen aber nach und nach abgetragen. Am rechten Rand liegt ein Gegenstand, zu dem man sich zwischen den Brocken durchschlagen muss. Jeder Treffer kostet eines von drei Leben.\n\nLäuft auf dem VC20 ohne Speichererweiterung, PAL. Gesteuert wird nur nach links und rechts, mit dem Joystick oder den Tasten L und Semikolon. Nicht mit dem Automaten „The Pit“ verwandt, dessen VC20-Umsetzung bei Interceptor erschien.",
+    "en": "A figure runs back and forth along the ground while more and more boulders drop from above. Three blocks in the middle of the screen offer cover but are gradually worn away by the impacts. At the right-hand edge lies an object that has to be reached by dodging between the rocks. Every hit costs one of three lives.\n\nRuns on the unexpanded VIC-20, PAL. Movement is left and right only, using a joystick or the L and semicolon keys. Not related to the arcade game “The Pit”, whose VIC-20 conversion was released by Interceptor."
+  },
+  "images": {
+    "ss": "images/2a/2a69aa426b443089901c5308de9de446515f4cb9.png",
+    "sstitle": "images/2a/2afda213cc8ff880e06e91d127718dd8b56f5fc7.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

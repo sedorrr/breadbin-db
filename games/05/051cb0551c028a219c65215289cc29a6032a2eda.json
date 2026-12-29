@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "051cb0551c028a219c65215289cc29a6032a2eda",
+  "md5": "672e1db0cdb8f307ef62385c181d9d00",
+  "crc32": "bbd4b851",
+  "size": 3573,
+  "format": "PRG",
+  "files": [
+    "Caterpilla (1983)(Ocean).prg"
+  ],
+  "title": "Caterpilla",
+  "year": "1983",
+  "publisher": "Ocean Software",
+  "developer": "David Selwood",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Eine Raupe schlängelt sich von oben durch ein Feld voller Pilze nach unten, und der Spieler beschießt sie mit seinem Geschütz vom unteren Bildrand aus. Die Pilze sind im Weg und lassen sich abschießen, außerdem kommt immer wieder eine Spinne angesprungen. Vorbild ist der Automat „Centipede“.\n\nKassette für den VC20 ohne Speichererweiterung. Vor dem Start wählt man eine Stufe von 1 bis 9; drei Geschütze stehen bereit. Gesteuert wird mit dem Joystick oder mit den Tasten U (hoch), N (runter), H (links), J (rechts) und F oder Shift (Feuer). Ocean veröffentlichte auch eine Fassung für den ZX Spectrum.\n\nCode: David Selwood",
+  "texts": {
+    "de": "Eine Raupe schlängelt sich von oben durch ein Feld voller Pilze nach unten, und der Spieler beschießt sie mit seinem Geschütz vom unteren Bildrand aus. Die Pilze sind im Weg und lassen sich abschießen, außerdem kommt immer wieder eine Spinne angesprungen. Vorbild ist der Automat „Centipede“.\n\nKassette für den VC20 ohne Speichererweiterung. Vor dem Start wählt man eine Stufe von 1 bis 9; drei Geschütze stehen bereit. Gesteuert wird mit dem Joystick oder mit den Tasten U (hoch), N (runter), H (links), J (rechts) und F oder Shift (Feuer). Ocean veröffentlichte auch eine Fassung für den ZX Spectrum.\n\nCode: David Selwood",
+    "en": "A caterpillar winds its way down through a field of mushrooms while the player fires at it from a gun at the bottom of the screen. The mushrooms get in the way and can be shot, and a spider keeps jumping in. The model is the arcade game “Centipede”.\n\nCassette for the unexpanded VIC-20. A level from 1 to 9 is chosen before the start, and there are three guns. Played with a joystick or with the keys U (up), N (down), H (left), J (right) and F or Shift (fire). Ocean also released a version for the ZX Spectrum.\n\nCode: David Selwood"
+  },
+  "images": {
+    "ss": "images/54/54a02d342ba66236f880c6bfde7d02204a8b35b4.png",
+    "sstitle": "images/2e/2ec202bbc4dd2ba947cdbe5b1b5ab3bfeed7b8fd.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "c9fbdaa22b89ecbd98ba6ee2bdcc9b6d7615e8a0",
+  "md5": "d44867ee1abcabadc9a3189a94278e33",
+  "crc32": "7ce85c78",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Catcha Snatcha (1983)(Imagine)[a][A000].crt"
+  ],
+  "title": "Catcha Snatcha",
+  "year": "1983",
+  "publisher": "Imagine Software",
+  "developer": "Imagine",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Barney Bootlace ist Kaufhausdetektiv und dreht seine Runden zwischen den Verkaufstischen, die wie ein Labyrinth angeordnet sind. Er muss Ladendiebe fassen, bevor sie den Ausgang erreichen, Fundsachen ins Fundbüro bringen und Paketbomben auf die Straße schaffen. Eine Prozentanzeige gibt wieder, was man von ihm hält; mit 99 Prozent wird er in den nächsten Stock versetzt, nach drei schriftlichen Verwarnungen ist Schluss. Um neun Uhr morgens geht es los, zur Stoßzeit um 18 Uhr werden die Diebe schneller.\n\nErschien auf Kassette und läuft auf dem VC20 ohne Speichererweiterung, PAL; auch als Modulabbild (8 KByte) verbreitet.",
+  "texts": {
+    "de": "Barney Bootlace ist Kaufhausdetektiv und dreht seine Runden zwischen den Verkaufstischen, die wie ein Labyrinth angeordnet sind. Er muss Ladendiebe fassen, bevor sie den Ausgang erreichen, Fundsachen ins Fundbüro bringen und Paketbomben auf die Straße schaffen. Eine Prozentanzeige gibt wieder, was man von ihm hält; mit 99 Prozent wird er in den nächsten Stock versetzt, nach drei schriftlichen Verwarnungen ist Schluss. Um neun Uhr morgens geht es los, zur Stoßzeit um 18 Uhr werden die Diebe schneller.\n\nErschien auf Kassette und läuft auf dem VC20 ohne Speichererweiterung, PAL; auch als Modulabbild (8 KByte) verbreitet.",
+    "en": "Barney Bootlace is a store detective who patrols between sales counters laid out like a maze. He has to catch shoplifters before they reach the exit, take lost property to the lost property office and carry parcel bombs out into the street. A percentage display shows what the management thinks of him; at 99 per cent he is moved up to the next floor, while three written warnings end the game. The day starts at nine in the morning, and during the rush hour at six in the evening the thieves speed up.\n\nReleased on cassette, runs on the unexpanded VIC-20, PAL; also circulated as a cartridge image (8 KB)."
+  },
+  "images": {
+    "ss": "images/02/0283490d41feed2c26f3fb7f41a473969ef21e9e.png",
+    "sstitle": "images/41/417f39bab6f6fbe65e046d449d3d53c9b8d71585.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

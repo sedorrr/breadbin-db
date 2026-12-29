@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "54266e9f24086acd73ccb44891c3d0c3ec734e53",
+  "md5": "32424c9344e33611f47d1b99a7e810b4",
+  "crc32": "a8728336",
+  "size": 6769,
+  "format": "PRG",
+  "files": [
+    "Rox III (1982)(Llamasoft)[8k].prg"
+  ],
+  "title": "Rox III",
+  "year": "1982",
+  "publisher": "Llamasoft",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein Meteoritenschauer bedroht eine Mondbasis. Mit drei Abwehrraketen muss man die herabstürzenden Brocken aufhalten, nach einem Prinzip, das an „Missile Command“ erinnert.\n\nBenötigt den VC20 mit 8 KByte Speichererweiterung. Das Spiel entstand aus Minters früherem „Rox“ und gehört zu seinen frühen Llamasoft-Titeln; auch dk'tronics hat „Rox III“ vertrieben, und es gibt eine Fassung für den ZX Spectrum. Am Titelbild geht es mit Return weiter.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Ein Meteoritenschauer bedroht eine Mondbasis. Mit drei Abwehrraketen muss man die herabstürzenden Brocken aufhalten, nach einem Prinzip, das an „Missile Command“ erinnert.\n\nBenötigt den VC20 mit 8 KByte Speichererweiterung. Das Spiel entstand aus Minters früherem „Rox“ und gehört zu seinen frühen Llamasoft-Titeln; auch dk'tronics hat „Rox III“ vertrieben, und es gibt eine Fassung für den ZX Spectrum. Am Titelbild geht es mit Return weiter.\n\nCode: Jeff Minter",
+    "en": "A meteor shower threatens a moon base. With three defence rockets the player has to stop the falling rocks, following a principle reminiscent of “Missile Command”.\n\nRequires a VIC-20 with 8 KB memory expansion. The game grew out of Minter's earlier “Rox” and is one of his early Llamasoft titles; dk'tronics also sold “Rox III”, and there is a ZX Spectrum version. Press Return on the title screen to continue.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/b5/b59829fa913da23756a35bd7010d0b2feeb470b8.png",
+    "sstitle": "images/4d/4d8553eb08c6acf668b86b73c51d0e360d634217.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

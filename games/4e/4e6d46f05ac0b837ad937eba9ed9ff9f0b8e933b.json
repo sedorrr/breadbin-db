@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4e6d46f05ac0b837ad937eba9ed9ff9f0b8e933b",
+  "md5": "dd3c5555ff2f407bd4e455fe933b775c",
+  "crc32": "05df512f",
+  "size": 19010,
+  "format": "PRG",
+  "files": [
+    "game.prg"
+  ],
+  "title": "Fruit Invaders",
+  "year": "2026",
+  "publisher": "aboudou",
+  "developer": "aboudou",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel nach dem Muster von „Space Invaders“, in dem Obst und Gemüse in Reihen anrücken. Der Spieler fährt am unteren Rand hin und her und schießt die Reihen ab, bevor sie unten ankommen. Danach beginnt das nächste Level.\n\nProgramm für PAL-Geräte mit 24-KByte-Erweiterung. S und D bewegen das Schiff, die Leertaste schießt, P hält an, H führt zum Titelbild. Im Titelbild schaltet L zwischen Englisch und Französisch um, M die Musik.",
+  "texts": {
+    "de": "Ein Spiel nach dem Muster von „Space Invaders“, in dem Obst und Gemüse in Reihen anrücken. Der Spieler fährt am unteren Rand hin und her und schießt die Reihen ab, bevor sie unten ankommen. Danach beginnt das nächste Level.\n\nProgramm für PAL-Geräte mit 24-KByte-Erweiterung. S und D bewegen das Schiff, die Leertaste schießt, P hält an, H führt zum Titelbild. Im Titelbild schaltet L zwischen Englisch und Französisch um, M die Musik.",
+    "en": "A game after the pattern of “Space Invaders” in which fruit and vegetables advance in rows. The player moves along the bottom edge and shoots down the rows before they arrive there. Then the next level begins.\n\nProgram for PAL machines with 24 KB expansion. S and D move the ship, space fires, P pauses and H returns to the title screen. On the title screen L switches between English and French and M toggles the music."
+  },
+  "images": {
+    "ss": "images/2c/2c36d96b1e5b834de7136035dea33fadf9c1ca35.png",
+    "sstitle": "images/fe/fe6b5a75bfddbd149af4738bc29ea8eaca3e2477.png"
+  },
+  "platform": "vc20",
+  "model": "24k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "aa27648aca4b7e6a20c47e60e9daa0dabe708e88",
+  "md5": "87686c81fc6722fbda11b654cb99bbed",
+  "crc32": "5007baa5",
+  "size": 237656,
+  "format": "TAP",
+  "files": [
+    "Vikman (1982)(Nufekop).tap"
+  ],
+  "title": "Vikman",
+  "year": "1982",
+  "publisher": "Nüfekop",
+  "developer": "Scott Elder",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler frisst sich durch ein Labyrinth voller Punkte und weicht den Monstern aus. Große Kraftpillen drehen die Verhältnisse für kurze Zeit um, seitliche Durchgänge führen auf die andere Seite. Ist das Labyrinth leer, beginnt das nächste; nach jedem zweiten gibt es ein zusätzliches Leben. Vorbild ist „Pac-Man“.\n\nKassette für den VC20 ohne Speichererweiterung. Vor dem Start wählt man mit den Tasten 1 bis 3 die Zahl der Monster, gesteuert wird mit dem Joystick.\n\nCode: Scott Elder",
+  "texts": {
+    "de": "Der Spieler frisst sich durch ein Labyrinth voller Punkte und weicht den Monstern aus. Große Kraftpillen drehen die Verhältnisse für kurze Zeit um, seitliche Durchgänge führen auf die andere Seite. Ist das Labyrinth leer, beginnt das nächste; nach jedem zweiten gibt es ein zusätzliches Leben. Vorbild ist „Pac-Man“.\n\nKassette für den VC20 ohne Speichererweiterung. Vor dem Start wählt man mit den Tasten 1 bis 3 die Zahl der Monster, gesteuert wird mit dem Joystick.\n\nCode: Scott Elder",
+    "en": "The player eats a way through a maze full of dots while avoiding the monsters. Large power pills turn the tables for a short time, and side passages lead across to the other side. Once the maze is cleared the next one begins; every second one brings an extra life. The model is “Pac-Man”.\n\nCassette for the unexpanded VIC-20. Before the start, the keys 1 to 3 select the number of monsters; the game is played with a joystick.\n\nCode: Scott Elder"
+  },
+  "images": {
+    "ss": "images/57/574760c584bc500b91c8fcdc3ab2e785afbd7833.png",
+    "sstitle": "images/a8/a8e3bf9a8c535bb6d02dc57ade38ab7c49266e4e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "40d46e7ea14e7ef1bec8f5242d5f92894c0b94a8",
+  "md5": "61d268736a035c73ae3378f57e903f08",
+  "crc32": "61a168b6",
+  "size": 4098,
+  "format": "CRT",
+  "files": [
+    "Crater Raider (1983)(Boone)[A000].crt"
+  ],
+  "title": "Crater Raider",
+  "year": "1983",
+  "publisher": "Boone",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein riesiger Asteroid rast auf die Erde zu und muss zerstört werden. Der Spieler führt dazu Raider Rick in seitlicher Ansicht über die scrollende Oberfläche und springt über Krater. Der Sauerstoffvorrat ist begrenzt und lässt sich an herumliegenden Flaschen auffüllen.\n\nSteckmodul (4 KByte) für den VC20 ohne Speichererweiterung. Am Bildschirm werden Punkte, Sauerstoff und Level angezeigt; es gibt neun Schwierigkeitsstufen.",
+  "texts": {
+    "de": "Ein riesiger Asteroid rast auf die Erde zu und muss zerstört werden. Der Spieler führt dazu Raider Rick in seitlicher Ansicht über die scrollende Oberfläche und springt über Krater. Der Sauerstoffvorrat ist begrenzt und lässt sich an herumliegenden Flaschen auffüllen.\n\nSteckmodul (4 KByte) für den VC20 ohne Speichererweiterung. Am Bildschirm werden Punkte, Sauerstoff und Level angezeigt; es gibt neun Schwierigkeitsstufen.",
+    "en": "A huge asteroid is heading for Earth and has to be destroyed. To do this the player guides Raider Rick, seen from the side, across the scrolling surface and jumps over craters. The oxygen supply is limited and can be topped up from canisters lying around.\n\n4 KB cartridge for the unexpanded VIC-20. The screen shows score, oxygen and level; there are nine difficulty levels."
+  },
+  "images": {
+    "ss": "images/a0/a0154126c2e9081e66e5040d47d62fe32721a5de.png",
+    "sstitle": "images/dd/dd0508c0a8d8c7af86c994309c097f7f20bbd9f5.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "37207a9dd4b81a1e40a06db395cf41023a02a8d9",
+  "md5": "235199108312345341da640add2b19f1",
+  "crc32": "21d44196",
+  "size": 4777,
+  "format": "PRG",
+  "files": [
+    "Space Division (1981)(UMI)[3k].prg"
+  ],
+  "title": "Space Division",
+  "year": "1981",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "D. Ballinger",
+  "genres": [
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Ein Lernspiel zum Dividieren: Vor dem Start einer Rakete sind 20 Divisionsaufgaben zu lösen. Ein Zähler unter der Startrampe geht mit jeder richtigen Antwort herunter, Fehler werden vorgerechnet und mitgezählt. Danach hebt die Rakete ab, und wie weit sie fliegt, hängt von der Zahl der Fehler ab.\n\nBraucht eine Speichererweiterung; es gibt Fassungen für 3 und 8 KByte. Die Ergebnisse sind einstellig und werden auf der Tastatur eingegeben, nach einem Fehler geht es mit der Leertaste weiter. In Großbritannien wurde das Spiel auch von Audiogenic vertrieben.\n\nCode: D. Ballinger",
+  "texts": {
+    "de": "Ein Lernspiel zum Dividieren: Vor dem Start einer Rakete sind 20 Divisionsaufgaben zu lösen. Ein Zähler unter der Startrampe geht mit jeder richtigen Antwort herunter, Fehler werden vorgerechnet und mitgezählt. Danach hebt die Rakete ab, und wie weit sie fliegt, hängt von der Zahl der Fehler ab.\n\nBraucht eine Speichererweiterung; es gibt Fassungen für 3 und 8 KByte. Die Ergebnisse sind einstellig und werden auf der Tastatur eingegeben, nach einem Fehler geht es mit der Leertaste weiter. In Großbritannien wurde das Spiel auch von Audiogenic vertrieben.\n\nCode: D. Ballinger",
+    "en": "An educational game for practising division: before a rocket can launch, 20 division problems have to be solved. A counter below the launch pad goes down with every correct answer, while mistakes are worked through and counted. Then the rocket lifts off, and how far it flies depends on the number of mistakes.\n\nNeeds a memory expansion; there are versions for 3 and 8 KB. The answers are single digits typed on the keyboard, and after a mistake the space bar continues. In the UK the game was also distributed by Audiogenic.\n\nCode: D. Ballinger"
+  },
+  "images": {
+    "ss": "images/67/67779439e21cf754cb9d71f15674682afb685246.png",
+    "sstitle": "images/c2/c2d8a938746430c168dedb5678c70b71c4f4d353.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

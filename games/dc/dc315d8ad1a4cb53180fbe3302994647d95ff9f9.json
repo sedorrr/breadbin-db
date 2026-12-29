@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "dc315d8ad1a4cb53180fbe3302994647d95ff9f9",
+  "md5": "a65aa37432ed0fcbee4fbddc3749951d",
+  "crc32": "6cd0580a",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Artillery Duel (1983)(Xonox)(NTSC)[A000][multipart].crt"
+  ],
+  "title": "Artillery Duel",
+  "year": "1983",
+  "publisher": "Xonox",
+  "developer": "Jerry Brinson",
+  "genres": [
+    "Strategie",
+    "Arcade"
+  ],
+  "players": "2",
+  "synopsis": "Zwei Geschütze stehen sich beiderseits eines Berges gegenüber. Abwechselnd stellen die Spieler Neigung und Ladung ein und versuchen, die Kanone des Gegners über den Gipfel hinweg zu treffen. Vor dem Duell wählt jede Seite einen Rang: Corporal, Captain oder General.\n\nSteckmodul mit 16 KByte für den VC20 ohne Speichererweiterung, NTSC, für zwei Spieler mit Joystick. Xonox bot es auf einem doppelseitigen „Double-Ender“-Modul zusammen mit „Chuck Norris Superkicks“ an. Das Spiel geht auf das gleichnamige Programm von John Perkins für den Bally Astrocade zurück und erschien auch für Atari 2600, ColecoVision und C64.\n\nCode: Jerry Brinson",
+  "texts": {
+    "de": "Zwei Geschütze stehen sich beiderseits eines Berges gegenüber. Abwechselnd stellen die Spieler Neigung und Ladung ein und versuchen, die Kanone des Gegners über den Gipfel hinweg zu treffen. Vor dem Duell wählt jede Seite einen Rang: Corporal, Captain oder General.\n\nSteckmodul mit 16 KByte für den VC20 ohne Speichererweiterung, NTSC, für zwei Spieler mit Joystick. Xonox bot es auf einem doppelseitigen „Double-Ender“-Modul zusammen mit „Chuck Norris Superkicks“ an. Das Spiel geht auf das gleichnamige Programm von John Perkins für den Bally Astrocade zurück und erschien auch für Atari 2600, ColecoVision und C64.\n\nCode: Jerry Brinson",
+    "en": "Two guns face each other on either side of a mountain. The players take turns setting angle and charge, trying to hit the opponent's cannon over the summit. Before the duel each side picks a rank: corporal, captain or general.\n\n16 KB cartridge for the unexpanded VIC-20, NTSC, for two players with a joystick. Xonox offered it on a two-sided “Double-Ender” cartridge together with “Chuck Norris Superkicks”. The game goes back to John Perkins' program of the same name for the Bally Astrocade and also appeared on the Atari 2600, ColecoVision and C64.\n\nCode: Jerry Brinson"
+  },
+  "images": {
+    "ss": "images/12/12a76d4119a271a30c35fc9ad81f1405f99ad1fd.png",
+    "sstitle": "images/2c/2cd04367aebf0782e295b9b16aecf2d726169070.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

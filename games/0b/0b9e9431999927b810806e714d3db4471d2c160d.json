@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0b9e9431999927b810806e714d3db4471d2c160d",
+  "md5": "d9a9a35f7aa93753b27abd5a2c519681",
+  "crc32": "8facb523",
+  "size": 3113,
+  "format": "PRG",
+  "files": [
+    "divoratore-base.prg"
+  ],
+  "title": "Caccia al Divoratore",
+  "year": "2026",
+  "publisher": "Divoratore",
+  "developer": "Divoratore",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Ein Suchspiel in italienischer Sprache nach dem Prinzip von „Hunt the Wumpus“ und Mattels Handspiel „Dungeons & Dragons“. In einem Verlies aus 100 Räumen sucht der Spieler einen magischen Pfeil und erlegt damit aus einem Nachbarraum den Verschlinger. Hinweise melden Fallgruben und Fledermäuse in der Nähe; ein Seil rettet einmal aus der Grube. Eine Karte zeigt das Spiel nicht, sie muss auf Papier entstehen.\n\nIn BASIC für den VC20 ohne Speichererweiterung. C dreht die Blickrichtung, M geht weiter, A schießt; am Anfang wird eine von drei Stufen gewählt.",
+  "texts": {
+    "de": "Ein Suchspiel in italienischer Sprache nach dem Prinzip von „Hunt the Wumpus“ und Mattels Handspiel „Dungeons & Dragons“. In einem Verlies aus 100 Räumen sucht der Spieler einen magischen Pfeil und erlegt damit aus einem Nachbarraum den Verschlinger. Hinweise melden Fallgruben und Fledermäuse in der Nähe; ein Seil rettet einmal aus der Grube. Eine Karte zeigt das Spiel nicht, sie muss auf Papier entstehen.\n\nIn BASIC für den VC20 ohne Speichererweiterung. C dreht die Blickrichtung, M geht weiter, A schießt; am Anfang wird eine von drei Stufen gewählt.",
+    "en": "A search game in Italian on the lines of “Hunt the Wumpus” and Mattel's handheld “Dungeons & Dragons”. In a dungeon of 100 rooms the player looks for a magic arrow and uses it to slay the Devourer from an adjacent room. Hints warn of pits and bats nearby, and a rope saves the player from a pit once. The game shows no map, so it has to be drawn on paper.\n\nWritten in BASIC for the unexpanded VIC-20. C turns, M moves and A shoots; one of three levels is chosen at the start."
+  },
+  "images": {
+    "ss": "images/61/61531188025cedaa71c66d0b4f7932e86390836a.png",
+    "sstitle": "images/32/322c9c396c7c6c205a0fa3d2524ab80e97ca4283.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

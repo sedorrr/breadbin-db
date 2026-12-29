@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c2f04e6a96c66f07a875427895f5cbe9c2c96695",
+  "md5": "ce8a5dc8dfb21ccb9216caee43ad0ddf",
+  "crc32": "9ab57094",
+  "size": 1839,
+  "format": "PRG",
+  "files": [
+    "Volos (2006)(Carlsson, Anders).prg"
+  ],
+  "title": "Volos",
+  "year": "2006",
+  "publisher": "Anders Carlsson",
+  "developer": "Anders Carlsson",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler ist Volos, der stierköpfige slawische Gott des Viehs, und lockt Kühe in eine Grube, um auf sie hinabzustürzen. Die Kuh läuft unberechenbar umher und ihr Wert schwankt, der richtige Zeitpunkt zum Locken entscheidet. Je näher Volos an der Grube steht, desto mehr Punkte gibt es; steht er zu nah, fällt er vor der Kuh hinein. Eine Runde hat drei Versuche.\n\nIn BASIC geschrieben, für den VC20 ohne Speichererweiterung. O und P verschieben Volos, die Leertaste lockt die Kuh. Das Spiel entstand zuerst für den ZX Spectrum im Rahmen der Crap Game Compo und wurde im selben Jahr auf den VC20 übertragen.\n\nCode: Anders Carlsson",
+  "texts": {
+    "de": "Der Spieler ist Volos, der stierköpfige slawische Gott des Viehs, und lockt Kühe in eine Grube, um auf sie hinabzustürzen. Die Kuh läuft unberechenbar umher und ihr Wert schwankt, der richtige Zeitpunkt zum Locken entscheidet. Je näher Volos an der Grube steht, desto mehr Punkte gibt es; steht er zu nah, fällt er vor der Kuh hinein. Eine Runde hat drei Versuche.\n\nIn BASIC geschrieben, für den VC20 ohne Speichererweiterung. O und P verschieben Volos, die Leertaste lockt die Kuh. Das Spiel entstand zuerst für den ZX Spectrum im Rahmen der Crap Game Compo und wurde im selben Jahr auf den VC20 übertragen.\n\nCode: Anders Carlsson",
+    "en": "The player is Volos, the bull-headed Slavic god of cattle, who lures cows into a pit in order to drop down on them. The cow wanders unpredictably and its value fluctuates, so the right moment to lure it is what counts. The closer Volos stands to the pit, the more points he gets; if he is too close, he falls in before the cow. A round has three attempts.\n\nWritten in BASIC for the unexpanded VIC-20. O and P move Volos, Space lures the cow. The game was first made for the ZX Spectrum for the Crap Game Compo and ported to the VIC-20 the same year.\n\nCode: Anders Carlsson"
+  },
+  "images": {
+    "ss": "images/3f/3f286eeac0a6e45c485a68b9215bf2c603710627.png",
+    "sstitle": "images/6b/6b9c20439871ceb026d4f429e9fff50efeb804f3.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

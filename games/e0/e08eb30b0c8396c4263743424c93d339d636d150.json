@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e08eb30b0c8396c4263743424c93d339d636d150",
+  "md5": "4e03aeacaf2bf24e7c2dfc86800209c0",
+  "crc32": "dfb3c78f",
+  "size": 11777,
+  "format": "PRG",
+  "files": [
+    "Cosmic Firebirds (1983)(Solar)[16k].prg"
+  ],
+  "title": "Cosmic Firebirds",
+  "year": "1983",
+  "publisher": "Solar Software",
+  "developer": "J. P. Shay",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Raumschiff am unteren Bildschirmrand schießt der Spieler auf bunte Vögel, die vor einem Sternenhimmel in Formation kreisen. Einzelne Gegner lösen sich, stürzen herab und kosten bei Berührung ein Schiff. Je nach Art bringen die Ziele 10, 50, 200 oder 500 Punkte, bei 5.000 Punkten gibt es ein Bonusschiff.\n\nLäuft mit 16 KByte Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten Q (links), W (rechts) und P (Feuer); F1 startet das Spiel.\n\nCode: J. P. Shay",
+  "texts": {
+    "de": "Mit einem Raumschiff am unteren Bildschirmrand schießt der Spieler auf bunte Vögel, die vor einem Sternenhimmel in Formation kreisen. Einzelne Gegner lösen sich, stürzen herab und kosten bei Berührung ein Schiff. Je nach Art bringen die Ziele 10, 50, 200 oder 500 Punkte, bei 5.000 Punkten gibt es ein Bonusschiff.\n\nLäuft mit 16 KByte Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten Q (links), W (rechts) und P (Feuer); F1 startet das Spiel.\n\nCode: J. P. Shay",
+    "en": "From a spaceship at the bottom of the screen the player shoots at coloured birds circling in formation against a starry sky. Single enemies break away and swoop down, and touching one costs a ship. Depending on the type, targets are worth 10, 50, 200 or 500 points, and a bonus ship is awarded at 5,000 points.\n\nRuns with 16 KB memory expansion. Played with a joystick or the keys Q (left), W (right) and P (fire); F1 starts the game.\n\nCode: J. P. Shay"
+  },
+  "images": {
+    "ss": "images/5f/5f479e2d677d4a2091999e5495d87df4bd988a3e.png",
+    "sstitle": "images/49/49bed3da7847127df5b103bac10937b42b45f09c.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

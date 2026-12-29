@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "00bc79331ebb8c4a23f4ec580ef4cdd73cb88143",
+  "md5": "e390514aa3eb574e153bf39454057fdb",
+  "crc32": "cf843e37",
+  "size": 486450,
+  "format": "TAP",
+  "files": [
+    "Catch, The (1983)(Rabbit).tap"
+  ],
+  "title": "The Catch",
+  "year": "1982",
+  "publisher": "Nüfekop",
+  "developer": "Scott Elder",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Vom Himmel fallen Bomben auf die Städte am unteren Bildrand. Der Spieler schiebt einen Schild hin und her und fängt die Bomben ab, bevor sie einschlagen.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten Z (links) und C (rechts), Start mit Leertaste oder Feuerknopf. Außer bei Nufekop erschien das Spiel auch bei Bubble Bus und Rabbit Software.\n\nCode: Scott Elder",
+  "texts": {
+    "de": "Vom Himmel fallen Bomben auf die Städte am unteren Bildrand. Der Spieler schiebt einen Schild hin und her und fängt die Bomben ab, bevor sie einschlagen.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten Z (links) und C (rechts), Start mit Leertaste oder Feuerknopf. Außer bei Nufekop erschien das Spiel auch bei Bubble Bus und Rabbit Software.\n\nCode: Scott Elder",
+    "en": "Bombs fall from the sky towards the cities at the bottom of the screen. The player moves a shield back and forth and catches the bombs before they hit.\n\nRuns on the unexpanded VIC-20. Played with a joystick or with the keys Z (left) and C (right); space or the fire button starts. Besides Nufekop, the game was also released by Bubble Bus and Rabbit Software.\n\nCode: Scott Elder"
+  },
+  "images": {
+    "ss": "images/86/861e4cb3995c23cec70fcf6e7296254ad8336dd2.png",
+    "sstitle": "images/99/9957ebe8b6ba0c423f66deceb926462ef359c6b3.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f10656ae739264b0d62ebd3a25b3c584a65afbc7",
+  "md5": "bf4bae6e1cad5f3142fe7501032abfca",
+  "crc32": "debb1f9d",
+  "size": 15149,
+  "format": "PRG",
+  "files": [
+    "Midway Campaign (1983)(Avalon Hill)[16k].prg"
+  ],
+  "title": "Midway Campaign",
+  "year": "1983",
+  "publisher": "Avalon Hill",
+  "developer": "Microcomputer Games",
+  "genres": [
+    "Strategie",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Kriegsspiel um die Schlacht um Midway im Juni 1942. Der Spieler befehligt die amerikanischen Trägerverbände TF-16 und TF-17 sowie die Flugzeuge auf Midway, der Computer führt die japanische Flotte. Es gilt, den Gegner durch Aufklärung zu finden, die eigenen Verbände auf Kurs zu bringen, Angriffsgruppen zu bewaffnen und zu starten und Jagdschutz aufzustellen; gewertet wird nach Treffern und Siegpunkten.\n\nTextspiel in BASIC mit einfacher Seekarte für den VC20 mit 16 KByte Speichererweiterung, erschienen auf Kassette. Gesteuert wird über die Tastatur mit kurzen Befehlen für Flotte und Flugbetrieb. Das Spiel kam ursprünglich 1980 für andere Heimcomputer heraus.",
+  "texts": {
+    "de": "Kriegsspiel um die Schlacht um Midway im Juni 1942. Der Spieler befehligt die amerikanischen Trägerverbände TF-16 und TF-17 sowie die Flugzeuge auf Midway, der Computer führt die japanische Flotte. Es gilt, den Gegner durch Aufklärung zu finden, die eigenen Verbände auf Kurs zu bringen, Angriffsgruppen zu bewaffnen und zu starten und Jagdschutz aufzustellen; gewertet wird nach Treffern und Siegpunkten.\n\nTextspiel in BASIC mit einfacher Seekarte für den VC20 mit 16 KByte Speichererweiterung, erschienen auf Kassette. Gesteuert wird über die Tastatur mit kurzen Befehlen für Flotte und Flugbetrieb. Das Spiel kam ursprünglich 1980 für andere Heimcomputer heraus.",
+    "en": "A wargame about the Battle of Midway in June 1942. The player commands the American carrier groups TF-16 and TF-17 and the aircraft on Midway, while the computer runs the Japanese fleet. The enemy has to be found by scouting, the task forces steered, strikes armed and launched and fighter cover set up; the outcome is judged by hits and victory points.\n\nText game in BASIC with a simple sea map for the VIC-20 with a 16 KB memory expansion, released on cassette. Controlled from the keyboard with short commands for the fleet and air operations. The game originally appeared in 1980 on other home computers."
+  },
+  "images": {
+    "ss": "images/5c/5c8bcc3e2613a14555dc45f472d92076f430cc50.png",
+    "sstitle": "images/d5/d5c26fc11c1cb60a5086b7b4dd49c2ff8c78358b.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

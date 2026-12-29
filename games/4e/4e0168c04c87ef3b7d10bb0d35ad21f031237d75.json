@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4e0168c04c87ef3b7d10bb0d35ad21f031237d75",
+  "md5": "e6f22f59b7cf26cc2a122b5bd525df89",
+  "crc32": "7f5e6cd8",
+  "size": 3241,
+  "format": "PRG",
+  "files": [
+    "Alien Plague (1982)(Bubble Bus)[3k].prg"
+  ],
+  "title": "Alien Plague",
+  "year": "1982",
+  "publisher": "Bubble Bus",
+  "developer": "The Computer Room",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Außerirdische haben es auf die Energiezellen der Erde abgesehen. Der Spieler fährt mit seiner Basis am unteren Bildrand hin und her und schießt die Angreifer ab, die die vier Zellen nach oben verschleppen wollen. Ab und zu taucht zusätzlich ein Ziel mit hoher Punktzahl auf. Sind alle Zellen verloren, ist das Spiel vorbei; danach werden Punktestand und Spielzeit angezeigt.\n\nKassette für den VC20 mit 3-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten Z (links) und / (rechts), geschossen mit Feuer oder der Leertaste.",
+  "texts": {
+    "de": "Außerirdische haben es auf die Energiezellen der Erde abgesehen. Der Spieler fährt mit seiner Basis am unteren Bildrand hin und her und schießt die Angreifer ab, die die vier Zellen nach oben verschleppen wollen. Ab und zu taucht zusätzlich ein Ziel mit hoher Punktzahl auf. Sind alle Zellen verloren, ist das Spiel vorbei; danach werden Punktestand und Spielzeit angezeigt.\n\nKassette für den VC20 mit 3-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten Z (links) und / (rechts), geschossen mit Feuer oder der Leertaste.",
+    "en": "Aliens are after Earth's energy cells. The player moves a base left and right along the bottom of the screen and shoots the attackers who try to carry the four cells away upwards. From time to time a high-scoring target shows up as well. When all cells are lost the game is over, and the score and playing time are shown.\n\nCassette for the VIC-20 with 3 KB expansion. Played with a joystick or with the keys Z (left) and / (right); fire button or space bar shoots."
+  },
+  "images": {
+    "ss": "images/f5/f59f98d56fc333010a4496fdfae670b86f16ed8a.png",
+    "sstitle": "images/0c/0c086cc9997903088debe4d33df1983433d0a636.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

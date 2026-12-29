@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "380383815325ef3bd2e2a326fc4c51677e89e558",
+  "md5": "78927a6ffffafccef25d710567a9b53d",
+  "crc32": "65dbcc34",
+  "size": 204509,
+  "format": "TAP",
+  "files": [
+    "English Invaders (1982)(Rabbit).tap"
+  ],
+  "title": "English Invaders",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "genres": [
+    "Lernspiel",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein Lernspiel zur englischen Grammatik in Form eines Schießspiels. Statt Außerirdischer erscheinen englische Wörter, die mit der passenden Waffe getroffen werden müssen: eine für Substantive, eine für Adjektive, eine für Verben. Für mehr als 350 Punkte gibt es einen Bonus.\n\nLäuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette. Gesteuert wird mit der Tastatur: < und > bewegen, Z schießt auf Substantive, X auf Adjektive, C auf Verben.",
+  "texts": {
+    "de": "Ein Lernspiel zur englischen Grammatik in Form eines Schießspiels. Statt Außerirdischer erscheinen englische Wörter, die mit der passenden Waffe getroffen werden müssen: eine für Substantive, eine für Adjektive, eine für Verben. Für mehr als 350 Punkte gibt es einen Bonus.\n\nLäuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette. Gesteuert wird mit der Tastatur: < und > bewegen, Z schießt auf Substantive, X auf Adjektive, C auf Verben.",
+    "en": "An educational game about English grammar in the form of a shooter. Instead of aliens, English words appear and have to be hit with the right weapon: one for nouns, one for adjectives and one for verbs. Scoring more than 350 points earns a bonus.\n\nRuns on an unexpanded VIC-20 and was released on cassette. Keyboard controls: < and > move, Z shoots nouns, X adjectives and C verbs."
+  },
+  "images": {
+    "ss": "images/f1/f136dbc358cdded95b4f1916fe9e7f6096d56afd.png",
+    "sstitle": "images/4c/4cc6bd9dd90506d2bfb5bc16721835801ac7d833.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

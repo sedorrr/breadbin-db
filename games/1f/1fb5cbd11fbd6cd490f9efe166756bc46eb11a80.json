@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "1fb5cbd11fbd6cd490f9efe166756bc46eb11a80",
+  "md5": "375e8dcdcde0977736b767b7acb84613",
+  "crc32": "07a65ed7",
+  "size": 138638,
+  "format": "TAP",
+  "files": [
+    "Damsel (1982)(CommData).tap"
+  ],
+  "title": "Damsel",
+  "year": "1982",
+  "publisher": "Comm*Data Computer House",
+  "developer": "B. Houck",
+  "genres": [
+    "Brettspiele",
+    "Rollenspiele"
+  ],
+  "players": "1-4",
+  "synopsis": "Ein Würfelspiel auf einem verschlungenen Weg aus Feldern für bis zu vier Personen: Wer zuerst das letzte Feld erreicht, gewinnt. Unterwegs warten Drachen, Trolle, Oger, Orks, Banditen und Kobolde, gegen die man kämpfen oder vor denen man zurückweichen kann. Andere Felder schicken vor oder zurück oder schenken einen Schildzauber, eine Stärkerolle oder eine magische Brücke; schwere Wunden führen zurück zum Start.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC geschrieben. Zu Beginn wird die Zahl der Mitspielenden eingegeben, gewürfelt wird mit einem Tastendruck, Fragen werden mit Y oder N beantwortet. In Großbritannien erschien das Spiel auch bei Mr. Micro.\n\nCode: B. Houck",
+  "texts": {
+    "de": "Ein Würfelspiel auf einem verschlungenen Weg aus Feldern für bis zu vier Personen: Wer zuerst das letzte Feld erreicht, gewinnt. Unterwegs warten Drachen, Trolle, Oger, Orks, Banditen und Kobolde, gegen die man kämpfen oder vor denen man zurückweichen kann. Andere Felder schicken vor oder zurück oder schenken einen Schildzauber, eine Stärkerolle oder eine magische Brücke; schwere Wunden führen zurück zum Start.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC geschrieben. Zu Beginn wird die Zahl der Mitspielenden eingegeben, gewürfelt wird mit einem Tastendruck, Fragen werden mit Y oder N beantwortet. In Großbritannien erschien das Spiel auch bei Mr. Micro.\n\nCode: B. Houck",
+    "en": "A dice game on a winding track of squares for up to four players: whoever reaches the last square first wins. Dragons, trolls, ogres, orcs, bandits and kobolds wait along the way, to be fought or retreated from. Other squares move the player forwards or back or grant a shield spell, a strength scroll or a magic bridge; terrible wounds send a player back to the start.\n\nCassette for the unexpanded VIC-20, written in BASIC. The number of players is entered at the start, a key press rolls the die, and questions are answered with Y or N. In the United Kingdom the game was also released by Mr. Micro.\n\nCode: B. Houck"
+  },
+  "images": {
+    "ss": "images/73/730d1da8a6c5cbc2d2bf33957e48e03468059481.png",
+    "sstitle": "images/a8/a848334f4aabdd32435e06d3438be203dd8a537a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

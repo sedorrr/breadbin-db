@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "80b26c003c4fb721b7a9a090a599278ee5676cec",
+  "md5": "3fe75c69fa5e48a3508e68d1b9ed4067",
+  "crc32": "15bac83a",
+  "size": 11777,
+  "format": "PRG",
+  "files": [
+    "Matrix (1983)(Llamasoft)[8k].prg"
+  ],
+  "title": "Matrix",
+  "year": "1983",
+  "publisher": "Llamasoft",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Shoot'em Up / Vertikal",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Nachfolger von „Gridrunner“: Ein Raumschiff kämpft auf einem Gitter gegen vielgliedrige Droiden, die sich tausendfüßlerartig nähern. Neu sind unter anderem kosmische Kamele, Deflexoren, die eigene Schüsse zurückwerfen, und der „Snitch“, der dem Geschütz am Rand die Position des Spielers verrät. Zwanzig Sektoren sind zu räumen, unter den ersten sechs kann der Einstieg gewählt werden.\n\nKassettenspiel für den VC20 mit 8 oder 16 KB Speichererweiterung; der Vorgänger lief noch auf dem Grundgerät. Ein Joystick ist erforderlich. Das Bild lässt sich zentrieren, das Spiel anhalten. Das Spiel ist auch als „Matrix: Gridrunner 2“ bekannt.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Nachfolger von „Gridrunner“: Ein Raumschiff kämpft auf einem Gitter gegen vielgliedrige Droiden, die sich tausendfüßlerartig nähern. Neu sind unter anderem kosmische Kamele, Deflexoren, die eigene Schüsse zurückwerfen, und der „Snitch“, der dem Geschütz am Rand die Position des Spielers verrät. Zwanzig Sektoren sind zu räumen, unter den ersten sechs kann der Einstieg gewählt werden.\n\nKassettenspiel für den VC20 mit 8 oder 16 KB Speichererweiterung; der Vorgänger lief noch auf dem Grundgerät. Ein Joystick ist erforderlich. Das Bild lässt sich zentrieren, das Spiel anhalten. Das Spiel ist auch als „Matrix: Gridrunner 2“ bekannt.\n\nCode: Jeff Minter",
+    "en": "In this follow-up to “Gridrunner”, a spaceship fights on a grid against segmented droids that wind their way down like centipedes. Additions include cosmic camels, deflexors that send your own shots back, and the “snitch”, which gives your position away to the gun at the edge. There are twenty sectors to clear, and you can start on any of the first six.\n\nA cassette game for the VIC-20 with an 8 or 16 KB memory expansion, whereas its predecessor ran on the unexpanded machine. A joystick is required. The picture can be centred and the game paused. It is also known as “Matrix: Gridrunner 2”.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/32/32b1622183e57889d2507a80f19dac17d21effc6.png",
+    "sstitle": "images/20/204c3b5d5c398c20218c0e932b8ccb4df3352f52.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4410fe0f673c2043ca264b3e805c2176a3d20de2",
+  "md5": "305f74ca77e2d3fbc3e14f0bcc8796f1",
+  "crc32": "ac61aa9c",
+  "size": 552442,
+  "format": "TAP",
+  "files": [
+    "Lazer Zone (1983)(Llamasoft)[8k].tap"
+  ],
+  "title": "Laser Zone",
+  "year": "1983",
+  "publisher": "Llamasoft",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Zwei Geschütze werden gleichzeitig gelenkt: Eines fährt waagerecht am unteren Rand des Spielfelds, das andere senkrecht am rechten. Wellen von Außerirdischen treiben auf beide zu und müssen vorher abgeschossen werden. Gegner, die den Rand erreichen, rücken auf den Schienen vor und sind nur noch mit Schrägschüssen zu treffen, die auch das eigene zweite Geschütz decken können. Für Notfälle gibt es wenige „Electros“.\n\nKassettenspiel für den VC20 mit 8 KB Speichererweiterung, gesteuert mit dem Joystick. Die Einstiegsstufe ist im Titelbild wählbar, dazu gibt es einen Übungsmodus.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Zwei Geschütze werden gleichzeitig gelenkt: Eines fährt waagerecht am unteren Rand des Spielfelds, das andere senkrecht am rechten. Wellen von Außerirdischen treiben auf beide zu und müssen vorher abgeschossen werden. Gegner, die den Rand erreichen, rücken auf den Schienen vor und sind nur noch mit Schrägschüssen zu treffen, die auch das eigene zweite Geschütz decken können. Für Notfälle gibt es wenige „Electros“.\n\nKassettenspiel für den VC20 mit 8 KB Speichererweiterung, gesteuert mit dem Joystick. Die Einstiegsstufe ist im Titelbild wählbar, dazu gibt es einen Übungsmodus.\n\nCode: Jeff Minter",
+    "en": "You control two guns at once: one slides along the bottom of the playfield, the other up and down its right side. Waves of aliens drift towards both and have to be shot before they arrive. Those that reach the edge advance along the rails and can only be hit with diagonal shots, which can also cover your other gun. A small stock of “Electros” is there for emergencies.\n\nA cassette game for the VIC-20 with an 8 KB memory expansion, played with a joystick. The entry level can be chosen on the title screen, and there is a training mode.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/04/04468140814187fd39ed873bd4f70bfc6bbac734.png",
+    "sstitle": "images/5a/5aef98cdfc6757cc398a952a98acb205838078f2.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

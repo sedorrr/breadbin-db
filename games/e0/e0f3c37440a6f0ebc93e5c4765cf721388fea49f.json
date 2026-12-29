@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e0f3c37440a6f0ebc93e5c4765cf721388fea49f",
+  "md5": "b5d0719c877faa6ba75f7281e3c2899d",
+  "crc32": "a83d3450",
+  "size": 2221,
+  "format": "PRG",
+  "files": [
+    "Road Rally (1982)(Commodore)[3k].prg"
+  ],
+  "title": "Road Rally",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Ein Fahrspiel für eine Person gegen die Uhr: Die Strecke läuft durch das Bild, und der Wagen darf die Ränder nicht berühren. Vor dem Start gibt man an, zwischen welchen Werten (5 bis 15) die Streckenbreite liegen soll; mit der Zeit wird die Fahrbahn schmaler. Ein Zusammenstoß beendet die Fahrt, die beste Zeit wird als Rekord festgehalten.\n\nFür den VC20 mit 3 KByte Speichererweiterung. Gelenkt wird mit den Funktionstasten: F1 nach rechts, F7 nach links.",
+  "texts": {
+    "de": "Ein Fahrspiel für eine Person gegen die Uhr: Die Strecke läuft durch das Bild, und der Wagen darf die Ränder nicht berühren. Vor dem Start gibt man an, zwischen welchen Werten (5 bis 15) die Streckenbreite liegen soll; mit der Zeit wird die Fahrbahn schmaler. Ein Zusammenstoß beendet die Fahrt, die beste Zeit wird als Rekord festgehalten.\n\nFür den VC20 mit 3 KByte Speichererweiterung. Gelenkt wird mit den Funktionstasten: F1 nach rechts, F7 nach links.",
+    "en": "A driving game for one player against the clock: the track scrolls across the screen and the car must not touch its edges. Before the start the player enters the range (5 to 15) for the track width; as time goes by the road gets narrower. A crash ends the run, and the best time is kept as the record.\n\nFor the VIC-20 with a 3 KB memory expansion. The function keys steer: F1 goes right, F7 goes left."
+  },
+  "images": {
+    "ss": "images/91/912b10ab2e40177d92471e9bceb5ee973834a410.png",
+    "sstitle": "images/4d/4d66bef1927b1901a2e76ec11471eb3ea288130d.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

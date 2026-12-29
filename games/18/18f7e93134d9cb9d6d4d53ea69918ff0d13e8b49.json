@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "18f7e93134d9cb9d6d4d53ea69918ff0d13e8b49",
+  "md5": "f364d1ad7189533ce45d08d4a820c715",
+  "crc32": "d288359a",
+  "size": 184056,
+  "format": "TAP",
+  "files": [
+    "Blitz (1982)(Commodore).tap"
+  ],
+  "title": "Blitz",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Simon Taylor",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Flugzeug überquert eine Stadt aus dicht stehenden Hochhäusern und sinkt mit jedem Durchgang ein Stück tiefer. Die Bomben tragen die Gebäude Stockwerk für Stockwerk ab, damit die Maschine nicht dagegenfliegt. Sind alle Häuser eingeebnet, kann sie am Boden landen.\n\nPAL-Fassung von Commodore UK als Programm von Kassette, läuft ohne Speichererweiterung. F1 startet das Spiel, die Leertaste wirft Bomben ab; das Flugzeug bewegt sich von selbst. Blitz lag in Großbritannien zusammen mit Hoppit, Race und Type-A-Tune einem Einsteigerpaket zum VC20 bei. Mastertronic verkaufte das Spiel später als „New York Blitz“.\n\nCode: Simon Taylor",
+  "texts": {
+    "de": "Ein Flugzeug überquert eine Stadt aus dicht stehenden Hochhäusern und sinkt mit jedem Durchgang ein Stück tiefer. Die Bomben tragen die Gebäude Stockwerk für Stockwerk ab, damit die Maschine nicht dagegenfliegt. Sind alle Häuser eingeebnet, kann sie am Boden landen.\n\nPAL-Fassung von Commodore UK als Programm von Kassette, läuft ohne Speichererweiterung. F1 startet das Spiel, die Leertaste wirft Bomben ab; das Flugzeug bewegt sich von selbst. Blitz lag in Großbritannien zusammen mit Hoppit, Race und Type-A-Tune einem Einsteigerpaket zum VC20 bei. Mastertronic verkaufte das Spiel später als „New York Blitz“.\n\nCode: Simon Taylor",
+    "en": "An aeroplane crosses a city of tightly packed tower blocks, losing a little height on every pass. Its bombs take the buildings down floor by floor so that the plane does not fly into them. Once every building has been flattened, it can land on the ground.\n\nPAL version from Commodore UK, a cassette program that runs without a memory expansion. F1 starts the game and the space bar drops bombs; the plane flies by itself. In the UK, Blitz was included in a VIC-20 starter pack together with Hoppit, Race and Type-A-Tune. Mastertronic later sold the game as “New York Blitz”.\n\nCode: Simon Taylor"
+  },
+  "images": {
+    "ss": "images/ec/ec00fe042a035c92753013786f3f4c021947725d.png",
+    "sstitle": "images/9e/9eb6c84081d4671d6860bf680c754f7867aa06f8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

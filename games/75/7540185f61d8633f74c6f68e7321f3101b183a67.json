@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "7540185f61d8633f74c6f68e7321f3101b183a67",
+  "md5": "973e3e7b5ccbccc4bfb76906b7adb0ae",
+  "crc32": "3a5f161c",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Ultima - Escape From Mount Drash (1983)(Sierra)(NTSC)[8k].d64"
+  ],
+  "title": "Ultima: Escape from Mt. Drash",
+  "year": "1983",
+  "publisher": "Sierra On-Line",
+  "developer": "Keith Zabalaoui",
+  "genres": [
+    "Rollenspiele",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Die Garrintrots haben den Spieler in den Minen von Mt. Drash eingesperrt. In 15 zufällig erzeugten Labyrinthen, dargestellt in 3D-Sicht mit Übersichtskarte, muss er innerhalb von rund 100 Sekunden den Ausgang finden. Ab Ebene 5 öffnet sich dieser erst, wenn ein Edelstein eingesammelt ist, später fallen Karte und Kompass weg. Trifft man auf ein Monster, folgt ein Schwertkampf, bei dem es auf den richtigen Zeitpunkt des Stoßes ankommt; je Ebene stehen drei Zauber (Sprengen, Teleport, Schlaf) zur Verfügung.\n\nErschien auf Kassette für den VC20 mit mindestens 8 KByte Speichererweiterung, NTSC. Gesteuert wird nur über die Tastatur. Das Programm ist in BASIC mit Maschinenroutinen für Animation und Musik geschrieben. Eine Diskettenfassung entstand 2002 nachträglich. Trotz des Titels stammt das Spiel nicht von Richard Garriott, sondern von dessen Freund Keith Zabalaoui.\n\nCode: Keith Zabalaoui",
+  "texts": {
+    "de": "Die Garrintrots haben den Spieler in den Minen von Mt. Drash eingesperrt. In 15 zufällig erzeugten Labyrinthen, dargestellt in 3D-Sicht mit Übersichtskarte, muss er innerhalb von rund 100 Sekunden den Ausgang finden. Ab Ebene 5 öffnet sich dieser erst, wenn ein Edelstein eingesammelt ist, später fallen Karte und Kompass weg. Trifft man auf ein Monster, folgt ein Schwertkampf, bei dem es auf den richtigen Zeitpunkt des Stoßes ankommt; je Ebene stehen drei Zauber (Sprengen, Teleport, Schlaf) zur Verfügung.\n\nErschien auf Kassette für den VC20 mit mindestens 8 KByte Speichererweiterung, NTSC. Gesteuert wird nur über die Tastatur. Das Programm ist in BASIC mit Maschinenroutinen für Animation und Musik geschrieben. Eine Diskettenfassung entstand 2002 nachträglich. Trotz des Titels stammt das Spiel nicht von Richard Garriott, sondern von dessen Freund Keith Zabalaoui.\n\nCode: Keith Zabalaoui",
+    "en": "The garrintrots have locked the player up in the mines of Mt. Drash. In 15 randomly generated mazes, shown in a 3D view with an overhead map, the exit has to be found within about 100 seconds. From level 5 it opens only after a gem has been collected, and later on the map and compass disappear. Meeting a monster leads to a sword fight that depends on timing the thrust correctly; three spells per level (Blast, Teleport, Sleep) are available.\n\nReleased on cassette for the VIC-20 with at least 8 KB of memory expansion, NTSC. Controlled by keyboard only. The program is written in BASIC with machine code routines for animation and music. A disk version was made later, in 2002. Despite the title, the game was not written by Richard Garriott but by his friend Keith Zabalaoui.\n\nCode: Keith Zabalaoui"
+  },
+  "images": {
+    "ss": "images/25/25d09ab1f1e4a8966ca34342bff485a03035d019.png",
+    "sstitle": "images/cd/cdf33e3922c001dd615998011bf07a1468b173a7.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

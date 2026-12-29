@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "63af6ec21ae6439595efc877d61c5b0ecb0e50ff",
+  "md5": "50b308b4c2d170cce8a578eaa04f3226",
+  "crc32": "1fdc8016",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Munch Man (1983)(Solar).prg"
+  ],
+  "title": "Munch Man",
+  "year": "1983",
+  "publisher": "Solar Software",
+  "developer": "J. P. Shay",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Ein Labyrinthspiel nach dem Muster von Pac-Man: Die Spielfigur frisst sich durch die mit Punkten gefüllten Gänge, während Geister sie verfolgen. Ein Punkt zählt 5, Früchte bringen 100 oder 150 und ein gefressener Geist 200 Punkte.\n\nLäuft ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten Q (links), W (rechts), P (hoch) und : (runter).\n\nCode: J. P. Shay",
+  "texts": {
+    "de": "Ein Labyrinthspiel nach dem Muster von Pac-Man: Die Spielfigur frisst sich durch die mit Punkten gefüllten Gänge, während Geister sie verfolgen. Ein Punkt zählt 5, Früchte bringen 100 oder 150 und ein gefressener Geist 200 Punkte.\n\nLäuft ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten Q (links), W (rechts), P (hoch) und : (runter).\n\nCode: J. P. Shay",
+    "en": "A maze game in the Pac-Man mould: the player eats a way through corridors filled with dots while ghosts give chase. A dot is worth 5 points, fruit 100 or 150, and an eaten ghost 200.\n\nRuns without memory expansion. Played with a joystick or the keys Q (left), W (right), P (up) and : (down).\n\nCode: J. P. Shay"
+  },
+  "images": {
+    "ss": "images/15/151624562100c61e95c934325a23b18ba807b4bb.png",
+    "sstitle": "images/f8/f834904d2122ed9d323dba8f6def3190a0aff57e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

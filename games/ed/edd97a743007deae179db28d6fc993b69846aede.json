@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "edd97a743007deae179db28d6fc993b69846aede",
+  "md5": "b5c82c9763ce263f2822f1f8d6ffecef",
+  "crc32": "49915d39",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Witch Way (1983)(CDS)(NTSC)[A000].crt"
+  ],
+  "title": "Witch Way",
+  "year": "1983",
+  "publisher": "Commercial Data Systems (CDS)",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Plattformspiel auf einem Bildschirm nach Art von „Donkey Kong“. Neben einem Hexenkessel, in dem eine Gefangene gekocht wird, beginnt der Aufstieg über Leitern und schräge Stege bis zum Wasserhahn ganz oben. Wer ihn aufdreht, löscht das Feuer unter dem Kessel. Unterwegs rollen Brocken die Stege herab, und eine Hexe fliegt auf ihrem Besen vorbei. Ein Bonus zählt herunter, solange der Aufstieg dauert.\n\nModul mit 8 KByte für den NTSC-VC20 ohne Speichererweiterung. Gespielt wird mit dem Joystick.",
+  "texts": {
+    "de": "Ein Plattformspiel auf einem Bildschirm nach Art von „Donkey Kong“. Neben einem Hexenkessel, in dem eine Gefangene gekocht wird, beginnt der Aufstieg über Leitern und schräge Stege bis zum Wasserhahn ganz oben. Wer ihn aufdreht, löscht das Feuer unter dem Kessel. Unterwegs rollen Brocken die Stege herab, und eine Hexe fliegt auf ihrem Besen vorbei. Ein Bonus zählt herunter, solange der Aufstieg dauert.\n\nModul mit 8 KByte für den NTSC-VC20 ohne Speichererweiterung. Gespielt wird mit dem Joystick.",
+    "en": "A single-screen platform game in the style of “Donkey Kong”. The climb starts next to a witch’s cauldron in which a captive is being cooked and leads over ladders and sloping walkways to the water tap at the very top. Turning it on puts out the fire under the cauldron. On the way, boulders roll down the walkways and a witch flies past on her broom. A bonus counts down for as long as the climb takes.\n\n8 KB cartridge for the NTSC VIC-20 without memory expansion. Played with a joystick."
+  },
+  "images": {
+    "ss": "images/a8/a85ce655c03aa6c4070d4b98349530700751815b.png",
+    "sstitle": "images/9a/9adbffef2372e0295504d95f011c59bc7a347ebc.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

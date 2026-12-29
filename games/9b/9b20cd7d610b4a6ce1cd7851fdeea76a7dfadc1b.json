@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9b20cd7d610b4a6ce1cd7851fdeea76a7dfadc1b",
+  "md5": "7b0f8bd062c56f597df4fea8b4ebfd10",
+  "crc32": "3c618507",
+  "size": 4831,
+  "format": "PRG",
+  "files": [
+    "Caterpillar (1983)(Romik)[3k].prg"
+  ],
+  "title": "Caterpillar",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "developer": "Jason Benham",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel nach dem Vorbild des Automaten „Centipede“: Eine Raupe kriecht Reihe für Reihe durch ein Feld mit Hindernissen nach unten, und die Spielfigur schießt von unten auf ihre Glieder. Eine Spinne und andere Krabbeltiere stören dabei. Nach jeder dritten Welle folgt eine kurze Bonusrunde, in der innerhalb weniger Sekunden möglichst viele Ziele abzuschießen sind.\n\nFür den VC20 mit 3-KByte-Erweiterung, Steuerung mit dem Joystick. Im Titelbild wählt man mit 1 bis 3 die Stufe; alle 15.000 Punkte gibt es ein zusätzliches Leben.\n\nCode: Jason Benham",
+  "texts": {
+    "de": "Ein Spiel nach dem Vorbild des Automaten „Centipede“: Eine Raupe kriecht Reihe für Reihe durch ein Feld mit Hindernissen nach unten, und die Spielfigur schießt von unten auf ihre Glieder. Eine Spinne und andere Krabbeltiere stören dabei. Nach jeder dritten Welle folgt eine kurze Bonusrunde, in der innerhalb weniger Sekunden möglichst viele Ziele abzuschießen sind.\n\nFür den VC20 mit 3-KByte-Erweiterung, Steuerung mit dem Joystick. Im Titelbild wählt man mit 1 bis 3 die Stufe; alle 15.000 Punkte gibt es ein zusätzliches Leben.\n\nCode: Jason Benham",
+    "en": "A game modelled on the arcade machine “Centipede”: a caterpillar crawls down row by row through a field of obstacles, and the player's figure shoots at its segments from below. A spider and other creepy-crawlies get in the way. Every third wave is followed by a short bonus round in which as many targets as possible have to be shot within a few seconds.\n\nFor the VIC-20 with 3 KB expansion, played with a joystick. The keys 1 to 3 on the title screen select the level, and there is an extra life every 15,000 points.\n\nCode: Jason Benham"
+  },
+  "images": {
+    "ss": "images/58/581137bb165b8c4e10dbac6f97beebef8486a39f.png",
+    "sstitle": "images/56/564ecdb21fde55f0fd0a24bb8ec05e5e9633b201.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

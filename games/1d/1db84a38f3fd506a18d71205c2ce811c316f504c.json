@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1db84a38f3fd506a18d71205c2ce811c316f504c",
+  "md5": "8f52a5399ae4b4aaee4e546396da22c2",
+  "crc32": "565d42f3",
+  "size": 1006,
+  "format": "PRG",
+  "files": [
+    "Zapactris (2002)(Carlsson, Anders).prg"
+  ],
+  "title": "Zapactris",
+  "year": "2002",
+  "publisher": "Anders Carlsson",
+  "developer": "Anders Carlsson",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Umsetzung von Tetris in rund 1 KByte. Fallende Steine aus vier Blöcken werden gedreht und verschoben, volle Reihen verschwinden. Gezählt werden nur die abgeräumten Reihen, Zusatzpunkte für mehrere auf einmal gibt es nicht. Eine Vorschau zeigt den nächsten Stein, und mit der Zahl der Reihen steigt das Tempo.\n\nEntstanden für die Minigame Competition 2002, VC20 ohne Speichererweiterung. Joystick: links und rechts verschieben, Feuer dreht, nach unten lässt den Stein sofort fallen. Die Leertaste startet nach dem Ende eine neue Runde. Der Titel spielt auf „Zapac“ an, den Spitznamen des Autors.\n\nCode: Anders Carlsson",
+  "texts": {
+    "de": "Umsetzung von Tetris in rund 1 KByte. Fallende Steine aus vier Blöcken werden gedreht und verschoben, volle Reihen verschwinden. Gezählt werden nur die abgeräumten Reihen, Zusatzpunkte für mehrere auf einmal gibt es nicht. Eine Vorschau zeigt den nächsten Stein, und mit der Zahl der Reihen steigt das Tempo.\n\nEntstanden für die Minigame Competition 2002, VC20 ohne Speichererweiterung. Joystick: links und rechts verschieben, Feuer dreht, nach unten lässt den Stein sofort fallen. Die Leertaste startet nach dem Ende eine neue Runde. Der Titel spielt auf „Zapac“ an, den Spitznamen des Autors.\n\nCode: Anders Carlsson",
+    "en": "A version of Tetris in about 1 KB. Falling pieces made of four blocks are rotated and moved, and full rows disappear. Only the number of cleared rows is counted; there are no extra points for clearing several at once. A preview shows the next piece, and the speed increases with the number of rows.\n\nCreated for the 2002 Minigame Competition, unexpanded VIC-20. Joystick: left and right move, fire rotates, and down drops the piece at once. The space bar starts a new round after the game ends. The title alludes to “Zapac”, the author's nickname.\n\nCode: Anders Carlsson"
+  },
+  "images": {
+    "ss": "images/3c/3cfba62c911eaa660f568da702fd57fe057c5381.png",
+    "sstitle": "images/f2/f2528cf419d09233a7e4b5a38baa19da238c567b.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

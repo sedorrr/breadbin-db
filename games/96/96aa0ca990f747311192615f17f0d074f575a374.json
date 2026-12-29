@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "96aa0ca990f747311192615f17f0d074f575a374",
+  "md5": "9a0ac8d19771dfe632fdbc9ee76a27cf",
+  "crc32": "76846dde",
+  "size": 2681,
+  "format": "PRG",
+  "files": [
+    "2up11.prg"
+  ],
+  "title": "2up11",
+  "year": "2026",
+  "publisher": "CodeMonkeyATL",
+  "developer": "CodeMonkeyATL",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Ein Schiebepuzzle nach dem Prinzip von „2048“: Auf einem Feld aus 4 × 4 Kästchen rutschen alle Steine in die gewählte Richtung, gleiche Steine verschmelzen zum nächsthöheren. Statt Zahlen zeigen die Steine Zeichen für die Zweierpotenzen. Ziel ist eine möglichst hohe Potenz, bevor das Feld voll ist.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Gesteuert wird mit W, A, S und D; N beginnt neu, M schaltet den Ton um, Q beendet das Spiel.",
+  "texts": {
+    "de": "Ein Schiebepuzzle nach dem Prinzip von „2048“: Auf einem Feld aus 4 × 4 Kästchen rutschen alle Steine in die gewählte Richtung, gleiche Steine verschmelzen zum nächsthöheren. Statt Zahlen zeigen die Steine Zeichen für die Zweierpotenzen. Ziel ist eine möglichst hohe Potenz, bevor das Feld voll ist.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Gesteuert wird mit W, A, S und D; N beginnt neu, M schaltet den Ton um, Q beendet das Spiel.",
+    "en": "A sliding puzzle in the manner of “2048”: on a 4 × 4 board all tiles slide in the chosen direction, and equal tiles merge into the next higher one. Instead of numbers the tiles show characters standing for powers of two. The aim is to reach the highest power possible before the board fills up.\n\nWritten in BASIC for the unexpanded VIC-20. Played with W, A, S and D; N starts a new game, M toggles the sound and Q quits."
+  },
+  "images": {
+    "ss": "images/c6/c64f439f2d348ec3ca2bcb240ce7839a2c1885e6.png",
+    "sstitle": "images/43/439ed5d6bd7bbc612966ea3da673a5979eb9009d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

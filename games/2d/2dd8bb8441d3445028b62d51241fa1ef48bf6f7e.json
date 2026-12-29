@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2dd8bb8441d3445028b62d51241fa1ef48bf6f7e",
+  "md5": "2448eb036e5afa0dacc313fcf4aeb4ce",
+  "crc32": "7fd61ef0",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Trader Trilogy, The (1982)(Pixel)[16k].d64"
+  ],
+  "title": "The Trader Trilogy",
+  "year": "1982",
+  "publisher": "Pixel Productions",
+  "genres": [
+    "Abenteuer / Text",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Ein Weltraum-Abenteuer mit Handel in drei Teilen. Als Händler mit dem Raumschiff Pegasus kauft der Spieler von 1000 Credits Treibstoff und Waren, fliegt Planet und Monde an und versucht, dort gewinnbringend zu verkaufen. Unterwegs warten Rätselfragen, Feilschen mit gewieften Kunden, Flugeinlagen und im dritten Teil Gefahren in den Elendsvierteln von Delta.\n\nFür den VC20 mit 16 KByte Speichererweiterung. Die drei Teile werden nacheinander geladen. Bedient wird über die Tastatur; die Texte sind englisch.",
+  "texts": {
+    "de": "Ein Weltraum-Abenteuer mit Handel in drei Teilen. Als Händler mit dem Raumschiff Pegasus kauft der Spieler von 1000 Credits Treibstoff und Waren, fliegt Planet und Monde an und versucht, dort gewinnbringend zu verkaufen. Unterwegs warten Rätselfragen, Feilschen mit gewieften Kunden, Flugeinlagen und im dritten Teil Gefahren in den Elendsvierteln von Delta.\n\nFür den VC20 mit 16 KByte Speichererweiterung. Die drei Teile werden nacheinander geladen. Bedient wird über die Tastatur; die Texte sind englisch.",
+    "en": "A space trading adventure in three parts. As a trader with the spaceship Pegasus, the player spends 1,000 credits on fuel and goods, visits a planet and moons and tries to sell there at a profit. Along the way there are quiz-like riddles, haggling with shrewd customers, flying sequences and, in the third part, dangers in the slums of Delta.\n\nFor the VIC-20 with 16 KB of memory expansion. The three parts are loaded one after another. Operated from the keyboard; the texts are in English."
+  },
+  "images": {
+    "ss": "images/2d/2d48a1b4114a8d7321013d06bac851bb430904bb.png",
+    "sstitle": "images/f2/f2cadaa0a5eb3f97d9f1f78fa59922f4bfdcfb51.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

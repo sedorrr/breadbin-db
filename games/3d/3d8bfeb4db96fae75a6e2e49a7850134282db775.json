@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3d8bfeb4db96fae75a6e2e49a7850134282db775",
+  "md5": "6f4b3c116b48b632c6b527a34acb46ca",
+  "crc32": "1ed05098",
+  "size": 16384,
+  "format": "CRT",
+  "files": [
+    "Moon Patrol (1983)(Atarisoft)(NTSC)[6000].crt"
+  ],
+  "title": "Moon Patrol",
+  "year": "1983",
+  "publisher": "Atarisoft",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Mit einem Mondfahrzeug geht es über eine nach rechts verlaufende Mondlandschaft. Krater und andere Hindernisse am Boden müssen übersprungen oder weggeschossen werden, während von oben Ufos angreifen. Die Strecke ist in Abschnitte mit Buchstaben als Kontrollpunkten geteilt; wer schneller als die Durchschnittszeit ankommt, erhält Bonuspunkte.\n\nSteckmodul (RX8532, 16 KByte) für den VC20 ohne Speichererweiterung, NTSC. Umsetzung des Automaten von Irem, den Williams in Nordamerika vertrieb. Gesteuert wird mit dem Joystick, F1 startet; über F3 und F5 lassen sich ein oder zwei Spieler sowie die Stufen „Beginner“ und „Champion“ wählen.",
+  "texts": {
+    "de": "Mit einem Mondfahrzeug geht es über eine nach rechts verlaufende Mondlandschaft. Krater und andere Hindernisse am Boden müssen übersprungen oder weggeschossen werden, während von oben Ufos angreifen. Die Strecke ist in Abschnitte mit Buchstaben als Kontrollpunkten geteilt; wer schneller als die Durchschnittszeit ankommt, erhält Bonuspunkte.\n\nSteckmodul (RX8532, 16 KByte) für den VC20 ohne Speichererweiterung, NTSC. Umsetzung des Automaten von Irem, den Williams in Nordamerika vertrieb. Gesteuert wird mit dem Joystick, F1 startet; über F3 und F5 lassen sich ein oder zwei Spieler sowie die Stufen „Beginner“ und „Champion“ wählen.",
+    "en": "A moon buggy drives across a lunar landscape that runs off to the right. Craters and other obstacles on the ground have to be jumped or shot away while UFOs attack from above. The course is divided into sections with lettered checkpoints, and arriving faster than the average time earns bonus points.\n\nCartridge (RX8532, 16 KB) for the unexpanded VIC-20, NTSC. A conversion of the Irem arcade game that Williams distributed in North America. Played with a joystick, started with F1; F3 and F5 select one or two players and the “Beginner” or “Champion” level."
+  },
+  "images": {
+    "ss": "images/c1/c1e4e8233c063a22c7240881a5814c4f23aba6d6.png",
+    "sstitle": "images/6d/6d794925dc00fa0ed56d3ce50f8df2deec54a141.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "2539f458a65bafaf0988c9146725e75438cef8ab",
+  "md5": "a488de691ed0f091c6e83124258f0a53",
+  "crc32": "ebf90305",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Rally-X (1981)(Commodore)(NTSC)[A000].crt"
+  ],
+  "title": "Rally-X",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Hiroaki Suga",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Rennwagen fährt durch ein großes Labyrinth, von dem nur ein Ausschnitt zu sehen ist, und muss Flaggen einsammeln, bevor der Treibstoff ausgeht. Ein Radarschirm am rechten Rand zeigt, wo die Flaggen liegen. Verfolgerwagen jagen den Spieler, Hindernisse versperren Wege, und der Feuerknopf setzt eine Abwehr frei, die die Verfolger aufhält.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung, NTSC, Steuerung mit dem Joystick. Es ist die japanische Fassung von Commodore, entwickelt bei HAL Laboratory nach Namcos Automaten „Rally-X“. Für die übrigen Länder wurde daraus „Radar Rat Race“ mit Mäusen, Ratten und Käse.\n\nCode: Hiroaki Suga",
+  "texts": {
+    "de": "Ein Rennwagen fährt durch ein großes Labyrinth, von dem nur ein Ausschnitt zu sehen ist, und muss Flaggen einsammeln, bevor der Treibstoff ausgeht. Ein Radarschirm am rechten Rand zeigt, wo die Flaggen liegen. Verfolgerwagen jagen den Spieler, Hindernisse versperren Wege, und der Feuerknopf setzt eine Abwehr frei, die die Verfolger aufhält.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung, NTSC, Steuerung mit dem Joystick. Es ist die japanische Fassung von Commodore, entwickelt bei HAL Laboratory nach Namcos Automaten „Rally-X“. Für die übrigen Länder wurde daraus „Radar Rat Race“ mit Mäusen, Ratten und Käse.\n\nCode: Hiroaki Suga",
+    "en": "A racing car drives through a large maze, only part of which is visible, and has to collect flags before the fuel runs out. A radar screen on the right shows where the flags are. Enemy cars chase the player, obstacles block the way, and the fire button releases a defence that holds up the pursuers.\n\n8 KB cartridge for the unexpanded VIC-20, NTSC, played with a joystick. It is Commodore's Japanese version, developed at HAL Laboratory after Namco's arcade game “Rally-X”. For other countries it was turned into “Radar Rat Race” with mice, rats and cheese.\n\nCode: Hiroaki Suga"
+  },
+  "images": {
+    "ss": "images/57/5771b113293a69e13ae0fd9df6f57215cc345347.png",
+    "sstitle": "images/fc/fccab5917b2d44daefa7681db6705310c255b79d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

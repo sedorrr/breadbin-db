@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "39fd1039a54c8cc2f1db699fd743c6e054b3866e",
+  "md5": "b54c88605536c06c940d5e2325809cde",
+  "crc32": "c1700553",
+  "size": 381373,
+  "format": "TAP",
+  "files": [
+    "Skyhawk (1983)(Quicksilva)[3k].tap"
+  ],
+  "title": "Skyhawk",
+  "year": "1983",
+  "publisher": "Quicksilva",
+  "developer": "Steve Lee",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Senkrechtstarter verteidigt der Spieler eine Stadt gegen anfliegende Jagdbomber. Die Landschaft scrollt waagerecht und geht am Ende in den Anfang über, ein Radar zeigt die Gegner. Treibstoff und Raketen sind knapp und werden durch Landen auf den Stützpunkten aufgefüllt, die der Gegner zu bombardieren versucht. Mit steigender Punktzahl greifen größere Verbände an.\n\nKassettenspiel; das Original enthielt eine Fassung für 3 KB und auf der anderen Seite eine für 8 KB Speichererweiterung. Beide sind für PAL gedacht. Gesteuert wird nur mit dem Joystick.\n\nCode: Steve Lee",
+  "texts": {
+    "de": "Mit einem Senkrechtstarter verteidigt der Spieler eine Stadt gegen anfliegende Jagdbomber. Die Landschaft scrollt waagerecht und geht am Ende in den Anfang über, ein Radar zeigt die Gegner. Treibstoff und Raketen sind knapp und werden durch Landen auf den Stützpunkten aufgefüllt, die der Gegner zu bombardieren versucht. Mit steigender Punktzahl greifen größere Verbände an.\n\nKassettenspiel; das Original enthielt eine Fassung für 3 KB und auf der anderen Seite eine für 8 KB Speichererweiterung. Beide sind für PAL gedacht. Gesteuert wird nur mit dem Joystick.\n\nCode: Steve Lee",
+    "en": "Flying a vertical take-off jet, the player defends a town against incoming fighter-bombers. The landscape scrolls horizontally and wraps around, and a radar shows where the enemies are. Fuel and missiles are limited and are replenished by landing on the bases, which the enemy tries to bomb. Larger formations attack as the score rises.\n\nCassette game; the original tape held a version for a 3K expansion on one side and one for an 8K expansion on the other. Both are meant for PAL. Joystick control only.\n\nCode: Steve Lee"
+  },
+  "images": {
+    "ss": "images/d7/d7f106e484da0f0abcb04266d1db6021b4fa358a.png",
+    "sstitle": "images/de/deebc8427c4597c45b5bc77d4a303769e39ca700.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "298bf0dc86da64c881010783cbfaefb350e6024b",
+  "md5": "30695e44968c7512a67dfa00a5446b86",
+  "crc32": "24bffefa",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Meteor Shower (1982)(UMI).prg"
+  ],
+  "title": "Meteor Shower",
+  "year": "1982",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "Ron Paludan",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Aus dem Himmel fallen Meteore, senkrecht oder schräg, auf die Gebäude am unteren Bildrand. Der Spieler schwenkt ein Geschütz in der Mitte und schießt sie ab. Solange noch Gebäude stehen, wächst der Punktestand; ist das letzte zerstört, endet das Spiel. Mit der Zeit werden die Meteore zahlreicher, und für Notfälle gibt es drei Ladungen, die den Himmel leer räumen.\n\nIn Maschinensprache für den VC20 ohne Speichererweiterung. Zu Beginn wählt man eine Stufe von 1 bis 9. Gesteuert wird mit dem Joystick oder mit den Cursortasten zum Schwenken und der Leertaste zum Schießen; F7 zündet eine der Ladungen.",
+  "texts": {
+    "de": "Aus dem Himmel fallen Meteore, senkrecht oder schräg, auf die Gebäude am unteren Bildrand. Der Spieler schwenkt ein Geschütz in der Mitte und schießt sie ab. Solange noch Gebäude stehen, wächst der Punktestand; ist das letzte zerstört, endet das Spiel. Mit der Zeit werden die Meteore zahlreicher, und für Notfälle gibt es drei Ladungen, die den Himmel leer räumen.\n\nIn Maschinensprache für den VC20 ohne Speichererweiterung. Zu Beginn wählt man eine Stufe von 1 bis 9. Gesteuert wird mit dem Joystick oder mit den Cursortasten zum Schwenken und der Leertaste zum Schießen; F7 zündet eine der Ladungen.",
+    "en": "Meteors fall from the sky, straight down or at an angle, onto the buildings at the bottom of the screen. The player swivels a gun in the middle and shoots them down. The score grows for as long as buildings are standing; when the last one is destroyed the game ends. The meteors become more numerous over time, and for emergencies there are three charges that clear the sky.\n\nWritten in machine code for the unexpanded VIC-20. A level from 1 to 9 is chosen at the start. Played with a joystick, or with the cursor keys to swivel and space to fire; F7 sets off one of the charges."
+  },
+  "images": {
+    "ss": "images/42/428ddcc978a37ce71b50e75b4007d5862f636ffe.png",
+    "sstitle": "images/bf/bff0b6a3cbab43811b0b4e6d16b0029fff15c1da.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

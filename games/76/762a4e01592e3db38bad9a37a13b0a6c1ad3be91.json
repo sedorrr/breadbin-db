@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "762a4e01592e3db38bad9a37a13b0a6c1ad3be91",
+  "md5": "a3592f4e49a05680d1979fbb1ab53d4b",
+  "crc32": "ad535222",
+  "size": 6247,
+  "format": "PRG",
+  "files": [
+    "melbass-v20-16k.prg"
+  ],
+  "title": "Mel's Disco Bassoon",
+  "year": "2026",
+  "publisher": "orac81",
+  "developer": "A. Millett (orac81)",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Mel sucht einen Namen für ihre Band. Das Spiel würfelt einen aus und verstreut die Buchstaben über den Bildschirm; der Spieler sammelt sie in der richtigen Reihenfolge ein. Jeder Schritt hinterlässt eine Spur, die nicht mehr überquert werden kann. Fragezeichen ersetzen schlecht erreichbare Buchstaben, Blumen bringen Zusatzpunkte. Mit jedem Level wird der Name um einen Buchstaben länger.\n\nZwei Fassungen: für den VC20 ohne Speichererweiterung mit zufälligen Buchstabenfolgen, mit 16 KByte mit ganzen Wörtern. Gesteuert wird mit dem Joystick oder mit Q, A, O und P; K beendet die Runde.",
+  "texts": {
+    "de": "Mel sucht einen Namen für ihre Band. Das Spiel würfelt einen aus und verstreut die Buchstaben über den Bildschirm; der Spieler sammelt sie in der richtigen Reihenfolge ein. Jeder Schritt hinterlässt eine Spur, die nicht mehr überquert werden kann. Fragezeichen ersetzen schlecht erreichbare Buchstaben, Blumen bringen Zusatzpunkte. Mit jedem Level wird der Name um einen Buchstaben länger.\n\nZwei Fassungen: für den VC20 ohne Speichererweiterung mit zufälligen Buchstabenfolgen, mit 16 KByte mit ganzen Wörtern. Gesteuert wird mit dem Joystick oder mit Q, A, O und P; K beendet die Runde.",
+    "en": "Mel is looking for a name for a band. The game makes one up at random and scatters the letters across the screen, and the player collects them in the right order. Every step leaves a trail that cannot be crossed again. Question marks stand in for letters that are hard to reach, and flowers give bonus points. With each level the name grows by one letter.\n\nTwo versions: one for the unexpanded VIC-20 with random letter sequences, one for 16 KB with whole words. Played with a joystick or with Q, A, O and P; K ends the round."
+  },
+  "images": {
+    "ss": "images/11/118fdbbe34b99275b0300dc1f095c11e86014780.png",
+    "sstitle": "images/d4/d47cbc1e31ea9cfbba8a354492e6400e82ba9ac0.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "0ff35a47933aff4446cbbeaecb0701dd705763b4",
+  "md5": "18e53ac6767e2b89efc38afeb2493537",
+  "crc32": "5b72ceb5",
+  "size": 721916,
+  "format": "TAP",
+  "files": [
+    "Skramble (1983)(Anirog)[16k].tap"
+  ],
+  "title": "Skramble",
+  "year": "1983",
+  "publisher": "Anirog",
+  "developer": "Stephen Hamilton",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Horizontal scrollendes Weltraumspiel nach dem Vorbild des Automaten Scramble. Der Spieler fliegt über Berge, durch Höhlen und zwischen Häuserblocks hindurch, schießt nach vorn und wirft Bomben ab. Raketen steigen vom Boden auf, Feuerbälle lassen sich nicht abschießen, sondern nur umfliegen. Der Treibstoff geht ständig zur Neige und muss an Treibstofflagern aufgefüllt werden. Die Strecke ist in sechs verschieden gefärbte Abschnitte geteilt.\n\nKassettenspiel für den VC20 mit 16 KByte Speichererweiterung, PAL. Gesteuert wird mit dem Joystick; der Feuerknopf löst Schuss und Bombe zugleich aus. Die Bildlage lässt sich vor dem Start mit den Cursortasten anpassen.\n\nCode: Stephen Hamilton",
+  "texts": {
+    "de": "Horizontal scrollendes Weltraumspiel nach dem Vorbild des Automaten Scramble. Der Spieler fliegt über Berge, durch Höhlen und zwischen Häuserblocks hindurch, schießt nach vorn und wirft Bomben ab. Raketen steigen vom Boden auf, Feuerbälle lassen sich nicht abschießen, sondern nur umfliegen. Der Treibstoff geht ständig zur Neige und muss an Treibstofflagern aufgefüllt werden. Die Strecke ist in sechs verschieden gefärbte Abschnitte geteilt.\n\nKassettenspiel für den VC20 mit 16 KByte Speichererweiterung, PAL. Gesteuert wird mit dem Joystick; der Feuerknopf löst Schuss und Bombe zugleich aus. Die Bildlage lässt sich vor dem Start mit den Cursortasten anpassen.\n\nCode: Stephen Hamilton",
+    "en": "A horizontally scrolling space game modelled on the arcade machine Scramble. The player flies over mountains, through caverns and between city blocks, firing ahead and dropping bombs. Rockets rise from the ground, while fireballs cannot be shot and have to be avoided. Fuel runs down constantly and must be topped up at fuel dumps. The route is divided into six sections in different colours.\n\nA cassette game for the VIC-20 with a 16 KB memory expansion, PAL. It is controlled with the joystick; the fire button triggers shot and bomb at the same time. The screen position can be adjusted with the cursor keys before the start.\n\nCode: Stephen Hamilton"
+  },
+  "images": {
+    "ss": "images/2c/2cadc29d115a5259a47b3f3b8e0f24b0eb482c93.png",
+    "sstitle": "images/85/8547278520ad5c40e3683d7b6280ecf20729b314.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

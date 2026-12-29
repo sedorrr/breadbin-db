@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "95fa0bad78ef5761c61a2f2b66e98944f09aa382",
+  "md5": "04aae925c12b8af600d7acf76b526a8e",
+  "crc32": "aa92e38c",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "doomdarks-revenge-vic20.d64"
+  ],
+  "title": "Doomdark's Revenge",
+  "year": "2026",
+  "publisher": "gekka",
+  "developer": "gekka",
+  "genres": [
+    "Strategie",
+    "Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Spectrum-Spiels von Mike Singleton (1985), des Nachfolgers von „The Lords of Midnight“. Luxor und seine Verbündeten ziehen durch das Eisige Reich, um Morkin aus der Gewalt der Zauberin Shareth zu befreien. Die Landschaft wird aus Sicht der jeweiligen Figur gezeigt; unterwegs wirbt man Anführer und Truppen an.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird über die Tastatur.",
+  "texts": {
+    "de": "Eine Umsetzung des Spectrum-Spiels von Mike Singleton (1985), des Nachfolgers von „The Lords of Midnight“. Luxor und seine Verbündeten ziehen durch das Eisige Reich, um Morkin aus der Gewalt der Zauberin Shareth zu befreien. Die Landschaft wird aus Sicht der jeweiligen Figur gezeigt; unterwegs wirbt man Anführer und Truppen an.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird über die Tastatur.",
+    "en": "A conversion of the Spectrum game by Mike Singleton (1985), the sequel to “The Lords of Midnight”. Luxor and his allies travel through the Icemark to free Morkin from the enchantress Shareth. The landscape is shown from the point of view of the current character; leaders and troops can be recruited on the way.\n\nDisk for the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines. Played on the keyboard."
+  },
+  "images": {
+    "ss": "images/a5/a5654451198ca85995968d499a716d2e40fcf33b.png",
+    "sstitle": "images/cc/cc8e47a01ea34e0121828991f1d2a87d3ec023af.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

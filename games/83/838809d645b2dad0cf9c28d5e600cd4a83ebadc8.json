@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "838809d645b2dad0cf9c28d5e600cd4a83ebadc8",
+  "md5": "6e7ae1c3f12c4af608a43342e8818cad",
+  "crc32": "ce14df99",
+  "size": 9379,
+  "format": "PRG",
+  "files": [
+    "missile-command.prg"
+  ],
+  "title": "Missile Command",
+  "year": "2026",
+  "publisher": "Beamrider",
+  "developer": "Beamrider",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung der Atari-2600-Fassung des Automatenspiels. Raketen fallen auf sechs Städte herab. Der Spieler führt ein Fadenkreuz und lässt Abwehrraketen dort explodieren, wo sie die Angreifer erwischen; sein Vorrat ist je Welle begrenzt. Sind alle Städte zerstört, ist das Spiel vorbei.\n\nProgramm für den VC20 mit 24-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick oder einer Amiga-Maus, M wechselt zwischen beiden; F1 wählt das Level, F3 den Schwierigkeitsgrad.",
+  "texts": {
+    "de": "Eine Umsetzung der Atari-2600-Fassung des Automatenspiels. Raketen fallen auf sechs Städte herab. Der Spieler führt ein Fadenkreuz und lässt Abwehrraketen dort explodieren, wo sie die Angreifer erwischen; sein Vorrat ist je Welle begrenzt. Sind alle Städte zerstört, ist das Spiel vorbei.\n\nProgramm für den VC20 mit 24-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick oder einer Amiga-Maus, M wechselt zwischen beiden; F1 wählt das Level, F3 den Schwierigkeitsgrad.",
+    "en": "A conversion of the Atari 2600 version of the arcade game. Missiles fall on six cities. The player moves a crosshair and lets defensive missiles explode where they will catch the attackers; the supply per wave is limited. When all the cities are destroyed the game is over.\n\nProgram for the VIC-20 with 24 KB expansion, runs on PAL and NTSC machines. Played with a joystick or an Amiga mouse, with M switching between them; F1 selects the level and F3 the difficulty."
+  },
+  "images": {
+    "ss": "images/81/8143a0f4ac61f1fcdbc3c1937c046fba522e555b.png",
+    "sstitle": "images/64/64971070010669a26da1b170750c4e058381ad19.png"
+  },
+  "platform": "vc20",
+  "model": "24k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b5915e82f965f77b76379ea29ee9f20252313207",
+  "md5": "f1299257e177a951a60720a958e21b63",
+  "crc32": "d754b1ed",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Attack of the Mutant Camels (1983)(HES)(NTSC-PAL)[a][A000].crt"
+  ],
+  "title": "Attack of the Mutant Camels",
+  "year": "1983",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem kleinen Schiff, das sich im unteren Spielraster bewegt, schießt der Spieler auf herabwandernde Ketten von Droiden. Von den Rändern feuern Geschützpaare, die man im Auge behalten muss, dazu kommen Ablenker, die Schüsse umlenken, Verräter und in manchen Zonen mutierte Kamele. Das Spiel ist der Nachfolger von Gridrunner und erschien in Großbritannien als Matrix: Gridrunner 2; mit dem gleichnamigen Kamel-Spiel für den C64 hat es nur den Namen gemein.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick, vor dem Start lässt sich die Anfangsstufe wählen.\n\nSpielentwurf und Code: Jeff Minter",
+  "texts": {
+    "de": "Mit einem kleinen Schiff, das sich im unteren Spielraster bewegt, schießt der Spieler auf herabwandernde Ketten von Droiden. Von den Rändern feuern Geschützpaare, die man im Auge behalten muss, dazu kommen Ablenker, die Schüsse umlenken, Verräter und in manchen Zonen mutierte Kamele. Das Spiel ist der Nachfolger von Gridrunner und erschien in Großbritannien als Matrix: Gridrunner 2; mit dem gleichnamigen Kamel-Spiel für den C64 hat es nur den Namen gemein.\n\n8-KByte-Steckmodul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick, vor dem Start lässt sich die Anfangsstufe wählen.\n\nSpielentwurf und Code: Jeff Minter",
+    "en": "Steering a small ship that moves around the lower grid, the player shoots at chains of droids winding down the screen. Gun pairs fire in from the edges and have to be watched, and there are also deflectors that redirect shots, traitors and, in some zones, mutant camels. The game is the sequel to Gridrunner and was released in Britain as Matrix: Gridrunner 2; it shares only its name with the camel game for the C64.\n\n8 KB cartridge for the unexpanded VIC-20, runs on PAL and NTSC. Played with a joystick, and the starting level can be chosen before the game begins.\n\nDesign and code: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/02/02e4bf84e76bca3bcf5c5e345a626252d06a9be3.png",
+    "sstitle": "images/0a/0a09654530438f8592b757edf1801b897207ff0b.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

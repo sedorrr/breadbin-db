@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "5b4b0355d67de41299f4af31407834159b053d5f",
+  "md5": "f6c827157fb5b2c31fd1d7204b4084be",
+  "crc32": "4b43a8ce",
+  "size": 8057,
+  "format": "PRG",
+  "files": [
+    "Mega Omega (2004)(Persson, Anders)[8k].prg"
+  ],
+  "title": "Mega Omega",
+  "year": "2004",
+  "publisher": "Boray",
+  "developer": "Anders Persson",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "In der „Omegan-Prüfung“ steuert man die Omegan-Spinne, ein Fluggerät, das in Bodennähe auf und ab hüpft. Nur dort lässt es sich lenken; auf Tastendruck schnellt es davon, prallt von den Wänden ab und soll dabei das Omega-Zeichen treffen. Hindernisse kosten bei jeder Berührung Schildenergie und werden von Level zu Level mehr. Am Ende gibt eine Jury ihr Urteil ab.\n\nDas Spiel benötigt 8 KByte Speichererweiterung; empfohlen wird ein PAL-Gerät, der Autor bietet auch eine NTSC-Fassung an. Zum Abspringen dient eine beliebige Taste. Mit C lässt sich das Bild vor dem Start per Cursortasten zentrieren.\n\nCode: Anders Persson (Boray)",
+  "texts": {
+    "de": "In der „Omegan-Prüfung“ steuert man die Omegan-Spinne, ein Fluggerät, das in Bodennähe auf und ab hüpft. Nur dort lässt es sich lenken; auf Tastendruck schnellt es davon, prallt von den Wänden ab und soll dabei das Omega-Zeichen treffen. Hindernisse kosten bei jeder Berührung Schildenergie und werden von Level zu Level mehr. Am Ende gibt eine Jury ihr Urteil ab.\n\nDas Spiel benötigt 8 KByte Speichererweiterung; empfohlen wird ein PAL-Gerät, der Autor bietet auch eine NTSC-Fassung an. Zum Abspringen dient eine beliebige Taste. Mit C lässt sich das Bild vor dem Start per Cursortasten zentrieren.\n\nCode: Anders Persson (Boray)",
+    "en": "In the “Omegan Trial” you pilot the Omegan Spider, a craft that bounces up and down near the ground. It can only be steered there; at the press of a key it shoots off, rebounds from the walls and is meant to hit the omega sign on the way. Every collision with an obstacle costs shield energy, and each level adds more of them. At the end a jury delivers its verdict.\n\nThe game needs an 8 KB memory expansion; a PAL machine is recommended, and the author also offers an NTSC version. Any key makes the craft jump. Pressing C before the start lets you centre the picture with the cursor keys.\n\nCode: Anders Persson (Boray)"
+  },
+  "images": {
+    "ss": "images/3d/3d6e79a01512c9529ae8bd95a96e50174c59c84e.png",
+    "sstitle": "images/ea/ea5e524ca3df02d9a1e91798dcc9059663b77d3f.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "56940d5155887be6d30f2eb2313aefd13dc9ac5b",
+  "md5": "fb9533f85e8713a20515014d61b7a0e3",
+  "crc32": "a86f3072",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Dancing Bear, The (1983)(Koala)(NTSC)[2000][multipart].crt"
+  ],
+  "title": "The Dancing Bear",
+  "year": "1983",
+  "publisher": "Koala Technologies",
+  "developer": "Audio Light",
+  "genres": [
+    "Lernspiel",
+    "Gelegenheitsspiel"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Unterhaltungsprogramm, in dem ein Bär auf einer Bühne tanzt, während ein zweiter Klavier spielt. Der Benutzer stellt Schritt für Schritt eigene Tänze zusammen, wiederholt Abschnitte, schmückt die Bühne mit Requisiten und schreibt eigene Musik dazu. Außerdem gibt es ein Merkspiel, bei dem man die Bewegungen des Bären nachmacht.\n\n16-KByte-Steckmodul für den VC20, NTSC. Bedient wird es mit dem Grafiktablett KoalaPad und einer Schablone. Tänze samt Musik und Requisiten lassen sich auf Kassette speichern.\n\nCode und Gestaltung: Greg Hospelhorn, Rosemarie Rotunno, Rick Parfitt (Audio Light)",
+  "texts": {
+    "de": "Ein Unterhaltungsprogramm, in dem ein Bär auf einer Bühne tanzt, während ein zweiter Klavier spielt. Der Benutzer stellt Schritt für Schritt eigene Tänze zusammen, wiederholt Abschnitte, schmückt die Bühne mit Requisiten und schreibt eigene Musik dazu. Außerdem gibt es ein Merkspiel, bei dem man die Bewegungen des Bären nachmacht.\n\n16-KByte-Steckmodul für den VC20, NTSC. Bedient wird es mit dem Grafiktablett KoalaPad und einer Schablone. Tänze samt Musik und Requisiten lassen sich auf Kassette speichern.\n\nCode und Gestaltung: Greg Hospelhorn, Rosemarie Rotunno, Rick Parfitt (Audio Light)",
+    "en": "An entertainment program in which one bear dances on a stage while another plays the piano. The user puts together dances step by step, repeats sections, decorates the stage with props and writes music to go with them. There is also a memory game in which the player copies the bear's moves.\n\n16 KB cartridge for the VIC-20, NTSC. It is operated with the KoalaPad touch tablet and an overlay. Dances, including music and props, can be saved to tape.\n\nCode and design: Greg Hospelhorn, Rosemarie Rotunno, Rick Parfitt (Audio Light)"
+  },
+  "images": {
+    "ss": "images/f8/f8609b9a4e6a825276ae3206e35701f2309087ce.png",
+    "sstitle": "images/f8/f8609b9a4e6a825276ae3206e35701f2309087ce.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

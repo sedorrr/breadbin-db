@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "12af146c46dade4afb767a93542889dc3ca3782b",
+  "md5": "047aa332c6eebc0f7a947004f8b079b9",
+  "crc32": "e63ccce0",
+  "size": 512117,
+  "format": "TAP",
+  "files": [
+    "Kaktus (1983)(Supersoft)[8k].tap"
+  ],
+  "title": "Kaktus",
+  "year": "1983",
+  "publisher": "Supersoft",
+  "developer": "Brian Cotton",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Unter einem großen Kaktus läuft eine Taschenratte durch ihren Gang und schießt auf Wespen und Hornissen, die immer tiefer herabschwärmen. Ihre Säuretropfen fressen Löcher in den Boden, ein Bussard wirft Eier, und ein Maulwurf kann Löcher verschließen und die Figur dabei oben festsetzen. Das Spiel endet, wenn die drei Leben verbraucht sind oder der Kaktus umfällt.\n\nBenötigt mindestens 8 KByte Speichererweiterung. Gesteuert wird mit Joystick oder Tastatur.\n\nCode: Brian Cotton",
+  "texts": {
+    "de": "Unter einem großen Kaktus läuft eine Taschenratte durch ihren Gang und schießt auf Wespen und Hornissen, die immer tiefer herabschwärmen. Ihre Säuretropfen fressen Löcher in den Boden, ein Bussard wirft Eier, und ein Maulwurf kann Löcher verschließen und die Figur dabei oben festsetzen. Das Spiel endet, wenn die drei Leben verbraucht sind oder der Kaktus umfällt.\n\nBenötigt mindestens 8 KByte Speichererweiterung. Gesteuert wird mit Joystick oder Tastatur.\n\nCode: Brian Cotton",
+    "en": "Below a large cactus a gopher runs along its tunnel and shoots at wasps and hornets that swarm ever lower. Their acid drops eat holes into the ground, a buzzard drops eggs, and a mole can close holes and trap the gopher above ground. The game ends when the three lives are used up or the cactus falls.\n\nNeeds at least an 8 KB memory expansion. Played with joystick or keyboard.\n\nCode: Brian Cotton"
+  },
+  "images": {
+    "ss": "images/65/659581166f0a76dc8a0dc2e8967b27304282882d.png",
+    "sstitle": "images/b2/b26967befc3bb12bc0dceb3026b8264ada3163fc.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

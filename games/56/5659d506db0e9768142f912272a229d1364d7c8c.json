@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5659d506db0e9768142f912272a229d1364d7c8c",
+  "md5": "25b0182e517a39d0e69455a7a3f1a964",
+  "crc32": "544e88d9",
+  "size": 2195,
+  "format": "PRG",
+  "files": [
+    "Sport Sport (2002)(Eeben, Aleksi).prg"
+  ],
+  "title": "Sport Sport",
+  "year": "2002",
+  "publisher": "CNCD",
+  "developer": "Aleksi Eeben",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-4",
+  "synopsis": "Ein Laufwettbewerb für bis zu vier Spieler. Jeder Läufer hängt an einer einzigen Taste, die möglichst schnell hintereinander gedrückt werden muss, um Tempo aufzunehmen und zu halten. Zur Wahl stehen Strecken über 100, 200, 400, 800 und 1.500 Meter.\n\nFür den VC20 ohne Speichererweiterung, mit großen animierten Figuren. F1 startet, F3 stellt die Zahl der Spieler ein, F5 die Strecke. Gelaufen wird mit Pfeil links (Rot), INST/DEL (Blau), Commodore-Taste (Afro) und Cursor rechts (Nude).",
+  "texts": {
+    "de": "Ein Laufwettbewerb für bis zu vier Spieler. Jeder Läufer hängt an einer einzigen Taste, die möglichst schnell hintereinander gedrückt werden muss, um Tempo aufzunehmen und zu halten. Zur Wahl stehen Strecken über 100, 200, 400, 800 und 1.500 Meter.\n\nFür den VC20 ohne Speichererweiterung, mit großen animierten Figuren. F1 startet, F3 stellt die Zahl der Spieler ein, F5 die Strecke. Gelaufen wird mit Pfeil links (Rot), INST/DEL (Blau), Commodore-Taste (Afro) und Cursor rechts (Nude).",
+    "en": "A running contest for up to four players. Each runner is tied to a single key that has to be tapped as rapidly as possible to pick up and keep speed. Races over 100, 200, 400, 800 and 1,500 metres are available.\n\nFor the unexpanded VIC-20, with large animated figures. F1 starts, F3 sets the number of players and F5 the distance. The runners are controlled with arrow left (Red), INST/DEL (Blue), the Commodore key (Afro) and cursor right (Nude)."
+  },
+  "images": {
+    "ss": "images/09/0903d2967329bee5a41a07b46c4cb28ba823f9f9.png",
+    "sstitle": "images/db/db172d0ee5bf6ea9b4671438e2f6fded1f4944cb.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

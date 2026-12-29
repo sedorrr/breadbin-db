@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "120d16e63e39dbbedab539322db24a9ebfd48108",
+  "md5": "4a9383995ca47674d01c2855d3675066",
+  "crc32": "ff97ed5d",
+  "size": 577680,
+  "format": "TAP",
+  "files": [
+    "Panzer Duel (1982)(Commodore)[8k].tap"
+  ],
+  "title": "Panzer Duel",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Strategie",
+    "Geschicklichkeit"
+  ],
+  "players": "2",
+  "synopsis": "Artillerieduell für zwei Personen: Zwei Panzer stehen links und rechts von einem Berg, der bei jeder Partie neu entsteht. Abwechselnd geben beide Seiten Geschwindigkeit und Abschusswinkel ein, dann fliegt das Geschoss in einer sichtbaren Bahn über den Bildschirm. Nach jedem Schuss dreht der Wind; Richtung und Stärke zeigt eine Sonne am Himmel an. Einschläge sprengen Stücke aus dem Berg, ein Treffer am gegnerischen Panzer beendet die Runde.\n\nKassettenspiel für den VC20 mit 8 KByte Speichererweiterung, Texte englisch. Eingaben über die Tastatur: Geschwindigkeit 100 bis 600, Winkel bis 75 Grad.",
+  "texts": {
+    "de": "Artillerieduell für zwei Personen: Zwei Panzer stehen links und rechts von einem Berg, der bei jeder Partie neu entsteht. Abwechselnd geben beide Seiten Geschwindigkeit und Abschusswinkel ein, dann fliegt das Geschoss in einer sichtbaren Bahn über den Bildschirm. Nach jedem Schuss dreht der Wind; Richtung und Stärke zeigt eine Sonne am Himmel an. Einschläge sprengen Stücke aus dem Berg, ein Treffer am gegnerischen Panzer beendet die Runde.\n\nKassettenspiel für den VC20 mit 8 KByte Speichererweiterung, Texte englisch. Eingaben über die Tastatur: Geschwindigkeit 100 bis 600, Winkel bis 75 Grad.",
+    "en": "An artillery duel for two players: two tanks stand to the left and right of a hill that is generated afresh for each game. Taking turns, both sides enter velocity and trajectory, and the shell then flies across the screen in a visible arc. The wind changes after every shot; its direction and strength are shown by a sun in the sky. Impacts blast pieces out of the hill, and a hit on the enemy tank ends the round.\n\nCassette game for the VIC-20 with 8 KB memory expansion, texts in English. Everything is entered on the keyboard: velocity from 100 to 600, angle up to 75 degrees."
+  },
+  "images": {
+    "ss": "images/bd/bdc740c556e74b4fa7686ee50d808c8f0af7d315.png",
+    "sstitle": "images/a2/a20cf2c94d9ac053ed17d2ab27289f5f820df513.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

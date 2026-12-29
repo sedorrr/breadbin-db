@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "4838ad99e260fbf1fbc851c0f4d0f87719f3e8e9",
+  "md5": "92a0f574306b40123a6ba5bac2df1215",
+  "crc32": "15a24c3e",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Turmoil (1982)(Sirius)[a][A000].crt"
+  ],
+  "title": "Turmoil",
+  "year": "1982",
+  "publisher": "Sirius Software",
+  "developer": "Jeremy Jones",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Das eigene Raumschiff fährt in einem senkrechten Schacht in der Bildmitte auf und ab und schießt nach links und rechts in sieben waagerechte Gänge, durch die Außerirdische heranrasen. Pfeile, die den Bildschirm einmal überquert haben, werden zu Panzern, die sich nur von hinten zerstören lassen. Ein Preis am Ende eines Gangs muss rechtzeitig eingesammelt werden, sonst wird er zur schnellen Kanonenkugel. Neun Level werden zunehmend schneller, und später sind die Gänge zeitweise unsichtbar.\n\nDas Modul läuft ohne Speichererweiterung. Gespielt wird mit dem Joystick, der Feuerknopf schießt und beginnt nach dem Spielende eine neue Runde. Mit F5 lässt sich der Level wählen, auch während des Spiels. Entworfen hat das Spiel Mark Turmell.\n\nCode: Jeremy Jones · Spielidee: Mark Turmell",
+  "texts": {
+    "de": "Das eigene Raumschiff fährt in einem senkrechten Schacht in der Bildmitte auf und ab und schießt nach links und rechts in sieben waagerechte Gänge, durch die Außerirdische heranrasen. Pfeile, die den Bildschirm einmal überquert haben, werden zu Panzern, die sich nur von hinten zerstören lassen. Ein Preis am Ende eines Gangs muss rechtzeitig eingesammelt werden, sonst wird er zur schnellen Kanonenkugel. Neun Level werden zunehmend schneller, und später sind die Gänge zeitweise unsichtbar.\n\nDas Modul läuft ohne Speichererweiterung. Gespielt wird mit dem Joystick, der Feuerknopf schießt und beginnt nach dem Spielende eine neue Runde. Mit F5 lässt sich der Level wählen, auch während des Spiels. Entworfen hat das Spiel Mark Turmell.\n\nCode: Jeremy Jones · Spielidee: Mark Turmell",
+    "en": "Your spaceship moves up and down a vertical shaft in the centre of the screen and shoots left and right into seven horizontal lanes along which aliens come racing in. Arrows that have crossed the screen once turn into tanks, which can only be destroyed from behind. A prize at the end of a lane has to be collected in time, or it becomes a fast cannonball. The nine levels get faster and faster, and later on the lanes are invisible at times.\n\nThe cartridge runs without memory expansion. It is played with the joystick; the fire button shoots and starts a new round after the game ends. F5 selects the level, even during play. The game was designed by Mark Turmell.\n\nCode: Jeremy Jones · Game design: Mark Turmell"
+  },
+  "images": {
+    "ss": "images/92/92d58b6da9d0acead57538f772ea58343944a86e.png",
+    "sstitle": "images/db/db6b6abaf4007caed21302e6d40c1ff3774386c5.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

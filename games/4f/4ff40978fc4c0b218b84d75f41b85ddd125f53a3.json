@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4ff40978fc4c0b218b84d75f41b85ddd125f53a3",
+  "md5": "f9cade228453785162fe389b31079be9",
+  "crc32": "ff2d61c8",
+  "size": 271414,
+  "format": "TAP",
+  "files": [
+    "Scrambler (1982)(Solar).tap"
+  ],
+  "title": "Scrambler",
+  "year": "1982",
+  "publisher": "Solar Software",
+  "developer": "J. P. Shay",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler fliegt über die Oberfläche des Mars, weicht Berggipfeln aus und greift mit Raketen und Bomben die Raketenstellungen und Treibstofflager am Boden an. Unterwegs kommen ihm auch Asteroiden entgegen. Für eine Partie stehen drei Schiffe zur Verfügung, gespielt wird auf Punkte.\n\nKassette für den VC20 ohne Speichererweiterung; ein Vorprogramm zeigt die Anleitung und lädt dann das Spiel. Beim Joystick steuern oben und unten die Höhe, Feuer schießt und links wirft eine Bombe. Auf der Tastatur sind es Q (hoch), A (runter), O (Bombe) und P (Feuer).\n\nCode: J. P. Shay",
+  "texts": {
+    "de": "Der Spieler fliegt über die Oberfläche des Mars, weicht Berggipfeln aus und greift mit Raketen und Bomben die Raketenstellungen und Treibstofflager am Boden an. Unterwegs kommen ihm auch Asteroiden entgegen. Für eine Partie stehen drei Schiffe zur Verfügung, gespielt wird auf Punkte.\n\nKassette für den VC20 ohne Speichererweiterung; ein Vorprogramm zeigt die Anleitung und lädt dann das Spiel. Beim Joystick steuern oben und unten die Höhe, Feuer schießt und links wirft eine Bombe. Auf der Tastatur sind es Q (hoch), A (runter), O (Bombe) und P (Feuer).\n\nCode: J. P. Shay",
+    "en": "The player flies over the surface of Mars, avoids mountain peaks and attacks rockets and fuel dumps on the ground with missiles and bombs. Asteroids also turn up along the way. Each game gives three ships, and the aim is a high score.\n\nCassette for the unexpanded VIC-20; an introductory program shows the instructions and then loads the game. On the joystick, up and down control the height, fire shoots and left drops a bomb. On the keyboard the keys are Q (up), A (down), O (bomb) and P (fire).\n\nCode: J. P. Shay"
+  },
+  "images": {
+    "ss": "images/9f/9f7441116702d272cf7e759ad97ea00dcbd16eeb.png",
+    "sstitle": "images/81/81ce595caaba90433a7ead6c850441a9d2da10cd.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

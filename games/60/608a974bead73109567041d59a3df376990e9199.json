@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "608a974bead73109567041d59a3df376990e9199",
+  "md5": "1b10c5ab57b39bd04746c4f9250b74f8",
+  "crc32": "b54731fa",
+  "size": 205580,
+  "format": "TAP",
+  "files": [
+    "Trap (1981)(Creative).tap"
+  ],
+  "title": "Trap",
+  "year": "1981",
+  "publisher": "Creative Software",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Spieler und VC20 ziehen je eine wachsende Mauer über das Spielfeld. Wer in den Rand, in die eigene oder in die gegnerische Mauer fährt, verliert die Runde, und der andere bekommt einen Punkt. Verliert der Computer, wird das Spiel schneller.\n\nIm Programm heißt es „VIC Trap“; es läuft auf dem VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten U (hoch), N (runter), H (links) und K (rechts). Creative Software brachte es auf einer Kassette zusammen mit „Bounce Out“ und einem U-Boot-Spiel heraus.",
+  "texts": {
+    "de": "Spieler und VC20 ziehen je eine wachsende Mauer über das Spielfeld. Wer in den Rand, in die eigene oder in die gegnerische Mauer fährt, verliert die Runde, und der andere bekommt einen Punkt. Verliert der Computer, wird das Spiel schneller.\n\nIm Programm heißt es „VIC Trap“; es läuft auf dem VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten U (hoch), N (runter), H (links) und K (rechts). Creative Software brachte es auf einer Kassette zusammen mit „Bounce Out“ und einem U-Boot-Spiel heraus.",
+    "en": "The player and the VIC-20 each draw a growing wall across the playing field. Whoever runs into the border, their own wall or the opponent's wall loses the round, and the other side scores a point. When the computer loses, the game speeds up.\n\nThe program calls itself „VIC Trap“; it runs on the unexpanded VIC-20. It is controlled with a joystick or with the keys U (up), N (down), H (left) and K (right). Creative Software released it on one cassette together with „Bounce Out“ and a submarine game."
+  },
+  "images": {
+    "ss": "images/86/86459f3dcace98114bc10842ca4a86ac0898a407.png",
+    "sstitle": "images/ca/ca4224d65a9c7f0a24ecafb738c499c10a859766.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

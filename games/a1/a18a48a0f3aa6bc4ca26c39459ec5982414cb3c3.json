@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a18a48a0f3aa6bc4ca26c39459ec5982414cb3c3",
+  "md5": "0923320d5b4f7ef5c2bb9324ac9aaa8b",
+  "crc32": "e239c6ed",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Crawler (1983)(Anirog).prg"
+  ],
+  "title": "Crawler",
+  "year": "1983",
+  "publisher": "Anirog",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Schießspiel nach dem Vorbild von „Centipede“: Ein Kriechtier windet sich über den Bildschirm und wird Glied für Glied abgeschossen, wobei jedes getroffene Glied als Pilz liegen bleibt. Dazwischen kommt von links ein weiterer Gegner hereingehüpft.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick; gestartet wird mit Shift.",
+  "texts": {
+    "de": "Ein Schießspiel nach dem Vorbild von „Centipede“: Ein Kriechtier windet sich über den Bildschirm und wird Glied für Glied abgeschossen, wobei jedes getroffene Glied als Pilz liegen bleibt. Dazwischen kommt von links ein weiterer Gegner hereingehüpft.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick; gestartet wird mit Shift.",
+    "en": "A shooter modelled on “Centipede”: a creature winds its way across the screen and is shot apart segment by segment, each segment hit staying behind as a mushroom. Now and then another enemy bounces in from the left.\n\nRuns on the unexpanded VIC-20, played with a joystick; Shift starts the game."
+  },
+  "images": {
+    "ss": "images/c1/c1bb7a8b66cc09644eaa8461b6c38d06c60858fc.png",
+    "sstitle": "images/a6/a695e57a6537af839b71b8a6e237bc6c40fd7a64.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

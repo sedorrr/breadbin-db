@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "3b7bae709d3ff367068a5bd22220e5d6ea983131",
+  "md5": "59f4886f8e2c38262f2583de8b4bbaf3",
+  "crc32": "e3cb3dc9",
+  "size": 268920,
+  "format": "TAP",
+  "files": [
+    "Pak Bomber (1982)(HES).tap"
+  ],
+  "title": "Pak Bomber",
+  "year": "1982",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "John O’Hare",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Am oberen Bildrand wandert eine Figur mit großen Augen hin und her, die an die Geister aus „Pac-Man“ erinnert, und lässt Bomben fallen. Der Spieler verschiebt unten einen Fänger und muss jede Bombe auffangen, bevor sie den Boden erreicht. Mit jeder geschafften Runde fallen mehr Bomben in schnellerer Folge; ein Fehlgriff kostet einen von drei Fängern. Bei 20.000 Punkten kommt einer dazu. Das Prinzip gleicht „Kaboom!“ und „Avalanche“.\n\nBASIC mit Maschinenroutinen auf Kassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit den Tasten , und /, F1 startet jede Runde.",
+  "texts": {
+    "de": "Am oberen Bildrand wandert eine Figur mit großen Augen hin und her, die an die Geister aus „Pac-Man“ erinnert, und lässt Bomben fallen. Der Spieler verschiebt unten einen Fänger und muss jede Bombe auffangen, bevor sie den Boden erreicht. Mit jeder geschafften Runde fallen mehr Bomben in schnellerer Folge; ein Fehlgriff kostet einen von drei Fängern. Bei 20.000 Punkten kommt einer dazu. Das Prinzip gleicht „Kaboom!“ und „Avalanche“.\n\nBASIC mit Maschinenroutinen auf Kassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit den Tasten , und /, F1 startet jede Runde.",
+    "en": "A figure with big eyes, reminiscent of the ghosts in “Pac-Man”, wanders back and forth at the top of the screen and drops bombs. At the bottom the player moves a catcher and has to catch every bomb before it reaches the ground. With each completed round more bombs fall in quicker succession; a miss costs one of three catchers. Another one is added at 20,000 points. The principle is that of “Kaboom!” and “Avalanche”.\n\nBASIC with machine-code routines, on cassette for the unexpanded VIC-20. Played with the , and / keys; F1 starts each round."
+  },
+  "images": {
+    "ss": "images/40/40e574e8e5f3ddca91ad2d2a98abcb005897845e.png",
+    "sstitle": "images/92/92acbbf30ceff27bc0754da8cdcbb645fa318dfd.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "632cde1baa9fc480755b86bdb8c79e1c85138f0f",
+  "md5": "a9c0692af304e649eeff5db3027f92dc",
+  "crc32": "7a6dab15",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Nightcrawler (1982)(Rabbit).prg"
+  ],
+  "title": "Nightcrawler",
+  "year": "1982",
+  "publisher": "Interesting Software",
+  "developer": "Jimmy Huey",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Wurm, der Nightcrawler, kriecht durch einen Wald und muss in Stücke geschossen werden. Daneben ist eine an Pac-Man erinnernde Figur unterwegs, die ihm ebenfalls zu Leibe rückt. Das Prinzip ähnelt „Centipede“; die Schwierigkeitsstufe wird vor dem Start gewählt.\n\nFür den VC20 ohne Speichererweiterung. Gesteuert wird wahlweise mit Joystick oder Tastatur. In Großbritannien erschien das Spiel bei Rabbit Software.\n\nCode: Jimmy Huey",
+  "texts": {
+    "de": "Ein Wurm, der Nightcrawler, kriecht durch einen Wald und muss in Stücke geschossen werden. Daneben ist eine an Pac-Man erinnernde Figur unterwegs, die ihm ebenfalls zu Leibe rückt. Das Prinzip ähnelt „Centipede“; die Schwierigkeitsstufe wird vor dem Start gewählt.\n\nFür den VC20 ohne Speichererweiterung. Gesteuert wird wahlweise mit Joystick oder Tastatur. In Großbritannien erschien das Spiel bei Rabbit Software.\n\nCode: Jimmy Huey",
+    "en": "A worm, the Nightcrawler, creeps through a forest and has to be shot to pieces. A Pac-Man-like figure is also on the move and goes after it as well. The idea resembles “Centipede”; the difficulty level is chosen before the start.\n\nFor the unexpanded VIC-20. Played with either joystick or keyboard. In the United Kingdom the game was released by Rabbit Software.\n\nCode: Jimmy Huey"
+  },
+  "images": {
+    "ss": "images/33/334fdc717988bcc0ac5ee172d97df9999e054796.png",
+    "sstitle": "images/51/51ec099f0e655c03b2495693043770d7586c8180.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

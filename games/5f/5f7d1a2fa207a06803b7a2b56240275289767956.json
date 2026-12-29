@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "5f7d1a2fa207a06803b7a2b56240275289767956",
+  "md5": "9a27043bbe601e31bde906307b322d95",
+  "crc32": "04508e30",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Gridrunner (1982)(Llamasoft).prg"
+  ],
+  "title": "Gridrunner",
+  "year": "1982",
+  "publisher": "Llamasoft",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem Gitternetz im All steuert man ein kleines Schiff, das sich frei bewegt und nach oben schießt. Lange, gegliederte Gegnerketten schlängeln sich im Zickzack herab und zerfallen bei Treffern in Teilstücke, ähnlich wie in „Centipede“. Zusätzlich feuern an den Rändern des Gitters die X-Y-Zapper Impulse über das Feld, denen man ausweichen muss. Das Spiel umfasst zwanzig Angriffswellen.\n\nLäuft auf dem VC20 ohne Speichererweiterung. In Großbritannien erschien es bei Llamasoft auf Kassette (PAL). Gesteuert wird mit dem Joystick. HES brachte das Spiel als Steckmodul heraus, davon gibt es Fassungen für NTSC und PAL.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Auf einem Gitternetz im All steuert man ein kleines Schiff, das sich frei bewegt und nach oben schießt. Lange, gegliederte Gegnerketten schlängeln sich im Zickzack herab und zerfallen bei Treffern in Teilstücke, ähnlich wie in „Centipede“. Zusätzlich feuern an den Rändern des Gitters die X-Y-Zapper Impulse über das Feld, denen man ausweichen muss. Das Spiel umfasst zwanzig Angriffswellen.\n\nLäuft auf dem VC20 ohne Speichererweiterung. In Großbritannien erschien es bei Llamasoft auf Kassette (PAL). Gesteuert wird mit dem Joystick. HES brachte das Spiel als Steckmodul heraus, davon gibt es Fassungen für NTSC und PAL.\n\nCode: Jeff Minter",
+    "en": "On a grid in space the player steers a small ship that moves freely and fires upwards. Long segmented chains of enemies zigzag down the screen and break into pieces when hit, much as in “Centipede”. In addition, the X-Y zappers at the edges of the grid send pulses across the field that have to be dodged. The game has twenty attack waves.\n\nRuns on the unexpanded VIC-20. In the UK it was released by Llamasoft on cassette (PAL). Played with a joystick. HES released the game on cartridge, with versions for NTSC and PAL.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/42/42fc7c285ee1273a0ec56313fa41e293cfdae464.png",
+    "sstitle": "images/4f/4fe6f6136f4ea4a2412fc84be6002cac7d49897c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

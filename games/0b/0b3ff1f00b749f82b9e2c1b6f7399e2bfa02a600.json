@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0b3ff1f00b749f82b9e2c1b6f7399e2bfa02a600",
+  "md5": "7baff46c72d4916562f03f58e3054bab",
+  "crc32": "4c8f7a6f",
+  "size": 411654,
+  "format": "TAP",
+  "files": [
+    "Maze Gold (1984)(Visions).tap"
+  ],
+  "title": "Maze Gold",
+  "year": "1984",
+  "publisher": "Visions",
+  "developer": "Keith Osborne",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler führt eine Figur durch ein Labyrinth voller Säulen und sammelt fünf Goldsäcke zu je 100 Punkten ein, ohne Monster oder Säulen zu berühren. Danach geht es ins nächste Labyrinth; wem es zu schwierig wird, der kann es auch vorzeitig durch einen von vier Ausgängen verlassen. Alle drei Labyrinthe kommt ein Monster hinzu, bis es sechs sind. Vier Leben stehen zur Verfügung.\n\nKassette für den VC20 ohne Speichererweiterung. Vor dem Start wählt man eine von sechs Schwierigkeitsstufen. Gesteuert wird mit dem Joystick oder den Tasten U (hoch), N (runter), H (links) und J (rechts); F1 hält das Spiel an, F3 setzt es fort, F5 schaltet den Ton um. Im Programm heißt das Spiel „Mazmegold“.\n\nCode: Keith Osborne",
+  "texts": {
+    "de": "Der Spieler führt eine Figur durch ein Labyrinth voller Säulen und sammelt fünf Goldsäcke zu je 100 Punkten ein, ohne Monster oder Säulen zu berühren. Danach geht es ins nächste Labyrinth; wem es zu schwierig wird, der kann es auch vorzeitig durch einen von vier Ausgängen verlassen. Alle drei Labyrinthe kommt ein Monster hinzu, bis es sechs sind. Vier Leben stehen zur Verfügung.\n\nKassette für den VC20 ohne Speichererweiterung. Vor dem Start wählt man eine von sechs Schwierigkeitsstufen. Gesteuert wird mit dem Joystick oder den Tasten U (hoch), N (runter), H (links) und J (rechts); F1 hält das Spiel an, F3 setzt es fort, F5 schaltet den Ton um. Im Programm heißt das Spiel „Mazmegold“.\n\nCode: Keith Osborne",
+    "en": "The player guides a figure through a maze full of pillars and collects five bags of gold worth 100 points each without touching monsters or pillars. That opens the way to the next maze; anyone finding it too difficult can also leave early by one of four exits. After every three mazes another monster joins in, up to a maximum of six. There are four lives.\n\nCassette for the unexpanded VIC-20. One of six skill levels is chosen before the start. Played with a joystick or the keys U (up), N (down), H (left) and J (right); F1 pauses, F3 resumes and F5 toggles the sound. Inside the program the game is called “Mazmegold”.\n\nCode: Keith Osborne"
+  },
+  "images": {
+    "ss": "images/26/261363abb39b4a4dfb0a834a2c3444348bf0d3dd.png",
+    "sstitle": "images/90/9055a0e2d9846f8c4c23f35a5aed9281bc5168a4.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

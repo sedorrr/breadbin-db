@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "956d5c99c70cfcb73c31cdc7e3d6f128972cc81d",
+  "md5": "a468c1eca0f1a129236e5add7346e721",
+  "crc32": "9cc6ebd2",
+  "size": 173465,
+  "format": "TAP",
+  "files": [
+    "Mangrove (1983)(Supersoft).tap"
+  ],
+  "title": "Mangrove",
+  "year": "1983",
+  "publisher": "Audiogenic",
+  "genres": [
+    "Action",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "In den Mangrovensümpfen wächst eine Zellkolonie nach den Regeln von Conways „Game of Life“. Der Spieler setzt mit seinem Cursor neue Zellen und jagt zugleich die Keime, die sie angreifen; einzeln stehende Zellen sterben ab. Drei Mal lassen sich alle Keime auf einen Schlag beseitigen, und das Spiel endet, wenn keine Zelle mehr lebt.\n\nVC20 ohne Speichererweiterung, Kassette. Die Kassette enthielt eine Tastaturfassung (U hoch, N runter, F oder B links, K rechts) und eine für den Joystick. Das Spiel erschien bei Audiogenic und wurde auch von Supersoft vertrieben.",
+  "texts": {
+    "de": "In den Mangrovensümpfen wächst eine Zellkolonie nach den Regeln von Conways „Game of Life“. Der Spieler setzt mit seinem Cursor neue Zellen und jagt zugleich die Keime, die sie angreifen; einzeln stehende Zellen sterben ab. Drei Mal lassen sich alle Keime auf einen Schlag beseitigen, und das Spiel endet, wenn keine Zelle mehr lebt.\n\nVC20 ohne Speichererweiterung, Kassette. Die Kassette enthielt eine Tastaturfassung (U hoch, N runter, F oder B links, K rechts) und eine für den Joystick. Das Spiel erschien bei Audiogenic und wurde auch von Supersoft vertrieben.",
+    "en": "In the mangrove swamps a colony of cells grows according to the rules of Conway's “Game of Life”. With a cursor the player plants new cells while chasing the microbes that attack them; isolated cells die off. Three times per game all microbes can be wiped out at once, and the game ends when no cell is left alive.\n\nRuns on the unexpanded VIC-20, from cassette. The cassette held a keyboard version (U up, N down, F or B left, K right) and a joystick version. The game was published by Audiogenic and also sold by Supersoft."
+  },
+  "images": {
+    "ss": "images/39/39790a52997a0e68e24caf6b4f695c8ff59e81e6.png",
+    "sstitle": "images/d6/d64c05e7b2a926486c836307c6783332daf7f565.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

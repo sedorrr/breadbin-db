@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "08bd25248d1b5a28ae7946286c9ce31c102f4ee8",
+  "md5": "490cb2aa40a312d72b67a407059c4009",
+  "crc32": "1858a122",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Motocross Racer (1983)(Xonox)(NTSC)[a][A000].crt"
+  ],
+  "title": "Motocross Racer",
+  "year": "1983",
+  "publisher": "Xonox",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Ein Motorradrennen über drei Strecken, die in möglichst kurzer Zeit zu bewältigen sind. Im Zeitfahren durch die Wüste blickt man von hinten auf die Maschine und weicht Hindernissen wie Felsen und Kakteen aus, danach folgt eine kurvige Bergauffahrt in der Draufsicht. Den Abschluss bildet ein seitlich scrollendes Strandrennen mit Hindernissen und weiteren Fahrern. Stürze kosten Zeit; wer zu oft stürzt oder zu lange braucht, scheidet aus.\n\nModul für den VC20 ohne Speichererweiterung in NTSC-Norm. Gestartet wird mit dem Feuerknopf, die Anzeige am unteren Rand nennt Punkte, Zeit und Geschwindigkeit. Das Spiel erschien außerdem für Atari 2600, ColecoVision und C64.",
+  "texts": {
+    "de": "Ein Motorradrennen über drei Strecken, die in möglichst kurzer Zeit zu bewältigen sind. Im Zeitfahren durch die Wüste blickt man von hinten auf die Maschine und weicht Hindernissen wie Felsen und Kakteen aus, danach folgt eine kurvige Bergauffahrt in der Draufsicht. Den Abschluss bildet ein seitlich scrollendes Strandrennen mit Hindernissen und weiteren Fahrern. Stürze kosten Zeit; wer zu oft stürzt oder zu lange braucht, scheidet aus.\n\nModul für den VC20 ohne Speichererweiterung in NTSC-Norm. Gestartet wird mit dem Feuerknopf, die Anzeige am unteren Rand nennt Punkte, Zeit und Geschwindigkeit. Das Spiel erschien außerdem für Atari 2600, ColecoVision und C64.",
+    "en": "A motorcycle race over three courses that have to be completed as quickly as possible. The desert time trial is seen from behind the bike as you dodge obstacles such as rocks and cacti, followed by a winding hill climb viewed from above. The finale is a side-scrolling beach race with obstacles and other riders. Crashes cost time, and crashing too often or taking too long ends the game.\n\nCartridge for the VIC-20 without memory expansion, NTSC standard. The fire button starts the game, and the display at the bottom shows score, time and speed. The game was also released for the Atari 2600, ColecoVision and C64."
+  },
+  "images": {
+    "ss": "images/70/702cc80c347acbb5aa3ff7559d8c7e107e54c62d.png",
+    "sstitle": "images/93/93745bb16396905be35ec41636bef2144cee6453.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

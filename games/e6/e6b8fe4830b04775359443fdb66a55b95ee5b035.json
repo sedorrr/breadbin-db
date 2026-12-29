@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "e6b8fe4830b04775359443fdb66a55b95ee5b035",
+  "md5": "fb26d9a262d68c10de7fed8774347264",
+  "crc32": "747d872b",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Tank Atak (1982)(Supersoft)(PAL)[a][A000].crt"
+  ],
+  "title": "Tank Atak",
+  "year": "1982",
+  "publisher": "Supersoft",
+  "developer": "B. Cotton",
+  "genres": [
+    "Action",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein Panzerspiel nach dem Vorbild des Automaten Battlezone. Der Spieler steuert einen Panzer und bekämpft gegnerische Panzer. Das Spiel zeigt den letzten Punktestand und den Bestwert an.\n\nSteckmodul für den VC20 ohne Speichererweiterung, PAL. Gesteuert wird mit dem Joystick. Anders als die Vektorgrafik der Vorlage zeichnet diese Fassung die Objekte als ausgefüllte Flächen.\n\nCode: B. Cotton",
+  "texts": {
+    "de": "Ein Panzerspiel nach dem Vorbild des Automaten Battlezone. Der Spieler steuert einen Panzer und bekämpft gegnerische Panzer. Das Spiel zeigt den letzten Punktestand und den Bestwert an.\n\nSteckmodul für den VC20 ohne Speichererweiterung, PAL. Gesteuert wird mit dem Joystick. Anders als die Vektorgrafik der Vorlage zeichnet diese Fassung die Objekte als ausgefüllte Flächen.\n\nCode: B. Cotton",
+    "en": "A tank game modelled on the arcade game Battlezone. The player drives a tank and fights enemy tanks. The game shows the last score and the high score.\n\nCartridge for the unexpanded VIC-20, PAL. Played with a joystick. Unlike the vector graphics of the original, this version draws its objects as solid shapes.\n\nCode: B. Cotton"
+  },
+  "images": {
+    "ss": "images/d8/d8f822a2d868a44036bccb2712726139487ac7ba.png",
+    "sstitle": "images/d8/d8f822a2d868a44036bccb2712726139487ac7ba.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

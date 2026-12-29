@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2100d4d96a68b5c523c740f6e3c935e4811c6843",
+  "md5": "f3df15246eb4b8f6a95aafe37ccf3745",
+  "crc32": "6678daf4",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Tomarc the Barbarian (1984)(Xonox)(NTSC-PAL)[a][A000].crt"
+  ],
+  "title": "Tomarc the Barbarian",
+  "year": "1984",
+  "publisher": "Xonox",
+  "genres": [
+    "Action / Abenteuer",
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Der Barbar Tomarc sucht in unterirdischen Höhlen nach seinem Schwert, um eine gefangene Frau zu befreien. Er läuft und springt durch Räume mit Plattformen und mehreren Ausgängen und muss dabei Ratten ausweichen.\n\nSteckmodul mit 8 KByte für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC, gesteuert mit dem Joystick. Xonox veröffentlichte das Spiel auch für Atari 2600, ColecoVision und C64.",
+  "texts": {
+    "de": "Der Barbar Tomarc sucht in unterirdischen Höhlen nach seinem Schwert, um eine gefangene Frau zu befreien. Er läuft und springt durch Räume mit Plattformen und mehreren Ausgängen und muss dabei Ratten ausweichen.\n\nSteckmodul mit 8 KByte für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC, gesteuert mit dem Joystick. Xonox veröffentlichte das Spiel auch für Atari 2600, ColecoVision und C64.",
+    "en": "Tomarc the barbarian searches underground caves for his sword in order to free a captive woman. He runs and jumps through rooms with platforms and several exits and has to avoid rats on the way.\n\n8 KB cartridge for the unexpanded VIC-20, runs on PAL and NTSC, controlled with a joystick. Xonox also released the game for the Atari 2600, ColecoVision and C64."
+  },
+  "images": {
+    "ss": "images/08/084b2a5b7c46945d4e8aae1955d67944cd2bf7e0.png",
+    "sstitle": "images/f7/f7d6d12dad3854a1a0572307268a1594f812a9e5.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "6e4c249f7f419f3fe56d83a3f7270999961d81a6",
+  "md5": "01611552e585d2a94a2742d4f5d43f75",
+  "crc32": "cd39b0ec",
+  "size": 993,
+  "format": "PRG",
+  "files": [
+    "Reconnectris (2002)(Carlsson, Anders).prg"
+  ],
+  "title": "Reconnectris",
+  "year": "2002",
+  "publisher": "Anders Carlsson",
+  "developer": "Anders Carlsson",
+  "genres": [
+    "Brettspiele",
+    "Denkspiel"
+  ],
+  "players": "2",
+  "synopsis": "Mischung aus Vier gewinnt und Tetris für zwei Personen. Blau und Rot lassen abwechselnd Steine in ein Feld mit acht Spalten fallen; vier gleiche in einer Linie gewinnen. Ist die unterste Reihe voll, verschwindet sie und alles rückt nach unten. Statt einen Stein zu setzen, kann man auch eine Reihe seitlich verschieben: Was am Rand hinausgeht, kommt gegenüber wieder herein, danach fallen lose Steine nach. Entstehen dabei Viererreihen für beide, endet das Spiel unentschieden.\n\nVC20 ohne Speichererweiterung, das Programm ist rund 1 KByte groß. Tastatur: Cursortasten wählen die Spalte, die Leertaste lässt den Stein fallen. RETURN wechselt zur Reihenauswahl, F1 und F3 verschieben die Reihe. Texte englisch.\n\nCode: Anders Carlsson",
+  "texts": {
+    "de": "Mischung aus Vier gewinnt und Tetris für zwei Personen. Blau und Rot lassen abwechselnd Steine in ein Feld mit acht Spalten fallen; vier gleiche in einer Linie gewinnen. Ist die unterste Reihe voll, verschwindet sie und alles rückt nach unten. Statt einen Stein zu setzen, kann man auch eine Reihe seitlich verschieben: Was am Rand hinausgeht, kommt gegenüber wieder herein, danach fallen lose Steine nach. Entstehen dabei Viererreihen für beide, endet das Spiel unentschieden.\n\nVC20 ohne Speichererweiterung, das Programm ist rund 1 KByte groß. Tastatur: Cursortasten wählen die Spalte, die Leertaste lässt den Stein fallen. RETURN wechselt zur Reihenauswahl, F1 und F3 verschieben die Reihe. Texte englisch.\n\nCode: Anders Carlsson",
+    "en": "A mixture of Connect Four and Tetris for two players. Blue and red take turns dropping pieces into a field with eight columns; four of a kind in a line win. When the bottom row is full, it disappears and everything moves down. Instead of placing a piece, a player can also shift a row sideways: whatever leaves at one edge comes back in at the other, and loose pieces then drop. If this creates lines of four for both sides, the game is a draw.\n\nUnexpanded VIC-20, the program is about 1 KB in size. Keyboard: the cursor keys select the column and the space bar drops the piece. RETURN switches to choosing a row, and F1 and F3 shift it. Texts in English.\n\nCode: Anders Carlsson"
+  },
+  "images": {
+    "ss": "images/5a/5ad38afa10fe04ac2138ee6aa090b7d77e8499e5.png",
+    "sstitle": "images/16/162b521d1456b19c4980781bf890fb8d9c2ffed8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

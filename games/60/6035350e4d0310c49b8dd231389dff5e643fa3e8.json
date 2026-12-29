@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6035350e4d0310c49b8dd231389dff5e643fa3e8",
+  "md5": "e90dc61dfc5d1a3e1a16c510f7c3acdd",
+  "crc32": "2d65d542",
+  "size": 885103,
+  "format": "TAP",
+  "files": [
+    "Galactic Abductor (1983)(Anirog)[16k].tap"
+  ],
+  "title": "Galactic Abductors",
+  "year": "1983",
+  "publisher": "Anirog",
+  "developer": "Jeff",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Mit einer mehrfarbigen Laserbasis verteidigt der Spieler eine Reihe von Menschen gegen außerirdische Greifvögel, die in wechselnden Formationen herabstoßen und sie entführen wollen. Jeder Vogel braucht vier Treffer. Abgeworfene Eier werden zu Minen, die die Basis ansteuern und sich nur mit einer besonderen Joystickbewegung beseitigen lassen.\n\nVC20 mit 16 KByte Speichererweiterung, Kassette. Gespielt wird mit dem Joystick. Den Hintergrund bilden Sterne und eine grüne Bergkette.\n\nCode: Jeff",
+  "texts": {
+    "de": "Mit einer mehrfarbigen Laserbasis verteidigt der Spieler eine Reihe von Menschen gegen außerirdische Greifvögel, die in wechselnden Formationen herabstoßen und sie entführen wollen. Jeder Vogel braucht vier Treffer. Abgeworfene Eier werden zu Minen, die die Basis ansteuern und sich nur mit einer besonderen Joystickbewegung beseitigen lassen.\n\nVC20 mit 16 KByte Speichererweiterung, Kassette. Gespielt wird mit dem Joystick. Den Hintergrund bilden Sterne und eine grüne Bergkette.\n\nCode: Jeff",
+    "en": "With a multicolour laser base the player defends a row of humanoids against alien hawks that swoop down in changing formations to carry them off. Each bird takes four hits. Dropped eggs turn into homing mines that can only be destroyed with a particular joystick movement.\n\nCassette for the VIC-20 with 16 KB of expansion memory. Played with a joystick. The background shows stars and a green mountain range.\n\nCode: Jeff"
+  },
+  "images": {
+    "ss": "images/e0/e0ff9f2065db219cb6e5a0aca9195f979db6389c.png",
+    "sstitle": "images/cc/ccee126504e2ecd1523614d04b3e36ea54941653.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

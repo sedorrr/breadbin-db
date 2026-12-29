@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "de28c398b188c04a1d01ee6eee521be2d33ea2b1",
+  "md5": "f27781f33b6c8991f29126d63d170bb8",
+  "crc32": "351d78b0",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Sir Lancelot (1983)(Xonox)(NTSC-PAL)[A000].crt"
+  ],
+  "title": "Sir Lancelot",
+  "year": "1983",
+  "publisher": "Xonox",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ritter Lancelot kämpft auf einem geflügelten Pferd am Himmel über einer Burg gegen Drachen. Mit Flügelschlägen hält man die Höhe, ähnlich wie im Automaten „Joust“, und muss die Gegner in der richtigen Höhe mit der Lanze treffen. Die Drachen kommen in Gruppen, drei Leben stehen bereit.\n\nSteckmodul mit 8 KByte für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick, der Feuerknopf lässt das Pferd mit den Flügeln schlagen. Xonox veröffentlichte das Spiel auch für Atari 2600, ColecoVision und C64.",
+  "texts": {
+    "de": "Ritter Lancelot kämpft auf einem geflügelten Pferd am Himmel über einer Burg gegen Drachen. Mit Flügelschlägen hält man die Höhe, ähnlich wie im Automaten „Joust“, und muss die Gegner in der richtigen Höhe mit der Lanze treffen. Die Drachen kommen in Gruppen, drei Leben stehen bereit.\n\nSteckmodul mit 8 KByte für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick, der Feuerknopf lässt das Pferd mit den Flügeln schlagen. Xonox veröffentlichte das Spiel auch für Atari 2600, ColecoVision und C64.",
+    "en": "Sir Lancelot rides a winged horse in the sky above a castle and fights dragons. Flapping the wings keeps him airborne, much as in the arcade game “Joust”, and opponents have to be struck with the lance at the right height. The dragons arrive in groups, and there are three lives.\n\n8 KB cartridge for the unexpanded VIC-20, runs on PAL and NTSC. Controlled with a joystick; the fire button makes the horse flap its wings. Xonox also released the game for the Atari 2600, ColecoVision and C64."
+  },
+  "images": {
+    "ss": "images/63/63ec706334715501a67c77d344e836c9419c41a6.png",
+    "sstitle": "images/4d/4dc620c4e4b0f016a9761b1a9128f731f38487b0.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4216de96ee45f211fb2bd8f127065a09c0eb7689",
+  "md5": "bab117ffc5549de2068443ed3c357a0f",
+  "crc32": "7869ee01",
+  "size": 241208,
+  "format": "TAP",
+  "files": [
+    "Harvester (1982)(Pixel).tap"
+  ],
+  "title": "Harvester",
+  "year": "1982",
+  "publisher": "Pixel Productions",
+  "genres": [
+    "Strategie",
+    "Brettspiele"
+  ],
+  "players": "2-4",
+  "synopsis": "Zugbasiertes Strategiespiel für zwei bis vier Personen: In den Strahlungsfeldern des Planeten Delta wird Boosterspice geerntet. Jede Erntemaschine fährt geradlinig waagerecht, senkrecht oder diagonal und sammelt dabei Einheiten ein, die als Punkte zählen. Abgeerntete Felder und der Rand begrenzen die Fahrt; wer keinen Zug mehr machen kann, scheidet aus und verliert seine Punkte.\n\nKassettenspiel für den VC20 ohne Speichererweiterung in englischer Sprache. Züge werden als Fahrzeugbuchstabe und Richtungsziffer (etwa A6) eingegeben und mit RETURN bestätigt. Auf der Rückseite der Kassette lag zusätzlich das Spiel Brainstorm.",
+  "texts": {
+    "de": "Zugbasiertes Strategiespiel für zwei bis vier Personen: In den Strahlungsfeldern des Planeten Delta wird Boosterspice geerntet. Jede Erntemaschine fährt geradlinig waagerecht, senkrecht oder diagonal und sammelt dabei Einheiten ein, die als Punkte zählen. Abgeerntete Felder und der Rand begrenzen die Fahrt; wer keinen Zug mehr machen kann, scheidet aus und verliert seine Punkte.\n\nKassettenspiel für den VC20 ohne Speichererweiterung in englischer Sprache. Züge werden als Fahrzeugbuchstabe und Richtungsziffer (etwa A6) eingegeben und mit RETURN bestätigt. Auf der Rückseite der Kassette lag zusätzlich das Spiel Brainstorm.",
+    "en": "A turn-based strategy game for two to four people: boosterspice is harvested in the radiation fields of the planet Delta. Each harvester craft moves in a straight line horizontally, vertically or diagonally, collecting units that count as points. Harvested squares and the edge limit the run; a player who can no longer move is out and loses their score.\n\nCassette game in English for the unexpanded VIC-20. Moves are entered as a craft letter and a direction number (for example A6) and confirmed with RETURN. The game Brainstorm was included on the other side of the cassette."
+  },
+  "images": {
+    "ss": "images/1c/1cf0d6b193fa2925cc4e0f0b1dc1804d5a33b264.png",
+    "sstitle": "images/1a/1a10c6fda9d2396150f7cec21970d56d674d2b09.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

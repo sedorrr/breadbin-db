@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "abad1f98fc96a96972f53a2da46e87015ed7c8cb",
+  "md5": "432f41be5d9d7f30d465c797ce5aa912",
+  "crc32": "911079e3",
+  "size": 104,
+  "format": "PRG",
+  "files": [
+    "Cyclons (1983)(Rabbit)[8k][multipart].prg"
+  ],
+  "title": "Cyclons",
+  "year": "1983",
+  "publisher": "Rabbit Software",
+  "developer": "Syntax Software",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein kleines Raumschiff treibt frei über den Bildschirm und wird von roten Cyclons verfolgt, die schießen oder rammen. Sie werden abgeschossen oder dazu gebracht, miteinander zu kollidieren oder an den Bergen zu zerschellen. Zerstörte Gegner werden ersetzt, mit der Zeit werden es mehr, und später taucht ein weiteres Schiff auf, dem man ausweichen muss.\n\nVor dem Start lassen sich vier Schwierigkeitsgrade, ein schneller Einstieg, abprallende Schüsse und eine Gebirgslandschaft am unteren Bildrand einstellen; Berührungen mit den Bergen sind tödlich. Gespielt wird mit dem Joystick, geschossen wird in acht Richtungen. Das Spiel ist für 8 KByte Speichererweiterung und PAL-Geräte vorgesehen. In Nordamerika erschien es bei Softsmith.",
+  "texts": {
+    "de": "Ein kleines Raumschiff treibt frei über den Bildschirm und wird von roten Cyclons verfolgt, die schießen oder rammen. Sie werden abgeschossen oder dazu gebracht, miteinander zu kollidieren oder an den Bergen zu zerschellen. Zerstörte Gegner werden ersetzt, mit der Zeit werden es mehr, und später taucht ein weiteres Schiff auf, dem man ausweichen muss.\n\nVor dem Start lassen sich vier Schwierigkeitsgrade, ein schneller Einstieg, abprallende Schüsse und eine Gebirgslandschaft am unteren Bildrand einstellen; Berührungen mit den Bergen sind tödlich. Gespielt wird mit dem Joystick, geschossen wird in acht Richtungen. Das Spiel ist für 8 KByte Speichererweiterung und PAL-Geräte vorgesehen. In Nordamerika erschien es bei Softsmith.",
+    "en": "A small spaceship drifts freely across the screen, pursued by red Cyclons that shoot at it or try to ram it. They can be shot, or lured into colliding with each other or crashing into the mountains. Destroyed enemies are replaced, their number grows over time, and later another ship appears that has to be avoided.\n\nBefore starting you can set four skill levels, a fast start, ricocheting shots and a mountain range along the bottom of the screen; touching the mountains is fatal. The game is played with a joystick, and shots can be fired in eight directions. It is intended for an 8 KB memory expansion and PAL machines. In North America it was released by Softsmith."
+  },
+  "images": {
+    "ss": "images/89/895ae6fdc875347dac35fca1d7697d978e564643.png",
+    "sstitle": "images/f5/f5ed65542720a89334a0241a7d96f7302a5e7dbd.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "c92a0b46ffab1c2b3d4ae394c06094350847b742",
+  "md5": "224f6613d046a046d3b667a3397e0fd0",
+  "crc32": "8a93469c",
+  "size": 730728,
+  "format": "TAP",
+  "files": [
+    "Victrek (1982)(HES).tap"
+  ],
+  "title": "Victrek",
+  "year": "1982",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Gunter Koch",
+  "genres": [
+    "Strategie",
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein Star-Trek-Spiel nach dem Muster der frühen Großrechnerprogramme. Mit der Enterprise durchsucht der Spieler eine Galaxie aus 49 Sektoren und hat 20 Minuten Zeit, alle Klingonen zu beseitigen. Karte, Nahscan, Hyperantrieb und Bewegung im Sektor werden als Befehle eingegeben. Trifft man auf einen Klingonen, folgt eine Schießszene, in der man ihn aus der Bewegung heraus treffen muss. Energie und Torpedos sind begrenzt und werden an Sternenbasen aufgefüllt.\n\nIn BASIC auf Kassette; das Band enthält eine Fassung für den VC20 ohne Speichererweiterung und eine größere für 8 KByte, in der das Andocken an die Basis mit dem Joystick gesteuert wird. Befehle: C Karte, S Nahscan, H Hyperantrieb, M Bewegen, F Feuern. Für den Kampf wird ein Joystick benötigt.",
+  "texts": {
+    "de": "Ein Star-Trek-Spiel nach dem Muster der frühen Großrechnerprogramme. Mit der Enterprise durchsucht der Spieler eine Galaxie aus 49 Sektoren und hat 20 Minuten Zeit, alle Klingonen zu beseitigen. Karte, Nahscan, Hyperantrieb und Bewegung im Sektor werden als Befehle eingegeben. Trifft man auf einen Klingonen, folgt eine Schießszene, in der man ihn aus der Bewegung heraus treffen muss. Energie und Torpedos sind begrenzt und werden an Sternenbasen aufgefüllt.\n\nIn BASIC auf Kassette; das Band enthält eine Fassung für den VC20 ohne Speichererweiterung und eine größere für 8 KByte, in der das Andocken an die Basis mit dem Joystick gesteuert wird. Befehle: C Karte, S Nahscan, H Hyperantrieb, M Bewegen, F Feuern. Für den Kampf wird ein Joystick benötigt.",
+    "en": "A Star Trek game modelled on the early mainframe programs. With the Enterprise, the player searches a galaxy of 49 sectors and has 20 minutes to eliminate all Klingons. Map, short-range scan, hyperwarp and movement within a sector are entered as commands. Meeting a Klingon leads to a shooting scene in which it has to be hit while moving. Energy and torpedoes are limited and are replenished at bases.\n\nWritten in BASIC on cassette; the tape holds one version for the unexpanded VIC-20 and a larger one for 8 KB, in which docking at a base is controlled with the joystick. Commands: C map, S short-range scan, H hyperwarp, M move, F fire. A joystick is required for combat."
+  },
+  "images": {
+    "ss": "images/67/670936de1aa69555e54754254368476622fe43c3.png",
+    "sstitle": "images/e1/e1f6fa0b66cfbd954245402d6a0d84c675ad10fe.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

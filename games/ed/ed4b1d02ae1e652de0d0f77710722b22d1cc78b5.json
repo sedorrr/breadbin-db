@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ed4b1d02ae1e652de0d0f77710722b22d1cc78b5",
+  "md5": "4fe2f3e5c2b102cf6979b883b2afd0e0",
+  "crc32": "5c10241d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Empire_of_Karn_VIC20_35K.d64"
+  ],
+  "title": "Empire of Karn",
+  "year": "2026",
+  "publisher": "booyaa",
+  "developer": "booyaa",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des C64-Adventures von Ian Gray (Interceptor Micros, 1985), des zweiten Teils der Karn-Reihe. Im Reich des Kaisers Callastheon schmiedet der König Zheff Umsturzpläne. Der Spieler zieht als Fremder mit seinem Gefährten Darin los, um das Reich zu retten. Bilder zeigen die Orte, eingegeben werden einfache englische Befehle.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, mit Musik von Chris Cox. Während das Menü lädt, läuft das kleine Spiel Micro Rescue. Das Menü enthält Anleitung, Vorgeschichte und Lösung, F1 zeigt im Spiel eine Karte. In VICE muss die genaue Laufwerksemulation (True Drive Emulation) eingeschaltet sein.",
+  "texts": {
+    "de": "Eine Umsetzung des C64-Adventures von Ian Gray (Interceptor Micros, 1985), des zweiten Teils der Karn-Reihe. Im Reich des Kaisers Callastheon schmiedet der König Zheff Umsturzpläne. Der Spieler zieht als Fremder mit seinem Gefährten Darin los, um das Reich zu retten. Bilder zeigen die Orte, eingegeben werden einfache englische Befehle.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, mit Musik von Chris Cox. Während das Menü lädt, läuft das kleine Spiel Micro Rescue. Das Menü enthält Anleitung, Vorgeschichte und Lösung, F1 zeigt im Spiel eine Karte. In VICE muss die genaue Laufwerksemulation (True Drive Emulation) eingeschaltet sein.",
+    "en": "A conversion of the C64 adventure by Ian Gray (Interceptor Micros, 1985), the second part of the Karn series. In the realm of Emperor Callastheon, King Zheff is plotting to overthrow him. As the Stranger, the player sets out with a companion, Darin, to save the empire. Pictures show the locations, and simple English commands are typed in.\n\nDisk for the VIC-20 with 35 KB expansion, with music by Chris Cox. The small game Micro Rescue can be played while the menu loads. The menu contains instructions, the background story and a solution, and F1 shows a map during the game. In VICE, True Drive Emulation has to be switched on."
+  },
+  "images": {
+    "ss": "images/03/03208d1c424ee936f89d9efdb06d56b1449c669a.png",
+    "sstitle": "images/aa/aa5d2e2767d2f8dd7ddafa861880b8eee6043a5b.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "ca6b01b6238e44b47eccb76bec9c650afd55e2b3",
+  "md5": "f79e3e3a6ebd6ad4921a1581c69765d2",
+  "crc32": "f0ed300d",
+  "size": 769140,
+  "format": "TAP",
+  "files": [
+    "Hektik (1984)(Mastertronic)[8k].tap"
+  ],
+  "title": "Hektik",
+  "year": "1984",
+  "publisher": "Mastertronic",
+  "developer": "Kelvin Hepburn",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf mehreren durch Leitern verbundenen Etagen jagen Außerirdische den Spieler. Er gräbt Löcher in den Boden, wartet, bis ein Verfolger hineinfällt, und schüttet das Loch über ihm zu, ähnlich wie im Automaten „Space Panic“. Rote, blaue und türkise Gegner sind unterschiedlich zäh; wer sich befreit, kann sich ab dem zweiten Bild in eine widerstandsfähigere Art verwandeln. Für jedes Bild stehen zweieinhalb Minuten zur Verfügung.\n\nVC20 mit 8-KByte-Speichererweiterung, Kassette, Steuerung mit Joystick oder Tastatur. Man beginnt mit drei Leben, bei 7.000 Punkten gibt es ein zusätzliches; die Spielstärke ist vor Beginn wählbar.\n\nCode: Kelvin Hepburn",
+  "texts": {
+    "de": "Auf mehreren durch Leitern verbundenen Etagen jagen Außerirdische den Spieler. Er gräbt Löcher in den Boden, wartet, bis ein Verfolger hineinfällt, und schüttet das Loch über ihm zu, ähnlich wie im Automaten „Space Panic“. Rote, blaue und türkise Gegner sind unterschiedlich zäh; wer sich befreit, kann sich ab dem zweiten Bild in eine widerstandsfähigere Art verwandeln. Für jedes Bild stehen zweieinhalb Minuten zur Verfügung.\n\nVC20 mit 8-KByte-Speichererweiterung, Kassette, Steuerung mit Joystick oder Tastatur. Man beginnt mit drei Leben, bei 7.000 Punkten gibt es ein zusätzliches; die Spielstärke ist vor Beginn wählbar.\n\nCode: Kelvin Hepburn",
+    "en": "Aliens chase the player across several floors linked by ladders. The player digs holes, waits for a pursuer to drop in and then fills the hole on top of it, much as in the arcade game “Space Panic”. Red, blue and cyan enemies differ in toughness, and from the second screen on one that climbs out can turn into a hardier kind. Each screen allows two and a half minutes.\n\nFor the VIC-20 with an 8 KB memory expansion, on cassette, played with a joystick or the keyboard. There are three lives, an extra one at 7,000 points, and the skill level is chosen before play.\n\nCode: Kelvin Hepburn"
+  },
+  "images": {
+    "ss": "images/2f/2f3aff80436d4d969455c45ec4779bdf87ed8cd4.png",
+    "sstitle": "images/20/206151b52bac897d309ac04aeda92f7e9198f5d7.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

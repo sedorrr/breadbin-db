@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5800a783207ffc0df000eb3d1065194c5ed389e7",
+  "md5": "d1cc87d3c62283817815b2b1f6b68e34",
+  "crc32": "51246959",
+  "size": 3753,
+  "format": "PRG",
+  "files": [
+    "Crazey Cavey (1985)(Mastertronic).prg"
+  ],
+  "title": "Crazy Cavey",
+  "year": "1985",
+  "publisher": "Mastertronic",
+  "developer": "Stuart Cross",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Ein Höhlenmensch ist in einer Reihe unterirdischer Höhlen gefangen. In jeder Höhle, die genau einen Bildschirm füllt, sammelt er Schlüssel ein, um den Ausgang zu öffnen. Dabei weicht er Kreaturen aus, überquert einstürzende Böden und meidet klebrige Stellen, während der Sauerstoff abnimmt. Nach einem verlorenen Leben bleiben eingesammelte Schlüssel erhalten.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, PAL. Gesteuert wird mit dem Joystick: laufen, Leitern klettern und mit dem Feuerknopf springen. Erschienen im Juli 1985.\n\nCode: Stuart Cross",
+  "texts": {
+    "de": "Ein Höhlenmensch ist in einer Reihe unterirdischer Höhlen gefangen. In jeder Höhle, die genau einen Bildschirm füllt, sammelt er Schlüssel ein, um den Ausgang zu öffnen. Dabei weicht er Kreaturen aus, überquert einstürzende Böden und meidet klebrige Stellen, während der Sauerstoff abnimmt. Nach einem verlorenen Leben bleiben eingesammelte Schlüssel erhalten.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, PAL. Gesteuert wird mit dem Joystick: laufen, Leitern klettern und mit dem Feuerknopf springen. Erschienen im Juli 1985.\n\nCode: Stuart Cross",
+    "en": "A caveman is trapped in a series of underground caves. In each cave, which fills exactly one screen, he collects keys to open the exit. Along the way he avoids creatures, crosses collapsing floors and steers clear of sticky patches while his oxygen runs down. Keys already collected are kept after losing a life.\n\nCassette game for the unexpanded VIC-20, PAL. Controlled by joystick: walk, climb ladders and jump with the fire button. Released in July 1985.\n\nCode: Stuart Cross"
+  },
+  "images": {
+    "ss": "images/e6/e65b7d727012d8bb5579c850ddabc610e90c705f.png",
+    "sstitle": "images/11/11902ccba79c6a612613360ab082168b7e04323b.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

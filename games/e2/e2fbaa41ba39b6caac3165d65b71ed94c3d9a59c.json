@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e2fbaa41ba39b6caac3165d65b71ed94c3d9a59c",
+  "md5": "fe3470e3ed083f52bd1b863591f9fc42",
+  "crc32": "bec6e6c0",
+  "size": 204575,
+  "format": "TAP",
+  "files": [
+    "Astro Command (1982)(CommData).tap"
+  ],
+  "title": "Astro Command",
+  "year": "1982",
+  "publisher": "Comm*Data Computer House",
+  "developer": "B & D Houck",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Acht Gebäude am Boden sind vor Angreifern zu schützen, die vom Himmel herabkommen. Der Spieler bewegt ein Fadenkreuz und löst Raketen aus, die in der Höhe des Fadenkreuzes vom rechten Bildrand heranfliegen; in jeder der 15 Reihen liegen drei davon. Jeder überstandene Tag bringt Punkte für gerettete Gebäude und übrige Raketen. Das Spiel endet, wenn alles zerstört ist.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC mit Maschinenroutinen. Gesteuert wird mit dem Joystick, der Feuerknopf startet und schießt.\n\nCode: B & D Houck",
+  "texts": {
+    "de": "Acht Gebäude am Boden sind vor Angreifern zu schützen, die vom Himmel herabkommen. Der Spieler bewegt ein Fadenkreuz und löst Raketen aus, die in der Höhe des Fadenkreuzes vom rechten Bildrand heranfliegen; in jeder der 15 Reihen liegen drei davon. Jeder überstandene Tag bringt Punkte für gerettete Gebäude und übrige Raketen. Das Spiel endet, wenn alles zerstört ist.\n\nKassette für den VC20 ohne Speichererweiterung, in BASIC mit Maschinenroutinen. Gesteuert wird mit dem Joystick, der Feuerknopf startet und schießt.\n\nCode: B & D Houck",
+    "en": "Eight buildings on the ground have to be protected from attackers coming down from the sky. The player moves a crosshair and launches missiles that fly in from the right-hand edge at the height of the crosshair; each of the 15 rows holds three of them. Every day survived earns points for buildings saved and missiles left. The game ends when everything has been destroyed.\n\nCassette for the unexpanded VIC-20, in BASIC with machine code routines. Played with a joystick; the fire button starts the game and shoots.\n\nCode: B & D Houck"
+  },
+  "images": {
+    "ss": "images/36/369c7e4dda84d3c41a84dfa3df7e0e29e8e15dc1.png",
+    "sstitle": "images/ce/ce6b8c72b70cbfbb9c2fa5a9c232536a2728b1f3.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

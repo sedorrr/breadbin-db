@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c41671b20fdb071d3665da1712f5f51eedd53d1a",
+  "md5": "ce6377887337e8458ef1206334c10e48",
+  "crc32": "0481758d",
+  "size": 8195,
+  "format": "CRT",
+  "files": [
+    "Voodoo Castle (1981)(Commodore)[SYS 32592][4000][multipart].crt"
+  ],
+  "title": "Voodoo Castle",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Alexis Adams, Scott Adams, Andy Finkel",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "In diesem Textabenteuer liegt Graf Cristo, von seinen Feinden verflucht, in einem Sarg und soll wieder erweckt werden. Dafür durchsucht man ein Schloss nach nützlichen Gegenständen, löst Rätsel und setzt Voodoo-Zauber ein. Befehle bestehen aus einem oder zwei englischen Wörtern. Es ist der vierte Teil der Adventure-Reihe von Scott Adams, geschrieben von seiner Frau Alexis Adams.\n\nErschien als 16-KByte-Steckmodul (VIC-1918) für den VC20 ohne Speichererweiterung. Nach dem Einschalten wird es mit SYS 32592 gestartet. Bedienung über die Tastatur, Texte auf Englisch; der Spielstand lässt sich auf Kassette speichern und beim Start wieder laden. Das Sprachausgabegerät Votrax Type 'N Talk wird unterstützt.\n\nOriginal: Alexis Adams, Scott Adams · Code: Andy Finkel (VC20)",
+  "texts": {
+    "de": "In diesem Textabenteuer liegt Graf Cristo, von seinen Feinden verflucht, in einem Sarg und soll wieder erweckt werden. Dafür durchsucht man ein Schloss nach nützlichen Gegenständen, löst Rätsel und setzt Voodoo-Zauber ein. Befehle bestehen aus einem oder zwei englischen Wörtern. Es ist der vierte Teil der Adventure-Reihe von Scott Adams, geschrieben von seiner Frau Alexis Adams.\n\nErschien als 16-KByte-Steckmodul (VIC-1918) für den VC20 ohne Speichererweiterung. Nach dem Einschalten wird es mit SYS 32592 gestartet. Bedienung über die Tastatur, Texte auf Englisch; der Spielstand lässt sich auf Kassette speichern und beim Start wieder laden. Das Sprachausgabegerät Votrax Type 'N Talk wird unterstützt.\n\nOriginal: Alexis Adams, Scott Adams · Code: Andy Finkel (VC20)",
+    "en": "In this text adventure Count Cristo, cursed by his enemies, lies in a coffin and has to be revived. To do so the player searches a castle for useful objects, solves puzzles and makes use of voodoo magic. Commands consist of one or two English words. It is the fourth part of Scott Adams' Adventure series, written by his wife Alexis Adams.\n\nReleased as a 16 KB cartridge (VIC-1918) for the unexpanded VIC-20. After switching on, it is started with SYS 32592. Keyboard control, text in English; the game can be saved to cassette and restored at the start. The Votrax Type 'N Talk speech synthesizer is supported.\n\nOriginal: Alexis Adams, Scott Adams · Code: Andy Finkel (VIC-20)"
+  },
+  "images": {
+    "ss": "images/f3/f3a60a30a0d627f52700a2c5dded070428a41274.png",
+    "sstitle": "images/cf/cf060357f83bad9338593a06df1a7c478f4474af.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

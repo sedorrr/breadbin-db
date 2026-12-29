@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2146cc6cd6253ec1507e2fa9565a5a2ceecbb325",
+  "md5": "2e91bf32d8a563f3c055972b8ca9349a",
+  "crc32": "ea29a3ba",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Cave-In (1982)(Spectravision)(NTSC-PAL)[a][A000].crt"
+  ],
+  "title": "Cave-In",
+  "year": "1982",
+  "publisher": "Spectravision",
+  "developer": "Greg Carbonaro",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Ein Maulwurf gräbt sich durch den Bildschirm und frisst das dort verteilte Futter, während ihm Tiere nachstellen. Seine Gänge kann er einstürzen lassen und so den Weg beseitigen, dem die Verfolger sonst folgen. Das Spiel verbindet Elemente von Pac-Man und Snake, gibt aber kein festes Labyrinth vor.\n\nModul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick oder mit den Tasten A und Z (auf und ab) sowie K und L (seitwärts); die Leertaste löst den Einsturz aus. Es gibt sechs Stufen von langsam bis sehr schnell.\n\nCode: Greg Carbonaro",
+  "texts": {
+    "de": "Ein Maulwurf gräbt sich durch den Bildschirm und frisst das dort verteilte Futter, während ihm Tiere nachstellen. Seine Gänge kann er einstürzen lassen und so den Weg beseitigen, dem die Verfolger sonst folgen. Das Spiel verbindet Elemente von Pac-Man und Snake, gibt aber kein festes Labyrinth vor.\n\nModul für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick oder mit den Tasten A und Z (auf und ab) sowie K und L (seitwärts); die Leertaste löst den Einsturz aus. Es gibt sechs Stufen von langsam bis sehr schnell.\n\nCode: Greg Carbonaro",
+    "en": "A mole burrows across the screen and eats the food scattered there while animals chase it. It can make its tunnels collapse, removing the path its pursuers would otherwise follow. The game combines elements of Pac-Man and Snake but does not impose a fixed maze.\n\nCartridge for the VIC-20 without memory expansion, runs on PAL and NTSC. Controlled with a joystick or with the keys A and Z (up and down) and K and L (sideways); the space bar triggers the cave-in. There are six levels ranging from slow to very fast.\n\nCode: Greg Carbonaro"
+  },
+  "images": {
+    "ss": "images/7b/7b6d48855362b3fd1c087e726baf4c1179c1be52.png",
+    "sstitle": "images/b5/b51f33e5b9cdeabf01e29c7eb6c36276e128d6ee.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

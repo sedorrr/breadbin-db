@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b33285246fe14174673d0a9deb5c70e01c0b7eb7",
+  "md5": "8a7d9c8b64c04618d86ea334e95128ce",
+  "crc32": "6ec6a8d1",
+  "size": 19818,
+  "format": "PRG",
+  "files": [
+    "dd10.prg"
+  ],
+  "title": "Double Ditch",
+  "year": "2026",
+  "publisher": "cgamoment",
+  "developer": "cgamoment",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Wettlauf für zwei: Die Figuren rennen von selbst, der Spieler lässt sie rechtzeitig springen oder sich ducken. Wer zuerst alle verlorenen Münzen eingesammelt hat, gewinnt. Acht Level gibt es, gegen den Computer oder gegen einen Mitspieler.\n\nFür den VC20 mit 16-KByte-Erweiterung. Spieler 1 nimmt A (ducken) und D (springen), Spieler 2 J und L; längeres Ducken ergibt einen höheren Sprung. DEL führt zurück zur Levelauswahl.",
+  "texts": {
+    "de": "Ein Wettlauf für zwei: Die Figuren rennen von selbst, der Spieler lässt sie rechtzeitig springen oder sich ducken. Wer zuerst alle verlorenen Münzen eingesammelt hat, gewinnt. Acht Level gibt es, gegen den Computer oder gegen einen Mitspieler.\n\nFür den VC20 mit 16-KByte-Erweiterung. Spieler 1 nimmt A (ducken) und D (springen), Spieler 2 J und L; längeres Ducken ergibt einen höheren Sprung. DEL führt zurück zur Levelauswahl.",
+    "en": "A race for two: the characters run on their own and the player makes them jump or duck at the right moment. Whoever collects all their lost coins first wins. There are eight levels, against the computer or a friend.\n\nFor the VIC-20 with 16 KB expansion. Player 1 uses A (duck) and D (jump), player 2 J and L; ducking longer gives a higher jump. DEL returns to the level select."
+  },
+  "images": {
+    "ss": "images/54/546ee7d9eaf06c87b1017e54e48793dabf312674.png",
+    "sstitle": "images/c5/c5dc68caff63373cef44f7c54e2dbf2291550b5b.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

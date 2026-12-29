@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "e8aca3bbad836374f90701c63c8e93736a8dc94b",
+  "md5": "735300cc9dadedd056e01be408b8d96c",
+  "crc32": "e3ec4c7b",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Mission Mercury (1983)(Virgin).d64"
+  ],
+  "title": "Mission Mercury",
+  "year": "1983",
+  "publisher": "Virgin Games",
+  "developer": "Steve Lee",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Auf dem Merkur sitzen Wissenschaftler fest. Von einem hin und her pendelnden Mutterschiff aus setzt der Spieler eine kleine Landefähre ab, weicht Asteroiden aus, landet auf einer von drei Plattformen, nimmt einen Wissenschaftler an Bord und bringt ihn zurück. Treibstoff und Schub sind begrenzt.\n\nSpiel für den VC20 ohne Speichererweiterung, gesteuert mit dem Joystick. Mit dem Feuerknopf wird die Fähre abgekoppelt und ihr Sink- und Steigflug geregelt.\n\nCode: Steve Lee",
+  "texts": {
+    "de": "Auf dem Merkur sitzen Wissenschaftler fest. Von einem hin und her pendelnden Mutterschiff aus setzt der Spieler eine kleine Landefähre ab, weicht Asteroiden aus, landet auf einer von drei Plattformen, nimmt einen Wissenschaftler an Bord und bringt ihn zurück. Treibstoff und Schub sind begrenzt.\n\nSpiel für den VC20 ohne Speichererweiterung, gesteuert mit dem Joystick. Mit dem Feuerknopf wird die Fähre abgekoppelt und ihr Sink- und Steigflug geregelt.\n\nCode: Steve Lee",
+    "en": "Scientists are stranded on Mercury. From a mothership that swings back and forth, the player releases a small lander, dodges asteroids, sets down on one of three platforms, takes a scientist on board and brings him back. Fuel and thrust are limited.\n\nGame for the unexpanded VIC-20, played with a joystick. The fire button releases the lander and controls its descent and ascent.\n\nCode: Steve Lee"
+  },
+  "images": {
+    "ss": "images/a4/a4c419bad583603f421c27b1a07848a310cc1c68.png",
+    "sstitle": "images/a4/a4c419bad583603f421c27b1a07848a310cc1c68.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

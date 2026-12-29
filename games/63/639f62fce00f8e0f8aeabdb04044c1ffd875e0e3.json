@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "639f62fce00f8e0f8aeabdb04044c1ffd875e0e3",
+  "md5": "b12bc3333eb9708af60d95d645e7b293",
+  "crc32": "5c59da3a",
+  "size": 2832,
+  "format": "PRG",
+  "files": [
+    "Jewels Deluxe (2007)(Carlsson, Anders).prg"
+  ],
+  "title": "Jewels Deluxe",
+  "year": "2007",
+  "publisher": "AC Soft",
+  "developer": "Anders Carlsson",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem Spielfeld voller farbiger Edelsteine werden zwei benachbarte Steine vertauscht, sodass mindestens drei gleichfarbige in einer Reihe liegen und verschwinden. Von oben rücken Steine nach, wodurch Kettenreaktionen entstehen können. Gespielt wird gegen die Zeit; drei Schwierigkeitsstufen unterscheiden sich in der Dauer des Zeitlimits.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick: Stein mit Feuer wählen, dann den Nachbarn. Das Spiel ist die ausgebaute Fassung von „Jewels 20“, Carlssons Beitrag in der 1-KByte-Klasse des MiniGame-Wettbewerbs 2005, und ergänzt Titelbild, Hintergrundmusik und eine Bestenmarke.\n\nCode: Anders Carlsson",
+  "texts": {
+    "de": "Auf einem Spielfeld voller farbiger Edelsteine werden zwei benachbarte Steine vertauscht, sodass mindestens drei gleichfarbige in einer Reihe liegen und verschwinden. Von oben rücken Steine nach, wodurch Kettenreaktionen entstehen können. Gespielt wird gegen die Zeit; drei Schwierigkeitsstufen unterscheiden sich in der Dauer des Zeitlimits.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick: Stein mit Feuer wählen, dann den Nachbarn. Das Spiel ist die ausgebaute Fassung von „Jewels 20“, Carlssons Beitrag in der 1-KByte-Klasse des MiniGame-Wettbewerbs 2005, und ergänzt Titelbild, Hintergrundmusik und eine Bestenmarke.\n\nCode: Anders Carlsson",
+    "en": "Two neighbouring gems on a board full of coloured stones are swapped so that at least three of the same colour form a line and disappear. New gems drop in from above, which can set off chain reactions. The game runs against the clock, and its three difficulty levels differ in the length of the time limit.\n\nFor the unexpanded VIC-20, played with a joystick: select a gem with fire, then its neighbour. It is the expanded version of “Jewels 20”, Carlsson's entry in the 1 KB category of the 2005 MiniGame Competition, adding a title screen, background music and a high score.\n\nCode: Anders Carlsson"
+  },
+  "images": {
+    "ss": "images/aa/aacdb9ce2bf08585b66f736dd8d1f99a24fe7a7b.png",
+    "sstitle": "images/3b/3b2f3bf5a43e7c6d0bf4f5e285e87a70b0b046ce.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

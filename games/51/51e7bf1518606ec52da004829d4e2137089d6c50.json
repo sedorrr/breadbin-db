@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "51e7bf1518606ec52da004829d4e2137089d6c50",
+  "md5": "6df7028b155267e4d747db6e2f534af7",
+  "crc32": "42b44684",
+  "size": 1153819,
+  "format": "TAP",
+  "files": [
+    "League Soccer (1983)(Sophisticated Games)[Short Game][16k].tap"
+  ],
+  "title": "League Soccer",
+  "year": "1983",
+  "publisher": "Sophisticated Games",
+  "developer": "R. Hill",
+  "genres": [
+    "Sport",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Eine Fußballsimulation um eine selbst zusammengestellte Liga. Zu Beginn werden Anzahl, Namen und Spielstärke der Mannschaften sowie die Punkte für einen Sieg festgelegt. Die Begegnungen laufen als Textbericht mit Torchancen, Fouls, Verletzungen und Elfmetern ab; dazu gibt es Tabellen, Mannschaftsstatistiken und eine Pokalauslosung.\n\nVC20 mit 16 KByte Speichererweiterung, Bedienung über die Tastatur. Die Liga umfasst 2 bis 22 Mannschaften und lässt sich auf Kassette speichern; wahlweise kann ein Drucker mitschreiben. Es gibt eine lange und eine kurze Spielvariante.\n\nCode: R. Hill",
+  "texts": {
+    "de": "Eine Fußballsimulation um eine selbst zusammengestellte Liga. Zu Beginn werden Anzahl, Namen und Spielstärke der Mannschaften sowie die Punkte für einen Sieg festgelegt. Die Begegnungen laufen als Textbericht mit Torchancen, Fouls, Verletzungen und Elfmetern ab; dazu gibt es Tabellen, Mannschaftsstatistiken und eine Pokalauslosung.\n\nVC20 mit 16 KByte Speichererweiterung, Bedienung über die Tastatur. Die Liga umfasst 2 bis 22 Mannschaften und lässt sich auf Kassette speichern; wahlweise kann ein Drucker mitschreiben. Es gibt eine lange und eine kurze Spielvariante.\n\nCode: R. Hill",
+    "en": "A football simulation built around a league of your own. At the start you set the number, names and strength of the teams as well as the points for a win. Matches unfold as text reports with chances, fouls, injuries and penalties, and there are league tables, team records and a cup draw.\n\nRequires a VIC-20 with 16 KB of memory expansion and is operated from the keyboard. The league holds 2 to 22 teams and can be saved to tape; a printer can optionally record the results. There is a long and a short version of the game.\n\nCode: R. Hill"
+  },
+  "images": {
+    "ss": "images/6f/6fea1f3c5f6351c4803f728c01cbf3c6bbe01ae9.png",
+    "sstitle": "images/6f/6fea1f3c5f6351c4803f728c01cbf3c6bbe01ae9.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

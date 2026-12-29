@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6ff72b873db7fdb992e113618692c5b9b0d8a72d",
+  "md5": "1080be53f8e1112bca2a72d2cc44b3e5",
+  "crc32": "33ffd453",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "double_drive_vic20.d64"
+  ],
+  "title": "Double Drive",
+  "year": "2022",
+  "publisher": "Alberto Sgaggero",
+  "developer": "Alberto Sgaggero",
+  "genres": [
+    "Fahren"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler lenkt zwei Autos gleichzeitig. Jedes fährt auf seiner eigenen zweispurigen Straße, und auf beiden kommen Fahrzeuge entgegen. Mit je einer Taste wechselt das linke und das rechte Auto die Spur. Das Spiel endet mit dem ersten Zusammenstoß.\n\nIn BASIC für den VC20 ohne Speichererweiterung, drei Schwierigkeitsgrade. Z bewegt das linke Auto, X das rechte.",
+  "texts": {
+    "de": "Der Spieler lenkt zwei Autos gleichzeitig. Jedes fährt auf seiner eigenen zweispurigen Straße, und auf beiden kommen Fahrzeuge entgegen. Mit je einer Taste wechselt das linke und das rechte Auto die Spur. Das Spiel endet mit dem ersten Zusammenstoß.\n\nIn BASIC für den VC20 ohne Speichererweiterung, drei Schwierigkeitsgrade. Z bewegt das linke Auto, X das rechte.",
+    "en": "The player steers two cars at once. Each drives on its own two-lane road, with vehicles coming the other way on both. One key each switches the lane of the left and the right car. The game ends with the first collision.\n\nWritten in BASIC for the unexpanded VIC-20, with three difficulty levels. Z moves the left car and X the right one."
+  },
+  "images": {
+    "ss": "images/bd/bd418e0bfaa71cd393d9c5bc86175d325de5d117.png",
+    "sstitle": "images/ab/aba808bb63272e601e8eda1ebda1754e491f7e68.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

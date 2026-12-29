@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f33193aeabb60f0864c4f51fd0ed52d8fe1b2c02",
+  "md5": "b6176b885a73feb2b4861a16f5d4f622",
+  "crc32": "6db2f87d",
+  "size": 2268,
+  "format": "PRG",
+  "files": [
+    "Pong (2006)(Porcino, Antonino - Di Battista, Nicola).prg"
+  ],
+  "title": "Pong",
+  "year": "2006",
+  "publisher": "Denial Group",
+  "developer": "Antonino Porcino (nippur72), Nicola Di Battista (NBLA000)",
+  "genres": [
+    "Sport",
+    "Arcade"
+  ],
+  "players": "2",
+  "synopsis": "Das Bildschirmtennis nach Ataris Automaten: Zwei Schläger am linken und rechten Rand spielen sich einen Ball zu, wer ihn durchlässt, gibt dem Gegner einen Punkt. Es gibt die Darstellungsstile Classic, Console, Green und Ground, die Siegpunktzahl lässt sich einstellen.\n\nVC20 ohne Speichererweiterung. Gespielt wird wahlweise mit Paddles oder über die Tastatur (A/Q, L/P, Leertaste). Im Menü wählt F1 den Stil, F3 die Siegpunktzahl, F5 die feste Punkteanzeige und F7 die Steuerung; Return startet und beendet das Spiel.\n\nCode: nippur72, NBLA000",
+  "texts": {
+    "de": "Das Bildschirmtennis nach Ataris Automaten: Zwei Schläger am linken und rechten Rand spielen sich einen Ball zu, wer ihn durchlässt, gibt dem Gegner einen Punkt. Es gibt die Darstellungsstile Classic, Console, Green und Ground, die Siegpunktzahl lässt sich einstellen.\n\nVC20 ohne Speichererweiterung. Gespielt wird wahlweise mit Paddles oder über die Tastatur (A/Q, L/P, Leertaste). Im Menü wählt F1 den Stil, F3 die Siegpunktzahl, F5 die feste Punkteanzeige und F7 die Steuerung; Return startet und beendet das Spiel.\n\nCode: nippur72, NBLA000",
+    "en": "Screen tennis after Atari's arcade game: two bats on the left and right edges knock a ball back and forth, and whoever lets it pass gives the opponent a point. There are the display styles Classic, Console, Green and Ground, and the winning score can be set.\n\nRuns on the unexpanded VIC-20. Played either with paddles or on the keyboard (A/Q, L/P, Space). In the menu F1 selects the style, F3 the winning score, F5 the fixed score display and F7 the controls; Return starts and quits the game.\n\nCode: nippur72, NBLA000"
+  },
+  "images": {
+    "ss": "images/ab/ab80918af2351c9dfeecc1356d9316fa9e508816.png",
+    "sstitle": "images/52/524d03ebb9532976f6be5cc53e6159a1092feda7.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

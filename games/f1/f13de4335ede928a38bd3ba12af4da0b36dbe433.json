@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f13de4335ede928a38bd3ba12af4da0b36dbe433",
+  "md5": "df3cab2d3d6493c14aa9326603d9adc7",
+  "crc32": "dcf368d1",
+  "size": 2816,
+  "format": "PRG",
+  "files": [
+    "Burning Building (1981)(The Code Works).prg"
+  ],
+  "title": "Fire!",
+  "year": "1981",
+  "publisher": "The Code Works",
+  "developer": "Brian Sawyer",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Hubschrauber muss der Brand in einem Hochhaus innerhalb von drei Minuten gelöscht werden. Das Feuer breitet sich ständig weiter aus. Der Tank fasst 1.000 Gallonen Wasser und muss am rechten Bildrand nachgefüllt werden, was Zeit kostet. Die beste Löschzeit wird für weitere Versuche angezeigt.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Das Spiel erschien auf der Programmkassette „Vixel #1“, zusammen mit einem Malprogramm und dem Rennspiel „Race“. Gesteuert wird mit Joystick (Feuerknopf spritzt, runter füllt nach) oder Tastatur: A links, D rechts, Leertaste spritzt, X füllt nach.\n\nCode: Brian Sawyer",
+  "texts": {
+    "de": "Mit einem Hubschrauber muss der Brand in einem Hochhaus innerhalb von drei Minuten gelöscht werden. Das Feuer breitet sich ständig weiter aus. Der Tank fasst 1.000 Gallonen Wasser und muss am rechten Bildrand nachgefüllt werden, was Zeit kostet. Die beste Löschzeit wird für weitere Versuche angezeigt.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Das Spiel erschien auf der Programmkassette „Vixel #1“, zusammen mit einem Malprogramm und dem Rennspiel „Race“. Gesteuert wird mit Joystick (Feuerknopf spritzt, runter füllt nach) oder Tastatur: A links, D rechts, Leertaste spritzt, X füllt nach.\n\nCode: Brian Sawyer",
+    "en": "A helicopter has to put out a fire in a skyscraper within three minutes while the flames keep spreading. The tank holds 1,000 gallons of water and has to be refilled at the right-hand edge of the screen, which costs time. The best time is shown for further attempts.\n\nRuns on an unexpanded VIC-20. The game was released on the program cassette “Vixel #1”, together with a drawing program and the driving game “Race”. Controls are joystick (fire button sprays, down refills) or keyboard: A left, D right, space sprays, X refills.\n\nCode: Brian Sawyer"
+  },
+  "images": {
+    "ss": "images/58/58bf57920dd67bcbaefba1bd39c1812299076dea.png",
+    "sstitle": "images/4e/4e7a2e5b5fba019e2a6b3ba40bb6323aea5c51df.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

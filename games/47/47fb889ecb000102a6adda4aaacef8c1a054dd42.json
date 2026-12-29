@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "47fb889ecb000102a6adda4aaacef8c1a054dd42",
+  "md5": "eaa72bb4080ac32131ad09efbb779ddb",
+  "crc32": "23c3c4ff",
+  "size": 3578,
+  "format": "PRG",
+  "files": [
+    "Bomb Scare (1982)(Rabbit).prg"
+  ],
+  "title": "Bomb Scare",
+  "year": "1982",
+  "publisher": "Victory Software",
+  "developer": "Bruce Robinson",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Terroristen haben den Spieler in ihrem Versteck eingesperrt und eine Bombe gelegt, die um Punkt vier Uhr hochgehen soll. Er muss sich befreien, rechtzeitig in die Stadt zurückkehren und das Bombenkommando warnen.\n\nTextabenteuer für den VC20 ohne Speichererweiterung; die Befehle werden auf Englisch über die Tastatur eingegeben. Im Katalog von Victory Software heißt das Spiel „Bomb Threat“ und gehört zu einer Sammlung mit drei Abenteuern.\n\nCode: Bruce Robinson",
+  "texts": {
+    "de": "Terroristen haben den Spieler in ihrem Versteck eingesperrt und eine Bombe gelegt, die um Punkt vier Uhr hochgehen soll. Er muss sich befreien, rechtzeitig in die Stadt zurückkehren und das Bombenkommando warnen.\n\nTextabenteuer für den VC20 ohne Speichererweiterung; die Befehle werden auf Englisch über die Tastatur eingegeben. Im Katalog von Victory Software heißt das Spiel „Bomb Threat“ und gehört zu einer Sammlung mit drei Abenteuern.\n\nCode: Bruce Robinson",
+    "en": "Terrorists have locked the player up in their hideout and planted a bomb set to go off at exactly four o'clock. He has to get free, make it back to town in time and warn the bomb squad.\n\nText adventure for the unexpanded VIC-20; commands are typed in English on the keyboard. In Victory Software's catalogue the game is called “Bomb Threat” and belongs to a pack of three adventures.\n\nCode: Bruce Robinson"
+  },
+  "images": {
+    "ss": "images/7e/7ec307134233eba3470bf8ce0b9ea4bfa2bf1684.png",
+    "sstitle": "images/de/de812ff0ea154091b47dda2a553f621b70ba0df0.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

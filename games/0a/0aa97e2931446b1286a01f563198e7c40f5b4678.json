@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "0aa97e2931446b1286a01f563198e7c40f5b4678",
+  "md5": "63cff23dc7df736570347fbb9b26e949",
+  "crc32": "e402fb1d",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Submarine Commander (1983)(Thorn Emi)[a][A000].crt"
+  ],
+  "title": "Submarine Commander",
+  "year": "1983",
+  "publisher": "Thorn EMI",
+  "developer": "Gary York",
+  "genres": [
+    "Simulation",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Als Kommandant eines deutschen U-Boots im Mittelmeer des Zweiten Weltkriegs macht man Jagd auf alliierte Geleitzüge. Die Ansicht wechselt zwischen Karte, Sonar und Periskop: Geleitzug auf der Karte ansteuern, abtauchen, anpeilen und Torpedos abfeuern. Zerstörer wehren sich mit Wasserbomben, und an der Oberfläche werden Batterien und Atemluft aufgefüllt. Gewertet wird die versenkte Tonnage.\n\nModul mit rund 12 KB Programm (THC 22003), läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Der Joystick bedient Seiten- und Tiefenruder. Der Schwierigkeitsgrad wird im Titelbild gewählt, F3 startet. Vorlage ist das Atari-Spiel von Dean Lock aus dem Jahr 1982. Der Morsecode am Anfang nennt den Programmierer.\n\nCode: Gary York",
+  "texts": {
+    "de": "Als Kommandant eines deutschen U-Boots im Mittelmeer des Zweiten Weltkriegs macht man Jagd auf alliierte Geleitzüge. Die Ansicht wechselt zwischen Karte, Sonar und Periskop: Geleitzug auf der Karte ansteuern, abtauchen, anpeilen und Torpedos abfeuern. Zerstörer wehren sich mit Wasserbomben, und an der Oberfläche werden Batterien und Atemluft aufgefüllt. Gewertet wird die versenkte Tonnage.\n\nModul mit rund 12 KB Programm (THC 22003), läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Der Joystick bedient Seiten- und Tiefenruder. Der Schwierigkeitsgrad wird im Titelbild gewählt, F3 startet. Vorlage ist das Atari-Spiel von Dean Lock aus dem Jahr 1982. Der Morsecode am Anfang nennt den Programmierer.\n\nCode: Gary York",
+    "en": "As commander of a German U-boat in the Mediterranean during the Second World War, the player hunts Allied convoys. The view switches between map, sonar and periscope: head for a convoy on the map, dive, get a bearing and fire torpedoes. Destroyers fight back with depth charges, and batteries and air are replenished on the surface. The score is the tonnage sunk.\n\nCartridge with about 12 KB of program (THC 22003), runs without a memory expansion on PAL and NTSC machines. The joystick works the rudder and dive planes. The skill level is chosen on the title screen and F3 starts the game. It is based on Dean Lock's Atari game from 1982. The Morse code at the beginning names the programmer.\n\nCode: Gary York"
+  },
+  "images": {
+    "ss": "images/35/3573a2249cd00d96892e4e5a5b437b8e070cb376.png",
+    "sstitle": "images/31/312077363aa49627b975b23ceb5032e47f2d2411.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "40e65b9778b5db7206b2c68a1584a5451b98db91",
+  "md5": "6919d669be6128267ef5758112ffc1ba",
+  "crc32": "6fa35de9",
+  "size": 3255,
+  "format": "PRG",
+  "files": [
+    "Space Attack (1982)(Romik).prg"
+  ],
+  "title": "Space Attack",
+  "year": "1982",
+  "publisher": "Romik Software",
+  "developer": "Clifford Ramshaw",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Feindliche Raumschiffe greifen in Wellen an und werden mit dem Laser abgeschossen. Schon die ersten Angriffe sind schnell, und jede weitere Welle bringt gefährlichere Waffen mit. Der Bildschirm scrollt senkrecht, die Aufmachung lehnt sich an „Star Wars“ an.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Vor dem Start wählt man eine von drei Schwierigkeitsstufen; gesteuert wird mit dem Joystick oder mit A (links), D (rechts) und S (Laser).\n\nCode: Clifford Ramshaw",
+  "texts": {
+    "de": "Feindliche Raumschiffe greifen in Wellen an und werden mit dem Laser abgeschossen. Schon die ersten Angriffe sind schnell, und jede weitere Welle bringt gefährlichere Waffen mit. Der Bildschirm scrollt senkrecht, die Aufmachung lehnt sich an „Star Wars“ an.\n\nLäuft auf dem VC20 ohne Speichererweiterung. Vor dem Start wählt man eine von drei Schwierigkeitsstufen; gesteuert wird mit dem Joystick oder mit A (links), D (rechts) und S (Laser).\n\nCode: Clifford Ramshaw",
+    "en": "Hostile spacecraft attack in waves and have to be shot down with your laser. Even the first attacks are fast, and each further wave brings deadlier weapons. The screen scrolls vertically, and the presentation borrows from “Star Wars”.\n\nRuns on the unexpanded VIC-20. Before starting you choose one of three skill levels; played with a joystick or with A (left), D (right) and S (laser).\n\nCode: Clifford Ramshaw"
+  },
+  "images": {
+    "ss": "images/d1/d11ef371cdf1abe97c1e396a5e4f53a87e14dc69.png",
+    "sstitle": "images/5c/5c96b1debf1852e7e28d1fb13dd2c167a925bfaa.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

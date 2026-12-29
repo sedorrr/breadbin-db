@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e2f1c5c511379245da2780d3cbf6d0bd645b0d9f",
+  "md5": "40fa8c990abb5071ba00463e33d815d6",
+  "crc32": "84be174f",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Space Rescue (1982)(Sumlock).prg"
+  ],
+  "title": "Space Rescue",
+  "year": "1982",
+  "publisher": "Sumlock",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Rettungsschiff startet vom Mutterschiff, fliegt durch ein Meteoritenfeld und setzt auf einem Landeplatz auf, um die auf dem Planeten festsitzenden Wesen aufzunehmen. Anschließend muss es durch die Meteoriten zurück und andocken. Die Brocken lassen sich teilweise abschießen, werden aber im Lauf des Spiels dichter.\n\nVC20 ohne Speichererweiterung. Tasten: A links, D rechts, S Start, K Feuer; alternativ kann ein Joystick benutzt werden. Für Meteoriten und Rettungen gibt es Bonuspunkte, die besten drei Ergebnisse werden mit drei Zeichen als Namen festgehalten.",
+  "texts": {
+    "de": "Ein Rettungsschiff startet vom Mutterschiff, fliegt durch ein Meteoritenfeld und setzt auf einem Landeplatz auf, um die auf dem Planeten festsitzenden Wesen aufzunehmen. Anschließend muss es durch die Meteoriten zurück und andocken. Die Brocken lassen sich teilweise abschießen, werden aber im Lauf des Spiels dichter.\n\nVC20 ohne Speichererweiterung. Tasten: A links, D rechts, S Start, K Feuer; alternativ kann ein Joystick benutzt werden. Für Meteoriten und Rettungen gibt es Bonuspunkte, die besten drei Ergebnisse werden mit drei Zeichen als Namen festgehalten.",
+    "en": "A rescue ship launches from the mother ship, flies through a meteor field and sets down on a landing pad to pick up the creatures stranded on the planet. It then has to make its way back through the meteors and dock. Some of the rocks can be shot, but they grow denser as the game goes on.\n\nFor the unexpanded VIC-20. Keys: A left, D right, S launch, K fire; a joystick may be used instead. Meteors and rescues earn bonus points, and the three best scores are recorded with three-character names."
+  },
+  "images": {
+    "ss": "images/cb/cbd7f69551c8c99b9a77135660bd579bb79793af.png",
+    "sstitle": "images/79/790913d53cc4157589f33ab68db0f4503bdf2fd8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

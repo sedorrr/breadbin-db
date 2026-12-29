@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "0d8e6e3dd148a5a2dfa4062bf221fb6c0dcea187",
+  "md5": "365193da07d2838bf30655048f4b38e9",
+  "crc32": "8dbb7cf8",
+  "size": 345725,
+  "format": "TAP",
+  "files": [
+    "Duck Shoot (1983)(Mastertronic)[a].tap"
+  ],
+  "title": "Kwazy Kwaks",
+  "year": "1983",
+  "publisher": "Mr. Chip Software",
+  "developer": "Shaun Southern",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Schießbude: Enten, Eulen, Hasen und Zahlenfelder ziehen in Reihen über den Bildschirm, das Gewehr am unteren Rand schießt sie ab, bevor Zeit oder Kugeln ausgehen. Grüne und blaugrüne Enten brauchen mehrere Treffer, Felder mit 5 oder 10 bringen zusätzliche Kugeln. Übrige Munition und Restzeit zählen am Ende eines Durchgangs als Bonus, danach wird es schneller, über acht Geschwindigkeitsstufen.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten X (links), V (rechts) und ? (Schuss); die Feststelltaste schaltet die Musik ab. Das Programm lädt in zwei Teilen, der erste enthält die Anleitung. Mastertronic brachte das Spiel später als „Duck Shoot“ neu heraus.\n\nCode: Shaun Southern",
+  "texts": {
+    "de": "Eine Schießbude: Enten, Eulen, Hasen und Zahlenfelder ziehen in Reihen über den Bildschirm, das Gewehr am unteren Rand schießt sie ab, bevor Zeit oder Kugeln ausgehen. Grüne und blaugrüne Enten brauchen mehrere Treffer, Felder mit 5 oder 10 bringen zusätzliche Kugeln. Übrige Munition und Restzeit zählen am Ende eines Durchgangs als Bonus, danach wird es schneller, über acht Geschwindigkeitsstufen.\n\nVC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder mit den Tasten X (links), V (rechts) und ? (Schuss); die Feststelltaste schaltet die Musik ab. Das Programm lädt in zwei Teilen, der erste enthält die Anleitung. Mastertronic brachte das Spiel später als „Duck Shoot“ neu heraus.\n\nCode: Shaun Southern",
+    "en": "A shooting gallery: ducks, owls, rabbits and number panels move across the screen in rows, and the gun at the bottom has to shoot them before time or bullets run out. Green and cyan ducks need several hits, and panels marked 5 or 10 give extra bullets. Unused ammunition and remaining time count as a bonus at the end of a screen, after which things get faster, over eight speed levels.\n\nRuns on the unexpanded VIC-20. Played with a joystick or with the keys X (left), V (right) and ? (fire); Shift Lock turns the music off. The program loads in two parts, the first of which holds the instructions. Mastertronic later reissued the game as “Duck Shoot”.\n\nCode: Shaun Southern"
+  },
+  "images": {
+    "ss": "images/76/76f210a69173da355515666d8067f7829e7b9497.png",
+    "sstitle": "images/76/76f210a69173da355515666d8067f7829e7b9497.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "c1fd024bb6309c4f32f5f6a8f06884cb44dfe8d3",
+  "md5": "5b2ba269c1ecec46bc7a63ecc56cb087",
+  "crc32": "4ff8bdc8",
+  "size": 9579,
+  "format": "PRG",
+  "files": [
+    "B1 Nuclear Bomber (1983)(Avalon Hill).prg"
+  ],
+  "title": "B-1 Nuclear Bomber",
+  "year": "1983",
+  "publisher": "Avalon Hill",
+  "developer": "Microcomputer Games",
+  "genres": [
+    "Simulation",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler führt als Pilot einen B-1-Bomber, der von der Basis Thule aus über der Arktis in Bereitschaft fliegt und einen Angriffsbefehl auf ein Ziel in der Sowjetunion erhält. Über kurze Textbefehle werden Kurs und Höhe geändert, Radarkontakte abgefragt, Störsender und Ausweichmanöver eingesetzt, Phoenix-Raketen gegen Abfangjäger und Raketenstellungen abgefeuert und schließlich die Bombe mit einem Freigabecode scharf gemacht und abgeworfen. Danach muss die Maschine mit dem verbliebenen Treibstoff zurückkehren.\n\nTextspiel in BASIC für den VC20 mit Speichererweiterung (8 oder 16 KByte), erschienen auf Kassette. Gesteuert wird über die Tastatur; das Haupt- und die Ausweichziele sowie der Code werden zu Beginn jedes Einsatzes vorgegeben. Das Spiel kam ursprünglich 1980 für andere Heimcomputer heraus.",
+  "texts": {
+    "de": "Der Spieler führt als Pilot einen B-1-Bomber, der von der Basis Thule aus über der Arktis in Bereitschaft fliegt und einen Angriffsbefehl auf ein Ziel in der Sowjetunion erhält. Über kurze Textbefehle werden Kurs und Höhe geändert, Radarkontakte abgefragt, Störsender und Ausweichmanöver eingesetzt, Phoenix-Raketen gegen Abfangjäger und Raketenstellungen abgefeuert und schließlich die Bombe mit einem Freigabecode scharf gemacht und abgeworfen. Danach muss die Maschine mit dem verbliebenen Treibstoff zurückkehren.\n\nTextspiel in BASIC für den VC20 mit Speichererweiterung (8 oder 16 KByte), erschienen auf Kassette. Gesteuert wird über die Tastatur; das Haupt- und die Ausweichziele sowie der Code werden zu Beginn jedes Einsatzes vorgegeben. Das Spiel kam ursprünglich 1980 für andere Heimcomputer heraus.",
+    "en": "The player pilots a B-1 bomber that is flying on alert over the Arctic out of Thule air base and receives orders to attack a target in the Soviet Union. Short typed commands change course and altitude, request radar contacts, use countermeasures and evasive action, launch Phoenix missiles at interceptors and missile sites, and finally arm the bomb with a fail-safe code and drop it. After that the aircraft has to make it back on its remaining fuel.\n\nText game in BASIC for the VIC-20 with a memory expansion (8 or 16 KB), released on cassette. Controlled from the keyboard; the primary target, the alternates and the code are given at the start of each mission. The game originally appeared in 1980 on other home computers."
+  },
+  "images": {
+    "ss": "images/52/523c203282a511c6737c9a730bec3229b178ac31.png",
+    "sstitle": "images/0d/0d1d8f9b728c6d7286965c0a8020c71e557e486d.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

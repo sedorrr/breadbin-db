@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0bb4c062134b6edbfce38a9fba3f06001d560387",
+  "md5": "9830c5652e882b09f53bfe1fc361926f",
+  "crc32": "ebdca085",
+  "size": 2422,
+  "format": "PRG",
+  "files": [
+    "Minefield (1982)(Creative).prg"
+  ],
+  "title": "Minefield",
+  "year": "1982",
+  "publisher": "Creative Software",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem Feld aus 16 mal 16 Kästchen muss man von der linken unteren in die rechte obere Ecke gelangen, ohne auf eine der verborgenen Minen zu treten. Nach jedem Schritt zeigt eine Zahl, wie viele Minen an das eigene Feld grenzen; daraus lässt sich ein sicherer Weg erschließen. Ein Fehltritt beendet die Runde und deckt alle Minen auf.\n\nFür den VC20 ohne Speichererweiterung. Gezogen wird mit den Zifferntasten 1 bis 8, die für die acht Richtungen stehen; eine kleine Grafik zeigt die Zuordnung. Das Spiel erschien bei Creative Software in Lizenz von Vic-Soft, auf Kassette zusammen mit „City Bomber“.",
+  "texts": {
+    "de": "Auf einem Feld aus 16 mal 16 Kästchen muss man von der linken unteren in die rechte obere Ecke gelangen, ohne auf eine der verborgenen Minen zu treten. Nach jedem Schritt zeigt eine Zahl, wie viele Minen an das eigene Feld grenzen; daraus lässt sich ein sicherer Weg erschließen. Ein Fehltritt beendet die Runde und deckt alle Minen auf.\n\nFür den VC20 ohne Speichererweiterung. Gezogen wird mit den Zifferntasten 1 bis 8, die für die acht Richtungen stehen; eine kleine Grafik zeigt die Zuordnung. Das Spiel erschien bei Creative Software in Lizenz von Vic-Soft, auf Kassette zusammen mit „City Bomber“.",
+    "en": "On a field of 16 by 16 squares the player has to get from the bottom left to the top right corner without stepping on any of the hidden mines. After each step a number shows how many mines border the current square, which helps to work out a safe route. A wrong step ends the round and reveals all mines.\n\nFor the unexpanded VIC-20. Moves are made with the number keys 1 to 8, which stand for the eight directions; a small diagram shows which is which. The game was released by Creative Software under licence from Vic-Soft, on cassette together with „City Bomber“."
+  },
+  "images": {
+    "ss": "images/e7/e7e657066514dc09b60b3eae36b8c645f6bb486a.png",
+    "sstitle": "images/1c/1c241adffb418035afd4457803594475ac77a8b8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

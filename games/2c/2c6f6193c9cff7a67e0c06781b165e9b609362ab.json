@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2c6f6193c9cff7a67e0c06781b165e9b609362ab",
+  "md5": "6b6d301c17d27a1b62defa14831f7b39",
+  "crc32": "9ad62aeb",
+  "size": 952855,
+  "format": "TAP",
+  "files": [
+    "Strategic Advance (1982)(Commodore)[16k].tap"
+  ],
+  "title": "Strategic Advance",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Brettspiele",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Ein Brettspiel gegen den Computer mit Fußsoldaten und Reitern. Die Fußsoldaten ziehen wie Bauern, die Reiter wie Springer im Schach, doch beide Seiten ziehen gleichzeitig; landen gleichwertige Figuren auf demselben Feld, werden beide geschlagen, während ein Reiter einen Fußsoldaten schlägt. Wer alle gegnerischen Fußsoldaten schlägt, gewinnt, und ein Fußsoldat, der die letzte Reihe erreicht, kann zum Reiter werden.\n\nBenötigt den VC20 mit 16 KByte Speichererweiterung; erschienen auf Kassette. Es gibt drei Spielstufen, man spielt Weiß und gibt die Züge über die Tastatur ein, etwa „e5-e4“. Die Regeln lassen sich auf Englisch im Programm nachlesen.",
+  "texts": {
+    "de": "Ein Brettspiel gegen den Computer mit Fußsoldaten und Reitern. Die Fußsoldaten ziehen wie Bauern, die Reiter wie Springer im Schach, doch beide Seiten ziehen gleichzeitig; landen gleichwertige Figuren auf demselben Feld, werden beide geschlagen, während ein Reiter einen Fußsoldaten schlägt. Wer alle gegnerischen Fußsoldaten schlägt, gewinnt, und ein Fußsoldat, der die letzte Reihe erreicht, kann zum Reiter werden.\n\nBenötigt den VC20 mit 16 KByte Speichererweiterung; erschienen auf Kassette. Es gibt drei Spielstufen, man spielt Weiß und gibt die Züge über die Tastatur ein, etwa „e5-e4“. Die Regeln lassen sich auf Englisch im Programm nachlesen.",
+    "en": "A board game against the computer with footmen and horsemen. Footmen move like pawns and horsemen like knights in chess, but both sides move at the same time; if pieces of equal value land on the same square both are captured, while a horseman takes a footman. Capturing all opposing footmen wins, and a footman reaching the far rank can become a horseman.\n\nRequires a VIC-20 with 16 KB memory expansion; released on cassette. There are three levels, the player takes White and enters moves on the keyboard, for example “e5-e4”. The rules can be read in English within the program."
+  },
+  "images": {
+    "ss": "images/6c/6c1c0680fa35a34b36bc143f809703ac2485e2a9.png",
+    "sstitle": "images/31/316eb529363e4da52a04efdabd7576a06dc2e30b.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

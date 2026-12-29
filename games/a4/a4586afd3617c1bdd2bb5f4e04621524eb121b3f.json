@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a4586afd3617c1bdd2bb5f4e04621524eb121b3f",
+  "md5": "05c45ab1679d9158d632de0dbe9e4fee",
+  "crc32": "a0c93347",
+  "size": 781035,
+  "format": "TAP",
+  "files": [
+    "Spectre (1983)(Commodore)[16k].tap"
+  ],
+  "title": "Spectre",
+  "year": "1983",
+  "publisher": "Commodore",
+  "developer": "P. Cherry, J. Cherry",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "In einem Spukhaus, das als Labyrinth von oben gezeigt wird, sammelt der Spieler Schätze ein und weicht den Gespenstern aus. Die verlangten Schätze müssen beisammen sein, bevor die Energie verbraucht ist.\n\nKassette für den VC20 mit 16-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit A (links), D (rechts), W (hoch) und X (runter).\n\nCode: P. Cherry, J. Cherry",
+  "texts": {
+    "de": "In einem Spukhaus, das als Labyrinth von oben gezeigt wird, sammelt der Spieler Schätze ein und weicht den Gespenstern aus. Die verlangten Schätze müssen beisammen sein, bevor die Energie verbraucht ist.\n\nKassette für den VC20 mit 16-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit A (links), D (rechts), W (hoch) und X (runter).\n\nCode: P. Cherry, J. Cherry",
+    "en": "In a haunted house shown as a maze from above, the player collects treasures while avoiding the spectres. The required treasures must be gathered before the energy runs out.\n\nCassette for the VIC-20 with 16 KB expansion. Played with a joystick or with A (left), D (right), W (up) and X (down).\n\nCode: P. Cherry, J. Cherry"
+  },
+  "images": {
+    "ss": "images/cb/cb34892576bb09e40f33ab09f132d27d9fa5c18b.png",
+    "sstitle": "images/10/105be4a76e0a8640c77ca046f877add4496ef30f.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

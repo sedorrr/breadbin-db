@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "af6d35f4c4379225407c060570b65b3a1294b7ac",
+  "md5": "2f9330db7f4e15892ce05a504236818f",
+  "crc32": "5f78e714",
+  "size": 466081,
+  "format": "TAP",
+  "files": [
+    "Slinky (1983)(Cosmi).tap"
+  ],
+  "title": "Slinky",
+  "year": "1983",
+  "publisher": "Cosmi",
+  "developer": "Jerry Howard",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Die Figur springt über ein Feld aus sechseckigen Würfeln und färbt dabei die Felder um, was Punkte bringt. Gegner wandern zufällig über das Feld und dürfen nicht berührt werden. Nach einer bestimmten Zahl von Zügen folgt die nächste Stufe, in der mehr Gegner unterwegs sind, höchstens vier.\n\nKassette für den VC20 ohne Speichererweiterung mit nachgeladenem Spielteil. Gesprungen wird mit dem Joystick in den vier Diagonalen. Das Spiel erschien bei Cosmi auch für Atari und C64; die VC20-Fassung stammt von Jerry Howard.\n\nCode: Jerry Howard",
+  "texts": {
+    "de": "Die Figur springt über ein Feld aus sechseckigen Würfeln und färbt dabei die Felder um, was Punkte bringt. Gegner wandern zufällig über das Feld und dürfen nicht berührt werden. Nach einer bestimmten Zahl von Zügen folgt die nächste Stufe, in der mehr Gegner unterwegs sind, höchstens vier.\n\nKassette für den VC20 ohne Speichererweiterung mit nachgeladenem Spielteil. Gesprungen wird mit dem Joystick in den vier Diagonalen. Das Spiel erschien bei Cosmi auch für Atari und C64; die VC20-Fassung stammt von Jerry Howard.\n\nCode: Jerry Howard",
+    "en": "The figure jumps across a field of hexagonal cubes, changing their colour along the way to score points. Enemies wander at random over the field and must not be touched. After a set number of moves the next level follows, with more enemies, up to four.\n\nCassette for the unexpanded VIC-20 with a game part loaded afterwards. Jumps are made with a joystick in the four diagonal directions. Cosmi also released the game for Atari and the C64; the VIC-20 version is by Jerry Howard.\n\nCode: Jerry Howard"
+  },
+  "images": {
+    "ss": "images/d4/d44d44f6d8ce9b9781acd36526e9971c2254ddb5.png",
+    "sstitle": "images/50/5011831349e9c84d776208ef7ac5eeba148284bd.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "e6f7e081e90201f1825c79e784b71378a80cc4ee",
+  "md5": "d86d4a5a657c01a5970d89739aca982b",
+  "crc32": "f2c37781",
+  "size": 830252,
+  "format": "TAP",
+  "files": [
+    "Country Garden, A (1983)(Audiogenic)[8k].tap"
+  ],
+  "title": "A Country Garden",
+  "year": "1983",
+  "publisher": "Audiogenic",
+  "developer": "A. J. Trott",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein ferngesteuerter Maulwurf verteidigt den Garten gegen Raupen, Flöhe und Schnecken. Das Spiel folgt dem Prinzip von „Centipede“: Am unteren Bildrand wird nach oben geschossen, während sich eine Raupe durch das Pilzfeld nach unten arbeitet. Auch die Pilze lassen sich abschießen.\n\nDas Spiel benötigt 8 KByte Speichererweiterung und läuft auf PAL-Geräten. Gesteuert wird mit dem Joystick oder über die Tastatur: A und S für links und rechts, W und Z für oben und unten, Return zum Schießen. Zu Beginn erklingen einige Takte eines englischen Volkslieds. Zeitgenössische Quellen nennen neben Audiogenic auch Supersoft als Herausgeber.",
+  "texts": {
+    "de": "Ein ferngesteuerter Maulwurf verteidigt den Garten gegen Raupen, Flöhe und Schnecken. Das Spiel folgt dem Prinzip von „Centipede“: Am unteren Bildrand wird nach oben geschossen, während sich eine Raupe durch das Pilzfeld nach unten arbeitet. Auch die Pilze lassen sich abschießen.\n\nDas Spiel benötigt 8 KByte Speichererweiterung und läuft auf PAL-Geräten. Gesteuert wird mit dem Joystick oder über die Tastatur: A und S für links und rechts, W und Z für oben und unten, Return zum Schießen. Zu Beginn erklingen einige Takte eines englischen Volkslieds. Zeitgenössische Quellen nennen neben Audiogenic auch Supersoft als Herausgeber.",
+    "en": "A remote-controlled mole defends the garden against caterpillars, fleas and snails. The game follows the Centipede principle: you fire upwards from the bottom of the screen while a caterpillar works its way down through a field of mushrooms. The mushrooms can be shot as well.\n\nThe game needs an 8 KB memory expansion and runs on PAL machines. It is controlled by joystick or from the keyboard: A and S for left and right, W and Z for up and down, Return to fire. A few bars of an English folk tune play at the start. Period sources name Supersoft as publisher as well as Audiogenic."
+  },
+  "images": {
+    "ss": "images/03/034d8ae9b53b410b269afd1df5a577c82d2f47c5.png",
+    "sstitle": "images/f2/f2cc46b0a850649a19e0329295c1ba0770b90876.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

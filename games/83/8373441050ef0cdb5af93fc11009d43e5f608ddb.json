@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8373441050ef0cdb5af93fc11009d43e5f608ddb",
+  "md5": "fe33d677ad2f372e7674119d3eac6703",
+  "crc32": "bf4d8607",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Tutankham (1983)(Parker)[b][A000].crt"
+  ],
+  "title": "Tutankham",
+  "year": "1983",
+  "publisher": "Parker Brothers",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Forscher plündert ein altägyptisches Grab, dessen Gänge ein seitlich scrollendes Labyrinth bilden. Schlüssel öffnen die Türen zu den nächsten Kammern, Schätze bringen Punkte. Aus Nestern kommen Schlangen, Vögel und andere Grabwächter, deren Berührung ein Leben kostet; der Laser schießt nur nach links und rechts. Dazu läuft für jede Stufe eine Uhr ab.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick. Umsetzung des Konami-Automaten von 1982, der in Nordamerika bei Stern erschien.",
+  "texts": {
+    "de": "Ein Forscher plündert ein altägyptisches Grab, dessen Gänge ein seitlich scrollendes Labyrinth bilden. Schlüssel öffnen die Türen zu den nächsten Kammern, Schätze bringen Punkte. Aus Nestern kommen Schlangen, Vögel und andere Grabwächter, deren Berührung ein Leben kostet; der Laser schießt nur nach links und rechts. Dazu läuft für jede Stufe eine Uhr ab.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit dem Joystick. Umsetzung des Konami-Automaten von 1982, der in Nordamerika bei Stern erschien.",
+    "en": "An explorer loots an ancient Egyptian tomb whose passages form a horizontally scrolling maze. Keys open the doors to the next chambers, and treasures score points. Snakes, birds and other guardians emerge from nests and cost a life on contact, while the laser only fires left and right. Each stage is also played against the clock.\n\nCartridge (8 KB) for the unexpanded VIC-20, runs on PAL and NTSC. Played with a joystick. A conversion of the 1982 Konami arcade game, which was released by Stern in North America."
+  },
+  "images": {
+    "ss": "images/f1/f1954af66c60ba0b7dfda291d4fa3f085a66b985.png",
+    "sstitle": "images/d1/d126d1daff756801071bf433ee7f491c882cb580.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

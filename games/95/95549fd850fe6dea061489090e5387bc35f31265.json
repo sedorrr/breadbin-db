@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "95549fd850fe6dea061489090e5387bc35f31265",
+  "md5": "5c0625b6ced4a3f41f49e126eeea8f1b",
+  "crc32": "c7ad5378",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Frogger (1983)(Parker)[A000].crt"
+  ],
+  "title": "Frogger",
+  "year": "1983",
+  "publisher": "Parker Brothers",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Umsetzung des Automatenspiels von Konami und Sega. Ein Frosch muss erst eine viel befahrene Straße und dann einen Fluss überqueren, um in eine der fünf freien Buchten am oberen Rand zu gelangen. Auf dem Wasser springt er von Baumstämmen zu Schildkröten. Sind alle Buchten besetzt, geht es in der nächsten, schwierigeren Runde weiter.\n\nDas Modul mit 8 KByte läuft ohne Speichererweiterung und wird mit dem Joystick gespielt. Im Startmenü wählt man mit F3 einen oder zwei Spieler. F5 schaltet die Option „Wrap“ um.",
+  "texts": {
+    "de": "Umsetzung des Automatenspiels von Konami und Sega. Ein Frosch muss erst eine viel befahrene Straße und dann einen Fluss überqueren, um in eine der fünf freien Buchten am oberen Rand zu gelangen. Auf dem Wasser springt er von Baumstämmen zu Schildkröten. Sind alle Buchten besetzt, geht es in der nächsten, schwierigeren Runde weiter.\n\nDas Modul mit 8 KByte läuft ohne Speichererweiterung und wird mit dem Joystick gespielt. Im Startmenü wählt man mit F3 einen oder zwei Spieler. F5 schaltet die Option „Wrap“ um.",
+    "en": "Conversion of the Konami and Sega arcade game. A frog has to cross a busy road and then a river to reach one of the five empty bays at the top. On the water it hops between logs and turtles. Once all the bays are filled, play continues in the next, more difficult round.\n\nThe 8 KB cartridge runs without memory expansion and is played with the joystick. In the start menu, F3 selects one or two players. F5 toggles the “wrap” option."
+  },
+  "images": {
+    "ss": "images/37/375bddd42a10c85e10154ae487a9ec029d3467d1.png",
+    "sstitle": "images/34/34704439e91b0dc4bfa1013344ae5ebd382cf2d8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3f2d00fa03e712541b9a54942010854d64b7cfda",
+  "md5": "f27da563579c7a83eaa2867eb4977874",
+  "crc32": "8d416830",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Bugsy (1983)(Mr. Chip)[a].d64"
+  ],
+  "title": "Bugsy",
+  "year": "1983",
+  "publisher": "Mr. Chip Software",
+  "developer": "Stephen Dickson",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem Feld aus blauen Trittsteinen müssen alle gelben Bomben eingesammelt werden, bevor die Zeit abläuft. Jeder betretene Stein verschwindet, sodass man sich den Rückweg verbauen kann; violette Kisten bringen Extrapunkte und Zeit, die mit Totenköpfen markierten Minen sind tödlich. Außerdem streift die Figur Bugsy umher, die man nicht berühren darf, und mit jeder Stufe liegen mehr Minen und Bomben aus.\n\nVC20 ohne Speichererweiterung, Steuerung ausschließlich mit dem Joystick. Man hat drei Leben, und die höchste Punktzahl des Tages wird mit Namen festgehalten.\n\nCode: Stephen Dickson",
+  "texts": {
+    "de": "Auf einem Feld aus blauen Trittsteinen müssen alle gelben Bomben eingesammelt werden, bevor die Zeit abläuft. Jeder betretene Stein verschwindet, sodass man sich den Rückweg verbauen kann; violette Kisten bringen Extrapunkte und Zeit, die mit Totenköpfen markierten Minen sind tödlich. Außerdem streift die Figur Bugsy umher, die man nicht berühren darf, und mit jeder Stufe liegen mehr Minen und Bomben aus.\n\nVC20 ohne Speichererweiterung, Steuerung ausschließlich mit dem Joystick. Man hat drei Leben, und die höchste Punktzahl des Tages wird mit Namen festgehalten.\n\nCode: Stephen Dickson",
+    "en": "All the yellow bombs on a field of blue stepping stones have to be collected before time runs out. Every stone stepped on disappears, so it is possible to cut off your own way back; purple boxes give extra score and time, while the mines marked with a skull and crossbones are deadly. A creature called Bugsy also roams the field and must not be touched, and each level adds more mines and bombs.\n\nFor the unexpanded VIC-20, joystick only. The player has three lives, and the day's top score is recorded with a name.\n\nCode: Stephen Dickson"
+  },
+  "images": {
+    "ss": "images/83/832b17f1f5475b26cf0177ff53b3e93d2a54751f.png",
+    "sstitle": "images/83/832b17f1f5475b26cf0177ff53b3e93d2a54751f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

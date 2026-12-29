@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "19dca701f2f9c555a3b8312f6e3d3883f10ded82",
+  "md5": "bb04e70c6ed204abdc6d09e20d531950",
+  "crc32": "2748b6f6",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Multitron (1983)(Sumlock).prg"
+  ],
+  "title": "Multitron",
+  "year": "1983",
+  "publisher": "Sumlock",
+  "developer": "T. R. Flanders",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler verteidigt sich mit einem Schiff am unteren Bildrand gegen mehrere Angriffsbilder, in denen die Ziele jeweils anders angreifen, etwa still in der Formation, schräg, im Zickzack oder im Sturzflug. Schildkröten sind in ihrem Panzer unverwundbar. Die Munition nimmt beim Schießen ab und füllt sich in Feuerpausen wieder auf.\n\nVC20 ohne Speichererweiterung, mit hochauflösender Grafik. Das Programm fragt Joystick und Tastatur ab. Nach den sechs Zielbildern folgt eine Fahrstrecke als weiterer Abschnitt.\n\nCode: T. R. Flanders",
+  "texts": {
+    "de": "Der Spieler verteidigt sich mit einem Schiff am unteren Bildrand gegen mehrere Angriffsbilder, in denen die Ziele jeweils anders angreifen, etwa still in der Formation, schräg, im Zickzack oder im Sturzflug. Schildkröten sind in ihrem Panzer unverwundbar. Die Munition nimmt beim Schießen ab und füllt sich in Feuerpausen wieder auf.\n\nVC20 ohne Speichererweiterung, mit hochauflösender Grafik. Das Programm fragt Joystick und Tastatur ab. Nach den sechs Zielbildern folgt eine Fahrstrecke als weiterer Abschnitt.\n\nCode: T. R. Flanders",
+    "en": "With a ship at the bottom of the screen the player fights through several attack screens in which the targets behave differently, for instance holding formation, moving diagonally, zig-zagging or dive-bombing. Tortoises cannot be harmed while inside their shells. Ammunition runs down while firing and refills during pauses.\n\nFor the unexpanded VIC-20, with high-resolution graphics. The program reads both joystick and keyboard. After the six target screens comes a driving-style course as a further stage.\n\nCode: T. R. Flanders"
+  },
+  "images": {
+    "ss": "images/c7/c791f49ed57743d96429b04373184dde3d4a63ed.png",
+    "sstitle": "images/d9/d9864eaeb6ee8c62af88f36eb008b16b80ac9554.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

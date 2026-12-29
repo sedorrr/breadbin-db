@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e83cc0ab10886eb92f5dd349d16809ef532af7b9",
+  "md5": "c2e1e3c01172a22ba22c00677d1064db",
+  "crc32": "fb59a809",
+  "size": 230000,
+  "format": "TAP",
+  "files": [
+    "Galaxia (1983)(Romik).tap"
+  ],
+  "title": "Galaxia",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "developer": "Mark Conway",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Ein schneller, senkrechter Weltraum-Shooter: Mit einem Raumschiff schießt man auf verschiedene Arten von Gegnern und sammelt dabei möglichst viele Punkte. Das Spiel hält den höchsten Punktestand des Tages samt Kürzel fest.\n\nLäuft auf dem VC20 ohne Speichererweiterung und wurde als Kassette veröffentlicht.\n\nCode: Mark Conway",
+  "texts": {
+    "de": "Ein schneller, senkrechter Weltraum-Shooter: Mit einem Raumschiff schießt man auf verschiedene Arten von Gegnern und sammelt dabei möglichst viele Punkte. Das Spiel hält den höchsten Punktestand des Tages samt Kürzel fest.\n\nLäuft auf dem VC20 ohne Speichererweiterung und wurde als Kassette veröffentlicht.\n\nCode: Mark Conway",
+    "en": "A fast vertical space shoot-'em-up: flying a spaceship, you fire at various kinds of enemies and try to score as many points as possible. The game keeps the day's highest score together with the player's code.\n\nRuns on the unexpanded VIC-20 and was released on cassette.\n\nCode: Mark Conway"
+  },
+  "images": {
+    "ss": "images/a4/a4a33e12cbb44e1fd117287a88152291b4ed8e9a.png",
+    "sstitle": "images/be/be8f4f234ebcab5d2c877a1c95f442a6528dcc3b.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

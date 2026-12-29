@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "dfd399c01539ac493853d21bb07482e9cbaca8a3",
+  "md5": "a7c1c7ccf3716d56461d350ba034a6c6",
+  "crc32": "9d795885",
+  "size": 183032,
+  "format": "TAP",
+  "files": [
+    "Chopper (1982)(Sumlock).tap"
+  ],
+  "title": "Chopper",
+  "year": "1982",
+  "publisher": "Sumlock",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler fliegt einen Hubschrauber und wirft Bomben auf Fahrzeuge, die unten vorbeifahren, darunter Raketenwerfer, Lastwagen und Panzer. Je nach Ziel gibt es zwischen 50 und 250 Punkte. Aus einer unzerstörbaren Bodenstellung wird zurückgeschossen, und eine schnelle Lenkrakete ist schwer abzuschütteln; zu Beginn stehen fünf Leben zur Verfügung.\n\nVC20 ohne Speichererweiterung, Vertrieb auf Kassette. Geflogen wird mit den Tasten A und D (links, rechts) sowie I und N (hoch, runter), die Leertaste wirft Bomben. Alternativ lässt sich vor dem Start der Joystick wählen.",
+  "texts": {
+    "de": "Der Spieler fliegt einen Hubschrauber und wirft Bomben auf Fahrzeuge, die unten vorbeifahren, darunter Raketenwerfer, Lastwagen und Panzer. Je nach Ziel gibt es zwischen 50 und 250 Punkte. Aus einer unzerstörbaren Bodenstellung wird zurückgeschossen, und eine schnelle Lenkrakete ist schwer abzuschütteln; zu Beginn stehen fünf Leben zur Verfügung.\n\nVC20 ohne Speichererweiterung, Vertrieb auf Kassette. Geflogen wird mit den Tasten A und D (links, rechts) sowie I und N (hoch, runter), die Leertaste wirft Bomben. Alternativ lässt sich vor dem Start der Joystick wählen.",
+    "en": "The player flies a helicopter and drops bombs on vehicles passing below, among them missile launchers, trucks and tanks. Targets are worth between 50 and 250 points. An indestructible underground base fires back, and a fast guided missile is hard to shake off; the player starts with five lives.\n\nFor the unexpanded VIC-20, released on cassette. The keys A and D fly left and right, I and N up and down, and the space bar drops bombs. A joystick can be chosen instead before the game starts."
+  },
+  "images": {
+    "ss": "images/21/2190d20a942a8ab13b5ffb1389549d423c54f7d1.png",
+    "sstitle": "images/b8/b8f377a7e4b3defe08e18f81edfa18d0d518fc24.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

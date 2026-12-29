@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "3d658542ffd95a2657323a61e86f63c4b4a90498",
+  "md5": "f041cbbb2994c40e048bdebcf766d0db",
+  "crc32": "38674bc2",
+  "size": 16384,
+  "format": "CRT",
+  "files": [
+    "Mastertype (1983)(Broderbund)(NTSC-PAL)[6000].crt"
+  ],
+  "title": "MasterType",
+  "year": "1983",
+  "publisher": "Broderbund",
+  "developer": "Lightning Software",
+  "genres": [
+    "Lernspiel",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein Lernspiel für das Tippen mit zehn Fingern. In der Bildschirmmitte schwebt ein Raumschiff, in den vier Ecken stehen Wörter oder Zeichen, von denen Geschosse ausgehen. Wer das Wort rechtzeitig tippt und die Leertaste drückt, wehrt den Angriff ab. Jede Ecke ist durch einen Schild geschützt; ist er zerstört, trifft der nächste Angriff von dort das Schiff.\n\nModul für den VC20 ohne Speichererweiterung, läuft in PAL und NTSC. Enthalten sind 18 Lektionen, weitere lassen sich von Kassette oder Diskette laden. Neben dem normalen Spiel gibt es einen Anfängermodus und eine Vorführung. Gespielt wird mit der Tastatur.\n\nIdee: Bruce Zweig · Code: James Fox, Edward Chu",
+  "texts": {
+    "de": "Ein Lernspiel für das Tippen mit zehn Fingern. In der Bildschirmmitte schwebt ein Raumschiff, in den vier Ecken stehen Wörter oder Zeichen, von denen Geschosse ausgehen. Wer das Wort rechtzeitig tippt und die Leertaste drückt, wehrt den Angriff ab. Jede Ecke ist durch einen Schild geschützt; ist er zerstört, trifft der nächste Angriff von dort das Schiff.\n\nModul für den VC20 ohne Speichererweiterung, läuft in PAL und NTSC. Enthalten sind 18 Lektionen, weitere lassen sich von Kassette oder Diskette laden. Neben dem normalen Spiel gibt es einen Anfängermodus und eine Vorführung. Gespielt wird mit der Tastatur.\n\nIdee: Bruce Zweig · Code: James Fox, Edward Chu",
+    "en": "A learning game for touch typing. A spaceship hovers in the middle of the screen, and words or characters in the four corners send out missiles. Typing the word in time and pressing the space bar wards off the attack. Each corner is protected by a shield; once it is gone, the next attack from there hits the ship.\n\nCartridge for the unexpanded VIC-20, runs on PAL and NTSC machines. It contains 18 lessons, and more can be loaded from tape or disk. Besides the regular game there is a beginner mode and a demo. Played on the keyboard.\n\nConcept: Bruce Zweig · Code: James Fox, Edward Chu"
+  },
+  "images": {
+    "ss": "images/92/92c074308e75f76547a0c8328590d88efdd853af.png",
+    "sstitle": "images/8d/8d6bcac629872a133375c1304fba0e583830c0d0.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d9c2ffc8b7a5743eb9aa32d58d97c2af7dfb4823",
+  "md5": "8536056ff8fb03c8beac7a4c87e3b986",
+  "crc32": "94312bd8",
+  "size": 16480,
+  "format": "CRT",
+  "files": [
+    "Seiken.PAL-v1.1.crt"
+  ],
+  "title": "Seiken",
+  "year": "2026",
+  "publisher": "boggit",
+  "developer": "boggit",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Karatekampf Mann gegen Mann. Allein tritt der Spieler in Kämpfen über höchstens drei Runden an und arbeitet sich vom 1. bis zum 8. Dan hoch; zu zweit geht es gegeneinander. Zur Auswahl stehen Schläge und Tritte in drei Höhen, Sprungtritt, Block und Ausweichen.\n\n16-KByte-Steckmodul für PAL-VC20 ohne Speichererweiterung. Der Joystick bestimmt Bewegung und Technik, zusammen mit Feuer entstehen die Angriffe. Feuer am zweiten Joystick startet das Spiel für zwei.",
+  "texts": {
+    "de": "Ein Karatekampf Mann gegen Mann. Allein tritt der Spieler in Kämpfen über höchstens drei Runden an und arbeitet sich vom 1. bis zum 8. Dan hoch; zu zweit geht es gegeneinander. Zur Auswahl stehen Schläge und Tritte in drei Höhen, Sprungtritt, Block und Ausweichen.\n\n16-KByte-Steckmodul für PAL-VC20 ohne Speichererweiterung. Der Joystick bestimmt Bewegung und Technik, zusammen mit Feuer entstehen die Angriffe. Feuer am zweiten Joystick startet das Spiel für zwei.",
+    "en": "One-on-one karate. Alone, the player fights best-of-three bouts and works up from 1st to 8th Dan; two players fight each other. Punches and kicks at three heights, a flying kick, a block and evasive moves are available.\n\n16 KB cartridge for the unexpanded PAL VIC-20. The joystick controls movement and technique, and together with fire it triggers the attacks. Fire on the second joystick starts a two-player game."
+  },
+  "images": {
+    "ss": "images/e6/e6aaeb46d450a6c02e5874983c360b95f65b43b4.png",
+    "sstitle": "images/3f/3fa8e7df0e615901eb7bd0bd1853ead977dd5f06.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

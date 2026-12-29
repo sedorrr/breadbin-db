@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "81531534830b1431e324cdc952127682e5b13bd4",
+  "md5": "f34fc4a66d2357e1e4771db50e81e335",
+  "crc32": "b81c0e71",
+  "size": 4096,
+  "format": "CRT",
+  "files": [
+    "Atlantis (1983)(Imagic)(PAL)[a][A000].crt"
+  ],
+  "title": "Atlantis",
+  "year": "1983",
+  "publisher": "Imagic",
+  "developer": "Bruce Pedersen",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Die Flotte der Gorgonen fliegt in Wellen über die Unterwasserstadt Atlantis hinweg und zerstört mit Strahlen nach und nach ihre Anlagen. Der Spieler schießt aus zwei Geschützen am linken und rechten Rand schräg nach oben. Kleine, schnelle Schiffe bringen mehr Punkte. Das Spiel endet, wenn die ganze Stadt zerstört ist.\n\nModul, läuft ohne Speichererweiterung; es gibt Fassungen für PAL und NTSC. Gespielt wird mit Joystick oder Tastatur, F1 startet. Umsetzung des Atari-2600-Spiels von Dennis Koble; das mittlere Geschütz des Originals fehlt.\n\nCode: Bruce Pedersen",
+  "texts": {
+    "de": "Die Flotte der Gorgonen fliegt in Wellen über die Unterwasserstadt Atlantis hinweg und zerstört mit Strahlen nach und nach ihre Anlagen. Der Spieler schießt aus zwei Geschützen am linken und rechten Rand schräg nach oben. Kleine, schnelle Schiffe bringen mehr Punkte. Das Spiel endet, wenn die ganze Stadt zerstört ist.\n\nModul, läuft ohne Speichererweiterung; es gibt Fassungen für PAL und NTSC. Gespielt wird mit Joystick oder Tastatur, F1 startet. Umsetzung des Atari-2600-Spiels von Dennis Koble; das mittlere Geschütz des Originals fehlt.\n\nCode: Bruce Pedersen",
+    "en": "The Gorgon fleet passes over the underwater city of Atlantis in waves and gradually destroys its installations with rays. The player fires diagonally upwards from two guns on the left and right edges. Small, fast ships are worth more points. The game ends when the whole city has been destroyed.\n\nCartridge that runs without a memory expansion; there are versions for PAL and NTSC. Played with joystick or keyboard, F1 starts the game. Conversion of the Atari 2600 game by Dennis Koble; the original's centre gun is missing.\n\nCode: Bruce Pedersen"
+  },
+  "images": {
+    "ss": "images/10/106491e9ed08ca6d17694d488a76f4e43e9f1ea9.png",
+    "sstitle": "images/ad/adc453330542c85e41696e3889ad134531301cd1.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

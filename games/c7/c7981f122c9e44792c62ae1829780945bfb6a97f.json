@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c7981f122c9e44792c62ae1829780945bfb6a97f",
+  "md5": "dae0d5e74960b914958cf976c4516d7e",
+  "crc32": "e5bce0d0",
+  "size": 184662,
+  "format": "TAP",
+  "files": [
+    "Carrier Attack (1983)(Rabbit).tap"
+  ],
+  "title": "Carrier Attack",
+  "year": "1983",
+  "publisher": "Rabbit Software",
+  "developer": "Paul Zoller",
+  "genres": [
+    "Shooter"
+  ],
+  "players": "1",
+  "synopsis": "Ein Flugzeugträger wird von Bomberverbänden angegriffen, und der Spieler wehrt sie mit den Bordgeschützen ab. Die Angriffe kommen in Wellen, deren Größe angekündigt wird; die erste umfasst 16 Bomber. Fehlschüsse kosten Punkte, deshalb muss genau gezielt werden.\n\nVC20 ohne Speichererweiterung, Kassette, Steuerung mit dem Joystick. Der Punktestand und der Höchstwert werden angezeigt. Das Titelbild nennt Gnomix Software als Rechteinhaber, veröffentlicht wurde das Spiel von Rabbit Software.\n\nCode: Paul Zoller",
+  "texts": {
+    "de": "Ein Flugzeugträger wird von Bomberverbänden angegriffen, und der Spieler wehrt sie mit den Bordgeschützen ab. Die Angriffe kommen in Wellen, deren Größe angekündigt wird; die erste umfasst 16 Bomber. Fehlschüsse kosten Punkte, deshalb muss genau gezielt werden.\n\nVC20 ohne Speichererweiterung, Kassette, Steuerung mit dem Joystick. Der Punktestand und der Höchstwert werden angezeigt. Das Titelbild nennt Gnomix Software als Rechteinhaber, veröffentlicht wurde das Spiel von Rabbit Software.\n\nCode: Paul Zoller",
+    "en": "An aircraft carrier is attacked by formations of bombers, and the player fights them off with the ship's guns. The attacks come in waves whose size is announced; the first consists of 16 bombers. Missed shots cost points, so careful aim is needed.\n\nFor the unexpanded VIC-20, on cassette, played with a joystick. Score and high score are shown. The title screen names Gnomix Software as copyright holder; the game was published by Rabbit Software.\n\nCode: Paul Zoller"
+  },
+  "images": {
+    "ss": "images/66/66528a7d62ca87fc10f5254cb64070b63033b33e.png",
+    "sstitle": "images/f9/f9154b66732d60061174869ace225215bedc96ef.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

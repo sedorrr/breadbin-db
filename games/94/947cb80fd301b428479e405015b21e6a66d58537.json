@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "947cb80fd301b428479e405015b21e6a66d58537",
+  "md5": "936fb0eaf8f371f72d248259c6aa83a8",
+  "crc32": "803655c2",
+  "size": 22558,
+  "format": "PRG",
+  "files": [
+    "space-panic-dx.prg"
+  ],
+  "title": "Space Panic DX",
+  "year": "2026",
+  "publisher": "Beamrider",
+  "developer": "Beamrider",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Universal-Automaten „Space Panic“ von 1980. Ein Raumfahrer läuft über Leitern und Plattformen, gräbt Löcher in den Boden und schlägt Außerirdische hindurch, die darin feststecken. Bleiben sie zu lange im Loch, klettern sie wieder heraus. Der Sauerstoff begrenzt die Zeit je Runde.\n\nProgramm für PAL-Geräte mit 35-KByte-Erweiterung, gesteuert mit dem Joystick; ein zweiter Feuerknopf wird unterstützt.",
+  "texts": {
+    "de": "Eine Umsetzung des Universal-Automaten „Space Panic“ von 1980. Ein Raumfahrer läuft über Leitern und Plattformen, gräbt Löcher in den Boden und schlägt Außerirdische hindurch, die darin feststecken. Bleiben sie zu lange im Loch, klettern sie wieder heraus. Der Sauerstoff begrenzt die Zeit je Runde.\n\nProgramm für PAL-Geräte mit 35-KByte-Erweiterung, gesteuert mit dem Joystick; ein zweiter Feuerknopf wird unterstützt.",
+    "en": "A conversion of the 1980 Universal arcade game “Space Panic”. A spaceman runs over ladders and platforms, digs holes in the floor and knocks aliens through that get stuck in them. If they are left too long they climb out again. Oxygen limits the time for each round.\n\nProgram for PAL machines with 35 KB expansion, played with a joystick; a second fire button is supported."
+  },
+  "images": {
+    "ss": "images/f7/f74e79ce2d078b4d97abe085855ea57ed524d823.png",
+    "sstitle": "images/44/4493d5b56b78461c07317775d120f00ad8c451cc.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

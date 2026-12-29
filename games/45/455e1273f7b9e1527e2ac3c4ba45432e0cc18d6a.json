@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "455e1273f7b9e1527e2ac3c4ba45432e0cc18d6a",
+  "md5": "8ea1b3d8a353a9c5f955ee84a3c11ab0",
+  "crc32": "ddc1a498",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Super Amok! (1983)(UMI)(NTSC)[a2][A000].crt"
+  ],
+  "title": "Super Amok",
+  "year": "1983",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "Roger L. Merritt",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf der Raumstation Alpha sind die Roboter außer Kontrolle geraten. Man läuft durch Räume mit verwinkelten Wänden, schießt auf die Roboter und darf weder sie noch die Wände berühren. Ausgänge führen in Nachbarräume; wer vorher alle Roboter ausschaltet, erhält Zusatzpunkte. Bleibt man zu lange, tauchen schnelle, unberechenbare Roboter auf.\n\nSteckmodul (UMI 1642, 8 KByte) für den VC20 ohne Speichererweiterung, NTSC. Überarbeiteter Nachfolger von „Amok“ nach dem Vorbild des Automaten „Berzerk“, mit weichem Übergang zwischen den Räumen. Gesteuert wird mit dem Joystick, F1 startet; alle 20.000 Punkte gibt es eine Extrafigur.\n\nCode: Roger L. Merritt",
+  "texts": {
+    "de": "Auf der Raumstation Alpha sind die Roboter außer Kontrolle geraten. Man läuft durch Räume mit verwinkelten Wänden, schießt auf die Roboter und darf weder sie noch die Wände berühren. Ausgänge führen in Nachbarräume; wer vorher alle Roboter ausschaltet, erhält Zusatzpunkte. Bleibt man zu lange, tauchen schnelle, unberechenbare Roboter auf.\n\nSteckmodul (UMI 1642, 8 KByte) für den VC20 ohne Speichererweiterung, NTSC. Überarbeiteter Nachfolger von „Amok“ nach dem Vorbild des Automaten „Berzerk“, mit weichem Übergang zwischen den Räumen. Gesteuert wird mit dem Joystick, F1 startet; alle 20.000 Punkte gibt es eine Extrafigur.\n\nCode: Roger L. Merritt",
+    "en": "The robots on Space Station Alpha have run out of control. The player moves through rooms with angular walls, shoots the robots and must touch neither them nor the walls. Exits lead to neighbouring rooms, and destroying every robot first earns extra points. Staying too long brings out fast, erratic robots.\n\nCartridge (UMI 1642, 8 KB) for the unexpanded VIC-20, NTSC. A reworked successor to “Amok”, modelled on the arcade game “Berzerk”, with smooth scrolling from room to room. Played with a joystick, started with F1; an extra man is awarded every 20,000 points.\n\nCode: Roger L. Merritt"
+  },
+  "images": {
+    "ss": "images/ea/ea806f2e3bd317f9e9abc4c76c4423b49acdd174.png",
+    "sstitle": "images/be/be7c026fe3f06eaae6466b209ee500455d805323.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "db26d9c0a4de2ded2685513fea9e5a20cec889b0",
+  "md5": "0642923be72cacdfdf11e66c0e2db773",
+  "crc32": "7a0ddd42",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Protector (1983)(HES)(NTSC-PAL)[A000].crt"
+  ],
+  "title": "Protector",
+  "year": "1983",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Alick Dziabczenko",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Rettungsflieger startet man aus einem unterirdischen Stützpunkt, um die Bewohner einer bedrohten Stadt in Sicherheit zu bringen. Der Weg führt durch eine seitlich scrollende Felslandschaft mit engen Durchgängen und Geschützen, die quer über den Schacht feuern. Das Spiel verbindet Fliegen und Schießen wie in „Scramble“ und „Defender“ mit dem Bergen von Menschen; die Anzeige zählt, wie viele noch zu retten und wie viele schon gerettet sind.\n\nSteckmodul (C308, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC, Steuerung per Joystick. Lizenzierte Umsetzung des Atari-8-Bit-Spiels von Mike Potter (Synapse Software).\n\nCode: Alick Dziabczenko",
+  "texts": {
+    "de": "Mit einem Rettungsflieger startet man aus einem unterirdischen Stützpunkt, um die Bewohner einer bedrohten Stadt in Sicherheit zu bringen. Der Weg führt durch eine seitlich scrollende Felslandschaft mit engen Durchgängen und Geschützen, die quer über den Schacht feuern. Das Spiel verbindet Fliegen und Schießen wie in „Scramble“ und „Defender“ mit dem Bergen von Menschen; die Anzeige zählt, wie viele noch zu retten und wie viele schon gerettet sind.\n\nSteckmodul (C308, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC, Steuerung per Joystick. Lizenzierte Umsetzung des Atari-8-Bit-Spiels von Mike Potter (Synapse Software).\n\nCode: Alick Dziabczenko",
+    "en": "Flying a rescue craft out of an underground base, the player sets out to bring the inhabitants of a threatened city to safety. The route leads through a horizontally scrolling rocky landscape with narrow passages and guns that fire across the shaft. The game combines flying and shooting in the manner of “Scramble” and “Defender” with picking up people; the display counts how many are left and how many have been rescued.\n\nCartridge (C308, 8 KB) for the unexpanded VIC-20, runs on PAL and NTSC, joystick control. A licensed conversion of the Atari 8-bit game by Mike Potter (Synapse Software).\n\nCode: Alick Dziabczenko"
+  },
+  "images": {
+    "ss": "images/9f/9f4352d2a26fc33aa9baa80144632cc064c28953.png",
+    "sstitle": "images/44/4461994086b0faddf0a7a8f2cfd7d39dc09bbe7f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

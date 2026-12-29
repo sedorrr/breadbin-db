@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ffa452649bc5295d9bea970744b1e953e4df473f",
+  "md5": "1bd58ec682bb65b837275da4df29ab6b",
+  "crc32": "e906b3c2",
+  "size": 3580,
+  "format": "PRG",
+  "files": [
+    "Asteroids (1983)(Bug-Byte).prg"
+  ],
+  "title": "Asteroids",
+  "year": "1982",
+  "publisher": "Bug-Byte",
+  "developer": "S. Munnery",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Das Raumschiff des Spielers treibt zwischen Asteroiden, die es zerschießen muss, ohne mit ihnen zusammenzustoßen. Es lässt sich drehen und mit Schub durchs All bewegen. Ein Asteroid bringt 10 Punkte, ein gegnerisches Raumschiff 20.\n\nFür den VC20 ohne Speichererweiterung, auf Kassette. H gibt Schub, K feuert, mit den Tasten [ (auf der Doppelpunkttaste) und = wird gedreht; auch ein Joystick kann benutzt werden. Das Programm selbst nennt sich „Asteroids 5“.\n\nCode: S. Munnery",
+  "texts": {
+    "de": "Das Raumschiff des Spielers treibt zwischen Asteroiden, die es zerschießen muss, ohne mit ihnen zusammenzustoßen. Es lässt sich drehen und mit Schub durchs All bewegen. Ein Asteroid bringt 10 Punkte, ein gegnerisches Raumschiff 20.\n\nFür den VC20 ohne Speichererweiterung, auf Kassette. H gibt Schub, K feuert, mit den Tasten [ (auf der Doppelpunkttaste) und = wird gedreht; auch ein Joystick kann benutzt werden. Das Programm selbst nennt sich „Asteroids 5“.\n\nCode: S. Munnery",
+    "en": "The player's spaceship drifts among asteroids and has to shoot them to pieces without colliding with them. It can be rotated and pushed through space with its thruster. An asteroid is worth 10 points, an enemy spaceship 20.\n\nFor the unexpanded VIC-20, on cassette. H gives thrust, K fires, and the [ (on the colon key) and = keys rotate the ship; a joystick can be used as well. The program calls itself “Asteroids 5”.\n\nCode: S. Munnery"
+  },
+  "images": {
+    "ss": "images/85/851caf1a0425396f5b7dc300a1aaddaf678f1bab.png",
+    "sstitle": "images/1b/1b89f8fae7183d2060bac867fc05875db1dcef05.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

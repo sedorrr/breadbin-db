@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0c9f76033b29897b81d4e3045e2630f664b35a77",
+  "md5": "10dc21e252133128615c39e539f5e001",
+  "crc32": "1771ea59",
+  "size": 488681,
+  "format": "TAP",
+  "files": [
+    "Nosferatu (1983)(Terminal)[8k].tap"
+  ],
+  "title": "Nosferatu",
+  "year": "1983",
+  "publisher": "Terminal Software",
+  "developer": "Mike Taylor",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textadventure um den Grafen Nosferatu: Ziel ist es, mit dem kostbaren Blutstein aus seinem Schloss nach Hause zu gelangen. Der Spieler erkundet unter anderem Friedhof, Höhlen und Klippen, sammelt Gegenstände ein und löst Rätsel. Befehle werden auf Englisch als Verb und Substantiv eingetippt.\n\nVC20 mit 8-KByte-Speichererweiterung, Kassette, Steuerung über die Tastatur. Nach „Magic Mirror“ war es das zweite bei Terminal Software erschienene Spiel von Mike Taylor. Einen Teil der Rätsel übernahm er aus einem unveröffentlichten Dracula-Adventure, das er zusammen mit Myles Kelvin geschrieben hatte. Eine Speicherfunktion gibt es nicht.\n\nCode: Mike Taylor",
+  "texts": {
+    "de": "Textadventure um den Grafen Nosferatu: Ziel ist es, mit dem kostbaren Blutstein aus seinem Schloss nach Hause zu gelangen. Der Spieler erkundet unter anderem Friedhof, Höhlen und Klippen, sammelt Gegenstände ein und löst Rätsel. Befehle werden auf Englisch als Verb und Substantiv eingetippt.\n\nVC20 mit 8-KByte-Speichererweiterung, Kassette, Steuerung über die Tastatur. Nach „Magic Mirror“ war es das zweite bei Terminal Software erschienene Spiel von Mike Taylor. Einen Teil der Rätsel übernahm er aus einem unveröffentlichten Dracula-Adventure, das er zusammen mit Myles Kelvin geschrieben hatte. Eine Speicherfunktion gibt es nicht.\n\nCode: Mike Taylor",
+    "en": "A text adventure about Count Nosferatu: the aim is to get home from his castle with the precious bloodstone. The player explores places such as a graveyard, caves and cliffs, collects objects and solves puzzles. Commands are typed in English as a verb and a noun.\n\nVIC-20 with 8 KB memory expansion, cassette, played with the keyboard. After “Magic Mirror” it was Mike Taylor's second game published by Terminal Software. He took some of the puzzles from an unreleased Dracula adventure he had written together with Myles Kelvin. There is no save function.\n\nCode: Mike Taylor"
+  },
+  "images": {
+    "ss": "images/18/185759dbd6852f70df8ba44f79ac3b895300d518.png",
+    "sstitle": "images/3f/3f86b48eb847c34250d439c1ffb0d34eb7422b8d.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

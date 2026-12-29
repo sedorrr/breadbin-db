@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a4e5d908f510a91948b0b0e80034fa39cd89b4d3",
+  "md5": "3c80ad0618562d8a2cc74daacb25470f",
+  "crc32": "0add2a74",
+  "size": 3172,
+  "format": "PRG",
+  "files": [
+    "Deflex V (1981)(Llamasoft).prg"
+  ],
+  "title": "Deflex V",
+  "year": "1981",
+  "publisher": "Llamasoft",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Ball saust über den Bildschirm und soll in möglichst kurzer Zeit fünfzehn Ziele abräumen, die mit 1 bis F bezeichnet sind. Dazu stellt man Schläger in seine Bahn, die ihn umlenken. Wer zu viele davon setzt, erhält eine Zeitstrafe.\n\nLäuft ohne Speichererweiterung. Die beiden Schlägerarten werden mit den Tasten N und M gesetzt; vor dem Start wählt man die Stufe von 1 (Experte) bis 20 (leicht) und ob sich die Ziele bewegen. Eine Bestenliste hält die schnellsten Zeiten fest. „Deflex“ erschien 1981 als eines der ersten Spiele von Minters Firma Llamasoft.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Ein Ball saust über den Bildschirm und soll in möglichst kurzer Zeit fünfzehn Ziele abräumen, die mit 1 bis F bezeichnet sind. Dazu stellt man Schläger in seine Bahn, die ihn umlenken. Wer zu viele davon setzt, erhält eine Zeitstrafe.\n\nLäuft ohne Speichererweiterung. Die beiden Schlägerarten werden mit den Tasten N und M gesetzt; vor dem Start wählt man die Stufe von 1 (Experte) bis 20 (leicht) und ob sich die Ziele bewegen. Eine Bestenliste hält die schnellsten Zeiten fest. „Deflex“ erschien 1981 als eines der ersten Spiele von Minters Firma Llamasoft.\n\nCode: Jeff Minter",
+    "en": "A ball races across the screen and has to clear fifteen targets, labelled 1 to F, in the shortest possible time. To do this the player places bats in its path that deflect it. Placing too many of them earns a time penalty.\n\nRuns without memory expansion. The two kinds of bat are placed with the N and M keys; before starting you choose a level from 1 (expert) to 20 (easy) and whether the targets move. A high score list records the fastest times. “Deflex” appeared in 1981 as one of the first games from Minter's company Llamasoft.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/43/434af12d3bc09a2089156e4ff2798f77ad2d292d.png",
+    "sstitle": "images/a8/a82b18ab648cd24569667bccc5c353c26bec21c8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

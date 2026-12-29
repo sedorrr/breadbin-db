@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "e6e21fab55ea80176a5fff29c61092c95a2b0584",
+  "md5": "c44ead2b5372423687e83d1e43fafe69",
+  "crc32": "e78d826d",
+  "size": 3128,
+  "format": "PRG",
+  "files": [
+    "monkeyswap.prg"
+  ],
+  "title": "MonkeySwap",
+  "year": "2026",
+  "publisher": "CodeMonkeyATL",
+  "developer": "CodeMonkeyATL",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Ein Tauschpuzzle auf 8 × 8 Feldern: Zwei benachbarte Steine werden vertauscht, damit drei oder mehr gleiche in einer Reihe liegen. Sie verschwinden, die Steine darüber rutschen nach, und jede weitere Kettenreaktion zählt mehr Punkte. Das Spiel endet, wenn kein Tausch mehr möglich ist.\n\nIn BASIC für den VC20 ohne Speichererweiterung. W, A, S und D bewegen den Zeiger, zusammen mit Shift wird getauscht; H gibt einen Tipp, M schaltet den Ton um.",
+  "texts": {
+    "de": "Ein Tauschpuzzle auf 8 × 8 Feldern: Zwei benachbarte Steine werden vertauscht, damit drei oder mehr gleiche in einer Reihe liegen. Sie verschwinden, die Steine darüber rutschen nach, und jede weitere Kettenreaktion zählt mehr Punkte. Das Spiel endet, wenn kein Tausch mehr möglich ist.\n\nIn BASIC für den VC20 ohne Speichererweiterung. W, A, S und D bewegen den Zeiger, zusammen mit Shift wird getauscht; H gibt einen Tipp, M schaltet den Ton um.",
+    "en": "A swapping puzzle on an 8 × 8 board: two neighbouring pieces are swapped so that three or more of a kind line up. They vanish, the pieces above fall down, and each further chain reaction scores more. The game ends when no swap is left.\n\nWritten in BASIC for the unexpanded VIC-20. W, A, S and D move the cursor, with Shift they swap; H gives a hint and M toggles the sound."
+  },
+  "images": {
+    "ss": "images/80/80229e78c373de299c93d35fa73ad17b42579365.png",
+    "sstitle": "images/b8/b8179a5c82ff4c5b7148ae13171d4419f318bc33.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

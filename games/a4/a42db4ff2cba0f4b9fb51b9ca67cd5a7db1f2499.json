@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a42db4ff2cba0f4b9fb51b9ca67cd5a7db1f2499",
+  "md5": "5796c02d0d1c1cbe7e5b2f86a0c83e1b",
+  "crc32": "00598779",
+  "size": 16384,
+  "format": "CRT",
+  "files": [
+    "Apple Panic (1982)(Creative)(NTSC)[o][b][A000].crt"
+  ],
+  "title": "Apple Panic",
+  "year": "1982",
+  "publisher": "Creative Software",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf mehreren durch Leitern verbundenen Etagen wird die Spielfigur von wandelnden Äpfeln verfolgt. Springen kann sie nicht, dafür hat sie eine Schaufel: Damit gräbt sie Löcher in den Boden, wartet, bis ein Verfolger hineinfällt, und schlägt ihn dann ganz hindurch, sodass er auf die Etage darunter stürzt. Zögert man zu lange, befreit sich der Gegner wieder. Für jeden Bildschirm gibt es ein Zeitlimit.\n\nAls Modul mit 8 KByte für NTSC-Geräte erschienen, läuft ohne Speichererweiterung; gesteuert wird mit dem Joystick. Creative Software brachte das Spiel unter Lizenz von Brøderbund heraus, das 1981 die Apple-II-Fassung veröffentlicht hatte. Das Spielprinzip stammt vom Automaten „Space Panic“ (Universal, 1980).\n\nOriginal (Apple II): Ben Serki",
+  "texts": {
+    "de": "Auf mehreren durch Leitern verbundenen Etagen wird die Spielfigur von wandelnden Äpfeln verfolgt. Springen kann sie nicht, dafür hat sie eine Schaufel: Damit gräbt sie Löcher in den Boden, wartet, bis ein Verfolger hineinfällt, und schlägt ihn dann ganz hindurch, sodass er auf die Etage darunter stürzt. Zögert man zu lange, befreit sich der Gegner wieder. Für jeden Bildschirm gibt es ein Zeitlimit.\n\nAls Modul mit 8 KByte für NTSC-Geräte erschienen, läuft ohne Speichererweiterung; gesteuert wird mit dem Joystick. Creative Software brachte das Spiel unter Lizenz von Brøderbund heraus, das 1981 die Apple-II-Fassung veröffentlicht hatte. Das Spielprinzip stammt vom Automaten „Space Panic“ (Universal, 1980).\n\nOriginal (Apple II): Ben Serki",
+    "en": "On several floors connected by ladders the player is chased by walking apples. Jumping is not possible, but there is a shovel: it digs holes in the floor, and once a pursuer has fallen in, it is knocked right through so that it drops to the floor below. Hesitate too long and the enemy climbs out again. Each screen has a time limit.\n\nReleased on cartridge with 8 KB for NTSC machines, running without a memory expansion; it is controlled with the joystick. Creative Software published the game under licence from Brøderbund, which had released the Apple II version in 1981. The game idea comes from the arcade machine “Space Panic” (Universal, 1980).\n\nOriginal (Apple II): Ben Serki"
+  },
+  "images": {
+    "ss": "images/35/3589c699a1834b233a7c2bb4434af365413cb825.png",
+    "sstitle": "images/e4/e4b2024fc88f5ad866ab294f48aad7a07a491587.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

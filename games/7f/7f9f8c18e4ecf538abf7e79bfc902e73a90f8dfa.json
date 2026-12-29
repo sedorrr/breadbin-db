@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "7f9f8c18e4ecf538abf7e79bfc902e73a90f8dfa",
+  "md5": "c28a66ee5e9beb7a3a611167e1882519",
+  "crc32": "11594fea",
+  "size": 244921,
+  "format": "TAP",
+  "files": [
+    "Space Mouse (19xx)(Mikrogen).tap"
+  ],
+  "title": "Space Mouse",
+  "year": "1983",
+  "publisher": "Mikro-Gen",
+  "developer": "I. F. R. Hughes",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Weltraummaus sitzt unter der Oberfläche eines fremden Planeten fest und klettert durch Spalten im Gestein nach oben. Raumkatzen graben sich ihr entgegen und dürfen sie nicht erwischen. Ein Superkäse lässt die Maus kurze Zeit durch festes Gestein kommen. Mit der Höhe werden die Katzen schneller, und der Sauerstoff ist begrenzt.\n\nKassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten J (links), K (rechts) und I (hoch), S startet das Spiel. Sauerstoffvorrat und Bestwert werden angezeigt.\n\nCode: I. F. R. Hughes",
+  "texts": {
+    "de": "Eine Weltraummaus sitzt unter der Oberfläche eines fremden Planeten fest und klettert durch Spalten im Gestein nach oben. Raumkatzen graben sich ihr entgegen und dürfen sie nicht erwischen. Ein Superkäse lässt die Maus kurze Zeit durch festes Gestein kommen. Mit der Höhe werden die Katzen schneller, und der Sauerstoff ist begrenzt.\n\nKassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten J (links), K (rechts) und I (hoch), S startet das Spiel. Sauerstoffvorrat und Bestwert werden angezeigt.\n\nCode: I. F. R. Hughes",
+    "en": "A space mouse is stuck below the surface of an alien planet and climbs upwards through cracks in the rock. Space cats dig their way towards it and must not catch it. A super cheese lets the mouse pass through solid rock for a short time. The cats get faster the higher it climbs, and oxygen is limited.\n\nCassette for the unexpanded VIC-20. Played with a joystick or the keys J (left), K (right) and I (up); S starts the game. The oxygen supply and high score are displayed.\n\nCode: I. F. R. Hughes"
+  },
+  "images": {
+    "ss": "images/fc/fcadbcfa9714d6211995447e07ee3c7ddb5a3b6f.png",
+    "sstitle": "images/c4/c4e18427e779a099c889861cbe51d6c70c2776fd.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

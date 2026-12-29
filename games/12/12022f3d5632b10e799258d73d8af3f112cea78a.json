@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "12022f3d5632b10e799258d73d8af3f112cea78a",
+  "md5": "540d802e860935b0b687b223d238c859",
+  "crc32": "f151b7ad",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Seafox (1983)(Broderbund)(NTSC)[A000][multipart].crt"
+  ],
+  "title": "Seafox",
+  "year": "1983",
+  "publisher": "Broderbund",
+  "developer": "Mike Wise",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler steuert ein U-Boot, greift einen Schiffskonvoi an und schießt seine Torpedos auf Schiffe und feindliche U-Boote. Wasserbomben, Minen und Torpedos muss er ausweichen, Lazarettschiffe darf er nicht treffen. Treibstoff und Torpedos sind knapp; Nachschub bringt ein Versorgungs-U-Boot mit einem Delfin, dessen Paket man abfangen muss.\n\nDas Spiel erschien als 16-KByte-Steckmodul und läuft ohne Speichererweiterung auf dem NTSC-VC20. Gesteuert wird mit dem Joystick. Die Vorlage von Ed Hobbs war 1982 für den Apple II erschienen.\n\nCode: Mike Wise",
+  "texts": {
+    "de": "Der Spieler steuert ein U-Boot, greift einen Schiffskonvoi an und schießt seine Torpedos auf Schiffe und feindliche U-Boote. Wasserbomben, Minen und Torpedos muss er ausweichen, Lazarettschiffe darf er nicht treffen. Treibstoff und Torpedos sind knapp; Nachschub bringt ein Versorgungs-U-Boot mit einem Delfin, dessen Paket man abfangen muss.\n\nDas Spiel erschien als 16-KByte-Steckmodul und läuft ohne Speichererweiterung auf dem NTSC-VC20. Gesteuert wird mit dem Joystick. Die Vorlage von Ed Hobbs war 1982 für den Apple II erschienen.\n\nCode: Mike Wise",
+    "en": "The player controls a submarine, attacks a convoy of ships and fires torpedoes at vessels and enemy submarines. Depth charges, mines and torpedoes have to be dodged, and hospital ships must not be hit. Fuel and torpedoes are limited; fresh supplies come from a supply submarine with a dolphin, whose package has to be intercepted.\n\nThe game was released on a 16 KB cartridge and runs on the NTSC VIC-20 without a memory expansion. It is controlled with the joystick. The original by Ed Hobbs had appeared for the Apple II in 1982.\n\nCode: Mike Wise"
+  },
+  "images": {
+    "ss": "images/54/54d7dd59c4f46df141eb0943515258476ef49a3c.png",
+    "sstitle": "images/0c/0cb8f81f6c417867d74b66132fde894b0446da73.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

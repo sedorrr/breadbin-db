@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b1d5719a3f6e22bce0e546596d042469df2c3f1b",
+  "md5": "dc705259d1cd49b33be416c177ce3190",
+  "crc32": "26599a82",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Terraguard (1982)(Creative)(PAL)[o][a][A000].crt"
+  ],
+  "title": "Terraguard",
+  "year": "1982",
+  "publisher": "Creative Software",
+  "developer": "Tom Griner",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Ein außerirdisches Schiff will auf der Erde landen. Der Spieler fährt mit einer Geschützstellung am unteren Bildrand entlang und schießt nach oben auf die Angreifer: Jeeby-Jeebys, Augen und Münder. Währenddessen sinkt das Schiff immer tiefer. Wer zu lange braucht, verliert seine Stellung durch einen Traktorstrahl. Gespielt wird mit drei Stellungen; bei 1.000 Punkten und danach alle 2.000 Punkte kommt eine weitere hinzu.\n\nDas Spiel erschien als Steckmodul und läuft ohne Speichererweiterung; es gibt Fassungen für PAL und NTSC. Gesteuert wird mit dem Joystick oder über die Tastatur.\n\nCode: Tom Griner",
+  "texts": {
+    "de": "Ein außerirdisches Schiff will auf der Erde landen. Der Spieler fährt mit einer Geschützstellung am unteren Bildrand entlang und schießt nach oben auf die Angreifer: Jeeby-Jeebys, Augen und Münder. Währenddessen sinkt das Schiff immer tiefer. Wer zu lange braucht, verliert seine Stellung durch einen Traktorstrahl. Gespielt wird mit drei Stellungen; bei 1.000 Punkten und danach alle 2.000 Punkte kommt eine weitere hinzu.\n\nDas Spiel erschien als Steckmodul und läuft ohne Speichererweiterung; es gibt Fassungen für PAL und NTSC. Gesteuert wird mit dem Joystick oder über die Tastatur.\n\nCode: Tom Griner",
+    "en": "An alien ship is trying to land on Earth. The player moves a gun base along the bottom of the screen and fires upwards at the attackers: Jeeby-Jeebys, Eyes and Mouths. Meanwhile the ship keeps sinking lower, and a tractor beam destroys the base of anyone who takes too long. The game starts with three bases; another is added at 1,000 points and every 2,000 points after that.\n\nThe game was released on cartridge and runs without a memory expansion; there are PAL and NTSC versions. It is controlled with the joystick or the keyboard.\n\nCode: Tom Griner"
+  },
+  "images": {
+    "ss": "images/e6/e652b03304abc3a605f6558a6d231ce922d20c58.png",
+    "sstitle": "images/ab/ab3a4b7c549d4fe755cff558bba979510879927d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

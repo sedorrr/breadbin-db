@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2914d118bac2c86f1307a9ca13cf58a3265c6e07",
+  "md5": "41cece7e958332f2cc7ad490b262a9b2",
+  "crc32": "c976459a",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "jack attack v13.d64"
+  ],
+  "title": "Jack Attack",
+  "year": "2026",
+  "publisher": "Victragic",
+  "developer": "Victragic",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Umsetzung des Commodore-Spiels von 1983. Jack springt über Blöcke, schiebt und zieht sie und lässt sich auf die herumrollenden Köpfe fallen oder klemmt sie zwischen Blöcken ein. Ist das Bild leer, folgt das nächste.\n\nDiskette für den VC20 mit 16-KByte-Erweiterung, PAL und NTSC im Menü wählbar; mit der Taste 8 startet von der Diskette eine 8-KByte-Fassung. Daneben gibt es ein 16-KByte-Modul, das ohne Speichererweiterung läuft. Gesteuert wird mit dem Joystick oder über Tasten.",
+  "texts": {
+    "de": "Eine Umsetzung des Commodore-Spiels von 1983. Jack springt über Blöcke, schiebt und zieht sie und lässt sich auf die herumrollenden Köpfe fallen oder klemmt sie zwischen Blöcken ein. Ist das Bild leer, folgt das nächste.\n\nDiskette für den VC20 mit 16-KByte-Erweiterung, PAL und NTSC im Menü wählbar; mit der Taste 8 startet von der Diskette eine 8-KByte-Fassung. Daneben gibt es ein 16-KByte-Modul, das ohne Speichererweiterung läuft. Gesteuert wird mit dem Joystick oder über Tasten.",
+    "en": "A conversion of the 1983 Commodore game. Jack jumps across blocks, pushes and pulls them and drops onto the rolling heads or traps them between blocks. Once the screen is clear the next one follows.\n\nDisk for the VIC-20 with 16 KB expansion, PAL or NTSC can be chosen in the menu; pressing 8 starts an 8 KB version from the disk. There is also a 16 KB cartridge that runs without memory expansion. Played with a joystick or the keyboard."
+  },
+  "images": {
+    "ss": "images/3f/3f2f7ada8dd146b07a31b72272a2279bc1bf0467.png",
+    "sstitle": "images/7f/7f41379951fe48860c0250281f5e6b84a019b38f.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

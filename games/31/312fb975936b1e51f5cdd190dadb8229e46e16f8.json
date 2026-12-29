@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "312fb975936b1e51f5cdd190dadb8229e46e16f8",
+  "md5": "d72ec4407f1e7b64a26ed17f6274b0f2",
+  "crc32": "fe27513c",
+  "size": 178,
+  "format": "PRG",
+  "files": [
+    "Lunar Rescue (1983)(Rabbit)[8k][multipart].prg"
+  ],
+  "title": "Lunar Rescue",
+  "year": "1983",
+  "publisher": "Rabbit Software",
+  "developer": "Paul Skirrow",
+  "genres": [
+    "Action",
+    "Shoot'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Auf dem Mond gestrandete Menschen sollen gerettet werden. Von einem Mutterschiff aus steuert man eine Landefähre durch einen Asteroidengürtel auf eine Landeplattform, nimmt eine Person auf und fliegt zurück zum Andocken. Plattformen verschwinden nach drei Starts, und wahlweise ersetzen feuernde Feindschiffe die Asteroiden.\n\nBenötigt eine 8-KByte-Speichererweiterung. A löst die Fähre aus und gibt Schub, J und L bewegen sie seitwärts, D feuert beim Aufsteigen; ein Joystick geht ebenfalls. Vor dem Start lassen sich Spielerzahl, Hindernisse, Art des Andockens, Asteroidentempo, Ausklinken und Gelände einstellen.\n\nCode: Paul Skirrow",
+  "texts": {
+    "de": "Auf dem Mond gestrandete Menschen sollen gerettet werden. Von einem Mutterschiff aus steuert man eine Landefähre durch einen Asteroidengürtel auf eine Landeplattform, nimmt eine Person auf und fliegt zurück zum Andocken. Plattformen verschwinden nach drei Starts, und wahlweise ersetzen feuernde Feindschiffe die Asteroiden.\n\nBenötigt eine 8-KByte-Speichererweiterung. A löst die Fähre aus und gibt Schub, J und L bewegen sie seitwärts, D feuert beim Aufsteigen; ein Joystick geht ebenfalls. Vor dem Start lassen sich Spielerzahl, Hindernisse, Art des Andockens, Asteroidentempo, Ausklinken und Gelände einstellen.\n\nCode: Paul Skirrow",
+    "en": "People stranded on the Moon have to be rescued. From a mother ship the player flies a lunar module through an asteroid belt onto a landing pad, picks up one person and returns to dock. Pads disappear after three lift-offs, and optionally enemy ships that shoot back replace the asteroids.\n\nRequires an 8 KB memory expansion. A releases the module and fires the thruster, J and L move it sideways, D fires while ascending; a joystick works as well. Before starting, the number of players, obstacles, docking mode, asteroid speed, release mode and terrain can be set.\n\nCode: Paul Skirrow"
+  },
+  "images": {
+    "ss": "images/4e/4e0b42f28c1b153442520e7ded599a1275989f27.png",
+    "sstitle": "images/6a/6aa4d4decd629dc5895d9f8e7336ce9ffdd82723.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

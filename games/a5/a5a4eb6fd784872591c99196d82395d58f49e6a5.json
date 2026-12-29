@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a5a4eb6fd784872591c99196d82395d58f49e6a5",
+  "md5": "7c73b246f0c3a60dc409ebf4002bdc36",
+  "crc32": "ca77cc4d",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Super Smash (1982)(Commodore)(PAL)[Paddles][A000].crt"
+  ],
+  "title": "Super Smash",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Action / Breakout Spiele",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Mit einem Schläger am unteren Bildrand hält man einen Ball im Spiel und räumt damit eine Mauer aus sechs farbigen Steinreihen ab. Je weiter oben eine Reihe liegt, desto mehr bringt sie: 10 Punkte je Stein ganz unten, 60 ganz oben. Trifft der Ball die Decke, schrumpft der Schläger auf die halbe Breite.\n\nSteckmodul (VIC-1921, 8 KByte) für den VC20 ohne Speichererweiterung, in Fassungen für PAL und NTSC. Gespielt wird mit Paddles, allein oder zu zweit; zur Wahl stehen die Spielarten „Normal“, „Special“ und „Progressive“. In der letzten fehlen die Steine zu 60 Punkten.",
+  "texts": {
+    "de": "Mit einem Schläger am unteren Bildrand hält man einen Ball im Spiel und räumt damit eine Mauer aus sechs farbigen Steinreihen ab. Je weiter oben eine Reihe liegt, desto mehr bringt sie: 10 Punkte je Stein ganz unten, 60 ganz oben. Trifft der Ball die Decke, schrumpft der Schläger auf die halbe Breite.\n\nSteckmodul (VIC-1921, 8 KByte) für den VC20 ohne Speichererweiterung, in Fassungen für PAL und NTSC. Gespielt wird mit Paddles, allein oder zu zweit; zur Wahl stehen die Spielarten „Normal“, „Special“ und „Progressive“. In der letzten fehlen die Steine zu 60 Punkten.",
+    "en": "With a bat at the bottom of the screen you keep a ball in play and use it to clear a wall made of six coloured rows of bricks. The higher the row, the more it is worth: 10 points per brick at the bottom, 60 at the top. When the ball hits the ceiling, the bat shrinks to half its width.\n\nCartridge (VIC-1921, 8 KB) for the unexpanded VIC-20, with versions for PAL and NTSC. Played with paddles, alone or by two players; the modes on offer are “Normal”, “Special” and “Progressive”, the last of which leaves out the 60-point bricks."
+  },
+  "images": {
+    "ss": "images/2f/2f6344458caf4c57a4b6475785fa23bafc1c7465.png",
+    "sstitle": "images/f3/f38958d6b0eb5a496632f9d489dde45eb0cc8582.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

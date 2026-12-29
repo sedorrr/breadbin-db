@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "85f8d1580a20bc9cb0891236a74782b7bb0dd2b5",
+  "md5": "3bcc40f5535b35510fec3cecad46c948",
+  "crc32": "e825f497",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "astrowars_vic20.d64"
+  ],
+  "title": "Astro Wars",
+  "year": "2026",
+  "publisher": "booyaa",
+  "developer": "booyaa",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Tischspiels „Astro Wars“ von Grandstand (1981). Mit einem Raumschiff am unteren Bildrand schießt der Spieler auf anfliegende Formationen und weicht ihren Geschossen aus. Zu den Runden des Vorbilds kommen fünf zusätzliche Level, dazu gibt es eine Bestenliste.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder frei belegbaren Tasten; S aktiviert den Schutzschild. Im Startmenü lassen sich Vorspann und Menü überspringen.",
+  "texts": {
+    "de": "Eine Umsetzung des Tischspiels „Astro Wars“ von Grandstand (1981). Mit einem Raumschiff am unteren Bildrand schießt der Spieler auf anfliegende Formationen und weicht ihren Geschossen aus. Zu den Runden des Vorbilds kommen fünf zusätzliche Level, dazu gibt es eine Bestenliste.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder frei belegbaren Tasten; S aktiviert den Schutzschild. Im Startmenü lassen sich Vorspann und Menü überspringen.",
+    "en": "A conversion of the tabletop game “Astro Wars” by Grandstand (1981). From a ship at the bottom of the screen the player shoots at incoming formations and dodges their fire. Five extra levels join the rounds of the original, and there is a high-score table.\n\nDisk for the VIC-20 with 35 KB expansion. Played with a joystick or definable keys; S switches on the shield. The start menu lets you skip the intro and the menu."
+  },
+  "images": {
+    "ss": "images/58/588dc7aec268241155348d6caa1cfab52d931a1a.png",
+    "sstitle": "images/b6/b6b199e48e27b59d90e0947715cd90ac47a3c80f.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

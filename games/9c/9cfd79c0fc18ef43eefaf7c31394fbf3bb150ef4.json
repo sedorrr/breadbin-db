@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9cfd79c0fc18ef43eefaf7c31394fbf3bb150ef4",
+  "md5": "9df686e8c59e21a9b66dc4e580104852",
+  "crc32": "4c2f99b3",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Heroes_of_Karn_VIC20_35K.d64"
+  ],
+  "title": "Heroes of Karn",
+  "year": "2026",
+  "publisher": "booyaa",
+  "developer": "booyaa",
+  "genres": [
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des C64-Adventures von Ian Gray (Interceptor Micros, 1983). Der Spieler soll die vier Helden von Karn befreien, die Schätze des Reiches finden und sie zu der Hütte bringen, in deren Nähe er beginnt. Bilder zeigen die Orte, eingegeben werden einfache englische Befehle.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, mit Musik von Chris Cox. Während das Menü lädt, läuft das kleine Spiel Micro Painter. Das Menü enthält Anleitung, Vorgeschichte und Lösung, F1 zeigt im Spiel eine Karte. In VICE muss die genaue Laufwerksemulation (True Drive Emulation) eingeschaltet sein.",
+  "texts": {
+    "de": "Eine Umsetzung des C64-Adventures von Ian Gray (Interceptor Micros, 1983). Der Spieler soll die vier Helden von Karn befreien, die Schätze des Reiches finden und sie zu der Hütte bringen, in deren Nähe er beginnt. Bilder zeigen die Orte, eingegeben werden einfache englische Befehle.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, mit Musik von Chris Cox. Während das Menü lädt, läuft das kleine Spiel Micro Painter. Das Menü enthält Anleitung, Vorgeschichte und Lösung, F1 zeigt im Spiel eine Karte. In VICE muss die genaue Laufwerksemulation (True Drive Emulation) eingeschaltet sein.",
+    "en": "A conversion of the C64 adventure by Ian Gray (Interceptor Micros, 1983). The player has to rescue the four Heroes of Karn, find the treasures of the realm and take them to the cottage near the starting point. Pictures show the locations, and simple English commands are typed in.\n\nDisk for the VIC-20 with 35 KB expansion, with music by Chris Cox. The small game Micro Painter can be played while the menu loads. The menu contains instructions, the background story and a solution, and F1 shows a map during the game. In VICE, True Drive Emulation has to be switched on."
+  },
+  "images": {
+    "ss": "images/f4/f4eb1d8db1cb950d7fe60d45f30294188d3cc9fa.png",
+    "sstitle": "images/c5/c5a62aeb686a255ea5c755a869ce4c544216828a.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "95911e92f356a6ed4e336e0be2ac61ab62ce01db",
+  "md5": "c35b42cf33836fb288131a8396ffde93",
+  "crc32": "b354fc42",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Super Breakout (1982)(Solar).prg"
+  ],
+  "title": "Super Breakout",
+  "year": "1982",
+  "publisher": "Solar Software",
+  "developer": "J. P. Shay",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Eine Breakout-Umsetzung: Mit dem Schläger am unteren Rand hält der Spieler den Ball im Spiel und trägt damit die vier farbigen Steinreihen am oberen Rand ab. Geht der Ball verloren, kostet das einen der Bälle. Punktestand, Ballvorrat und Bestwert stehen am oberen Bildschirmrand.\n\nLäuft ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten Q (links) und W (rechts), F1 bringt den Ball ins Spiel.\n\nCode: J. P. Shay",
+  "texts": {
+    "de": "Eine Breakout-Umsetzung: Mit dem Schläger am unteren Rand hält der Spieler den Ball im Spiel und trägt damit die vier farbigen Steinreihen am oberen Rand ab. Geht der Ball verloren, kostet das einen der Bälle. Punktestand, Ballvorrat und Bestwert stehen am oberen Bildschirmrand.\n\nLäuft ohne Speichererweiterung. Gesteuert wird mit dem Joystick oder den Tasten Q (links) und W (rechts), F1 bringt den Ball ins Spiel.\n\nCode: J. P. Shay",
+    "en": "A version of Breakout: with the bat at the bottom the player keeps the ball in play and wears down the four coloured rows of bricks at the top. Missing the ball uses up one of the supply. Score, remaining balls and high score are shown along the top.\n\nRuns without memory expansion. Played with a joystick or the keys Q (left) and W (right); F1 serves the ball.\n\nCode: J. P. Shay"
+  },
+  "images": {
+    "ss": "images/a9/a9765d9db3812ef41b1123c874dddcf2bb37921d.png",
+    "sstitle": "images/73/7392c6be130e8e30a3d8fdcfd6b640c9d569124e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "b55a2f3e6fac23f3308314c02a62c35a0cdbbd9f",
+  "md5": "279ffe05bd2a11308fdd2fb6146bb0a0",
+  "crc32": "9c2a54b9",
+  "size": 496810,
+  "format": "TAP",
+  "files": [
+    "Gold Rush (1981)(Mr. Micro).tap"
+  ],
+  "title": "Gold Rush",
+  "year": "1981",
+  "publisher": "Mr. Micro",
+  "developer": "Jim Gregory, Ivor Stones",
+  "genres": [
+    "Puzzle",
+    "Sammlung"
+  ],
+  "players": "1",
+  "synopsis": "Neun kurze Aufgaben rund um den kalifornischen Goldrausch von 1849. Sie sind in drei Dreiergruppen geordnet: Wer eine Aufgabe löst, erhält den Schlüssel für die nächste derselben Gruppe. Gespielt wird auf einer Landkarte Kaliforniens, durch die der Spieler seine Figur führt; manche Aufgaben verlangen Treffsicherheit, und unterwegs droht die Cholera.\n\nKassette für den VC20 ohne Speichererweiterung. Ein Vorprogramm namens „Time Terminal“ erzählt die Vorgeschichte und erklärt die Tasten: F1 (hoch), F3 (runter), F5 (links), F7 (rechts) und Leertaste (schießen).\n\nCode: Jim Gregory, Ivor Stones",
+  "texts": {
+    "de": "Neun kurze Aufgaben rund um den kalifornischen Goldrausch von 1849. Sie sind in drei Dreiergruppen geordnet: Wer eine Aufgabe löst, erhält den Schlüssel für die nächste derselben Gruppe. Gespielt wird auf einer Landkarte Kaliforniens, durch die der Spieler seine Figur führt; manche Aufgaben verlangen Treffsicherheit, und unterwegs droht die Cholera.\n\nKassette für den VC20 ohne Speichererweiterung. Ein Vorprogramm namens „Time Terminal“ erzählt die Vorgeschichte und erklärt die Tasten: F1 (hoch), F3 (runter), F5 (links), F7 (rechts) und Leertaste (schießen).\n\nCode: Jim Gregory, Ivor Stones",
+    "en": "Nine short challenges about the California gold rush of 1849. They are arranged in three groups of three: solving one gives the key to the next in the same group. The action takes place on a map of California across which the player guides a figure; some challenges call for good aim, and cholera is a danger on the way.\n\nCassette for the unexpanded VIC-20. An introductory program called “Time Terminal” tells the background story and explains the keys: F1 (up), F3 (down), F5 (left), F7 (right) and space (fire).\n\nCode: Jim Gregory, Ivor Stones"
+  },
+  "images": {
+    "ss": "images/ed/ed2c74f347717f8291744ef4c4150f89dc5e3f59.png",
+    "sstitle": "images/74/74370442677fbc4ed8705a5a45ee87b829f79fe1.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

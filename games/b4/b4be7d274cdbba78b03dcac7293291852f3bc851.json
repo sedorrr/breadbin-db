@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "b4be7d274cdbba78b03dcac7293291852f3bc851",
+  "md5": "6bb9b0aedb0b7e500c4c099bd15131cb",
+  "crc32": "2f85f0e9",
+  "size": 3137,
+  "format": "PRG",
+  "files": [
+    "Dragonwing (2002)(Eeben, Aleksi).prg"
+  ],
+  "title": "Dragonwing",
+  "year": "2002",
+  "publisher": "Aleksi Eeben",
+  "developer": "Aleksi Eeben",
+  "genres": [
+    "Geschicklichkeit",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Mit hoher Geschwindigkeit steuert man ein Schiff durch unterirdische Höhlen, während der Bildschirm unablässig seitlich scrollt. Gegner sind die Höhlenwände und die starke Schwerkraft, gegen die man mit den Triebwerken ankämpft. Unterwegs sammelt man Treibstoffbehälter ein.\n\nDas Spiel kommt ohne Speichererweiterung aus und ist für PAL-Geräte ausgelegt. Gesteuert wird mit dem Joystick oder den Tasten I, J, L und M. Titelbild und Spiel sind mit Musik unterlegt.\n\nCode: Aleksi Eeben · Musik: Aleksi Eeben",
+  "texts": {
+    "de": "Mit hoher Geschwindigkeit steuert man ein Schiff durch unterirdische Höhlen, während der Bildschirm unablässig seitlich scrollt. Gegner sind die Höhlenwände und die starke Schwerkraft, gegen die man mit den Triebwerken ankämpft. Unterwegs sammelt man Treibstoffbehälter ein.\n\nDas Spiel kommt ohne Speichererweiterung aus und ist für PAL-Geräte ausgelegt. Gesteuert wird mit dem Joystick oder den Tasten I, J, L und M. Titelbild und Spiel sind mit Musik unterlegt.\n\nCode: Aleksi Eeben · Musik: Aleksi Eeben",
+    "en": "You steer a ship through underground caverns at high speed while the screen scrolls sideways without pause. Your opponents are the cave walls and the strong pull of gravity, which you counter with the ship's thrusters. Fuel pods are collected along the way.\n\nThe game needs no memory expansion and is designed for PAL machines. It is controlled with a joystick or the keys I, J, L and M. Music accompanies both the title screen and the game.\n\nCode: Aleksi Eeben · Music: Aleksi Eeben"
+  },
+  "images": {
+    "ss": "images/cd/cd43af3fab86ad231b4233e7af43d8e15e13c554.png",
+    "sstitle": "images/7d/7dce9e129f5c2625dc58ede303ae4d0aac39ac69.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

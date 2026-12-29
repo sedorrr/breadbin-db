@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ce881991a03a75345c5697bff58e257e9898ed4c",
+  "md5": "bec34860be8c0a60ee93403d715796fe",
+  "crc32": "70360801",
+  "size": 4098,
+  "format": "CRT",
+  "files": [
+    "Deadly Skies (1983)(Tronix)(PAL)[A000].crt"
+  ],
+  "title": "Deadly Skies",
+  "year": "1983",
+  "publisher": "Tronix",
+  "developer": "Thomas Kim",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler greift mit einem Kampfhubschrauber eine Militärbasis an. Panzer, Gebäude und Raketenstellungen liegen unter einer Wolkendecke, in die erst Lücken geschossen werden müssen. Gefährlich sind Flugabwehrraketen, Asteroiden, die Bomben eines UFOs und zielsuchende „Smart Bombs“; jede Berührung kostet einen Hubschrauber. Es gibt 32 Stufen, und alle 10.000 Punkte kommt ein Hubschrauber hinzu.\n\nDas Spiel erschien als Steckmodul und läuft ohne Speichererweiterung auf dem PAL-VC20. Gesteuert wird mit dem Joystick. Entstanden ist es beim Entwicklerteam Dragonfly.\n\nCode: Thomas Kim",
+  "texts": {
+    "de": "Der Spieler greift mit einem Kampfhubschrauber eine Militärbasis an. Panzer, Gebäude und Raketenstellungen liegen unter einer Wolkendecke, in die erst Lücken geschossen werden müssen. Gefährlich sind Flugabwehrraketen, Asteroiden, die Bomben eines UFOs und zielsuchende „Smart Bombs“; jede Berührung kostet einen Hubschrauber. Es gibt 32 Stufen, und alle 10.000 Punkte kommt ein Hubschrauber hinzu.\n\nDas Spiel erschien als Steckmodul und läuft ohne Speichererweiterung auf dem PAL-VC20. Gesteuert wird mit dem Joystick. Entstanden ist es beim Entwicklerteam Dragonfly.\n\nCode: Thomas Kim",
+    "en": "The player attacks a military base with a helicopter gunship. Tanks, buildings and missile sites lie beneath a layer of cloud, in which gaps have to be blasted first. The dangers are anti-aircraft missiles, asteroids, bombs dropped by a UFO and homing “smart bombs”; any contact costs a helicopter. There are 32 levels, and an extra helicopter is awarded every 10,000 points.\n\nThe game was released on cartridge and runs on the PAL VIC-20 without a memory expansion. It is controlled with the joystick. It was created by the development team Dragonfly.\n\nCode: Thomas Kim"
+  },
+  "images": {
+    "ss": "images/be/be8e9527877b4bdb11a3f67752ecaf7907f12018.png",
+    "sstitle": "images/3b/3b1b4c2fe57847c0cc2338a3db61fd6d28222389.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

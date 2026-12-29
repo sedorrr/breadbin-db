@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3355bf6a812f00ae35b437997aebd748ad6bd2ae",
+  "md5": "3e574111b8b8036d5966f85f4974894c",
+  "crc32": "d9856e18",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Kids on Keys (1983)(HES)[A000].crt"
+  ],
+  "title": "Kids on Keys",
+  "year": "1983",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Frank Tendick",
+  "genres": [
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Drei Lernspiele, die Kinder mit der Tastatur vertraut machen. Im ersten fallen einzelne Zeichen herab und müssen auf der Tastatur gefunden werden, bevor sie unten ankommen. Im zweiten tippt man die englischen Namen herabsinkender Gegenstände, im dritten ordnet man einem Wort das passende Bild zu.\n\nModul für den VC20 ohne Speichererweiterung; HES brachte es in Lizenz von Spinnaker heraus. F1 wechselt das Spiel, F3 die Schwierigkeitsstufe, F7 startet; gespielt wird mit der Tastatur. Zwischendurch gibt es Bonusrunden.\n\nKonzept: Freeda Lekkerkerker · Code: Frank Tendick (VC20)",
+  "texts": {
+    "de": "Drei Lernspiele, die Kinder mit der Tastatur vertraut machen. Im ersten fallen einzelne Zeichen herab und müssen auf der Tastatur gefunden werden, bevor sie unten ankommen. Im zweiten tippt man die englischen Namen herabsinkender Gegenstände, im dritten ordnet man einem Wort das passende Bild zu.\n\nModul für den VC20 ohne Speichererweiterung; HES brachte es in Lizenz von Spinnaker heraus. F1 wechselt das Spiel, F3 die Schwierigkeitsstufe, F7 startet; gespielt wird mit der Tastatur. Zwischendurch gibt es Bonusrunden.\n\nKonzept: Freeda Lekkerkerker · Code: Frank Tendick (VC20)",
+    "en": "Three learning games that familiarise children with the keyboard. In the first, single characters fall and have to be found on the keyboard before they reach the bottom. In the second the player types the names of descending objects, and in the third a word has to be matched to the right picture.\n\nCartridge for the unexpanded VIC-20; HES released it under licence from Spinnaker. F1 changes the game, F3 the difficulty level and F7 starts; played on the keyboard. There are bonus rounds in between.\n\nConcept: Freeda Lekkerkerker · Code: Frank Tendick (VIC-20)"
+  },
+  "images": {
+    "ss": "images/e8/e81826e0b805f83823f31cfc68cd47749d7ea5b0.png",
+    "sstitle": "images/51/51ee9e803dc6c60161e54c5afdba765ca355288d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

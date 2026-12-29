@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "3b58a048c2550c4da24be05e714b93be353a542c",
+  "md5": "0fb19f4c775df943504587fc0b4c9110",
+  "crc32": "28d6ca8b",
+  "size": 300682,
+  "format": "TAP",
+  "files": [
+    "Line Up 4 (1983)(Terminal).tap"
+  ],
+  "title": "Line Up 4",
+  "year": "1983",
+  "publisher": "Terminal Software",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Vier gewinnt gegen den Computer: Abwechselnd werden Spielsteine in einen Rahmen mit sieben Spalten geworfen, die sich von unten füllen. Wer zuerst vier eigene Steine waagerecht, senkrecht oder diagonal in eine Reihe bringt, gewinnt.\n\nVC20 ohne Speichererweiterung, Kassette, Steuerung über die Tastatur. Die Spalte wird mit den Tasten 1 bis 7 gewählt, vorher kann man den ersten Zug für sich beanspruchen. Am Ende einer Partie zeigt das Spiel die Bedenkzeit beider Seiten. Ein Anleitungsprogramm mit Vorführung lädt das Spiel nach; es erschien zusammen mit „Reversi“ auf einer Kassette.",
+  "texts": {
+    "de": "Vier gewinnt gegen den Computer: Abwechselnd werden Spielsteine in einen Rahmen mit sieben Spalten geworfen, die sich von unten füllen. Wer zuerst vier eigene Steine waagerecht, senkrecht oder diagonal in eine Reihe bringt, gewinnt.\n\nVC20 ohne Speichererweiterung, Kassette, Steuerung über die Tastatur. Die Spalte wird mit den Tasten 1 bis 7 gewählt, vorher kann man den ersten Zug für sich beanspruchen. Am Ende einer Partie zeigt das Spiel die Bedenkzeit beider Seiten. Ein Anleitungsprogramm mit Vorführung lädt das Spiel nach; es erschien zusammen mit „Reversi“ auf einer Kassette.",
+    "en": "A four-in-a-row game against the computer: the two sides take turns dropping counters into a frame with seven columns that fill from the bottom. The first to line up four of their own counters horizontally, vertically or diagonally wins.\n\nUnexpanded VIC-20, cassette, played with the keyboard. Columns are chosen with the keys 1 to 7, and before the game the player can claim the first move. At the end of a game the thinking time of both sides is shown. An instruction program with a demonstration loads the game; it was released on one cassette together with “Reversi”."
+  },
+  "images": {
+    "ss": "images/66/66923fcc10ab7d9e44efcab3dfe91ce364d087c2.png",
+    "sstitle": "images/40/40717d78c816f27843d12e9224ae16a4db144b9f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

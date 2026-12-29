@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "68fefff80323be5e6fc04ca6ab06d806a95ebd14",
+  "md5": "cc736642973668f45c8b8a3f489ed571",
+  "crc32": "189aca0a",
+  "size": 189882,
+  "format": "TAP",
+  "files": [
+    "Martians (19xx)(Artic).tap"
+  ],
+  "title": "Martians",
+  "year": "1983",
+  "publisher": "Artic Computing",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler fliegt am oberen Bildrand hin und her und wirft Bomben auf Marsschiffe, die von unten heraufkommen. Zerstört wird ein Schiff nur durch einen Treffer in sein Herz; von den schrägen Seiten rutschen die Bomben ab. Gerät man in geringer Höhe über ein Herz, schießt es zurück, und das Spiel ist zu Ende. Mit der Zeit rücken die Schiffe schneller nach, dafür bringen spätere Treffer mehr Punkte.\n\nKassette für den VC20 ohne Speichererweiterung. Die Leertaste wirft eine Bombe, R kehrt die Flugrichtung um.",
+  "texts": {
+    "de": "Der Spieler fliegt am oberen Bildrand hin und her und wirft Bomben auf Marsschiffe, die von unten heraufkommen. Zerstört wird ein Schiff nur durch einen Treffer in sein Herz; von den schrägen Seiten rutschen die Bomben ab. Gerät man in geringer Höhe über ein Herz, schießt es zurück, und das Spiel ist zu Ende. Mit der Zeit rücken die Schiffe schneller nach, dafür bringen spätere Treffer mehr Punkte.\n\nKassette für den VC20 ohne Speichererweiterung. Die Leertaste wirft eine Bombe, R kehrt die Flugrichtung um.",
+    "en": "The player flies back and forth along the top of the screen, dropping bombs on Martian ships rising from below. A ship is destroyed only by a hit to its heart; bombs slide off the sloping sides. Passing low over a heart makes it fire back, which ends the game. The ships arrive faster as time goes on, but later hits are worth more points.\n\nCassette for the unexpanded VIC-20. Space drops a bomb and R reverses direction."
+  },
+  "images": {
+    "ss": "images/d8/d8d02307f9d2f38d0c6853a6c91878384e44914b.png",
+    "sstitle": "images/b4/b47c7f48ce1679efe83874950ee99d71594a1981.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

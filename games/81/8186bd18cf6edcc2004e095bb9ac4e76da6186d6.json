@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "8186bd18cf6edcc2004e095bb9ac4e76da6186d6",
+  "md5": "2fb7f1e917e40b2d9cfb37323daf11ff",
+  "crc32": "c83d2340",
+  "size": 1595,
+  "format": "PRG",
+  "files": [
+    "Code Maker (1981)(Creative).prg"
+  ],
+  "title": "Code Maker",
+  "year": "1981",
+  "publisher": "Creative Software",
+  "genres": [
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Ein Knobelspiel nach Art von Mastermind: Der VC20 legt einen Code aus vier Farbsteinen fest, den man in einer gewählten Zahl von Versuchen (5 bis 9) erraten muss. Nach jedem Versuch zeigen schwarze und weiße Marken an, wie nahe man liegt. Gespielt wird über mehrere Runden um Punkte gegen den Computer.\n\nFür den VC20 ohne Speichererweiterung. Die Farben werden mit den Zifferntasten 3 bis 8 gesetzt. Auf der Kassette von Creative Software liegt außerdem das Gegenstück „Code Breaker“, bei dem der Computer den Code errät.",
+  "texts": {
+    "de": "Ein Knobelspiel nach Art von Mastermind: Der VC20 legt einen Code aus vier Farbsteinen fest, den man in einer gewählten Zahl von Versuchen (5 bis 9) erraten muss. Nach jedem Versuch zeigen schwarze und weiße Marken an, wie nahe man liegt. Gespielt wird über mehrere Runden um Punkte gegen den Computer.\n\nFür den VC20 ohne Speichererweiterung. Die Farben werden mit den Zifferntasten 3 bis 8 gesetzt. Auf der Kassette von Creative Software liegt außerdem das Gegenstück „Code Breaker“, bei dem der Computer den Code errät.",
+    "en": "A logic game in the style of Mastermind: the VIC-20 sets a code of four coloured pegs, which the player has to guess within a chosen number of attempts (5 to 9). After each attempt black and white markers show how close the guess is. The game runs over several rounds, with player and computer collecting points.\n\nFor the unexpanded VIC-20. The colours are placed with the number keys 3 to 8. Creative Software's cassette also holds the counterpart „Code Breaker“, in which the computer guesses the code."
+  },
+  "images": {
+    "ss": "images/2f/2fff3866fc3685e39f3a7571e5ac59337de575e4.png",
+    "sstitle": "images/fe/fe2188dc980c7d1eceea2fc40803c29d3d1680eb.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

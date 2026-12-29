@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "4dceb494d92859c7fc978dbe38f897bd6b274538",
+  "md5": "f1d900b410c7249ceae68c2ff5a724f1",
+  "crc32": "fd04e0a3",
+  "size": 16384,
+  "format": "CRT",
+  "files": [
+    "Squish'em (1983)(Sirius)(NTSC)[6000].crt"
+  ],
+  "title": "Squish 'em",
+  "year": "1983",
+  "publisher": "Sirius Software",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Sam klettert an den Stahlträgern eines 48-stöckigen Rohbaus nach oben, denn auf dem Dach wartet ein Koffer voller Geld. Er kann sich seitwärts hangeln und hinaufklettern, aber nicht wieder hinab. Gegner, die auf den Trägern hin und her laufen, und herabfallende Gegenstände kosten ein Leben. Springt Sam auf einen Gegner, ist dieser plattgedrückt und für kurze Zeit harmlos, danach aber unverwundbar.\n\nDas Modul belegt 16 KByte und läuft ohne Speichererweiterung auf NTSC-Geräten. Der Spielentwurf stammt von Tony Ngo; Sirius veröffentlichte das Spiel auch für Atari-Heimcomputer und den C64.\n\nSpielidee: Tony Ngo",
+  "texts": {
+    "de": "Sam klettert an den Stahlträgern eines 48-stöckigen Rohbaus nach oben, denn auf dem Dach wartet ein Koffer voller Geld. Er kann sich seitwärts hangeln und hinaufklettern, aber nicht wieder hinab. Gegner, die auf den Trägern hin und her laufen, und herabfallende Gegenstände kosten ein Leben. Springt Sam auf einen Gegner, ist dieser plattgedrückt und für kurze Zeit harmlos, danach aber unverwundbar.\n\nDas Modul belegt 16 KByte und läuft ohne Speichererweiterung auf NTSC-Geräten. Der Spielentwurf stammt von Tony Ngo; Sirius veröffentlichte das Spiel auch für Atari-Heimcomputer und den C64.\n\nSpielidee: Tony Ngo",
+    "en": "Sam climbs the steel girders of an unfinished 48-storey building because a suitcase full of money is waiting on the roof. He can move sideways and climb up, but not back down. Enemies patrolling the girders and falling objects cost a life. If Sam jumps on an enemy it is squashed and harmless for a short time, but invulnerable afterwards.\n\nThe cartridge holds 16 KB and runs without memory expansion on NTSC machines. The game was designed by Tony Ngo; Sirius also released it for Atari home computers and the C64.\n\nGame design: Tony Ngo"
+  },
+  "images": {
+    "ss": "images/e1/e1fc9666c1d6cbf394d35c30d05c80c0b79abf87.png",
+    "sstitle": "images/c3/c3324465500699b86ac6c886328c50e563881776.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

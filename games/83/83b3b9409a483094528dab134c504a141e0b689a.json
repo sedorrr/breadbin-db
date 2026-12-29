@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "83b3b9409a483094528dab134c504a141e0b689a",
+  "md5": "0f914c985962f6b0f82eb4121f2ea704",
+  "crc32": "597c48ec",
+  "size": 762813,
+  "format": "TAP",
+  "files": [
+    "Chinamen (1982)(Commodore)[8k].tap"
+  ],
+  "title": "China Clan",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Würfel-Brettspiel, auch als „Chinamen“ geführt, für zwei Personen oder gegen den Computer. Es wird gewürfelt und eine Figur gezogen, bei einer Sechs darf man noch einmal; trifft die Figur auf ein Hindernis, läuft sie die restlichen Felder zurück. Gegnerische Figuren werden ausgeschaltet, indem man sie einkreist, und wer zuerst drei davon beseitigt hat, gewinnt.\n\nBenötigt den VC20 mit 8 KByte Speichererweiterung; erschienen auf Kassette. Am Titelbild wählt F1 das Spiel für eine Person, F3 für zwei und F5 die Anleitung. Die Figur wird mit der Leertaste ausgewählt, die Richtung mit den Cursortasten bestimmt.",
+  "texts": {
+    "de": "Ein Würfel-Brettspiel, auch als „Chinamen“ geführt, für zwei Personen oder gegen den Computer. Es wird gewürfelt und eine Figur gezogen, bei einer Sechs darf man noch einmal; trifft die Figur auf ein Hindernis, läuft sie die restlichen Felder zurück. Gegnerische Figuren werden ausgeschaltet, indem man sie einkreist, und wer zuerst drei davon beseitigt hat, gewinnt.\n\nBenötigt den VC20 mit 8 KByte Speichererweiterung; erschienen auf Kassette. Am Titelbild wählt F1 das Spiel für eine Person, F3 für zwei und F5 die Anleitung. Die Figur wird mit der Leertaste ausgewählt, die Richtung mit den Cursortasten bestimmt.",
+    "en": "A dice board game, also listed as “Chinamen”, for two people or against the computer. Players throw a die and move a piece, with another turn after a six; if the piece meets an obstacle, it moves back the remaining squares. Opposing pieces are eliminated by encircling them, and the first to remove three of them wins.\n\nRequires a VIC-20 with 8 KB memory expansion; released on cassette. On the title screen F1 selects the one-player game, F3 two players and F5 the instructions. A piece is chosen with the space bar and its direction with the cursor keys."
+  },
+  "images": {
+    "ss": "images/68/6887020c54c96924262a2ec34a042770efb042af.png",
+    "sstitle": "images/17/1719a61b256039dff95cbb92fef910158a1251f5.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

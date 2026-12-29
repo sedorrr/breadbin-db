@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "958b227c2378930b38db2c3bdf5b7d771f830649",
+  "md5": "0036deae9c6558ade975856ff70f30eb",
+  "crc32": "2c3f7680",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Chuck Norris Superkicks (1983)(Xonox)[a][A000].crt"
+  ],
+  "title": "Chuck Norris Superkicks",
+  "year": "1983",
+  "publisher": "Xonox",
+  "genres": [
+    "Action",
+    "Beat'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Als Chuck Norris ist man auf einem von oben gezeigten Weg unterwegs zu einem Kloster, in dem ein Anführer als Geisel festgehalten wird. Sechs Minuten stehen dafür zur Verfügung; abseits des Weges läuft die Zeit schneller ab. Unterwegs wird man von Gegnern überfallen und wehrt sich auf einem eigenen Kampfbild mit Schlägen und Tritten.\n\nSteckmodul mit 8 KByte für den VC20 ohne Speichererweiterung, gesteuert mit dem Joystick. Xonox bot das Spiel auf einem doppelseitigen „Double-Ender“-Modul zusammen mit „Artillery Duel“ an. Weitere Fassungen gab es für Atari 2600, ColecoVision und C64; nach Ablauf der Namenslizenz wurde es als „Kung Fu Superkicks“ verkauft.",
+  "texts": {
+    "de": "Als Chuck Norris ist man auf einem von oben gezeigten Weg unterwegs zu einem Kloster, in dem ein Anführer als Geisel festgehalten wird. Sechs Minuten stehen dafür zur Verfügung; abseits des Weges läuft die Zeit schneller ab. Unterwegs wird man von Gegnern überfallen und wehrt sich auf einem eigenen Kampfbild mit Schlägen und Tritten.\n\nSteckmodul mit 8 KByte für den VC20 ohne Speichererweiterung, gesteuert mit dem Joystick. Xonox bot das Spiel auf einem doppelseitigen „Double-Ender“-Modul zusammen mit „Artillery Duel“ an. Weitere Fassungen gab es für Atari 2600, ColecoVision und C64; nach Ablauf der Namenslizenz wurde es als „Kung Fu Superkicks“ verkauft.",
+    "en": "Playing as Chuck Norris you follow a path seen from above towards a monastery where a leader is being held hostage. You have six minutes to get there, and time runs faster once you leave the path. Along the way opponents ambush you, and you fend them off with punches and kicks on a separate fighting screen.\n\n8 KB cartridge for the unexpanded VIC-20, controlled with a joystick. Xonox offered the game on a two-sided “Double-Ender” cartridge together with “Artillery Duel”. Other versions appeared on the Atari 2600, ColecoVision and C64; after the name licence expired the game was sold as “Kung Fu Superkicks”."
+  },
+  "images": {
+    "ss": "images/c1/c1a590a761f715cde695b9677db557f0a686c33e.png",
+    "sstitle": "images/f6/f6f299e7240cf500cbe7b26538a451f1d82244be.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

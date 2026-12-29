@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "8df3a659549ccdf4b6214499c3b6c729edbe76c6",
+  "md5": "faaaeab858858644612b5ef4983b6d85",
+  "crc32": "6bb1a45d",
+  "size": 2697,
+  "format": "PRG",
+  "files": [
+    "Gunfight (1982)(Sumlock).prg"
+  ],
+  "title": "Gunfight",
+  "year": "1982",
+  "publisher": "Sumlock",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Zwei Revolverhelden duellieren sich auf einem Feld im Wilden Westen und suchen Deckung hinter Felsen, Bäumen und Kakteen. Kugeln können abprallen, und Kakteen lassen sich wegschießen. Vor dem Spiel wird eine Dauer von einer bis neun Minuten gewählt; wer in dieser Zeit öfter trifft, gewinnt.\n\nIn Maschinensprache für den VC20 ohne Speichererweiterung. Gespielt wird zu zweit oder gegen den Computer: Der blaue Schütze wird mit A, D, I und N bewegt und schießt mit S, der rote mit dem Joystick und dessen Feuerknopf. Das Spiel ist nicht mit dem gleichnamigen Titel von Solar Software identisch.",
+  "texts": {
+    "de": "Zwei Revolverhelden duellieren sich auf einem Feld im Wilden Westen und suchen Deckung hinter Felsen, Bäumen und Kakteen. Kugeln können abprallen, und Kakteen lassen sich wegschießen. Vor dem Spiel wird eine Dauer von einer bis neun Minuten gewählt; wer in dieser Zeit öfter trifft, gewinnt.\n\nIn Maschinensprache für den VC20 ohne Speichererweiterung. Gespielt wird zu zweit oder gegen den Computer: Der blaue Schütze wird mit A, D, I und N bewegt und schießt mit S, der rote mit dem Joystick und dessen Feuerknopf. Das Spiel ist nicht mit dem gleichnamigen Titel von Solar Software identisch.",
+    "en": "Two gunslingers fight a duel on a Wild West range, taking cover behind rocks, trees and cacti. Bullets can ricochet, and cacti can be shot away. Before the game a match length of one to nine minutes is chosen; whoever scores more kills in that time wins.\n\nWritten in machine code for the unexpanded VIC-20. It can be played by two or against the computer: the blue gunman is moved with A, D, I and N and shoots with S, the red one is controlled with the joystick and its fire button. It is not the same game as the Solar Software title of that name."
+  },
+  "images": {
+    "ss": "images/8e/8ebf066470d8165817bc385d495b913e92cdc314.png",
+    "sstitle": "images/8e/8ebf066470d8165817bc385d495b913e92cdc314.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

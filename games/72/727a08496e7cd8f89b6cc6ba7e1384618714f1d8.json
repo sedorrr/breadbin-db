@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "727a08496e7cd8f89b6cc6ba7e1384618714f1d8",
+  "md5": "df15963123e047e961099b0b5fcc6255",
+  "crc32": "c447280f",
+  "size": 2599,
+  "format": "PRG",
+  "files": [
+    "Hell Driver (1982)(Commodore)(de).prg"
+  ],
+  "title": "Hell Driver",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Rennen",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Im Spiel selbst heißt das Programm „Geisterfahrt“: Man ist auf die falsche Fahrbahn geraten und muss dem Gegenverkehr ausweichen. Vorher wählt man einen Schwierigkeitsgrad (1 bis 3) und die Verkehrsmenge (1 bis 20). Nach Ablauf der Zeit zählt das Programm die Zusammenstöße und stuft die Fahrleistung ein, von „Profis“ abwärts.\n\nLäuft auf dem VC20 ohne Speichererweiterung; die Texte sind deutsch. Gelenkt wird mit den Tasten < und > (Komma und Punkt). Die Straße ist von oben dargestellt und läuft senkrecht durch das Bild.",
+  "texts": {
+    "de": "Im Spiel selbst heißt das Programm „Geisterfahrt“: Man ist auf die falsche Fahrbahn geraten und muss dem Gegenverkehr ausweichen. Vorher wählt man einen Schwierigkeitsgrad (1 bis 3) und die Verkehrsmenge (1 bis 20). Nach Ablauf der Zeit zählt das Programm die Zusammenstöße und stuft die Fahrleistung ein, von „Profis“ abwärts.\n\nLäuft auf dem VC20 ohne Speichererweiterung; die Texte sind deutsch. Gelenkt wird mit den Tasten < und > (Komma und Punkt). Die Straße ist von oben dargestellt und läuft senkrecht durch das Bild.",
+    "en": "Within the game the program calls itself „Geisterfahrt“ (German for driving the wrong way): the player has ended up on the wrong carriageway and has to dodge the oncoming traffic. Beforehand a difficulty level (1 to 3) and the amount of traffic (1 to 20) are chosen. When time is up, the program counts the collisions and rates the driving, from „professionals“ downwards.\n\nRuns on the unexpanded VIC-20; all texts are in German. Steering uses the < and > keys (comma and full stop). The road is seen from above and scrolls vertically."
+  },
+  "images": {
+    "ss": "images/a8/a8c22af257331469a0252ebcf86d578f1328fc3e.png",
+    "sstitle": "images/39/396f0036fb16707fed8521fff5d7b8402e206bc1.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

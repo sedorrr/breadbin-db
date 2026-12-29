@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6c6aa385ef2d5c7e84e8e0e4663fc9da7f34707d",
+  "md5": "c67d3110bfd1c32fb4cc2567a692dcf4",
+  "crc32": "b34e51f4",
+  "size": 3029,
+  "format": "PRG",
+  "files": [
+    "Alien Vortex (1983)(Temptation).prg"
+  ],
+  "title": "Alien Vortex",
+  "year": "1983",
+  "publisher": "Temptation Software",
+  "developer": "Andrew Haisley",
+  "genres": [
+    "Shoot'em Up / Vertikal"
+  ],
+  "players": "1",
+  "synopsis": "Im 23. Jahrhundert haben Roboter fast alle Arbeit übernommen, und der Staat betreibt Spielhallen. Wer seine Schulden dort nicht zahlen kann, landet auf der Startbasis 3 und muss Wellen mutierter Vögel abwehren. Das Schiff bewegt sich am unteren Bildrand und schießt nach oben; zu Beginn stehen drei Leben zur Verfügung.\n\nVC20 ohne Speichererweiterung, gestartet wird mit dem Feuerknopf des Joysticks.\n\nCode: Andrew Haisley",
+  "texts": {
+    "de": "Im 23. Jahrhundert haben Roboter fast alle Arbeit übernommen, und der Staat betreibt Spielhallen. Wer seine Schulden dort nicht zahlen kann, landet auf der Startbasis 3 und muss Wellen mutierter Vögel abwehren. Das Schiff bewegt sich am unteren Bildrand und schießt nach oben; zu Beginn stehen drei Leben zur Verfügung.\n\nVC20 ohne Speichererweiterung, gestartet wird mit dem Feuerknopf des Joysticks.\n\nCode: Andrew Haisley",
+    "en": "In the 23rd century robots have taken over almost all work, and the government runs gambling arcades. Those who cannot pay their debts there are sent to Launch Base 3 to fight off waves of mutant birds. The ship moves along the bottom of the screen and fires upwards; you start with three lives.\n\nRuns on the unexpanded VIC-20; the joystick's fire button starts the game.\n\nCode: Andrew Haisley"
+  },
+  "images": {
+    "ss": "images/a7/a7ad2d873609a8c960e0423ca1d2dffc0235550f.png",
+    "sstitle": "images/13/13a7f63d344d9552472b0633f1839791985367c9.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

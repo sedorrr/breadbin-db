@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9abcddd33a31ab67b439a950cd4eee2c586e5a1b",
+  "md5": "afd9423b142f2ee3019fa7bb204f0baa",
+  "crc32": "0d1a8bda",
+  "size": 28157,
+  "format": "PRG",
+  "files": [
+    "dragonwing2.prg"
+  ],
+  "title": "Dragonwing 2",
+  "year": "2026",
+  "publisher": "Aleksi Eeben",
+  "developer": "Aleksi Eeben",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Der Nachfolger des VC20-Spiels „Dragonwing“ von 2002. Der Spieler fliegt durch sieben Höhlenwelten, sammelt am Boden Juwelen und schießt auf Blasen und Meteore. Blasen bremsen die Steuerung, eine Berührung mit der Wand beendet den Flug und der Level beginnt von vorn. Nur mit genügend Juwelen geht es in die nächste Welt.\n\nFür den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick oder mit I, J, L, M und Shift. F1 schaltet die Musik ab, wenn dazu die Stücke der passenden Audio-CD laufen sollen.",
+  "texts": {
+    "de": "Der Nachfolger des VC20-Spiels „Dragonwing“ von 2002. Der Spieler fliegt durch sieben Höhlenwelten, sammelt am Boden Juwelen und schießt auf Blasen und Meteore. Blasen bremsen die Steuerung, eine Berührung mit der Wand beendet den Flug und der Level beginnt von vorn. Nur mit genügend Juwelen geht es in die nächste Welt.\n\nFür den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick oder mit I, J, L, M und Shift. F1 schaltet die Musik ab, wenn dazu die Stücke der passenden Audio-CD laufen sollen.",
+    "en": "The sequel to the 2002 VIC-20 game “Dragonwing”. The player flies through seven cave worlds, collects jewels along the floor and shoots bubbles and meteors. Bubbles slow the controls, and touching a wall ends the flight and restarts the level. Only with enough jewels does the next world open.\n\nFor the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines. Played with a joystick or with I, J, L, M and Shift. F1 mutes the music for playing along with the matching audio CD tracks."
+  },
+  "images": {
+    "ss": "images/b2/b2cd10dc5bbe461fa22ea3b761ace054a2110abe.png",
+    "sstitle": "images/98/98dc89cc20dba0e062a9d7b1648dd5b49eeb46f0.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

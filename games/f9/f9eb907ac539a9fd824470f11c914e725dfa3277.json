@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "f9eb907ac539a9fd824470f11c914e725dfa3277",
+  "md5": "3a6f0e67831700a91d4cff5d3636670c",
+  "crc32": "5ba952f8",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Bridge (1983)(Handic)[6000][multipart].crt"
+  ],
+  "title": "Bridge",
+  "year": "1983",
+  "publisher": "Handic",
+  "genres": [
+    "Kartenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Kartenspiels Bridge für eine Person. Der Spieler führt das Blatt von Süd, die übrigen Hände übernimmt der Computer. Zuerst wird gereizt, dann werden die Stiche ausgespielt; die Punkte beider Parteien stehen am Bildschirmrand. Nach einer Runde lassen sich dieselben Blätter noch einmal spielen, zwischen den Plätzen tauschen oder neu geben.\n\nZweiteiliges Modul für den VC20 ohne Speichererweiterung. F1 startet, danach wählt eine Nummer die Kartenverteilung. Bedient wird es mit der Tastatur.",
+  "texts": {
+    "de": "Eine Umsetzung des Kartenspiels Bridge für eine Person. Der Spieler führt das Blatt von Süd, die übrigen Hände übernimmt der Computer. Zuerst wird gereizt, dann werden die Stiche ausgespielt; die Punkte beider Parteien stehen am Bildschirmrand. Nach einer Runde lassen sich dieselben Blätter noch einmal spielen, zwischen den Plätzen tauschen oder neu geben.\n\nZweiteiliges Modul für den VC20 ohne Speichererweiterung. F1 startet, danach wählt eine Nummer die Kartenverteilung. Bedient wird es mit der Tastatur.",
+    "en": "A conversion of the card game bridge for one person. The player holds the South hand and the computer takes the others. First comes the bidding, then the tricks are played; the points of both sides are shown at the edge of the screen. After a round the same hands can be played again, rotated between the seats or dealt anew.\n\nTwo-part cartridge for the unexpanded VIC-20. F1 starts, after which a number selects the deal. It is operated from the keyboard."
+  },
+  "images": {
+    "ss": "images/40/405a786a6baba38899f498271e9ae54dfbb219ee.png",
+    "sstitle": "images/5b/5bd91dffd23939575b03e73e921a62b3a11da5d3.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

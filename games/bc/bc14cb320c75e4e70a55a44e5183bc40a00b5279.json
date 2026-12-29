@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "bc14cb320c75e4e70a55a44e5183bc40a00b5279",
+  "md5": "5c80a5463ea219310c211359e788db92",
+  "crc32": "f757cf4f",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Congo Bongo (1983)(Sega)(NTSC)[A000].crt"
+  ],
+  "title": "Congo Bongo",
+  "year": "1983",
+  "publisher": "Sega",
+  "developer": "Kevin Kenney",
+  "genres": [
+    "Plattform / Jump 'n' Run",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Safarijäger verfolgt den Gorilla Bongo, der ihm das Zelt angezündet hat. Zuerst erklimmt er einen Berg und weicht dabei den Kokosnüssen des Gorillas aus. Danach überquert er ein Gewässer, indem er über schwimmende Tiere und Pflanzen springt. Anschließend beginnt die Folge von vorn.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, NTSC. Zu Beginn wird Joystick (Taste 1) oder Tastatur (Taste 2) gewählt. Umsetzung des Sega-Automaten; von dessen vier Bildern sind auf dem VC20 das erste und das letzte enthalten, dargestellt in Schrägansicht.\n\nCode: Kevin Kenney",
+  "texts": {
+    "de": "Ein Safarijäger verfolgt den Gorilla Bongo, der ihm das Zelt angezündet hat. Zuerst erklimmt er einen Berg und weicht dabei den Kokosnüssen des Gorillas aus. Danach überquert er ein Gewässer, indem er über schwimmende Tiere und Pflanzen springt. Anschließend beginnt die Folge von vorn.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, NTSC. Zu Beginn wird Joystick (Taste 1) oder Tastatur (Taste 2) gewählt. Umsetzung des Sega-Automaten; von dessen vier Bildern sind auf dem VC20 das erste und das letzte enthalten, dargestellt in Schrägansicht.\n\nCode: Kevin Kenney",
+    "en": "A safari hunter goes after the gorilla Bongo, who set fire to his tent. First he climbs a mountain while dodging the gorilla's coconuts. Then he crosses a stretch of water by jumping across floating animals and plants. After that the sequence starts again.\n\nCartridge (8 KB) for the unexpanded VIC-20, NTSC. At the start the player chooses joystick (key 1) or keyboard (key 2). A conversion of the Sega arcade game; of its four screens, the VIC-20 version includes the first and the last, shown in an angled view.\n\nCode: Kevin Kenney"
+  },
+  "images": {
+    "ss": "images/e6/e6b6bf76004c3a041bb4dc1bdc2a09ad105eb139.png",
+    "sstitle": "images/9d/9dc10a7630cfbf825efda614c1cd0354d515d9a6.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "acb086b0f9b23036fb09763cf1038748802ae76e",
+  "md5": "005bb70d2ba0e196bc775fd9131eaffa",
+  "crc32": "97774a45",
+  "size": 15709,
+  "format": "PRG",
+  "files": [
+    "Colonel's House (1982)(Rabbit)[16k].prg"
+  ],
+  "title": "Colonel's House",
+  "year": "1983",
+  "publisher": "Rabbit Software",
+  "developer": "Robert Davis",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Als Agent 371 der Organisation Freedom International soll der Spieler aus dem Haus eines alten Colonels, eines Elektronikfachmanns mit ausgefeilten Sicherungen, das erste einer Reihe von Messern bergen. Jede Aktion kostet Zeit, und um 22 Uhr kommt der Hausherr zurück. Auf Wunsch erklärt vorab eine Einsatzbesprechung den Auftrag.\n\nVC20 mit 16 KByte Speichererweiterung. Die Befehle werden auf Englisch mit einem oder zwei Wörtern über die Tastatur eingegeben. Geplant war eine Reihe von Abenteuern um die „Knives of Eternity“.\n\nCode: Robert Davis",
+  "texts": {
+    "de": "Als Agent 371 der Organisation Freedom International soll der Spieler aus dem Haus eines alten Colonels, eines Elektronikfachmanns mit ausgefeilten Sicherungen, das erste einer Reihe von Messern bergen. Jede Aktion kostet Zeit, und um 22 Uhr kommt der Hausherr zurück. Auf Wunsch erklärt vorab eine Einsatzbesprechung den Auftrag.\n\nVC20 mit 16 KByte Speichererweiterung. Die Befehle werden auf Englisch mit einem oder zwei Wörtern über die Tastatur eingegeben. Geplant war eine Reihe von Abenteuern um die „Knives of Eternity“.\n\nCode: Robert Davis",
+    "en": "As agent 371 of Freedom International the player has to recover the first of a series of knives from the house of an old colonel, an electronics expert with elaborate safety equipment. Every action takes time, and the owner returns at 10 pm. An optional briefing explains the mission beforehand.\n\nVIC-20 with a 16 KB memory expansion. Commands are typed in English using one or two words. A series of adventures about the “Knives of Eternity” was planned.\n\nCode: Robert Davis"
+  },
+  "images": {
+    "ss": "images/f5/f5012a790f0f8980100c34066e562507710b8527.png",
+    "sstitle": "images/a6/a6c60b1c295ca892edefe2baf7f4589521897cc4.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

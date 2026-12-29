@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a2da038419d09cf9ff345404ccff59f877ffe17f",
+  "md5": "2f26d388f674d407ac8e99fa06e7dd94",
+  "crc32": "77283fd8",
+  "size": 1986699,
+  "format": "TAP",
+  "files": [
+    "Animal Magic (19xx)(Romik)[16k].tap"
+  ],
+  "title": "Animal Magic",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "developer": "Richard Sleep",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Beim Babysitten stürzt ein riesiger Adler in den Garten und trägt das Baby davon, das nun zurückgeholt werden muss. Das Textabenteuer, auch „Save the Baby“ genannt, wird mit englischen Befehlen aus ein oder zwei Wörtern gesteuert. Gegenstände lassen sich aufnehmen, untersuchen und benutzen, um an Hindernissen vorbeizukommen.\n\nVC20 mit mindestens 16 KByte Speichererweiterung, Kassette, Steuerung über die Tastatur. Eine Anleitung für Einsteiger in Textabenteuer wird als eigenes Programm mitgeliefert. Der Spielstand kann auf Kassette gesichert werden.\n\nCode: Richard Sleep",
+  "texts": {
+    "de": "Beim Babysitten stürzt ein riesiger Adler in den Garten und trägt das Baby davon, das nun zurückgeholt werden muss. Das Textabenteuer, auch „Save the Baby“ genannt, wird mit englischen Befehlen aus ein oder zwei Wörtern gesteuert. Gegenstände lassen sich aufnehmen, untersuchen und benutzen, um an Hindernissen vorbeizukommen.\n\nVC20 mit mindestens 16 KByte Speichererweiterung, Kassette, Steuerung über die Tastatur. Eine Anleitung für Einsteiger in Textabenteuer wird als eigenes Programm mitgeliefert. Der Spielstand kann auf Kassette gesichert werden.\n\nCode: Richard Sleep",
+    "en": "While you are babysitting, a huge eagle swoops into the garden and carries off the baby, which now has to be brought back. This text adventure, also called “Save the Baby”, is controlled with English commands of one or two words. Objects can be picked up, examined and used to get past obstacles.\n\nFor the VIC-20 with at least a 16 KB memory expansion, on cassette, played on the keyboard. Instructions for newcomers to text adventures come as a separate program. The game position can be saved to cassette.\n\nCode: Richard Sleep"
+  },
+  "images": {
+    "ss": "images/e3/e3bb333f703ee0614c4dbd74b119e95ef0290736.png",
+    "sstitle": "images/6a/6a78f542e024fb8c0e82472b463034e62af16921.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

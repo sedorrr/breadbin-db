@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ea4b3913d8f628255c0a803f2286a105ee6f0970",
+  "md5": "1dc8a7d07f9551fda5dbd455723d86c0",
+  "crc32": "2495a862",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Space Storm (1982)(Rabbit).d64"
+  ],
+  "title": "Space Storm",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Aus dem Cockpit eines Raumschiffs schießt man Asteroiden ab, die auf einen zukommen und dabei größer werden. Je früher ein Brocken getroffen wird, desto mehr Punkte gibt es. Der dritte Einschlag zerstört das Schiff; je 1.000 Punkte wird ein Schaden behoben.\n\nVC20 ohne Speichererweiterung, mit nachgeladenem zweiten Programmteil. Zu Beginn wählt man Joystick oder Tastatur; auf der Tastatur bewegen F1, F3, F5 und F7 das Visier (hoch, links, rechts, runter), die Leertaste feuert.",
+  "texts": {
+    "de": "Aus dem Cockpit eines Raumschiffs schießt man Asteroiden ab, die auf einen zukommen und dabei größer werden. Je früher ein Brocken getroffen wird, desto mehr Punkte gibt es. Der dritte Einschlag zerstört das Schiff; je 1.000 Punkte wird ein Schaden behoben.\n\nVC20 ohne Speichererweiterung, mit nachgeladenem zweiten Programmteil. Zu Beginn wählt man Joystick oder Tastatur; auf der Tastatur bewegen F1, F3, F5 und F7 das Visier (hoch, links, rechts, runter), die Leertaste feuert.",
+    "en": "From the cockpit of a spaceship the player shoots asteroids that come closer and grow larger. The earlier a rock is hit, the more points it is worth. The third impact destroys the ship; every 1,000 points one hit's worth of damage is repaired.\n\nUnexpanded VIC-20, with a second program part loaded afterwards. At the start the player chooses joystick or keyboard; on the keyboard F1, F3, F5 and F7 move the sight (up, left, right, down) and the space bar fires."
+  },
+  "images": {
+    "ss": "images/f7/f7087e2f934f2fe3295eefcfaf4b398baf1c58bd.png",
+    "sstitle": "images/7c/7cd6bf3fcf25dfa9a1648a325ef36ebfc14acc95.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

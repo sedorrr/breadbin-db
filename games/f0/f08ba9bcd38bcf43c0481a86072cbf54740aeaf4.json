@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f08ba9bcd38bcf43c0481a86072cbf54740aeaf4",
+  "md5": "488f4efad3cfb588864068ab4f4322f8",
+  "crc32": "bf863526",
+  "size": 335112,
+  "format": "TAP",
+  "files": [
+    "Wall Street (1981)(Audiogenic).tap"
+  ],
+  "title": "Wall Street",
+  "year": "1981",
+  "publisher": "Audiogenic",
+  "developer": "Mark Finkelstein",
+  "genres": [
+    "Simulation",
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Ein Börsenspiel: Man handelt mit einer Aktie und hat dafür 30 Handelstage Zeit. Der Kurs wird als Kurve gezeichnet, zwischendurch kann man kaufen, verkaufen oder sich die bisherigen Schlusskurse ansehen; jeder Handel kostet Provision. Am Ende wird das Vermögen mit dem verglichen, was ohne jeden Handel herausgekommen wäre, und man kann weitere 30 Tage spielen.\n\nVC20 ohne Speichererweiterung, Bedienung über die Tastatur: Während des Handelstags hält F1 den Verlauf an, F3, F5 und F7 stellen das Tempo ein, mit B, S, R und C wird gekauft, verkauft, zurückgeblickt und weitergespielt.\n\nCode: Mark Finkelstein",
+  "texts": {
+    "de": "Ein Börsenspiel: Man handelt mit einer Aktie und hat dafür 30 Handelstage Zeit. Der Kurs wird als Kurve gezeichnet, zwischendurch kann man kaufen, verkaufen oder sich die bisherigen Schlusskurse ansehen; jeder Handel kostet Provision. Am Ende wird das Vermögen mit dem verglichen, was ohne jeden Handel herausgekommen wäre, und man kann weitere 30 Tage spielen.\n\nVC20 ohne Speichererweiterung, Bedienung über die Tastatur: Während des Handelstags hält F1 den Verlauf an, F3, F5 und F7 stellen das Tempo ein, mit B, S, R und C wird gekauft, verkauft, zurückgeblickt und weitergespielt.\n\nCode: Mark Finkelstein",
+    "en": "A stock market game: you trade a single share over 30 trading days. The price is drawn as a graph, and in between you can buy, sell or look back at earlier closing prices; every trade costs commission. At the end your wealth is compared with what you would have had without trading at all, and you can play another 30 days.\n\nRuns on the unexpanded VIC-20 and is operated from the keyboard: during a trading day F1 pauses, F3, F5 and F7 set the speed, and B, S, R and C buy, sell, review and continue.\n\nCode: Mark Finkelstein"
+  },
+  "images": {
+    "ss": "images/fe/fedbe14dd38093a11655cd2707bd9a15ce27b70c.png",
+    "sstitle": "images/f4/f498d95271c114cb974415fcd1ef1cad8179b5d8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "e19e13515b6a97d46d9514bcd99f0ef6664edca0",
+  "md5": "2e67b3b780b52df9e7bbe37bae9b1f70",
+  "crc32": "c17a3032",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Tank War (1982)(Rabbit).prg"
+  ],
+  "title": "Tank War",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "developer": "Steve Clark",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Zwei Panzer, ein blauer und ein roter, beschießen sich auf einem Feld voller Mauern und Hindernisse. Gefahren wird gerade und diagonal, ein getroffener Panzer taucht an einer zufälligen Stelle wieder auf. Wer zuerst zehn Punkte hat, gewinnt; der Gegner ist wahlweise der VC20 oder ein zweiter Spieler.\n\nVC20 ohne Speichererweiterung, Kassette. Vor dem Start wählt F1 das Spiel gegen den Computer und F2 das Spiel zu zweit. Spieler 1 nutzt Joystick oder die Tasten A, D, W und S (Feuer), Spieler 2 die Tastatur.\n\nCode: Steve Clark",
+  "texts": {
+    "de": "Zwei Panzer, ein blauer und ein roter, beschießen sich auf einem Feld voller Mauern und Hindernisse. Gefahren wird gerade und diagonal, ein getroffener Panzer taucht an einer zufälligen Stelle wieder auf. Wer zuerst zehn Punkte hat, gewinnt; der Gegner ist wahlweise der VC20 oder ein zweiter Spieler.\n\nVC20 ohne Speichererweiterung, Kassette. Vor dem Start wählt F1 das Spiel gegen den Computer und F2 das Spiel zu zweit. Spieler 1 nutzt Joystick oder die Tasten A, D, W und S (Feuer), Spieler 2 die Tastatur.\n\nCode: Steve Clark",
+    "en": "Two tanks, a blue one and a red one, shoot at each other on a field full of walls and barriers. They drive straight and diagonally, and a tank that is hit reappears at a random spot. The first to ten points wins; the opponent is either the VIC or a second player.\n\nFor the unexpanded VIC-20, on cassette. Before the start, F1 selects a game against the computer and F2 a two-player game. Player 1 uses a joystick or the keys A, D, W and S (fire), player 2 the keyboard.\n\nCode: Steve Clark"
+  },
+  "images": {
+    "ss": "images/32/32259183bbd82ece06b9d9b6b9add95e37b5a01f.png",
+    "sstitle": "images/92/923b4aecedd87d8c20cdb46f3135d51edbf2765c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

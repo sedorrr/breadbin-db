@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "9c99aa944cc28bc1852d57441e550719887374d4",
+  "md5": "96a57fc51e69a032c64950af575a6710",
+  "crc32": "b4c96a1f",
+  "size": 301876,
+  "format": "TAP",
+  "files": [
+    "Frog (1982)(Interceptor).tap"
+  ],
+  "title": "Frog",
+  "year": "1982",
+  "publisher": "Interceptor Micros",
+  "developer": "S. Walker, R. Thorp",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Frosch muss heil ans andere Ende des Bildschirms gelangen. Erst ist eine befahrene Straße zu überqueren, dann ein Gewässer mit treibenden Untersätzen, bevor er eine der Buchten am oberen Rand erreicht. Das Prinzip entspricht dem Automaten Frogger.\n\nAuf Kassette für den VC20 ohne Speichererweiterung erschienen. Gesteuert wird mit der Tastatur: @ hoch, Schrägstrich runter, Doppelpunkt links, Semikolon rechts.\n\nCode: S. Walker, R. Thorp",
+  "texts": {
+    "de": "Ein Frosch muss heil ans andere Ende des Bildschirms gelangen. Erst ist eine befahrene Straße zu überqueren, dann ein Gewässer mit treibenden Untersätzen, bevor er eine der Buchten am oberen Rand erreicht. Das Prinzip entspricht dem Automaten Frogger.\n\nAuf Kassette für den VC20 ohne Speichererweiterung erschienen. Gesteuert wird mit der Tastatur: @ hoch, Schrägstrich runter, Doppelpunkt links, Semikolon rechts.\n\nCode: S. Walker, R. Thorp",
+    "en": "A frog has to reach the far end of the screen unharmed. First a busy road has to be crossed, then a stretch of water with drifting footholds, before it reaches one of the bays at the top. The principle follows the arcade game Frogger.\n\nReleased on cassette for the unexpanded VIC-20. Controlled with the keyboard: @ up, slash down, colon left, semicolon right.\n\nCode: S. Walker, R. Thorp"
+  },
+  "images": {
+    "ss": "images/e1/e1c244095c30867209411fbdee4e08a9875c2025.png",
+    "sstitle": "images/be/be1b1cd6e91889eb473b8730f8c369bf53455269.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

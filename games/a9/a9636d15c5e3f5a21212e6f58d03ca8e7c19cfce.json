@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a9636d15c5e3f5a21212e6f58d03ca8e7c19cfce",
+  "md5": "995255482eb9e3d72a9a8b0b1c45a4a8",
+  "crc32": "2bf986de",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "donkeykong-vic20-1.0.d64"
+  ],
+  "title": "DK Arcade",
+  "year": "2026",
+  "publisher": "gekka",
+  "developer": "gekka",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Automaten „Donkey Kong“ mit allen vier Bildern (25, 50, 75 und 100 m). Der Held klettert über Leitern und Träger nach oben, springt über Fässer und Feuerbälle und will die entführte Frau befreien.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, mit eigenen Programmteilen für PAL und NTSC. Gesteuert wird mit dem Joystick oder über Tasten.",
+  "texts": {
+    "de": "Eine Umsetzung des Automaten „Donkey Kong“ mit allen vier Bildern (25, 50, 75 und 100 m). Der Held klettert über Leitern und Träger nach oben, springt über Fässer und Feuerbälle und will die entführte Frau befreien.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, mit eigenen Programmteilen für PAL und NTSC. Gesteuert wird mit dem Joystick oder über Tasten.",
+    "en": "A conversion of the arcade game “Donkey Kong” with all four screens (25, 50, 75 and 100 m). The hero climbs ladders and girders, jumps over barrels and fireballs and tries to free the kidnapped woman.\n\nDisk for the VIC-20 with 35 KB expansion, with separate program parts for PAL and NTSC. Played with a joystick or the keyboard."
+  },
+  "images": {
+    "ss": "images/92/92d68d223d59eceb7fb47bac70fb8def479f003c.png",
+    "sstitle": "images/cb/cbf1ed7f29435109e070dee50dc3ce7f86799105.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

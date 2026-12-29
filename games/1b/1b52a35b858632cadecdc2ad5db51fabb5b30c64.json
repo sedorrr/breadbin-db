@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1b52a35b858632cadecdc2ad5db51fabb5b30c64",
+  "md5": "9b88496ad03bb882dc3fee5141edb66c",
+  "crc32": "73928f37",
+  "size": 659287,
+  "format": "TAP",
+  "files": [
+    "Sir Hero (1984)(Commodore).tap"
+  ],
+  "title": "Sir Hero",
+  "year": "1984",
+  "publisher": "Commodore",
+  "developer": "C. Robbins",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Sir Hero läuft auf einer Mauer von links nach rechts und muss das andere Ende erreichen. Dabei springt er über Geschosse, die von beiden Seiten heranfliegen, und in späteren Abschnitten über Lücken und feste Hindernisse. Nach sechs Abschnitten gibt es einen Bonus, ein zusätzliches Leben ist möglich, und das Spiel beginnt mit höherem Tempo von vorn.\n\nFür den VC20 ohne Speichererweiterung, veröffentlicht auf Kassette. Gesteuert wird mit dem Joystick (Feuer springt) oder mit den Tasten Z (links), C (rechts) und Shift (Sprung). Zu Beginn stehen drei Leben bereit, der Höchststand wird angezeigt.",
+  "texts": {
+    "de": "Sir Hero läuft auf einer Mauer von links nach rechts und muss das andere Ende erreichen. Dabei springt er über Geschosse, die von beiden Seiten heranfliegen, und in späteren Abschnitten über Lücken und feste Hindernisse. Nach sechs Abschnitten gibt es einen Bonus, ein zusätzliches Leben ist möglich, und das Spiel beginnt mit höherem Tempo von vorn.\n\nFür den VC20 ohne Speichererweiterung, veröffentlicht auf Kassette. Gesteuert wird mit dem Joystick (Feuer springt) oder mit den Tasten Z (links), C (rechts) und Shift (Sprung). Zu Beginn stehen drei Leben bereit, der Höchststand wird angezeigt.",
+    "en": "Sir Hero walks along a wall from left to right and has to reach the far end. On the way he jumps over missiles flying in from both sides and, in later sections, over gaps and fixed obstacles. After six sections there is a bonus, an extra life is possible, and the game starts over at a faster pace.\n\nFor the unexpanded VIC-20, released on cassette. Controlled with a joystick (fire jumps) or with the keys Z (left), C (right) and Shift (jump). The player starts with three lives and the high score is shown."
+  },
+  "images": {
+    "ss": "images/b1/b10e6110c2069708266b5c4d1a623208e3276072.png",
+    "sstitle": "images/e5/e54681d80381863793588d45bdb9e63909dc8508.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

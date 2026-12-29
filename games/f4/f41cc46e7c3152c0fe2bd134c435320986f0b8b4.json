@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f41cc46e7c3152c0fe2bd134c435320986f0b8b4",
+  "md5": "0ba4dfd8808d665a2c8760ccf32c65da",
+  "crc32": "19c590bb",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "River Rescue (1982)(Thorn Emi)(NTSC-PAL)[a][A000].crt"
+  ],
+  "title": "River Rescue",
+  "year": "1982",
+  "publisher": "Thorn EMI",
+  "developer": "Will Kemp",
+  "genres": [
+    "Action",
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Mit einem Schnellboot fährt der Spieler einen Dschungelfluss entlang, der von rechts nach links durchs Bild läuft, und rettet verirrte Forscher. Er hält an Anlegestellen, nimmt drei von ihnen auf und setzt sie an einer anderen Anlegestelle ab. Inseln, Baumstämme und Krokodile sind im Weg; Stämme und Krokodile lassen sich abschießen. Danach folgt ein neuer Fluss in anderen Farben und mit höherem Schwierigkeitsgrad.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Als Programmdatei braucht das Spiel 8 KByte Speichererweiterung. Gesteuert wird mit dem Joystick (links/rechts bremst und beschleunigt) oder mit der Tastatur (A, D, L, Semikolon, Feuer mit P). F1, F3 und F5 starten die Spielarten: ein oder zwei Spieler mit je drei Leben sowie ein schwierigeres Spiel für eine Person mit sechs Leben. Die VC20-Fassung ist die erste; Umsetzungen für Atari-Heimcomputer, ZX Spectrum und C64 folgten.\n\nSpielentwurf: Jeremy Smith · Code: Will Kemp",
+  "texts": {
+    "de": "Mit einem Schnellboot fährt der Spieler einen Dschungelfluss entlang, der von rechts nach links durchs Bild läuft, und rettet verirrte Forscher. Er hält an Anlegestellen, nimmt drei von ihnen auf und setzt sie an einer anderen Anlegestelle ab. Inseln, Baumstämme und Krokodile sind im Weg; Stämme und Krokodile lassen sich abschießen. Danach folgt ein neuer Fluss in anderen Farben und mit höherem Schwierigkeitsgrad.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Als Programmdatei braucht das Spiel 8 KByte Speichererweiterung. Gesteuert wird mit dem Joystick (links/rechts bremst und beschleunigt) oder mit der Tastatur (A, D, L, Semikolon, Feuer mit P). F1, F3 und F5 starten die Spielarten: ein oder zwei Spieler mit je drei Leben sowie ein schwierigeres Spiel für eine Person mit sechs Leben. Die VC20-Fassung ist die erste; Umsetzungen für Atari-Heimcomputer, ZX Spectrum und C64 folgten.\n\nSpielentwurf: Jeremy Smith · Code: Will Kemp",
+    "en": "The player takes a speedboat along a jungle river that scrolls across the screen from right to left and rescues lost explorers. He stops at landing stages, picks up three of them and drops them off at another landing stage. Islands, logs and crocodiles are in the way; logs and crocodiles can be shot. After that comes a new river with different colours and a higher difficulty.\n\nCartridge (8 KB) for the unexpanded VIC-20, runs on PAL and NTSC. As a program file the game needs an 8 KB memory expansion. Played with a joystick (left/right slows down and speeds up) or the keyboard (A, D, L, semicolon, P to fire). F1, F3 and F5 start the game modes: one or two players with three lives each, and a harder single-player game with six lives. The VIC-20 version came first; conversions for Atari home computers, ZX Spectrum and C64 followed.\n\nGame design: Jeremy Smith · Code: Will Kemp"
+  },
+  "images": {
+    "ss": "images/29/2924f1697cda827817668fc3794ae1f6fd3f521e.png",
+    "sstitle": "images/3f/3f45081153dc6c1b2a6016158e0b4f0e711b1557.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

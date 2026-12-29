@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "15c488ba63cb3a496315de873b582f923b1c295f",
+  "md5": "d68eb62e45e2c6e2873feae2e30e7544",
+  "crc32": "b2c455e7",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Squirrel Quest I (2003)(Richards, James)[8k].d64"
+  ],
+  "title": "Squirrel Quest I: The Evil Weasel",
+  "year": "2003",
+  "publisher": "Richard James",
+  "developer": "Richard James",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Am Mud Lake trifft eine Dreiergruppe auf den sterbenden König Vladmir, der sie bittet, seinen Tod zu rächen und das Reich vom bösen Zauberer Wark zu befreien. Mit Squirt, Weller und Rabbo zieht der Spieler über eine kleine Landkarte und trifft dabei auf Schlammkaninchen, tollwütige Wiesel, Affen und Felstrolle. Gekämpft wird rundenweise mit Angriff, Deckung oder Rückzug; Siege bringen Erfahrung und höhere Stufen. Ein Schlüssel aus der Berghütte öffnet das Blumenschloss, in dem der Zauberer wartet.\n\nIn BASIC, auf Diskette, für den VC20 mit 8 KByte Speichererweiterung. Gesteuert wird mit der Tastatur: W, A, S und D bewegen, E betritt einen Ort, A, G und R geben im Kampf die Befehle.",
+  "texts": {
+    "de": "Am Mud Lake trifft eine Dreiergruppe auf den sterbenden König Vladmir, der sie bittet, seinen Tod zu rächen und das Reich vom bösen Zauberer Wark zu befreien. Mit Squirt, Weller und Rabbo zieht der Spieler über eine kleine Landkarte und trifft dabei auf Schlammkaninchen, tollwütige Wiesel, Affen und Felstrolle. Gekämpft wird rundenweise mit Angriff, Deckung oder Rückzug; Siege bringen Erfahrung und höhere Stufen. Ein Schlüssel aus der Berghütte öffnet das Blumenschloss, in dem der Zauberer wartet.\n\nIn BASIC, auf Diskette, für den VC20 mit 8 KByte Speichererweiterung. Gesteuert wird mit der Tastatur: W, A, S und D bewegen, E betritt einen Ort, A, G und R geben im Kampf die Befehle.",
+    "en": "By Mud Lake a party of three meets the dying King Vladmir, who asks them to avenge his death and free the kingdom from the evil wizard Wark. With Squirt, Weller and Rabbo the player crosses a small map and runs into mud rabbits, rabid weasels, monkeys and rock trolls. Combat is turn-based, with a choice of attack, guard or retreat, and victories bring experience and higher levels. A key from the mountain hut opens the Flower Castle, where the wizard is waiting.\n\nWritten in BASIC, on disk, for the VIC-20 with 8 KB memory expansion. Played from the keyboard: W, A, S and D move, E enters a place, and A, G and R give the orders in battle."
+  },
+  "images": {
+    "ss": "images/b4/b4d8950301db0dcca44e1cfdbdadca414cfcaba2.png",
+    "sstitle": "images/9a/9a722509d8ef807f3d4fc95bd7e32c9660a43bfd.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

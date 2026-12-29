@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "51eb1e75e023bb1f86df0e59bc1050fbb0239dff",
+  "md5": "a12bdd266338c944ce4c88580f404224",
+  "crc32": "80ec3a5b",
+  "size": 285288,
+  "format": "TAP",
+  "files": [
+    "Space Travel (19xx)(Mikrogen).tap"
+  ],
+  "title": "Space Travel",
+  "year": "1983",
+  "publisher": "Mikro-Gen",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Am unteren Bildschirmrand steuert der Spieler ein Raumschiff nach links und rechts und schießt auf fliegende Wesen, die in Gruppen von oben herabkommen und Geschosse abwerfen. Jeder Abschuss bringt 20 Punkte. Eine Anzeige zählt die zurückgelegte Strecke in Kilometern mit.\n\nKassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit den Tasten J (links), K (rechts) und A (Feuer), S startet das Spiel.",
+  "texts": {
+    "de": "Am unteren Bildschirmrand steuert der Spieler ein Raumschiff nach links und rechts und schießt auf fliegende Wesen, die in Gruppen von oben herabkommen und Geschosse abwerfen. Jeder Abschuss bringt 20 Punkte. Eine Anzeige zählt die zurückgelegte Strecke in Kilometern mit.\n\nKassette für den VC20 ohne Speichererweiterung. Gesteuert wird mit den Tasten J (links), K (rechts) und A (Feuer), S startet das Spiel.",
+    "en": "At the bottom of the screen the player moves a spaceship left and right and shoots at flying creatures that descend in groups and drop missiles. Each one hit is worth 20 points. A counter shows the distance travelled in kilometres.\n\nCassette for the unexpanded VIC-20. Played with the keys J (left), K (right) and A (fire); S starts the game."
+  },
+  "images": {
+    "ss": "images/ba/bad80ce925fddac21dd53f5016e2b52e8c9b6f67.png",
+    "sstitle": "images/a4/a447dafd713d212790a2a918859f3811d1f4a10b.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

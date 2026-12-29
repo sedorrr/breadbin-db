@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "48900f4217de579cdc9fdc96a36af36e70589373",
+  "md5": "75fa775b07986fa50a94aff2f689b2b5",
+  "crc32": "b0c7fa77",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Superscore 8k.d64"
+  ],
+  "title": "Superscore",
+  "year": "2026",
+  "publisher": "booyaa",
+  "developer": "booyaa",
+  "genres": [
+    "Sport",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Nachbau der britischen Spielkonsole „Videomaster Superscore“ von 1976 mit ihren Ballspielen nach Art von „Pong“. Auf einer Schalttafel wählt der Spieler das Spiel, die Größe der Schläger, Tempo und Winkel des Balls, den Aufschlag, Ton und Farbe sowie den Gegner: der Rechner oder ein zweiter Spieler.\n\nDiskette für den VC20 mit 8-KByte-Erweiterung, gesteuert mit Joystick und Tastatur. F7 führt zurück zur Schalttafel.",
+  "texts": {
+    "de": "Ein Nachbau der britischen Spielkonsole „Videomaster Superscore“ von 1976 mit ihren Ballspielen nach Art von „Pong“. Auf einer Schalttafel wählt der Spieler das Spiel, die Größe der Schläger, Tempo und Winkel des Balls, den Aufschlag, Ton und Farbe sowie den Gegner: der Rechner oder ein zweiter Spieler.\n\nDiskette für den VC20 mit 8-KByte-Erweiterung, gesteuert mit Joystick und Tastatur. F7 führt zurück zur Schalttafel.",
+    "en": "A recreation of the British games console “Videomaster Superscore” from 1976 with its ball games in the style of “Pong”. On a control panel the player selects the game, the bat size, the ball's speed and angles, the serve, sound and colour, and the opponent: the computer or a second player.\n\nDisk for the VIC-20 with 8 KB expansion, played with joystick and keyboard. F7 returns to the panel."
+  },
+  "images": {
+    "ss": "images/e8/e84563bb1831968828552a14e190ee35abcc6f0e.png",
+    "sstitle": "images/ab/ab13262f5a62de06b3d08b934350fee1b6abd47c.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

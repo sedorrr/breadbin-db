@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "a3a68647ce6d8a7be0aed2efb284fabb1bf21a9c",
+  "md5": "2e31b8ef9796c0ad066e4d98f77b17ab",
+  "crc32": "da3972e1",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Star Trek - S.O.S. (1983)(Sega)(NTSC-PAL)[a][A000].crt"
+  ],
+  "title": "Star Trek: Strategic Operations Simulator",
+  "year": "1983",
+  "publisher": "Sega",
+  "developer": "Eric J. Popejoy",
+  "genres": [
+    "Shooter",
+    "Simulation"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler steuert die Enterprise und schützt Sternenbasen vor klingonischen Schiffen. Der geteilte Bildschirm zeigt das Geschehen auf einem Scanner von oben und aus der Sicht des Schiffs. Andocken an einer Basis füllt Schilde, Photonentorpedos und Warp-Energie auf. In besonderen Runden legt die Sonde Nomad Minen.\n\n8-KB-Modul, läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten; ein Joystick ist nötig. Umsetzung des Sega-Automaten mit Vektorgrafik.\n\nCode: Eric J. Popejoy",
+  "texts": {
+    "de": "Der Spieler steuert die Enterprise und schützt Sternenbasen vor klingonischen Schiffen. Der geteilte Bildschirm zeigt das Geschehen auf einem Scanner von oben und aus der Sicht des Schiffs. Andocken an einer Basis füllt Schilde, Photonentorpedos und Warp-Energie auf. In besonderen Runden legt die Sonde Nomad Minen.\n\n8-KB-Modul, läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten; ein Joystick ist nötig. Umsetzung des Sega-Automaten mit Vektorgrafik.\n\nCode: Eric J. Popejoy",
+    "en": "The player commands the Enterprise and protects starbases from Klingon ships. The split screen shows the action on an overhead scanner and from the ship's point of view. Docking with a base replenishes shields, photon torpedoes and warp power. In special rounds the Nomad probe lays mines.\n\n8 KB cartridge that runs without a memory expansion on PAL and NTSC machines; a joystick is required. Conversion of Sega's vector-graphics arcade game.\n\nCode: Eric J. Popejoy"
+  },
+  "images": {
+    "ss": "images/2d/2db8a4f3cb7d0e6bbdd3d6ac0c79e9bed3d98ba2.png",
+    "sstitle": "images/1a/1a28fa162118faa57696c239143e4ea8600eb578.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

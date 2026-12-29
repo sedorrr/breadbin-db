@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2588216e6fe9e2811b5c5d27e17508ce7bbba982",
+  "md5": "f0a47483d640cccf1464142248cd7cf6",
+  "crc32": "bdc15762",
+  "size": 2994,
+  "format": "PRG",
+  "files": [
+    "Omnitron (1983)(Atlantic)[multipart].prg"
+  ],
+  "title": "Omnitron",
+  "year": "1983",
+  "publisher": "Atlantic Software",
+  "developer": "Jim Parker",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Im Jahr 2052 wollen die Omnitron-Roboter, von Menschen geschaffen und unzerstörbar, die Welt beherrschen. Als Raumkrieger sammelt der Spieler die Energiekristalle ein, aus denen sie ihre Kraft ziehen, bevor die Drohnen sie erreichen. Unbewegliche Roboter mit Sprengladung und Energiebarrieren versperren den Weg, und wer zu lange an einem Ort bleibt, wird von einem Wächter gejagt.\n\nVC20 ohne Speichererweiterung, Kassette oder Diskette. Gesteuert wird mit dem Joystick oder den Tasten I, J, K und M; Feuerknopf bzw. Leertaste lösen den Hypersprung aus, der den Krieger an eine zufällige, womöglich tödliche Stelle versetzt. Eine englische Anleitung ist eingebaut.\n\nCode: Jim Parker",
+  "texts": {
+    "de": "Im Jahr 2052 wollen die Omnitron-Roboter, von Menschen geschaffen und unzerstörbar, die Welt beherrschen. Als Raumkrieger sammelt der Spieler die Energiekristalle ein, aus denen sie ihre Kraft ziehen, bevor die Drohnen sie erreichen. Unbewegliche Roboter mit Sprengladung und Energiebarrieren versperren den Weg, und wer zu lange an einem Ort bleibt, wird von einem Wächter gejagt.\n\nVC20 ohne Speichererweiterung, Kassette oder Diskette. Gesteuert wird mit dem Joystick oder den Tasten I, J, K und M; Feuerknopf bzw. Leertaste lösen den Hypersprung aus, der den Krieger an eine zufällige, womöglich tödliche Stelle versetzt. Eine englische Anleitung ist eingebaut.\n\nCode: Jim Parker",
+    "en": "In the year 2052 the Omnitron robots, man-made and indestructible, are trying to rule the world. As a space warrior the player collects the energy crystals that power them before the drones reach them. Immobile robots carrying explosives and energy barriers block the way, and anyone who stays in one place too long is hunted by a sentinel.\n\nRuns on the unexpanded VIC-20, from cassette or disk. Played with a joystick or the I, J, K and M keys; fire button or space bar trigger a hyperwarp that moves the warrior to a random and possibly deadly spot. Instructions in English are built in.\n\nCode: Jim Parker"
+  },
+  "images": {
+    "ss": "images/b8/b8db99d267465585fca0ad197ca8ce9738d06562.png",
+    "sstitle": "images/58/58fa0235d6802d6438249af6952b0ccb9686858c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

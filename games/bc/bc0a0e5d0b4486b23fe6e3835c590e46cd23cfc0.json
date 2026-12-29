@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "bc0a0e5d0b4486b23fe6e3835c590e46cd23cfc0",
+  "md5": "fe0d1ec567405fbcd4462aea52b31c6d",
+  "crc32": "8952e365",
+  "size": 1109871,
+  "format": "TAP",
+  "files": [
+    "Andes Attack (1982)(Llamasoft)[8k].tap"
+  ],
+  "title": "Andes Attack",
+  "year": "1982",
+  "publisher": "Llamasoft",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Raumschiff fliegt über eine seitlich scrollende Berglandschaft und beschützt Lamas vor Außerirdischen, die sie entführen wollen. Das Spiel folgt dem Automaten „Defender“, nur stehen am Boden Lamas statt Menschen. Bomben und rote Minen muss man meiden; Smartbomben räumen in Notlagen auf. Nach jeder Welle gibt es einen Bonus.\n\nBenötigt 8 KByte Speichererweiterung und erschien in Europa auf Kassette für PAL-Geräte. Gesteuert wird mit dem Joystick, F1 ändert die Schwierigkeitsstufe, F8 zündet eine Smartbombe. In Nordamerika brachte HES das Spiel unter dem Titel „Aggressor“ als Steckmodul heraus.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Ein Raumschiff fliegt über eine seitlich scrollende Berglandschaft und beschützt Lamas vor Außerirdischen, die sie entführen wollen. Das Spiel folgt dem Automaten „Defender“, nur stehen am Boden Lamas statt Menschen. Bomben und rote Minen muss man meiden; Smartbomben räumen in Notlagen auf. Nach jeder Welle gibt es einen Bonus.\n\nBenötigt 8 KByte Speichererweiterung und erschien in Europa auf Kassette für PAL-Geräte. Gesteuert wird mit dem Joystick, F1 ändert die Schwierigkeitsstufe, F8 zündet eine Smartbombe. In Nordamerika brachte HES das Spiel unter dem Titel „Aggressor“ als Steckmodul heraus.\n\nCode: Jeff Minter",
+    "en": "A spaceship flies across a sideways-scrolling mountain landscape and protects llamas from aliens trying to abduct them. The game follows the arcade machine “Defender”, with llamas on the ground instead of people. Bombs and red mines have to be avoided, while smart bombs help out in an emergency. Each wave ends with a bonus.\n\nNeeds an 8 KB memory expansion and was released on cassette for PAL machines in Europe. Played with a joystick; F1 changes the skill level and F8 sets off a smart bomb. In North America HES released the game on cartridge under the title “Aggressor”.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/b9/b98677c5c8e9b17ed75d662363cc1b37d96308c7.png",
+    "sstitle": "images/0b/0b9d9507115b8800f31d0e455be6f1ea49e600d8.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d5698eb9d1c502ae178561aaf08297c5d7488000",
+  "md5": "1665749ab3238d803c4e42651e528ffb",
+  "crc32": "a8c11771",
+  "size": 2842,
+  "format": "PRG",
+  "files": [
+    "Kiddie Checkers (1981)(UMI).prg"
+  ],
+  "title": "Kiddie Checkers",
+  "year": "1981",
+  "publisher": "United Microware Industries (UMI)",
+  "developer": "Frank La Franco",
+  "genres": [
+    "Brettspiele"
+  ],
+  "players": "1",
+  "synopsis": "Dame auf einem Brett mit acht mal acht Feldern gegen den Computer. Der VC20 spielt die schwarzen Steine und eröffnet die Partie, der Spieler führt die roten. Mehrfachsprünge sind möglich, und wer die gegnerische Grundreihe erreicht, bekommt eine Dame.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Züge werden über die Tastatur als Feldpaar eingegeben, zum Beispiel B2/C3; die Spalten heißen A bis H, die Reihen 0 bis 7.",
+  "texts": {
+    "de": "Dame auf einem Brett mit acht mal acht Feldern gegen den Computer. Der VC20 spielt die schwarzen Steine und eröffnet die Partie, der Spieler führt die roten. Mehrfachsprünge sind möglich, und wer die gegnerische Grundreihe erreicht, bekommt eine Dame.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Züge werden über die Tastatur als Feldpaar eingegeben, zum Beispiel B2/C3; die Spalten heißen A bis H, die Reihen 0 bis 7.",
+    "en": "Checkers on an eight-by-eight board against the computer. The VIC-20 plays the black pieces and opens the game, the player has the red ones. Multiple jumps are possible, and a piece that reaches the opponent’s back row becomes a king.\n\nWritten in BASIC for the unexpanded VIC-20. Moves are typed in as a pair of squares, for example B2/C3; the columns are called A to H and the rows 0 to 7."
+  },
+  "images": {
+    "ss": "images/c3/c3f98f2deae75427c379da4e8826f89baa054471.png",
+    "sstitle": "images/a6/a6c91d2c875bcacfd840ccc2eef345a98ed3016f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

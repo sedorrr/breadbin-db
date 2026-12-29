@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "67c3541035f55ac0575def1c4662b5e4c65c7f6a",
+  "md5": "e8c5a07e96e00262bc6d7c6690f6e169",
+  "crc32": "e2d8cdea",
+  "size": 3022,
+  "format": "PRG",
+  "files": [
+    "Block Buster (1984)(Romik).prg"
+  ],
+  "title": "Block Buster",
+  "year": "1984",
+  "publisher": "Romik Software",
+  "developer": "David Angier, Andrew Baillie",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem fremden Eisplaneten sitzt der Spieler mit seinem Geländefahrzeug in einem Labyrinth aus Eisblöcken fest. Aus schmelzenden Blöcken kommen Eismonster frei, die man erledigt, indem man Blöcke in sie hineinschiebt. Nebenbei muss Diamanterz gesucht werden, der einzige Treibstoff.\n\nDas Spiel läuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette. F1 startet, F3 wählt die Spielstufe. In den USA und Kanada wurde es von Laing Marketing unter dem Titel „Blockbuster“ vertrieben.\n\nCode: David Angier, Andrew Baillie",
+  "texts": {
+    "de": "Auf einem fremden Eisplaneten sitzt der Spieler mit seinem Geländefahrzeug in einem Labyrinth aus Eisblöcken fest. Aus schmelzenden Blöcken kommen Eismonster frei, die man erledigt, indem man Blöcke in sie hineinschiebt. Nebenbei muss Diamanterz gesucht werden, der einzige Treibstoff.\n\nDas Spiel läuft auf dem VC20 ohne Speichererweiterung und erschien auf Kassette. F1 startet, F3 wählt die Spielstufe. In den USA und Kanada wurde es von Laing Marketing unter dem Titel „Blockbuster“ vertrieben.\n\nCode: David Angier, Andrew Baillie",
+    "en": "On an alien ice planet the player is stuck with an all-terrain vehicle in a labyrinth of ice blocks. Melting blocks set ice monsters free, which are dealt with by shoving blocks into them. Along the way diamond ore has to be found, the only source of fuel.\n\nThe game runs on the unexpanded VIC-20 and was released on cassette. F1 starts, F3 selects the level. In the USA and Canada it was distributed by Laing Marketing as “Blockbuster”.\n\nCode: David Angier, Andrew Baillie"
+  },
+  "images": {
+    "ss": "images/56/5613d530c971ed20400afa17396863bfb7e6ecba.png",
+    "sstitle": "images/7d/7d99a56a14925cdb32b1c5a17b7150785838d1ae.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

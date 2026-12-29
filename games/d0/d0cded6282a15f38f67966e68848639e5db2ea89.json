@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d0cded6282a15f38f67966e68848639e5db2ea89",
+  "md5": "4b95fd7c46cc9966291b8b1574635b31",
+  "crc32": "10f04491",
+  "size": 282907,
+  "format": "TAP",
+  "files": [
+    "Blockade (1982)(Audiogenic).tap"
+  ],
+  "title": "Blockade",
+  "year": "1982",
+  "publisher": "Audiogenic",
+  "genres": [
+    "Brettspiele",
+    "Denkspiel"
+  ],
+  "players": "1",
+  "synopsis": "Ein Fünf-in-eine-Reihe-Spiel gegen den Computer. Beide Seiten besetzen abwechselnd Felder auf einem Brett mit 10 × 10 Feldern. Wer zuerst fünf eigene Steine waagerecht, senkrecht oder diagonal nebeneinander hat, gewinnt; blockieren sich beide Seiten, endet die Partie unentschieden. Wer beginnt, entscheidet der Zufall.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, mit sechs Spielstärken. Das Feld wählt man mit den Cursortasten und der Leertaste oder mit dem Joystick und Feuer. Texte englisch.",
+  "texts": {
+    "de": "Ein Fünf-in-eine-Reihe-Spiel gegen den Computer. Beide Seiten besetzen abwechselnd Felder auf einem Brett mit 10 × 10 Feldern. Wer zuerst fünf eigene Steine waagerecht, senkrecht oder diagonal nebeneinander hat, gewinnt; blockieren sich beide Seiten, endet die Partie unentschieden. Wer beginnt, entscheidet der Zufall.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, mit sechs Spielstärken. Das Feld wählt man mit den Cursortasten und der Leertaste oder mit dem Joystick und Feuer. Texte englisch.",
+    "en": "A five-in-a-row game against the computer. Both sides take turns occupying squares on a 10 × 10 board. The first to line up five of their own pieces horizontally, vertically or diagonally wins; if both sides block each other, the game ends in a draw. Chance decides who goes first.\n\nCassette game for the unexpanded VIC-20 with six skill levels. Squares are chosen with the cursor keys and the space bar, or with the joystick and fire button. Texts in English."
+  },
+  "images": {
+    "ss": "images/9f/9f9787813e0666899826a9df0ec2fa8b7a8e5550.png",
+    "sstitle": "images/c7/c76b8401832b4ab6b952654953a5b0fd2abe3d17.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

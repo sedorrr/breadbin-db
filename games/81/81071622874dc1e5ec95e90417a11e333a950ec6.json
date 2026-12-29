@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "81071622874dc1e5ec95e90417a11e333a950ec6",
+  "md5": "dd5055e6d06a1c445fc092f1de639d69",
+  "crc32": "578ac25c",
+  "size": 434276,
+  "format": "TAP",
+  "files": [
+    "White Line Warrior (1984)(Argus Press)[16k].tap"
+  ],
+  "title": "White Line Warrior",
+  "year": "1984",
+  "publisher": "Argus Press Software",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Eine imperiale Flotte will die Erde über ihren subatomaren Kern zerstören, und nur die White Line Warriors können sie aufhalten. Der Spieler übt in seinem Kampfgleiter, der ständig eine Spur hinter sich herzieht: Gefordert sind 40 Richtungswechsel, ohne die eigene Spur oder den Spielfeldrand zu berühren. Am Ende gibt es eine Punktzahl mit Bewertung.\n\nVC20 mit 16 KByte Speichererweiterung, Kassette. Gesteuert wird mit den Tasten Z (links), X (rechts), ; (hoch) und / (runter). Das Spiel stammt aus dem Kassettenmagazin VICtape Computing.",
+  "texts": {
+    "de": "Eine imperiale Flotte will die Erde über ihren subatomaren Kern zerstören, und nur die White Line Warriors können sie aufhalten. Der Spieler übt in seinem Kampfgleiter, der ständig eine Spur hinter sich herzieht: Gefordert sind 40 Richtungswechsel, ohne die eigene Spur oder den Spielfeldrand zu berühren. Am Ende gibt es eine Punktzahl mit Bewertung.\n\nVC20 mit 16 KByte Speichererweiterung, Kassette. Gesteuert wird mit den Tasten Z (links), X (rechts), ; (hoch) und / (runter). Das Spiel stammt aus dem Kassettenmagazin VICtape Computing.",
+    "en": "An Imperial fleet intends to destroy the Earth through its sub-atomic core, and only the White Line Warriors can stop it. The player trains in a fighting chariot that constantly draws a trail behind it: the task is to make 40 turns without hitting that trail or the edge of the playing field. A score with a rating follows.\n\nVIC-20 with a 16 KB memory expansion, on cassette. Controls are the keys Z (left), X (right), ; (up) and / (down). The game comes from the cassette magazine VICtape Computing."
+  },
+  "images": {
+    "ss": "images/35/35d1c708bda99f648645a8da3f73b3f61b403f68.png",
+    "sstitle": "images/2a/2a2a2680f13899102306810c544fbb294eab32e7.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

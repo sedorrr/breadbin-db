@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "558796ff8daffe859e11247f4faf9de7f2700358",
+  "md5": "b4b7ac0407113b8b94780bfaae323c0e",
+  "crc32": "3edddd87",
+  "size": 4098,
+  "format": "CRT",
+  "files": [
+    "Black Hole (1982)(Creative)(NTSC)[A000].crt"
+  ],
+  "title": "Black Hole",
+  "year": "1982",
+  "publisher": "Creative Software",
+  "developer": "Tom Griner",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Raumschiff treibt am Rand eines schwarzen Lochs, das es unaufhörlich zur Bildmitte zieht. Man dreht das Schiff, gibt Schub, um der Anziehung zu entkommen, und zerschießt dabei das herumfliegende Weltraumgestein. Wer getroffen wird oder ins Loch stürzt, verliert ein Schiff. Das erste Ersatzschiff gibt es bei 100 Punkten, danach alle 200 Punkte eines.\n\nSteckmodul mit 4 KByte Programm, ohne Speichererweiterung, in getrennten Fassungen für PAL und NTSC. Joystick: links und rechts drehen, nach vorn Schub, nach hinten Wende um 180 Grad, Feuer schießt. Über die Tastatur geht es mit D, F, J, Leertaste und K. Im Titelbild erhöht der Feuerknopf den Schwierigkeitsgrad, nach vorn drücken startet; hält man F etwa 30 Sekunden, schaltet das Bild auf Interlace um.\n\nCode: Tom Griner",
+  "texts": {
+    "de": "Ein Raumschiff treibt am Rand eines schwarzen Lochs, das es unaufhörlich zur Bildmitte zieht. Man dreht das Schiff, gibt Schub, um der Anziehung zu entkommen, und zerschießt dabei das herumfliegende Weltraumgestein. Wer getroffen wird oder ins Loch stürzt, verliert ein Schiff. Das erste Ersatzschiff gibt es bei 100 Punkten, danach alle 200 Punkte eines.\n\nSteckmodul mit 4 KByte Programm, ohne Speichererweiterung, in getrennten Fassungen für PAL und NTSC. Joystick: links und rechts drehen, nach vorn Schub, nach hinten Wende um 180 Grad, Feuer schießt. Über die Tastatur geht es mit D, F, J, Leertaste und K. Im Titelbild erhöht der Feuerknopf den Schwierigkeitsgrad, nach vorn drücken startet; hält man F etwa 30 Sekunden, schaltet das Bild auf Interlace um.\n\nCode: Tom Griner",
+    "en": "A spaceship drifts at the edge of a black hole that constantly drags it towards the centre of the screen. The player turns the ship, uses thrust to escape the pull and shoots the space rocks flying around. Being hit or falling into the hole costs a ship. The first extra ship is awarded at 100 points, then another every 200 points.\n\nCartridge with a 4 KB program, no memory expansion needed, in separate versions for PAL and NTSC. Joystick: left and right turn, forward thrusts, back makes a 180-degree turn, and the button fires. On the keyboard, D, F, J, space and K do the same. On the title screen the fire button raises the difficulty and pushing forward starts the game; holding F for about 30 seconds switches the picture to interlace.\n\nCode: Tom Griner"
+  },
+  "images": {
+    "ss": "images/a5/a5d16023074bbe4b65080861effe6fd239a34b99.png",
+    "sstitle": "images/94/94647259410689c7bfe038ffb90cae41d2f8d4b7.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

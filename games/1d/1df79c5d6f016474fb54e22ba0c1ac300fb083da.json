@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "1df79c5d6f016474fb54e22ba0c1ac300fb083da",
+  "md5": "41f0329c475f35c2a910090c1e703ff0",
+  "crc32": "faba62f1",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Pinball Spectacular (1982)(Commodore)(PAL)[Paddles][6000][multipart].crt"
+  ],
+  "title": "Pinball Spectacular",
+  "year": "1982",
+  "publisher": "Commodore",
+  "developer": "HAL Laboratory",
+  "genres": [
+    "Flipper",
+    "Action / Breakout Spiele"
+  ],
+  "players": "1-2",
+  "synopsis": "Mischung aus Flipper und „Breakout“: Statt mit Flipperhebeln wird der Ball mit zwei übereinanderliegenden Schlägern im Spiel gehalten. Er räumt farbige Blöcke ab, dreht Spinner und trifft Geister und Monster. Zwei abgeräumte Reihen gleicher Farbe auf einer Seite erhöhen den Bonus, der bis auf das Dreifache steigen kann. Leuchten alle Buchstaben grün, gibt es einen Extraball.\n\nErschien als 16-KByte-Steckmodul für den VC20 ohne Speichererweiterung, in Fassungen für PAL und NTSC. Zum Spielen wird ein Paddle benötigt, dessen Knopf den Ball ins Spiel bringt. F1 startet ein Spiel für einen, F3 für zwei Spieler; bei 50.000 Punkten gibt es einen weiteren Ball. Auch für den Commodore MAX und den C64 erschienen.",
+  "texts": {
+    "de": "Mischung aus Flipper und „Breakout“: Statt mit Flipperhebeln wird der Ball mit zwei übereinanderliegenden Schlägern im Spiel gehalten. Er räumt farbige Blöcke ab, dreht Spinner und trifft Geister und Monster. Zwei abgeräumte Reihen gleicher Farbe auf einer Seite erhöhen den Bonus, der bis auf das Dreifache steigen kann. Leuchten alle Buchstaben grün, gibt es einen Extraball.\n\nErschien als 16-KByte-Steckmodul für den VC20 ohne Speichererweiterung, in Fassungen für PAL und NTSC. Zum Spielen wird ein Paddle benötigt, dessen Knopf den Ball ins Spiel bringt. F1 startet ein Spiel für einen, F3 für zwei Spieler; bei 50.000 Punkten gibt es einen weiteren Ball. Auch für den Commodore MAX und den C64 erschienen.",
+    "en": "A mixture of pinball and “Breakout”: instead of flippers, two bats arranged one above the other keep the ball in play. It clears coloured blocks, turns spinners and hits ghosts and monsters. Clearing two rows of the same colour on one side raises the bonus, which can be multiplied by up to three. When all the letters are green, an extra ball is awarded.\n\nReleased as a 16 KB cartridge for the unexpanded VIC-20, in versions for PAL and NTSC. A paddle is required; its button serves the ball. F1 starts a one-player game and F3 a two-player game; another ball is awarded at 50,000 points. Also released for the Commodore MAX and the C64."
+  },
+  "images": {
+    "ss": "images/b2/b28616936e2b5f6a719e6e220aa3c4f840ad8445.png",
+    "sstitle": "images/35/356b609c2e59030223862def1b6781c33379c20a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

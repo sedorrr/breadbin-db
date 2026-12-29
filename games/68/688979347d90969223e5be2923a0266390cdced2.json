@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "688979347d90969223e5be2923a0266390cdced2",
+  "md5": "7c0a236041fa1a01723a382b262572ef",
+  "crc32": "6cdac221",
+  "size": 541243,
+  "format": "TAP",
+  "files": [
+    "Minipedes (1984)(Anirog)[16k].tap"
+  ],
+  "title": "Minipedes",
+  "year": "1984",
+  "publisher": "Anirog",
+  "developer": "Tony Horwood",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Schiff im unteren Teil des Bildschirms schießt auf einen Tausendfüßler, der sich von oben herabschlängelt. Pilze versperren den Weg und lassen ihn die Richtung wechseln. Spinnen, Wespen und andere Gegner machen Jagd auf das Schiff, und fast jede Berührung kostet ein Leben.\n\nVC20 mit 16 KByte Speichererweiterung, Kassette. Am Titelbild wählt F1 die Spielerzahl, F3 die Tastatursteuerung und F5 den Übungsmodus; F7 hält das Spiel an.\n\nCode: Tony Horwood",
+  "texts": {
+    "de": "Ein Schiff im unteren Teil des Bildschirms schießt auf einen Tausendfüßler, der sich von oben herabschlängelt. Pilze versperren den Weg und lassen ihn die Richtung wechseln. Spinnen, Wespen und andere Gegner machen Jagd auf das Schiff, und fast jede Berührung kostet ein Leben.\n\nVC20 mit 16 KByte Speichererweiterung, Kassette. Am Titelbild wählt F1 die Spielerzahl, F3 die Tastatursteuerung und F5 den Übungsmodus; F7 hält das Spiel an.\n\nCode: Tony Horwood",
+    "en": "A ship in the lower part of the screen fires at a centipede winding its way down from the top. Mushrooms block the way and make it change direction. Spiders, wasps and other enemies hunt the ship, and almost any contact costs a life.\n\nCassette for the VIC-20 with 16 KB of expansion memory. On the title screen F1 selects the number of players, F3 keyboard control and F5 practice mode; F7 pauses the game.\n\nCode: Tony Horwood"
+  },
+  "images": {
+    "ss": "images/7a/7a21b0fd50aba4f919e8681d1b75293aafcb2634.png",
+    "sstitle": "images/a1/a1f753c3f29c71daa68b38e5147610bd4afc16d6.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

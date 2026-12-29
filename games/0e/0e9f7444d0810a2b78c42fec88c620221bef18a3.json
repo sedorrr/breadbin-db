@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "0e9f7444d0810a2b78c42fec88c620221bef18a3",
+  "md5": "b90e4a012d4226a7a2237565f4db8cd2",
+  "crc32": "0f9d7b0d",
+  "size": 793098,
+  "format": "TAP",
+  "files": [
+    "Quest of Merravid, The (1983)(Martech)[16k].tap"
+  ],
+  "title": "The Quest of Merravid",
+  "year": "1983",
+  "publisher": "Martech",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Als Merravid soll der Spieler im Land Thargon den magischen Feuerstein der Zwerge zurückholen, den ein Drache versteckt hält. Bevor er dem Drachen gegenübertreten kann, muss er eine im Land verstreute Rüstung vollständig zusammentragen. Unterwegs warten Dörfer mit Schenke, Höhlen, Rätsel und Waffen.\n\nReines Textabenteuer in englischer Sprache ohne Grafik, gesteuert über eingetippte Befehle auf der Tastatur. Die VC20-Fassung braucht 16 KByte Speichererweiterung; die Kassette enthält auf der anderen Seite die C64-Fassung. Der Spielstand lässt sich laut Commodore User nicht speichern.",
+  "texts": {
+    "de": "Als Merravid soll der Spieler im Land Thargon den magischen Feuerstein der Zwerge zurückholen, den ein Drache versteckt hält. Bevor er dem Drachen gegenübertreten kann, muss er eine im Land verstreute Rüstung vollständig zusammentragen. Unterwegs warten Dörfer mit Schenke, Höhlen, Rätsel und Waffen.\n\nReines Textabenteuer in englischer Sprache ohne Grafik, gesteuert über eingetippte Befehle auf der Tastatur. Die VC20-Fassung braucht 16 KByte Speichererweiterung; die Kassette enthält auf der anderen Seite die C64-Fassung. Der Spielstand lässt sich laut Commodore User nicht speichern.",
+    "en": "As Merravid, the player has to recover the Dwarves' magical firestone, which a dragon keeps hidden in the land of Thargon. Before facing the dragon, a complete suit of armour scattered across the land must be gathered. Villages with a tavern, caverns, riddles and weapons lie along the way.\n\nA pure text adventure in English without graphics, played by typing commands on the keyboard. The VIC-20 version needs a 16 KB memory expansion; the other side of the cassette holds the C64 version. According to Commodore User, progress cannot be saved."
+  },
+  "images": {
+    "ss": "images/59/596ebf8f927aedbbb67dfe24e7bfc3daf52252ab.png",
+    "sstitle": "images/c0/c01ef00fc78225f416a7caf2642534e9b78940e3.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

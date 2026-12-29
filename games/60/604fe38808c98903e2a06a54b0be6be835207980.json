@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "604fe38808c98903e2a06a54b0be6be835207980",
+  "md5": "fdbc152ccbd01f69b151a27198f12c23",
+  "crc32": "068d8a20",
+  "size": 1928,
+  "format": "PRG",
+  "files": [
+    "New York Blitz (1984)(Mastertronic).prg"
+  ],
+  "title": "New York Blitz",
+  "year": "1984",
+  "publisher": "Mastertronic",
+  "developer": "Simon Taylor",
+  "genres": [
+    "Action",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Flugzeug überfliegt eine Stadt mit Hochhäusern und verliert dabei nach jedem Überflug an Höhe. Mit Bombenabwürfen muss der Spieler die Gebäude abtragen, bevor die Maschine gegen eines von ihnen prallt. Ist alles eingeebnet, kann sie sicher landen; mit jedem Überflug wird sie schneller.\n\nVC20 ohne Speichererweiterung, gespielt mit einer einzigen Taste zum Abwurf (Tastatur oder Joystick). Simon Taylor hatte das Spiel zuerst als „Vic New York“ bei TaySoft selbst veröffentlicht; bei Commodore erschien es als „Blitz“, Mastertronic verkaufte es später als Billigtitel unter diesem Namen. Vorbild ist Ataris Automat „Canyon Bomber“.\n\nCode: Simon Taylor",
+  "texts": {
+    "de": "Ein Flugzeug überfliegt eine Stadt mit Hochhäusern und verliert dabei nach jedem Überflug an Höhe. Mit Bombenabwürfen muss der Spieler die Gebäude abtragen, bevor die Maschine gegen eines von ihnen prallt. Ist alles eingeebnet, kann sie sicher landen; mit jedem Überflug wird sie schneller.\n\nVC20 ohne Speichererweiterung, gespielt mit einer einzigen Taste zum Abwurf (Tastatur oder Joystick). Simon Taylor hatte das Spiel zuerst als „Vic New York“ bei TaySoft selbst veröffentlicht; bei Commodore erschien es als „Blitz“, Mastertronic verkaufte es später als Billigtitel unter diesem Namen. Vorbild ist Ataris Automat „Canyon Bomber“.\n\nCode: Simon Taylor",
+    "en": "A plane flies over a city of tall buildings and loses height after every pass. By dropping bombs the player has to take the buildings down before the plane hits one of them. Once everything is flattened it can land safely; with each pass it gets faster.\n\nRuns on the unexpanded VIC-20 and is played with a single button to drop bombs (keyboard or joystick). Simon Taylor first published the game himself through TaySoft as “Vic New York”; Commodore released it as “Blitz”, and Mastertronic later sold it as a budget title under this name. It is modelled on Atari's arcade game “Canyon Bomber”.\n\nCode: Simon Taylor"
+  },
+  "images": {
+    "ss": "images/72/72343de422d5b5fbd2f911872fd28bf038217f2f.png",
+    "sstitle": "images/56/5657674bf638515357bb8ffc58b5074ea03741f2.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

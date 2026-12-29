@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "3745c97efccd2d418796ec8ef241213ba0b82aa8",
+  "md5": "74b1c6c28fb8422dc4992ea1ec4f1302",
+  "crc32": "7e83dbeb",
+  "size": 16384,
+  "format": "CRT",
+  "files": [
+    "Alphabet Zoo (1982)(HES)(NTSC)[6000].crt"
+  ],
+  "title": "Alphabet Zoo",
+  "year": "1982",
+  "publisher": "Spinnaker",
+  "developer": "Sheldon White",
+  "genres": [
+    "Lernspiel",
+    "Action / Labyrinth"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Labyrinthspiel zum Lernen von Buchstaben. In der Mitte erscheint ein Bild, etwa ein Tier; auf den Gängen verteilt wandern Buchstaben. Vor Ablauf der Zeit läuft die Spielfigur zum Buchstaben, mit dem das englische Wort beginnt. In einem zweiten Spiel geht es ums Buchstabieren ganzer Wörter. Zwei Felder im Labyrinth versetzen die Figur an eine andere Stelle.\n\nModul für den VC20 ohne Speichererweiterung, ausgelegt auf NTSC. Ein Kind spielt allein oder zwei treten gegeneinander an; Spielfiguren, Buchstabengruppe, Schwierigkeitsstufe und Spiel werden im Menü gewählt. Gesteuert wird mit dem Joystick.\n\nKonzept: Dale Disharoon · Code: Sheldon White (VC20)",
+  "texts": {
+    "de": "Ein Labyrinthspiel zum Lernen von Buchstaben. In der Mitte erscheint ein Bild, etwa ein Tier; auf den Gängen verteilt wandern Buchstaben. Vor Ablauf der Zeit läuft die Spielfigur zum Buchstaben, mit dem das englische Wort beginnt. In einem zweiten Spiel geht es ums Buchstabieren ganzer Wörter. Zwei Felder im Labyrinth versetzen die Figur an eine andere Stelle.\n\nModul für den VC20 ohne Speichererweiterung, ausgelegt auf NTSC. Ein Kind spielt allein oder zwei treten gegeneinander an; Spielfiguren, Buchstabengruppe, Schwierigkeitsstufe und Spiel werden im Menü gewählt. Gesteuert wird mit dem Joystick.\n\nKonzept: Dale Disharoon · Code: Sheldon White (VC20)",
+    "en": "A maze game for learning letters. A picture, such as an animal, appears in the middle while letters wander through the passages. Before time runs out, the player's character has to reach the letter with which the word begins. A second game is about spelling whole words. Two spots in the maze move the character to another place.\n\nCartridge for the unexpanded VIC-20, designed for NTSC. One child plays alone or two compete; characters, group of letters, difficulty level and game are chosen in the menu. Controlled with the joystick.\n\nConcept: Dale Disharoon · Code: Sheldon White (VIC-20)"
+  },
+  "images": {
+    "ss": "images/9e/9e9f360482068ca2b970f03cce5ee3c302767dd6.png",
+    "sstitle": "images/5c/5c25cf1e2fc1d72a1cd20c81e8ee8cf5ebb4dc4a.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

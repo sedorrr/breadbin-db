@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9b89d3dfb1a874c69d8bdc1f856991fc6a2959e4",
+  "md5": "179261aae430e49011f5a4116a118519",
+  "crc32": "83d1bd78",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "lb wc v46 disk 1.d64"
+  ],
+  "title": "Leaderboard World Class",
+  "year": "2026",
+  "publisher": "Victragic",
+  "developer": "Victragic",
+  "genres": [
+    "Sport"
+  ],
+  "players": "1-4",
+  "synopsis": "Eine Umsetzung des Golfspiels „World Class Leader Board“ von Access Software (1987) nach der C64-Fassung. Gespielt wird auf 16 Plätzen mit je 18 Löchern. Der Spieler wählt Schläger und Richtung und bestimmt mit zwei Feuerdrücken Kraft und Drall; Wind, Bäume, Wasser und Bunker beeinflussen den Schlag.\n\nFür den VC20 mit 35-KByte-Erweiterung, als zwei Disketten mit je acht Plätzen oder als 1581-Diskette mit allen 16, jeweils für PAL und NTSC. Gesteuert wird mit dem Joystick oder mit frei belegbaren Tasten.",
+  "texts": {
+    "de": "Eine Umsetzung des Golfspiels „World Class Leader Board“ von Access Software (1987) nach der C64-Fassung. Gespielt wird auf 16 Plätzen mit je 18 Löchern. Der Spieler wählt Schläger und Richtung und bestimmt mit zwei Feuerdrücken Kraft und Drall; Wind, Bäume, Wasser und Bunker beeinflussen den Schlag.\n\nFür den VC20 mit 35-KByte-Erweiterung, als zwei Disketten mit je acht Plätzen oder als 1581-Diskette mit allen 16, jeweils für PAL und NTSC. Gesteuert wird mit dem Joystick oder mit frei belegbaren Tasten.",
+    "en": "A conversion of the golf game “World Class Leader Board” by Access Software (1987), based on the C64 version. It is played on 16 courses of 18 holes each. The player chooses club and direction and sets power and snap with two presses of the fire button; wind, trees, water and bunkers affect the shot.\n\nFor the VIC-20 with 35 KB expansion, as two disks with eight courses each or as a 1581 disk with all 16, in PAL and NTSC versions. Played with a joystick or with redefinable keys."
+  },
+  "images": {
+    "ss": "images/3b/3bc8b820cb4f99a8b5823b7b83ca9653879a16f1.png",
+    "sstitle": "images/fd/fd7f5532408229ecfb309161013e3e33f765d80f.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

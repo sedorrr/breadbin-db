@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "cd7627b761eaf7023adde37678d31aa35ad14688",
+  "md5": "6ee04a8279a5240772bd0c7d711d5ae8",
+  "crc32": "ce2b9767",
+  "size": 5019,
+  "format": "PRG",
+  "files": [
+    "Headbangers Heaven (1982)(Llamasoft)[8k].prg"
+  ],
+  "title": "Headbangers Heaven",
+  "year": "1982",
+  "publisher": "Llamasoft",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Geschicklichkeit",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Chico ist Headbanger, liebt Heavy Metal und lebt im „Headbanger Heaven“. Man lenkt ihn durch einen Hagel herabfallender Hämmer und macht ihn reich, indem man Geldsäcke einsammelt.\n\nDas Programm benötigt eine Speichererweiterung mit 8 KByte und ist für PAL-Geräte ausgelegt. Eine Anleitung lässt sich vom Titelbild aus aufrufen. 1983 brachte Llamasoft das Spiel auch für den ZX Spectrum heraus.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Chico ist Headbanger, liebt Heavy Metal und lebt im „Headbanger Heaven“. Man lenkt ihn durch einen Hagel herabfallender Hämmer und macht ihn reich, indem man Geldsäcke einsammelt.\n\nDas Programm benötigt eine Speichererweiterung mit 8 KByte und ist für PAL-Geräte ausgelegt. Eine Anleitung lässt sich vom Titelbild aus aufrufen. 1983 brachte Llamasoft das Spiel auch für den ZX Spectrum heraus.\n\nCode: Jeff Minter",
+    "en": "Chico is a headbanger who loves heavy metal and lives in “Headbanger Heaven”. You guide him through a hail of falling hammers and make him rich by collecting bags of money.\n\nThe program requires an 8 KB memory expansion and is designed for PAL machines. Instructions can be called up from the title screen. In 1983 Llamasoft also brought the game out for the ZX Spectrum.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/35/351d97a3b0c4f6cb559686b0ab6146c57c6224dc.png",
+    "sstitle": "images/29/29a53bf23458062bcb15f692c0d8c23b0dbf26f0.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

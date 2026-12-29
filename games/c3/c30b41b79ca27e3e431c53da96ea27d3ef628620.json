@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c30b41b79ca27e3e431c53da96ea27d3ef628620",
+  "md5": "1384e7bf107967950feaec96c5215f3f",
+  "crc32": "a875d941",
+  "size": 3584,
+  "format": "PRG",
+  "files": [
+    "vicape3k.prg"
+  ],
+  "title": "VicApe3k",
+  "year": "2026",
+  "publisher": "Kweepa (Steve McCrea)",
+  "developer": "Kweepa (Steve McCrea)",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Ein Zimmermann klettert auf einem Trägergerüst einem Affen hinterher, nach dem Vorbild von „Donkey Kong“. In vier Bildern warten rollende Fässer, Feuerbälle, Förderbänder, Aufzüge mit einem hüpfenden Träger und Nieten, die entfernt werden müssen.\n\nFür PAL-VC20 ohne Speichererweiterung; das Programm ist gepackt und nutzt nach dem Start den gesamten Speicher. Gesteuert wird mit dem Joystick oder mit Z und X (laufen), U und J (klettern) und Leertaste (springen).",
+  "texts": {
+    "de": "Ein Zimmermann klettert auf einem Trägergerüst einem Affen hinterher, nach dem Vorbild von „Donkey Kong“. In vier Bildern warten rollende Fässer, Feuerbälle, Förderbänder, Aufzüge mit einem hüpfenden Träger und Nieten, die entfernt werden müssen.\n\nFür PAL-VC20 ohne Speichererweiterung; das Programm ist gepackt und nutzt nach dem Start den gesamten Speicher. Gesteuert wird mit dem Joystick oder mit Z und X (laufen), U und J (klettern) und Leertaste (springen).",
+    "en": "A carpenter climbs after an ape on a scaffold of girders, modelled on “Donkey Kong”. Four screens hold rolling barrels, fireballs, conveyor belts, lifts with a bouncing girder, and rivets that have to be removed.\n\nFor the unexpanded PAL VIC-20; the program is packed and uses all of the memory once it has started. Played with a joystick or with Z and X (run), U and J (climb) and space (jump)."
+  },
+  "images": {
+    "ss": "images/6d/6dee37a43e011b1badff39a43e98a8f4d6fefc12.png",
+    "sstitle": "images/c5/c56ea04c0f538311dcd427ef832e1bda97bf9589.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

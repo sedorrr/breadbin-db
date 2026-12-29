@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "ba24c41b9c568c215c4a59a50bb4b8df21c359a2",
+  "md5": "85809f7f8dc6de7243b5737428c7a1f9",
+  "crc32": "e55ada7e",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Fourth Encounter, The (1983)(Thorn Emi)(NTSC-PAL)[a][A000].crt"
+  ],
+  "title": "The Fourth Encounter",
+  "year": "1983",
+  "publisher": "Thorn EMI",
+  "developer": "J. P. Gibbons",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Mit einem Raumschiff verteidigt man seinen Planeten gegen außerirdische Angreifer. Das Spiel besteht aus vier Phasen: In den ersten drei kommen die Gegner von oben, jeweils mit eigenen Bewegungsmustern und Angriffen, in der vierten greifen sie sowohl waagerecht als auch senkrecht an. Jede Phase lässt sich auch einzeln üben.\n\nErschien als Modul (THC 22005, 8 KByte) für PAL und NTSC ohne Speichererweiterung. Eine Fassung zum Laden nennt im Titelbild Creative Sparks und braucht 8 KByte Erweiterung; 1985 verkaufte das Thorn-EMI-Billiglabel Sparklers das Spiel erneut. Gesteuert wird mit dem Joystick. F1 und F3 starten für einen oder zwei Spieler, F5 wählt eine einzelne Phase, F7 die Schwierigkeitsstufe.\n\nCode: J. P. Gibbons",
+  "texts": {
+    "de": "Mit einem Raumschiff verteidigt man seinen Planeten gegen außerirdische Angreifer. Das Spiel besteht aus vier Phasen: In den ersten drei kommen die Gegner von oben, jeweils mit eigenen Bewegungsmustern und Angriffen, in der vierten greifen sie sowohl waagerecht als auch senkrecht an. Jede Phase lässt sich auch einzeln üben.\n\nErschien als Modul (THC 22005, 8 KByte) für PAL und NTSC ohne Speichererweiterung. Eine Fassung zum Laden nennt im Titelbild Creative Sparks und braucht 8 KByte Erweiterung; 1985 verkaufte das Thorn-EMI-Billiglabel Sparklers das Spiel erneut. Gesteuert wird mit dem Joystick. F1 und F3 starten für einen oder zwei Spieler, F5 wählt eine einzelne Phase, F7 die Schwierigkeitsstufe.\n\nCode: J. P. Gibbons",
+    "en": "The player's spaceship defends a planet against alien attackers. The game consists of four phases: in the first three the enemies come from above, each time with their own movement patterns and attacks, while in the fourth they strike both horizontally and vertically. Each phase can also be practised on its own.\n\nReleased on cartridge (THC 22005, 8 KB) for PAL and NTSC, without a memory expansion. A loadable version names Creative Sparks on its title screen and needs an 8 KB expansion; in 1985 Thorn EMI's budget label Sparklers sold the game again. It is controlled with the joystick. F1 and F3 start a game for one or two players, F5 selects a single phase and F7 the skill level.\n\nCode: J. P. Gibbons"
+  },
+  "images": {
+    "ss": "images/2a/2a9e87489437ce258f8ef105fca049b26175d00f.png",
+    "sstitle": "images/b6/b60193e463658a2f03727c26d26ffde2ba5b8e8e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

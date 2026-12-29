@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "043297fbf8d0126f7c431a8d779e37eb51c4d030",
+  "md5": "e446e25cbbf1ee4b259f82ed7c89af20",
+  "crc32": "c3df401d",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Chopper (1982)(Sumlock).prg"
+  ],
+  "title": "Chopper",
+  "year": "1982",
+  "publisher": "Sumlock",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler fliegt einen Hubschrauber und wirft Bomben auf Fahrzeuge, die unten vorbeifahren, darunter Raketenwerfer, Lastwagen und Panzer. Je nach Ziel gibt es zwischen 50 und 250 Punkte. Aus einer unzerstörbaren Bodenstellung wird zurückgeschossen, und eine schnelle Lenkrakete ist schwer abzuschütteln; zu Beginn stehen fünf Leben zur Verfügung.\n\nVC20 ohne Speichererweiterung, Vertrieb auf Kassette. Geflogen wird mit den Tasten A und D (links, rechts) sowie I und N (hoch, runter), die Leertaste wirft Bomben. Alternativ lässt sich vor dem Start der Joystick wählen.",
+  "texts": {
+    "de": "Der Spieler fliegt einen Hubschrauber und wirft Bomben auf Fahrzeuge, die unten vorbeifahren, darunter Raketenwerfer, Lastwagen und Panzer. Je nach Ziel gibt es zwischen 50 und 250 Punkte. Aus einer unzerstörbaren Bodenstellung wird zurückgeschossen, und eine schnelle Lenkrakete ist schwer abzuschütteln; zu Beginn stehen fünf Leben zur Verfügung.\n\nVC20 ohne Speichererweiterung, Vertrieb auf Kassette. Geflogen wird mit den Tasten A und D (links, rechts) sowie I und N (hoch, runter), die Leertaste wirft Bomben. Alternativ lässt sich vor dem Start der Joystick wählen.",
+    "en": "The player flies a helicopter and drops bombs on vehicles passing below, among them missile launchers, trucks and tanks. Targets are worth between 50 and 250 points. An indestructible underground base fires back, and a fast guided missile is hard to shake off; the player starts with five lives.\n\nFor the unexpanded VIC-20, released on cassette. The keys A and D fly left and right, I and N up and down, and the space bar drops bombs. A joystick can be chosen instead before the game starts."
+  },
+  "images": {
+    "ss": "images/21/2190d20a942a8ab13b5ffb1389549d423c54f7d1.png",
+    "sstitle": "images/b8/b8f377a7e4b3defe08e18f81edfa18d0d518fc24.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

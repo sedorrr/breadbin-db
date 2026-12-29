@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "7b3b96c38a7fc14fd1e1e8781107f7ba5a6cecd2",
+  "md5": "196334382cee562fd6e0d7d44d0843a6",
+  "crc32": "b4592a59",
+  "size": 3253,
+  "format": "PRG",
+  "files": [
+    "Dunjon (2003)(System Four).prg"
+  ],
+  "title": "Dunjon",
+  "year": "2003",
+  "publisher": "Reslain",
+  "developer": "Ghislain de Blois",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Ein kleines Rollenspiel im Stil der Roguelikes. Der Spieler würfelt einen Helden mit sechs Eigenschaften aus und steigt in zufällig angelegte Verliese hinab, deren Räume einzeln von oben gezeigt werden. Dort warten 20 Gegnerarten vom Gnoll bis zum Drachen; Siege bringen Erfahrung, Gold, Tränke und bessere Ausrüstung. Im Gasthaus an der Oberfläche wird Gold in Erfahrung umgesetzt und der Held geheilt. Stirbt er, beginnt alles von vorn.\n\nIn BASIC für den VC20 ohne Speichererweiterung, mit einfacher Zeichengrafik. Gesteuert wird mit der Tastatur: @, /, : und ; bewegen, U und D wechseln die Ebene, A greift an, E weicht aus, P trinkt einen Trank, 1 bis 5 wirken Zauber, S zeigt die Werte.",
+  "texts": {
+    "de": "Ein kleines Rollenspiel im Stil der Roguelikes. Der Spieler würfelt einen Helden mit sechs Eigenschaften aus und steigt in zufällig angelegte Verliese hinab, deren Räume einzeln von oben gezeigt werden. Dort warten 20 Gegnerarten vom Gnoll bis zum Drachen; Siege bringen Erfahrung, Gold, Tränke und bessere Ausrüstung. Im Gasthaus an der Oberfläche wird Gold in Erfahrung umgesetzt und der Held geheilt. Stirbt er, beginnt alles von vorn.\n\nIn BASIC für den VC20 ohne Speichererweiterung, mit einfacher Zeichengrafik. Gesteuert wird mit der Tastatur: @, /, : und ; bewegen, U und D wechseln die Ebene, A greift an, E weicht aus, P trinkt einen Trank, 1 bis 5 wirken Zauber, S zeigt die Werte.",
+    "en": "A small role-playing game in the roguelike vein. The player rolls up a hero with six attributes and descends into randomly generated dungeons whose rooms are shown one at a time from above. Twenty kinds of monster await, from gnoll to dragon; victories yield experience, gold, potions and better equipment. At the inn on the surface gold is turned into experience and the hero is healed. If the hero dies, everything starts afresh.\n\nWritten in BASIC for the unexpanded VIC-20, with simple character graphics. Played from the keyboard: @, /, : and ; move, U and D change level, A attacks, E evades, P drinks a potion, 1 to 5 cast spells and S shows the statistics."
+  },
+  "images": {
+    "ss": "images/7a/7ae9ef33a6158623dd115a48b671ed5940bbad37.png",
+    "sstitle": "images/09/09fd78727b4a4862d5dc6c563ff20422ac2b7e62.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

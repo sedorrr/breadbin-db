@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "663932f7c17bf5d7f279d5e73768faf318dc3946",
+  "md5": "217c46e406ba7b3870c50f1e4953daf1",
+  "crc32": "762b8142",
+  "size": 282554,
+  "format": "TAP",
+  "files": [
+    "Puckman (1982)(Mikrogen)[keyboard].tap"
+  ],
+  "title": "Puckman",
+  "year": "1982",
+  "publisher": "Mikro-Gen",
+  "developer": "D. Bartle",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Ein Labyrinthspiel nach dem Vorbild von Pac-Man: Der Spieler frisst die Punkte in den Gängen und weicht den Geistern aus. In der Nähe der Ecken liegen größere Kraftpillen.\n\nKassette für den VC20 ohne Speichererweiterung. Gesteuert wird über die Tastatur mit I (hoch), Leertaste (runter), J (links) und L (rechts).\n\nCode: D. Bartle",
+  "texts": {
+    "de": "Ein Labyrinthspiel nach dem Vorbild von Pac-Man: Der Spieler frisst die Punkte in den Gängen und weicht den Geistern aus. In der Nähe der Ecken liegen größere Kraftpillen.\n\nKassette für den VC20 ohne Speichererweiterung. Gesteuert wird über die Tastatur mit I (hoch), Leertaste (runter), J (links) und L (rechts).\n\nCode: D. Bartle",
+    "en": "A maze game modelled on Pac-Man: the player eats the dots in the corridors and avoids the ghosts. Larger power pills lie near the corners.\n\nCassette for the unexpanded VIC-20. Played on the keyboard with I (up), the space bar (down), J (left) and L (right).\n\nCode: D. Bartle"
+  },
+  "images": {
+    "ss": "images/da/daa45b265b30109e2631cbe67727276bfd74bcac.png",
+    "sstitle": "images/01/01af626c13421759db7784d3e4722963a420574b.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

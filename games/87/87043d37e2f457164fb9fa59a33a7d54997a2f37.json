@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "87043d37e2f457164fb9fa59a33a7d54997a2f37",
+  "md5": "85fee1bcba7411783302fe0de5eb2f98",
+  "crc32": "3e568ef6",
+  "size": 16384,
+  "format": "CRT",
+  "files": [
+    "Jungle Hunt (1984)(Atarisoft)(NTSC)[6000].crt"
+  ],
+  "title": "Jungle Hunt",
+  "year": "1984",
+  "publisher": "Atarisoft",
+  "genres": [
+    "Geschicklichkeit",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Forscher ist im Dschungel unterwegs, um eine Frau aus der Hand von Kannibalen zu befreien. Wie im Automaten schwingt er sich von Liane zu Liane, durchtaucht einen Fluss voller Krokodile, weicht rollenden Felsbrocken aus und muss zuletzt an den Kannibalen vorbei. Beim Tauchen wird die Luft knapp, und in jedem Abschnitt läuft die Zeit mit.\n\nErschien als Steckmodul (16 KByte, RX8529) für den VC20 ohne Speichererweiterung, NTSC, Steuerung per Joystick. Das Geschehen läuft in einem breiten, niedrigen Ausschnitt, der etwa die halbe Bildhöhe einnimmt. Lizenzierte Umsetzung des Taito-Automaten von 1982.",
+  "texts": {
+    "de": "Ein Forscher ist im Dschungel unterwegs, um eine Frau aus der Hand von Kannibalen zu befreien. Wie im Automaten schwingt er sich von Liane zu Liane, durchtaucht einen Fluss voller Krokodile, weicht rollenden Felsbrocken aus und muss zuletzt an den Kannibalen vorbei. Beim Tauchen wird die Luft knapp, und in jedem Abschnitt läuft die Zeit mit.\n\nErschien als Steckmodul (16 KByte, RX8529) für den VC20 ohne Speichererweiterung, NTSC, Steuerung per Joystick. Das Geschehen läuft in einem breiten, niedrigen Ausschnitt, der etwa die halbe Bildhöhe einnimmt. Lizenzierte Umsetzung des Taito-Automaten von 1982.",
+    "en": "An explorer sets out through the jungle to free a woman from the hands of cannibals. As in the arcade game he swings from vine to vine, dives through a river full of crocodiles, avoids rolling boulders and finally has to get past the cannibals. Air runs short while diving, and a timer runs in every section.\n\nReleased on cartridge (16 KB, RX8529) for the unexpanded VIC-20, NTSC, joystick control. The action takes place in a wide, low window that fills about half the height of the screen. A licensed conversion of Taito's 1982 arcade game."
+  },
+  "images": {
+    "ss": "images/6d/6d2da20078c9f26810d982ead60cbac80b27aba7.png",
+    "sstitle": "images/85/85d079618e94c6d5ebafe369baf26499e0ebe9c4.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

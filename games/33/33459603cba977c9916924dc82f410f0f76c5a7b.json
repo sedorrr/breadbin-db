@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "33459603cba977c9916924dc82f410f0f76c5a7b",
+  "md5": "dc24f33170c50c208655f598cae4034c",
+  "crc32": "1d66e5da",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Tetris+ (2008)(Porcino, Antonino -  Di Battista, Nicola)[3k].d64"
+  ],
+  "title": "Tetris+",
+  "year": "2008",
+  "publisher": "VICtalian Software",
+  "developer": "Nicola Di Battista (NBLA000), Antonino Porcino (Nippur72)",
+  "genres": [
+    "Puzzle / Fallen"
+  ],
+  "players": "1",
+  "synopsis": "Fallende Spielsteine aus vier Kästchen werden gedreht und so abgelegt, dass lückenlose Reihen entstehen und verschwinden. Schon ein abgelegter Stein bringt einen Punkt, eine Reihe fünf, vier Reihen auf einmal 90 Punkte. Zur Wahl stehen die Spielarten „Classic“ und „Arcade“ mit getrennten Bestenlisten.\n\n„Tetris“-Umsetzung aus der Hobbyszene für den VC20 mit 3 KByte Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit den Tasten I, J, K und L oder dem Joystick, die Leertaste lässt den Stein fallen. F1 startet das Spiel, F3 schaltet die Musik, F5 die Spielart um. Vorausgegangen waren ein „Tetris“ von Nippur72 und die darauf aufbauende Fassung „Tetris Deluxe“.\n\nCode: NBLA000, Nippur72 · Musik: Carlsson",
+  "texts": {
+    "de": "Fallende Spielsteine aus vier Kästchen werden gedreht und so abgelegt, dass lückenlose Reihen entstehen und verschwinden. Schon ein abgelegter Stein bringt einen Punkt, eine Reihe fünf, vier Reihen auf einmal 90 Punkte. Zur Wahl stehen die Spielarten „Classic“ und „Arcade“ mit getrennten Bestenlisten.\n\n„Tetris“-Umsetzung aus der Hobbyszene für den VC20 mit 3 KByte Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit den Tasten I, J, K und L oder dem Joystick, die Leertaste lässt den Stein fallen. F1 startet das Spiel, F3 schaltet die Musik, F5 die Spielart um. Vorausgegangen waren ein „Tetris“ von Nippur72 und die darauf aufbauende Fassung „Tetris Deluxe“.\n\nCode: NBLA000, Nippur72 · Musik: Carlsson",
+    "en": "Falling pieces made of four squares are rotated and placed so that complete rows form and disappear. Even a single placed piece scores one point, one row scores five and four rows at once score 90. There are two modes, “Classic” and “Arcade”, each with its own high-score table.\n\nA homebrew version of “Tetris” for the VIC-20 with 3 KB of memory expansion, runs on PAL and NTSC. Controlled with the I, J, K and L keys or a joystick, while the space bar drops the piece. F1 starts the game, F3 toggles the music and F5 changes the mode. It was preceded by a “Tetris” by Nippur72 and “Tetris Deluxe”, which was based on it.\n\nCode: NBLA000, Nippur72 · Music: Carlsson"
+  },
+  "images": {
+    "ss": "images/43/4394d95ce6920f8400ba9edbddeadc7ea2ad39c8.png",
+    "sstitle": "images/04/0488a8ce60a8c53a992739129178e2e9f33c2fa1.png"
+  },
+  "platform": "vc20",
+  "model": "3k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

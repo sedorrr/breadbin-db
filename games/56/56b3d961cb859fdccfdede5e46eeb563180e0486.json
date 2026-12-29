@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "56b3d961cb859fdccfdede5e46eeb563180e0486",
+  "md5": "ce4d3ca45ee5b1cf8f2ee7062a577037",
+  "crc32": "9538b3af",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Polaris (1983)(Tigervision)(NTSC)[a][A000].crt"
+  ],
+  "title": "Polaris",
+  "year": "1983",
+  "publisher": "Tigervision",
+  "developer": "Robert Heitman",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler steuert ein U-Boot und schießt Raketen auf Flugzeuge, die über der Wasseroberfläche kreuzen und Bomben abwerfen. Zugleich muss er Bomben, Wasserbomben und feindlichen U-Booten ausweichen. Sind die Flugzeuge eines Abschnitts abgeschossen, geht es mit der nächsten Stufe weiter.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, NTSC. Gesteuert wird mit dem Joystick. Lizenzierte Umsetzung des Taito-Automaten; Tigervision brachte das Spiel auch für das Atari 2600 heraus. Als Urheber nennt das Titelbild scherzhaft die „Electric Boat Division“ von Tigervision.\n\nCode: Robert Heitman",
+  "texts": {
+    "de": "Der Spieler steuert ein U-Boot und schießt Raketen auf Flugzeuge, die über der Wasseroberfläche kreuzen und Bomben abwerfen. Zugleich muss er Bomben, Wasserbomben und feindlichen U-Booten ausweichen. Sind die Flugzeuge eines Abschnitts abgeschossen, geht es mit der nächsten Stufe weiter.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, NTSC. Gesteuert wird mit dem Joystick. Lizenzierte Umsetzung des Taito-Automaten; Tigervision brachte das Spiel auch für das Atari 2600 heraus. Als Urheber nennt das Titelbild scherzhaft die „Electric Boat Division“ von Tigervision.\n\nCode: Robert Heitman",
+    "en": "The player controls a submarine and fires missiles at planes that cross above the surface and drop bombs. At the same time, bombs, depth charges and enemy submarines have to be avoided. Once the planes of a section have been shot down, the next level follows.\n\nCartridge (8 KB) for the unexpanded VIC-20, NTSC. Played with a joystick. A licensed conversion of the Taito arcade game; Tigervision also released it for the Atari 2600. The title screen jokingly credits Tigervision's “Electric Boat Division”.\n\nCode: Robert Heitman"
+  },
+  "images": {
+    "ss": "images/87/87d16b019a428fa32173b6ab379576aecac2a1ea.png",
+    "sstitle": "images/bf/bf474129c3e02a2cb29a79a7b5d855c9bbeb023d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "50dc77643f3b89cbd18418c74c74c708cff53081",
+  "md5": "03d086ae925ab86f9493dcc3506c8f00",
+  "crc32": "be0e4c97",
+  "size": 24553,
+  "format": "PRG",
+  "files": [
+    "islands-vic20.prg"
+  ],
+  "title": "Islands",
+  "year": "2026",
+  "publisher": "Aleksi Eeben",
+  "developer": "Aleksi Eeben",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Ein Rollenspiel nach Art der Roguelikes. Der Spieler beginnt an seiner Hütte auf einer Insel, kauft Ausrüstung in Läden, fischt, spricht mit Bewohnern und würfelt im Gasthaus. Danach sucht er den Eingang zum Verlies, in dem das Ankh liegt.\n\nFür den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Weitere Fassungen gibt es für C64 und Game Boy.",
+  "texts": {
+    "de": "Ein Rollenspiel nach Art der Roguelikes. Der Spieler beginnt an seiner Hütte auf einer Insel, kauft Ausrüstung in Läden, fischt, spricht mit Bewohnern und würfelt im Gasthaus. Danach sucht er den Eingang zum Verlies, in dem das Ankh liegt.\n\nFür den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Weitere Fassungen gibt es für C64 und Game Boy.",
+    "en": "A role-playing game in the manner of the roguelikes. The player starts at a hut on an island, buys equipment in shops, goes fishing, talks to the inhabitants and plays dice at the inn. Then the search begins for the entrance to the dungeon where the Ankh lies.\n\nFor the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines. There are also versions for the C64 and Game Boy."
+  },
+  "images": {
+    "ss": "images/fe/fe04f9221766a69db62c89047ae29f73e86e1cf1.png",
+    "sstitle": "images/ed/edcc1b47365203d1d2e91c2c20991bb5dd162195.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

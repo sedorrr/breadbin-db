@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "e5b63b8d8267f167eed75ec4307bef801c11182e",
+  "md5": "52b5a8cce1482c935cc1cca3011e5d23",
+  "crc32": "a693e658",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Quackers (1982)(Rabbit)[A000].crt"
+  ],
+  "title": "Quackers",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "developer": "Interesting Software",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Schießbude wie auf dem Jahrmarkt: Enten, Katzen, Gesichter und andere Figuren ziehen in mehreren Reihen über den Bildschirm. Vom unteren Rand aus schießt der Spieler nach oben und räumt sie nach und nach ab. Ein Balken am oberen Rand zeigt die verbleibende Zeit; läuft er ab, bevor alle Ziele getroffen sind, geht eines der Leben verloren.\n\nLäuft auf dem VC20 ohne Speichererweiterung in PAL. Das Spiel gibt es als Kassette und als 8-KByte-Modulabbild. Gesteuert wird mit dem Joystick: links und rechts bewegen, Feuer schießt. 1983 folgte eine Fassung für den ZX Spectrum.",
+  "texts": {
+    "de": "Eine Schießbude wie auf dem Jahrmarkt: Enten, Katzen, Gesichter und andere Figuren ziehen in mehreren Reihen über den Bildschirm. Vom unteren Rand aus schießt der Spieler nach oben und räumt sie nach und nach ab. Ein Balken am oberen Rand zeigt die verbleibende Zeit; läuft er ab, bevor alle Ziele getroffen sind, geht eines der Leben verloren.\n\nLäuft auf dem VC20 ohne Speichererweiterung in PAL. Das Spiel gibt es als Kassette und als 8-KByte-Modulabbild. Gesteuert wird mit dem Joystick: links und rechts bewegen, Feuer schießt. 1983 folgte eine Fassung für den ZX Spectrum.",
+    "en": "A fairground shooting gallery: ducks, cats, faces and other figures move across the screen in several rows. The player fires upwards from the bottom edge and clears them one by one. A bar at the top shows the remaining time; if it runs out before every target has been hit, a life is lost.\n\nRuns on a PAL VIC-20 without memory expansion. The game exists on cassette and as an 8 KB cartridge image. It is controlled with the joystick: left and right to move, fire to shoot. A ZX Spectrum version followed in 1983."
+  },
+  "images": {
+    "ss": "images/8e/8e8232c087ebfd64eaf77dfaa58aa82c33e3a0fb.png",
+    "sstitle": "images/fd/fd55fb9f0eb346fbf6cd1f38502a3d874ad32404.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

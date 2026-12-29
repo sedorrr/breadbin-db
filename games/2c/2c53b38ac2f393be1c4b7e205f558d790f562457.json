@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "2c53b38ac2f393be1c4b7e205f558d790f562457",
+  "md5": "295227143e3d91b0eeeed9a80156a520",
+  "crc32": "1d3b75dd",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Mysterious Island, The (1982)(Mr. Micro)[16k].d64"
+  ],
+  "title": "The Mysterious Island",
+  "year": "1982",
+  "publisher": "Mr. Micro",
+  "developer": "Jim Sheehan",
+  "genres": [
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "Eine Folge von Geschicklichkeits- und Rätselszenen nach Motiven von Jules Verne. Zuerst sinkt der Spieler mit einem Ballon zur Insel, sammelt dabei Energiemodule ein und weicht Vögeln aus. Auf der Insel öffnet er Schatztruhen, die Zahlenreihen und Worträtsel stellen, und sucht mit dem gefundenen Silber in einer Höhle nach vier Hinweisen auf ein Passwort. Fehler führen in dunkle Gänge voller Bienen, dazu kommen angreifende Krebse. Sind die Energiemodule aufgebraucht, ist das Spiel verloren.\n\nFür den VC20 mit 16-KByte-Erweiterung, Texte auf Englisch. Gesteuert wird mit dem Joystick oder den Tasten F1 (hoch), F3 (runter), F5 (links), F7 (rechts) und Leertaste. Der Spielstand lässt sich auf Kassette sichern.\n\nCode: Jim Sheehan",
+  "texts": {
+    "de": "Eine Folge von Geschicklichkeits- und Rätselszenen nach Motiven von Jules Verne. Zuerst sinkt der Spieler mit einem Ballon zur Insel, sammelt dabei Energiemodule ein und weicht Vögeln aus. Auf der Insel öffnet er Schatztruhen, die Zahlenreihen und Worträtsel stellen, und sucht mit dem gefundenen Silber in einer Höhle nach vier Hinweisen auf ein Passwort. Fehler führen in dunkle Gänge voller Bienen, dazu kommen angreifende Krebse. Sind die Energiemodule aufgebraucht, ist das Spiel verloren.\n\nFür den VC20 mit 16-KByte-Erweiterung, Texte auf Englisch. Gesteuert wird mit dem Joystick oder den Tasten F1 (hoch), F3 (runter), F5 (links), F7 (rechts) und Leertaste. Der Spielstand lässt sich auf Kassette sichern.\n\nCode: Jim Sheehan",
+    "en": "A series of action and puzzle scenes based on motifs from Jules Verne. The player first drifts down to the island in a balloon, collecting energy modules and dodging birds. On the island, treasure chests pose number sequences and word riddles, and the silver found pays for searching a cave for four clues to a password. Mistakes lead into dark tunnels full of bees, and crabs attack as well. When the energy modules are used up, the game is lost.\n\nFor the VIC-20 with 16 KB expansion, text in English. Played with a joystick or with F1 (up), F3 (down), F5 (left), F7 (right) and space. The game position can be saved to cassette.\n\nCode: Jim Sheehan"
+  },
+  "images": {
+    "ss": "images/14/14d5f65ccf286fece25cc48896bd8b4b5d2582ca.png",
+    "sstitle": "images/41/412296615ac4e237ca922492546a77b8966418ec.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

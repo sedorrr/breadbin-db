@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "af09b2bae65d444c7282f57920c2e35a624913db",
+  "md5": "bad12cd4211dac4ca1f91619a7a222a2",
+  "crc32": "02d2d56a",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Pakacuda (1983)(Rabbit).prg"
+  ],
+  "title": "Pakacuda",
+  "year": "1983",
+  "publisher": "Rabbit Software",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Pakacuda, ein hungriger Fisch, frisst sich durch ein Labyrinth voller kleiner Fische, während Kraken Jagd auf ihn machen. Frisst er einen der Aale, dreht sich das Blatt, und für kurze Zeit kann er selbst die Kraken fressen. Das Prinzip folgt „Pac-Man“.\n\nFür den VC20 ohne Speichererweiterung. Gesteuert wird nur mit dem Joystick. Unter dem Labyrinth stehen Punktestand, Höchstwert und die Zahl der Fische.",
+  "texts": {
+    "de": "Der Pakacuda, ein hungriger Fisch, frisst sich durch ein Labyrinth voller kleiner Fische, während Kraken Jagd auf ihn machen. Frisst er einen der Aale, dreht sich das Blatt, und für kurze Zeit kann er selbst die Kraken fressen. Das Prinzip folgt „Pac-Man“.\n\nFür den VC20 ohne Speichererweiterung. Gesteuert wird nur mit dem Joystick. Unter dem Labyrinth stehen Punktestand, Höchstwert und die Zahl der Fische.",
+    "en": "The Pakacuda, a hungry fish, eats its way through a maze full of small fish while octopuses hunt it. Eating one of the eels turns the tables, and for a short while it can eat the octopuses itself. The idea follows “Pac-Man”.\n\nFor the unexpanded VIC-20. Played with the joystick only. Below the maze are the score, high score and number of fish."
+  },
+  "images": {
+    "ss": "images/90/90612b373b38f552f6f6263b7914711f3d91a281.png",
+    "sstitle": "images/e8/e8ab7558f7f638caf78e8477114d77c858f35a9c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "d3002cc0098e80eb7b395362bef8c6b5cc8ec737",
+  "md5": "91da205be80fa3e4e9823aa51fbc8a92",
+  "crc32": "e88834e7",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Raid on Fort Knox (1982)(Commodore)(NTSC-PAL)[a][A000].crt"
+  ],
+  "title": "Raid on Fort Knox",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Ein Dieb schleicht durch die labyrinthartigen Gänge von Fort Knox, holt Goldbarren aus den Tresorräumen und bringt sie in sein Versteck. Schwarze Panther bewachen die Gänge und dürfen ihn nicht erwischen. Die ersten Runden verlaufen gemächlich, danach kommen immer mehr Wächter hinzu. Für einen leer geräumten Tresorraum gibt es einen Bonus, der sich nach der Zahl der Wächter richtet.\n\nModul von Commodore (VIC-1913), auch unter dem Namen „Bank Robber“ geführt. Läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Gesteuert wird mit dem Joystick oder den Tasten P, Punkt, L und Semikolon; F1 startet, die Leertaste wählt die Stufe.",
+  "texts": {
+    "de": "Ein Dieb schleicht durch die labyrinthartigen Gänge von Fort Knox, holt Goldbarren aus den Tresorräumen und bringt sie in sein Versteck. Schwarze Panther bewachen die Gänge und dürfen ihn nicht erwischen. Die ersten Runden verlaufen gemächlich, danach kommen immer mehr Wächter hinzu. Für einen leer geräumten Tresorraum gibt es einen Bonus, der sich nach der Zahl der Wächter richtet.\n\nModul von Commodore (VIC-1913), auch unter dem Namen „Bank Robber“ geführt. Läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Gesteuert wird mit dem Joystick oder den Tasten P, Punkt, L und Semikolon; F1 startet, die Leertaste wählt die Stufe.",
+    "en": "A thief sneaks through the maze of corridors in Fort Knox, takes gold bars from the vaults and carries them back to a hideout. Black panthers guard the passages and must not catch him. The first rounds are slow, but more guards join in as the game goes on. Emptying a vault earns a bonus that depends on the number of guards.\n\nA Commodore cartridge (VIC-1913), also listed under the name “Bank Robber”. It runs without a memory expansion on both PAL and NTSC machines. Controls are a joystick or the P, full stop, L and semicolon keys; F1 starts the game and the space bar selects the level."
+  },
+  "images": {
+    "ss": "images/d3/d3c3f2066a3e7a2543bbb3b2ea1d5462527b3db5.png",
+    "sstitle": "images/89/89296367cdeaecde775fb3305fc52fbb34465ca1.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

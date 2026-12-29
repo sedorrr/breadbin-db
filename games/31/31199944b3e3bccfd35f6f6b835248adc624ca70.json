@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "31199944b3e3bccfd35f6f6b835248adc624ca70",
+  "md5": "be58a860f741ef691333783a160ee161",
+  "crc32": "9c66cc84",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Number Nabber & Shape Grabber (1982)(Commodore)(NTSC)[a][A000].crt"
+  ],
+  "title": "Number Nabber & Shape Grabber",
+  "year": "1982",
+  "publisher": "Commodore",
+  "genres": [
+    "Lernspiel",
+    "Sammlung"
+  ],
+  "players": "1",
+  "synopsis": "Zwei Lernspiele auf einem Modul. In „Number Nabber“ steht oben ein Ergebnis; in den Ecken des Spielfelds laufen Ziffern und Rechenzeichen vorbei. Der Spieler steuert einen Greifer durch das Feld und schnappt sich die passenden Teile, bis die Gleichung aufgeht. „Shape Grabber“ überträgt das Prinzip auf das Erkennen von Formen.\n\nModul für den VC20 ohne Speichererweiterung, ausgelegt auf NTSC. Beide Spiele haben vier Schwierigkeitsstufen. Gesteuert wird mit dem Joystick, F1 startet.",
+  "texts": {
+    "de": "Zwei Lernspiele auf einem Modul. In „Number Nabber“ steht oben ein Ergebnis; in den Ecken des Spielfelds laufen Ziffern und Rechenzeichen vorbei. Der Spieler steuert einen Greifer durch das Feld und schnappt sich die passenden Teile, bis die Gleichung aufgeht. „Shape Grabber“ überträgt das Prinzip auf das Erkennen von Formen.\n\nModul für den VC20 ohne Speichererweiterung, ausgelegt auf NTSC. Beide Spiele haben vier Schwierigkeitsstufen. Gesteuert wird mit dem Joystick, F1 startet.",
+    "en": "Two learning games on one cartridge. In “Number Nabber” a result is shown at the top while digits and operators run past in the corners of the playfield. The player steers a grabber through the field and snatches the right pieces until the equation works out. “Shape Grabber” applies the principle to recognising shapes.\n\nCartridge for the unexpanded VIC-20, designed for NTSC. Both games have four difficulty levels. Controlled with the joystick, F1 starts."
+  },
+  "images": {
+    "ss": "images/28/288d3602bbb1410bdd20fbf4f87c4a39172309fb.png",
+    "sstitle": "images/7b/7bf5e9a587b7dcebece8e4d1353df50108e218be.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

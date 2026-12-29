@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f02ccfa0b793e984a0bced6460a7844861d62d8e",
+  "md5": "270ac3cb613af1b5f97d3cd437e17c9e",
+  "crc32": "fff7e3d2",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Fun with Music (1983)(Epyx)(NTSC-PAL)[a][A000].crt"
+  ],
+  "title": "Fun with Music",
+  "year": "1983",
+  "publisher": "Epyx",
+  "developer": "Bob Campbell",
+  "genres": [
+    "Lernspiel",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Musikprogramm mit angeschlossenem Spiel. Im Kompositionsteil setzt man Noten auf ein Notensystem, bestimmt Länge und Tempo und lässt sich die Melodie vorspielen. Im Spielteil ziehen die Noten eines Liedes über den Bildschirm; der Spieler bewegt einen Dirigenten auf und ab, um sie einzusammeln. Wer zu viele auslässt, wird von einem Hund eingeholt.\n\nModul für den VC20 ohne Speichererweiterung, läuft in PAL und NTSC. Eigene Lieder lassen sich auf Kassette oder Diskette speichern. Im Menü wählt 1 das Komponieren und 2 das Spiel.\n\nCode: Bob Campbell",
+  "texts": {
+    "de": "Ein Musikprogramm mit angeschlossenem Spiel. Im Kompositionsteil setzt man Noten auf ein Notensystem, bestimmt Länge und Tempo und lässt sich die Melodie vorspielen. Im Spielteil ziehen die Noten eines Liedes über den Bildschirm; der Spieler bewegt einen Dirigenten auf und ab, um sie einzusammeln. Wer zu viele auslässt, wird von einem Hund eingeholt.\n\nModul für den VC20 ohne Speichererweiterung, läuft in PAL und NTSC. Eigene Lieder lassen sich auf Kassette oder Diskette speichern. Im Menü wählt 1 das Komponieren und 2 das Spiel.\n\nCode: Bob Campbell",
+    "en": "A music program with a game attached. In the composing part notes are placed on a staff, length and tempo are set and the melody is played back. In the game part the notes of a song scroll across the screen; the player moves a conductor up and down to collect them. Anyone who misses too many is caught by a dog.\n\nCartridge for the unexpanded VIC-20, runs on PAL and NTSC machines. Songs can be saved to tape or disk. In the menu, 1 selects composing and 2 the game.\n\nCode: Bob Campbell"
+  },
+  "images": {
+    "ss": "images/8d/8dece5998122b9f4bda9fd985d439e0ba47825ed.png",
+    "sstitle": "images/91/91fcfcd59ac4206db1108067188e782b3961a633.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

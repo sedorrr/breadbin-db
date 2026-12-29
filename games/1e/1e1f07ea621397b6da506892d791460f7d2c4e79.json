@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1e1f07ea621397b6da506892d791460f7d2c4e79",
+  "md5": "bfa35a7a036d7cb577045d4dafa0135b",
+  "crc32": "ec295c7b",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "spelunker.d64"
+  ],
+  "title": "Spelunker",
+  "year": "2026",
+  "publisher": "ComAndi",
+  "developer": "ComAndi",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Höhlenspiels von Tim Martin (Micro Graphic Image, 1983). Ein Forscher steigt über Seile, Leitern, Aufzüge und Loren immer tiefer, sammelt Schlüssel und Schätze und achtet auf seinen Luftvorrat. Schon ein kurzer Sturz kostet ein Leben.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung. D legt Dynamit, die Leertaste vertreibt den Geist, F feuert eine Leuchtkugel ab, RUN/STOP hält das Spiel an. Mit L springt man in einen anderen Level.",
+  "texts": {
+    "de": "Eine Umsetzung des Höhlenspiels von Tim Martin (Micro Graphic Image, 1983). Ein Forscher steigt über Seile, Leitern, Aufzüge und Loren immer tiefer, sammelt Schlüssel und Schätze und achtet auf seinen Luftvorrat. Schon ein kurzer Sturz kostet ein Leben.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung. D legt Dynamit, die Leertaste vertreibt den Geist, F feuert eine Leuchtkugel ab, RUN/STOP hält das Spiel an. Mit L springt man in einen anderen Level.",
+    "en": "A conversion of the cave game by Tim Martin (Micro Graphic Image, 1983). An explorer goes deeper and deeper by ropes, ladders, lifts and mine carts, collects keys and treasure and keeps an eye on the air supply. Even a short fall costs a life.\n\nDisk for the VIC-20 with 35 KB expansion. D places dynamite, space drives off the ghost, F fires a flare and RUN/STOP pauses the game. L jumps to another level."
+  },
+  "images": {
+    "ss": "images/4a/4a1a4bd2b5dc3863270ec1c944a051373a0b83e5.png",
+    "sstitle": "images/79/79b147b9d2ede7b660fdf5993d6b8093b328562c.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

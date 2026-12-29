@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "1b601aa260311c2776ebbdbc1d7be05333686a11",
+  "md5": "8004e73fc08ddaf609d9397325dc4f8e",
+  "crc32": "f65d414d",
+  "size": 4098,
+  "format": "CRT",
+  "files": [
+    "Bug Crusher (1983)(OEM)(NTSC-PAL)[h][A000].crt"
+  ],
+  "title": "Bug Crusher",
+  "year": "1983",
+  "publisher": "O.E.M.",
+  "developer": "Peter Nissley",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "In den Plutonium-Schifffahrtswegen haben sich Käfer eingenistet, die der Spieler mit seinem Schiff zerquetschen muss. Sogenannte Nerds stehlen dabei Treibstoff, außer zwischen den Wänden. Fünf Schiffe stehen zur Verfügung, mit 1.000 Punkten ist das Spiel gewonnen.\n\nSteckmodul (4 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Der Feuerknopf löst einen Hyperraumsprung aus. Als Optionen lassen sich der Hyperraum und die Wände abschalten und das Tempo erhöhen, auch kombiniert.\n\nCode: Peter Nissley",
+  "texts": {
+    "de": "In den Plutonium-Schifffahrtswegen haben sich Käfer eingenistet, die der Spieler mit seinem Schiff zerquetschen muss. Sogenannte Nerds stehlen dabei Treibstoff, außer zwischen den Wänden. Fünf Schiffe stehen zur Verfügung, mit 1.000 Punkten ist das Spiel gewonnen.\n\nSteckmodul (4 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Der Feuerknopf löst einen Hyperraumsprung aus. Als Optionen lassen sich der Hyperraum und die Wände abschalten und das Tempo erhöhen, auch kombiniert.\n\nCode: Peter Nissley",
+    "en": "Bugs have infested the plutonium shipping lanes, and the player has to crush them with a ship. So-called nerds steal fuel along the way, except inside the walls. Five ships are available, and reaching 1,000 points wins the game.\n\n4 KB cartridge for the unexpanded VIC-20, runs on PAL and NTSC. The fire button triggers a hyperspace jump. Options switch off hyperspace or the walls and speed up the game, and they can be combined.\n\nCode: Peter Nissley"
+  },
+  "images": {
+    "ss": "images/e8/e8bfea7e6ebc77f86913dac999d041517d8c2fb3.png",
+    "sstitle": "images/94/9498b7e771b89bb9da7a9ae5c8d9130c00b3497c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

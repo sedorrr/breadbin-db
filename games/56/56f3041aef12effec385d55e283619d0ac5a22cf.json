@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "56f3041aef12effec385d55e283619d0ac5a22cf",
+  "md5": "de8349fb1895b144ccaa2e9521488f2d",
+  "crc32": "50a28608",
+  "size": 4747,
+  "format": "PRG",
+  "files": [
+    "Chariot Race (1983)(Micro Antics)[8K].prg"
+  ],
+  "title": "Chariot Race",
+  "year": "1983",
+  "publisher": "Micro-Antics",
+  "developer": "Paul Hope",
+  "genres": [
+    "Rennen",
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Wagenrennen von oben gesehen: Sinister und Dexter lenken ihre Gespanne zwischen den Mauern der Arena die nach unten rollende Bahn hinauf. Gegner werden gegen die Wand gedrängt oder so geschnitten, dass sie auffahren, und dasselbe versuchen auch die Wagen des Computers. Punkte hängen vom Tempo ab; wer zu langsam fährt, wird mit Feuerbällen beworfen.\n\nErschien auf Kassette für den VC20 ohne Speichererweiterung, PAL; es ist auch eine Programmdatei im Umlauf, die 8 KByte Erweiterung braucht. Gesteuert wird nur über die Tastatur, mit je vier Tasten für links, rechts, schneller und langsamer (Sinister: C, V, Q, A). Beide Wagen starten immer gemeinsam, zu zweit wird gleichzeitig gespielt.\n\nCode: Paul Hope",
+  "texts": {
+    "de": "Wagenrennen von oben gesehen: Sinister und Dexter lenken ihre Gespanne zwischen den Mauern der Arena die nach unten rollende Bahn hinauf. Gegner werden gegen die Wand gedrängt oder so geschnitten, dass sie auffahren, und dasselbe versuchen auch die Wagen des Computers. Punkte hängen vom Tempo ab; wer zu langsam fährt, wird mit Feuerbällen beworfen.\n\nErschien auf Kassette für den VC20 ohne Speichererweiterung, PAL; es ist auch eine Programmdatei im Umlauf, die 8 KByte Erweiterung braucht. Gesteuert wird nur über die Tastatur, mit je vier Tasten für links, rechts, schneller und langsamer (Sinister: C, V, Q, A). Beide Wagen starten immer gemeinsam, zu zweit wird gleichzeitig gespielt.\n\nCode: Paul Hope",
+    "en": "A chariot race seen from above: Sinister and Dexter steer their teams between the arena walls up a track that scrolls down the screen. Opponents are pushed into the wall or cut off so that they run into the player's chariot from behind, and the computer's chariots try the same. Points depend on speed, and anyone who drives too slowly is pelted with fireballs.\n\nReleased on cassette for the unexpanded VIC-20, PAL; a program file that needs an 8 KB expansion is also in circulation. Keyboard control only, with four keys each for left, right, faster and slower (Sinister: C, V, Q, A). Both chariots always start together, and two players race simultaneously.\n\nCode: Paul Hope"
+  },
+  "images": {
+    "ss": "images/9f/9ffe22919b239babcabd56511c6c0c4f28c6d51a.png",
+    "sstitle": "images/56/566d60d5e26d10536e09e678e966f8da66a20b89.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

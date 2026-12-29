@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3c15ce86c4f264c3d2131b651efc8c44e36f83aa",
+  "md5": "017b312d89146cf8b5e68a245d3c514a",
+  "crc32": "b5cc9e24",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "rogue_en.d64"
+  ],
+  "title": "Rogue",
+  "year": "2026",
+  "publisher": "Retrostell",
+  "developer": "Lorenzo Vivarelli",
+  "genres": [
+    "Rollenspiele"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung von Rogue 5.4. In zufällig erzeugten Verliesen kämpft der Spieler rundenweise gegen 26 Arten von Monstern, sammelt Waffen, Rüstungen, Tränke, Schriftrollen und Ringe und sucht das Amulett von Yendor unterhalb der 26. Ebene. Was ein Gegenstand bewirkt, zeigt sich oft erst beim Benutzen; ein gestorbener Held bleibt tot.\n\nDiskette für den VC20 mit 32-KByte-Erweiterung, auf Englisch und Italienisch. Q, W, E, A, D, Z, S und C bewegen und greifen an, I öffnet das Gepäck, F1 speichert und F3 lädt.\n\nCode: Lorenzo Vivarelli",
+  "texts": {
+    "de": "Eine Umsetzung von Rogue 5.4. In zufällig erzeugten Verliesen kämpft der Spieler rundenweise gegen 26 Arten von Monstern, sammelt Waffen, Rüstungen, Tränke, Schriftrollen und Ringe und sucht das Amulett von Yendor unterhalb der 26. Ebene. Was ein Gegenstand bewirkt, zeigt sich oft erst beim Benutzen; ein gestorbener Held bleibt tot.\n\nDiskette für den VC20 mit 32-KByte-Erweiterung, auf Englisch und Italienisch. Q, W, E, A, D, Z, S und C bewegen und greifen an, I öffnet das Gepäck, F1 speichert und F3 lädt.\n\nCode: Lorenzo Vivarelli",
+    "en": "A conversion of Rogue 5.4. In randomly generated dungeons the player fights 26 kinds of monsters turn by turn, collects weapons, armour, potions, scrolls and rings and looks for the Amulet of Yendor below the 26th level. What an item does often shows only when it is used; a dead hero stays dead.\n\nDisk for the VIC-20 with 32 KB expansion, in English and Italian. Q, W, E, A, D, Z, S and C move and attack, I opens the pack, F1 saves and F3 loads.\n\nCode: Lorenzo Vivarelli"
+  },
+  "images": {
+    "ss": "images/82/82f675ed9c87074bd910eb3ae71284be928ee4a4.png",
+    "sstitle": "images/c8/c81f1c4b3eb81fd46738234dc604d963715db567.png"
+  },
+  "platform": "vc20",
+  "model": "32k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

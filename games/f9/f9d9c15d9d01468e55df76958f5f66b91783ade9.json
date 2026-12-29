@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f9d9c15d9d01468e55df76958f5f66b91783ade9",
+  "md5": "41a131ef581af546b28dc669eb0c641a",
+  "crc32": "c9ef6772",
+  "size": 790655,
+  "format": "TAP",
+  "files": [
+    "Villain (1984)(Interceptor)[8k].tap"
+  ],
+  "title": "Villain",
+  "year": "1984",
+  "publisher": "Interceptor Micros",
+  "developer": "Pete Bradley",
+  "genres": [
+    "Action",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Dieb ist auf der Flucht vor dem Polizisten PC Plod. Vor jedem Abschnitt muss er in einem Testlauf unter Zeitvorgabe seine Schnelligkeit beweisen, wofür man den Joystick rasch hin und her bewegt. Danach läuft er durch eine scrollende Landschaft, springt über Hindernisse und sammelt Beute; je länger die Polizei braucht, ihn zu fassen, desto mehr Punkte gibt es. Gezündete Bomben geben ihm einen Adrenalinschub, der das Rütteln erspart.\n\nAuf Kassette für den VC20 mit 8 KByte Speichererweiterung erschienen. Gespielt wird mit dem Joystick, gestartet mit der Leertaste.\n\nCode, Grafik und Ton: Pete Bradley",
+  "texts": {
+    "de": "Ein Dieb ist auf der Flucht vor dem Polizisten PC Plod. Vor jedem Abschnitt muss er in einem Testlauf unter Zeitvorgabe seine Schnelligkeit beweisen, wofür man den Joystick rasch hin und her bewegt. Danach läuft er durch eine scrollende Landschaft, springt über Hindernisse und sammelt Beute; je länger die Polizei braucht, ihn zu fassen, desto mehr Punkte gibt es. Gezündete Bomben geben ihm einen Adrenalinschub, der das Rütteln erspart.\n\nAuf Kassette für den VC20 mit 8 KByte Speichererweiterung erschienen. Gespielt wird mit dem Joystick, gestartet mit der Leertaste.\n\nCode, Grafik und Ton: Pete Bradley",
+    "en": "A thief is on the run from the policeman PC Plod. Before each section he has to prove his speed in a timed test run by moving the joystick rapidly from side to side. He then runs through a scrolling landscape, jumps over obstacles and collects loot; the longer the police take to catch him, the more points are scored. Detonated bombs give him an adrenaline boost that spares the joystick waggling.\n\nReleased on cassette for the VIC-20 with an 8 KB memory expansion. Played with a joystick and started with the space bar.\n\nCode, graphics and sound: Pete Bradley"
+  },
+  "images": {
+    "ss": "images/6d/6dd8f3a500cabc8291608c1c4f8dbf270339c2b3.png",
+    "sstitle": "images/f8/f8a7ef81b47ddac07b18e6fc9f22f77525b6d81c.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

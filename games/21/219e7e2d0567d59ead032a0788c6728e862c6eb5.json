@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "219e7e2d0567d59ead032a0788c6728e862c6eb5",
+  "md5": "6d983dd7a7327c1dba7253328fa0c871",
+  "crc32": "a1b7fdb0",
+  "size": 282058,
+  "format": "TAP",
+  "files": [
+    "Hunchback (1984)(Ocean).tap"
+  ],
+  "title": "Hunchback",
+  "year": "1984",
+  "publisher": "Ocean Software",
+  "developer": "R. W. Tinman",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Quasimodo ist auf der Burgmauer unterwegs, um Esmeralda zu befreien. Bild für Bild geht es von links nach rechts: Er springt über Lücken und Geschosse, weicht Wachen aus und schwingt sich an einem Seil über Gräben. Am Ende jedes Bildes hängt eine Glocke, die den Abschnitt abschließt.\n\nUmsetzung des Automatenspiels von Century Electronics für den VC20, spielbar ohne Speichererweiterung, PAL. Erschienen auf Kassette, auch als Diskettenabbild verbreitet. Gesteuert wird mit Joystick oder Tastatur, wobei < und > laufen und Z springt. Die Bilder wechseln ohne Scrollen, die Figuren bewegen sich zeichenweise.\n\nCode: R. W. Tinman",
+  "texts": {
+    "de": "Quasimodo ist auf der Burgmauer unterwegs, um Esmeralda zu befreien. Bild für Bild geht es von links nach rechts: Er springt über Lücken und Geschosse, weicht Wachen aus und schwingt sich an einem Seil über Gräben. Am Ende jedes Bildes hängt eine Glocke, die den Abschnitt abschließt.\n\nUmsetzung des Automatenspiels von Century Electronics für den VC20, spielbar ohne Speichererweiterung, PAL. Erschienen auf Kassette, auch als Diskettenabbild verbreitet. Gesteuert wird mit Joystick oder Tastatur, wobei < und > laufen und Z springt. Die Bilder wechseln ohne Scrollen, die Figuren bewegen sich zeichenweise.\n\nCode: R. W. Tinman",
+    "en": "Quasimodo makes his way along the castle wall to free Esmeralda. The game runs from left to right, screen by screen: he jumps gaps and projectiles, avoids guards and swings across pits on a rope. A bell at the end of each screen completes the section.\n\nA conversion of the Century Electronics arcade game for the VIC-20, playable without memory expansion, PAL. Released on cassette and also circulating as a disk image. It is controlled by joystick or keyboard, with < and > to walk and Z to jump. Screens change without scrolling, and the characters move in character-sized steps.\n\nCode: R. W. Tinman"
+  },
+  "images": {
+    "ss": "images/51/517c5ddc0e2527776cb1d43773ceaabc0fa7b84b.png",
+    "sstitle": "images/6a/6a5357397afb9a7fdb73bec594e884896f3f36c8.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

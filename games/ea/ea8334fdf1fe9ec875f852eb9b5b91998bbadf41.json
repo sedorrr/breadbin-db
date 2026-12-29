@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "ea8334fdf1fe9ec875f852eb9b5b91998bbadf41",
+  "md5": "98111114616652227b325940aa75587d",
+  "crc32": "b76584a1",
+  "size": 1836098,
+  "format": "TAP",
+  "files": [
+    "Crush, Crumble and Chomp! (1982)(Epyx)[16k].tap"
+  ],
+  "title": "Crush, Crumble and Chomp!",
+  "year": "1982",
+  "publisher": "Epyx",
+  "developer": "Automated Simulations",
+  "genres": [
+    "Strategie",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Hier übernimmt man die Rolle des Filmmonsters: Eines von sechs Ungeheuern, darunter eine Riesenechse, eine Riesenspinne und eine Kampfmaschine, fällt über New York, San Francisco, Washington oder Tokio her. Es zertrampelt Gebäude, frisst Menschen gegen den Hunger und wehrt sich gegen Panzer, Infanterie, Hubschrauber und Wissenschaftler. Fünf Spielziele stehen zur Wahl; gewertet wird, was das Monster bis zu seinem Ende angerichtet hat.\n\nErschien auf Kassette und benötigt 16 KByte Speichererweiterung, läuft mit PAL und NTSC. Zu Beginn wählt man ein schnelles oder langsames Spieltempo. Anders als in den übrigen Fassungen lassen sich auf dem VC20 keine eigenen Monster zusammenstellen, und der sichtbare Kartenausschnitt ist kleiner.\n\nSpielentwurf: Jon Freeman, Jim Connelley",
+  "texts": {
+    "de": "Hier übernimmt man die Rolle des Filmmonsters: Eines von sechs Ungeheuern, darunter eine Riesenechse, eine Riesenspinne und eine Kampfmaschine, fällt über New York, San Francisco, Washington oder Tokio her. Es zertrampelt Gebäude, frisst Menschen gegen den Hunger und wehrt sich gegen Panzer, Infanterie, Hubschrauber und Wissenschaftler. Fünf Spielziele stehen zur Wahl; gewertet wird, was das Monster bis zu seinem Ende angerichtet hat.\n\nErschien auf Kassette und benötigt 16 KByte Speichererweiterung, läuft mit PAL und NTSC. Zu Beginn wählt man ein schnelles oder langsames Spieltempo. Anders als in den übrigen Fassungen lassen sich auf dem VC20 keine eigenen Monster zusammenstellen, und der sichtbare Kartenausschnitt ist kleiner.\n\nSpielentwurf: Jon Freeman, Jim Connelley",
+    "en": "This time the player is the movie monster: one of six creatures, among them a giant lizard, a giant spider and a war machine, descends on New York, San Francisco, Washington or Tokyo. It tramples buildings, eats people to stave off hunger and fights tanks, infantry, helicopters and scientists. There are five objectives to choose from, and the score reflects what the monster has done by the time it meets its end.\n\nReleased on cassette, needs a 16 KB memory expansion and runs on PAL and NTSC. At the start the player picks a fast or slow game speed. Unlike the other versions, the VIC-20 game has no option to build custom monsters, and the visible part of the map is smaller.\n\nGame design: Jon Freeman, Jim Connelley"
+  },
+  "images": {
+    "ss": "images/ba/ba47f9c348671c30d42eb4dbc0e18fbe2bc316d7.png",
+    "sstitle": "images/9c/9c78fa1d1a965a5d49b7bc3c63aaba9325dcf831.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

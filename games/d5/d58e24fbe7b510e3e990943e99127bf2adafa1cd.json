@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d58e24fbe7b510e3e990943e99127bf2adafa1cd",
+  "md5": "d36140cfab0eb1f80c925ca26627c0b5",
+  "crc32": "7968941d",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Alien Hunter (1983)(Abrasco).d64"
+  ],
+  "title": "Alien Hunter",
+  "year": "1983",
+  "publisher": "Abrasco",
+  "developer": "J. Budd",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler räumt mit seinem Raumschiff einen Sektor von feindlichen Drohnen frei und beschießt sie mit Laserblitzen, wobei er sich in alle vier Richtungen bewegt. Zusammenstöße beschädigen die Schilde, drei Treffer beenden das Spiel, ebenso ein leerer Tank mit anfangs 500 Einheiten. Auch vor verirrten Asteroiden muss man sich hüten; gutes Abschneiden bringt neuen Treibstoff, und mit der Zeit legen die Gegner ihre Drohnen immer schneller ab.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick: Vor dem Start wird die Stufe gewählt, Feuer beginnt das Spiel und schießt. Das Programm lädt in zwei Teilen und enthält eine Anleitung.\n\nCode: J. Budd",
+  "texts": {
+    "de": "Der Spieler räumt mit seinem Raumschiff einen Sektor von feindlichen Drohnen frei und beschießt sie mit Laserblitzen, wobei er sich in alle vier Richtungen bewegt. Zusammenstöße beschädigen die Schilde, drei Treffer beenden das Spiel, ebenso ein leerer Tank mit anfangs 500 Einheiten. Auch vor verirrten Asteroiden muss man sich hüten; gutes Abschneiden bringt neuen Treibstoff, und mit der Zeit legen die Gegner ihre Drohnen immer schneller ab.\n\nVC20 ohne Speichererweiterung, Steuerung mit dem Joystick: Vor dem Start wird die Stufe gewählt, Feuer beginnt das Spiel und schießt. Das Programm lädt in zwei Teilen und enthält eine Anleitung.\n\nCode: J. Budd",
+    "en": "The player's ship clears a sector of enemy drones with laser bolts, moving in all four directions. Collisions damage the shields, and the game ends after three hits or when the tank, holding 500 units at the start, runs dry. Stray asteroids are a danger too; scoring well earns more fuel, and as time goes on the enemy lays its drones faster and faster.\n\nRuns on the unexpanded VIC-20, played with a joystick: a level is chosen before the start, and fire begins the game and shoots. The program loads in two parts and includes instructions.\n\nCode: J. Budd"
+  },
+  "images": {
+    "ss": "images/b2/b265c938703dc0776d750ceb753451790d235d5f.png",
+    "sstitle": "images/0c/0cb00ee796491ac41ac375af8d96dce56b817c83.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

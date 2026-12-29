@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c6634409bc4100a406466cf4dc0f2facb02042bd",
+  "md5": "f6c22b34ab2792b0878c7d7bb53d601c",
+  "crc32": "815a4e31",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "china_miner.d64"
+  ],
+  "title": "China Miner",
+  "year": "2026",
+  "publisher": "ComAndi",
+  "developer": "ComAndi",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des C64-Spiels von Ian Gray, das 1984 bei Interceptor erschien. In jedem Bild sammelt der Bergmann Gegenstände ein und weicht dabei Gegnern, Fallen und Abgründen aus; Laufbänder, Leitern und bröckelnde Böden bestimmen den Weg. Diese Fassung hat zuschaltbare Hilfen: unbegrenzte Leben, wählbares Startlevel und Überspringen von Bildern. Statt der Musik lassen sich Geräusche einschalten.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, gesteuert mit dem Joystick.",
+  "texts": {
+    "de": "Eine Umsetzung des C64-Spiels von Ian Gray, das 1984 bei Interceptor erschien. In jedem Bild sammelt der Bergmann Gegenstände ein und weicht dabei Gegnern, Fallen und Abgründen aus; Laufbänder, Leitern und bröckelnde Böden bestimmen den Weg. Diese Fassung hat zuschaltbare Hilfen: unbegrenzte Leben, wählbares Startlevel und Überspringen von Bildern. Statt der Musik lassen sich Geräusche einschalten.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, gesteuert mit dem Joystick.",
+    "en": "A conversion of the C64 game by Ian Gray, published by Interceptor in 1984. On each screen the miner collects objects while avoiding enemies, traps and drops; conveyor belts, ladders and crumbling floors determine the route. This version has optional aids: unlimited lives, a selectable starting level and skipping of screens. Sound effects can be switched on in place of the music.\n\nDisk for the VIC-20 with 35 KB expansion, played with a joystick."
+  },
+  "images": {
+    "ss": "images/b4/b41a08dcf194c8a8112e7572ab34c20a8e570dab.png",
+    "sstitle": "images/6c/6ce850e125a8f5c9ea0cc5446cae9926282e1d5c.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

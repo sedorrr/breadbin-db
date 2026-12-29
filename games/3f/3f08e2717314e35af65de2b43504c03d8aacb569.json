@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "3f08e2717314e35af65de2b43504c03d8aacb569",
+  "md5": "3f47eae053b0ab38a0a5bca9a8049f9b",
+  "crc32": "a93fe664",
+  "size": 397216,
+  "format": "TAP",
+  "files": [
+    "Hoppit (1982)(Commodore).tap"
+  ],
+  "title": "Hoppit",
+  "year": "1982",
+  "publisher": "Commodore",
+  "developer": "D. K. Mattocks",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler will vom unteren zum oberen Bildschirmrand und kommt nur voran, indem er sich mitnehmen lässt: Kommt eine Tram nahe genug vorbei, springt er auf und fährt mit, bis er auf die nächste sichere Insel abspringen kann. Ein Fehlsprung kostet eines von drei Leben. Für jede Überquerung läuft eine Zeitgrenze, und nach jedem geschafften Weg ändert sich die Strecke.\n\nLäuft auf dem VC20 ohne Speichererweiterung und wurde auf Kassette veröffentlicht. Nach der Anleitung wird das eigentliche Spiel nachgeladen. Gesteuert wird mit den Funktionstasten: F1 nach vorn, F3 nach links, F5 nach rechts.\n\nCode: D. K. Mattocks",
+  "texts": {
+    "de": "Der Spieler will vom unteren zum oberen Bildschirmrand und kommt nur voran, indem er sich mitnehmen lässt: Kommt eine Tram nahe genug vorbei, springt er auf und fährt mit, bis er auf die nächste sichere Insel abspringen kann. Ein Fehlsprung kostet eines von drei Leben. Für jede Überquerung läuft eine Zeitgrenze, und nach jedem geschafften Weg ändert sich die Strecke.\n\nLäuft auf dem VC20 ohne Speichererweiterung und wurde auf Kassette veröffentlicht. Nach der Anleitung wird das eigentliche Spiel nachgeladen. Gesteuert wird mit den Funktionstasten: F1 nach vorn, F3 nach links, F5 nach rechts.\n\nCode: D. K. Mattocks",
+    "en": "The player wants to get from the bottom to the top of the screen and can only do so by hitching lifts: when a tram passes close enough, the player hops on and rides along until it is possible to hop off onto the next safe island. A misjudged jump costs one of three lives. Each crossing has a time limit, and the course changes after every successful trip.\n\nRuns on the unexpanded VIC-20 and was released on cassette. The game itself is loaded after the instructions. It is controlled with the function keys: F1 forward, F3 left, F5 right.\n\nCode: D. K. Mattocks"
+  },
+  "images": {
+    "ss": "images/78/78638e90bee1a0aeadb0f38d6acb34c596434fb5.png",
+    "sstitle": "images/28/284cdde4d90e1cac6ac50304677511b90b2e0865.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

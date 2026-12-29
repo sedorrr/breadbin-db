@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "b4083851afdac1e43ccbe06ff3717dc54828ff70",
+  "md5": "70adfdcd4a0a77de8516a65854cbb47e",
+  "crc32": "24467a13",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "scramble v66.d64"
+  ],
+  "title": "Scramble Arcade",
+  "year": "2026",
+  "publisher": "Victragic",
+  "developer": "Victragic",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Umsetzung des Konami-Automaten „Scramble“ von 1981. Das Raumschiff fliegt über bergiges Gelände und durch enge Höhlen, schießt nach vorn und wirft Bomben. Raketen steigen vom Boden auf, und nur zerstörte Tanks füllen den Treibstoff nach. Nach mehreren Abschnitten wartet die gegnerische Basis. Im Startmenü lassen sich Bombenabwurf, Ladeart und 99 Leben einstellen.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick, ein zweiter Feuerknopf wird unterstützt.",
+  "texts": {
+    "de": "Eine Umsetzung des Konami-Automaten „Scramble“ von 1981. Das Raumschiff fliegt über bergiges Gelände und durch enge Höhlen, schießt nach vorn und wirft Bomben. Raketen steigen vom Boden auf, und nur zerstörte Tanks füllen den Treibstoff nach. Nach mehreren Abschnitten wartet die gegnerische Basis. Im Startmenü lassen sich Bombenabwurf, Ladeart und 99 Leben einstellen.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick, ein zweiter Feuerknopf wird unterstützt.",
+    "en": "A conversion of the 1981 Konami arcade game “Scramble”. The spaceship flies over mountainous terrain and through narrow caves, firing forwards and dropping bombs. Rockets rise from the ground, and only destroyed tanks refill the fuel. After several sections the enemy base awaits. The start menu sets the bomb control, the loading method and 99 lives.\n\nDisk for the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines. Played with a joystick; a second fire button is supported."
+  },
+  "images": {
+    "ss": "images/c9/c93449f8fb2f7f407266e31596646dc689383438.png",
+    "sstitle": "images/21/2156bdc45af90a2ab0300454f689aadc6971c8d8.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

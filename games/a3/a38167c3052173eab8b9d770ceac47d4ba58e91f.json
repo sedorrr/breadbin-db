@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "a38167c3052173eab8b9d770ceac47d4ba58e91f",
+  "md5": "cce3bfd6a78fadfff035ffc268de6fa3",
+  "crc32": "31682138",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Crazy Kong (1983)(Interceptor).prg"
+  ],
+  "title": "Crazy Kong",
+  "year": "1983",
+  "publisher": "Interceptor Software",
+  "genres": [
+    "Plattform / Jump 'n' Run"
+  ],
+  "players": "1",
+  "synopsis": "Eine Variante von Donkey Kong: Ein großer Affe steht ganz oben auf einem Gerüst aus Stahlträgern und Leitern. Die Spielfigur muss sich nach oben durchschlagen und dabei den Fässern ausweichen. Zu Beginn hat man drei Leben.\n\nKassettenspiel für den VC20 ohne Speichererweiterung.",
+  "texts": {
+    "de": "Eine Variante von Donkey Kong: Ein großer Affe steht ganz oben auf einem Gerüst aus Stahlträgern und Leitern. Die Spielfigur muss sich nach oben durchschlagen und dabei den Fässern ausweichen. Zu Beginn hat man drei Leben.\n\nKassettenspiel für den VC20 ohne Speichererweiterung.",
+    "en": "A take on Donkey Kong: a large ape stands at the top of a scaffold of steel girders and ladders. The player's character has to work its way up while avoiding the barrels. The game starts with three lives.\n\nCassette game for the unexpanded VIC-20."
+  },
+  "images": {
+    "ss": "images/93/93f3a5f53e13c0a28084677521e08fb61daf7a35.png",
+    "sstitle": "images/0b/0b6a574674a0387f60d946300e053a580ed4bbc7.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

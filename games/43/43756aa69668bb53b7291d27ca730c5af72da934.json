@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "43756aa69668bb53b7291d27ca730c5af72da934",
+  "md5": "0b7403ed3f3dcf4bcf4fed35856e48d0",
+  "crc32": "727ecfcd",
+  "size": 11777,
+  "format": "PRG",
+  "files": [
+    "Critters (1983)(Rabbit)[8k].prg"
+  ],
+  "title": "Critters",
+  "year": "1983",
+  "publisher": "Rabbit Software",
+  "developer": "Syntax Software",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Als Kirschenzüchter im Jahr 1994 verteidigt man die Ernte gegen Geier, die auf fast zwei Meter Größe herangewachsen sind, und schießt sie vom Himmel. Die Vögel stoßen auch auf den Spieler herab; wird er umgeworfen, ist er kurz benommen.\n\nBenötigt eine 8-KByte-Speichererweiterung und einen Joystick. Rabbit veröffentlichte das Spiel in Lizenz von Syntax Software.",
+  "texts": {
+    "de": "Als Kirschenzüchter im Jahr 1994 verteidigt man die Ernte gegen Geier, die auf fast zwei Meter Größe herangewachsen sind, und schießt sie vom Himmel. Die Vögel stoßen auch auf den Spieler herab; wird er umgeworfen, ist er kurz benommen.\n\nBenötigt eine 8-KByte-Speichererweiterung und einen Joystick. Rabbit veröffentlichte das Spiel in Lizenz von Syntax Software.",
+    "en": "As a cherry grower in 1994 the player defends the crop against vultures that have grown to six feet tall, shooting them out of the sky. The birds also swoop down on the player; if knocked over, he is stunned for a moment.\n\nRequires an 8 KB memory expansion and a joystick. Rabbit published the game under licence from Syntax Software."
+  },
+  "images": {
+    "ss": "images/47/47e214b2fdd8caa9c65e625b4d34897b4a79573a.png",
+    "sstitle": "images/e2/e2eca6ee49ae8b78a06b6cfbab1d1f8b3c554d99.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

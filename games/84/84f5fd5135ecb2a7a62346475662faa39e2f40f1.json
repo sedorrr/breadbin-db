@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "84f5fd5135ecb2a7a62346475662faa39e2f40f1",
+  "md5": "1b4cf93b9ca6a8672cd7440459776531",
+  "crc32": "cd06c8a0",
+  "size": 388796,
+  "format": "TAP",
+  "files": [
+    "Compusport Grand Prix (1983)(K-Tel)[8k].tap"
+  ],
+  "title": "Compusport Grand Prix",
+  "year": "1983",
+  "publisher": "K-Tel",
+  "developer": "Henry Behar",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Ein Autorennen mit Blick von hinten auf den Wagen. Die Strecke windet sich nach links und rechts, und wer an den Rand gerät, verliert Zeit. Nach der Ziellinie wird aus der Fahrzeit eine Geschwindigkeit in Meilen pro Stunde errechnet; der beste Wert bleibt stehen.\n\nVC20 mit 8-KByte-Speichererweiterung, Kassette, drei Spielstufen. Gelenkt wird mit den beiden Cursortasten, F1 führt zurück zur Stufenwahl, die Leertaste beginnt ein neues Rennen.\n\nCode: Henry Behar",
+  "texts": {
+    "de": "Ein Autorennen mit Blick von hinten auf den Wagen. Die Strecke windet sich nach links und rechts, und wer an den Rand gerät, verliert Zeit. Nach der Ziellinie wird aus der Fahrzeit eine Geschwindigkeit in Meilen pro Stunde errechnet; der beste Wert bleibt stehen.\n\nVC20 mit 8-KByte-Speichererweiterung, Kassette, drei Spielstufen. Gelenkt wird mit den beiden Cursortasten, F1 führt zurück zur Stufenwahl, die Leertaste beginnt ein neues Rennen.\n\nCode: Henry Behar",
+    "en": "A car race seen from behind the car. The course winds left and right, and straying to the edge costs time. After the finish line the time is turned into a speed in miles per hour, and the best figure is kept.\n\nFor the VIC-20 with an 8 KB memory expansion, on cassette, with three levels of play. Steering uses the two cursor keys, F1 returns to the level menu and the space bar starts a new race.\n\nCode: Henry Behar"
+  },
+  "images": {
+    "ss": "images/08/08b0aaba946a933572c6dadfb161826e3886396e.png",
+    "sstitle": "images/5e/5ef748de7ffe12157e0157221231bdead76a341b.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

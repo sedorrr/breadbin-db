@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "9df258b993f5eed2ddc16b0a3dc3595bfc04d0d7",
+  "md5": "b55d134e0d60590c60077afb6a96ad16",
+  "crc32": "db1a494e",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Car Chase (1981)(Commodore).prg"
+  ],
+  "title": "Car Chase",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Andy Finkel",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf einer viereckigen Bahn mit vier Spuren sammelt der Spieler mit seinem Wagen Punkte und später auch Rauten ein. Ein zweites Auto fährt ihm entgegen und wechselt ebenfalls die Spur; ein Zusammenstoß kostet eines der Fahrzeuge. Ist die Bahn abgeräumt, gibt es einen Bonus und die nächste Runde beginnt.\n\nFür den VC20 ohne Speichererweiterung, erschienen auf Kassette im VIC-20-Sechserpack von Commodore. Gesteuert wird über die Tastatur: J wechselt auf eine innere, K auf eine äußere Spur, A beschleunigt, D bremst.\n\nCode: Andy Finkel",
+  "texts": {
+    "de": "Auf einer viereckigen Bahn mit vier Spuren sammelt der Spieler mit seinem Wagen Punkte und später auch Rauten ein. Ein zweites Auto fährt ihm entgegen und wechselt ebenfalls die Spur; ein Zusammenstoß kostet eines der Fahrzeuge. Ist die Bahn abgeräumt, gibt es einen Bonus und die nächste Runde beginnt.\n\nFür den VC20 ohne Speichererweiterung, erschienen auf Kassette im VIC-20-Sechserpack von Commodore. Gesteuert wird über die Tastatur: J wechselt auf eine innere, K auf eine äußere Spur, A beschleunigt, D bremst.\n\nCode: Andy Finkel",
+    "en": "On a square track with four lanes the player's car collects dots and later diamonds. A second car comes the other way and changes lanes too; a collision costs one of the player's cars. Clearing the track earns a bonus and starts the next round.\n\nFor the unexpanded VIC-20, released on cassette as part of Commodore's VIC-20 six pack. Controlled from the keyboard: J moves to an inner lane, K to an outer one, A speeds up, D slows down.\n\nCode: Andy Finkel"
+  },
+  "images": {
+    "ss": "images/fa/fa7f5fbd18879072de97a4d7f365ad3269887f73.png",
+    "sstitle": "images/a8/a8689b8b192df7b5d6966aa03ffce536760fa4ab.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

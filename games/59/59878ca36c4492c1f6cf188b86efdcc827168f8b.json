@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "59878ca36c4492c1f6cf188b86efdcc827168f8b",
+  "md5": "b5b62663d3316512b7df1c868da10731",
+  "crc32": "7bc7ceaa",
+  "size": 3284,
+  "format": "PRG",
+  "files": [
+    "VIC-Men (1982)(Bug-Byte).prg"
+  ],
+  "title": "VIC-Men",
+  "year": "1982",
+  "publisher": "Bug-Byte",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Variante von Pac-Man: Die Spielfigur läuft durch ein Labyrinth und frisst die darin verteilten Punkte, während sie verfolgt wird. In den Ecken liegen vier größere Punkte. Punktestand und Höchststand stehen über dem Spielfeld.\n\nFür den VC20 ohne Speichererweiterung, auf Kassette. Gestartet wird mit F7, gesteuert mit dem Joystick.",
+  "texts": {
+    "de": "Eine Variante von Pac-Man: Die Spielfigur läuft durch ein Labyrinth und frisst die darin verteilten Punkte, während sie verfolgt wird. In den Ecken liegen vier größere Punkte. Punktestand und Höchststand stehen über dem Spielfeld.\n\nFür den VC20 ohne Speichererweiterung, auf Kassette. Gestartet wird mit F7, gesteuert mit dem Joystick.",
+    "en": "A variant of Pac-Man: the character runs through a maze eating the dots spread around it while being chased. Four larger dots sit in the corners. Score and high score are shown above the playfield.\n\nFor the unexpanded VIC-20, on cassette. Started with F7 and played with a joystick."
+  },
+  "images": {
+    "ss": "images/24/248b4b50cf83d051be63cd09a8b98e6ce26336b2.png",
+    "sstitle": "images/34/341874aa4b1211d634526d54e793db5f67a86450.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

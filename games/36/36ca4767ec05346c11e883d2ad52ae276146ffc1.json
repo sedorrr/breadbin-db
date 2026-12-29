@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "36ca4767ec05346c11e883d2ad52ae276146ffc1",
+  "md5": "5b66aa8d66cf8c956f59877c9c4fe654",
+  "crc32": "42fc94c1",
+  "size": 15000,
+  "format": "PRG",
+  "files": [
+    "TBMAZE.prg"
+  ],
+  "title": "Scrolls",
+  "year": "2026",
+  "publisher": "VroomDev",
+  "developer": "Chris Busch",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Eine Sammlung von 14 Labyrinthspielen nach Art von „Gauntlet“ mit Blick von oben. Der Spieler sucht in jedem Level die Schriftrolle, öffnet Türen mit Schlüsseln, von denen er nur einen tragen kann, und wehrt sich mit begrenzter Munition gegen Monster. Jede Datei ist ein eigenes Spiel mit eigenen Karten, darunter „Thief's Treasure“, „PocMan“, „Robot World“, „Jovian Lunacy“ und „King Tut“. Vorlage ist das Spiel des Autors für den Taschenrechner TI-85 von 1996.\n\nProgramme für den VC20 mit 32-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit I, J, L und M, Shift schießt.",
+  "texts": {
+    "de": "Eine Sammlung von 14 Labyrinthspielen nach Art von „Gauntlet“ mit Blick von oben. Der Spieler sucht in jedem Level die Schriftrolle, öffnet Türen mit Schlüsseln, von denen er nur einen tragen kann, und wehrt sich mit begrenzter Munition gegen Monster. Jede Datei ist ein eigenes Spiel mit eigenen Karten, darunter „Thief's Treasure“, „PocMan“, „Robot World“, „Jovian Lunacy“ und „King Tut“. Vorlage ist das Spiel des Autors für den Taschenrechner TI-85 von 1996.\n\nProgramme für den VC20 mit 32-KByte-Erweiterung. Gesteuert wird mit dem Joystick oder mit I, J, L und M, Shift schießt.",
+    "en": "A collection of 14 maze games in the style of “Gauntlet”, seen from above. In each level the player looks for the scroll, opens doors with keys, of which only one can be carried, and fights off monsters with limited ammunition. Each file is a game of its own with its own maps, among them “Thief's Treasure”, “PocMan”, “Robot World”, “Jovian Lunacy” and “King Tut”. It is based on the author's 1996 game for the TI-85 calculator.\n\nPrograms for the VIC-20 with 32 KB expansion. Played with a joystick or with I, J, L and M; Shift fires."
+  },
+  "images": {
+    "ss": "images/ed/ed31cb2a241a74e6c23f0360b4261fa7af831faf.png",
+    "sstitle": "images/52/52b19ed00c00fd4ac387d507b095672de927b9a3.png"
+  },
+  "platform": "vc20",
+  "model": "32k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

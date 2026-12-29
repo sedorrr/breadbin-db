@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ea13629426a2f345d27a6948ac10f97965401c05",
+  "md5": "0cf29c5d8ddb8326ee93df3a935c60f9",
+  "crc32": "17bd3223",
+  "size": 18243,
+  "format": "PRG",
+  "files": [
+    "BuggyRacer.prg"
+  ],
+  "title": "Buggy Racer",
+  "year": "2026",
+  "publisher": "Xerra",
+  "developer": "Tony Brice (Xerra)",
+  "genres": [
+    "Rennen"
+  ],
+  "players": "1",
+  "synopsis": "Ein Rennspiel mit Blick von hinten auf den eigenen Buggy. Die Strecke führt in vier Etappen durch Hügel, Wüste, Kiefernwald und Schnee. Wer den nächsten Kontrollpunkt rechtzeitig erreicht, bekommt neue Fahrzeit; Flaggen am Weg bringen Punkte, über Hindernisse kann der Buggy springen.\n\nProgramm für den VC20 mit 16-KByte-Erweiterung. Mit dem Joystick nach oben wird beschleunigt, nach unten gebremst, Feuer springt; P hält das Spiel an.",
+  "texts": {
+    "de": "Ein Rennspiel mit Blick von hinten auf den eigenen Buggy. Die Strecke führt in vier Etappen durch Hügel, Wüste, Kiefernwald und Schnee. Wer den nächsten Kontrollpunkt rechtzeitig erreicht, bekommt neue Fahrzeit; Flaggen am Weg bringen Punkte, über Hindernisse kann der Buggy springen.\n\nProgramm für den VC20 mit 16-KByte-Erweiterung. Mit dem Joystick nach oben wird beschleunigt, nach unten gebremst, Feuer springt; P hält das Spiel an.",
+    "en": "A racing game seen from behind the player's buggy. The route runs in four stages through hills, desert, pine forest and snow. Reaching the next checkpoint in time gives extra driving time; flags along the way score points, and the buggy can jump over obstacles.\n\nProgram for the VIC-20 with 16 KB expansion. Pushing the joystick up accelerates, down brakes and fire jumps; P pauses the game."
+  },
+  "images": {
+    "ss": "images/7b/7bccfe5a5f21fcf8be7997e1b1484699e8c5caad.png",
+    "sstitle": "images/9b/9bd7f5b76f3e4bd18112d503c5299ca9e8957e11.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

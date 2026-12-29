@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "36fddcf3678721d7f7067cc27eae41dc22c06d18",
+  "md5": "7ad425793f93b40921ff8267b53941a1",
+  "crc32": "ab481944",
+  "size": 329530,
+  "format": "TAP",
+  "files": [
+    "Phantom Attack (1984)(Mastertronic).tap"
+  ],
+  "title": "Phantom Attack",
+  "year": "1984",
+  "publisher": "Mastertronic",
+  "developer": "Mark Srebalius",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Am oberen Bildrand erscheinen Phantome, wachsen zu voller Größe heran und stürzen sich dann auf den Spieler herab. Sie vertragen mehrere Treffer und schießen zum Teil zurück. Mit jeder Welle werden die Angriffsmuster verwickelter; insgesamt gibt es 100 Level.\n\nErschien auf Kassette für den VC20 ohne Speichererweiterung, für PAL. Geladen wird in zwei Teilen: Der erste richtet die Grafikzeichen ein, der zweite enthält das eigentliche Spiel. Die Phantome sind animiert und wechseln laufend die Farbe. Das Spiel gehörte zu den Titeln, mit denen Mastertronic im April 1984 startete.\n\nCode: Mark Srebalius",
+  "texts": {
+    "de": "Am oberen Bildrand erscheinen Phantome, wachsen zu voller Größe heran und stürzen sich dann auf den Spieler herab. Sie vertragen mehrere Treffer und schießen zum Teil zurück. Mit jeder Welle werden die Angriffsmuster verwickelter; insgesamt gibt es 100 Level.\n\nErschien auf Kassette für den VC20 ohne Speichererweiterung, für PAL. Geladen wird in zwei Teilen: Der erste richtet die Grafikzeichen ein, der zweite enthält das eigentliche Spiel. Die Phantome sind animiert und wechseln laufend die Farbe. Das Spiel gehörte zu den Titeln, mit denen Mastertronic im April 1984 startete.\n\nCode: Mark Srebalius",
+    "en": "Phantoms appear at the top of the screen, grow to full size and then swoop down on the player. They take several hits, and some of them fire back. The attack patterns become more intricate with each wave, and there are 100 levels in all.\n\nReleased on cassette for the unexpanded VIC-20, for PAL. It loads in two parts: the first sets up the graphics characters, the second contains the game itself. The phantoms are animated and constantly change colour. The game was one of the titles with which Mastertronic launched in April 1984.\n\nCode: Mark Srebalius"
+  },
+  "images": {
+    "ss": "images/59/598397552538f47cf91bfd3102d40771a0e263f4.png",
+    "sstitle": "images/be/be76f33545669b6114a7e1c0e9d5790b92b8b00e.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ed9b09a8d041edf3af871edc8cd174618f4ba408",
+  "md5": "c37fbaa3b146093687ae6627d96841b4",
+  "crc32": "7dafeae2",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Droids (1983)(T.G. Software)(NTSC-PAL)[A000].crt"
+  ],
+  "title": "Droids",
+  "year": "1983",
+  "publisher": "T.G. Software",
+  "developer": "Solitare Group",
+  "genres": [
+    "Action"
+  ],
+  "synopsis": "Die Droiden an Bord sind außer Kontrolle geraten und bedrohen die Systeme eines Raumschiffs. Der Spieler hält sie mit einem Strahl in Schach, der einen getroffenen Droiden in seine Kabine zurückversetzt, und muss dabei die wichtigen Bereiche des Schiffs funktionsfähig halten. Am Bildschirm laufen Zeit, Level, Punktestand und Bonus mit.\n\nSteckmodul mit 8 KByte für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. T.G. Software veröffentlichte das Spiel auch für die Atari-Heimcomputer.\n\nCode: Solitare Group",
+  "texts": {
+    "de": "Die Droiden an Bord sind außer Kontrolle geraten und bedrohen die Systeme eines Raumschiffs. Der Spieler hält sie mit einem Strahl in Schach, der einen getroffenen Droiden in seine Kabine zurückversetzt, und muss dabei die wichtigen Bereiche des Schiffs funktionsfähig halten. Am Bildschirm laufen Zeit, Level, Punktestand und Bonus mit.\n\nSteckmodul mit 8 KByte für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. T.G. Software veröffentlichte das Spiel auch für die Atari-Heimcomputer.\n\nCode: Solitare Group",
+    "en": "The droids on board have gone out of control and threaten the systems of a spaceship. The player keeps them in check with a beam that sends a droid it hits back to its cubicle, while keeping the ship's vital areas working. Time, level, score and bonus are shown on screen.\n\n8 KB cartridge for the unexpanded VIC-20, runs on PAL and NTSC. T.G. Software also released the game for the Atari home computers.\n\nCode: Solitare Group"
+  },
+  "images": {
+    "ss": "images/ad/addb4fed7a226661fd94a85340fcaad1f60d5d24.png",
+    "sstitle": "images/34/3457be3efcfb4c1b449a904ce18e32518312a709.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

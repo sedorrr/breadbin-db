@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "d346c4c35ea8b79ab680625398f19756064dc58b",
+  "md5": "fe13a7e67c842c9c76a59575a8f855d9",
+  "crc32": "31c37062",
+  "size": 10243,
+  "format": "PRG",
+  "files": [
+    "Tribbles (2004)(Persson, Anders)[8k].prg"
+  ],
+  "title": "Tribbles",
+  "year": "2002",
+  "publisher": "Anders Persson",
+  "developer": "Anders Persson",
+  "genres": [
+    "Geschicklichkeit",
+    "Gelegenheitsspiel"
+  ],
+  "players": "2-7",
+  "synopsis": "Ein Spiel für mehrere Personen, das der Autor als Mischung aus Lemmings und Flipper beschreibt. Reihum setzt jeder seinen Tribble am oberen Rand ab; danach läuft und fällt das kleine Wesen von allein durch ein zufällig gefülltes Spielfeld. Sterne und Herzen bringen Punkte, andere Felder lenken es um, lassen es abprallen oder versetzen es an eine andere Stelle, und ein schwarzes Loch kostet 200 Punkte. Nach jeder Runde folgt eine Rangliste.\n\nBenötigt einen VC20 mit 8 KByte Speichererweiterung und läuft mit PAL und NTSC. Der Startplatz wird mit Joystick oder Cursortasten gewählt und mit Return bestätigt, T schaltet auf Turbo. Die erste Fassung entstand Ende 2001, 2004 folgte eine Fassung in einer einzigen Datei, 2009 eine weitere und 2025 eine mit Computergegnern.\n\nCode: Anders Persson",
+  "texts": {
+    "de": "Ein Spiel für mehrere Personen, das der Autor als Mischung aus Lemmings und Flipper beschreibt. Reihum setzt jeder seinen Tribble am oberen Rand ab; danach läuft und fällt das kleine Wesen von allein durch ein zufällig gefülltes Spielfeld. Sterne und Herzen bringen Punkte, andere Felder lenken es um, lassen es abprallen oder versetzen es an eine andere Stelle, und ein schwarzes Loch kostet 200 Punkte. Nach jeder Runde folgt eine Rangliste.\n\nBenötigt einen VC20 mit 8 KByte Speichererweiterung und läuft mit PAL und NTSC. Der Startplatz wird mit Joystick oder Cursortasten gewählt und mit Return bestätigt, T schaltet auf Turbo. Die erste Fassung entstand Ende 2001, 2004 folgte eine Fassung in einer einzigen Datei, 2009 eine weitere und 2025 eine mit Computergegnern.\n\nCode: Anders Persson",
+    "en": "A game for several people that its author describes as a mix between Lemmings and pinball. Players take turns placing a tribble at the top edge; the little creature then walks and falls by itself through a randomly filled playfield. Stars and hearts score points, other tiles redirect it, make it bounce or move it elsewhere, and a black hole costs 200 points. A ranking follows each round.\n\nRequires a VIC-20 with an 8 KB memory expansion and runs on PAL and NTSC. The starting position is chosen with the joystick or cursor keys and confirmed with Return; T switches to turbo. The first version was written at the end of 2001, a single-file version followed in 2004, another in 2009, and one with computer opponents in 2025.\n\nCode: Anders Persson"
+  },
+  "images": {
+    "ss": "images/a9/a996e76927e61d4cacacbc06e5a1498068e7184d.png",
+    "sstitle": "images/4c/4ccbf6616124af183e83c7dabc712113b660881d.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

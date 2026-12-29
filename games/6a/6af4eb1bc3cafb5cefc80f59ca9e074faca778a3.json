@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "6af4eb1bc3cafb5cefc80f59ca9e074faca778a3",
+  "md5": "ee8420184aba487d1278a24eeafef32e",
+  "crc32": "0c508eaf",
+  "size": 486946,
+  "format": "TAP",
+  "files": [
+    "King Tut (1985)(Mastertronic).tap"
+  ],
+  "title": "King Tut",
+  "year": "1985",
+  "publisher": "Mastertronic",
+  "developer": "John Ferrari",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Ein Schatzsucher steigt in ein unterirdisches Grab, um die Maske des Tutanchamun zu finden und damit zum Eingang zurückzukehren. Die Berührung von Mumien, Skorpionen und Kobras ist tödlich, außerdem streifen Spinnen durch die Gänge, und eingesammeltes Gold bringt Punkte. Die Lampe brennt nicht ewig: Geht sie aus, wird es dunkel.\n\nVC20 ohne Speichererweiterung, Steuerung mit Joystick oder Tastatur. Der Aufbau des Grabs bleibt gleich, in höheren Stufen läuft das Spiel schneller.\n\nCode: John Ferrari",
+  "texts": {
+    "de": "Ein Schatzsucher steigt in ein unterirdisches Grab, um die Maske des Tutanchamun zu finden und damit zum Eingang zurückzukehren. Die Berührung von Mumien, Skorpionen und Kobras ist tödlich, außerdem streifen Spinnen durch die Gänge, und eingesammeltes Gold bringt Punkte. Die Lampe brennt nicht ewig: Geht sie aus, wird es dunkel.\n\nVC20 ohne Speichererweiterung, Steuerung mit Joystick oder Tastatur. Der Aufbau des Grabs bleibt gleich, in höheren Stufen läuft das Spiel schneller.\n\nCode: John Ferrari",
+    "en": "A treasure hunter goes down into an underground tomb to find the mask of Tutankhamun and take it back to the entrance. Touching mummies, scorpions or cobras is fatal, spiders roam the passages too, and collected gold adds to the score. The lamp does not last forever: once it goes out, it is dark.\n\nRuns on the unexpanded VIC-20, played with a joystick or the keyboard. The layout of the tomb stays the same, and the game gets faster on later levels.\n\nCode: John Ferrari"
+  },
+  "images": {
+    "ss": "images/96/96b4db35cf8ca7d2a22a9641eef591b93adfd33b.png",
+    "sstitle": "images/e1/e16997dc60c7037a08c90b1bc5d4ed783c61c278.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

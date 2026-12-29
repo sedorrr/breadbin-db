@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f27c7ba1ddb1299387a9ec08c3029e48ca179680",
+  "md5": "49ea13e4caceb93efcd3e8b213ef9745",
+  "crc32": "bcf00b00",
+  "size": 495380,
+  "format": "TAP",
+  "files": [
+    "Abductor (1982)(Llamasoft).tap"
+  ],
+  "title": "Abductor",
+  "year": "1982",
+  "publisher": "Llamasoft",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Am unteren Bildrand steuert man ein Raumschiff gegen Formationen von Außerirdischen, die im Stil von „Galaxian“ angreifen. Sie haben es auf die sechs Menschen am Boden abgesehen: Erreicht einer von ihnen mit seinem Entführer den oberen Bildrand, fällt er als Totenkopf zurück. Berührungen mit Gegnern oder Totenköpfen kosten eines von drei Leben, und sind alle Menschen verloren, ist das Spiel zu Ende. Ab der vierten Welle erhält das Schiff eine zweite Kanone.\n\nLäuft auf dem VC20 ohne Speichererweiterung, PAL.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Am unteren Bildrand steuert man ein Raumschiff gegen Formationen von Außerirdischen, die im Stil von „Galaxian“ angreifen. Sie haben es auf die sechs Menschen am Boden abgesehen: Erreicht einer von ihnen mit seinem Entführer den oberen Bildrand, fällt er als Totenkopf zurück. Berührungen mit Gegnern oder Totenköpfen kosten eines von drei Leben, und sind alle Menschen verloren, ist das Spiel zu Ende. Ab der vierten Welle erhält das Schiff eine zweite Kanone.\n\nLäuft auf dem VC20 ohne Speichererweiterung, PAL.\n\nCode: Jeff Minter",
+    "en": "At the bottom of the screen the player steers a spaceship against formations of aliens that attack in the style of “Galaxian”. They are after the six humans on the ground: if one of them reaches the top of the screen with its abductor, it drops back down as a skull. Touching an enemy or a skull costs one of three lives, and once all the humans are lost the game is over. From the fourth wave on the ship has a second cannon.\n\nRuns on the unexpanded VIC-20, PAL.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/bf/bf4c060ce5792104a5456a2713ce6903a699186e.png",
+    "sstitle": "images/9b/9bcfe2e74dbe712cd041b3fa7ca6e93f34085e56.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

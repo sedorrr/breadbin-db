@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "a12f1ff18075eb7cb334b04eb0111e74bb177bab",
+  "md5": "0f21caf4716aca4d4fb9e71731b4bd40",
+  "crc32": "9506e778",
+  "size": 3585,
+  "format": "PRG",
+  "files": [
+    "Snake Pit (1982)(Postern).prg"
+  ],
+  "title": "Snake Pit",
+  "year": "1982",
+  "publisher": "Postern",
+  "developer": "Mike Singleton",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler steuert eine Figur durch eine Grube voller Schlangen und frisst die runden Eier, die auf dem Bildschirm verteilt liegen, ohne den Schlangen ins Maul zu geraten. Nach und nach werden es mehr Schlangen. Sind alle Eier gefressen, dreht sich die Jagd um, und die Schlangen lassen sich von hinten fressen.\n\nVC20 ohne Speichererweiterung. Gespielt wird mit dem Joystick, die Taste S startet das Spiel neu.\n\nCode: Mike Singleton",
+  "texts": {
+    "de": "Der Spieler steuert eine Figur durch eine Grube voller Schlangen und frisst die runden Eier, die auf dem Bildschirm verteilt liegen, ohne den Schlangen ins Maul zu geraten. Nach und nach werden es mehr Schlangen. Sind alle Eier gefressen, dreht sich die Jagd um, und die Schlangen lassen sich von hinten fressen.\n\nVC20 ohne Speichererweiterung. Gespielt wird mit dem Joystick, die Taste S startet das Spiel neu.\n\nCode: Mike Singleton",
+    "en": "The player steers a character through a pit full of snakes and eats the round eggs scattered across the screen without running into the snakes' jaws. More and more snakes appear. Once all the eggs are eaten, the hunt turns around and the snakes can be eaten from behind.\n\nRuns on the unexpanded VIC-20. Played with a joystick; the S key restarts the game.\n\nCode: Mike Singleton"
+  },
+  "images": {
+    "ss": "images/2c/2cbdfc6438a5fad7d37105158ea5e817ac1255a0.png",
+    "sstitle": "images/6d/6de135d30723f6b95a74d2744ac42f527ffa1a1c.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

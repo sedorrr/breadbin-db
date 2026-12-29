@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "ca11acf459f77cda869a1fc58068d5ba2f523402",
+  "md5": "8ae7bed1c4e7df06358e9ad1d92fd664",
+  "crc32": "b150ec93",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "FiveFists-24k.d64"
+  ],
+  "title": "The Five Fists of Anger",
+  "year": "2026",
+  "publisher": "eXimietas Software",
+  "developer": "W. E. de Villiers (Huffelduff)",
+  "genres": [
+    "Beat'em Up"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein Prügelspiel nach dem Vorbild von „Kung-Fu Master“ (Irem, 1984). Der alte Meister ruft um Hilfe: Fremde Schläger und fünf Anführer haben den Tempel besetzt. Der Spieler kämpft sich durch scrollende Stockwerke voller Gegner, an deren Ende jeweils ein Anführer wartet.\n\nProgramm für den VC20 mit 24-KByte-Erweiterung, läuft in PAL und NTSC, als Diskette, Band und Programmdatei. Mit dem Joystick wird gelaufen, gesprungen und geduckt, Feuer tritt; mit Feuer und einer Richtung nach oben oder unten wird geschlagen.",
+  "texts": {
+    "de": "Ein Prügelspiel nach dem Vorbild von „Kung-Fu Master“ (Irem, 1984). Der alte Meister ruft um Hilfe: Fremde Schläger und fünf Anführer haben den Tempel besetzt. Der Spieler kämpft sich durch scrollende Stockwerke voller Gegner, an deren Ende jeweils ein Anführer wartet.\n\nProgramm für den VC20 mit 24-KByte-Erweiterung, läuft in PAL und NTSC, als Diskette, Band und Programmdatei. Mit dem Joystick wird gelaufen, gesprungen und geduckt, Feuer tritt; mit Feuer und einer Richtung nach oben oder unten wird geschlagen.",
+    "en": "A beat 'em up modelled on “Kung-Fu Master” (Irem, 1984). The old master calls for help: foreign thugs and five lords have taken over the temple. The player fights through scrolling floors full of enemies, each ending with one of the lords.\n\nProgram for the VIC-20 with 24 KB expansion, runs on PAL and NTSC machines, supplied as disk, tape and program file. The joystick walks, jumps and crouches and fire kicks; fire with up or down throws a punch."
+  },
+  "images": {
+    "ss": "images/14/14f4856104225d26e06cdb192448cbeacaa9bc37.png",
+    "sstitle": "images/1c/1c078d97c8cacda9d65c45b61a004aff29f0e346.png"
+  },
+  "platform": "vc20",
+  "model": "24k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

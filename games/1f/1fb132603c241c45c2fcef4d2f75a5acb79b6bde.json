@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1fb132603c241c45c2fcef4d2f75a5acb79b6bde",
+  "md5": "fc8e166cda1d4d89f03ad76981629deb",
+  "crc32": "a0678801",
+  "size": 4096,
+  "format": "CRT",
+  "files": [
+    "Tank Wars (1983)(OEM)[a][A000].crt"
+  ],
+  "title": "Tank Wars",
+  "year": "1983",
+  "publisher": "Machine Language Games",
+  "developer": "Don Tinsley",
+  "genres": [
+    "Action"
+  ],
+  "players": "2",
+  "synopsis": "Ein Panzerduell für zwei Personen. Vor dem Gefecht setzt jeder Spieler neun Hindernisse auf das Spielfeld: Man wählt die Stelle mit dem Joystick und legt sie mit dem Feuerknopf fest. Wer zuerst zehn Treffer erzielt, gewinnt.\n\nSteckmodul für den VC20 ohne Speichererweiterung. Zu Beginn geben beide Spieler ihren Namen ein. F1 schaltet ein Zittern des Bildes an und aus, die Cursortasten verschieben das Bild nach unten und nach rechts.\n\nCode: Don Tinsley",
+  "texts": {
+    "de": "Ein Panzerduell für zwei Personen. Vor dem Gefecht setzt jeder Spieler neun Hindernisse auf das Spielfeld: Man wählt die Stelle mit dem Joystick und legt sie mit dem Feuerknopf fest. Wer zuerst zehn Treffer erzielt, gewinnt.\n\nSteckmodul für den VC20 ohne Speichererweiterung. Zu Beginn geben beide Spieler ihren Namen ein. F1 schaltet ein Zittern des Bildes an und aus, die Cursortasten verschieben das Bild nach unten und nach rechts.\n\nCode: Don Tinsley",
+    "en": "A tank duel for two players. Before the fight each player puts nine barriers on the playfield, choosing the spot with the joystick and setting it with the fire button. The first to score ten hits wins.\n\nCartridge for the unexpanded VIC-20. Both players enter their names at the start. F1 starts and stops screen jitter, and the cursor keys scroll the picture down and to the right.\n\nCode: Don Tinsley"
+  },
+  "images": {
+    "ss": "images/f5/f579f5e762414a19671a15646ef07c731edc8a1e.png",
+    "sstitle": "images/76/763f17b76919ed84795161c05ab1187693fd0e81.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

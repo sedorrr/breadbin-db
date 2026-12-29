@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "904890157b33bebae654526beb07c5f17f8af78c",
+  "md5": "2f27d6f496909ff61b83e662f696e378",
+  "crc32": "5ba2a948",
+  "size": 16384,
+  "format": "CRT",
+  "files": [
+    "Buck Rogers - Planet of Zoom (1983)(Sega)(NTSC-PAL)[6000].crt"
+  ],
+  "title": "Buck Rogers: Planet of Zoom",
+  "year": "1983",
+  "publisher": "Sega",
+  "genres": [
+    "Shooter",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler sieht sein Raumschiff von hinten und fliegt in die Tiefe des Bildes. Über der Planetenoberfläche geht es zwischen elektrischen Pfosten hindurch, dazu kommen Abschnitte im All. Gegner müssen abgeschossen oder umflogen werden, während der Treibstoff abnimmt. Am Ende eines Levels wartet ein Mutterschiff.\n\n16-KB-Modul, läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Gesteuert wird mit dem Joystick. Umsetzung des Sega-Automaten; die Spielfläche reicht bis in den Bildschirmrand.",
+  "texts": {
+    "de": "Der Spieler sieht sein Raumschiff von hinten und fliegt in die Tiefe des Bildes. Über der Planetenoberfläche geht es zwischen elektrischen Pfosten hindurch, dazu kommen Abschnitte im All. Gegner müssen abgeschossen oder umflogen werden, während der Treibstoff abnimmt. Am Ende eines Levels wartet ein Mutterschiff.\n\n16-KB-Modul, läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Gesteuert wird mit dem Joystick. Umsetzung des Sega-Automaten; die Spielfläche reicht bis in den Bildschirmrand.",
+    "en": "The player sees the spaceship from behind and flies into the depth of the screen. Above the planet's surface the route leads between electric posts, and there are also sections in space. Enemies have to be shot or avoided while the fuel runs down. A mothership waits at the end of a level.\n\n16 KB cartridge that runs without a memory expansion on PAL and NTSC machines. Controlled by joystick. Conversion of Sega's arcade game; the playfield extends into the screen border."
+  },
+  "images": {
+    "ss": "images/8c/8c9412d73b033828540573e726021ac0c53acfd2.png",
+    "sstitle": "images/25/25a0be5f66ba33599276f2bb8542ef9a9d1faec4.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

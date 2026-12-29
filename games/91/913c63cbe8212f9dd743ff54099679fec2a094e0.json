@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "913c63cbe8212f9dd743ff54099679fec2a094e0",
+  "md5": "93af2420ed036a4c44c35655bfa7db61",
+  "crc32": "9c9a13f0",
+  "size": 473074,
+  "format": "TAP",
+  "files": [
+    "Alien Soccer (1982)(Rabbit).tap"
+  ],
+  "title": "Alien Soccer",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "developer": "Jeff Shyshka",
+  "genres": [
+    "Action / Breakout Spiele"
+  ],
+  "players": "1",
+  "synopsis": "Ein Schlägerspiel in der Draufsicht: Mit einem Schläger am linken Rand hält man den umherspringenden Ball auf. Außerirdische, die stillstehen oder sich auf und ab bewegen, lenken ihn bei Berührung ab. Lässt man den Ball durch, geht eines von fünf Leben verloren.\n\nVC20 ohne Speichererweiterung. Gesteuert wird wahlweise mit Paddle, Joystick oder Tastatur. Das Titelbild nennt ein Copyright von MIS aus dem Jahr 1982.\n\nCode: Jeff Shyshka",
+  "texts": {
+    "de": "Ein Schlägerspiel in der Draufsicht: Mit einem Schläger am linken Rand hält man den umherspringenden Ball auf. Außerirdische, die stillstehen oder sich auf und ab bewegen, lenken ihn bei Berührung ab. Lässt man den Ball durch, geht eines von fünf Leben verloren.\n\nVC20 ohne Speichererweiterung. Gesteuert wird wahlweise mit Paddle, Joystick oder Tastatur. Das Titelbild nennt ein Copyright von MIS aus dem Jahr 1982.\n\nCode: Jeff Shyshka",
+    "en": "A paddle game seen from above: with a paddle on the left edge the player stops a ball that bounces around. Aliens that stand still or move up and down deflect it when hit. Letting the ball through costs one of five lives.\n\nUnexpanded VIC-20. It can be played with a paddle, a joystick or the keyboard. The title screen carries a 1982 copyright by MIS.\n\nCode: Jeff Shyshka"
+  },
+  "images": {
+    "ss": "images/ec/ecb436faaccb8c30b9f388e7d880bca6d9fbc76a.png",
+    "sstitle": "images/bb/bb0d430b7a2f025b396a3345be686fabc9706bec.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

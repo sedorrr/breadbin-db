@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "e841733d2f3a2666e49bd649707faa8e8d079a02",
+  "md5": "0338445fef3e90f6d5c2c3de7ec0e11d",
+  "crc32": "6ffbce2c",
+  "size": 251130,
+  "format": "TAP",
+  "files": [
+    "Tank Wars (1982)(HES).tap"
+  ],
+  "title": "Tank Wars",
+  "year": "1982",
+  "publisher": "Human Engineered Software (HES)",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Ein Panzerduell gegen den Computer auf einem einzigen Bildschirm, von oben gesehen. Wer auf eine Mine fährt, wird zerstört. Bäume halten Panzer und Geschosse auf, ein See stoppt nur den Panzer, lässt sich aber überschießen. Der Gegner weicht geschickt aus.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, gesteuert mit dem Joystick; der eigene Panzer rollt zu Beginn immer nach rechts. S startet neu, Q beendet das Spiel.",
+  "texts": {
+    "de": "Ein Panzerduell gegen den Computer auf einem einzigen Bildschirm, von oben gesehen. Wer auf eine Mine fährt, wird zerstört. Bäume halten Panzer und Geschosse auf, ein See stoppt nur den Panzer, lässt sich aber überschießen. Der Gegner weicht geschickt aus.\n\nKassettenspiel für den VC20 ohne Speichererweiterung, gesteuert mit dem Joystick; der eigene Panzer rollt zu Beginn immer nach rechts. S startet neu, Q beendet das Spiel.",
+    "en": "A tank duel against the computer on a single screen, seen from above. Driving onto a mine destroys the tank. Trees stop both tanks and shells, while a lake only stops the tank and can be fired across. The enemy is very evasive.\n\nCassette game for the unexpanded VIC-20, played with a joystick; the player's tank always starts out moving to the right. S restarts, Q quits."
+  },
+  "images": {
+    "ss": "images/43/4384f886e7470cea3ff86ab4841832844668256b.png",
+    "sstitle": "images/18/18c22cb9751763a8522dd2eb3830351dc2ec444d.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

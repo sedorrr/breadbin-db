@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1dd658f446c12cbbb6ff8663cd410a365dcd829d",
+  "md5": "c93f2c608b89ca08eb4e7bef31046be6",
+  "crc32": "87e9ecc3",
+  "size": 2703,
+  "format": "PRG",
+  "files": [
+    "monkeytail.prg"
+  ],
+  "title": "MonkeyTail",
+  "year": "2026",
+  "publisher": "CodeMonkeyATL",
+  "developer": "CodeMonkeyATL",
+  "genres": [
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Spiel nach Art von „Snake“: Ein Affe frisst Bananen, und mit jeder wächst sein Schwanz um drei Felder. Alle drei Bananen wird es schneller. Wer gegen die Wand oder den eigenen Schwanz läuft, hat verloren.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Gesteuert wird mit W, A, S und D; zweimal R beginnt neu, zweimal Q beendet das Spiel, M schaltet den Ton um.",
+  "texts": {
+    "de": "Ein Spiel nach Art von „Snake“: Ein Affe frisst Bananen, und mit jeder wächst sein Schwanz um drei Felder. Alle drei Bananen wird es schneller. Wer gegen die Wand oder den eigenen Schwanz läuft, hat verloren.\n\nIn BASIC für den VC20 ohne Speichererweiterung. Gesteuert wird mit W, A, S und D; zweimal R beginnt neu, zweimal Q beendet das Spiel, M schaltet den Ton um.",
+    "en": "A game in the style of “Snake”: a monkey eats bananas, and with each one its tail grows by three cells. Every three bananas the pace rises. Running into the wall or the tail ends the game.\n\nWritten in BASIC for the unexpanded VIC-20. Played with W, A, S and D; pressing R twice restarts, Q twice quits and M toggles the sound."
+  },
+  "images": {
+    "ss": "images/4f/4fafd26310d9a7fce422d27d4dc9a8a8a4a3ba9c.png",
+    "sstitle": "images/63/63d72efbb56bcd4d8395783fee39c88271589687.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

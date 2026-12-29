@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a593e58ef356a77e6239b49f27493ed381afa0e2",
+  "md5": "ea0109ed88a0922e2792cd5311009b22",
+  "crc32": "de0dfdf1",
+  "size": 349428,
+  "format": "TAP",
+  "files": [
+    "Gridder (1983)(Terminal).tap"
+  ],
+  "title": "Gridder",
+  "year": "1983",
+  "publisher": "Terminal Software",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem Gitter werden Felder eingefärbt, indem man ihre Kanten abfährt. Dabei darf die Spielfigur nicht mit den Verfolgern zusammenstoßen. Anzeigen am unteren Rand nennen Zeit, Gitternummer, Punkte und Höchststand.\n\nVC20 ohne Speichererweiterung, in Maschinensprache; Joystick oder Tastatur. In den USA wurde das Spiel von Microdigital angeboten.",
+  "texts": {
+    "de": "Auf einem Gitter werden Felder eingefärbt, indem man ihre Kanten abfährt. Dabei darf die Spielfigur nicht mit den Verfolgern zusammenstoßen. Anzeigen am unteren Rand nennen Zeit, Gitternummer, Punkte und Höchststand.\n\nVC20 ohne Speichererweiterung, in Maschinensprache; Joystick oder Tastatur. In den USA wurde das Spiel von Microdigital angeboten.",
+    "en": "The squares of a grid are coloured in by travelling along their edges, while the player's piece must not collide with its pursuers. A panel at the bottom shows time, grid number, score and high score.\n\nRuns on the unexpanded VIC-20, written in machine code; joystick or keyboard. In the USA the game was sold by Microdigital."
+  },
+  "images": {
+    "ss": "images/34/349ce72c2c11624d6d5108e651ae4bab6816371a.png",
+    "sstitle": "images/16/1612e31b5654e28f77c42f22cd41db23d96ec605.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "0325a7ea562c02308597113364fa28a5c2ff779e",
+  "md5": "eefb94904f39d2a7d748afda7fbf69bf",
+  "crc32": "652d06e0",
+  "size": 2830,
+  "format": "PRG",
+  "files": [
+    "Panic (1983)(Bug-Byte).prg"
+  ],
+  "title": "VIC Panic",
+  "year": "1982",
+  "publisher": "Bug-Byte",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Auf mehreren mit Leitern verbundenen Ebenen wird die Spielfigur von Monstern verfolgt. Nach dem Vorbild des Automaten „Space Panic“ gräbt man Löcher in die Böden, um die Gegner darin zu fangen und zu beseitigen. Ein ablaufender Sauerstoffvorrat begrenzt die Zeit.\n\nDas Spiel ist ausschließlich für den VC20 ohne Speichererweiterung ausgelegt und läuft auf PAL-Geräten. Am unteren Bildrand stehen Sauerstoff, Punkte, Höchststand und verbleibende Leben. In Spielelisten ist es auch unter dem kürzeren Titel „Panic“ verzeichnet.",
+  "texts": {
+    "de": "Auf mehreren mit Leitern verbundenen Ebenen wird die Spielfigur von Monstern verfolgt. Nach dem Vorbild des Automaten „Space Panic“ gräbt man Löcher in die Böden, um die Gegner darin zu fangen und zu beseitigen. Ein ablaufender Sauerstoffvorrat begrenzt die Zeit.\n\nDas Spiel ist ausschließlich für den VC20 ohne Speichererweiterung ausgelegt und läuft auf PAL-Geräten. Am unteren Bildrand stehen Sauerstoff, Punkte, Höchststand und verbleibende Leben. In Spielelisten ist es auch unter dem kürzeren Titel „Panic“ verzeichnet.",
+    "en": "Monsters pursue the player's character across several levels connected by ladders. As in the arcade game Space Panic, which served as the model, you dig holes in the floors to trap the enemies and get rid of them. A dwindling oxygen supply limits the time.\n\nThe game is designed solely for the VIC-20 without a memory expansion and runs on PAL machines. Oxygen, score, high score and remaining lives are shown at the bottom of the screen. Game lists also carry it under the shorter title Panic."
+  },
+  "images": {
+    "ss": "images/f6/f6c65509585fbe3268845ef6e5f9ae22c0c4c0ce.png",
+    "sstitle": "images/e5/e5adeb210e02763d075233aee0b4ef7b9bc5bdb5.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

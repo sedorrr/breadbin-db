@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "9c55a67c52a290647fba11923927b0ef03bba72a",
+  "md5": "644713c9de45ddfc3fce394d3b5c9630",
+  "crc32": "b56ce9cb",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Avenger (1981)(Commodore)[A000].crt"
+  ],
+  "title": "Avenger",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "HAL Laboratory",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Reihen von Außerirdischen wandern hin und her und rücken dabei immer weiter nach unten, wie in „Space Invaders“. Mit einer Kanone am unteren Rand schießt man sie ab und sucht hinter Deckungen Schutz, die der Beschuss nach und nach zerstört. Je länger das Spiel dauert, desto schneller werden die Angreifer; ein gelegentlich vorbeifliegendes Schiff bringt eine zufällige Punktzahl. Man beginnt mit drei Kanonen, bei 1500 Punkten kommt eine weitere hinzu.\n\nSteckmodul (VIC-1901, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit Joystick oder Tastatur, F1 startet. Das Spiel ist auch als „VIC Avenger“ bekannt.",
+  "texts": {
+    "de": "Reihen von Außerirdischen wandern hin und her und rücken dabei immer weiter nach unten, wie in „Space Invaders“. Mit einer Kanone am unteren Rand schießt man sie ab und sucht hinter Deckungen Schutz, die der Beschuss nach und nach zerstört. Je länger das Spiel dauert, desto schneller werden die Angreifer; ein gelegentlich vorbeifliegendes Schiff bringt eine zufällige Punktzahl. Man beginnt mit drei Kanonen, bei 1500 Punkten kommt eine weitere hinzu.\n\nSteckmodul (VIC-1901, 8 KByte) für den VC20 ohne Speichererweiterung, läuft mit PAL und NTSC. Gesteuert wird mit Joystick oder Tastatur, F1 startet. Das Spiel ist auch als „VIC Avenger“ bekannt.",
+    "en": "Rows of aliens move back and forth while advancing further and further down, as in “Space Invaders”. The player shoots them with a cannon at the bottom of the screen and takes cover behind shields that enemy fire gradually destroys. The longer the game lasts, the faster the attackers become; a ship that occasionally flies past is worth a random number of points. The game begins with three cannons, and another is added at 1500 points.\n\nCartridge (VIC-1901, 8 KB) for the unexpanded VIC-20, runs on PAL and NTSC. Played with joystick or keyboard, F1 starts the game. The game is also known as “VIC Avenger”."
+  },
+  "images": {
+    "ss": "images/62/62b995984bb49a947267fc7cbc479f9e1e8c39f5.png",
+    "sstitle": "images/0d/0d5a07e448b8c8b5770f23c559b87f3261832e0f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

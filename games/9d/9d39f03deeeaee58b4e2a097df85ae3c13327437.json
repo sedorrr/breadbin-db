@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "9d39f03deeeaee58b4e2a097df85ae3c13327437",
+  "md5": "0fd2e898e2d47b1366c55e1c8da0697b",
+  "crc32": "35cbd448",
+  "size": 25744,
+  "format": "PRG",
+  "files": [
+    "Island of Secrets, The (1984)(Usborne Publishing)[24k].prg"
+  ],
+  "title": "Island of Secrets",
+  "year": "1984",
+  "publisher": "Usborne Publishing",
+  "developer": "Jenny Tyler, Les Howarth",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Ein Textadventure, in dem Alphan die Gegenstände der Macht finden und zur Insel der Geheimnisse bringen soll, um der Welt Wärme und Leben zurückzugeben. Welche Gegenstände das sind, muss man selbst herausfinden; Gegenspieler ist der finstere Omegan. Die verbleibende Zeit läuft bei jedem Schritt ab, Stärke und Weisheit ändern sich mit den eigenen Taten. Essen und Trinken stellen die Stärke wieder her.\n\nDas Programm stammt als Listing zum Abtippen aus dem gleichnamigen Buch, dessen Bilder Hinweise enthalten. Auf dem VC20 braucht es eine Speichererweiterung von 24 KByte und zeigt 40 Zeichen je Zeile. Die Eingabe erfolgt in Englisch mit meist zwei Wörtern; INFO zeigt das Gepäck, XSAVE und XLOAD speichern und laden den Spielstand.",
+  "texts": {
+    "de": "Ein Textadventure, in dem Alphan die Gegenstände der Macht finden und zur Insel der Geheimnisse bringen soll, um der Welt Wärme und Leben zurückzugeben. Welche Gegenstände das sind, muss man selbst herausfinden; Gegenspieler ist der finstere Omegan. Die verbleibende Zeit läuft bei jedem Schritt ab, Stärke und Weisheit ändern sich mit den eigenen Taten. Essen und Trinken stellen die Stärke wieder her.\n\nDas Programm stammt als Listing zum Abtippen aus dem gleichnamigen Buch, dessen Bilder Hinweise enthalten. Auf dem VC20 braucht es eine Speichererweiterung von 24 KByte und zeigt 40 Zeichen je Zeile. Die Eingabe erfolgt in Englisch mit meist zwei Wörtern; INFO zeigt das Gepäck, XSAVE und XLOAD speichern und laden den Spielstand.",
+    "en": "A text adventure in which Alphan must find the objects of power and take them to the Island of Secrets to restore warmth and life to the world. Which objects these are is left for you to work out, and the evil Omegan stands in the way. Time runs down with every move, while strength and wisdom change with your actions. Eating and drinking restore strength.\n\nThe program is a type-in listing from the book of the same name, whose pictures contain clues. On the VIC-20 it needs a 24 KB memory expansion and displays 40 characters per line. Commands are in English, usually two words; INFO lists what you carry, XSAVE and XLOAD save and restore the game."
+  },
+  "images": {
+    "ss": "images/77/7709a4618352426c6d93a0838e11e433340829ad.png",
+    "sstitle": "images/48/48656f3f0e36a14c279c593fdad653b25a87f376.png"
+  },
+  "platform": "vc20",
+  "model": "24k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "1c65a5ba371ed0f9ba99a9a89312b03d61beefa9",
+  "md5": "1f359eb709673673b02c4e9bc4b1fc02",
+  "crc32": "e7883426",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Kindercomp (1983)(HES)(NTSC-PAL)[A000][multipart].crt"
+  ],
+  "title": "KinderComp",
+  "year": "1983",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Jonathan Creighton",
+  "genres": [
+    "Lernspiel",
+    "Sammlung"
+  ],
+  "players": "1",
+  "synopsis": "Eine Sammlung aus sechs kleinen Lernprogrammen für Kinder. Man kann Bilder zeichnen und ausmalen, mit den Tasten Muster auf den Bildschirm kritzeln und den eigenen Namen bunt aufleuchten lassen. Dazu kommen drei Aufgaben, in denen Zahlenreihen ergänzt, Buchstaben gefunden und gleiche Muster zugeordnet werden; ein gezeichnetes Gesicht begleitet die Antworten.\n\nModul für den VC20 ohne Speichererweiterung, läuft in PAL und NTSC; HES brachte es in Lizenz von Spinnaker heraus, auch auf Kassette. Die Tasten 1 bis 6 wählen das Programm, F7 führt zurück ins Menü; gezeichnet wird mit dem Joystick.\n\nKonzept: Doug Davis · Code: Jonathan Creighton (VC20)",
+  "texts": {
+    "de": "Eine Sammlung aus sechs kleinen Lernprogrammen für Kinder. Man kann Bilder zeichnen und ausmalen, mit den Tasten Muster auf den Bildschirm kritzeln und den eigenen Namen bunt aufleuchten lassen. Dazu kommen drei Aufgaben, in denen Zahlenreihen ergänzt, Buchstaben gefunden und gleiche Muster zugeordnet werden; ein gezeichnetes Gesicht begleitet die Antworten.\n\nModul für den VC20 ohne Speichererweiterung, läuft in PAL und NTSC; HES brachte es in Lizenz von Spinnaker heraus, auch auf Kassette. Die Tasten 1 bis 6 wählen das Programm, F7 führt zurück ins Menü; gezeichnet wird mit dem Joystick.\n\nKonzept: Doug Davis · Code: Jonathan Creighton (VC20)",
+    "en": "A collection of six small learning programs for children. They can draw and colour pictures, scribble patterns on the screen with the keys and see their own name light up in colour. Three exercises are about completing number sequences, finding letters and matching identical patterns, with a drawn face accompanying the answers.\n\nCartridge for the unexpanded VIC-20, runs on PAL and NTSC machines; HES released it under licence from Spinnaker, also on cassette. Keys 1 to 6 select the program and F7 returns to the menu; drawing is done with the joystick.\n\nConcept: Doug Davis · Code: Jonathan Creighton (VIC-20)"
+  },
+  "images": {
+    "ss": "images/f1/f18248a45cf28d441f2df7d3e4eeaa82ce9c8ad8.png",
+    "sstitle": "images/c8/c8cddd2bb77952100d9582e1c88458bdbcb82007.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

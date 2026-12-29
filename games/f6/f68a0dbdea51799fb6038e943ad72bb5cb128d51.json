@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "f68a0dbdea51799fb6038e943ad72bb5cb128d51",
+  "md5": "bcc7a622bb65a989c480d05ef879b81b",
+  "crc32": "8e0c16a9",
+  "size": 16868,
+  "format": "PRG",
+  "files": [
+    "Nemesis (1985)(Argus Press)[16k].prg"
+  ],
+  "title": "Nemesis",
+  "year": "1985",
+  "publisher": "Argus Press Software",
+  "developer": "Robert Lappin",
+  "genres": [
+    "Abenteuer / Text",
+    "Abenteuer / Grafik"
+  ],
+  "players": "1",
+  "synopsis": "Text-Grafik-Abenteuer: Als Agent wird man aus dem Urlaub gerufen, weil Dr. Katz und seine Tochter entführt wurden und an einem Ort namens Nemesis im Amazonasgebiet vermutet werden. Im Dschungel gilt es, Gegenstände zu finden und richtig einzusetzen, während diebische Tiere dazwischenfunken und die Nacht hereinbricht. Der erste Teil endet mit der Entdeckung der unterirdischen Stadt, danach folgt Teil zwei.\n\nVC20 mit 16 KByte Speichererweiterung. Eingegeben werden englische Verben und Substantive, die sich abkürzen lassen; der Spielstand kann auf Kassette gesichert werden. Das Spiel erschien in zwei Teilen in den Ausgaben 9 und 10 (1985) des Kassettenmagazins VICtape Computing.\n\nCode: Robert Lappin",
+  "texts": {
+    "de": "Text-Grafik-Abenteuer: Als Agent wird man aus dem Urlaub gerufen, weil Dr. Katz und seine Tochter entführt wurden und an einem Ort namens Nemesis im Amazonasgebiet vermutet werden. Im Dschungel gilt es, Gegenstände zu finden und richtig einzusetzen, während diebische Tiere dazwischenfunken und die Nacht hereinbricht. Der erste Teil endet mit der Entdeckung der unterirdischen Stadt, danach folgt Teil zwei.\n\nVC20 mit 16 KByte Speichererweiterung. Eingegeben werden englische Verben und Substantive, die sich abkürzen lassen; der Spielstand kann auf Kassette gesichert werden. Das Spiel erschien in zwei Teilen in den Ausgaben 9 und 10 (1985) des Kassettenmagazins VICtape Computing.\n\nCode: Robert Lappin",
+    "en": "A text and graphics adventure: as an agent you are called back from a break because Dr. Katz and his daughter have been kidnapped and are thought to be in a place called Nemesis in the Amazon. In the jungle you have to find objects and use them correctly while thieving animals interfere and night closes in. The first part ends with the discovery of the underground city, after which part two follows.\n\nVIC-20 with a 16 KB memory expansion. English verbs and nouns are typed and may be abbreviated; the game can be saved to tape. It appeared in two parts in issues 9 and 10 (1985) of the cassette magazine VICtape Computing.\n\nCode: Robert Lappin"
+  },
+  "images": {
+    "ss": "images/0a/0aae0425c222ae299c0a1bf44cff2e60a4c2d450.png",
+    "sstitle": "images/c8/c84d39f1c6fe2757cafa783e6ab103dec8bf73ac.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

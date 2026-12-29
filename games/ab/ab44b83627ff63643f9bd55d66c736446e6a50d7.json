@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "ab44b83627ff63643f9bd55d66c736446e6a50d7",
+  "md5": "1370a4f5117d76d0cec98ba00f31f83f",
+  "crc32": "136a98c0",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Centipede (1983)(Atari)(NTSC)[2000][multipart].crt"
+  ],
+  "title": "Centipede",
+  "year": "1983",
+  "publisher": "Atarisoft",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "synopsis": "Ein Tausendfüßler schlängelt sich durch ein Feld aus Pilzen nach unten, und man beschießt ihn vom unteren Bildrand aus. Jeder Treffer verwandelt ein Glied in einen Pilz und teilt das Tier, sodass beide Teile einzeln weiterlaufen. Dazu kommen wie im Automaten weitere Krabbeltiere wie die Spinne, die den Schützen in seinem Bereich bedrängt.\n\nErschien als Steckmodul (16 KByte, RX8504) für den VC20 ohne Speichererweiterung, NTSC, Steuerung per Joystick. Mit F1 gelangt man vom Titelbild zu den Einstellungen. Lizenzierte Umsetzung des Atari-Automaten von 1981.",
+  "texts": {
+    "de": "Ein Tausendfüßler schlängelt sich durch ein Feld aus Pilzen nach unten, und man beschießt ihn vom unteren Bildrand aus. Jeder Treffer verwandelt ein Glied in einen Pilz und teilt das Tier, sodass beide Teile einzeln weiterlaufen. Dazu kommen wie im Automaten weitere Krabbeltiere wie die Spinne, die den Schützen in seinem Bereich bedrängt.\n\nErschien als Steckmodul (16 KByte, RX8504) für den VC20 ohne Speichererweiterung, NTSC, Steuerung per Joystick. Mit F1 gelangt man vom Titelbild zu den Einstellungen. Lizenzierte Umsetzung des Atari-Automaten von 1981.",
+    "en": "A centipede winds its way down through a field of mushrooms while the player fires at it from the bottom of the screen. Every hit turns a segment into a mushroom and splits the creature, so that both parts carry on separately. As in the arcade game, other crawlers join in, such as the spider that harasses the shooter in its own area.\n\nReleased on cartridge (16 KB, RX8504) for the unexpanded VIC-20, NTSC, joystick control. F1 leads from the title screen to the options. A licensed conversion of Atari's 1981 arcade game."
+  },
+  "images": {
+    "ss": "images/c4/c4ef217d4de2708827d92b7e07666af6e70342d2.png",
+    "sstitle": "images/3c/3c33166b863b9f648eb72e7383a4926148ce7d31.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

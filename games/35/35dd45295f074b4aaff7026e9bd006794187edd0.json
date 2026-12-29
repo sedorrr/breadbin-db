@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "35dd45295f074b4aaff7026e9bd006794187edd0",
+  "md5": "8a2acae44fcde5fb897b3a9efc339f0f",
+  "crc32": "0007facf",
+  "size": 8192,
+  "format": "CRT",
+  "files": [
+    "Cannonball Blitz (1982)(Sierra)(NTSC)[a][A000][multipart].crt"
+  ],
+  "title": "Cannonball Blitz",
+  "year": "1982",
+  "publisher": "Sierra On-Line",
+  "developer": "I.C.G.",
+  "genres": [
+    "Plattform",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein aufständischer Soldat soll die Festung der Rotröcke auf dem Nutcracker Hill erstürmen. Über schräge Rampen und Leitern geht es nach oben zur feindlichen Fahne, während ein Soldat an der Spitze eine Kanonenkugel nach der anderen herunterrollen lässt. Das Spielprinzip entspricht „Donkey Kong“, mit Kugeln statt Fässern. Eine ablaufende Bonuszahl belohnt schnelles Vorankommen.\n\nSteckmodul (12 KByte) für den VC20 ohne Speichererweiterung, NTSC-Fassung, Steuerung per Joystick. Umsetzung des Apple-II-Spiels von Olaf Lubeck; die Grafik kommt mit wenigen Farben aus und ist dafür feiner aufgelöst.\n\nIm Titelbild genannt: I.C.G., Programmierer „Blip“",
+  "texts": {
+    "de": "Ein aufständischer Soldat soll die Festung der Rotröcke auf dem Nutcracker Hill erstürmen. Über schräge Rampen und Leitern geht es nach oben zur feindlichen Fahne, während ein Soldat an der Spitze eine Kanonenkugel nach der anderen herunterrollen lässt. Das Spielprinzip entspricht „Donkey Kong“, mit Kugeln statt Fässern. Eine ablaufende Bonuszahl belohnt schnelles Vorankommen.\n\nSteckmodul (12 KByte) für den VC20 ohne Speichererweiterung, NTSC-Fassung, Steuerung per Joystick. Umsetzung des Apple-II-Spiels von Olaf Lubeck; die Grafik kommt mit wenigen Farben aus und ist dafür feiner aufgelöst.\n\nIm Titelbild genannt: I.C.G., Programmierer „Blip“",
+    "en": "A rebel soldier is to storm the redcoats' fortress on Nutcracker Hill. Sloping ramps and ladders lead up to the enemy flag, while a soldier at the top sends down one cannonball after another. The game follows the pattern of “Donkey Kong”, with cannonballs in place of barrels. A bonus counter running down rewards quick progress.\n\nCartridge (12 KB) for the unexpanded VIC-20, NTSC version, joystick control. A conversion of the Apple II game by Olaf Lubeck; the graphics use few colours in favour of finer resolution.\n\nCredited on the title screen: I.C.G., programmer “Blip”"
+  },
+  "images": {
+    "ss": "images/e7/e70a11a5041aa087348666bcd0c4a9d14e236640.png",
+    "sstitle": "images/b0/b0a6d7be48842dfdfc6c1d3197f08c93364d4cb0.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a847255985c2246b49d4765108e1c1c6c973bf8c",
+  "md5": "76273fc7fc3dc70033c9773b4eeff198",
+  "crc32": "0edd736e",
+  "size": 413905,
+  "format": "TAP",
+  "files": [
+    "Ultimate Tank (1982)(-)[8k].tap"
+  ],
+  "title": "Ultimate Tank",
+  "year": "1982",
+  "publisher": "Microfex",
+  "genres": [
+    "Shooter",
+    "Action"
+  ],
+  "players": "1-2",
+  "synopsis": "Panzer kämpfen auf einem Feld mit Bäumen und Bergen gegen Wellen mutierter Spinnen und riesiger Weltraumaugen. Gezeigt wird jeweils nur die nähere Umgebung des eigenen Panzers. Fahren und Schießen kosten Energie, die sich mit Energiezellen auffüllen lässt; eine nicht benötigte Zelle kann mitgenommen und wieder abgelegt werden. Zusätzlich lassen sich Minen legen.\n\nBraucht auf dem VC20 eine Speichererweiterung von 8 KByte. Zu Beginn werden Stufe und Zahl der Spieler abgefragt; zu zweit spielt man gleichzeitig mit nebeneinanderliegenden Ausschnitten. Panzer 1 wird mit dem Joystick gesteuert, Panzer 2 über die Tastatur (Z und X drehen, Punkt fährt, / schießt, Leertaste legt ab).",
+  "texts": {
+    "de": "Panzer kämpfen auf einem Feld mit Bäumen und Bergen gegen Wellen mutierter Spinnen und riesiger Weltraumaugen. Gezeigt wird jeweils nur die nähere Umgebung des eigenen Panzers. Fahren und Schießen kosten Energie, die sich mit Energiezellen auffüllen lässt; eine nicht benötigte Zelle kann mitgenommen und wieder abgelegt werden. Zusätzlich lassen sich Minen legen.\n\nBraucht auf dem VC20 eine Speichererweiterung von 8 KByte. Zu Beginn werden Stufe und Zahl der Spieler abgefragt; zu zweit spielt man gleichzeitig mit nebeneinanderliegenden Ausschnitten. Panzer 1 wird mit dem Joystick gesteuert, Panzer 2 über die Tastatur (Z und X drehen, Punkt fährt, / schießt, Leertaste legt ab).",
+    "en": "Tanks fight waves of mutant spiders and giant space eyes on a field of trees and mountains. Only the area around your own tank is visible. Driving and firing use up energy, which is topped up with energy cells; a cell that is not needed can be carried and put down again later. Mines can be laid as well.\n\nNeeds an 8 KB memory expansion on the VIC-20. The game first asks for the level and the number of players; two players play at the same time with their views side by side. Tank 1 uses the joystick, tank 2 the keyboard (Z and X turn, full stop drives, / fires, space drops an item)."
+  },
+  "images": {
+    "ss": "images/17/17c11c8251d3201669b06bbec9d149f38bf7bb84.png",
+    "sstitle": "images/3c/3cfe3d9ca8a196f9725431249f0bebf4f92c62a0.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

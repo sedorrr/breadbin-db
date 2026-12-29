@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "95a84b197071770fbd15bdcdaf22ce6278cd20b2",
+  "md5": "463e3a080e768adaa52268f32ef1ee5a",
+  "crc32": "46a43d49",
+  "size": 3578,
+  "format": "PRG",
+  "files": [
+    "African Escape (1982)(Rabbit).prg"
+  ],
+  "title": "African Escape",
+  "year": "1982",
+  "publisher": "Victory Software",
+  "developer": "Bruce Robinson",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Nach einem Flugzeugabsturz steht der einzige Überlebende in der Wüste und muss einen Weg aus Afrika finden. Unterwegs warten unter anderem Treibsand, Löwen, Schlangen und Kannibalen.\n\nTextabenteuer für den VC20 ohne Speichererweiterung; die Befehle werden auf Englisch über die Tastatur eingegeben. Victory Software führte es auch als „African Adventure“ in einer Sammlung mit drei Abenteuern, in Großbritannien hatte Mogul eine Lizenz.\n\nCode: Bruce Robinson",
+  "texts": {
+    "de": "Nach einem Flugzeugabsturz steht der einzige Überlebende in der Wüste und muss einen Weg aus Afrika finden. Unterwegs warten unter anderem Treibsand, Löwen, Schlangen und Kannibalen.\n\nTextabenteuer für den VC20 ohne Speichererweiterung; die Befehle werden auf Englisch über die Tastatur eingegeben. Victory Software führte es auch als „African Adventure“ in einer Sammlung mit drei Abenteuern, in Großbritannien hatte Mogul eine Lizenz.\n\nCode: Bruce Robinson",
+    "en": "After a plane crash the sole survivor stands in the desert and has to find a way out of Africa. Quicksand, lions, snakes and cannibals are among the dangers on the way.\n\nText adventure for the unexpanded VIC-20; commands are typed in English on the keyboard. Victory Software also listed it as “African Adventure” in a pack of three adventures, and Mogul held a licence for the United Kingdom.\n\nCode: Bruce Robinson"
+  },
+  "images": {
+    "ss": "images/da/daa733e0b99f5588be8a7b221dffce30d434be0d.png",
+    "sstitle": "images/ce/ce803543ff1f80bcd072476b882f545de0415700.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

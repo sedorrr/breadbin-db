@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "926061a98fb65d42011ec786612b29255cd2305d",
+  "md5": "8dc2ced04b50e47c4594b43e23d162f5",
+  "crc32": "06b7e55a",
+  "size": 600,
+  "format": "PRG",
+  "files": [
+    "Space Phreeks (1982)(Rabbit)[aka Space Phreaks][multipart].prg"
+  ],
+  "title": "Galactic Blitz",
+  "year": "1982",
+  "publisher": "Tronix",
+  "developer": "Jimmy Huey",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Der Spieler verteidigt sich mit einem Schiff am unteren Bildrand gegen Schwärme von Außerirdischen, die in Schleifen und Sturzflügen angreifen und Bomben abwerfen. Es gibt 15 Angriffsmuster, und mit der Zeit kommen die Gegner immer schneller herab.\n\nFür den VC20 ohne Speichererweiterung, in Maschinensprache geschrieben. Gesteuert wird mit dem Joystick: Das Schiff fährt nach links und rechts und schießt senkrecht nach oben. In Großbritannien erschien dasselbe Programm bei Rabbit Software unter dem Titel „Space Phreeks“.\n\nCode: Jimmy Huey",
+  "texts": {
+    "de": "Der Spieler verteidigt sich mit einem Schiff am unteren Bildrand gegen Schwärme von Außerirdischen, die in Schleifen und Sturzflügen angreifen und Bomben abwerfen. Es gibt 15 Angriffsmuster, und mit der Zeit kommen die Gegner immer schneller herab.\n\nFür den VC20 ohne Speichererweiterung, in Maschinensprache geschrieben. Gesteuert wird mit dem Joystick: Das Schiff fährt nach links und rechts und schießt senkrecht nach oben. In Großbritannien erschien dasselbe Programm bei Rabbit Software unter dem Titel „Space Phreeks“.\n\nCode: Jimmy Huey",
+    "en": "With a ship at the bottom of the screen the player fights off swarms of aliens that loop and dive while dropping bombs. There are 15 attack patterns, and the enemies descend faster as the game goes on.\n\nFor the unexpanded VIC-20, written in machine code. Played with a joystick: the ship moves left and right and fires straight up. In Britain Rabbit Software released the same program as “Space Phreeks”.\n\nCode: Jimmy Huey"
+  },
+  "images": {
+    "ss": "images/59/594d9c5e7b864a2c3cf5b9aae6217221ab270c5c.png",
+    "sstitle": "images/15/15076284390253e99742689f6e67afce9f43eb24.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

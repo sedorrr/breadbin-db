@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "c7eac521275811dd138ca4600ffb7891cfddfe5d",
+  "md5": "3444069c139c8cb70a9545dabd4eaf2c",
+  "crc32": "6383bd16",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Alien Demon (1983)(K-Tel)[8k].d64"
+  ],
+  "title": "Alien Demon",
+  "year": "1983",
+  "publisher": "K-Tel",
+  "genres": [
+    "Abenteuer / Grafik",
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Ein grafisches Abenteuer, das sich lose an den Film „Alien“ anlehnt: In einem Labyrinth von Räumen sucht der Spieler Gegenstände und muss dabei Droiden und dem Außerirdischen aus dem Weg gehen. Eine Anzeige unter dem Spielfeld gibt an, wie weit das Wesen noch entfernt ist. Ziel ist, möglichst lange durchzuhalten.\n\nVC20 mit 8 KByte Speichererweiterung, Steuerung mit der Tastatur (I, J, L, Leertaste, F7). Auf Kassette erschien das Spiel zusammen mit „Plague“.",
+  "texts": {
+    "de": "Ein grafisches Abenteuer, das sich lose an den Film „Alien“ anlehnt: In einem Labyrinth von Räumen sucht der Spieler Gegenstände und muss dabei Droiden und dem Außerirdischen aus dem Weg gehen. Eine Anzeige unter dem Spielfeld gibt an, wie weit das Wesen noch entfernt ist. Ziel ist, möglichst lange durchzuhalten.\n\nVC20 mit 8 KByte Speichererweiterung, Steuerung mit der Tastatur (I, J, L, Leertaste, F7). Auf Kassette erschien das Spiel zusammen mit „Plague“.",
+    "en": "A graphic adventure loosely based on the film “Alien”: in a maze of rooms the player looks for items while keeping out of the way of droids and the alien. A readout below the playfield shows how far away the creature is. The aim is to hold out as long as possible.\n\nRequires a VIC-20 with 8 KB of memory expansion and is played with the keyboard (I, J, L, Space, F7). On cassette the game was sold together with “Plague”."
+  },
+  "images": {
+    "ss": "images/53/533600213f03aff2ab575f66435b2419807a5c15.png",
+    "sstitle": "images/60/601661ff370e867970e6c5d23f862821a48275fd.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

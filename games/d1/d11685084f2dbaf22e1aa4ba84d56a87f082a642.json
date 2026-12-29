@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d11685084f2dbaf22e1aa4ba84d56a87f082a642",
+  "md5": "48d9ff115b93fe47ea60f8e367cdf4a9",
+  "crc32": "62c18aa3",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Face Maker (1983)(HES)(NTSC-PAL)[A000].crt"
+  ],
+  "title": "FaceMaker",
+  "year": "1983",
+  "publisher": "Human Engineered Software (HES)",
+  "developer": "Jay Stevens",
+  "genres": [
+    "Lernspiel"
+  ],
+  "players": "1",
+  "synopsis": "Ein Lernprogramm für kleine Kinder rund um ein gezeichnetes Gesicht. Im ersten Teil setzt man es aus verschiedenen Mündern, Augen, Ohren, Nasen und Frisuren zusammen. Im zweiten Teil bekommt es eine Folge von Bewegungen: lächeln, die Stirn runzeln, zwinkern, weinen, mit den Ohren wackeln, die Zunge herausstrecken. Der dritte Teil ist ein Merkspiel, in dem man eine immer längere Folge solcher Bewegungen wiederholt.\n\nModul für den VC20 ohne Speichererweiterung, läuft in PAL und NTSC; HES brachte es in Lizenz von Spinnaker heraus. Bedient wird es mit der Tastatur: 1 bis 3 wählen den Teil, Leertaste und RETURN ein Merkmal, die Anfangsbuchstaben der englischen Wörter eine Bewegung.\n\nCode: Jay Stevens (VC20)",
+  "texts": {
+    "de": "Ein Lernprogramm für kleine Kinder rund um ein gezeichnetes Gesicht. Im ersten Teil setzt man es aus verschiedenen Mündern, Augen, Ohren, Nasen und Frisuren zusammen. Im zweiten Teil bekommt es eine Folge von Bewegungen: lächeln, die Stirn runzeln, zwinkern, weinen, mit den Ohren wackeln, die Zunge herausstrecken. Der dritte Teil ist ein Merkspiel, in dem man eine immer längere Folge solcher Bewegungen wiederholt.\n\nModul für den VC20 ohne Speichererweiterung, läuft in PAL und NTSC; HES brachte es in Lizenz von Spinnaker heraus. Bedient wird es mit der Tastatur: 1 bis 3 wählen den Teil, Leertaste und RETURN ein Merkmal, die Anfangsbuchstaben der englischen Wörter eine Bewegung.\n\nCode: Jay Stevens (VC20)",
+    "en": "A learning program for young children built around a drawn face. In the first part it is put together from different mouths, eyes, ears, noses and hairstyles. In the second part it is given a sequence of movements: smile, frown, wink, cry, wiggle the ears, stick out the tongue. The third part is a memory game in which an ever longer sequence of these movements has to be repeated.\n\nCartridge for the unexpanded VIC-20, runs on PAL and NTSC machines; HES released it under licence from Spinnaker. It is operated from the keyboard: 1 to 3 select the part, space and RETURN a feature, and the initial letters of the words a movement.\n\nCode: Jay Stevens (VIC-20)"
+  },
+  "images": {
+    "ss": "images/41/41fc3ae6f45e6336cab432ffa2c549bd59c5c7d0.png",
+    "sstitle": "images/61/61cbda75d3369308cadffdc89612e991b3be4f20.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

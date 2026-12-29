@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d04de5f03b79d3ad533eaaed291feff1951a2d93",
+  "md5": "d2d4f9487040421dd982d1948ee8e882",
+  "crc32": "93b5be0c",
+  "size": 1021,
+  "format": "PRG",
+  "files": [
+    "Jewels (2005)(Carlsson, Anders).prg"
+  ],
+  "title": "Jewels",
+  "year": "2005",
+  "publisher": "Anders Carlsson",
+  "developer": "Anders Carlsson",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Auf einem Feld voller bunter Edelsteine werden zwei benachbarte Steine getauscht, um Reihen aus drei oder mehr gleichfarbigen zu bilden. Diese verschwinden, und von oben rücken neue nach. Eine Partie ist auf etwa zwei Minuten begrenzt.\n\nDas Spiel ist kleiner als 1 KByte, entstand für die MiniGame Compo und läuft auf dem VC20 ohne Speichererweiterung. Der Zeiger wird mit U, H, N und J (hoch, links, runter, rechts) bewegt, die Leertaste wählt einen Stein zum Tauschen; nach Spielende startet Return neu.\n\nCode: Anders Carlsson",
+  "texts": {
+    "de": "Auf einem Feld voller bunter Edelsteine werden zwei benachbarte Steine getauscht, um Reihen aus drei oder mehr gleichfarbigen zu bilden. Diese verschwinden, und von oben rücken neue nach. Eine Partie ist auf etwa zwei Minuten begrenzt.\n\nDas Spiel ist kleiner als 1 KByte, entstand für die MiniGame Compo und läuft auf dem VC20 ohne Speichererweiterung. Der Zeiger wird mit U, H, N und J (hoch, links, runter, rechts) bewegt, die Leertaste wählt einen Stein zum Tauschen; nach Spielende startet Return neu.\n\nCode: Anders Carlsson",
+    "en": "On a board full of coloured jewels two neighbouring stones are swapped to form rows of three or more of the same colour. These disappear and new ones move in from above. A game is limited to about two minutes.\n\nThe game is smaller than 1 KB, was made for the MiniGame Compo and runs on the unexpanded VIC-20. The cursor is moved with U, H, N and J (up, left, down, right) and Space selects a stone to swap; after the game is over, Return starts again.\n\nCode: Anders Carlsson"
+  },
+  "images": {
+    "ss": "images/9e/9e41b8e31f52b477482a86ad2c57f50675693aa3.png",
+    "sstitle": "images/9e/9e41b8e31f52b477482a86ad2c57f50675693aa3.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

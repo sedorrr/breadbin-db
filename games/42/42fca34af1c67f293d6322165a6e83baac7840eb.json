@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "42fca34af1c67f293d6322165a6e83baac7840eb",
+  "md5": "678592cf078914ce8f2bc5a45e704e8d",
+  "crc32": "fed52393",
+  "size": 8195,
+  "format": "CRT",
+  "files": [
+    "Adventureland (1981)(Commodore)[SYS 32592][6000][multipart].crt"
+  ],
+  "title": "Adventureland",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Scott Adams, Andy Finkel",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textabenteuer, in dem 13 verlorene Schätze gefunden und an den richtigen Ort gebracht werden müssen. Der Weg führt durch eine Märchenlandschaft mit Sumpf, Treibsand und einem Irrgarten. Befehle bestehen aus einem oder zwei englischen Wörtern, etwa einer Richtung oder „CLIMB TREE“. Es ist der erste Teil der Adventure-Reihe von Scott Adams.\n\n16-KB-Modul (VIC-1914), läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Nach dem Einschalten wird es mit SYS 32592 gestartet. Bedienung über die Tastatur, Texte auf Englisch; ein gespeicherter Spielstand kann beim Start geladen werden.\n\nOriginal: Scott Adams · Code: Andy Finkel (VC20)",
+  "texts": {
+    "de": "Textabenteuer, in dem 13 verlorene Schätze gefunden und an den richtigen Ort gebracht werden müssen. Der Weg führt durch eine Märchenlandschaft mit Sumpf, Treibsand und einem Irrgarten. Befehle bestehen aus einem oder zwei englischen Wörtern, etwa einer Richtung oder „CLIMB TREE“. Es ist der erste Teil der Adventure-Reihe von Scott Adams.\n\n16-KB-Modul (VIC-1914), läuft ohne Speichererweiterung auf PAL- und NTSC-Geräten. Nach dem Einschalten wird es mit SYS 32592 gestartet. Bedienung über die Tastatur, Texte auf Englisch; ein gespeicherter Spielstand kann beim Start geladen werden.\n\nOriginal: Scott Adams · Code: Andy Finkel (VC20)",
+    "en": "Text adventure in which 13 lost treasures have to be found and taken to the right place. The journey leads through a fairy-tale landscape with a swamp, quicksand and a maze. Commands consist of one or two English words, such as a direction or “CLIMB TREE”. It is the first part of Scott Adams' Adventure series.\n\n16 KB cartridge (VIC-1914) that runs without a memory expansion on PAL and NTSC machines. After switching on, it is started with SYS 32592. Keyboard control, text in English; a saved game can be restored at the start.\n\nOriginal: Scott Adams · Code: Andy Finkel (VIC-20)"
+  },
+  "images": {
+    "ss": "images/9a/9acda3706b692eb9480a02067d29f06eb25d72f5.png",
+    "sstitle": "images/d6/d6fc14c0d1901da8e2506c7da2ccb6cff5db2e4f.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

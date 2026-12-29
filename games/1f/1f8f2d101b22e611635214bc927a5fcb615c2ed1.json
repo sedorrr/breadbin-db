@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "sha1": "1f8f2d101b22e611635214bc927a5fcb615c2ed1",
+  "md5": "e674a9dd28f8181d389c6c8a96031245",
+  "crc32": "7c71eacd",
+  "size": 1607,
+  "format": "PRG",
+  "files": [
+    "Cosmic Battle (1982)(Rabbit)[multipart].prg"
+  ],
+  "title": "Cosmic Battle",
+  "year": "1982",
+  "publisher": "Rabbit Software",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Als Pilot eines Sternenjägers gerät man in den Hinterhalt einer außerirdischen Angriffsflotte und soll möglichst viele Gegner mitnehmen. Der Bildschirm zeigt den Blick aus dem Cockpit. Laser, Photonentorpedos und Schutzschilde verbrauchen ebenso wie der Flug Energie aus einem Vorrat von 1.000 Einheiten; ein gelbes Tankschiff bringt bei einem Treffer 50 Einheiten zurück.\n\nVC20 ohne Speichererweiterung. Vor dem Hauptprogramm läuft eine Anleitung, die das eigentliche Spiel nachlädt. Gelenkt wird mit den Tasten rund um S (Q, W, E, A, D, Z, X, C), F1 schaltet die Schilde ein, Return feuert Laser und die Leertaste Photonentorpedos.",
+  "texts": {
+    "de": "Als Pilot eines Sternenjägers gerät man in den Hinterhalt einer außerirdischen Angriffsflotte und soll möglichst viele Gegner mitnehmen. Der Bildschirm zeigt den Blick aus dem Cockpit. Laser, Photonentorpedos und Schutzschilde verbrauchen ebenso wie der Flug Energie aus einem Vorrat von 1.000 Einheiten; ein gelbes Tankschiff bringt bei einem Treffer 50 Einheiten zurück.\n\nVC20 ohne Speichererweiterung. Vor dem Hauptprogramm läuft eine Anleitung, die das eigentliche Spiel nachlädt. Gelenkt wird mit den Tasten rund um S (Q, W, E, A, D, Z, X, C), F1 schaltet die Schilde ein, Return feuert Laser und die Leertaste Photonentorpedos.",
+    "en": "As the pilot of a star fighter the player is ambushed by an alien attack force and tries to take as many of the enemy along as possible. The screen shows the view from the cockpit. Lasers, photon torpedoes and shields, as well as flying itself, use up energy from a supply of 1,000 units; hitting a yellow tanker returns 50 units.\n\nUnexpanded VIC-20. An instruction program runs first and then loads the actual game. Steering uses the keys around S (Q, W, E, A, D, Z, X, C), F1 raises the shields, Return fires lasers and the space bar fires photon torpedoes."
+  },
+  "images": {
+    "ss": "images/20/20a2217cf3be6f3a02472dbf5a943d566a2a2615.png",
+    "sstitle": "images/20/20a2217cf3be6f3a02472dbf5a943d566a2a2615.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "daf684eeb7ea41890ace223e59b42c934660cf5b",
+  "md5": "01ae7923c396a526e25b1aacce8c3c75",
+  "crc32": "d9e831ae",
+  "size": 322158,
+  "format": "TAP",
+  "files": [
+    "Cannibal (1982)(Yorkshire Microcomputers).tap"
+  ],
+  "title": "Cannibal",
+  "year": "1982",
+  "publisher": "Yorkshire Microcomputers",
+  "developer": "P. Edmond",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Ein Labyrinthspiel im Stil von Pac-Man: Der Spieler frisst Nüsse (1 Punkt) und Quadrate (10 Punkte), während zwei Kannibalen durch die Gänge laufen. Ein besonderes Feld färbt sie blau, dann lassen sie sich für je 20 Punkte fressen. Der Totenkopf, der sich ebenfalls durch das Labyrinth bewegt, bleibt immer tödlich. Es gibt fünf Leben.\n\nKassette für den VC20 ohne Speichererweiterung; ein Vorprogramm mit Anleitung lädt das Hauptprogramm nach. Gesteuert wird mit dem Joystick oder den Tasten Y (hoch), B (runter), G (links) und H (rechts).\n\nCode: P. Edmond",
+  "texts": {
+    "de": "Ein Labyrinthspiel im Stil von Pac-Man: Der Spieler frisst Nüsse (1 Punkt) und Quadrate (10 Punkte), während zwei Kannibalen durch die Gänge laufen. Ein besonderes Feld färbt sie blau, dann lassen sie sich für je 20 Punkte fressen. Der Totenkopf, der sich ebenfalls durch das Labyrinth bewegt, bleibt immer tödlich. Es gibt fünf Leben.\n\nKassette für den VC20 ohne Speichererweiterung; ein Vorprogramm mit Anleitung lädt das Hauptprogramm nach. Gesteuert wird mit dem Joystick oder den Tasten Y (hoch), B (runter), G (links) und H (rechts).\n\nCode: P. Edmond",
+    "en": "A maze game in the style of Pac-Man: the player eats nuts (1 point) and squares (10 points) while two cannibals roam the corridors. A special square turns them blue, and they can then be eaten for 20 points each. The skull that also moves through the maze is always deadly. There are five lives.\n\nCassette for the unexpanded VIC-20; an introductory program with instructions loads the main program. Played with a joystick or the keys Y (up), B (down), G (left) and H (right).\n\nCode: P. Edmond"
+  },
+  "images": {
+    "ss": "images/20/20d62691f58b9c03a9063f6adaa48502df961c0b.png",
+    "sstitle": "images/85/85b5499684744152cef39982f7b6039f768c2db7.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

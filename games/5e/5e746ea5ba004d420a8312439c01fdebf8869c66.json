@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "5e746ea5ba004d420a8312439c01fdebf8869c66",
+  "md5": "841b94181068fcf25b4cb440752860bb",
+  "crc32": "c49dc3c6",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Dig Dug (1983)(Atari)(NTSC)[A000][multipart].crt"
+  ],
+  "title": "Dig Dug",
+  "year": "1983",
+  "publisher": "Atarisoft",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Dig Dug gräbt sich durch das Erdreich und legt dabei seine eigenen Gänge an. Die runden Pookas und die Fygars verfolgen ihn; er bläst sie mit einer Luftpumpe auf, bis sie platzen, oder lässt Felsbrocken auf sie fallen. Für kurze Zeit können die Gegner als Augenpaar durch die Erde wandern. Je weniger von ihnen übrig sind, desto schneller werden sie.\n\nVon Namco lizenzierte Umsetzung des Spielautomaten, erschienen als 16-KB-Steckmodul der Atari-Marke Atarisoft. Läuft ohne Speichererweiterung und ist für NTSC ausgelegt. Gesteuert wird mit dem Joystick; F1 startet das Spiel, mit F3 wählt man zwei Spieler, mit F5 die Optionen.",
+  "texts": {
+    "de": "Dig Dug gräbt sich durch das Erdreich und legt dabei seine eigenen Gänge an. Die runden Pookas und die Fygars verfolgen ihn; er bläst sie mit einer Luftpumpe auf, bis sie platzen, oder lässt Felsbrocken auf sie fallen. Für kurze Zeit können die Gegner als Augenpaar durch die Erde wandern. Je weniger von ihnen übrig sind, desto schneller werden sie.\n\nVon Namco lizenzierte Umsetzung des Spielautomaten, erschienen als 16-KB-Steckmodul der Atari-Marke Atarisoft. Läuft ohne Speichererweiterung und ist für NTSC ausgelegt. Gesteuert wird mit dem Joystick; F1 startet das Spiel, mit F3 wählt man zwei Spieler, mit F5 die Optionen.",
+    "en": "Dig Dug burrows through the soil, making his own tunnels as he goes. The round Pookas and the Fygars chase him; he inflates them with an air pump until they burst, or drops rocks on them. For short periods the enemies can move through the earth as a pair of eyes. The fewer of them are left, the faster they become.\n\nA conversion of the arcade game licensed from Namco, released as a 16 KB cartridge on Atari's Atarisoft label. It runs without a memory expansion and is designed for NTSC. Played with a joystick; F1 starts the game, F3 selects two players and F5 the options."
+  },
+  "images": {
+    "ss": "images/d5/d55cd93b03632a905c27aece492f29e7a59cc832.png",
+    "sstitle": "images/b8/b87c8c3ba61306e9910c7fdcebe8de9cbee875aa.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

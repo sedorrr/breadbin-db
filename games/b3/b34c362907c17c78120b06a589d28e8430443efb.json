@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "b34c362907c17c78120b06a589d28e8430443efb",
+  "md5": "1ce2fe77e083c98a19541c1fec93246c",
+  "crc32": "2a26ef6c",
+  "size": 4096,
+  "format": "CRT",
+  "files": [
+    "Astroblitz (1982)(Creative)(NTSC)[a][A000].crt"
+  ],
+  "title": "Astroblitz",
+  "year": "1982",
+  "publisher": "Creative Software",
+  "developer": "Tom Griner",
+  "genres": [
+    "Shoot'em Up / Horizontal",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Seitlich scrollendes Weltraumspiel nach dem Vorbild des Automaten „Defender“. Ein Raumschiff fliegt über die Oberfläche und schießt auf angreifende Gegner. Die besten Ergebnisse stehen in einer Liste mit zehn Plätzen.\n\nErschien als Steckmodul mit 4 KByte Programm für den VC20 ohne Speichererweiterung, in getrennten Fassungen für PAL und NTSC. Das Bild reicht bis in den Rahmenbereich. Gesteuert wird mit dem Joystick; das Spiel beginnt, wenn man ihn nach oben drückt und dabei feuert.\n\nCode: Tom Griner",
+  "texts": {
+    "de": "Seitlich scrollendes Weltraumspiel nach dem Vorbild des Automaten „Defender“. Ein Raumschiff fliegt über die Oberfläche und schießt auf angreifende Gegner. Die besten Ergebnisse stehen in einer Liste mit zehn Plätzen.\n\nErschien als Steckmodul mit 4 KByte Programm für den VC20 ohne Speichererweiterung, in getrennten Fassungen für PAL und NTSC. Das Bild reicht bis in den Rahmenbereich. Gesteuert wird mit dem Joystick; das Spiel beginnt, wenn man ihn nach oben drückt und dabei feuert.\n\nCode: Tom Griner",
+    "en": "Sideways-scrolling space game modelled on the arcade machine “Defender”. A spaceship flies above the surface and fires at attacking enemies. The best results are kept in a list with ten places.\n\nReleased on cartridge with a 4 KB program for the unexpanded VIC-20, in separate versions for PAL and NTSC. The picture extends into the border area. Played with a joystick; the game starts when it is pushed up while firing.\n\nCode: Tom Griner"
+  },
+  "images": {
+    "ss": "images/39/399dbea00216306c676463937a04803d699be9d2.png",
+    "sstitle": "images/03/03f73880ec390a9cd4a08d66d7293504b9677da4.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

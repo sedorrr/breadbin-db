@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "96714fc88ade7bcd1a01e39ad1f0d12fef360730",
+  "md5": "6f0198ab874cdbf46bac942a9d7d32a2",
+  "crc32": "f07cbbc6",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "Frogger '07 (2007)(Richards, Glen)[16k].d64"
+  ],
+  "title": "Frogger '07",
+  "year": "2007",
+  "publisher": "Victragic",
+  "developer": "Glen Richards",
+  "genres": [
+    "Arcade",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Ein Frosch soll über eine stark befahrene Straße und einen Fluss in eine der fünf Buchten am oberen Rand gelangen. Auf der Straße weicht er Fahrzeugen aus, auf dem Wasser springt er über Baumstämme und Schildkröten. Sind alle fünf Buchten besetzt, beginnt die nächste Runde; ab der zweiten tauchen Krokodile auf, ab der dritten Schlangen. Dabei läuft die Zeit mit.\n\nUmsetzung des Konami-Automaten von 1981 als Hobbyprojekt, nicht zu verwechseln mit den Frogger-Fassungen der 1980er Jahre für den VC20. Benötigt 16 KByte Speichererweiterung, läuft mit PAL und NTSC und wurde als Diskettenabbild veröffentlicht. Gestartet wird mit dem Feuerknopf des Joysticks.\n\nCode: Glen Richards",
+  "texts": {
+    "de": "Ein Frosch soll über eine stark befahrene Straße und einen Fluss in eine der fünf Buchten am oberen Rand gelangen. Auf der Straße weicht er Fahrzeugen aus, auf dem Wasser springt er über Baumstämme und Schildkröten. Sind alle fünf Buchten besetzt, beginnt die nächste Runde; ab der zweiten tauchen Krokodile auf, ab der dritten Schlangen. Dabei läuft die Zeit mit.\n\nUmsetzung des Konami-Automaten von 1981 als Hobbyprojekt, nicht zu verwechseln mit den Frogger-Fassungen der 1980er Jahre für den VC20. Benötigt 16 KByte Speichererweiterung, läuft mit PAL und NTSC und wurde als Diskettenabbild veröffentlicht. Gestartet wird mit dem Feuerknopf des Joysticks.\n\nCode: Glen Richards",
+    "en": "A frog has to cross a busy road and a river to reach one of the five bays at the top of the screen. On the road it dodges vehicles, on the water it hops across logs and turtles. Once all five bays are filled the next round begins; crocodiles appear from the second round and snakes from the third. All the while a timer is running.\n\nA hobby conversion of Konami's 1981 arcade game, not to be confused with the Frogger versions released for the VIC-20 in the 1980s. Needs 16 KB of memory expansion, runs on PAL and NTSC and was released as a disk image. The game is started with the joystick's fire button.\n\nCode: Glen Richards"
+  },
+  "images": {
+    "ss": "images/7c/7c1da6f2663ef2affef463b13019900c3659f71b.png",
+    "sstitle": "images/f8/f80b3644122a5faa5d5274ab7d43534c85ee8dd1.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

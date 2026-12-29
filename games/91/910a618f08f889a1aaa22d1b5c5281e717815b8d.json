@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "910a618f08f889a1aaa22d1b5c5281e717815b8d",
+  "md5": "9c3cf7f866650ab79403236c5e68241e",
+  "crc32": "be3d8163",
+  "size": 473580,
+  "format": "TAP",
+  "files": [
+    "Metagalactic Llamas Battle at the Edge of Time (1983)(Llamasoft).tap"
+  ],
+  "title": "Metagalactic Llamas Battle at the Edge of Time",
+  "year": "1983",
+  "publisher": "Llamasoft",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Lama verteidigt einen Außenposten am Rand der Zeit gegen Spinnen, die sich an Fäden herablassen. Erreichen sie den Boden, verwandeln sie sich in Weeviloids und kriechen auf das Lama zu. Die Laserschüsse prallen an den Bildrändern und an einem verschiebbaren Kraftfeld im oberen Bereich ab, sodass man Gegner über Bande treffen muss. Der Schwierigkeitsgrad lässt sich in 32 Stufen wählen.\n\nLäuft auf dem VC20 ohne Speichererweiterung; PAL-Fassung. Gesteuert wird mit dem Joystick: Hoch und Runter verschieben das Kraftfeld, der Feuerknopf schießt in Laufrichtung. F1 stellt die Anfangsstufe ein, F7 startet.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Ein Lama verteidigt einen Außenposten am Rand der Zeit gegen Spinnen, die sich an Fäden herablassen. Erreichen sie den Boden, verwandeln sie sich in Weeviloids und kriechen auf das Lama zu. Die Laserschüsse prallen an den Bildrändern und an einem verschiebbaren Kraftfeld im oberen Bereich ab, sodass man Gegner über Bande treffen muss. Der Schwierigkeitsgrad lässt sich in 32 Stufen wählen.\n\nLäuft auf dem VC20 ohne Speichererweiterung; PAL-Fassung. Gesteuert wird mit dem Joystick: Hoch und Runter verschieben das Kraftfeld, der Feuerknopf schießt in Laufrichtung. F1 stellt die Anfangsstufe ein, F7 startet.\n\nCode: Jeff Minter",
+    "en": "A llama defends an outpost at the edge of time against spiders that lower themselves on threads. When they reach the ground they mutate into Weeviloids and crawl towards the llama. The laser shots bounce off the screen edges and a movable force field in the upper area, so enemies have to be hit on the rebound. There are 32 selectable skill levels.\n\nRuns on the unexpanded VIC-20; PAL version. Played with a joystick: up and down move the force field, and the fire button shoots in the direction the llama is moving. F1 sets the starting level, F7 begins the game.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/3b/3b8f9a1ccfa531584cdf28156b4f936f43c49786.png",
+    "sstitle": "images/00/00fceee82e28c5641a567baddb2cd728ee209bc0.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "1e94d742abdf649e484abc7e1246c419070b3722",
+  "md5": "ca940f08b76b5cc222b68dcb466e4041",
+  "crc32": "a4cc5da7",
+  "size": 1347653,
+  "format": "TAP",
+  "files": [
+    "Sidewinder (1982)(Tronix)[8k].tap"
+  ],
+  "title": "Sidewinder",
+  "year": "1982",
+  "publisher": "Tronix",
+  "developer": "Jimmy Huey",
+  "genres": [
+    "Shoot'em Up / Horizontal"
+  ],
+  "players": "1",
+  "synopsis": "Mit einem Kampfhubschrauber verteidigt der Spieler den letzten Radarturm der Erde gegen Außerirdische. Über einer scrollenden Berglandschaft schießt er auf Kapseln und schnelle Oblitojets und weicht Stalker-Bomben aus; eine Übersichtskarte am oberen Rand zeigt das Gelände. Es gibt zehn Kampfstufen, den ersten zusätzlichen Hubschrauber bei 3.000 Punkten.\n\nDas Spiel erschien auf Kassette, ist vollständig in Maschinensprache geschrieben und braucht mindestens 8 KByte Speichererweiterung. Gesteuert wird mit dem Joystick. Im Titelbild steht der Name des Entwicklerteams Dragonfly.\n\nCode: Jimmy Huey",
+  "texts": {
+    "de": "Mit einem Kampfhubschrauber verteidigt der Spieler den letzten Radarturm der Erde gegen Außerirdische. Über einer scrollenden Berglandschaft schießt er auf Kapseln und schnelle Oblitojets und weicht Stalker-Bomben aus; eine Übersichtskarte am oberen Rand zeigt das Gelände. Es gibt zehn Kampfstufen, den ersten zusätzlichen Hubschrauber bei 3.000 Punkten.\n\nDas Spiel erschien auf Kassette, ist vollständig in Maschinensprache geschrieben und braucht mindestens 8 KByte Speichererweiterung. Gesteuert wird mit dem Joystick. Im Titelbild steht der Name des Entwicklerteams Dragonfly.\n\nCode: Jimmy Huey",
+    "en": "Flying a combat helicopter, the player defends Earth's last radar tower against aliens. Above a scrolling mountain landscape he shoots at pods and fast Oblitojets and dodges Stalker bombs; an overview map at the top edge shows the terrain. There are ten battle levels, with the first extra helicopter at 3,000 points.\n\nThe game was released on cassette, is written entirely in machine code and needs a memory expansion of at least 8 KB. It is controlled with the joystick. The title screen carries the name of the development team Dragonfly.\n\nCode: Jimmy Huey"
+  },
+  "images": {
+    "ss": "images/c2/c2ad8315d4fd819c9d3010bee51476450cc575a3.png",
+    "sstitle": "images/61/61b5ca66289f0e12e6af9cedf30a332cf1d908de.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

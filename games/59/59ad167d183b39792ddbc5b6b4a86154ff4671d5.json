@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "59ad167d183b39792ddbc5b6b4a86154ff4671d5",
+  "md5": "8ae5c1ac9de1b04a2e27e22773905d7d",
+  "crc32": "c0253053",
+  "size": 9048,
+  "format": "PRG",
+  "files": [
+    "Envahi.prg"
+  ],
+  "title": "Envahi Remastered",
+  "year": "2026",
+  "publisher": "Xerra",
+  "developer": "Tony Brice (Xerra)",
+  "genres": [
+    "Shoot'em Up"
+  ],
+  "players": "1",
+  "synopsis": "Eine überarbeitete Fassung des Virgin-Spiels „Envahi“ von Jeremy Walker. Mit einem Hubschrauber verteidigt der Spieler eine Stadt und den Staudamm daneben. Bricht der Damm nach drei Treffern an derselben Stelle, wird die Stadt überflutet; ein Mutterschiff setzt zusätzlich Angreifer ab. Neu sind ein Demomodus, eine Bestenliste, drei Schwierigkeitsgrade, wechselnde Tageszeiten, eine Smart Bomb je Leben und behobene Fehler. Das Original lief teils in BASIC, diese Fassung ganz in Maschinensprache.\n\nProgramm für den VC20 mit 8-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick oder den Tasten Z, X, Semikolon, Schrägstrich und Leertaste; Return zündet die Smart Bomb.",
+  "texts": {
+    "de": "Eine überarbeitete Fassung des Virgin-Spiels „Envahi“ von Jeremy Walker. Mit einem Hubschrauber verteidigt der Spieler eine Stadt und den Staudamm daneben. Bricht der Damm nach drei Treffern an derselben Stelle, wird die Stadt überflutet; ein Mutterschiff setzt zusätzlich Angreifer ab. Neu sind ein Demomodus, eine Bestenliste, drei Schwierigkeitsgrade, wechselnde Tageszeiten, eine Smart Bomb je Leben und behobene Fehler. Das Original lief teils in BASIC, diese Fassung ganz in Maschinensprache.\n\nProgramm für den VC20 mit 8-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick oder den Tasten Z, X, Semikolon, Schrägstrich und Leertaste; Return zündet die Smart Bomb.",
+    "en": "A revised version of the Virgin game “Envahi” by Jeremy Walker. Flying a helicopter, the player defends a city and the dam beside it. If the dam breaks after three hits in the same place the city is flooded, and a mothership drops further attackers. New are a demo mode, a high score table, three skill levels, changing times of day, one smart bomb per life and bug fixes. The original ran partly in BASIC, this version entirely in machine code.\n\nProgram for the VIC-20 with 8 KB expansion, runs on PAL and NTSC machines. Played with a joystick or with Z, X, semicolon, slash and space; Return sets off the smart bomb."
+  },
+  "images": {
+    "ss": "images/e7/e7a6027a01e3db333d14aa6d21f3ad2498c4dc15.png",
+    "sstitle": "images/e9/e91037b491b8cfa85c90da9690c0b0875ea25fad.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

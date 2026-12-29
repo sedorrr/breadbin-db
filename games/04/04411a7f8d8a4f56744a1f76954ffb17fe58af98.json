@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "04411a7f8d8a4f56744a1f76954ffb17fe58af98",
+  "md5": "e06e724259b113795ce938bcc3931c6e",
+  "crc32": "42328bc0",
+  "size": 190166,
+  "format": "TAP",
+  "files": [
+    "Snakman (1981)(Microdigital).tap"
+  ],
+  "title": "Snakman",
+  "year": "1981",
+  "publisher": "Microdigital",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Ein Labyrinthspiel nach dem Vorbild von „Pac-Man“: Die Spielfigur frisst die Punkte in den Gängen auf, während vier Geister sie verfolgen. In den Ecken liegen größere Kraftpunkte, und mit steigendem Punktestand wird das Spiel schneller.\n\nVC20 ohne Speichererweiterung, Kassette, in Maschinensprache geschrieben. Microdigital brachte später auch eine Fassung für den C64 heraus.",
+  "texts": {
+    "de": "Ein Labyrinthspiel nach dem Vorbild von „Pac-Man“: Die Spielfigur frisst die Punkte in den Gängen auf, während vier Geister sie verfolgen. In den Ecken liegen größere Kraftpunkte, und mit steigendem Punktestand wird das Spiel schneller.\n\nVC20 ohne Speichererweiterung, Kassette, in Maschinensprache geschrieben. Microdigital brachte später auch eine Fassung für den C64 heraus.",
+    "en": "A maze game modelled on “Pac-Man”: the player's character eats the dots in the corridors while four ghosts chase it. Larger power pills lie in the corners, and the game gets faster as the score rises.\n\nRuns on the unexpanded VIC-20, from cassette, written in machine code. Microdigital later also released a version for the C64."
+  },
+  "images": {
+    "ss": "images/4b/4b954350d25d3eaa80131cc9ef97c133607c073f.png",
+    "sstitle": "images/32/32eab5b6e5292144af0638b0c5dbb309a2d65404.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

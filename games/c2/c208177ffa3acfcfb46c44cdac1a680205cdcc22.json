@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "c208177ffa3acfcfb46c44cdac1a680205cdcc22",
+  "md5": "75104a9921345e8281d31af805781aab",
+  "crc32": "acce5aa8",
+  "size": 3567,
+  "format": "PRG",
+  "files": [
+    "Astro Nell (2004)(Cosine)(PAL).prg"
+  ],
+  "title": "Astro Nell",
+  "year": "2004",
+  "publisher": "Cosine",
+  "developer": "Matt Simmonds",
+  "genres": [
+    "Plattform",
+    "Geschicklichkeit"
+  ],
+  "players": "1",
+  "synopsis": "Nells Raumschiff ist abgestürzt, und als Treibstoff braucht sie die Sterne, die in der Umgebung verstreut liegen. Sie läuft und springt über Plattformen von Bild zu Bild, weicht den Bewohnern aus und sammelt alle 88 Sterne ein, während ein Zähler die Zeit herunterzählt. Der Aufbau mit umschaltenden Bildschirmen erinnert an „Jet Set Willy“.\n\nLäuft auf dem VC20 ohne Speichererweiterung und kommt mit den rund 3,5 KByte freien Speichers aus. Gesteuert wird mit dem Joystick; es gibt Fassungen für PAL und NTSC. Später erschien das Spiel auch bei Cronosoft. Der Autor stellt außerdem den Quelltext und eine Karte des Spielfelds bereit.\n\nCode: Matt Simmonds (4mat)",
+  "texts": {
+    "de": "Nells Raumschiff ist abgestürzt, und als Treibstoff braucht sie die Sterne, die in der Umgebung verstreut liegen. Sie läuft und springt über Plattformen von Bild zu Bild, weicht den Bewohnern aus und sammelt alle 88 Sterne ein, während ein Zähler die Zeit herunterzählt. Der Aufbau mit umschaltenden Bildschirmen erinnert an „Jet Set Willy“.\n\nLäuft auf dem VC20 ohne Speichererweiterung und kommt mit den rund 3,5 KByte freien Speichers aus. Gesteuert wird mit dem Joystick; es gibt Fassungen für PAL und NTSC. Später erschien das Spiel auch bei Cronosoft. Der Autor stellt außerdem den Quelltext und eine Karte des Spielfelds bereit.\n\nCode: Matt Simmonds (4mat)",
+    "en": "Nell's spaceship has crashed, and the stars scattered around the area are the fuel she needs. She runs and jumps across platforms from screen to screen, avoids the inhabitants and collects all 88 stars while a counter ticks down the time. The flick-screen layout recalls “Jet Set Willy”.\n\nRuns on the unexpanded VIC-20 and fits into its roughly 3.5 KB of free memory. Played with a joystick; there are versions for PAL and NTSC. The game was later also released by Cronosoft. The author additionally provides the source code and a map of the playing area.\n\nCode: Matt Simmonds (4mat)"
+  },
+  "images": {
+    "ss": "images/16/1651ceaadb4d149a439deb922a066f7ee87b2bc8.png",
+    "sstitle": "images/a7/a7e1a016999f12776b39f2e5467f577aa18327e4.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

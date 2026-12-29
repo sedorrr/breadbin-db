@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "429b4f142b95263e12a277837aa576140a69c844",
+  "md5": "73c3b83934010c17c1b47114d93281ac",
+  "crc32": "8d2a89ea",
+  "size": 561418,
+  "format": "TAP",
+  "files": [
+    "Sword of Hrakel (1983)(Romik)[8k].tap"
+  ],
+  "title": "Sword of Hrakel",
+  "year": "1983",
+  "publisher": "Romik Software",
+  "developer": "David Angier, Andrew Baillie",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Ein Textadventure: Ein böser Magier hat das Dorf der Spielfigur entvölkert, und um den Fluch zu brechen, muss er gefunden und getötet werden. Dafür braucht es das verschollene Schwert. Unterwegs sind Rätsel zu lösen, die Eingaben erfolgen auf Englisch als Befehle aus Verb und Hauptwort.\n\nZeitgenössische Quellen nennen die 3-KByte-Speichererweiterung; die erhaltenen Programmdateien sind für einen VC20 mit 8-KByte-Erweiterung eingerichtet. Spielstände lassen sich speichern und laden, Sprache ist Englisch.\n\nCode: David Angier, Andrew Baillie",
+  "texts": {
+    "de": "Ein Textadventure: Ein böser Magier hat das Dorf der Spielfigur entvölkert, und um den Fluch zu brechen, muss er gefunden und getötet werden. Dafür braucht es das verschollene Schwert. Unterwegs sind Rätsel zu lösen, die Eingaben erfolgen auf Englisch als Befehle aus Verb und Hauptwort.\n\nZeitgenössische Quellen nennen die 3-KByte-Speichererweiterung; die erhaltenen Programmdateien sind für einen VC20 mit 8-KByte-Erweiterung eingerichtet. Spielstände lassen sich speichern und laden, Sprache ist Englisch.\n\nCode: David Angier, Andrew Baillie",
+    "en": "A text adventure: an evil mage has depopulated the player's village, and to lift the curse he has to be found and killed. That requires the missing sword. There are puzzles to solve along the way, and commands are typed in English as verb and noun.\n\nContemporary sources name the 3 KB memory expansion; the known program files are set up for a VIC-20 with an 8 KB expansion. Games can be saved and loaded, and the language is English.\n\nCode: David Angier, Andrew Baillie"
+  },
+  "images": {
+    "ss": "images/d4/d4d20157a5ce14b3d421647ed3a45c619d679dc0.png",
+    "sstitle": "images/f7/f7434cfef794ee6af02e81216153aaf5dc93050d.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

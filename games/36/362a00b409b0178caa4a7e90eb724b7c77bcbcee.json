@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "362a00b409b0178caa4a7e90eb724b7c77bcbcee",
+  "md5": "6761e3ea6ef7641a16be75cb7f3e0890",
+  "crc32": "98635638",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "tinyquest.d64"
+  ],
+  "title": "Tiny Quest",
+  "year": "2026",
+  "publisher": "Outsoftware",
+  "developer": "Outsoftware",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1",
+  "synopsis": "Ein Plattformabenteuer, dessen Vorlage 2020 von Digital Monastery stammt. Der Spieler läuft und springt durch die Räume, weicht Gegnern und Hindernissen aus und sucht den Weg zum nächsten Abschnitt. Über ein Passwort lässt sich ein erreichter Level wieder aufnehmen.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Die Level werden nachgeladen, die Diskette muss also eingelegt bleiben. Gesteuert wird mit dem Joystick oder mit O und P, Leertaste oder Feuer springt.\n\nOriginal: WANAX (Code), RAFFOX (Grafik)",
+  "texts": {
+    "de": "Ein Plattformabenteuer, dessen Vorlage 2020 von Digital Monastery stammt. Der Spieler läuft und springt durch die Räume, weicht Gegnern und Hindernissen aus und sucht den Weg zum nächsten Abschnitt. Über ein Passwort lässt sich ein erreichter Level wieder aufnehmen.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC. Die Level werden nachgeladen, die Diskette muss also eingelegt bleiben. Gesteuert wird mit dem Joystick oder mit O und P, Leertaste oder Feuer springt.\n\nOriginal: WANAX (Code), RAFFOX (Grafik)",
+    "en": "A platform adventure whose original was made by Digital Monastery in 2020. The player runs and jumps through the rooms, avoids enemies and obstacles and looks for the way to the next section. A password brings you back to a level already reached.\n\nDisk for the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines. The levels are loaded from disk, so the disk has to stay in the drive. Played with a joystick or with O and P; space or fire jumps.\n\nOriginal: WANAX (code), RAFFOX (graphics)"
+  },
+  "images": {
+    "ss": "images/ac/ac399f2cf70f39269e6a4fcb7e4ad4275c4709fa.png",
+    "sstitle": "images/d1/d16562650a5d1c49a64b6dfa39b0d2b1d130cd96.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

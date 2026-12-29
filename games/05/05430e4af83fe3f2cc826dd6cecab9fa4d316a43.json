@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "05430e4af83fe3f2cc826dd6cecab9fa4d316a43",
+  "md5": "f800b2d42beba7aa8718aad61e493edb",
+  "crc32": "34bd98af",
+  "size": 28034,
+  "format": "PRG",
+  "files": [
+    "Targ.prg"
+  ],
+  "title": "Targ",
+  "year": "2026",
+  "publisher": "Stuey's Repair Shop",
+  "developer": "Stuey's Repair Shop",
+  "genres": [
+    "Action / Labyrinth"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Exidy-Automaten von 1980. Zwischen gleichmäßig angeordneten Häuserblöcken jagt der Spieler mit seinem Fahrzeug gegnerische Wagen und schießt sie in den Straßen ab, ohne mit ihnen zusammenzustoßen. Die äußeren Wände an den Seiten und unten fehlen, damit das Feld auf den Bildschirm passt.\n\nFür den VC20 mit Speichererweiterung. Die Cursortasten verschieben das Bild. Gehört mit „Spectar“ zur Crystal City Collection.",
+  "texts": {
+    "de": "Eine Umsetzung des Exidy-Automaten von 1980. Zwischen gleichmäßig angeordneten Häuserblöcken jagt der Spieler mit seinem Fahrzeug gegnerische Wagen und schießt sie in den Straßen ab, ohne mit ihnen zusammenzustoßen. Die äußeren Wände an den Seiten und unten fehlen, damit das Feld auf den Bildschirm passt.\n\nFür den VC20 mit Speichererweiterung. Die Cursortasten verschieben das Bild. Gehört mit „Spectar“ zur Crystal City Collection.",
+    "en": "A conversion of the 1980 Exidy arcade game. Between evenly spaced blocks the player's vehicle hunts enemy cars and shoots them in the streets without colliding with them. The outer walls at the sides and bottom are missing so that the playfield fits the screen.\n\nFor the VIC-20 with memory expansion. The cursor keys shift the picture. Belongs to the Crystal City Collection together with “Spectar”."
+  },
+  "images": {
+    "ss": "images/b1/b1cc308a6fd8093ca30d90c5ae57ffbc7554e367.png",
+    "sstitle": "images/83/8379e093f7174e3f75630196bec527b8f76c42fb.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

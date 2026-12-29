@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "4c26702b4c8f1b6e2a563be392b870bf5b28e0ea",
+  "md5": "e1d5a52bf6e5cce910c5ea99959fb90b",
+  "crc32": "c33d17ec",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Threshold (1981)(Sierra)(NTSC)[A000].crt"
+  ],
+  "title": "Threshold",
+  "year": "1981",
+  "publisher": "Sierra On-Line",
+  "developer": "I.C.G.",
+  "genres": [
+    "Shoot'em Up",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Als Pilot des Föderationsjägers „Threshold“ räumt man Handelsrouten von Piratenflotten frei. Das Schiff bewegt sich am unteren Bildrand und schießt auf Gegner, die in wechselnden Wellen anfliegen. Zwei Anzeigen neben dem Spielfeld begrenzen das Vorgehen: Dauerfeuer erhitzt den Laser, und der Treibstoff nimmt laufend ab.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, NTSC-Fassung, Steuerung per Joystick. Umsetzung des Apple-II-Spiels von Warren Schwader und Ken Williams, das sich am Sega-Automaten „Astro Blaster“ orientiert.\n\nIm Titelbild genannt: I.C.G.",
+  "texts": {
+    "de": "Als Pilot des Föderationsjägers „Threshold“ räumt man Handelsrouten von Piratenflotten frei. Das Schiff bewegt sich am unteren Bildrand und schießt auf Gegner, die in wechselnden Wellen anfliegen. Zwei Anzeigen neben dem Spielfeld begrenzen das Vorgehen: Dauerfeuer erhitzt den Laser, und der Treibstoff nimmt laufend ab.\n\nSteckmodul (8 KByte) für den VC20 ohne Speichererweiterung, NTSC-Fassung, Steuerung per Joystick. Umsetzung des Apple-II-Spiels von Warren Schwader und Ken Williams, das sich am Sega-Automaten „Astro Blaster“ orientiert.\n\nIm Titelbild genannt: I.C.G.",
+    "en": "As pilot of the Federation fighter “Threshold” the player clears trade routes of pirate fleets. The ship moves along the bottom of the screen and fires at enemies arriving in changing waves. Two gauges beside the playfield set the limits: continuous fire heats up the laser, and fuel steadily runs down.\n\nCartridge (8 KB) for the unexpanded VIC-20, NTSC version, joystick control. A conversion of the Apple II game by Warren Schwader and Ken Williams, which is modelled on Sega's arcade game “Astro Blaster”.\n\nCredited on the title screen: I.C.G."
+  },
+  "images": {
+    "ss": "images/11/1174ccdb70d17fb5647ced314fea9174e00afc9a.png",
+    "sstitle": "images/8e/8e852c125db36874535585199ec32cddd376add9.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

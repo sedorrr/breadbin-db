@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "d144b797de5de704a2057d1c4751a275c907d76e",
+  "md5": "51d4f5917561dd07626160c9bd34aa55",
+  "crc32": "0d512f5f",
+  "size": 174848,
+  "format": "D64",
+  "files": [
+    "bublbl-vic20-1.0.d64"
+  ],
+  "title": "Bubble Bobble",
+  "year": "2026",
+  "publisher": "gekka",
+  "developer": "gekka, .mad.",
+  "genres": [
+    "Plattform"
+  ],
+  "players": "1-2",
+  "synopsis": "Eine Umsetzung des Taito-Automaten. Die Drachen Bub und Bob fangen Gegner in Blasen und lassen sie danach platzen; ist ein Raum leer, geht es in den nächsten. Gespielt wird allein oder zu zweit gleichzeitig.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC und lädt Daten nach. Spieler 1 nimmt den Joystick oder W, A, S, D und Leertaste, Spieler 2 I, J, K, L und Return.",
+  "texts": {
+    "de": "Eine Umsetzung des Taito-Automaten. Die Drachen Bub und Bob fangen Gegner in Blasen und lassen sie danach platzen; ist ein Raum leer, geht es in den nächsten. Gespielt wird allein oder zu zweit gleichzeitig.\n\nDiskette für den VC20 mit 35-KByte-Erweiterung, läuft in PAL und NTSC und lädt Daten nach. Spieler 1 nimmt den Joystick oder W, A, S, D und Leertaste, Spieler 2 I, J, K, L und Return.",
+    "en": "A conversion of the Taito arcade game. The dragons Bub and Bob trap enemies in bubbles and then burst them; once a room is empty the next one follows. It can be played alone or by two players at the same time.\n\nDisk for the VIC-20 with 35 KB expansion, runs on PAL and NTSC machines and loads data as it goes. Player 1 uses a joystick or W, A, S, D and space, player 2 uses I, J, K, L and Return."
+  },
+  "images": {
+    "ss": "images/e6/e65cbe6704e4214aba2b18b72b18bedb43692568.png",
+    "sstitle": "images/b6/b68eca19708d3b100645550640e3dc2c05e9c998.png"
+  },
+  "platform": "vc20",
+  "model": "35k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

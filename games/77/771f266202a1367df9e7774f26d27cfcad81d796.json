@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "771f266202a1367df9e7774f26d27cfcad81d796",
+  "md5": "bbfe00f20e6f8ca83e665b43a353fd75",
+  "crc32": "e4d3a873",
+  "size": 17238,
+  "format": "PRG",
+  "files": [
+    "SpyHunter.prg"
+  ],
+  "title": "Spy Hunter",
+  "year": "2026",
+  "publisher": "Xerra",
+  "developer": "Tony Brice (Xerra)",
+  "genres": [
+    "Fahren",
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Eine Umsetzung des Bally-Midway-Automaten von 1983. Der Spieler fährt einen bewaffneten Wagen über eine von oben gezeigte Straße und schaltet feindliche Autos aus, ohne Unbeteiligte zu treffen. Ein Lastwagen liefert Ölspur, Rauch oder Raketen. In den ersten 99 Sekunden gibt es verlorene Autos kostenlos zurück.\n\nProgramm für den VC20 mit 24-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick oder mit W, A, S und D; Feuer schießt, die Leertaste setzt die Sonderwaffe ein, P hält an.",
+  "texts": {
+    "de": "Eine Umsetzung des Bally-Midway-Automaten von 1983. Der Spieler fährt einen bewaffneten Wagen über eine von oben gezeigte Straße und schaltet feindliche Autos aus, ohne Unbeteiligte zu treffen. Ein Lastwagen liefert Ölspur, Rauch oder Raketen. In den ersten 99 Sekunden gibt es verlorene Autos kostenlos zurück.\n\nProgramm für den VC20 mit 24-KByte-Erweiterung, läuft in PAL und NTSC. Gesteuert wird mit dem Joystick oder mit W, A, S und D; Feuer schießt, die Leertaste setzt die Sonderwaffe ein, P hält an.",
+    "en": "A conversion of the 1983 Bally Midway arcade game. The player drives an armed car along a road seen from above and takes out enemy cars without hitting bystanders. A truck supplies an oil slick, smoke or missiles. During the first 99 seconds lost cars are replaced free of charge.\n\nProgram for the VIC-20 with 24 KB expansion, runs on PAL and NTSC machines. Played with a joystick or with W, A, S and D; fire shoots, space uses the special weapon and P pauses."
+  },
+  "images": {
+    "ss": "images/39/398410f48a624eeca4495ab844f1fc117d5fbb3b.png",
+    "sstitle": "images/30/309975891cc60f35efaa548534ce67adbdf208b2.png"
+  },
+  "platform": "vc20",
+  "model": "24k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

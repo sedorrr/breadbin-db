@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "bc10dfc9690cb47368dd8c019b7eb940fee96ba4",
+  "md5": "596d0e0e8d443a334ce524fcf7d43551",
+  "crc32": "d09f203c",
+  "size": 547509,
+  "format": "TAP",
+  "files": [
+    "Forbidden Tower (1985)(Atlantis)[8k].tap"
+  ],
+  "title": "Forbidden Tower",
+  "year": "1985",
+  "publisher": "Atlantis Software",
+  "developer": "Robert Henderson",
+  "genres": [
+    "Action"
+  ],
+  "players": "1",
+  "synopsis": "Prinz Harry wurde vom Wächter des verbotenen Turms in einen Mutanten verwandelt und in dessen Kammern eingesperrt. Um freizukommen, muss er das automatische Abwehrsystem überwinden und alle im Turm verstreuten Juwelen einsammeln.\n\nVC20 mit 8 KByte Speichererweiterung, Kassette. Gesteuert wird mit dem Joystick (hoch und runter).\n\nCode: Robert Henderson",
+  "texts": {
+    "de": "Prinz Harry wurde vom Wächter des verbotenen Turms in einen Mutanten verwandelt und in dessen Kammern eingesperrt. Um freizukommen, muss er das automatische Abwehrsystem überwinden und alle im Turm verstreuten Juwelen einsammeln.\n\nVC20 mit 8 KByte Speichererweiterung, Kassette. Gesteuert wird mit dem Joystick (hoch und runter).\n\nCode: Robert Henderson",
+    "en": "Prince Harry has been turned into a mutant by the guardian of the Forbidden Tower and locked up in its chambers. To get free he has to overcome the automatic defence system and collect all the jewels scattered around the tower.\n\nNeeds a VIC-20 with an 8 KB memory expansion; on cassette. Played with the joystick (up and down).\n\nCode: Robert Henderson"
+  },
+  "images": {
+    "ss": "images/d8/d8b5f64b9bcf92bbd63a0a6f54ffc7812c9a89c5.png",
+    "sstitle": "images/8a/8a89a37dd9b643ae17ddf96f2174216acabf154e.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

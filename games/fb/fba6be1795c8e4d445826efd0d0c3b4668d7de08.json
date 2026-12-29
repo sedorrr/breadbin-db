@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "fba6be1795c8e4d445826efd0d0c3b4668d7de08",
+  "md5": "95c926d3bd466064ac11fe840ca7e3b1",
+  "crc32": "0f9fdc74",
+  "size": 548137,
+  "format": "TAP",
+  "files": [
+    "Traxx (1982)(Llamasoft)[8k].tap"
+  ],
+  "title": "Traxx",
+  "year": "1983",
+  "publisher": "Llamasoft",
+  "developer": "Jeff Minter",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1-2",
+  "synopsis": "Ein kleines Raumschiff fährt die Linien eines Gitters ab und färbt sie dabei ein. Vollständig umfahrene Kästchen sind erobert und bringen Punkte; ist das ganze Gitter eingefärbt, ist die Runde geschafft. Verfolger jagen das Schiff auf denselben Linien. Wer die vier Eckkästchen erobert, lässt sie blinken und kann sie dann für Bonuspunkte fressen. Das Spielprinzip ähnelt dem Automaten „Amidar“.\n\nFür den VC20 mit mindestens 8 KByte Speichererweiterung, PAL-Fassung, auf Kassette erschienen. Im Menü werden mit F1 die Zahl der Verfolger, mit F3 die Geschwindigkeit und mit F5 die Zahl der Spieler (einer oder zwei) eingestellt; gespielt wird mit dem Joystick. Eine Fassung für den ZX Spectrum erschien bei Quicksilva.\n\nCode: Jeff Minter",
+  "texts": {
+    "de": "Ein kleines Raumschiff fährt die Linien eines Gitters ab und färbt sie dabei ein. Vollständig umfahrene Kästchen sind erobert und bringen Punkte; ist das ganze Gitter eingefärbt, ist die Runde geschafft. Verfolger jagen das Schiff auf denselben Linien. Wer die vier Eckkästchen erobert, lässt sie blinken und kann sie dann für Bonuspunkte fressen. Das Spielprinzip ähnelt dem Automaten „Amidar“.\n\nFür den VC20 mit mindestens 8 KByte Speichererweiterung, PAL-Fassung, auf Kassette erschienen. Im Menü werden mit F1 die Zahl der Verfolger, mit F3 die Geschwindigkeit und mit F5 die Zahl der Spieler (einer oder zwei) eingestellt; gespielt wird mit dem Joystick. Eine Fassung für den ZX Spectrum erschien bei Quicksilva.\n\nCode: Jeff Minter",
+    "en": "A small spaceship travels along the lines of a grid and colours them in. Boxes that have been completely circled are captured and score points; once the whole grid is coloured, the round is complete. Pursuers chase the ship along the same lines. Capturing the four corner boxes makes them flash, and they can then be eaten for bonus points. The idea resembles the arcade game “Amidar”.\n\nFor the VIC-20 with at least 8 KB of memory expansion, PAL version, released on cassette. In the menu F1 sets the number of pursuers, F3 the speed and F5 the number of players (one or two); the game is played with a joystick. A version for the ZX Spectrum was published by Quicksilva.\n\nCode: Jeff Minter"
+  },
+  "images": {
+    "ss": "images/43/4313dc896b1ff91b7e93f1a040c2fa60d50e0f92.png",
+    "sstitle": "images/be/be7a9fdab9834824f77595faa3c8f062019b6195.png"
+  },
+  "platform": "vc20",
+  "model": "8k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

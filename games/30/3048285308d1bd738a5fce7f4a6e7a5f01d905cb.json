@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "3048285308d1bd738a5fce7f4a6e7a5f01d905cb",
+  "md5": "7e6e2a7bb7ede5780ad69c62adeba554",
+  "crc32": "e99a300c",
+  "size": 952522,
+  "format": "TAP",
+  "files": [
+    "Stop Thief (1983)(Commodore)[16k].tap"
+  ],
+  "title": "Stop Thief",
+  "year": "1983",
+  "publisher": "Commodore",
+  "developer": "D. Bainbridge",
+  "genres": [
+    "Puzzle"
+  ],
+  "players": "1",
+  "synopsis": "Man hat einen Überfall auf die Westland Bank beobachtet und soll der Polizei helfen. Das Gesicht des Täters ist zunächst nur kurz zu sehen und muss aus einzelnen Gesichtsteilen nachgebaut werden, bevor die Zeit abläuft; der Räuber zeigt sich unterwegs noch einige Male. Gelingt das Bild nicht, meldet er sich mit einer Karte aus Buenos Aires.\n\nBenötigt den VC20 mit 16 KByte Speichererweiterung und wird in mehreren Teilen von Kassette geladen. Man wählt eine von vier Schwierigkeitsstufen und kann Hinweise einschalten, die wie beim Topfschlagen sagen, wie nah man dem Gesicht ist. Die Bedienung erfolgt über die Tastatur, die Texte sind englisch.\n\nCode: D. Bainbridge",
+  "texts": {
+    "de": "Man hat einen Überfall auf die Westland Bank beobachtet und soll der Polizei helfen. Das Gesicht des Täters ist zunächst nur kurz zu sehen und muss aus einzelnen Gesichtsteilen nachgebaut werden, bevor die Zeit abläuft; der Räuber zeigt sich unterwegs noch einige Male. Gelingt das Bild nicht, meldet er sich mit einer Karte aus Buenos Aires.\n\nBenötigt den VC20 mit 16 KByte Speichererweiterung und wird in mehreren Teilen von Kassette geladen. Man wählt eine von vier Schwierigkeitsstufen und kann Hinweise einschalten, die wie beim Topfschlagen sagen, wie nah man dem Gesicht ist. Die Bedienung erfolgt über die Tastatur, die Texte sind englisch.\n\nCode: D. Bainbridge",
+    "en": "You have witnessed a raid on the Westland Bank and are asked to help the police. The culprit's face is only shown briefly at first and has to be rebuilt from individual features before time runs out; the robber shows up a few more times along the way. If the picture fails, he sends a card from Buenos Aires.\n\nRequires a VIC-20 with 16 KB memory expansion and loads from cassette in several parts. You choose one of four skill levels and can switch on clues that tell you, as in a game of hot and cold, how close you are to the face. It is played from the keyboard and all text is in English.\n\nCode: D. Bainbridge"
+  },
+  "images": {
+    "ss": "images/1c/1c83f1711a4c650ad04d63c4b40b60f19918065c.png",
+    "sstitle": "images/e5/e52fbaf12ccb1df2fcb4fad81170cc094783045d.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "a0c8f23dd62ace1333aabc716fa03a0045c44c40",
+  "md5": "69e675271bf6f48a5fcf411b730f4e33",
+  "crc32": "b780db4c",
+  "size": 8195,
+  "format": "CRT",
+  "files": [
+    "Mission Impossible (1981)(Commodore)[SYS 32592][6000][multipart].crt"
+  ],
+  "title": "Mission Impossible",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "Scott Adams, Andy Finkel",
+  "genres": [
+    "Abenteuer / Text"
+  ],
+  "players": "1",
+  "synopsis": "Textabenteuer in einem automatisierten Kernkraftwerk: Die Anlage soll zerstört werden, und die Spielfigur muss das rechtzeitig verhindern. Dazu werden Räume erkundet, Gegenstände gesammelt und Hindernisse mit Befehlen aus einem oder zwei englischen Wörtern überwunden. Es ist der dritte Teil der Adventure-Reihe von Scott Adams.\n\nErschien als 16-KByte-Steckmodul (VIC-1916) für den VC20 ohne Speichererweiterung. Nach dem Einschalten wird es mit SYS 32592 gestartet. Bedienung über die Tastatur, Texte auf Englisch; der Spielstand lässt sich auf Kassette speichern und beim Start wieder laden. Das Sprachausgabegerät Votrax Type 'N Talk wird unterstützt. Auf anderen Rechnern ist das Spiel auch als „Secret Mission“ bekannt.\n\nOriginal: Scott Adams · Code: Andy Finkel (VC20)",
+  "texts": {
+    "de": "Textabenteuer in einem automatisierten Kernkraftwerk: Die Anlage soll zerstört werden, und die Spielfigur muss das rechtzeitig verhindern. Dazu werden Räume erkundet, Gegenstände gesammelt und Hindernisse mit Befehlen aus einem oder zwei englischen Wörtern überwunden. Es ist der dritte Teil der Adventure-Reihe von Scott Adams.\n\nErschien als 16-KByte-Steckmodul (VIC-1916) für den VC20 ohne Speichererweiterung. Nach dem Einschalten wird es mit SYS 32592 gestartet. Bedienung über die Tastatur, Texte auf Englisch; der Spielstand lässt sich auf Kassette speichern und beim Start wieder laden. Das Sprachausgabegerät Votrax Type 'N Talk wird unterstützt. Auf anderen Rechnern ist das Spiel auch als „Secret Mission“ bekannt.\n\nOriginal: Scott Adams · Code: Andy Finkel (VC20)",
+    "en": "Text adventure set in an automated nuclear plant: the facility is about to be destroyed, and the player has to prevent this in time. This involves exploring rooms, collecting objects and overcoming obstacles with commands of one or two English words. It is the third part of Scott Adams' Adventure series.\n\nReleased as a 16 KB cartridge (VIC-1916) for the unexpanded VIC-20. After switching on, it is started with SYS 32592. Keyboard control, text in English; the game can be saved to cassette and restored at the start. The Votrax Type 'N Talk speech synthesizer is supported. On other computers the game is also known as “Secret Mission”.\n\nOriginal: Scott Adams · Code: Andy Finkel (VIC-20)"
+  },
+  "images": {
+    "ss": "images/2a/2a230dd4acdf0acc918c3b7fff8f00267ce67995.png",
+    "sstitle": "images/67/67e8420eab0c048a71d8fbf1b22dca2118b1c362.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

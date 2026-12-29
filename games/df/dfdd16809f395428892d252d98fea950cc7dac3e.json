@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "dfdd16809f395428892d252d98fea950cc7dac3e",
+  "md5": "5c8d43611101523e838e85c50a01943e",
+  "crc32": "b36a29f5",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Radar Rat Race (1981)(Commodore)(PAL)[A000].crt"
+  ],
+  "title": "Radar Rat Race",
+  "year": "1981",
+  "publisher": "Commodore",
+  "developer": "HAL Laboratory",
+  "genres": [
+    "Action / Labyrinth",
+    "Arcade"
+  ],
+  "players": "1",
+  "synopsis": "Eine Maus läuft durch ein großes Labyrinth, von dem nur ein Ausschnitt zu sehen ist, und muss zehn Käsestücke fressen, bevor die Zeit abläuft. Wo der Käse liegt, zeigt ein Radarschirm am rechten Rand. Rote Ratten verfolgen die Maus, reglose Katzen versperren Wege; ein begrenzter Vorrat an Sternenstaub verwirrt die Ratten für einige Sekunden. Mit jeder Runde nehmen Zahl und Tempo der Verfolger zu.\n\nSteckmodul (VIC-1910, 8 KByte) für den VC20 ohne Speichererweiterung, in getrennten Fassungen für PAL und NTSC. Gesteuert wird mit dem Joystick, der Feuerknopf setzt den Sternenstaub frei, F1 startet. Das Spielprinzip stammt von Namcos „Rally-X“, unter diesem Namen erschien das Spiel auch bei Commodore Japan; für die übrigen Länder wurden aus Autos und Flaggen Mäuse, Ratten und Käse.",
+  "texts": {
+    "de": "Eine Maus läuft durch ein großes Labyrinth, von dem nur ein Ausschnitt zu sehen ist, und muss zehn Käsestücke fressen, bevor die Zeit abläuft. Wo der Käse liegt, zeigt ein Radarschirm am rechten Rand. Rote Ratten verfolgen die Maus, reglose Katzen versperren Wege; ein begrenzter Vorrat an Sternenstaub verwirrt die Ratten für einige Sekunden. Mit jeder Runde nehmen Zahl und Tempo der Verfolger zu.\n\nSteckmodul (VIC-1910, 8 KByte) für den VC20 ohne Speichererweiterung, in getrennten Fassungen für PAL und NTSC. Gesteuert wird mit dem Joystick, der Feuerknopf setzt den Sternenstaub frei, F1 startet. Das Spielprinzip stammt von Namcos „Rally-X“, unter diesem Namen erschien das Spiel auch bei Commodore Japan; für die übrigen Länder wurden aus Autos und Flaggen Mäuse, Ratten und Käse.",
+    "en": "A mouse runs through a large maze, only part of which is visible, and has to eat ten pieces of cheese before time runs out. A radar screen on the right shows where the cheese is. Red rats chase the mouse and motionless cats block the way; a limited supply of star dust confuses the rats for a few seconds. The number and speed of the pursuers increase with every round.\n\nCartridge (VIC-1910, 8 KB) for the unexpanded VIC-20, in separate versions for PAL and NTSC. Played with a joystick; the fire button releases the star dust and F1 starts the game. The concept comes from Namco's “Rally-X”, the name under which Commodore Japan released the game; for other countries the cars and flags became mice, rats and cheese."
+  },
+  "images": {
+    "ss": "images/51/51d801c577053f1728d21145ae309cbcd1138194.png",
+    "sstitle": "images/b5/b546baf1544800fa51f1f91fac29b4f3ba0ce028.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

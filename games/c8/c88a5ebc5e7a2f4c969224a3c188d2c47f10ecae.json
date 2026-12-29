@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sha1": "c88a5ebc5e7a2f4c969224a3c188d2c47f10ecae",
+  "md5": "2b184910e4b4857bd536bdb8cfc6215b",
+  "crc32": "c7ad76e8",
+  "size": 8194,
+  "format": "CRT",
+  "files": [
+    "Mountain King (1983)(Beyond)(NTSC)[6000][multipart].crt"
+  ],
+  "title": "Mountain King",
+  "year": "1983",
+  "publisher": "Beyond",
+  "developer": "Jim Stolzenfeld",
+  "genres": [
+    "Plattform",
+    "Action / Abenteuer"
+  ],
+  "players": "1",
+  "synopsis": "In einem weitläufigen Bergwerk sucht ein Forscher die goldene Krone. Zuerst sammelt er Diamanten und Schatztruhen, bis genug Punkte zusammen sind und der Flammengeist erwacht, den man am lauter werdenden Musikmotiv aufspürt. Mit ihm öffnet sich die Tempelkammer; danach muss die Krone zur ewigen Flamme auf dem Gipfel getragen werden, während Fledermäuse sie zu stehlen versuchen. Auf der untersten Ebene lauert eine Riesenspinne, und die Zeit läuft mit.\n\nErschien als Steckmodul (16 KByte) für den VC20 ohne Speichererweiterung, NTSC. Gesteuert wird mit dem Joystick. Anders als auf dem Atari 2600 sind die Flammen an der Tempelkammer tödlich, und ein eigener Zähler zeigt die Punkte, die bis zum Erwachen des Flammengeists fehlen.\n\nKonzept: Robert Matson · Code: Jim Stolzenfeld (VC20)",
+  "texts": {
+    "de": "In einem weitläufigen Bergwerk sucht ein Forscher die goldene Krone. Zuerst sammelt er Diamanten und Schatztruhen, bis genug Punkte zusammen sind und der Flammengeist erwacht, den man am lauter werdenden Musikmotiv aufspürt. Mit ihm öffnet sich die Tempelkammer; danach muss die Krone zur ewigen Flamme auf dem Gipfel getragen werden, während Fledermäuse sie zu stehlen versuchen. Auf der untersten Ebene lauert eine Riesenspinne, und die Zeit läuft mit.\n\nErschien als Steckmodul (16 KByte) für den VC20 ohne Speichererweiterung, NTSC. Gesteuert wird mit dem Joystick. Anders als auf dem Atari 2600 sind die Flammen an der Tempelkammer tödlich, und ein eigener Zähler zeigt die Punkte, die bis zum Erwachen des Flammengeists fehlen.\n\nKonzept: Robert Matson · Code: Jim Stolzenfeld (VC20)",
+    "en": "An explorer searches a sprawling mine for the golden crown. He first gathers diamonds and treasure chests until he has enough points to wake the Flame Spirit, which is tracked down by a musical theme that grows louder nearby. It opens the way into the temple chamber; the crown then has to be carried to the perpetual flame on the summit while bats try to steal it. A giant spider lurks on the lowest level, and the clock is running.\n\nReleased on cartridge (16 KB) for the unexpanded VIC-20, NTSC. Joystick control. Unlike on the Atari 2600, the flames at the temple chamber are deadly, and a separate counter shows how many points are still needed to wake the Flame Spirit.\n\nConcept: Robert Matson · Code: Jim Stolzenfeld (VIC-20)"
+  },
+  "images": {
+    "ss": "images/60/60452a3b55e003af1b2eef51457d3f43ce8f8347.png",
+    "sstitle": "images/25/25f30802cb10beb75784063de44c7a2acbd6ae07.png"
+  },
+  "platform": "vc20",
+  "model": "none",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "sha1": "88529a06f9b18bd75f0194a526a5927e6abc7e22",
+  "md5": "e11fc1e0b4dd93c072394cedcf645af3",
+  "crc32": "79251739",
+  "size": 492724,
+  "format": "TAP",
+  "files": [
+    "Nukewar (1983)(Avalon Hill)[16k].tap"
+  ],
+  "title": "Nukewar",
+  "year": "1983",
+  "publisher": "Avalon Hill",
+  "developer": "Microcomputer Games",
+  "genres": [
+    "Strategie"
+  ],
+  "players": "1",
+  "synopsis": "Strategiespiel um einen Atomkrieg zwischen zwei Ländern, deren Namen der Spieler selbst eingibt. Im Kalten Krieg baut er Jahr für Jahr Raketen- und Bomberbasen, später auch U-Boote und Raketenabwehr, oder setzt auf Spionage, um die Stellungen des Gegners aufzudecken. Kommt es zum Krieg, werden die Basen einzeln aktiviert und Ziele gewählt; am Ende zählt, wie viel Bevölkerung auf beiden Seiten übrig ist.\n\nTextspiel in BASIC mit Rasterkarten beider Länder für den VC20 mit 16 KByte Speichererweiterung, erschienen auf Kassette. Gesteuert wird über die Tastatur. Das Spiel kam ursprünglich 1980 für andere Heimcomputer heraus.",
+  "texts": {
+    "de": "Strategiespiel um einen Atomkrieg zwischen zwei Ländern, deren Namen der Spieler selbst eingibt. Im Kalten Krieg baut er Jahr für Jahr Raketen- und Bomberbasen, später auch U-Boote und Raketenabwehr, oder setzt auf Spionage, um die Stellungen des Gegners aufzudecken. Kommt es zum Krieg, werden die Basen einzeln aktiviert und Ziele gewählt; am Ende zählt, wie viel Bevölkerung auf beiden Seiten übrig ist.\n\nTextspiel in BASIC mit Rasterkarten beider Länder für den VC20 mit 16 KByte Speichererweiterung, erschienen auf Kassette. Gesteuert wird über die Tastatur. Das Spiel kam ursprünglich 1980 für andere Heimcomputer heraus.",
+    "en": "A strategy game about a nuclear war between two countries whose names the player types in. During the cold war he builds missile and bomber bases year by year, later also submarines and anti-ballistic missiles, or concentrates on espionage to uncover the enemy's installations. Once war breaks out, the bases are activated one at a time and targets chosen; in the end what counts is how much of each population survives.\n\nText game in BASIC with grid maps of both countries for the VIC-20 with a 16 KB memory expansion, released on cassette. Controlled from the keyboard. The game originally appeared in 1980 on other home computers."
+  },
+  "images": {
+    "ss": "images/5a/5ab0e5bafe9b27f92f9407becf0ec633d79e925d.png",
+    "sstitle": "images/8d/8d14beef9a306e08f65b067919cc3974150781ea.png"
+  },
+  "platform": "vc20",
+  "model": "16k",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "by": "Breadbin",
+      "action": "added"
+    }
+  ]
+}
