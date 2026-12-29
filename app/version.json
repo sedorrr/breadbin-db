@@ -1,6 +1,6 @@
 {
-  "version": "0.9.10",
+  "version": "0.10.0",
   "url": "https://breadbin.8bitcavern.de",
-  "notes_de": "SID-Musik einlesen und abspielen (freiwillig, nur lokal), Merkmal „Benötigt“ für Spiele mit Zusatzhardware, Bildschirmfotos vom Ultimate in den richtigen Farben und unter Windows ohne Firewall-Freigabe",
-  "notes_en": "Read and play SID music (optional, local only), “Requires” field for games that need extra hardware, screenshots from the Ultimate in the right colours and without a firewall exception on Windows"
+  "notes_de": "Neu neben dem C64: C16/Plus4, VC20 und Amiga samt Gemeinschaftsdaten, C64EMUL8R als weiterer Emulator, Einstellungen in Tabs. Die Bibliothek wird beim ersten Start einmal umgestellt, ältere Fassungen öffnen sie danach nicht mehr – bitte vorher „Bibliothek sichern“",
+  "notes_en": "New next to the C64: C16/Plus4, VIC-20 and Amiga including community data, C64EMUL8R as a further emulator, settings in tabs. The library is converted once on first start and older versions cannot open it afterwards – please use “Back up library” first"
 }
