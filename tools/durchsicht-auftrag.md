@@ -118,7 +118,10 @@ Fehlende Texte:
 - **Nur eine Sprache fehlt** und der vorhandene Text ist brauchbar (keine Ablehnung): Übersetze ihn ins Deutsche bzw.
   Englische – sinngemäß und vollständig, ohne neue Angaben, Namen und Fachbegriffe wie im Original,
   Stil wie die übrigen Einträge. Fest stehende englische Bezeichnungen bleiben stehen: „Single-Button“/„Single Button“
-  (nicht „Ein-Knopf“, also „Single-Button-Joystick“, „Single-Button-Steuerung“) und „2nd Button“ (Nutzerregel 2026-11-27). Ablegen mit Schritt 4a. In der Begründung: „EN (bzw. DE) von Claude ergänzt“.
+  (nicht „Ein-Knopf“, also „Single-Button-Joystick“, „Single-Button-Steuerung“) und „2nd Button“ (Nutzerregel 2026-11-27). Das englische „Cartridge“ wird
+  ebenfalls immer so übernommen, auch in Zusammensetzungen: „EasyFlash-Cartridge“, nie „EasyFlash-Kassette“ (Nutzerregel
+  2026-12-30); eine falsche Übersetzung in einem eingereichten Text in der Begründung nennen. „Kassette“ für Bänder
+  (tape, cassette) ist richtig. Ablegen mit Schritt 4a. In der Begründung: „EN (bzw. DE) von Claude ergänzt“.
 - **Beide Texte fehlen:** nichts schreiben, Empfehlung „nachbessern“, Begründung: „Keine Beschreibung – auf der
   Prüfseite den Haken ‚Text von Claude‘ setzen, dann schreibe ich DE und EN zur Sichtung.“ Erst ein Auftrag
   des Betreibers (Schritt 4b) löst das Schreiben aus.
