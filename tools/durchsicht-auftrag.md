@@ -121,7 +121,7 @@ Fehlende Texte:
   (nicht „Ein-Knopf“, also „Single-Button-Joystick“, „Single-Button-Steuerung“) und „2nd Button“ (Nutzerregel 2026-11-27). Das englische „Cartridge“ wird
   ebenfalls immer so übernommen, auch in Zusammensetzungen: „EasyFlash-Cartridge“, nie „EasyFlash-Kassette“ (Nutzerregel
   2026-12-30); eine falsche Übersetzung in einem eingereichten Text in der Begründung nennen. „Kassette“ für Bänder
-  (tape, cassette) ist richtig. Ablegen mit Schritt 4a. In der Begründung: „EN (bzw. DE) von Claude ergänzt“.
+  (tape, cassette) ist richtig, und „Modul“ (EasyFlash-Modul, Steckmodul) darf bleiben (Nutzer 2026-12-30). Ablegen mit Schritt 4a. In der Begründung: „EN (bzw. DE) von Claude ergänzt“.
 - **Beide Texte fehlen:** nichts schreiben, Empfehlung „nachbessern“, Begründung: „Keine Beschreibung – auf der
   Prüfseite den Haken ‚Text von Claude‘ setzen, dann schreibe ich DE und EN zur Sichtung.“ Erst ein Auftrag
   des Betreibers (Schritt 4b) löst das Schreiben aus.
